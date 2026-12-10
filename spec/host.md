@@ -214,3 +214,8 @@ runner, started for development.**
   browser tool, no other sender. Each would have a pace and a session of its own, outside the
   budget of live requests ([tester.md](tester.md)).
 - A source only one kind of host can run is developed in that host's runner.
+- It shows nothing on the screen but the sign-in window, which only the owner opens.
+- It refuses to start for a build whose budget of live requests is spent, or beside an app that
+  isn't built.
+- It chooses no settings yet. A case that names settings is asked there once a host lets a
+  person choose them; until then it is replayed only.

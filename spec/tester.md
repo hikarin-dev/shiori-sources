@@ -161,6 +161,13 @@ build of a source**, and it stops when they're spent. Everything already recorde
 - A look at the site while researching goes through the recorder too, and counts.
 - The number is this repository's, and only the owner changes it.
 - Requests go out at the source's declared pace, never faster.
+- **Every request on the sources' session counts:** a source's own, a site page's load, and what
+  that page loads in turn. The sign-in window's don't: they're the owner's own hand.
+- A build whose budget is spent is refused before the runner is started.
+- **An exchange with a site page is a recording too,** kept as a file of its own beside the
+  requests' (what was sent, what came back). A token a page earned is written as a placeholder,
+  never as itself, and the route that earns one is always asked afresh.
+- `live` writes no recording.
 
 ## The report
 

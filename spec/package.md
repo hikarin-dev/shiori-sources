@@ -26,7 +26,9 @@ is used (no `enum`, no `namespace`), and an import names its file in full: `'../
 What reaches a host is **the published package**, made by the release job alone
 ([tester.md](tester.md)), and it holds JavaScript: the manifest with a few fields the job
 computes, `source.js` (the source's module bundled with the helpers it uses and its family's
-code, its types taken out), `page.js` (`page.ts`, the same way), and `report.json`.
+code, its types taken out), `page.js` (`page.ts`, the same way: one script that leaves its
+functions in a single object, listed in the index with its hash where a site page has `run`),
+and `report.json`.
 
 `source.js` is one plain script, not a module: run in a frame, it leaves the source's `open` at
 `source`. So every host loads it the same way, as text written into the frame's own page, with no
