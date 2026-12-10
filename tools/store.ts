@@ -84,14 +84,16 @@ const le24 = (n: number) => [n & 255, (n >> 8) & 255, (n >> 16) & 255];
 export function standIn(real: Uint8Array): Uint8Array | null {
   const type = pictureType(real) as PictureType | null;
   const size = type && (headerSize(real) as { w: number; h: number } | null | undefined);
-  if (!type || !size) return null;
-  const { w, h } = size;
+  return type && size ? madeUp(type, size.w, size.h) : null;
+}
+/** A made-up file of a picture's type that says a size. Null for a type that's never stored. */
+export function madeUp(type: PictureType, w: number, h: number): Uint8Array | null {
   switch (type) {
     case 'image/png': return bytes('\x89PNG\r\n\x1a\n', be(13), 'IHDR', be(w), be(h), [8, 2, 0, 0, 0], be(0), be(1), 'IDAT', [0], be(0), be(0), 'IEND', [0xae, 0x42, 0x60, 0x82]);
     case 'image/jpeg': return bytes([0xff, 0xd8, 0xff, 0xe0, 0, 4, 0, 0], [0xff, 0xc0, 0, 11, 8, h >> 8, h & 255, w >> 8, w & 255, 1, 1, 0x11, 0], [0xff, 0xd9]);
     case 'image/gif': return bytes('GIF89a', [w & 255, w >> 8, h & 255, h >> 8, 0, 0, 0], [0x3b]);
     case 'image/webp': return bytes('RIFF', [22, 0, 0, 0], 'WEBP', 'VP8X', [10, 0, 0, 0], [0, 0, 0, 0], le24(w - 1), le24(h - 1));
-    case 'image/avif': return bytes(be(20), 'ftyp', 'avif', be(0), 'avif', be(28), 'meta', be(0), be(20), 'ispe', be(0), be(w), be(h));
+    case 'image/avif': return bytes(be(20), 'ftyp', 'avif', be(0), 'avif', be(32), 'meta', be(0), be(20), 'ispe', be(0), be(w), be(h));
     default: return null;
   }
 }

@@ -1,0 +1,47 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { caseFaults, stable } from '../cases.ts';
+import { readPicture } from '../host.ts';
+import { madeUp, nameOf, standIn } from '../store.ts';
+import type { Asked, Case, Ran } from '../replay/shapes.ts';
+
+test('a picture\'s stand-in is a made-up file the library reads as the same type and size, and whole', () => {
+  for (const type of ['image/png', 'image/jpeg', 'image/gif', 'image/webp', 'image/avif'] as const) {
+    const file = madeUp(type, 1280, 1811)!;
+    const read = readPicture(file.slice().buffer as ArrayBuffer, { 'content-length': String(file.length) }, 0);
+    assert.deepEqual([read.type, read.width, read.height], [type, 1280, 1811], type);
+    assert.deepEqual(standIn(file), file, `${type}: a stand-in's stand-in is itself`);
+    assert.ok(file.length < 100, 'and nothing of a picture is in it');
+  }
+  assert.equal(standIn(new TextEncoder().encode('<!doctype html><title>no picture</title>')), null);
+});
+
+test('a recording is named by what it asked: readable, and apart from another request to the same path', () => {
+  const a = nameOf({ method: 'GET', url: 'https://api.example.org/title/a1?include=cover' });
+  const b = nameOf({ method: 'GET', url: 'https://api.example.org/title/a1?include=author' });
+  const c = nameOf({ method: 'POST', url: 'https://api.example.org/title/a1?include=cover', body: '{}' });
+  assert.match(a, /^get-api-example-org-title-a1-[0-9a-f]{8}$/);
+  assert.equal(new Set([a, b, c]).size, 3);
+});
+
+const asked = (recording: string | null): Asked => ({ method: 'GET', url: 'https://api.example.org/x', headers: {}, session: false, as: 'client', picture: false, at: 0, recording });
+const ran = (more: Partial<Ran>): Ran => ({ name: 'c', value: { ref: 'a1', title: 'T' }, asked: [asked('one')], again: { value: { title: 'T', ref: 'a1' }, asked: [] }, findings: [], refs: [], traffic: [], ...more });
+const c = (more: Partial<Case> = {}): Case => ({ name: 'c', call: 'item', args: ['a1'], asks: ['one'], gives: 'c.answer.json', ...more });
+
+test('a case passes on the accepted answer whole and exactly its recordings, in order', () => {
+  assert.deepEqual(caseFaults(c(), ran({}), { title: 'T', ref: 'a1' }), []);
+  assert.equal(stable({ b: 1, a: [{ d: 1, c: 2 }] }), '{"a":[{"c":2,"d":1}],"b":1}');
+  assert.match(caseFaults(c(), ran({}), { ref: 'a1', title: 'Other' })[0]!, /isn't the one accepted/);
+  assert.match(caseFaults(c(), ran({}), undefined)[0]!, /no accepted answer/);
+  assert.match(caseFaults(c({ asks: [] }), ran({}), { ref: 'a1', title: 'T' })[0]!, /exactly 0 recording/);
+  assert.match(caseFaults(c({ asks: ['one', 'two'] }), ran({}), { ref: 'a1', title: 'T' })[0]!, /exactly 2 recording/);
+  assert.match(caseFaults(c(), ran({ asked: [asked('one'), asked(null)] }), { ref: 'a1', title: 'T' })[0]!, /never recorded/);
+  assert.match(caseFaults(c(), ran({ again: { value: { ref: 'a1', title: 'Second time' }, asked: [] } }), { ref: 'a1', title: 'T' })[0]!, /S1\.4/);
+});
+
+test('a case that must fail passes only on that code', () => {
+  const failed = ran({ value: undefined, error: { code: 'not-found', message: 'gone' }, again: { error: { code: 'not-found', message: 'gone' }, asked: [] } });
+  assert.deepEqual(caseFaults(c({ throws: 'not-found', gives: undefined }), failed, undefined), []);
+  assert.match(caseFaults(c({ throws: 'sign-in', gives: undefined }), failed, undefined)[0]!, /failed as "not-found"/);
+  assert.match(caseFaults(c({ throws: 'not-found', gives: undefined }), ran({}), undefined)[0]!, /it answered/);
+});
