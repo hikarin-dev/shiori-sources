@@ -1,0 +1,17 @@
+{
+  "call": "chapters",
+  "args": [
+    "6b958848-c885-4735-9201-12ee77abcb3c",
+    null
+  ],
+  "asks": [
+    "get-api-mangadex-org-manga-6b958848-c885-4735-9201-12ee77abcb3c--5f92e0fd"
+  ],
+  "proves": [
+    "S2.5",
+    "S2.6",
+    "S2.8",
+    "S2.9"
+  ],
+  "gives": "chapters.answer.json"
+}

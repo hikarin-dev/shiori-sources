@@ -1,0 +1,18 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://api.mangadex.org/manga/004ae1de-8a05-494b-b8ff-2f3e0ef4ea89/feed?limit=500&offset=0&translatedLanguage%5B%5D=en&includes%5B%5D=scanlation_group&contentRating%5B%5D=safe&contentRating%5B%5D=suggestive&contentRating%5B%5D=erotica&contentRating%5B%5D=pornographic&includeFuturePublishAt=0&order%5Bvolume%5D=asc&order%5Bchapter%5D=asc",
+    "headers": {}
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://api.mangadex.org/manga/004ae1de-8a05-494b-b8ff-2f3e0ef4ea89/feed?limit=500&offset=0&translatedLanguage%5B%5D=en&includes%5B%5D=scanlation_group&contentRating%5B%5D=safe&contentRating%5B%5D=suggestive&contentRating%5B%5D=erotica&contentRating%5B%5D=pornographic&includeFuturePublishAt=0&order%5Bvolume%5D=asc&order%5Bchapter%5D=asc",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "590",
+      "x-cache": "MISS"
+    },
+    "body": "get-api-mangadex-org-manga-004ae1de-8a05-494b-b8ff-2f3e0ef4ea89--d26df423.json"
+  },
+  "at": "2026-12-10T11:56:57.151Z"
+}

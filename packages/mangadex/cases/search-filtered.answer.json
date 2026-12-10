@@ -1,0 +1,3507 @@
+{
+  "items": [
+    {
+      "ref": "32d76d19-8a05-4db0-9fc2-e0b0648fe9d0",
+      "title": {
+        "ko-Latn": "Na Honjaman Level-Up",
+        "ko": "나 혼자만 레벨업",
+        "en": "Solo Leveling",
+        "ja-Latn": "Ore Dake Level Up na Ken",
+        "ru": "Поднятие уровня в одиночку",
+        "ja": "俺だけレベルアップな件",
+        "zh-Hans": "我独自升级",
+        "zh-Hant": "我獨自升級",
+        "la": "Solo Adtritio",
+        "tr": "Yalnız Seviye Atlama",
+        "pt-BR": "Jogador solo",
+        "ro": "Singur îmi ridic nivelul",
+        "uk": "Тільки я візьму новий рівень",
+        "fa": "سولو لولینگ",
+        "hi": "केवल मैं स्तर बढ़ाता हूं",
+        "ne": "सोलो लेभलिङ",
+        "id": "Aku Level Up Sendiri",
+        "ka": "სოლო ლეველინგი",
+        "ar": "سولو ليفيلنغ",
+        "bn": "সোলো লেভেলিং",
+        "he": "שחקן בודד",
+        "hu": "Egyéni szintlépés",
+        "ta": "சோலோ லெவெலிங்",
+        "vi": "Tôi Thăng Cấp Một Mình"
+      },
+      "altTitles": [
+        {
+          "lang": "ko-Latn",
+          "text": "Na Honjaman Lebel-eob"
+        },
+        {
+          "lang": "en",
+          "text": "I level up alone"
+        },
+        {
+          "lang": "en",
+          "text": "I am the only the one who levels up"
+        },
+        {
+          "lang": "tr",
+          "text": "Sadece Ben Seviye Atlayabiliyorum"
+        },
+        {
+          "lang": "en",
+          "text": "I Alone Level-Up"
+        },
+        {
+          "lang": "pt-BR",
+          "text": "Upando sozinho"
+        },
+        {
+          "lang": "fa",
+          "text": "تکرو"
+        },
+        {
+          "lang": "id",
+          "text": "Grinding Sendiri"
+        },
+        {
+          "lang": "tr",
+          "text": "Ben yanlız gelişirim"
+        },
+        {
+          "lang": "tr",
+          "text": "Tek başına seviye atlama"
+        },
+        {
+          "lang": "ar",
+          "text": "الإرتقاء بالمستوى منفردًا"
+        },
+        {
+          "lang": "ja",
+          "text": "俺だけレベルアップな件〜外伝〜"
+        },
+        {
+          "lang": "hi",
+          "text": "सोलो लेवलिंग"
+        },
+        {
+          "lang": "en",
+          "text": "Only I Level up"
+        }
+      ],
+      "description": {
+        "de": "Als sich vor zehn Jahren das „Gate“ öffnete und unsere Welt sich mit der von Monstern verband, erhielten einige normale Menschen die Macht, diese Monster zu jagen. Sie sind als die „Hunter“ bekannt. Doch nicht alle Hunter sind mächtig. Mein Name ist Jin-Woo Sung, ich bin ein Hunter mit Rang E. Ich bin ein Hunter, der selbst in den einfachsten Dungeons sein Leben riskieren muss, der „weltschwächste“. Da ich keine einzige, hervorstechende Fähigkeit habe, schaffte ich es kaum, das nötige Geld für den Zutritt zu den schwächsten Dungeons zu verdienen … jedenfalls, bis ich in einem Rang D Dungeon einen versteckten Dungeon mit der höchstmöglichen Schwierigkeit fand! Als ich dort letztendlich meinen Tod akzeptiert hatte, erhielt ich eine seltsame Macht, einen Questlog, den nur ich sehen konnte, ein Geheimnis, mit dem ich mein Level steigern konnte! Wenn ich die Quests erfülle und basierend auf den gestellten Aufgaben trainiere und Monster jage, steigt mein Level. Ich werde vom weltschwächsten Hunter zum stärksten Rang S Hunter!\n\n- Book <German Edition>\n\n- <German Edition>",
+        "en": "10 years ago, after “the Gate” that connected the real world with the monster world opened, some of the ordinary, everyday people received the power to hunt monsters within the Gate. They are known as “Hunters”. However, not all Hunters are powerful. My name is Sung Jin-Woo, an E-rank Hunter. I’m someone who has to risk his life in the lowliest of dungeons, the “World’s Weakest”. Having no skills whatsoever to display, I barely earned the required money by fighting in low-leveled dungeons… at least until I found a hidden dungeon with the hardest difficulty within the D-rank dungeons! In the end, as I was accepting death, I suddenly received a strange power, a quest log that only I could see, a secret to leveling up that only I know about! If I trained in accordance with my quests and hunted monsters, my level would rise. Changing from the weakest Hunter to the strongest S-rank Hunter!\n\nLinks:\n\n- Official English Translation <Pocket Comics> | <WebNovel> | <Tapas>\n- Alternate Official Raw - Kakao Webtoon",
+        "fr": "Lorsque d’étranges portails sont apparus aux quatre coins du monde, l’humanité a dû trouver parade pour ne pas finir massacrée entre les griffes des monstres qu’ils ont apportés avec eux. La solution ? Les chasseurs ! Ces combattants intrépides n’hésitent pas à foncer au cœur des donjons dimensionnels pour combattre les créatures qu’ils abritent, et y collecter des trésors.\n\n- 1st Trailer | ENG | JP\n\n- 2nd Trailer | ENG | JP\n\n- S2 <Return> PV\n\n- Original Webtoon <Webtoon kakao>\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <Japanese Edition>\n\n- Book <German Edition>\n\n- Book <English Edition>\n\n- Book <Italian Edition>\n\n- Official English Translation <Pocket Comics> | <WebNovel> | <Tapas>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official Indonesian Translation\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Thai Translation\n\n- Original LNovel Book <Aladin>\n- Original LNovel Book <Yes24>\n- <Japanese Edition> Web | Book\n\n- <English Edition> Web | Book\n\n- <German Edition>",
+        "id": "Dunia diserang monster! Muncullah \"hunter\" untuk menyerang monster-monster itu. Di kalangan hunter, ada yang disebut hunter terlemah di dunia. Itulah julukan Seong Jinwoo. Masuk rumah sakit adalah kebiasaannya setelah masuk ke dungeon. Suatu hari, saat melakukan raid, suatu peristiwa tragis menimpanya. Peristiwa itu hampir merenggut nyawanya. Namun, saat tersadar, dia mendapati dirinya masih hidup dan melihat sesuatu yang tidak bisa dilihat orang lain. Sejak saat itu, kehidupan Seong Jinwoo berubah. Inilah perjalanan Seong Jinwoo untuk menjadi hunter terkuat di dunia!\n\n- 1st Trailer | ENG | JP\n\n- 2nd Trailer | ENG | JP\n\n- S2 <Return> PV\n\n- Original Webtoon <Webtoon kakao>\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <Japanese Edition>\n\n- Book <German Edition>\n\n- Book <English Edition>\n\n- Book <Italian Edition>\n\n- Official English Translation <Pocket Comics> | <WebNovel> | <Tapas>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official Indonesian Translation\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Thai Translation\n\n- Original LNovel Book <Aladin>\n- Original LNovel Book <Yes24>\n- <Japanese Edition> Web | Book\n\n- <English Edition> Web | Book\n\n- <German Edition>",
+        "it": "10 anni fa, dopo l'apertura di “Portali” che connettono il mondo reale con quello dei mostri, gente comune ha ricevuto il potere di cacciare i mostri all'interno dei Portali. Sono conosciuti come \"Hunter\". Tuttavia, non tutti gli Hunter sono potenti. Il mio nome è Sung Jin-Woo, un Hunter di grado E, il \"più debole al mondo\". Senza particolari abilità a mia disposizione, guadagno la mia paga combattendo in dungeon di basso livello… Almeno finché non ho trovato un dungeon della massima difficoltà nascosto in un dungeon di grado D! Alla fine, mentre mi accingevo ad accettare la morte, ho ricevuto uno strano potere, un'interfaccia per le missioni che solo io posso vedere, un segreto per aumentare di livello di cui solo io sono a conoscenza! La trasformazione dal più debole al più forte Hunter di grado S!\n\n- 1st Trailer | ENG | JP\n\n- 2nd Trailer | ENG | JP\n\n- S2 <Return> PV\n\n- Original Webtoon <Webtoon kakao>\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <Japanese Edition>\n\n- Book <German Edition>\n\n- Book <English Edition>\n\n- Book <Italian Edition>\n\n- Official English Translation <Pocket Comics> | <WebNovel> | <Tapas>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official Indonesian Translation\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Thai Translation\n\n- Original LNovel Book <Aladin>\n- Original LNovel Book <Yes24>\n- <Japanese Edition> Web | Book\n\n- <English Edition> Web | Book\n\n- <German Edition>",
+        "ja": "十数年前、異次元と現世界を結ぶ通路”ゲート”というものが現れてからハンターと呼ばれる覚醒者たちが出現した。 ハンターはゲート内のダンジョンに潜むモンスターを倒し対価を得る人たちだ。しかし全てのハンターが強者とは限らない。 人類最弱兵器と呼ばれるE級ハンター「水篠 旬」 母親の病院代を稼ぐため嫌々ながらハンターを続けている。 ある日、D級ダンジョンに隠された高難易度の二重ダンジョンに遭遇した「旬」は死の直前に特別な能力を授かる。 「旬」にだけ見えるデイリークエストウィンドウ…！？ 「旬」ひとりだけが知ってるレベルアップの秘密… 毎日届くクエストをクリアし、モンスターを倒せばレベルアップする…！？ 果たして「旬」ひとりのレベルアップはどこまで続くのかーー！！\n\n- 1st Trailer | ENG | JP\n\n- 2nd Trailer | ENG | JP\n\n- S2 <Return> PV\n\n- Original Webtoon <Webtoon kakao>\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <Japanese Edition>\n\n- Book <German Edition>\n\n- Book <English Edition>\n\n- Book <Italian Edition>\n\n- Official English Translation <Pocket Comics> | <WebNovel> | <Tapas>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official Indonesian Translation\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Thai Translation\n\n- Original LNovel Book <Aladin>\n- Original LNovel Book <Yes24>\n- <Japanese Edition> Web | Book\n\n- <English Edition> Web | Book\n\n- <German Edition>",
+        "ka": "E-კლასის მონადირე ჯინვუ სუნგი ყველაზე სუსტია. ყველა ზემოდან უყურებს, მას არც ფული აქვს, არც სხვა სამუშაო პერსპექტივა. ასე რომ, როდესაც მისი პარტია იპოვის დამალულ დუნგეონს, ის გადაწყვეტს გამოიყენოს ეს შანსი თავისი ცხოვრების უკეთესობისკენ შესაცვლელად… მაგრამ ის შესაძლებლობა, რომელსაც ის აღმოაჩენს, ოდნავ განსხვავდება იმისგან, რაც მას ჰქონდა მხედველობაში…",
+        "ko": "10여 년 전,\n다른 차원과 이쪽 세계를 이어 주는 통로 ‘게이트’가 열리고\n평범한 이들 중 각성한 자들이 생겨났다.\n\n게이트 안의 던전에서 마물을 사냥하는 각성자.\n그들을 일컬어 ‘헌터’라 부른다.\n\n그러나 모든 헌터가 강한 것은 아니다.\n\n내 이름은 성진우.\nE급 헌터다.\n\n저급 던전에서조차 죽을 고비를 넘겨야 하는\n‘인류 최약병기’.\n\n무엇 하나 내세울 것 없는 형편에\n저급 던전으로 근근이 생계를 이어가던 그는,\nD급 던전 속에 숨겨진\n최악의 난이도의 이중 던전을 만난다.\n\n그리고 결국… 죽음을 맞이하려던 순간,\n그는 기이한 능력을 얻게 된다.\n\n오직 그에게만 보이는 게임 퀘스트 창!\n오직 그만이 알게 된 레벨 업의 비밀!\n\n퀘스트를 따라 수련하고\n몬스터를 사냥하면 레벨이 오른다.\n오직 그 혼자만!\n\n최약체 헌터에서 최강 헌터로 각성하다!\n\n추공 작가의 인기 판무 소설 <나 혼자만 레벨업>이\n웹툰으로 드디어 등장!\n\n- 1st Trailer | ENG | JP\n\n- 2nd Trailer | ENG | JP\n\n- S2 <Return> PV\n\n- Original Webtoon <Webtoon kakao>\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <Japanese Edition>\n\n- Book <German Edition>\n\n- Book <English Edition>\n\n- Book <Italian Edition>\n\n- Official English Translation <Pocket Comics> | <WebNovel> | <Tapas>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official Indonesian Translation\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Thai Translation\n\n- Original LNovel Book <Aladin>\n- Original LNovel Book <Yes24>\n- <Japanese Edition> Web | Book\n\n- <English Edition> Web | Book\n\n- <German Edition>",
+        "pl": "Dziesięć lat temu otworzyły się wrota łączące inne światy z naszym. Krótko po tym pojawili się Łowcy, osoby dysponujące mocą by móc walczyć wewnątrz wrót. Historia nasza skupia się na Sung Jin-woo, który jest łowcą rangi-E, nazywanym najsłabszym łowcą. Po incydencie z podwójnym lochem będąc bliskim śmierci zyskuje on nadludzką siłę i jako jedyny może zdobywać doświadczenie by stać się silniejszym. Od najsłabszego do najsilniejszego.\n\n- 1st Trailer | ENG | JP\n\n- 2nd Trailer | ENG | JP\n\n- S2 <Return> PV\n\n- Original Webtoon <Webtoon kakao>\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <Japanese Edition>\n\n- Book <German Edition>\n\n- Book <English Edition>\n\n- Book <Italian Edition>\n\n- Official English Translation <Pocket Comics> | <WebNovel> | <Tapas>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official Indonesian Translation\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Thai Translation\n\n- Original LNovel Book <Aladin>\n- Original LNovel Book <Yes24>\n- <Japanese Edition> Web | Book\n\n- <English Edition> Web | Book\n\n- <German Edition>",
+        "ru": "10 лет назад, после того, как открылись «Врата», соединившие реальный мир с параллельным, некоторые из людей получили силу охотиться на монстров внутри «Врат». Они известны как «Охотники». Однако не все Охотники сильные. Меня зовут Сун Джин-Ву, охотник E-ранга. Я тот, кто рискует своей жизнью в самых низких уровнях подземелья. Не имея никаких сверхсильных навыков, я едва зарабатывал необходимые деньги, сражаясь в низкоуровневых подземельях... по крайней мере, пока я не нашел скрытое подземелье с самыми трудными проблемами в подземельях D-ранга! В конце концов, когда я чуть не умер, я внезапно получил странную силу, журнал квестов, который мог видеть только я, секрет для поднятия уровня, о котором знаю только я! Если я тренировался в соответствии с моими квестами и охотился на монстров, то мой уровень повышался. Переход от самого слабого Охотника к самому сильному, Охотнику S-ранга!\n\n- 1st Trailer | ENG | JP\n\n- 2nd Trailer | ENG | JP\n\n- S2 <Return> PV\n\n- Original Webtoon <Webtoon kakao>\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <Japanese Edition>\n\n- Book <German Edition>\n\n- Book <English Edition>\n\n- Book <Italian Edition>\n\n- Official English Translation <Pocket Comics> | <WebNovel> | <Tapas>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official Indonesian Translation\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Thai Translation\n\n- Original LNovel Book <Aladin>\n- Original LNovel Book <Yes24>\n- <Japanese Edition> Web | Book\n\n- <English Edition> Web | Book\n\n- <German Edition>",
+        "th": "10 ปีก่อน 'เกต' ที่พาทะลุสู่อีกมิติหนึ่งได้เปิดขึ้น ภายในเกตมีมอนสเตอร์ตัวร้ายที่เหล่าผู้คนที่ถูกปลุกพลังจะต้องกำราบ\nคนเหล่านั้นได้รับการขนานนามว่า 'ฮันเตอร์' แต่ทว่า ไม่ใช่ฮันเตอร์ทุกคนที่จะแข็งแกร่ง\nซองจินอู ผู้ได้รับฉายาว่าเป็นอาวุธที่กากที่สุดในมวลมนุษยชาติ คือฮันเตอร์แรงค์ E ที่แม้กระทั่งในดันเจี้ยนแรงค์ต่ำๆ ชีวิตเขาก็ยังแขวนบนเส้นด้าย\nแต่หลังจากที่ได้เข้าไปในดับเบิลดันเจี้ยนและรอดชีวิตกลับมา เขาก็เปลี่ยนไป\nจากฮันเตอร์ที่กากที่สุด เขาจะกลายเป็นผู้ที่แกร่งที่สุด!\n\n- 1st Trailer | ENG | JP\n\n- 2nd Trailer | ENG | JP\n\n- S2 <Return> PV\n\n- Original Webtoon <Webtoon kakao>\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <Japanese Edition>\n\n- Book <German Edition>\n\n- Book <English Edition>\n\n- Book <Italian Edition>\n\n- Official English Translation <Pocket Comics> | <WebNovel> | <Tapas>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official Indonesian Translation\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Thai Translation\n\n- Original LNovel Book <Aladin>\n- Original LNovel Book <Yes24>\n- <Japanese Edition> Web | Book\n\n- <English Edition> Web | Book\n\n- <German Edition>",
+        "zh-Hans": "10年前，世界与其他次元连接的“门”被打开，各种魔物不断出现，于是乎能力各异的猎魔者也随之出现，被称为“猎人”。程肖宇是一名实力最弱的E级猎人，在一次挑战任务中，遇到了可怕的隐藏挑战。生死存亡之际，他居然获得了升级系统！在系统的利用下，他能成为最强猎人吗\n\n- 1st Trailer | ENG | JP\n\n- 2nd Trailer | ENG | JP\n\n- S2 <Return> PV\n\n- Original Webtoon <Webtoon kakao>\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <Japanese Edition>\n\n- Book <German Edition>\n\n- Book <English Edition>\n\n- Book <Italian Edition>\n\n- Official English Translation <Pocket Comics> | <WebNovel> | <Tapas>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official Indonesian Translation\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Thai Translation\n\n- Original LNovel Book <Aladin>\n- Original LNovel Book <Yes24>\n- <Japanese Edition> Web | Book\n\n- <English Edition> Web | Book\n\n- <German Edition>",
+        "es-419": "Sung Jinwoo es un cazador de rango E, considerado como el nivel más bajo dentro de la Asociación de cazadores, por lo que se le conoce como “El cazador más débil”. Día tras día pone en peligro su vida y se embarca en misiones del rango más bajo para poder sufragar los gastos de su madre enferma; sin embargo, en una de esas misiones, lo que en un principio parecía un raid de rango D termina por ser una mazmorra de un nivel inusitado y las cosas empiezan a torcerse… ¿Lograrán Sung y sus compañeros salir con vida?",
+        "pt-BR": "Dez anos atrás, depois do \"Portal\" que conecta o mundo real com um mundo de montros se abriu, algumas pessoas comuns receberam o poder de caçar os monstros do portal. Eles são conhecidos como caçadores. Porém, nem todos os caçadores são fortes. Meu nome é Sung Jin-Woo, um caçador de rank E. Eu sou alguém que tem que arriscar a própria vida nas dungeons mais fracas, \"O mais fraco do mundo\". Sem ter nenhuma habilidade à disposição, eu mal consigo dinheiro nas dungeons de baixo nível… Ao menos até eu encontrar uma dungeon escondida com a maior dificuldade dentro do Rank D! No fim, enquanto aceitava minha morte, eu ganhei um novo poder…\n\n- 1st Trailer | ENG | JP\n\n- 2nd Trailer | ENG | JP\n\n- S2 <Return> PV\n\n- Original Webtoon <Webtoon kakao>\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <Japanese Edition>\n\n- Book <German Edition>\n\n- Book <English Edition>\n\n- Book <Italian Edition>\n\n- Official English Translation <Pocket Comics> | <WebNovel> | <Tapas>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official Indonesian Translation\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Thai Translation\n\n- Original LNovel Book <Aladin>\n- Original LNovel Book <Yes24>\n- <Japanese Edition> Web | Book\n\n- <English Edition> Web | Book\n\n- <German Edition>",
+        "zh-Hant": "十幾年前，世界上出現了\n連接異次元與這個世界的通道「傳送門」，\n而人群中還出現了覺醒之人。\n\n在傳送門裡狩獵魔物的覺醒者們，\n又被稱為「獵人」。\n\n然而並不是所有獵人都很強。\n\n我叫成振宇，\n是個E級獵人。\n\n我是連在低級地下城裡都得拼命\n才能死裡逃生的「人類最弱兵器」。\n\n- 1st Trailer | ENG | JP\n\n- 2nd Trailer | ENG | JP\n\n- S2 <Return> PV\n\n- Original Webtoon <Webtoon kakao>\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <Japanese Edition>\n\n- Book <German Edition>\n\n- Book <English Edition>\n\n- Book <Italian Edition>\n\n- Official English Translation <Pocket Comics> | <WebNovel> | <Tapas>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official Indonesian Translation\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Thai Translation\n\n- Original LNovel Book <Aladin>\n- Original LNovel Book <Yes24>\n- <Japanese Edition> Web | Book\n\n- <English Edition> Web | Book\n\n- <German Edition>"
+      },
+      "cover": "https://uploads.mangadex.org/covers/32d76d19-8a05-4db0-9fc2-e0b0648fe9d0/e90bdc47-c8b9-4df7-b2c0-17641b645ee1.jpg",
+      "people": [
+        {
+          "name": "h-goon (현군)",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Chugong (추공)",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Gi So-Ryeong (기소령)",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "REDICE Studio (레드아이스 스튜디오)",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Jang Sung-Rak (장성락)",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "original": "ko",
+      "direction": "vertical",
+      "related": [
+        {
+          "ref": "0e88ed2f-5a70-454c-b189-a115700e7a4f",
+          "relation": "other"
+        },
+        {
+          "ref": "685383ff-58e1-4739-873e-dfddaa87a7dd",
+          "relation": "other"
+        },
+        {
+          "ref": "83ff1ad8-7ec5-4134-a8a1-40f1b37a4cc7",
+          "relation": "other"
+        },
+        {
+          "ref": "ade0306c-f4b6-4890-9edb-1ddf04df2039",
+          "relation": "sequel"
+        },
+        {
+          "ref": "c3ea5ce6-f659-4fe9-95b6-520cec9fcb13",
+          "relation": "sequel"
+        },
+        {
+          "ref": "d6c1f26b-095a-411e-ae8f-faca5c39538a",
+          "relation": "other"
+        },
+        {
+          "ref": "f2c9a1fa-790d-4582-b141-3fabac41485a",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "a96676e5-8ae2-425e-b549-7f15dd34a6d8",
+      "title": {
+        "ja-Latn": "Komi-san wa Komyushou Desu.",
+        "en": "Komi Can't Communicate",
+        "ru": "У Коми-сан проблемы с общением",
+        "th": "โฉมงามพูดไม่เก่งกับผองเพื่อนไม่เต็มเต็ง",
+        "ja": "古見さんは、コミュ症です。",
+        "ko": "코미 양은, 커뮤증이에요",
+        "ar": "كومي سان لا يمكنها التواصل",
+        "vi": "Komi - Nữ thần sợ giao tiếp",
+        "fr": "Komi cherche ses mots",
+        "tr": "Komi Konuşmaktan Korkuyor",
+        "pt": "Komi não consegue se comunicar",
+        "id": "Komi Sulit Berkomunikasi",
+        "ms": "Komi Tidak Boleh Berkomunikasi",
+        "hu": "Komi-san Kommunikációs Zavarral Küzd",
+        "cs": "Komi-san nemůže komunikovat",
+        "pl": "Komi-san nie móc komunikuje",
+        "es": "Komi-san no puede comunicarse",
+        "pt-BR": "Senhorita Komi não consegue se comunicar",
+        "mn": "Коми-сан харилцаж чаддаггүй",
+        "uk": "У Комі-сан проблеми зі спілкуванням",
+        "fa": "کومی نمیتواند صحبت کند",
+        "ne": "कोमी सञ्चार गर्न सक्दैन।",
+        "zh-Hant": "古見同學是溝通魯蛇。",
+        "zh-Hans": "古见同学有交流障碍症"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Comi-san ha Comyusho Desu."
+        },
+        {
+          "lang": "en",
+          "text": "Komi-san Can't Communicate."
+        },
+        {
+          "lang": "en",
+          "text": "Komi-san Has a Communication Disorder."
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Komi-san wa, Communication Shougai desu."
+        },
+        {
+          "lang": "en",
+          "text": "Miss Komi Is Bad at Communication."
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Furumi-san wa, Komyu-shōdesu."
+        },
+        {
+          "lang": "pl",
+          "text": "Komi-san nie móc porozumiewa"
+        },
+        {
+          "lang": "pt",
+          "text": "Senhora Komi não consegue se comunicar"
+        },
+        {
+          "lang": "ru",
+          "text": "Коми-сан ва, комюсё: дэсу"
+        },
+        {
+          "lang": "ar",
+          "text": "كومي لا تستطيع التواصل"
+        },
+        {
+          "lang": "zh-Hant",
+          "text": "古見同學有交流障礙症"
+        },
+        {
+          "lang": "ko",
+          "text": "코미 양은 커뮤증입니다"
+        },
+        {
+          "lang": "vi",
+          "text": "Komi Không Thể Giao Tiếp"
+        }
+      ],
+      "description": {
+        "en": "Komi-san is a beautiful and admirable girl that no one can take their eyes off of. Almost the whole school sees her as the cold beauty that's out of their league, but Tadano Hitohito knows the truth: she's just really bad at communicating with others.\n\nKomi-san, who wishes to fix this bad habit of hers, tries to improve it with the help of Tadano-kun by achieving her goal of having 100 friends.\n\nLinks:\n- Alternative Official English - VIZ Manga Chapters",
+        "es": "Hitohito Tadano acaba de empezar la secundaria alta anhelando que sea pura paz y tranquilidad, pero sus planes se truncan cuando termina sentado al lado de la perfecta Shoko Komi. Ella es linda, inteligente, educada y hasta huele bien. Pero tiene 0 dotes sociales y no sabe cómo corno comunicarse con los demás. Es ahí que Tadano se sube al pony y se propone ayudarla a su compañera hasta que se haga de cien amigos, y con suerte algo más.",
+        "pl": "Komi-san jest piękną i godną podziwu dziewczyną, od której nikt nie może oderwać oczu. Prawie cała szkoła postrzega ją jako zimne piękno, które jest poza ich zasięgiem, ale Tadano Hitohito zna prawdę: młoda piękność po prostu źle komunikuje się z innymi. Komi-san, chce to zmienić, a ma jej w tym pomóc Tadano.",
+        "es-419": "El viaje a 100 amigos comienza con una sola conversación. El mayor sueño de la estudiante de secundaria socialmente ansiosa Shouko Komi es hacer amigos, ¡pero todos en la escuela confunden su ansiedad social paralizante con una reserva fría! Con todo el cuerpo estudiantil manteniendo su distancia y Komi incapaz de pronunciar una sola palabra, la amistad podría estar siempre fuera de su alcance. Tadano Hitohito es un chico ordinario total, y así es como le gusta. Vive para mezclarse con el fondo. Todo eso cambia cuando se encuentra solo en un salón de clases el primer día de la escuela secundaria con la legendaria Komi. Rápidamente se da cuenta de que ella no es distante, sino que tiene problemas para comunicarse con los demás. ¡Ahora ha hecho su misión ayudarla en su búsqueda para hacer 100 amigos!",
+        "pt-BR": "Komi-san é uma bela e admirável garota que ninguém consegue tirar os olhos. Quase todos da escola a veem como alguém fora do alcance, mas Tadano Shigeo sabe a verdade: ela apenas não sabe como se comunicar com os outras pessoas. Komi-san, que deseja corrigir este mau hábito dela, tenta melhorar com a ajuda do Tadano-kun..."
+      },
+      "cover": "https://uploads.mangadex.org/covers/a96676e5-8ae2-425e-b549-7f15dd34a6d8/f8f44329-1dd7-4301-9ec7-a4a76182e8eb.jpg",
+      "people": [
+        {
+          "name": "Oda Tomohito",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2016
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "09806089-7a7d-41c3-a9e6-0f53b43d64ef",
+          "relation": "other"
+        },
+        {
+          "ref": "2917e1b1-06c0-45fe-b30b-6688d83859b2",
+          "relation": "other"
+        },
+        {
+          "ref": "2b214f77-deee-4144-810a-2ca771d5840f",
+          "relation": "other"
+        },
+        {
+          "ref": "3e8df40e-e2b3-4336-987b-f3e52d00ce5f",
+          "relation": "other"
+        },
+        {
+          "ref": "4bf151e7-5389-410f-a8a8-5df11d46a98a",
+          "relation": "other"
+        },
+        {
+          "ref": "60e5c222-f0aa-4f14-baba-b18207321d5e",
+          "relation": "other"
+        },
+        {
+          "ref": "82478f68-943e-4391-b445-f2f9b0007b95",
+          "relation": "other"
+        },
+        {
+          "ref": "973de049-748a-4446-98b9-dfea826f61a5",
+          "relation": "other"
+        },
+        {
+          "ref": "cb655d77-f369-4a06-9a35-b38c00f34e9b",
+          "relation": "other"
+        },
+        {
+          "ref": "d6448e6b-4409-4380-b74e-1629c6d1d1a7",
+          "relation": "other"
+        },
+        {
+          "ref": "dafa95c2-7c5e-47f8-be11-6d75bd7bee1e",
+          "relation": "other"
+        },
+        {
+          "ref": "fb569d12-1e00-47e3-86cd-793b4eae715c",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "a25e46ec-30f7-4db6-89df-cacbc1d9a900",
+      "title": {
+        "ja-Latn": "Horimiya",
+        "ja": "ホリミヤ",
+        "en": "Horimiya",
+        "de": "Horimiya",
+        "fr": "Horimiya",
+        "pt-BR": "Horimiya - Hori-san e Miyamura-kun",
+        "es": "Horimiya",
+        "uk": "Хорімія",
+        "ru": "Хоримия",
+        "fa": "هوری-سان و میامورا-کون",
+        "hi": "होरिमिया",
+        "he": "הורימיה",
+        "ar": "هوريميا",
+        "tr": "Hori-san ve Miyamura-kun",
+        "mn": "Хоримияа",
+        "id": "Hori-san dan Miyamura-kun",
+        "fil": "Si Hori at Si Miyamura",
+        "th": "โฮริมิยะ สาวมั่นกับนายมืดมน",
+        "ko": "호리미야",
+        "zh-Hans": "堀与宫村",
+        "zh-Hant": "堀與宮村"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Hori-san to Miyamura-kun"
+        },
+        {
+          "lang": "es",
+          "text": "Hori y Miyamura"
+        },
+        {
+          "lang": "ru",
+          "text": "Хори-сан и Миямура-кун"
+        },
+        {
+          "lang": "tr",
+          "text": "Horimiya: Horisan ile Miyamurakun"
+        },
+        {
+          "lang": "en",
+          "text": "Hori-san and Miyamura-kun"
+        }
+      ],
+      "description": {
+        "de": "Kyoko ist in der Schule allen bekannt als klug, hübsch und beliebt. Ihr Klassenkamerad Izumi hingegen ist schüchtern und sehr zurückhaltend. Kein Wunder, dass beide Ihren Augen nicht trauen können, als plötzlich ein gepiercter Izumi in Punkklamotten vor der ungestylten Stubenhockerin Kyoko steht.\nSind sich die beiden oberflächlich unterschiedlichen Teenager vielleicht doch nicht so unähnlich?",
+        "en": "Kyoko Hori is your average teenage girl… who has a side she wants no one else to ever discover. Then there's her classmate Izumi Miyamura, your average glasses-wearing boy — who's also a totally different person outside of school. When the two unexpectedly meet, they discover each other's secrets, and a friendship is born.\n\nHori may seem like a normal teenage girl, but she's a completely different person after school. In her workaholic parents' absence, Hori has been like a parent for her little brother since she was young herself. Between taking care of her brother, feeding them both, and housework, she doesn't have much time for a usual teenage social life.\n\nOne day, she meets someone else who does not present his true self at school: a quiet, glasses-wearing boy called Miyamura. She'd assumed he was bookish, and possibly an otaku, but Hori couldn't have been more wrong. Outside of school, Miyamura is a friendly guy with many piercings, and he's not very good at academics. Now the two of them have someone with whom they can share both halves of their lives!",
+        "es": "Todos nos ocultamos tras una máscara... ¡algunas más raras que otras!\n\nKyôko es una alumna modélica y popular que al llegar a casa se convierte en una chica hogareña muy discreta. Miyamura, su compañero de clase, es un tipo del montón con cierto aire de friki que en sus ratos libres se transforma en un chico muy atractivo con piercings y mucho estilo. ¿Qué ocurriría si Izumi y Kyôko descubrieran la cara oculta el uno del otro?",
+        "fr": "D'un côté, il y a Hori, la lycéenne à la mode et populaire à première vue, mais qui est en fait une fille très simple et qui pense avant tout à sa famille. Et de l'autre, il y a Miyamura, le lycéen réservé qui se cache derrière ses lunettes, mais qui est en réalité un garçon chaleureux et aux nombreux piercings. Que se passe-t-il quand les deux se rencontrent par hasard sous leur véritable jour ?\n\nMaison d'édition FR : Nobi Nobi",
+        "id": "Kisah masa muda yang penuh riak dan gejolak!!\n\nHori adalah siswi SMA yang di luar tampak penuh gaya, namun di rumah sibuk mengurus pekerjaan rumah tangga dengan wajah polos tanpa make up.\nSedangkan Miyamura adalah siswa yang di sekolah tampak biasa, namun sebenarnya adalah cowok cantik penuh tindikan dan tato di sekujur tubuh.\n\nApa yang terjadi saat dua orang yang tampak bertolak belakang namun sesungguhnya mirip itu berjumpa!?",
+        "ja": "青春、超微炭酸系。\n\n一見派手だけど実は家庭的な女子高生・堀さんと、一見地味だけど実はピアスと刺青だらけの男子高生・宮村くんの日常を描いた大人気ＷＥＢコミック「堀さんと宮村くん」が、作画を新たにコミック化！",
+        "mn": "Сургуулийн амьдралын өхөөрдөм, “аавв”-ийг дуудах хайрын түүх эхэлж байна!! Сургууль дээрээ Хори Кёоко нь ухаантай, царайлаг, алдартай охин гэдгээрээ танигдсан. Харин түүний ангийнхан болох Мияамүра Изүми нь уйтгартай, бүрэг зантай нэгэн гэж бодогддог ба ихэвчлэн “дэмийхэн аниме фанат” маягаар л хардаг. Гэвч өдрүүдийн нэгэн өдөр гэрийн халамжит, энгийн төрхтэй Хоригийн үүдэнд чих, шивээ татуулсан, тэр байтугай бүр гайхалтай царайлаг Мияамүра гэнэт гарч ирэхэд — энэ хоёр, тэс өөр боловч нэгэн төрлийн залуус, хүн бүрийн дотор олон тал байдаг гэдгийг ойлгож эхэлнэ...",
+        "pl": "Hori to na pierwszy rzut oka zwykła nastolatka. Nikt z jej kolegów nie ma pojęcia, że ciąży na niej obowiązek zajmowania się młodszym bratem i że po szkole zmienia się... w perfekcyjną panią domu!",
+        "ru": "Хори пытается казаться обычной старшеклассницей, тогда как на самом деле уделяет все свое время уходу за домом. Из-за постоянного отсутствия родителей-трудоголиков девушке приходится заменять младшему брату семью, заниматься уборкой, стиркой и прочими домашними делами. Однажды она встречает человека, который, так же как и она, старается не открывать свою настоящую сторону личности в школе: Миямура - молчаливый парень в очках. Теперь им двоим есть с кем поделиться и раскрыть настоящих себя, не боясь, что об этом узнают в школе.",
+        "tr": "Kyoko Hori sıradan... ve kimsenin keşfetmemesini istediği bir tarafı olan liseli bir kız. Ve tabii bir de sınıf arkadaşı olan Izumi Miyamura var, sınıfın klasik gözlüklü çocuğu — ve okul dışında kesinlikle bambaşka birisine dönüşüyor.\n\nİkisi bir rastlantıyla tanıştıklarında, birbirlerinin sırlarını öğreniyorlar, ve bir arkadaşlık ilişkisi kuruluyor.\n\nOkulda zeki, başarılı ve popüler bir kız olmasıyla tanınan Kyouko Hori, aslına bakarsınız okul dışında arkadaşlarının onu tanıdığından çok farklı biri. İşkolik anne ve babasının yokluğunda erkek kardeşine bakmak, alışveriş ve ev işlerini yapmak zorunda olan Hori’nin, arkadaşları gibi gezip eğlenmeye ayıracak hiç zamanı yok.\n\nBir gün sessiz, sıkıcı sınıf arkadaşı beklenmedik bir şekilde ve okuldakinden bambaşka bir görünümle karşısında belirdiğinde, Hori her insanın başkalarından gizlediği bir yanı ve her hikâyenin birden fazla tarafı olduğunu keşfeder! Böylece Hori’nin hayatında yeni bir sayfa açılır!\n\nOkul hayatı, arkadaşlıklar ve kendini keşfetme hakkında ilham verici hikâyesiyle Horimiya sizi etkisi altına alacak!",
+        "uk": "Старшокласниця Хорі — ефектна учениця, красуня та розумниця, проте вдома — проста, хазяйновита, дбає про молодшого брата, оскільки батьки занадто багато працюють. Вона зовсім немає часу на розваги й мандрівки, які так люблять її друзі.\n\nМіямура — тихий та відлюдькуватий однокласник, на якого ніхто не звертає уваги. А поза школою… Хорі скоро дізнається, що хлопець кардинально відрізнається від тієї лузерської маски, яку одягає в школі.\n\n«Хорімія» — манґа про юність із присмаком коли, від якої солодко стискає серце! Цікаво та дотепно про найважливіші проблеми шкільного життя, дружбу та самопізнання.",
+        "vi": "Câu chuyện thanh xuân nhẹ nhàng, giản đơn mà thú vị! Hori, nữ sinh cấp ba nhìn qua tưởng điệu đà nhưng thật ra lại giản dị, đảm đang việc nhà. Miyamura, anh chàng bốn mắt tầm thường khi ở trường, nhưng ra ngoài thì đẹp trai ngời ngời, khuyên đeo đầy người.",
+        "pt-BR": "O doce e levemente ácido gostinho da juventude!! De um lado, Hori-san, que à primeira vista faz o tipo patricinha, mas na verdade é uma garota simples e prendada. Do outro, Miyamura-kun, que na escola emana um ar negativo com seus óculos e aparência sem graça, quando na verdade é um gato cheio de piercings. O que acontece quando o acaso faz com que esses dois, que parecem ser tão diferentes, mas têm tanto em comum, se encontrem.?!",
+        "zh-Hant": "青春──超微碳酸系!!\n乍看之下很會打扮，\n但其實樸素又像家庭主婦的女高中生堀，\n與在學校是陰沉土氣眼鏡男，\n其實是身上穿了很多耳環的美型男宮村。\n有如正反兩極卻又相似的兩人，\n偶然相遇之後…！？\n酸酸甜甜又有點揪心的\n超微碳酸系校園生活第１集登場！"
+      },
+      "cover": "https://uploads.mangadex.org/covers/a25e46ec-30f7-4db6-89df-cacbc1d9a900/04feed00-d919-4c72-b355-15b37555eb1e.jpg",
+      "people": [
+        {
+          "name": "HERO",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Hagiwara Daisuke",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2011
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "4ec3e6b3-18bf-4964-9c87-1f287d3398f4",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "37f5cce0-8070-4ada-96e5-fa24b1bd4ff9",
+      "title": {
+        "ja-Latn": "Kaguya-sama wa Kokurasetai: Tensai-tachi no Ren'ai Zunousen",
+        "pt-BR": "Kaguya-sama: Love is War",
+        "tr": "Kaguya İlan-ı Aşk edilmek istiyor; Dahilerin Aşk ve Beyin Savaşı",
+        "ms": "Kaguya Ingin Dicintai: Perang Cerdik dalam Cinta dan Akal",
+        "ru": "Кагуя хочет, чтобы ей признались: Гении — война любви и разума",
+        "ja": "かぐや様は告らせたい ～天才たちの恋愛頭脳戦～",
+        "zh-Hans": "辉夜大小姐想让我告白 ~天才们的恋爱头脑战~",
+        "ko": "카구야님은 고백 받고 싶어",
+        "th": "สารภาพรักกับคุณคางุยะซะดี ๆ ~สงครามประสาทความรักของเหล่าอัจฉริยะ~",
+        "ne": "कागुया-सामा ~माया युद्ध हो~",
+        "es-419": "Kaguya Quiere que se Confiese: Una Batalla de Amor entre Genios",
+        "fr": "Kaguya-sama : Love Is War",
+        "en": "Kaguya-sama: Love Is War"
+      },
+      "description": {
+        "en": "All’s fair when love is war!\n\nTwo geniuses. Two brains. Two hearts. One battle. Who will confess their love first…?!\n\nKaguya Shinomiya and Miyuki Shirogane are two geniuses who stand atop their prestigious academy’s student council, making them the elite among elite. But it’s lonely at the top and each has fallen for the other. There’s just one huge problem standing in the way of lovey-dovey bliss—they’re both too prideful to be the first to confess their romantic feelings and thus become the “loser” in the competition of love! And so begins their daily schemes to force the other to confess first!",
+        "fr": "L'académie de Shûchiin est une des écoles les plus prestigieuse du pays. À la tête de son conseil des élèves , se trouvent Shirogane Miyuki & Kaguya Shinomiya, deux prodiges parmi les prodiges. Le temps qu’ils passent ensemble à la tête du conseil les a indéniablement rapproché l’un de l’autre, faisant naître des sentiments amoureux, mais leurs fiertés les empêchent de faire le premier pas ! Il ne leur reste alors plus qu’à forcer l’autre à avouer , chose plus facile à dire qu’à faire ! L’expression « à l’amour comme à la guerre n’a jamais été plus vraie que pour ces deux là » !",
+        "ru": "Шиномия Кагуя и Широгане Миюки — члены школьного совета невероятно престижной Академии Шучиин, признанные гениями из гениев. Всё время, проведённое вместе, послужило поводом разобраться в чувствах к друг другу, но их гордость не позволит ни одному из них признаться и покориться другому в отношениях! Любовь — это война, это битва с целью заставить другого признаться!",
+        "pt-BR": "Shinomiya Kaguya e Miyuki Shirogane são membros prestigiosos do Conselho Estudantil da Academia Shuchi'in, afirmando a sua posição de gênio entre os gênios. Todo o tempo que eles passam juntos ocasionou que eles desenvolvessem sentimentos mútuos, mas o orgulho deles não vai permitir eles se confessarem e se tornarem submissos no relacionamento! Amor é guerra e a batalha deles para fazer o outro se confessar começa agora!!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/37f5cce0-8070-4ada-96e5-fa24b1bd4ff9/e21ca520-5054-4041-a07e-de8b7c683522.jpg",
+      "people": [
+        {
+          "name": "Akasaka Aka",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2015
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "02f827bd-c817-4e80-b63f-94a44b2eb504",
+          "relation": "other"
+        },
+        {
+          "ref": "08495152-089a-45e6-b8b2-f66e62f36ebd",
+          "relation": "other"
+        },
+        {
+          "ref": "0fd40dfe-3b9b-47c5-a3fd-6209309efedc",
+          "relation": "other"
+        },
+        {
+          "ref": "1d1fe24b-5d0e-4ef6-ae5a-26522f307f03",
+          "relation": "other"
+        },
+        {
+          "ref": "1d7c44c5-f2cd-4969-9059-407696baab7b",
+          "relation": "other"
+        },
+        {
+          "ref": "22f60c60-91f7-40a8-be34-f74c8007b716",
+          "relation": "other"
+        },
+        {
+          "ref": "24a641b0-7ea2-4289-982c-5c5b26946607",
+          "relation": "other"
+        },
+        {
+          "ref": "296cbc31-af1a-4b5b-a34b-fee2b4cad542",
+          "relation": "other"
+        },
+        {
+          "ref": "296ee475-fa58-4991-92ea-38373b9da786",
+          "relation": "other"
+        },
+        {
+          "ref": "2b563978-7416-4cf3-9a98-456476531f52",
+          "relation": "other"
+        },
+        {
+          "ref": "2e5d810f-cb9e-40da-ba4f-ed694cef64ab",
+          "relation": "other"
+        },
+        {
+          "ref": "35c599ba-3bfa-423c-85c1-264fed387b15",
+          "relation": "other"
+        },
+        {
+          "ref": "3e952b6e-80c9-4f7f-9ce2-ff82e3e00c4d",
+          "relation": "other"
+        },
+        {
+          "ref": "3f5df88d-bccf-4e2e-9745-ecbc0eee7a4f",
+          "relation": "other"
+        },
+        {
+          "ref": "4bdfc81d-641a-4046-b962-e6b57e62a1ab",
+          "relation": "other"
+        },
+        {
+          "ref": "4da09d11-28ac-4f26-aab6-daf37b5fd8df",
+          "relation": "other"
+        },
+        {
+          "ref": "4f83ee43-ce71-4477-a499-1dcf04c26c6d",
+          "relation": "other"
+        },
+        {
+          "ref": "585840f3-d0db-4c98-b235-4cc19aef1872",
+          "relation": "other"
+        },
+        {
+          "ref": "58c4e177-aa0a-44db-a8d1-6c9252a4550e",
+          "relation": "other"
+        },
+        {
+          "ref": "5c38b1cb-7994-4f1b-95f5-b84615cba614",
+          "relation": "other"
+        },
+        {
+          "ref": "5ff9b5fb-371f-4521-8ab4-ead59421d1f7",
+          "relation": "other"
+        },
+        {
+          "ref": "6267ee31-ba7e-40f4-8dc1-c064f3c261b9",
+          "relation": "other"
+        },
+        {
+          "ref": "670f098c-f0ed-4f82-91c7-be5094e1787b",
+          "relation": "other"
+        },
+        {
+          "ref": "67b4b6f3-ea59-4604-8809-0791fcacb3be",
+          "relation": "other"
+        },
+        {
+          "ref": "6d22fc6b-a370-45f8-a36a-f34899f86cff",
+          "relation": "other"
+        },
+        {
+          "ref": "6f65ec3b-a0f7-4f16-8019-207f517b3a76",
+          "relation": "other"
+        },
+        {
+          "ref": "70a377d3-c449-415f-a72a-fb3ae4d6eba6",
+          "relation": "other"
+        },
+        {
+          "ref": "7c2de73b-532d-4f2c-8e44-216ae67f48d7",
+          "relation": "other"
+        },
+        {
+          "ref": "8eb58d70-b7a4-4072-b41c-e020687c8297",
+          "relation": "other"
+        },
+        {
+          "ref": "90517b2a-d9d8-4933-bb8c-d90488b3141f",
+          "relation": "other"
+        },
+        {
+          "ref": "997daea0-da85-401f-aefb-dc1f0643118c",
+          "relation": "other"
+        },
+        {
+          "ref": "9bbb9e67-aaf7-4c24-a24e-942f036996dd",
+          "relation": "other"
+        },
+        {
+          "ref": "9c6d3e59-4d95-4e25-9ee2-4e7a9d113da0",
+          "relation": "other"
+        },
+        {
+          "ref": "9cfca27a-13c1-4356-b49c-a52d2ec9dc6f",
+          "relation": "other"
+        },
+        {
+          "ref": "9e4fc6cf-f03f-430e-8b00-96b36756d574",
+          "relation": "other"
+        },
+        {
+          "ref": "a0be171a-9b39-4f60-82c9-daf19f7f24a3",
+          "relation": "other"
+        },
+        {
+          "ref": "a1f00ccd-e56b-4fde-b6b7-3ccebca61459",
+          "relation": "other"
+        },
+        {
+          "ref": "a3211b23-a85a-4f1d-9b9e-54813ea7e746",
+          "relation": "other"
+        },
+        {
+          "ref": "a38409e4-0c81-4019-b42e-b653e00caa2a",
+          "relation": "other"
+        },
+        {
+          "ref": "a84264f6-a979-4573-89b3-09dd5c050c2b",
+          "relation": "other"
+        },
+        {
+          "ref": "aa73cb6d-7606-4f76-b0c9-b901d4a89afc",
+          "relation": "other"
+        },
+        {
+          "ref": "aeb7c9a7-1d5f-41cd-8b01-c3bf4b546c89",
+          "relation": "other"
+        },
+        {
+          "ref": "cac6d0cb-9738-42e4-b3ea-eaeaf6f3c333",
+          "relation": "other"
+        },
+        {
+          "ref": "ce9fc826-8e82-40f3-afa8-b831ef364dbc",
+          "relation": "other"
+        },
+        {
+          "ref": "d49098bb-081b-41ca-b993-df00f7f44abd",
+          "relation": "other"
+        },
+        {
+          "ref": "de4b3c43-5243-4399-9fc3-68a3c0747138",
+          "relation": "other"
+        },
+        {
+          "ref": "deee5924-21af-4382-be76-5e2191b54bbc",
+          "relation": "other"
+        },
+        {
+          "ref": "e5283614-265e-448c-983e-ae624b74a8cd",
+          "relation": "other"
+        },
+        {
+          "ref": "e557381f-58bd-4b8f-87f1-23ac8ab3bcec",
+          "relation": "other"
+        },
+        {
+          "ref": "e925fb11-3a23-420d-993b-adf72da856cc",
+          "relation": "other"
+        },
+        {
+          "ref": "ea3fc681-51fd-44d9-a83d-297c4c28e11b",
+          "relation": "other"
+        },
+        {
+          "ref": "ea62a1a3-84d8-4591-bd06-d281bc0fbd1d",
+          "relation": "other"
+        },
+        {
+          "ref": "f5f29c28-91d6-4b4a-9ee6-a332a4d4bfaf",
+          "relation": "other"
+        },
+        {
+          "ref": "f690bf19-38de-46cb-a5ef-cc9500c9e7fa",
+          "relation": "other"
+        },
+        {
+          "ref": "fc6cf4a6-a25f-4560-be47-de485b1d15e6",
+          "relation": "other"
+        },
+        {
+          "ref": "fe2dfa0f-683c-4cef-acb9-24b08737f44f",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "d90ea6cb-7bc3-4d80-8af0-28557e6c4e17",
+      "title": {
+        "ja-Latn": "Dungeon Meshi",
+        "ja": "ダンジョン飯",
+        "en": "Delicious in Dungeon",
+        "tr": "Zindan Yemeği",
+        "ru": "Подземелье вкусностей",
+        "th": "สูตรลับตำรับดันเจียน",
+        "zh-Hans": "舌尖上的地下城",
+        "es-419": "Comida de Mazmorra",
+        "uk": "Смаколики в підземеллі",
+        "vi": "Mỹ Vị Hầm Ngục",
+        "fr": "Gloutons et Dragons",
+        "lt": "Požemio Maistas",
+        "es": "Tragones y Mazmorras"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Dungeon Meals"
+        },
+        {
+          "lang": "zh-Hans",
+          "text": "迷宫饭"
+        }
+      ],
+      "description": {
+        "en": "After his sister is devoured by a dragon and losing all their supplies in a failed dungeon raid, Laios and his party are determined to save his sister before she gets digested. Completely broke and having to resort to eating monsters as food, they meet a dwarf who will introduce them to the world of Dungeon Meshi - delicious cuisine made from ingredients such as the flesh of giant bats, walking mushrooms, or even screaming mandrakes.\n\nAward: 1st in This Manga Is Amazing! 2016's Male Ranking",
+        "es": "Después de que su hermana fuera devorada por un dragón y habiendo perdido todas sus provisiones, Laios y su equipo están decididos a salvar a Farin antes de que sea digerida por la gran bestia. Es así como conocen a un singular enano que los introducirá al mundo gastronómico de las mazmorras: delicias elaboradas a partir de la carne de murciélagos gigantes, hongos caminantes y mandrágoras chillonas.",
+        "id": "Seorang penjelajah muda, Laios, bersama kawan-kawannya mendapat serangan hebat dari seekor naga jauh di lantai terdalam Dungeon. Mereka kehilangan seluruh uang dan perbekalan, bahkan seorang anggota tim! Walau ingin bergegas kembali dan menyelamatkan rekannya, mereka dihalangi satu masalah besar, “Tanpa makanan dan uang, mereka pasti akan kelaparan di tengah penjelajahan!” Namun, Laios mendapat ide cemerlang, “Kita makan monster saja!”. Slime, kalajengking, basilisk, mandrake, dan kelelawar raksasa… Tidak ada satu monster pun yang luput dari perut-perut keroncongan di Dungeon!! (Gramedia.com)\n\nTerjemah Indonesia",
+        "vi": "Sau khi em gái bị rồng nuốt chửng và mất trắng toàn bộ đồ đạc và thức ăn trong hầm ngục, Laois cùng tàn quân quyết định quay lại để cứu em gái mình trước khi cô ấy bị tiêu hóa. Trên đường họ nghĩ ra phương án lấy quái vật để làm thức ăn và gặp được người lùn hệ dwarf, người biết nấu các món ăn ở hầm ngục. Và các nguyên liệu để nấu món ăn của họ là: nấm biết đi, dơi khổng lồ và ngay cả có độc hoang dại đáng sợ,...",
+        "pt-BR": "Depois de perder todos os seus suprimentos e provisões e também ter sua irmã devorada por um dragão durante uma expedição na masmorra, Laios e seu grupo estão determinados a salvá-la antes que ela seja completamente digerida pelo dragão.\nMas estando completamente falidos e tendo que recorrer a comer monstros como alimento, eles encontram um anão que os apresentará ao mundo de Dungeon Meshi – uma deliciosa culinária feita com ingredientes como a carne de morcegos gigantes, cogumelos andarilhos e até mesmo mandrágoras."
+      },
+      "cover": "https://uploads.mangadex.org/covers/d90ea6cb-7bc3-4d80-8af0-28557e6c4e17/d3430039-ea47-48c3-9b8b-cf80200d7f0b.jpg",
+      "people": [
+        {
+          "name": "Kui Ryouko",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "monster girls"
+        },
+        {
+          "kind": "theme",
+          "name": "cooking"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2014
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "2b5827e8-0413-4867-95f9-132e66ae094e",
+          "relation": "other"
+        },
+        {
+          "ref": "5bad3fe1-c741-4766-805b-555949510aa6",
+          "relation": "other"
+        },
+        {
+          "ref": "92164e01-0c3f-43b2-bcc2-8ede61c229c1",
+          "relation": "other"
+        },
+        {
+          "ref": "9471a5d6-31c0-480b-9bd2-3d479ff7706c",
+          "relation": "other"
+        },
+        {
+          "ref": "b982aa9c-17eb-415d-bcf8-a92f7daf0ae4",
+          "relation": "other"
+        },
+        {
+          "ref": "c7df830c-2246-4134-933f-0a32fdc34b00",
+          "relation": "other"
+        },
+        {
+          "ref": "cdaa5379-2280-4675-a7da-b893b753085a",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "296cbc31-af1a-4b5b-a34b-fee2b4cad542",
+      "title": {
+        "ja-Latn": "【Oshi no Ko】",
+        "es-419": "Hijos predilectos",
+        "en": "【My Star】",
+        "ru": "Звёздное дитя",
+        "ja": "推しの子",
+        "de": "Mein*Star",
+        "id": "Oshi no Ko - Anak Idola",
+        "fa": "اوشی نو کو (Pashto)",
+        "el": "Το Αστέρι μου",
+        "th": "【เกิดใหม่เป็นลูกโอชิ】",
+        "pl": "Moja gwiazda",
+        "zh-Hant": "【我推的孩子】",
+        "ko": "【최애의 아이】",
+        "fr": "Oshi no Ko",
+        "pt": "Criança que deve ser suportada",
+        "ar": "نجمتي",
+        "tr": "Yıldızım",
+        "vi": "Dưới Ánh Hào Quang",
+        "cs": "【OŠI NO KO】",
+        "ka": "ჩემი ვარსკლავი",
+        "pt-BR": "Oshi no Ko - Minha Estrela Preferida",
+        "uk": "Зіркове дитя"
+      },
+      "altTitles": [
+        {
+          "lang": "fa",
+          "text": "فرزند آیدول مورد علاقهام"
+        },
+        {
+          "lang": "ja",
+          "text": "【推しの子】"
+        },
+        {
+          "lang": "ru",
+          "text": "Ребёнок идола"
+        },
+        {
+          "lang": "pt",
+          "text": "Filho de sua favorita"
+        },
+        {
+          "lang": "ar",
+          "text": "الفتاة التي ادعمها"
+        },
+        {
+          "lang": "tr",
+          "text": "İdolümün Çocuğu"
+        },
+        {
+          "lang": "de",
+          "text": "Mein Star"
+        },
+        {
+          "lang": "en",
+          "text": "[Oshi no Ko]"
+        },
+        {
+          "lang": "uk",
+          "text": "Дитина Улюбленця"
+        },
+        {
+          "lang": "vi",
+          "text": "Đứa Con Của Thần Tượng"
+        }
+      ],
+      "description": {
+        "el": "H Άι Χόσινο είναι ένα ανερχώμενο μουσικό είδωλο, η οποία ανακοίνωσε ξαφνικά οτι θα πάρει ενα διάλειμμα από το μουσικό της γκρουπ, Μπι-Κομάτσι, για λόγους υγείας. Προς εκπλήξη ενός από τους μεγαλύτερους θαυμάστες της, του γυναικολόγου Γκόρο Αμεμίγια, μια μέρα η νεαρή Αϊ εμφανίστηκε στο νοσοκομείο οπού δουλεύει. Ο Γκόρο έρχοντας πλεον πρόσωπο με πρόσωπο με την αδυναμία του, τρέμει στο γεγονός ότι η 16-χρονη Αϊ είναι έγκυος... με δίδυμα με τον πατέρα άφαντο. Αποφασισμένη να αποκτήσει την δικιά της οικογένεια και να συνεχίσει την δουλεία της ως είδωλο, έχει σκοπο να κρατήσει την γέννα των παιδιών της μυστικο, μαζί με την βοήθεια του Γκόρο.\n\nΤο δυνατότερο όπλο ενός ειδώλου ειναι τα ψέματα.\nΜια ίστορια μυστηρίου και εξαπάτησης, όπου η σκοτεινή πλευρά της σόου-μπιζ αποκαλύπτεται κάτω από τις στρώσεις ψεμάτων και εκμεταλεύσεων.",
+        "en": "The story begins with a beautiful girl, her perfectly fake smile, and the people who love her selfishly for it.\n\nWhat transpires behind the scenes of the glittering showbiz industry? How far would you go for the sake of your beloved idol? What would you do if you found out reincarnation was real? The star of the show is Aquamarine Hoshino and the stage is but a mere facade. Will he manage to reach the climax before the world of glamour swallows him whole?",
+        "es": "'Oshi no Ko' explora la vida de una abrumadoramente hermosa heroína y muestra la industria del entretenimiento desde un punto de vista nunca antes visto.\n\n- Wikipedia",
+        "fa": "آی هوشینو ۱۶ ساله یک آیدول با استعداد و زیباست که هواداران زیادی داره؛اون نماد پاکیه، ولی ظاهر با باطن قضیه متفاوته. گورو هوندا یک پزشک زنان که ساکن حومهی شهره که یکی از طرفداران بزرگ آی هستش، ولی ناگهان آیدول مورد علاقه خودش رو ملاقات میکنه و متوجه میشه که اون بارداره، گورو به اون قول میده که بچش رو سالم بدنیا بیاره، ولی اون نمیدونست که این ملاقات باعث عوض شدن زندگیش میشه.",
+        "fr": "L'histoire commence avec une belle fille, son sourire parfaitement faux, et les gens qui l'aiment égoïstement pour cela. Que se passe-t-il dans les coulisses de la brillante industrie du showbiz? Jusqu'où iriez-vous pour votre idole bien-aimée ? Que feriez-vous si vous découvriez que la réincarnation est réelle? La star du spectacle est Aquamarine Hoshino et la scène n'est qu'une simple façade. Parviendra-t-il à atteindre le point culminant avant que le monde du glamour ne l'avale tout entier?\n\n- Nominated for the 14th annual Manga Taisho awards.\n\n- Wikipedia",
+        "ja": "「この芸能界（せかい）において嘘は武器だ」 地方都市で、産婦人科医として働くゴロー。芸能界とは無縁の日々。一方、彼の“推し”のアイドル・星野アイは、スターダムを上り始めていた。そんな二人が“最悪”の出会いを果たし、運命が動き出す…!?",
+        "ru": "Что, если бы дорога в шоу-бизнес была открыта для тебя с самого начала?\nНовая серия оригинальной манги от двух известных авторов — Акасака Ака («Госпожа Кагуя: в любви как на войне») и Ёкояри Мэнго («Тайные желания отвергнутых»). Это совершенно новая работа, в которой мир шоу-бизнеса предстаёт перед читателями в очень необычном свете: у лидера идол-группы Хосино Аи есть секрет, о котором никто не должен знать…\n\n- Wikipedia",
+        "vi": "Câu chuyện khởi đầu với sự xuất hiện của một cô gái xinh đẹp, mang nụ cười giả tạo hoàn hảo, và có những người yêu cô ấy một cách ích kỷ bất chấp điều đó.\n\nĐiều gì diễn ra đằng sau ánh hào quang của thế giới showbiz? Con người ta sẽ làm đến mức nào vì thần tượng yêu quý của mình? Bạn sẽ làm gì nếu phát hiện ra luân hồi chuyển kiếp là có thật? Nhân vật chính của chúng ta - Aquamarine Hoshino liệu có hoàn thành được khát vọng báo thù trước khi bị thế giới hào nhoáng ấy nuốt trọn? Hãy cùng đón xem bộ truyện được sáng tác bởi bộ đôi tác giả của Kaguya-sama và Kuzu no Honkai.",
+        "es-419": "La historia comienza con una hermosa chica, su sonrisa perfectamente falsa y la gente que la ama con egoísmo gracias a eso.\n\n¿Qué ocurre detrás de la brillante industria del espectáculo? ¿Hasta dónde llegarías por el bien de tu ídolo? ¿Qué harías si descubrieras que la reencarnación es real? La estrella del espectáculo es Aquamarine Hoshino, y el escenario no es más que una mera fachada. ¿Conseguirá llegar al clímax antes de que el mundo del espectáculo se lo trague por completo?",
+        "pt-BR": "O doutor Gorou é obstetra em um hospital do interior e se encontra longe do mundo em que brilha e evolui Hoshino Ai, uma cantora de sucesso crescente da qual é fã absoluto. O que ele ainda não sabe é que sem mais nem menos ele se encontrará com sua idol favorita em uma circunstância um pouco fora do normal. Terá ele tempo suficiente para ficar perto dela ou o mundo irá girar de maneira cruel para ele? Essa é uma história sobre o mundo do entretenimento japonês."
+      },
+      "cover": "https://uploads.mangadex.org/covers/296cbc31-af1a-4b5b-a34b-fee2b4cad542/d803d885-e371-4018-b332-4cbc5935177f.jpg",
+      "people": [
+        {
+          "name": "Akasaka Aka",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Yokoyari Mengo",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "tag",
+          "name": "sexual violence"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2020
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "07867f55-5614-41fa-87d4-757355b056e3",
+          "relation": "other"
+        },
+        {
+          "ref": "2d1c2128-4ad6-472b-8ce2-3149dfaf130c",
+          "relation": "other"
+        },
+        {
+          "ref": "37f5cce0-8070-4ada-96e5-fa24b1bd4ff9",
+          "relation": "other"
+        },
+        {
+          "ref": "6f33d70f-5a7d-43e3-ade8-88a6b23a12aa",
+          "relation": "other"
+        },
+        {
+          "ref": "836d92b9-1a55-4293-b72b-c9803f068aad",
+          "relation": "other"
+        },
+        {
+          "ref": "c1473cfe-4f56-48c4-b8c9-165606af079e",
+          "relation": "other"
+        },
+        {
+          "ref": "ea3fc681-51fd-44d9-a83d-297c4c28e11b",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "6a468761-5bd6-4de0-a0cb-47cb456ac2e0",
+      "title": {
+        "en": "A Returner's Magic Should Be Special",
+        "ko": "귀환자의 마법은 특별해야 합니다",
+        "ru": "Магия вернувшегося должна быть особенной",
+        "ja": "帰還者の魔法は特別です",
+        "ko-Latn": "Gwihwanjaui Mabeobeun Teukbyeolhaeya Hamnida",
+        "id": "Returner’s Special Magic",
+        "zh-Hans": "归还者的魔法要特别",
+        "zh-Hant": "重生者的魔法一定要特別",
+        "th": "พลังขั้นเทพของจอมเวทจุติใหม่",
+        "es": "La magia de un retornado debe ser especial",
+        "vi": "Ma thuật đặc biệt của phù thủy quay ngược thời gian",
+        "pt-BR": "A Magia de um Retornado Tem de Ser Especial"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Magician who Reversing Time"
+        }
+      ],
+      "description": {
+        "de": "\"Jetzt, wo ich zurückgekehrt bin, werde ich keinen meiner Liebsten wieder sterben lassen!\" Das Labyrinth der Schatten - die tödlichste Katastrophe, der die Menschheit jemals gegenüberstand. Desir Arman, einer der sechs Überlebenden der Menschheit, befindet sich im Labyrinth. Die sechs versuchen gemeinsam, die letzte Prüfung des Labyrinths zu meistern, scheitern aber, woraufhin die Welt untergeht. Aber als sich Desir gerade auf sein Ende vorbereitet, erscheint plötzlich vor ihm die Welt … von vor 13 Jahren?! Desir ist in die Vergangenheit zurückgekehrt, in eine Zeit, als er Schüler an der besten Magierschule seines war. Er und seine Liebsten wurden wieder vereint, und er ist entschlossen, dieses Mal sie und die Welt zu retten! Es bleiben noch drei Jahre bevor die Schattenwelt erscheint! Ändere die Vergangenheit und versammle mächtige Kameraden um dich, um die Menschheit zu retten!\n\n- 1st Trailer | ENG | JP | Renewal\n- 2nd Trailer\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <German Edition>\n- Book <Japanese Edition>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official English <Tapas> Translation\n\n- Official Indonesian Translation\n\n- Official Vietnamese Translation\n\n- Official Japanese Translation\n\n- Official German Translation\n\n- Official French Translation\n\n- Official Thai Translation",
+        "en": "\"Now that I'm back, I won't allow my loved ones to die again!\"\n\nThe Shadow Labyrinth - the deadliest catastrophe humanity has ever known.\nDesir Arman, one of the six remaining survivors of mankind, is inside the Labyrinth. The six of them attempt to clear the final level of the Labyrinth but ultimately fail, and the world comes to an end.\nHowever, when Desir thought he would meet his demise, what appears before him is the world… thirteen years ago?!\n\nDesir is returned to the past, back to the time when he enrolled at the nation's finest magic academy, Havrion. He is reunited with his precious friends, and he is determined to change the past to save the world and his loved ones…!\n\nThree years remain before the emergence of the Shadow World!\nChange the past and gather powerful comrades to save mankind!\n\n- 1st Trailer | ENG | JP | Renewal\n- 2nd Trailer\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <German Edition>\n- Book <Japanese Edition>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official English <Tapas> Translation\n\n- Official Indonesian Translation\n\n- Official Vietnamese Translation\n\n- Official Japanese Translation\n\n- Official German Translation\n\n- Official French Translation\n\n- Official Thai Translation",
+        "fr": "Le monde est au bord de la destruction après une guerre dévastatrice de dix ans dans le « Labyrinthe des ombres ». Desir Herrman est l'un des derniers magiciens restants, mais il n'est pas assez puissant pour combattre l'ennemi fatal qui menace l'Humanité. Alors qu'il est certain que la fin est proche, il est renvoyé dans le temps, à l'époque où il étudiait la magie à la prestigieuse Académie Hebrion ! Grâce à cette seconde chance, Desir est bien décidé à sauver non seulement sa peau, mais également celle de ses amis et camarades perdus. Sachant déjà ce que le futur leur réserve, ses efforts pourront-ils faire la différence, ou bien seront-ils tous condamnés à revivre le même destin tragique ? Adapté du roman phare.\n\n- 1st Trailer | ENG | JP | Renewal\n- 2nd Trailer\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <German Edition>\n- Book <Japanese Edition>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official English <Tapas> Translation\n\n- Official Indonesian Translation\n\n- Official Vietnamese Translation\n\n- Official Japanese Translation\n\n- Official German Translation\n\n- Official French Translation\n\n- Official Thai Translation",
+        "id": "\"Agak disesalkan, tapi sebaiknya kita bersia-siap untuk mati!\"\n\"Apa dunia akan benar-benar berakhir di sini?!\"\n\nDesir mengira semua sudah berakhir. Namun, ternyata dia kembali ke ujian masuk akademi hevrion 13 tahun yang lalu! Ia kembali berkumpul dengan orang-orang tercinta yang mati dalam dunia bayangan. Tiga tahun tersisa sebelum dunia bayangan muncul!\n\n\"Kesempatan datang lagi, aku tidak akan kehilangan orang-orang yang kucintai untuk kedua kalinya!\"\n\n- 1st Trailer | ENG | JP | Renewal\n- 2nd Trailer\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <German Edition>\n- Book <Japanese Edition>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official English <Tapas> Translation\n\n- Official Indonesian Translation\n\n- Official Vietnamese Translation\n\n- Official Japanese Translation\n\n- Official German Translation\n\n- Official French Translation\n\n- Official Thai Translation",
+        "ja": "人類が迎えた最悪の災害、影の迷宮。 「デジール・アルマン」は影の迷宮の中で最後まで生き残った生存者6人のうちの1人である。 彼らは影の迷宮の最後のボスに挑戦したが、失敗し、世界は滅亡を迎えてしまった。 全てが終わったと思った瞬間、「デジール」の目の前に見える光景は…13年前の世界！？ 帝国最高の魔法学院、へブリオン学園の入学式に戻ってきた「デジール」 最悪の災害「影の世界」発生までの残りの時間は3年！ 過去を変え、強い仲間を集めて、世界を救えることはできるだろうか！\n\n- 1st Trailer | ENG | JP | Renewal\n- 2nd Trailer\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <German Edition>\n- Book <Japanese Edition>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official English <Tapas> Translation\n\n- Official Indonesian Translation\n\n- Official Vietnamese Translation\n\n- Official Japanese Translation\n\n- Official German Translation\n\n- Official French Translation\n\n- Official Thai Translation",
+        "ko": "\"다시 돌아온 이상, 사랑하는 사람들을 두 번 잃을 순 없어!\"\n\n인류가 맞이한 최악의 재앙, 그림자 미궁.\n데지르 아르망은 미궁 속에서\n마지막까지 살아남은 최후의 생존자 6명 중 한 명이다.\n그들은 그림자 미궁의 마지막 단계에 도전하지만 결국 실패하고\n세계는 멸망을 맞이하고 만다.\n\n모든 게 끝이라 생각했던 순간,\n데지르의 눈앞에 펼쳐진 것은 다름 아닌 13년 전의 세상?!\n\n제국 최고의 마법 학원, 헤브리온에 입학했던 순간으로 돌아온 데지르.\n그림자 미궁에서 잃었던 소중한 사람들과 재회하게 되고,\n사랑하는 사람들과 세상을 구하기 위해 과거를 바꾸고자 하는데…!\n\n그림자 세계 발생까지 남은 시간은 3년!\n과거를 바꾸고, 강한 동료를 모아 세상을 구원하라!\n\n- 1st Trailer | ENG | JP | Renewal\n- 2nd Trailer\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <German Edition>\n- Book <Japanese Edition>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official English <Tapas> Translation\n\n- Official Indonesian Translation\n\n- Official Vietnamese Translation\n\n- Official Japanese Translation\n\n- Official German Translation\n\n- Official French Translation\n\n- Official Thai Translation",
+        "ru": "\"Теперь, когда я вернулся, я не позволю дорогим для меня людям снова умереть\".\nЛабиринт Теней – главная катастрофа для человечества за всю историю его существования.\nДезир Арман – один из шести выживших людей.\n\nШесть попыток зачистить последний уровень лабиринта потерпели полную неудачу, и теперь мир близится к концу.\nОднако, когда Дезир готовится встретить свою кончину, то, что открывается перед ним – это мир... 13 лет назад?!\n\nДезир возвращается в прошлое, когда он только поступил в самую престижную магическую академию магии в стране – Хаврион. Он вновь воссоединился со своими дорогими друзьями и готов изменить прошлое, чтобы спасти этот мир и тех, кто ему дорог.\n\nОстались три года до появления Теневого Мира! Измените прошлое и соберите могущественных товарищей, чтобы спасти человечество!\n\n- 1st Trailer | ENG | JP | Renewal\n- 2nd Trailer\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <German Edition>\n- Book <Japanese Edition>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official English <Tapas> Translation\n\n- Official Indonesian Translation\n\n- Official Vietnamese Translation\n\n- Official Japanese Translation\n\n- Official German Translation\n\n- Official French Translation\n\n- Official Thai Translation",
+        "th": "หลังจากทำภารกิจในโลกแห่งเงาไม่สำเร็จ 'เดเซียร์ เออร์แมน' ที่คิดว่าตัวเองตายแล้ว ได้กลับมาเกิดใหม่ในช่วง 3 ปีก่อนที่จะเข้าไปต่อสู้ในโลกแห่งเงา การกลับมาครั้งนี้ทำให้เขาพยายามเปลี่ยนแปลงทุกอย่างเพื่อช่วยเหลือเพื่อนและคนที่รักไว้ให้ได้มากที่สุด!\n\n- 1st Trailer | ENG | JP | Renewal\n- 2nd Trailer\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <German Edition>\n- Book <Japanese Edition>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official English <Tapas> Translation\n\n- Official Indonesian Translation\n\n- Official Vietnamese Translation\n\n- Official Japanese Translation\n\n- Official German Translation\n\n- Official French Translation\n\n- Official Thai Translation",
+        "vi": "Desir vật lộn trong Mê cung bóng tối suốt 10 năm dài đằng đẵng, chứng kiến đồng đội và bạn bè lần lượt ngã xuống, mãi đến khi toàn đội cả trăm người chỉ còn vỏn vẹn 6 người thì mới đánh bại được kẻ thù chung. Những tưởng đã cứu được thế giới khỏi nguy cơ diệt vong, nào ngờ tai họa bất ngờ ập đến cuốn trôi tất cả mọi thứ. Lần nữa tỉnh lại, Desir phát hiện mình đã quay ngược thời gian trở về ngày đầu nhập học ở Học viện Hebrion. Liệu lần này anh có thể bảo vệ những người mình thương yêu và cứu vớt thế giới không?\n\n- 1st Trailer | ENG | JP | Renewal\n- 2nd Trailer\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <German Edition>\n- Book <Japanese Edition>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official English <Tapas> Translation\n\n- Official Indonesian Translation\n\n- Official Vietnamese Translation\n\n- Official Japanese Translation\n\n- Official German Translation\n\n- Official French Translation\n\n- Official Thai Translation",
+        "zh-Hans": "不知何时，世界上出现了能蚕食现世的并行世界——“影世界”。只有战胜影迷宫，人类才能获得宁静，然而最终一切付之一炬，战斗失败，地球灭亡。但这并非结局，而是另一个开始……\n\n- 1st Trailer | ENG | JP | Renewal\n- 2nd Trailer\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <German Edition>\n- Book <Japanese Edition>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official English <Tapas> Translation\n\n- Official Indonesian Translation\n\n- Official Vietnamese Translation\n\n- Official Japanese Translation\n\n- Official German Translation\n\n- Official French Translation\n\n- Official Thai Translation",
+        "zh-Hant": "「既然已經回來了，\n就不能再次失去心愛的人們!」\n\n人類正面臨最可怕的災難——影之迷宮。\n戴基爾．阿曼德是迷宮裡最後的6名倖存者之一。\n他們試圖挑戰迷宮的最後關卡，\n然而卻以失敗告終，\n世界最終走向滅亡。\n\n當以為一切已經結束的那刻，\n戴基爾卻回到了13年前的過去?!\n\n當時的戴基爾正要進入帝國最強的魔法學院——\n赫布里溫學院就讀，\n並且與在迷宮中逝去的珍貴夥伴們重逢。\n為了拯救他心愛的人們與這個世界，\n他決心要改變過去...!\n\n距離影之世界出現的時間只剩3年了!\n快召集強悍的同伴一同拯救世界吧!\n\n- 1st Trailer | ENG | JP | Renewal\n- 2nd Trailer\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <German Edition>\n- Book <Japanese Edition>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official English <Tapas> Translation\n\n- Official Indonesian Translation\n\n- Official Vietnamese Translation\n\n- Official Japanese Translation\n\n- Official German Translation\n\n- Official French Translation\n\n- Official Thai Translation"
+      },
+      "cover": "https://uploads.mangadex.org/covers/6a468761-5bd6-4de0-a0cb-47cb456ac2e0/98162533-1838-4639-8419-2f19f8af651b.png",
+      "people": [
+        {
+          "name": "Usonan (유소난)",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Wookjakga (욱작가)",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "time travel"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "martial arts"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "original": "ko",
+      "direction": "vertical",
+      "related": [
+        {
+          "ref": "013349ff-e9c3-493e-af16-54771f89ae5e",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "85b51b37-0ce6-4144-a19b-6b064bc2c2ae",
+      "title": {
+        "ko-Latn": "Geu Angnyeo reul Josimhaseyo!",
+        "ko": "그 악녀를 조심하세요!",
+        "fr": "Gare à la vilaine!",
+        "pt-BR": "Cuidado com a vilã!",
+        "es": "¡Cuidado con la mujer malvada!",
+        "it": "Attenti alla malvagia!",
+        "uk": "Стережись цієї лиходійки!",
+        "ru": "Берегись этой злодейки!",
+        "tr": "Kötü Kadının Şerrinden Sakının",
+        "th": "ระวังไว้ ยัยตัวร้ายกำลังมา",
+        "ja": "その悪女に気をつけてください",
+        "zh-Hans": "恶毒女配今天不营业",
+        "zh-Hant": "惡女出沒請小心",
+        "id": "Beware of the Villainess!",
+        "en": "Beware the Villainess!"
+      },
+      "altTitles": [
+        {
+          "lang": "es",
+          "text": "¡Cuidado con la villana!"
+        },
+        {
+          "lang": "ru",
+          "text": "Берегись этой чертовки!"
+        },
+        {
+          "lang": "ru",
+          "text": "Остерегайся этой вредной женщины!"
+        }
+      ],
+      "description": {
+        "en": "Sit back and take in this romantic tale of an angelic heroine and her devoted suitors as they vie for the depths of her love... or not. This story’s about to go through some edits! After an accident, a modern-day college student awakens as the story’s villainess, Melissa Foddebrat. She’s far from anyone’s favorite, but she IS the daughter of the duke. Determined to live it up, this new Melissa is doing things her way — antiquated society, be damned! All idiots, prepare to step aside or perish!\n\nA refreshing, unique villainess who's been dropped in the world of a novel, only to overthrow it all! The reason why? She couldn't just stand by and watch the female lead be manipulated by all four shitty male leads. The story of a pragmatic villainess who intends to throw out all the jackasses, the friendly heroine who is equally miffed at said idiots, and a wolf that only yearns for her!",
+        "es": "Una villana estimulante y única fue lanzada al mundo de una novela, ¡sólo para derribarlo todo! ¿Por qué? Ella simplemente no pudo quedarse quieta viendo a la protagonista siendo manipulada por la mierda de hombres protagonistas. ¡La historia de una villana pragmática que se da a la tarea de deshacerse de todos esos imbéciles, la heroína amistosa que está igualmente harta de esos idiotas y de un lobo que desea a la villana y a nadie más!\n\nOriginal Novel: Blice, KakaoPage, Naver Series\n\nOriginal Webtoon: Daum, KakaoPage\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "fr": "Réincarnée dans un roman à l’eau de rose, la voici qui endosse le rôle de méchante de l’histoire! Mais hors de question de se laisser marcher sur les pieds, que ce soit par l’héroïne ou ses prétendants. La première étape? Rompre ses fiançailles avec le prince héritier coureur de jupons. La seconde? Remettre tout le monde à sa place. Et la troisième? Qu’on lui fiche la paix!\n\nOriginal Novel: Blice, KakaoPage, Naver Series\n\nOriginal Webtoon: Daum, KakaoPage\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "id": "Aku menjadi pemeran antagonis! Apa aku membencinya? Tidak! Aku malah suka. Putri Duke: Pengangguran kaya. Ini adalah kesempatan terbaik untuk menikmati hidup. Aku harus mengubah cerita asli dan menjalani kehidupan yang aku inginkan! Tidak lama setelah bangun sebagai antagonis, aku melihat putra mahkota, tunangan sekaligus pemeran utama pria, berselingkuh. Apa aku menangis? Tentu saja... tidak! Air mataku terlalu sayang untuk menangisi si sampah itu! Dibanding menangis, aku malah berteriak: “Yang Mulia, anda sampah, ya?”\n\nOriginal Novel: Blice, KakaoPage, Naver Series\n\nOriginal Webtoon: Daum, KakaoPage\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "it": "Sono diventata la cattiva di un romanzo! Mi dispiace? No! Lo trovo piuttosto interessante. La figlia di un duca = una persona ricca senza lavoro. Come posso perdere un'occasione come questa ?! Questa è la migliore occasione per godersi la vita. Dovrei buttare via la trama principale e vivere la vita come voglio! Non molto tempo dopo essermi svegliata come la cattiva, ho visto il mio fidanzato, il protagonista maschile del romanzo, il principe, tradirmi. L'ho visto abbracciare una dama diversa da me e sorridendo così felicemente. Ero in lacrime... Ahahah! Stavo solo scherzando, non ho pianto! Le mie lacrime valgono troppo per essere sprecate per quella spazzatura. Invece delle lacrime, ho gridato: \"Altezza, non crede di essere solo spazzatura?\" Il personaggio principale con una personalità di una bibita rinfrescante! La protagonista di una shoujo per ragazze che stravolgerà completamente la storia principale! Perché? Perché è uno spreco per una ragazza essere circondata da questi uomini.\n\nOriginal Novel: Blice, KakaoPage, Naver Series\n\nOriginal Webtoon: Daum, KakaoPage\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "ja": "小説「愛するアイツら」の大ファンである平凡な女子大学生の主人公は、ある日交通事故に遭いその小説の中の悪女である公爵一家の令嬢に憑依してしまう！忙しい大学生活に疲れていた主人公は、貴族生活を楽しもうとするが、婚約者が最低浮気男で…\n\nOriginal Novel: Blice, KakaoPage, Naver Series\n\nOriginal Webtoon: Daum, KakaoPage\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "ko": "소설 속 희대의 악녀에 빙의했다! 싫냐고? 아니? 좋은데?\n공작영애 = 돈 많은 백수인 것을 내가 마다할 리가! 꿀이나 빨면서 여유롭게 살기 딱 좋지 않은가? 원작같은 건 다 떨쳐버리고 나의 삶을 사는거야!\n\n그렇게 다짐했던 내가 이 몸에 빙의한지 얼마 되지 않아 목격한 것은 나의 약혼남이자 원작의 남주인공인 '황태자 이안'의 불륜 현장이었다.\n\n내가 아닌 다른 여자를 품에 안고 시시덕거리는 그를 보며 나는 눈물……따윈 개뿔, 나오지도 않더라. 내 눈물은 비싸서 저런 쓰레기에게 흘리기엔 아깝거든. 눈물 대신 깊은 빡침을 담은 목소리로 물었다.\n\n\"전하는 개자식인가요?\"\n\n고구마밭에 떨어진 역대급 사이다 여주! 환장하는 원작을 뒤집어 엎기위한 걸크러쉬 그녀!\n이유? 여주가 똥차같은 남주들에게 휘둘리기엔 너무 아까웠거든.\n\n원작 여주에게 꼬이는 똥차들을 치우는 그녀와, 그녀만을 바라보는 늑댕이 한마리의 이야기!\n\nOriginal Novel: Blice, KakaoPage, Naver Series\n\nOriginal Webtoon: Daum, KakaoPage\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "ru": "Я стала злодейкой любовного романа. Думаете, меня что-то не устраивает? Нет, всё просто прекрасно. Статус дочери герцога даёт возможность жить в роскоши и комфорте, и я собираюсь извлечь всю выгоду из своего нынешнего положения. Но хотя я не хочу идти по пути антагонистки, белой и пушистой тоже не буду. Мой жених изменил мне с главной героиней, поэтому я перепишу оригинальную историю и поставлю всех на колени. Эти ублюдки не стоят моих слёз.\n\nOriginal Novel: Blice, KakaoPage, Naver Series\n\nOriginal Webtoon: Daum, KakaoPage\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "th": "เมื่อฉันได้เกิดอุบัติเหตุ เข้าไปอยู่ในนิยายเรื่องหนึ่งที่ฉันเคยอ่าน ซึ่งร่างที่ฉันอยู่นั้น เธอเป็นนางร้ายของเรื่อง ที่พยายามจะคว้าหัวใจขององค์ชายที่เป็นคู่หมั้นของเธอให้ได้ ซึ่งฉันเคยไม่ชอบเธอเอามากๆ แต่เมื่อได้เข้ามาอยู่แล้วถึงได้รู้ว่าโลกในนี้มันไม่ได้นำเสนอในทุกๆ ด้าน และด้านที่ฉันเห็นเป็นอีกด้านหนึ่งของนิยาย ซึ่งปรากฎว่ายูริ นางเอกตัวจริงของนิยายที่แสนจะน่าอิจฉาที่มีเหล่าผู้ชายมารุมล้อม จริงๆ แล้วเธอไม่ได้ชอบแบบนี้เลย ผู้ชายหลายคนต่างก็มีนิสัยอีกด้านหนึ่งซึ่งเป็นด้านมืดที่ไม่ได้ถ่ายทอดออกมาให้ได้อ่าน และฉัน เมลิซ่า นางร้ายคนนี้ก็จะเป็นนายร้ายให้สมกับชื่อ กำจัดพวกผู้ชายไปให้พ้นทางยูริให้ได้ โดยเฉพาะคู่หมั้นของฉัน\n\nOriginal Novel: Blice, KakaoPage, Naver Series\n\nOriginal Webtoon: Daum, KakaoPage\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "tr": "Bir romanın kötü karakteri oldum! Peki bundan nefret ediyor muyum? Hayır! Oldukça hoş buluyorum. Bir Dük’ün kızıyım; işi olmayan zengin biri. Böyle bir şansı nasıl kaçırabilirim?! Bu, hayatın tadını çıkarmak için en iyi şans. Novel’in ana konusuna uymayıp hayatımı nasıl istiyorsam öyle yaşamalıyım! Kötü karakter olarak uyandıktan kısa bir süre sonra, nişanlım, Novel’ın erkek ana karakteri olan veliaht prensin beni aldattığına şahit oldum. Onu, başka bir leydiyi kucaklarken gördüğümde çok parlak gülümsüyordu. Gözyaşlarına boğuldum… Şakaydı, ağlamadım! Gözyaşlarım o çöp herif için harcanamayacak kadar değerli. Ağlamak yerine, “Majesteleri siz bir or*spu çocuğu musunuz?” diye bağırdım. Ferahlatıcı bir sodaymışçasına bir kişiliğe sahip olan bir ana karakter! Kadın ana karakter ezici kişiliğiyle hikayeyi tamamen reddedecek! Neden mi? Çünkü bir kızın ucuz arabalarla çevirili olması israftan başka bir şey değildir. ( Ucuz arabalar = Erkekler)\n\nOriginal Novel: Blice, KakaoPage, Naver Series\n\nOriginal Webtoon: Daum, KakaoPage\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "uk": "Я стала лиходійкою любовного роману. Думаєте, мене щось не влаштовує? Ні, все чудово. Статус дочки герцога дає можливість жити в розкоші та комфорті, і я маю намір отримати всю вигоду зі свого нинішнього становища. Але, хоча я не хочу йти шляхом антагоністки, білої і пухнастої теж не буду. Мій наречений зрадив мені з головною героїнею, тому я перепишу оригінальну історію та поставлю всіх на коліна. Ці виродки не варті моїх сліз.\n\nOriginal Novel: Blice, KakaoPage, Naver Series\n\nOriginal Webtoon: Daum, KakaoPage\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "zh-Hans": "公爵家族的千金小姐=有钱的无业游民，嗯，这不是很正常的嘛?为什么要自己为难自己，坐在花园里喝喝蜂蜜茶看看风景什么的不是很好吗?原作?那是什么?给我走开!由于一系列原因，我成为了这局身体的主人。没过多久，我就撞破了我未婚夫的出轨现场。哦，对了，我的未婚夫就是皇太子，也是这本书的男主角。看着一脸笑嘻...\n\nOriginal Novel: Blice, KakaoPage, Naver Series\n\nOriginal Webtoon: Daum, KakaoPage\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "pt-BR": "Uma vilã diferente e única que foi lançada no mundo de um romance, apenas para derrubar tudo! Por quê? Ela não podia simplesmente ficar parada vendo a protagonista ser manipulada pelos quatro protagonistas masculinos de merda. A história de uma vilã pragmática que pretende expulsar todos os imbecis, a heroína amigável que fica igualmente irritada com os ditos idiotas e um lobo que apenas anseia pela vilã!\n\nOriginal Novel: Blice, KakaoPage, Naver Series\n\nOriginal Webtoon: Daum, KakaoPage\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "zh-Hant": "我穿越成為小說中的絕世惡女了!\n難不難過?不，我高興得要命呢!\n公爵千金 = 多金又閒閒沒事幹，瘋了才拒絕!\n可以吃大餐又活得消遙自在不是很好嗎?\n擺脫原著的設定，活出屬於我的人生吧!\n\n我下定決心後不久，便目擊了我的未婚夫，\n也就是小說男主角——「皇太子伊安」的出軌現場。\n看到他抱著另一個女人有說有笑，\n我的眼淚就掉了下來...才怪，我根本就哭不出來!\n為那種垃圾落下我珍貴的眼淚實在太浪費了!\n於是我怒氣沖沖地問他...\n\n「殿下，你是狗嗎?」\n\n掉進鬱悶世界的超級豪邁女主角!\n為了推翻荒謬的原著而來，充滿Girl Crush的她!\n原因?當然是因為那些爛男人配不上女主角!\n\n一個努力擺脫爛男人糾纏的女主角，\n以及一名眼裡只有她的狼人的故事!\n\nOriginal Novel: Blice, KakaoPage, Naver Series\n\nOriginal Webtoon: Daum, KakaoPage\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย"
+      },
+      "cover": "https://uploads.mangadex.org/covers/85b51b37-0ce6-4144-a19b-6b064bc2c2ae/2653683e-1c5c-4d18-9edd-98bb33b3bd8d.png",
+      "people": [
+        {
+          "name": "Berry (열매)",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Soda Ice (뽕따맛스크류바)",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Blue Canna (푸른칸나)",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "villainess"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2020
+      },
+      "original": "ko",
+      "direction": "vertical",
+      "related": [
+        {
+          "ref": "2af0ef15-7476-496e-b3be-2c9f259b773e",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "cddd1849-ab36-4304-8103-06ba4062b5e6",
+      "title": {
+        "ja-Latn": "Kubo-san wa Mob wo Yurusanai",
+        "ja": "久保さんは僕を許さない",
+        "en": "Kubo Won't Let Me Be Invisible",
+        "fr": "Kubo-san ne laisse pas moi (une personne de la cohue) tranquille",
+        "it": "Kubo non mi permette di essere invisibile",
+        "es": "Kubo-san no me deja ser (un personaje de fondo)",
+        "uk": "Кубо-сан не визнає мене (мобом)",
+        "ru": "Кубо-сан не признает меня (мобом)",
+        "th": "คุณคุโบะไม่ยอมให้ผมเป็นตัวประกอบ",
+        "id": "Kubo-san Tidak Mau Membiarkanku (Seorang Jelata) Sendirian",
+        "ko": "쿠보 양은 나를 내버려 두지 않아",
+        "zh-Hans": "久保同学不放过我",
+        "zh-Hant": "久保同學不放過我",
+        "vi": "Kubo Không Để Tôi Vô Hình"
+      },
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "久保さんは僕(モブ)を許さない"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Kubo-san wa Boku (Mobu) wo Yurusanai"
+        },
+        {
+          "lang": "en",
+          "text": "Kubo-san Doesn't Leave Me (a Mob) Be"
+        },
+        {
+          "lang": "en",
+          "text": "Kubo-san Doesn't Leave Me Be (a Mob)"
+        },
+        {
+          "lang": "en",
+          "text": "Kubo-san Does Not Allow Me"
+        },
+        {
+          "lang": "fr",
+          "text": "Kubo-san ne me laisse pas tranquille"
+        },
+        {
+          "lang": "es",
+          "text": "Kubo-san no me deja"
+        },
+        {
+          "lang": "ru",
+          "text": "Кубо-сан не прощает меня (моба)"
+        },
+        {
+          "lang": "id",
+          "text": "Kubo Tidak Akan Membiarkanku Sendirian"
+        }
+      ],
+      "description": {
+        "en": "First year high schooler Junta Shiraishi is a mob character who goes unnoticed even when he's standing right next to you. But his classmate, \"heroine-level beauty\" Kubo, always notices him and is there to tease him. Anyone can become special to someone, but it might be a little too early to call these feelings \"love.\"\n\nPerhaps this story is still two-steps from being a romantic comedy! A sweet comedy where a background character becomes visible!",
+        "es": "Shiraishi Junta es un muchacho simplón que le faltan dos pelos para ser invisible ante sus compañeros de clase; en otras palabras, un personaje de fondo. Esto da entrada a Kubo, su bella vecina de asiento que siempre le da atención y juguetea experimentando con él para determinar qué tan \"invisible\" él es de hecho… y entonces, ella se declara a sí misma su \"heroína\"!!!",
+        "id": "Junta Shiraishi, siswa kelsa 1 SMA, adalah seorang cowok 'figuran' yang tak terasa kehadirannya. Biarpun duduk di sebelah orang, orang itu tidak menyadari kehadirannya, bahkan meskipun ikut terfoto dalam foto bersama, fotonya dibuatkan gambar wajah karena dikira absen. Hanya Kubo-san, cewek cantik teman sekelasnya yang 'level heroine', yang dapat menemukannya dengan matanya yang tajam, dan setiap hari mengusilinya.\n\nSiapa pun bisa menjadi spesial bagi seseorang. Tapi, untuk sampai pada yang namanya 'cinta', perasaan kedua orang itu masih sedikit polos.",
+        "ru": "Шираиши-кун - обычный школьник, только вот он очень неприметный, настолько, что даже одноклассники и учителя не замечают его. Ещё чуть-чуть и он был бы совсем невидимым. Другими словам \"моб\". В свою очередь, Кубо-сан - его прекрасная соседка по парте, только она постоянно замечает его. Кубо-сан игриво экспериментирует с Шираиши, чтобы оценить - насколько же он \"неприметный\" на самом деле… А потом объявляет себя его \"героиней\"!!!",
+        "pt-BR": "Estudante do Ensino Médio, Shiraishi Junta passa despercebido por todos, até mesmo quando ele está parado bem ali. No entanto, Kubo-san, a garota mais bonita de sua classe, parece encontrá-lo não importa onde esteja?!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/cddd1849-ab36-4304-8103-06ba4062b5e6/ab69684f-ac25-4dc9-91f1-995ef3fced4a.jpg",
+      "people": [
+        {
+          "name": "Yukimori Nene",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "a7c87cce-0825-482b-af7d-2f5867972fa2",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "0aea9f43-d4a9-4bf7-bebc-550a512f9b95",
+      "title": {
+        "ja-Latn": "Kawaii Dake Janai Shikimori-san",
+        "en": "Shikimori's Not Just a Cutie",
+        "ja": "かわいいだけじゃない女の子漫画",
+        "zh-Hant": "式守同學不只可愛而已",
+        "ko": "귀엽기만 한 게 아닌 시키모리 양",
+        "fr": "Shikimori n'est pas juste mignonne",
+        "it": "Shikimori non è solo una ragazza carina",
+        "es": "Shikimori es más que una cara bonita",
+        "uk": "Моя дівчина не тільки мила",
+        "ru": "Моя девушка не только милая",
+        "fa": "شیکیموری فقط یک زیبا نیست",
+        "vi": "Shikimori-san Không Chỉ Dễ Thương",
+        "th": "คุณชิกิโมริไม่ได้น่ารักแค่อย่างเดียวนะ",
+        "zh-Hans": "式部同学不只是可爱而已",
+        "ms": "Shikimori Bukan Sahaja Comel"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Kawaii Dake Janai Onnanoko"
+        },
+        {
+          "lang": "en",
+          "text": "A Girl Who's Not Just Cute"
+        },
+        {
+          "lang": "en",
+          "text": "Miss Shikimori Is Not Just Cute"
+        },
+        {
+          "lang": "en",
+          "text": "That Girl's Not Just Cute"
+        },
+        {
+          "lang": "ja",
+          "text": "可愛いだけじゃない式守さん"
+        },
+        {
+          "lang": "vi",
+          "text": "Bạn gái tôi không chỉ dễ thương"
+        },
+        {
+          "lang": "ko",
+          "text": "귀엽지만은 않은 여자아이"
+        },
+        {
+          "lang": "zh-Hans",
+          "text": "我家女友可不止可爱呢"
+        }
+      ],
+      "description": {
+        "en": "Shikimori and Izumi are high school sweethearts. They hold hands walking home from school, they flirt in the halls, they tease each other. But Shikimori knows what she wants, and how to get it, and she can turn from cutie to cool in an instant!\n\nLinks:\n- Alternative Official English - K MANGA (U.S. Only), Manga Planet",
+        "es": "La vida cotidiana de un muchacho con mala suerte y su asombrosa y a veces intimidante novia.",
+        "fr": "La vie quotidienne d'un petit ami passif et sa petite amie incroyable et quelque fois intimidante.",
+        "pt-BR": "A vida diária de um namorado azarado e sua incrível e as vezes intimidadora namorada."
+      },
+      "cover": "https://uploads.mangadex.org/covers/0aea9f43-d4a9-4bf7-bebc-550a512f9b95/8b52cafe-6d4e-436c-b50f-1eee44f4e760.jpg",
+      "people": [
+        {
+          "name": "Maki Keigo",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "ab468776-27a5-456d-8f58-e058059531c9",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "46596dea-95de-40e8-b2b8-4e63aa6acd1a",
+      "title": {
+        "ja-Latn": "Tensei Oujo to Tensai Reijou no Mahou Kakumei",
+        "ja": "転生王女と天才令嬢の魔法革命",
+        "en": "The Magical Revolution of the Reincarnated Princess and the Genius Young Lady",
+        "zh-Hans": "转生王女与天才千金的魔法革命",
+        "zh-Hant": "轉生王女與天才千金的魔法革命",
+        "zh-Latn": "Zhuǎnshēng wángnǚ yǔ tiāncái qiānjīn de mófǎ gémìng",
+        "ko": "전생 왕녀와 천재 영애의 마법 혁명",
+        "id": "Revolusi Ajaib Putri yang Bereinkarnasi dan Wanita Muda yang Jenius",
+        "ru": "Магическая революция перерождённой принцессы и гениальной юной леди",
+        "it": "La rivoluzione magica della principessa reincarnata e della signorina geniale",
+        "th": "การปฏิวัติเวทมนตร์ขององค์หญิงเกิดใหม่กับยัยคุณหนูยอดอัจฉริยะ",
+        "vi": "Cuộc cách mạng ma thuật của công chúa chuyển sinh và tiểu thư thiên tài"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "MagiRevo"
+        }
+      ],
+      "description": {
+        "en": "Despite her supposed ineptitude with regular magic, Princess Anisphia defies the aristocracy's expectations by developing \"magicology,\" a unique magical theory based on memories from her past commoner life. One day, she witnesses the brilliant noblewoman Euphyllia unjustly stripped of her title as the kingdom's next monarch. Thus Anisphia concocts a plan to help Euphyllia regain her good name somehow involving them living together and researching magic! Little do these two ladies know, however, that their chance encounter will alter not only their own futures, but those of the kingdom... and the entire world!\n\n- Official Web Novel",
+        "ja": "「魔法があるなら、空を飛べるのに…」\n\nパレッティア王国の王女・アニスフィアは、幼少期にふとそう思ったのをきっかけに、前世の記憶を思い出した。\n\n時は流れ――。\n\n前世の知識を活用した独自の技術「魔学」を編み出したアニスフィアは、自らが開発した魔女箒のテスト飛行中、偶然にもあらゆる魔法を使いこなす天才令嬢・ユフィリアが公衆の面前で婚約破棄を受けている現場に遭遇してしまう。傷つき、涙を浮かべるユフィリアの姿に、アニスフィアは――。\n\n「さて行こうかユフィリア嬢、私が攫ってあげる！」",
+        "es-419": "Anis Sophia, a princesa que lembrou de sua vida passada quando criança, assim como o seu amor intenso pela magia do seu eu antigo, saiu para vivenciar fantasias nesse mundo de fantasia. Um dia, durante um acidente mágico, ela se deparou com uma cena em que seu irmão, Algard, estava rompendo o noivado com sua pretendente, Euphilia. O que ninguém poderia prever é que esse estranho encontro acabaria mudando o rumo da história."
+      },
+      "cover": "https://uploads.mangadex.org/covers/46596dea-95de-40e8-b2b8-4e63aa6acd1a/4490acd3-f9a1-4157-b16f-2d3c99530337.jpg",
+      "people": [
+        {
+          "name": "Karasu Piero",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Nadaka Harutsugu",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "girls' love"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "villainess"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2020
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "6aa24f43-e9a9-4ef3-8ecb-a3b456bd8e60",
+          "relation": "other"
+        },
+        {
+          "ref": "a433c87a-e654-4dd5-b3a3-7bf9558db357",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "304ceac3-8cdb-4fe7-acf7-2b6ff7a60613",
+      "title": {
+        "ja-Latn": "Shingeki no Kyojin",
+        "ja": "進撃の巨人",
+        "en": "Attack on Titan",
+        "de": "Angriff auf Titan",
+        "sv": "Framryckande jätten",
+        "la": "Oppugnatione titan",
+        "fr": "L'attaque des titans",
+        "it": "L'attacco dei giganti",
+        "ca": "Tità d'atac",
+        "es": "Ataque de titanes",
+        "es-419": "Ataque a los titanes",
+        "pt": "Ataque dos titãs",
+        "pt-BR": "Ataque dos titãs",
+        "pl": "Atak Tytanów",
+        "cs": "Útok Titánů",
+        "hr": "Napad Titana",
+        "sr": "Напад титана",
+        "ru": "Атака титанов",
+        "be": "Атака тытанаў",
+        "uk": "Атака титанів",
+        "sq": "Sulmi Titan",
+        "fa": "حمله به تایتان",
+        "bn": "অ্যাট্যাক অন টাইটান",
+        "ne": "टाइटनमा आक्रमण",
+        "eu": "Erraldoien Erasoa",
+        "ka": "ტიტანებზე შეტევა",
+        "hu": "Singeki no kjodzsin",
+        "fi": "Titaanien sota",
+        "et": "Ründav hiiglane",
+        "he": "מתקפת הטיטאנים",
+        "ar": "هجوم العمالقة",
+        "az": "Nəhəngə hücum",
+        "kk": "Титандарға шабуыл",
+        "tr": "Titana Saldırı",
+        "mn": "Довтолгооны Үлэмж Биет",
+        "zh-Hans": "进击的巨人",
+        "zh-Hant": "進擊的巨人",
+        "ko": "진격의 거인",
+        "th": "ผ่าพิภพไททัน",
+        "vi": "Đại chiến Titan",
+        "ms": "Gergasi Penyerang"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "SnK"
+        },
+        {
+          "lang": "de",
+          "text": "Angreifender Riese"
+        },
+        {
+          "lang": "fr",
+          "text": "L'attaque sur les titans"
+        },
+        {
+          "lang": "ca",
+          "text": "Atac als titans"
+        },
+        {
+          "lang": "es",
+          "text": "Ataque a los titanes"
+        },
+        {
+          "lang": "es",
+          "text": "El titán de ataque"
+        },
+        {
+          "lang": "es-419",
+          "text": "Ataque de los titanes"
+        },
+        {
+          "lang": "cs",
+          "text": "Šingeki no kjodžin"
+        },
+        {
+          "lang": "hr",
+          "text": "Napad na Titan"
+        },
+        {
+          "lang": "hr",
+          "text": "Napad na Divove"
+        },
+        {
+          "lang": "ru",
+          "text": "Атака на титанов"
+        },
+        {
+          "lang": "ru",
+          "text": "Сингэки но Кёдзин"
+        },
+        {
+          "lang": "be",
+          "text": "Сінгэкі но Кёдзін"
+        },
+        {
+          "lang": "uk",
+          "text": "Атакуючий титан"
+        },
+        {
+          "lang": "fa",
+          "text": "تایتان مهاجم"
+        },
+        {
+          "lang": "ka",
+          "text": "შინგეკი ნო კიოჯინ"
+        },
+        {
+          "lang": "he",
+          "text": "שִינְגֶקִי נוֹ קיוֹגִ'ין"
+        },
+        {
+          "lang": "ar",
+          "text": "العملاق المهاجم"
+        },
+        {
+          "lang": "ar",
+          "text": "الهجوم على العمالقة"
+        },
+        {
+          "lang": "az",
+          "text": "Hücum edən nəhəng"
+        },
+        {
+          "lang": "kk",
+          "text": "Алыптарға шабуыл"
+        },
+        {
+          "text": "Улăп тапăнни"
+        },
+        {
+          "lang": "vi",
+          "text": "Đại Chiến Người Khổng Lồ"
+        },
+        {
+          "lang": "bn",
+          "text": "দানবের উপর হামলা"
+        }
+      ],
+      "description": {
+        "ar": "منذ قرن من الزمن ظهر للبشرية عدو جديد ڪان الفرق بين قوۃ البشرية وهذا العدو الجديد شاسعاً وقبل أن تتعرض البشرية للإنقراض، قام الناجون من البشر ببناء ثلاثة جدران لتحصين أنفسهم من هذا العدو \" جدار ماريا ، جدار روز ، جدار سينا \" ويبلغ طول ڪل واحد من هذه الجدران 50 متراً، وعاشت البشرية بسلام لـ مدۃ قرن من الزمان بفضل هذہ الجدران ولڪن هذا السلام لم يدُم طويلاً...",
+        "cs": "Kdysi dávno mělo lidstvo namále - to když země duněla pod kročejemi strašlivých lidožravých titánů, kterým se téměř povedlo zlikvidovat lidskou populaci. Od té doby však uplynulo víc jak sto let, titáni se stáhli a zbytek lidí žije ve městě chráněném vysokou zdí. Jenže mladý a horkokrevný Eren Yeager není s životem v závětří spokojen a rád by zjistil, co všechno se ve světě za zdí skrývá. A jeho přání se vyplní... ovšem tím nejhorším možným způsobem.",
+        "de": "Wir befinden uns 2.000 Jahre in der Zukunft... Bis zu 15 Meter große, menschenfressende Riesen haben fast die gesamte Menschheit augerottet. Der klägliche Rest verschanzt sich hinter hohen Mauern. Als eines Tages ein noch viel größerer Riese auftaucht, scheint die vorübergehende Sicherheit beendet zu sein. Der letzte Kampf beginnt...\n\nDie Erde gehört riesigen Menschenfressern: den TITANEN! Die letzten Menschen leben zusammengepfercht in einer Festung mit 50 Meter hohen Mauern. Als ein kolossaler Titan die äußere Mauer einreißt, bricht ein letzter Kampf aus – um das Überleben der Menschheit!",
+        "en": "Several hundred years ago, humans were nearly exterminated by Titans. Titans are typically several stories tall, seem to have no intelligence, devour human beings and, worst of all, seem to do it for pleasure rather than as a food source.\nA small percentage of humanity survived by walling themselves in a city protected by extremely high walls, even taller than the biggest of Titans. Flash forward to the present and the southern district of Shinganshina has not seen a Titan in over 100 years.\n\nTeenage boy Eren and his foster sister Mikasa witness something horrific as one of the outer district walls is damaged by a 60 meter (196.85 feet) Titan causing a breach in the wall. As the smaller Titans flood the city, the two kids watch in horror the tragic events that follow, as the Titans devour people unimpeded.\n\nEren vows that he will wipe out every single Titan and take revenge for all of mankind.\n\n- Won the Kodansha Manga Award for Shonen in 2011\n- Won the Noma Publishing Culture Award in 2021\n\nLinks:\n- Alternative Official English - Kodansha US, Azuki, Manga Planet, MangaPlaza, Coolmic, K MANGA (U.S. Only)",
+        "es": "Hace varios cientos de años, los humanos casi fueron exterminados por los titanes. Los titanes suelen tener varios pisos de altura, parecen no tener inteligencia, devoran a los seres humanos y, lo peor de todo, parecen hacerlo por placer y no como fuente de alimento.\nUn pequeño porcentaje de la humanidad sobrevivió amurallándose en una ciudad protegida por muros extremadamente altos, incluso más altos que los titanes más grandes. Avance hasta el presente y el distrito sur de Shinganshina no ha visto un Titán en más de 100 años.\n\nEl adolescente Eren y su hermana adoptiva Mikasa son testigos de algo horrible: uno de los muros exteriores del distrito es dañado por un Titán de 60 metros (196,85 pies), lo que provoca una brecha en el muro. Mientras los titanes más pequeños inundan la ciudad, los dos niños observan con horror. los trágicos acontecimientos que siguen, mientras los titanes devoran a la gente sin obstáculos.\n\nEren promete acabar con todos los titanes y vengarse de toda la humanidad.",
+        "fi": "Epätoivoinen taistelu alkaa!\n\nIhmiskunnan viimeiset rippeet piileskelevät massiivisten muurien turvaamassa kaupungissa. Kaupungin ulkopuolella väijyvät ihmisiä syövät arvoitukselliset titaanit. Pian turvamuurin murtaa jättiläismäinen titaani ja nuoret ihmissoturit joutuvat elämänsä haasteen eteen, kun verinen sota armotonta ja entistäkin ylivoimaisempaa vihollista vastaan käynnistyy jälleen...",
+        "fr": "Eren est un petit garçon rêvant de voyager dans le monde extérieur. Mais cela est impossible car il vit dans une ville fortifiée aux murailles dépassant les cinquante mètres de haut. Ces remparts sont nécessaires à la sécurité des habitants car ils sont les derniers représentants de l'humanité, obligés de se cacher pour échapper aux titans qui ont massacré la majeure partie du genre humain un siècle plus tôt. Eren est têtu: il ne se doute pas de la violence des combats qui ont opposé les hommes aux titans. Il décide de poster sa candidature pour devenir éclaireur, car il s'agit des seuls soldats autorisés à sortir de la ville pour en savoir plus sur les titans. Mais un beau jour, un géant parvient à détruire le mur qui protégeait la ville et ouvre la voie à plusieurs dizaines de ses congénères! Eren assiste impuissant à la mort atroce de sa mère qui finit dévorée. Alors qu'il fuit avec d'autres survivants, il se jure de se venger et de détruire la race des titans jusqu'à ce qu'il n'en reste plus un seul!!",
+        "hr": "Godina je 845., čovječanstvo je zatvoreno iza zidina, koje mu pruža jedinu zaštitu od divova već stotinu godina. Rijetko tko se usudi napustiti zidine te krenuti u ekspediciju, no oni koji imaju hrabrosti izaći, najčešće završe u raljama krvoločnih Divova. Preko sto godina zidine su pružale sigurnost ljudima iza čijih bedema su se bavili svojim svakodnevnim poslovima, sve do jednoga dana... Čudnovato svijetlo udariše, eksplozija odjekne, digne se dim, a iz dima dođe Kolosalni div visok pedeset metara koji svojom silom uništava vratnicu zida „Marije“ i pušta nemilosrdne divove da prožderu i onaj mali dio ljudstva koji je ostao na ovome svijetu.\n\nSvet se promenio. Čovečanstvo je gotovo istrebljeno. Moćni titani su došli i uništili sve predsobom. Celokupno preostalo čovečanstvo sklonilo se unutar tri koncetrična kruga visokih zidina, bez ideje kako da nastavi dalje. Nakon stotinu godina od invazije titana generacije koje žive unutar zidova više nemaju predstavu o spoljašnjem svetu. Priča se da su nekada postajala prostranstva kojima se moglo kretati. Priča se da su postojale planine i šume ispunjene živim svetom. Da su postojale ogromne vodene površine nazivane morima i okeanima. Priča se da su postojali gradovi mnogo veći od tog mesta na kome ljudi sada žive. Ipak, i u takvim uslovima uspostavlja se privid svakodnevnog života ispunjenog rutinama i pomirenost sa zatočeništvom unutar zidina. Ali titani ne nameravaju da se zaustave pred visokim zidovima. Pred nama će se odigrati epska borba. Borba za opstanak čovečanstva!",
+        "id": "Dunia ini dikuasai Titan!\n\nOrang-orang yang menjadi mangsa para Titan membangun tembok, menukar kebebasan mereka pergi ke dunia luar, demi menghindari serangan Titan.\n\nTapi, ketenangan itu hilang karena datang Titan besar yang menghancurkan tembok. Lalu, dari keputusasaan itu dimulailah perang.",
+        "it": "Un gigante che compare dal nulla distruggendo le mura della città. Quel giorno, l’umanità ricordò il terrore di essere controllati da loro... l’umiliazione di vivere come uccelli in gabbia. Tutto accadde 107 anni fa. L’intero genere umano... tranne pochi… fu divorato dai giganti. Tutta quella gente finì direttamente nello stomaco di quegli esseri. Fu così che i nostri antenati pensarono di costruire delle enormi mura che i giganti non avrebbero mai potuto oltrepassare. Riuscirono a creare un territorio al riparo dalla minaccia dei giganti, ma...tutto ciò fino a cinque anni fa. Ma ora è il nostro turno, degli esseri umani. D’ora in avanti... saremo noi a divorare i giganti! Adesso finalmente il genere umano può riprendersi la propria dignità. Possiamo vincere. Per l’umanità è il momento... di attaccare!\n\nDiverse centinaia di anni fa, la razza umana fu quasi sterminata dai giganti. Si racconta di quanto questi fossero alti, privi di intelligenza e affamati di carne umana; peggio ancora, essi sembra divorassero umani più per piacere che per necessario sostentamento. Una piccola percentuale dell'umanità però sopravvisse asserragliandosi in una città circondata da mura estremamente alte, anche più alte del più grande di giganti.\n\nL’evento manga del 2012, lo shonen d’azione più emozionante e travolgente degli ultimi anni, premiato in patria con il prestigioso premio Kodansha come “miglior manga per ragazzi”. Un gigante che compare dal nulla distruggendo le mura della città. Quel giorno, l’umanità ricordò il terrore di essere controllati da loro... l’umiliazione di vivere come uccelli in gabbia. Tutto accadde 107 anni fa. L’intero genere umano... tranne pochi… fu divorato dai giganti. Tutta quella gente finì direttamente nello stomaco di quegli esseri. Fu così che i nostri antenati pensarono di costruire delle enormi mura che i giganti non avrebbero mai potuto oltrepassare. Riuscirono a creare un territorio al riparo dalla minaccia dei giganti, ma...tutto ciò fino a cinque anni fa. Ma ora è il nostro turno, degli esseri umani. D’ora in avanti... saremo noi a divorare i giganti! Adesso finalmente il genere umano può riprendersi la propria dignità. Possiamo vincere. Per l’umanità è il momento... di attaccare!\n[riassunto preso dal sito panini.it]",
+        "ja": "手足をもがれ、餌と成り果てようと、人類は巨人に挑む!! 巨人がすべてを支配する世界。巨人の餌と化した人類は巨大な壁を築き、壁外への自由と引き換えに侵略を防いでいた。だが名ばかりの平和は壁を越える大巨人の出現により崩れ、絶望の戦いが始まってしまう。――震える手で、それでもあなたはページを捲る。超大作アクション誕生！ これが21世紀の王道少年漫画だ!!",
+        "kk": "Адамзат алыптардың күйрету күшінің астында қалды. Азаттығын құрбан еткен адамзат тірі қалғандарды аман сақтап қалуға үміттеніп, биік қабырғалы қалаларды паналады. Бірақ бір қорқынышты күні көлемі жағынан тіпті қала қабырғаларынан да асып түсетін Зораң Алып пайда болды. Нәзік үміт шаңға айналып, тірі қалу үшін күрес қайтадан басталды.",
+        "pl": "Oto świat niemal w całości opanowany przez tytanów. Świat, w którym niedobitki ludzkości schroniły się za masywnymi murami, by nie skończyć jako pożywienie tych potężnych, przerażających istot... Od tamtych wydarzeń minęło ponad sto lat. Przez ten czas tytani ani razu nie przypuścili ataku na mury. Jednak pewnego dnia ten pozorny pokój zostaje brutalnie przerwany. Oto bowiem wróg powrócił, a ludzkość czeka straszliwa batalia o przetrwanie...",
+        "ru": "Вместо прогресса человечество оказалось отброшено назад появлением расы гигантов. Огромные гуманоиды не обладали ни речью, ни разумом, но при этом пожирали людей, как чипсы, а обычное оружие уровня XIX века оказалось бессильно. Остатки рода людского смогли выжить лишь за циклопическими стенами, которые тройным кольцом опоясали последние поля, города и деревни. Затишье продолжалось сто лет, за это время люди успокоились, армия была сокращена, а городская стража превратилась в дармоедов. Боеспособность сохранил лишь Разведкорпус – но кому нужны самоубийцы, что постоянно рискуют жизнью за стенами, когда можно спокойно сидеть за каменным забором?\nУвы, все хорошее кончается. Ужасающий колосс сокрушил внешнюю стену «Мария», и гиганты уничтожили один из городов. Мать юного Эрена погибла, отец пропал, и парень, кипящий жаждой мести, вместе с приемной сестрой Микасой поступил в Корпус, чьи элитные бойцы могут побеждать гигантов один на один. Овладеть системой тросов, лебедок и газовых ускорителей нелегко, но лишь подобная техника помогает делать безумные прыжки и поражать монстров в затылок – единственное уязвимое место. Учиться надо быстро, ибо идет война, и действия врага становятся все агрессивнее – будто за безмозглыми горами плоти стоит чей-то чуждый разум. Или… не такой уж чуждый? Эрену и его друзьям среди боев и сражений предстоит открыть немало пугающих тайн!",
+        "tr": "Titanların her şeyi kontrol ettiği bir dünya. \"titan yemi\"ne dönüşen insan ırkı, dev gibi bir duvar inşa edip işgalden korunmayı duvar dışının özgürlüğüne tercih etmiştir. Ama sadece adı \"huzur\" olan şey, duvarı aşabilen dev bir titanın ortaya çıkmasıyla paramparça olur ve umutsuz bir savaş başlar.",
+        "vi": "Eren Jaeger sống trong một thành phố bao bọc bởi tường đá. Titan giết người ở ngoài đó. Trong nhiều thập kỉ, thành viên của Nhóm trinh thám Legion là những con người duy nhất dám bước ra khỏi bức tường và thu thập thông tin về những Titan. Eren, một người yêu hòa bình, không còn nguyện vọng nào to lớn việc gia nhập họ",
+        "es-419": "Hace varios cientos de años, los humanos casi fueron exterminados por los titanes. Los titanes suelen tener varios pisos de altura, parecen no tener inteligencia, devoran a los seres humanos y, lo peor de todo, parecen hacerlo por placer y no como fuente de alimento.\nUn pequeño porcentaje de la humanidad sobrevivió amurallándose en una ciudad protegida por muros extremadamente altos, incluso más altos que los titanes más grandes. Avance hasta el presente y el distrito sur de Shinganshina no ha visto un Titán en más de 100 años.\n\nEl adolescente Eren y su hermana adoptiva Mikasa son testigos de algo horrible: uno de los muros exteriores del distrito es dañado por un Titán de 60 metros (196,85 pies), lo que provoca una brecha en el muro. Mientras los titanes más pequeños inundan la ciudad, los dos niños observan con horror. los trágicos acontecimientos que siguen, mientras los titanes devoran a la gente sin obstáculos.\n\nEren promete acabar con todos los titanes y vengarse de toda la humanidad.",
+        "pt-BR": "O mundo foi dominado por Titãs, criaturas gigantescas devoradoras de humanos! Os poucos sobreviventes viram sua civilização reduzida a um território protegido por muralhas, que foram capazes de manter a ameaça afastada por mais de cem anos. Mas tanto tempo de tranquilidade está prestes a ruir, com o ataque de um titã mais alto e poderoso do que a enorme muralha!\n\nHá muito tempo atrás, os humanos foram quase exterminados pelos Titãs. Seres humanoides gigantes que devoram as pessoas sem nenhum motivo aparente. Os poucos sobreviventes fugiram, levantaram muralhas de 50 metros para se protegerem desses seres e tentarem viver em paz… Porém, 100 anos depois, a humanidade começa a pagar por seus anos de paz: um titã colossal aparece, destruindo a muralha e dando início a um cenário de carnificina e destruição. É nesse momento em que as vidas de Eren, Mikasa e Armin serão mudadas para sempre. E assim começa uma batalha épica entre a raça humana e esses seres. A busca pela sobrevivência e o desejo de liberdade são o que movem a humanidade.\n\nA história do mangá aborda um mundo em que a humanidade vive em cidades protegidas por muros de 50 metros de altura para se defender das invasões externas dos temidos Titãs, criaturas gigantes com formato humano e que se alimentam apenas de seres humanos. Conforme a história avança, através dos 26 volumes já publicados atualmente, descobrem-se muitas verdades inquietantes sobre politicas e governos para o nascimento e desenvolvimento dos temidos Titãs.\n\nA edição portuguesa de \"Ataque dos Titãs\" traz um bónus: uma entrevista nunca antes publicada em português, com o autor Isayama. São três páginas em que ele responde às perguntas dos fãs japoneses. Além disso, tem também um desenho feito por ele em que mostra o ambiente de trabalho em que \"Ataque dos Titãs\" foi criado.",
+        "zh-Hant": "一個由巨人所掌控的世界。成為巨人食物的人類築起了巨大高聳的城牆，犧牲通往牆外的自由，換來防止對方的侵略。但是虛有其表的和平卻在足以跨越城牆的大巨人出現之下瓦解，一場絕望的戰爭就此開始。"
+      },
+      "cover": "https://uploads.mangadex.org/covers/304ceac3-8cdb-4fe7-acf7-2b6ff7a60613/29f82b1d-b37f-455a-b630-e42bccb1422a.jpg",
+      "people": [
+        {
+          "name": "Isayama Hajime",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "thriller"
+        },
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "theme",
+          "name": "survival"
+        },
+        {
+          "kind": "theme",
+          "name": "military"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "horror"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2009
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "048eed21-5e52-4936-9064-2331ab830965",
+          "relation": "other"
+        },
+        {
+          "ref": "0574b968-63da-467a-a41e-31a666817dca",
+          "relation": "other"
+        },
+        {
+          "ref": "06539daf-e44b-4a06-9793-dc9f6ba8dd55",
+          "relation": "other"
+        },
+        {
+          "ref": "0a4a9f8e-03f2-4ccd-8fbb-e87913d67f0e",
+          "relation": "other"
+        },
+        {
+          "ref": "0ac05896-01de-4a65-8418-fcaadc91c705",
+          "relation": "other"
+        },
+        {
+          "ref": "0c7cdcfd-69db-4b16-8a85-5a8bd7b02dce",
+          "relation": "other"
+        },
+        {
+          "ref": "14839ae8-9d2f-4fc4-a18d-54a424a67d9d",
+          "relation": "other"
+        },
+        {
+          "ref": "17362cb8-3fec-4826-9f8a-e022d8c825f3",
+          "relation": "other"
+        },
+        {
+          "ref": "182260eb-2052-4785-a001-9720cef8fd69",
+          "relation": "other"
+        },
+        {
+          "ref": "1cbc2b0d-bfdf-48ff-a7d9-b246b4cdae0f",
+          "relation": "other"
+        },
+        {
+          "ref": "2392c16f-ce2a-4680-8b08-4244899c6e1e",
+          "relation": "other"
+        },
+        {
+          "ref": "28bf5a49-bc30-4429-bdf7-96f0e213fa46",
+          "relation": "other"
+        },
+        {
+          "ref": "2a05af10-4156-40f1-865e-10dae6a913bc",
+          "relation": "other"
+        },
+        {
+          "ref": "30954fc3-c206-4978-baac-782d86f4692f",
+          "relation": "other"
+        },
+        {
+          "ref": "3608547d-6ade-4366-892e-47f1c07c2828",
+          "relation": "other"
+        },
+        {
+          "ref": "36614dc8-52f3-404f-b2d5-63957524ffec",
+          "relation": "other"
+        },
+        {
+          "ref": "3897cb14-8609-408a-87fe-eeefb9072227",
+          "relation": "other"
+        },
+        {
+          "ref": "390ad2fb-3709-45d4-957b-dba89427ff6f",
+          "relation": "other"
+        },
+        {
+          "ref": "3a224dc2-e250-4b71-9a2a-551fb46f492a",
+          "relation": "other"
+        },
+        {
+          "ref": "3de7d8ae-6411-4d3f-8181-d2baefe04516",
+          "relation": "other"
+        },
+        {
+          "ref": "3e736157-9d4d-4ff7-84ba-5ec1e787988a",
+          "relation": "other"
+        },
+        {
+          "ref": "40227558-62d2-49f7-9016-360da56bea51",
+          "relation": "other"
+        },
+        {
+          "ref": "405f6956-164e-4722-9f6e-035a379e84f9",
+          "relation": "other"
+        },
+        {
+          "ref": "4073743f-bbbb-40da-a52c-acaca6911ab7",
+          "relation": "other"
+        },
+        {
+          "ref": "429cf82b-b56b-4a22-a0ed-9d9ea08cae51",
+          "relation": "other"
+        },
+        {
+          "ref": "4a4eb4dd-14d4-4dde-93a8-da8bd8c1e51b",
+          "relation": "other"
+        },
+        {
+          "ref": "4ab48d44-4f61-4630-886d-fe9cf21f95e3",
+          "relation": "other"
+        },
+        {
+          "ref": "501e36d5-8f2c-4a72-b61a-24066f1cea12",
+          "relation": "other"
+        },
+        {
+          "ref": "51383b09-39fe-40db-a613-bb5303c27005",
+          "relation": "other"
+        },
+        {
+          "ref": "51e31bd3-958d-4550-8cd5-b82d1f23d9c9",
+          "relation": "other"
+        },
+        {
+          "ref": "5201f7c3-e3d8-40ab-a786-1d7904cda76c",
+          "relation": "other"
+        },
+        {
+          "ref": "5293d436-6c68-49c2-9733-23b30fcbe4de",
+          "relation": "other"
+        },
+        {
+          "ref": "54d2f0bc-0a37-4653-8d1a-6edd8c112324",
+          "relation": "other"
+        },
+        {
+          "ref": "55b1b454-e7f9-4a2a-aa63-610988579d47",
+          "relation": "other"
+        },
+        {
+          "ref": "564d4c66-19f4-4028-b36f-7cbc9d9468b8",
+          "relation": "other"
+        },
+        {
+          "ref": "592e44d9-20dd-4a45-99a9-65609b4a6b33",
+          "relation": "other"
+        },
+        {
+          "ref": "59b5d199-10b8-4cd3-8404-6b8437706267",
+          "relation": "other"
+        },
+        {
+          "ref": "5b8958fc-9f7e-4fea-90fa-71facc73a8c6",
+          "relation": "other"
+        },
+        {
+          "ref": "5c7fe209-d20b-47e1-8d55-45cc7c2145a6",
+          "relation": "other"
+        },
+        {
+          "ref": "5d88ad91-a32e-461d-9da6-3df955359565",
+          "relation": "other"
+        },
+        {
+          "ref": "5dc8d212-eda7-47ea-a1ab-8ff420ffa6d0",
+          "relation": "other"
+        },
+        {
+          "ref": "5f7fefb5-cf27-4f3c-8033-1856dd521452",
+          "relation": "other"
+        },
+        {
+          "ref": "5f82962a-4450-4562-92ef-e06684c3b570",
+          "relation": "other"
+        },
+        {
+          "ref": "60fe655f-2180-4017-a036-d46ec7a8500e",
+          "relation": "other"
+        },
+        {
+          "ref": "6264efab-ee7c-480b-9151-0e6f1a399e39",
+          "relation": "other"
+        },
+        {
+          "ref": "660f5e5b-0b85-4cd8-908f-fee25332ebd9",
+          "relation": "other"
+        },
+        {
+          "ref": "67239eca-d524-4c5c-b6e6-3f7c0a48f118",
+          "relation": "other"
+        },
+        {
+          "ref": "6a27d855-7970-4eef-a1fd-11f27a604021",
+          "relation": "other"
+        },
+        {
+          "ref": "6f3d704e-ad28-4fde-acd3-c36b07b29353",
+          "relation": "other"
+        },
+        {
+          "ref": "71b41d3b-a8f6-43cf-9777-47d7504fd7b4",
+          "relation": "other"
+        },
+        {
+          "ref": "738cb558-fe34-44e3-b77d-7ffe02ba1635",
+          "relation": "other"
+        },
+        {
+          "ref": "74f49a72-3d81-4760-a9ac-6c4cbae03277",
+          "relation": "other"
+        },
+        {
+          "ref": "765a5792-39a2-44c7-aec0-6fa9954dead6",
+          "relation": "other"
+        },
+        {
+          "ref": "79c35c57-3846-4c69-8c6d-a2116579927b",
+          "relation": "other"
+        },
+        {
+          "ref": "7e205249-2d25-4c3a-adf5-1c8cc7146688",
+          "relation": "other"
+        },
+        {
+          "ref": "81a391d4-15b0-42b0-9ffb-e40752ffebb8",
+          "relation": "other"
+        },
+        {
+          "ref": "823874e4-2d4a-4ce1-8d71-5953105c6741",
+          "relation": "other"
+        },
+        {
+          "ref": "84aecfbd-e5aa-40a5-ae28-8ef49ea6e43f",
+          "relation": "other"
+        },
+        {
+          "ref": "893e6c02-79d2-4661-9200-d5fe558a1b28",
+          "relation": "other"
+        },
+        {
+          "ref": "8e4e6280-b568-4de1-aa89-ca64a2d66670",
+          "relation": "other"
+        },
+        {
+          "ref": "918763f4-0e7a-4a3b-9b02-83e043419022",
+          "relation": "other"
+        },
+        {
+          "ref": "93eec60f-0232-4fd6-accf-cea698345c22",
+          "relation": "other"
+        },
+        {
+          "ref": "9431666a-2d56-4d86-bb24-6fec7f516bd3",
+          "relation": "other"
+        },
+        {
+          "ref": "959fed74-b49b-44e1-8ae2-f12a6eb60ba2",
+          "relation": "other"
+        },
+        {
+          "ref": "986a29e6-391c-4a9d-9b40-1b9c0d088f45",
+          "relation": "other"
+        },
+        {
+          "ref": "9889a324-87a8-4ed4-b404-daadf2851519",
+          "relation": "other"
+        },
+        {
+          "ref": "994878e3-5b07-4dc7-a5cc-bdb452847c71",
+          "relation": "other"
+        },
+        {
+          "ref": "9e4a9453-2124-44c1-a11d-42d56e60d979",
+          "relation": "other"
+        },
+        {
+          "ref": "a3e57507-60b3-4bb4-9e37-0336d5e47100",
+          "relation": "other"
+        },
+        {
+          "ref": "a594c62d-8b55-4dc3-b8c5-f75ec32b04dc",
+          "relation": "other"
+        },
+        {
+          "ref": "ad7069df-9fa1-4e2d-9dcc-76cc723f299f",
+          "relation": "other"
+        },
+        {
+          "ref": "af912262-b277-4d09-9dfb-b52c266ea366",
+          "relation": "other"
+        },
+        {
+          "ref": "b10dd436-9da1-4f5b-9145-1d07a4e92f7d",
+          "relation": "other"
+        },
+        {
+          "ref": "b469af69-cc5c-4a61-806f-cd90e2418c1f",
+          "relation": "other"
+        },
+        {
+          "ref": "b6c39018-50ff-4838-8a24-6413c519fab8",
+          "relation": "other"
+        },
+        {
+          "ref": "ba176c91-fe44-49c8-84da-6b99647880ee",
+          "relation": "other"
+        },
+        {
+          "ref": "be4b39f3-9f20-4233-884b-fdbf601e9f6e",
+          "relation": "other"
+        },
+        {
+          "ref": "c35e7935-46f0-4d1a-abd2-e6acd443b6ae",
+          "relation": "other"
+        },
+        {
+          "ref": "cf4edb2e-183c-48d7-8ce2-e0b4a62f149f",
+          "relation": "other"
+        },
+        {
+          "ref": "d2606f91-32c8-4b95-adfa-f0aac8b9aee7",
+          "relation": "other"
+        },
+        {
+          "ref": "d2d27f4f-dfab-47fa-90e6-66085c7ec28b",
+          "relation": "other"
+        },
+        {
+          "ref": "d3321be9-2156-441a-8bc8-74dd6e6785dd",
+          "relation": "other"
+        },
+        {
+          "ref": "d404f1f0-108a-40e8-ac83-d22c651e57b4",
+          "relation": "other"
+        },
+        {
+          "ref": "d5a3d9cb-b1ad-4ba1-9a92-a7569cb600f2",
+          "relation": "prequel"
+        },
+        {
+          "ref": "d90d56af-aeee-49f1-880d-ed5ab1ba9d94",
+          "relation": "other"
+        },
+        {
+          "ref": "da23612c-7855-42ef-ba9e-32635ad36dd1",
+          "relation": "other"
+        },
+        {
+          "ref": "dd266744-9121-4f77-83f3-4179cbef4a7d",
+          "relation": "other"
+        },
+        {
+          "ref": "e0bb39f8-642d-482d-9fa1-d504a2dc3079",
+          "relation": "other"
+        },
+        {
+          "ref": "e256b075-2b4d-4c8b-956b-4711e7f79be3",
+          "relation": "other"
+        },
+        {
+          "ref": "e369b04a-3472-4c4b-8a75-005adeed41d1",
+          "relation": "other"
+        },
+        {
+          "ref": "e87a635d-8a0d-4bfb-bd8d-9d77d9a536e8",
+          "relation": "other"
+        },
+        {
+          "ref": "ee8435ff-2a24-4a3d-ab60-3f87722c16eb",
+          "relation": "other"
+        },
+        {
+          "ref": "ef06d282-ccd4-4422-b959-a68c9d711333",
+          "relation": "other"
+        },
+        {
+          "ref": "f0c8818c-bf3b-4f44-a781-c664c69d69c8",
+          "relation": "other"
+        },
+        {
+          "ref": "f12db541-06f3-46bd-bb05-170fd8810535",
+          "relation": "other"
+        },
+        {
+          "ref": "f1c0267f-1812-4dd7-988b-da46a43ffce6",
+          "relation": "other"
+        },
+        {
+          "ref": "f294ae95-221b-4372-bff1-ebf5ad9d0029",
+          "relation": "other"
+        },
+        {
+          "ref": "f50a2cd1-edab-4e8c-bf45-f8641e392a09",
+          "relation": "other"
+        },
+        {
+          "ref": "f575087f-7c2f-4886-b64a-7065d838564a",
+          "relation": "other"
+        },
+        {
+          "ref": "f6b3e586-aa08-43c8-9294-4cd4d53af522",
+          "relation": "other"
+        },
+        {
+          "ref": "feaa2c8b-0232-4ec1-8c7d-90f4d2b68b88",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "de9e3b62-eac5-4c0a-917d-ffccad694381",
+      "title": {
+        "ja-Latn": "Real mo Tama ni wa Uso o Tsuku",
+        "ja": "現実(リアル)もたまには嘘をつく",
+        "en": "Sometimes Even Reality Is a Lie!",
+        "fr": "Sortir avec une gameuse",
+        "ru": "Тусоваться с девушкой-геймером",
+        "uk": "Іноді навіть реальність може бути оманливою",
+        "hi": "गेमर गर्ल के साथ घूमना",
+        "zh-Hans": "和喜欢游戏的朋友各种轶事",
+        "zh-Hant": "現實有時在撒謊",
+        "ko": "현실도 가끔은 거짓말을 한다",
+        "ta": "சில நேரங்களில் நிஜம் கூட பொய்!",
+        "it": "Avvolte anche la realta mente",
+        "vi": "Đi chơi cùng nữ game thủ"
+      },
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "現実もたまには嘘をつく"
+        },
+        {
+          "lang": "ja",
+          "text": "ゲーム好きの友達と色々する話"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Gemuzuki no Tomodachi to Iroiro suru Hanashi"
+        },
+        {
+          "lang": "ru",
+          "text": "Тусовка с девушкой-геймером"
+        },
+        {
+          "lang": "hi",
+          "text": "कभी कभी सच भी झूठ होता है!"
+        },
+        {
+          "lang": "zh-Hant",
+          "text": "和喜歡游戲的朋友各種軼事"
+        },
+        {
+          "lang": "ta",
+          "text": "கேமர் பெண்ணுடன் ஹேங் அவுட்"
+        },
+        {
+          "lang": "it",
+          "text": "Uscire con una ragazza gamer"
+        },
+        {
+          "lang": "it",
+          "text": "Uscire con un'amica gamer"
+        },
+        {
+          "lang": "vi",
+          "text": "Hẹn hò cùng nữ game thủ"
+        },
+        {
+          "lang": "en",
+          "text": "Sometimes Reality Lies Too"
+        },
+        {
+          "lang": "en",
+          "text": "Hanging Out with a Gamer Girl"
+        }
+      ],
+      "description": {
+        "en": "Kaoru Terasaki is a gamer who’s into MMORPGs, and he’s finally meeting up with someone he’s been friends with in-game for a long while—this time, offline and in person. He’s worried that his friend will be disappointed to see Kaoru is a guy, unlike his female character in the game. But he’s the one who’s in for a surprise when, instead of another guy, his friend turns out to be a cute girl, Nanami Osaka. On top of that, Nanami told her parents that she would be bringing a friend over—a female friend. Even worse, Nanami’s dad is the super overprotective type who won’t allow any guys near his daughter. There’s only one solution to this dilemma: Kaoru has to cross-dress as a girl! Will Kaoru’s efforts pay off in the end?! Will Kaoru and Nanami remain just friends, or will their time together IRL change everything? Follow their romantic-comedy adventures to find out!",
+        "fr": "Terazaki Kaoru est sur le point de rencontrer son ami en ligne, Nanami. Mais Nanami ne sait pas que Terazaki est en réalité un homme dans la vie réelle! Il sera certainement déçu et dégouté. Mais Terazaki va lui avoir aussi une surprise…",
+        "id": "Terazaki Kaoru akan bertemu dengan salah satu teman dari Game Online yang dia mainkan bernama Nanami. Namun, Nanami hanya tahu kalau Kaoru di dalam Game adalah karakter perempuan imut yang bernama Kaori, tapi dia tidak tahu kalau Kaoru di dunia nyata sebenarnya adalah seorang laki-laki.\n\nSaat bertemu dengannya nanti, Nanami pasti akan kecewa dan merasa sedikit aneh, namun… Ketika bertemu, Kaoru pun sontak ikut terkejut. Karena Nanami ternyata…",
+        "it": "Terazaki Kaoru sta per incontrare il suo amico di internet, Nanami. Ma Nanami non sa che Terazaki è un ragazzo nella realta! Con questo Nanami Potrebbe rimanerci delusa o forse trovarlo strano (considerando che l' avatar di Kaoru è femminile), ma ciò che il ragazzo non sa, è che riceverà una sorpresa a sua volta…",
+        "ja": "友達以上、恋人未満のふたりが繰り広げるハイテンションラブコメディ!\n\nゲーム好きな男の子、薫はネットゲームで知り合った男性と駅で待ち合わせ。女性キャラを使っていたせいで女の子だと勘違いされていることを心配する薫だが、待ち合わせ場所にやってきたのはかわいい女の子で……?",
+        "pt": "Terazaki Kaoru está prestes a encontrar seu amigo de internet, Nanami. Mas Nanami não sabe que ele é um cara na vida real! ele pode se decepcionar ou ao menos achar estranho (considerando que seu avatar é feminino), mas Terazaki está prestes a ter uma surpresa…",
+        "ru": "Заядлый геймер Каору Тэрадзаки собирается встретиться с подругой Нанами, с которой познакомился в онлайн-игре. До этого они не виделись в реальной жизни, так что Нанами не знает, что, хотя в игре Тэрадзаки использовал женского персонажа, в реальной жизни он — парень. Каору убеждён, что Нанами наверняка будет разочарована этим фактом, но его ждёт сюрприз...\n\n(Source: shikimori)",
+        "uk": "Каору Теразакі — геймер, котрий захоплюється MMORPG, там він знайшов друга, з котрим товаришував протягом досить тривалого проміжку часу. І ось настав час зустрітися з ним особисто – поза межами онлайн. Та все не так просто, як здавалося на перший погляд, так як Каору грав під дівочим аватаром, його товариш вважає, що той – дівчина. Каору знаходиться у тривожному передчутті, що як його друг буде розчарований? Ба більше, на нього також чекав сюрприз – замість іншого хлопця, його другом виявляється симпатична дівчина – Нанамі Осака. До того ж, Нанамі заздалегідь попередила батьків, що приведе з собою друга – подругу. Ситуація ускладняється тим, що у Нанамі занадто турботливий тато, котрий віддубасить кожного хлопця, котрий посміє наблизитися до його доньки. Ця дилема має лише одне рішення: Каору треба переодягтися в дівчину! Чи окупляться зрештою зусилля Каору?! Чи залишаться Каору та Нанамі просто друзями, чи час, який вони провели у реальному житті разом, все змінить? Слідкуйте за їхніми романтичними пригодами, щоб дізнатися!",
+        "pt-BR": "Terazaki Kaoru está prestes a encontrar seu amigo de internet, Nanami. Mas Nanami não sabe que ele é um cara na vida real! ele pode se decepcionar ou ao menos achar estranho (considerando que seu avatar é feminino), mas Terazaki está prestes a ter uma surpresa…"
+      },
+      "cover": "https://uploads.mangadex.org/covers/de9e3b62-eac5-4c0a-917d-ffccad694381/cb70a9ca-a789-4a9e-b7c1-2038686bd388.jpg",
+      "people": [
+        {
+          "name": "Niichi",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "video games"
+        },
+        {
+          "kind": "theme",
+          "name": "crossdressing"
+        },
+        {
+          "kind": "format",
+          "name": "doujinshi"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "doujinshi",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "1842edae-da80-435d-bfbf-1eafb8c910b3",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "237d527f-adb5-420e-8e6e-b7dd006fbe47",
+      "title": {
+        "en": "Kaiju No. 8",
+        "ja": "怪獣８号",
+        "ja-Latn": "Kaijuu 8-gou",
+        "fr": "Kaiju n°8",
+        "ru": "Кайдзю No. 8",
+        "es": "Kaiju 8",
+        "uk": "Кайджю №8",
+        "vi": "Quái vật Số 8"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Monster #8"
+        },
+        {
+          "lang": "ru",
+          "text": "Монстр № 8"
+        },
+        {
+          "lang": "es",
+          "text": "Kaiju Nº8"
+        }
+      ],
+      "description": {
+        "en": "Kafka hopes to one day keep his pact with his childhood friend Mina to join the Japan Defense Force and fight by her side. But while she’s out neutralizing kaiju as Third Division captain, Kafka is stuck cleaning up the aftermath of her battles. When a sudden rule change makes Kafka eligible for the Defense Force, he decides to try out for the squad once more. There's just one problem. He's made the Defense Force's neutralization list under the code name Kaiju No. 8.\n\nLinks:\n- Alternative Official English - Viz",
+        "es": "Japón tiene la mayor tasa de incidencias por ataques de Kaijus de todo el mundo. Los Kaijus irrumpen continuamente y sin piedad en las vidas cotidianas de la gente. Kafka Hibino, que siempre quiso ser un miembro de las Fuerzas de Defensa, actualmente trabaja como limpiador de cadáveres de Kaijus.\nSin embargo, un día, una misteriosa criatura convierte a Kafka en un Kaiju, y las Fuerzas de Defensa de Japón, encargados de derrotar a estos monstruos, le identificaron con el nombre clave de “Kaiju N.8”.",
+        "fr": "Enfant, Kafka Hibino rêvait d’intégrer les Forces de Défense pour combattre ces terribles ennemis, mais après de nombreux échecs à l’examen d’entrée, ce trentenaire travaille à nettoyer les rues de leurs encombrants cadavres. Jusqu’au jour où une mystérieuse créature s’introduit dans son organisme et le métamorphose en une entité surpuissante mi-humaine, mi-kaiju. Son nouveau nom de code : “Kaiju n° 8” !\n\nMaison d'édition FR : Kazé / Crunchyroll",
+        "it": "Un uomo, infelice del lavoro che deve fare per il resto della sua vita, rimane coinvolto in un evento inaspettato…!\nSi è trasformato in un kaiju, una creatura mostruosa, che gli darà un'altra opportunità per raggiungere ciò che ha sempre sognato!",
+        "ja": "怪獣発生率が世界屈指の日本。この国は、容赦なく怪獣が日常を侵していた。かつて防衛隊員を目指していたが、今は怪獣専門清掃業で働く日比野カフカ。ある日カフカは、謎の生物によって、身体が怪獣化、怪獣討伐を担う日本防衛隊からコードネーム「怪獣8号」と呼ばれる存在になる。",
+        "ru": "Некоторые люди проживают серую жизнь, так и не пережив ничего захватывающего. Но нашему герою вроде бы повезло: хоть он и был недоволен работой, которой ему пришлось заниматься, случается кое-что неожиданное. Он превращается в кайдзю — чудовищное существо, и теперь получает шанс не просто изменить свою жизнь, а достичь всего, о чём он когда-либо мечтал!",
+        "tr": "Yapmak zorunda olduğu işinde pek de memnun olmayan bir adam beklenmedik olaylara karışır..! Bir Kaiju'ya, dehşet verici korkunç, muazzam bir yaratığa dönüşür. Peki ya bu, uzun zamandır hayal ettiği şeylere sonunda kavuşabileceği fırsatıysa..?.",
+        "vi": "Trong một tương lai xa, thế giới tràn ngập những con quái vật khổng lồ cực kì nguy hiểm gọi là các Kaiju. Trong số các nước, Nhật Bản là quốc gia chịu ảnh hưởng từ các Kaiju nhiều nhất nên họ đã lập nên một lực lượng phòng vệ gồm những người có thể chất vượt trội. Bằng cách sử dụng bộ giáp đặc chế từ cơ của các Kaiju cùng nhiều vũ khí hạng nặng khác, lực lượng phòng vệ chính là bức tường phòng hộ mạnh mẽ nhất của Nhật Bản trước các Kaiju.\nTrong thời đại này, ngoài việc chống quái vật, việc dọn dẹp xác những Kaiju khổng lồ cũng là vấn đề cấp thiết nhằm bảo vệ người dân, duy trì nhịp sống xã hội. Nhiều công ty dọn xác quái vật đã được lập nên với nhiệm vụ dọn xác Kaiju cũng như thu nhặt những bộ phận có ích cho việc nghiên cứu, chế tạo vũ khí.",
+        "pt-BR": "Um homem, descontente com o trabalho que teve na vida, está envolvido em um evento inesperado...! Ele se torna um Kaijuu, uma criatura monstruosa, dando-lhe uma nova chance de alcançar o que ele sempre sonhou!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/237d527f-adb5-420e-8e6e-b7dd006fbe47/f48790fc-547c-4a10-8bef-56a373ddbb1c.jpg",
+      "people": [
+        {
+          "name": "Matsumoto Naoya",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "martial arts"
+        },
+        {
+          "kind": "theme",
+          "name": "military"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "aliens"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2020
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "71763dfb-8b85-4a74-92df-dfe46478fc5d",
+          "relation": "other"
+        },
+        {
+          "ref": "78e3cb6e-8673-4623-84b3-c5e459200ce5",
+          "relation": "other"
+        },
+        {
+          "ref": "99702595-c400-4e42-90e1-fe7f675fc380",
+          "relation": "other"
+        },
+        {
+          "ref": "e768f64d-6fb6-419e-ad05-2fe7d4909bf5",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "80c4c4bc-be9c-400a-8cc0-57b1d0b8a87f",
+      "title": {
+        "ja-Latn": "Hige o Soru. Soshite Joshikousei o Hirou.",
+        "es-419": "Me afeité la barba. Y luego recogí a una colegiala.",
+        "ru": "Я побрился. Затем привёл старшеклассницу домой.",
+        "ja": "ひげを剃る。そして女子高生を拾う。",
+        "en": "Higehiro: After Being Rejected, I Shaved and Took in a High School Runaway",
+        "ar": "حلقت فجلبت فتاة مدرسة ثانوية إلى المنزل",
+        "th": "โกนหนวดไปทำงาน แล้วกลับบ้านมาพบเธอ",
+        "zh-Hans": "剃须，然后捡到女高中生",
+        "zh-Latn": "Tì xū, ránhòu jiǎn dào nǚ gāozhōng shēng",
+        "vi": "Cạo Râu Xong, Tôi Nhặt Gái Về Nhà"
+      },
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "ひげひろ"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Higehiro"
+        },
+        {
+          "lang": "en",
+          "text": "I Shaved. Then I Brought a High School Girl Home."
+        }
+      ],
+      "description": {
+        "en": "Yoshida was swiftly rejected by his crush of 5 years. On his way home after drinking his sorrows away, he saw a high school girl sitting on the street. \"I'll let you do it with me, so let me stay\". \"Don't even joke about something like that\". And so, the story of living with the high school girl Sayu began. The slice-of-life romance story between a runaway high school girl and a 26 year old salaryman ensues.",
+        "es": "Yoshida fue rápidamente rechazado por su amor de 5 años. En su camino a casa después de consumir sus penas, vio a una chica de secundaria sentada en la calle. \"Te dejaré hacerlo conmigo, así que déjame quedarme\". \"No bromees con algo así\". Y así comenzó la historia sobre la convivencia con la chica de secundaria, Sayu. La romántica historia de la vida entre una colegiala fugitiva y un asalariado de 26 años comienza.",
+        "fr": "Après l’avoir aimée pendant cinq ans, Yoshida est rejeté par sa supérieure. En rentrant chez lui après avoir bu pour oublier sa tristesse, il tombe sur une lycéenne assise par terre. « Je te laisserai le faire avec moi, si tu me laisses rester chez toi. » « Ne dis pas des choses comme ça, même pour plaisanter. » C’est ainsi que commence l’histoire de Sayu la lycéenne fugueuse avec Yoshida, un employé banal de 26 ans.",
+        "ru": "Йошиду поспешно отвергла девушка, в которую он был влюблён 5 лет. Утопив своё горе в алкоголе, по дороге домой он встречает старшеклассницу на улице. \"Я разрешу вам сделать это со мной, так что позвольте мне остаться у вас\". \"Даже шутить не смей о чём-то подобном\". Так и началась эта история про жизнь с старшеклассницей Саю. Повседневная романтическая комедия между сбежавшей из дома старшеклассницей и 26-летним служащим.",
+        "pt-BR": "Desolado e bêbado, Yoshida, um empregado de 26 anos, deparou-se com uma estudante do ensino médio que havia saído de casa quando voltou do bar. \"Ei você. JK O que diabos você está fazendo aqui? Vá para casa agora. \"Tio, me deixe ficar em sua casa esta noite. Você podemos fazer \"isso\" se me deixar ficar.\" \"Se você disse em tom de brincadeira, não é engraçado.\" \"Não estou brincando. Está tudo bem por mim.\" \"Então deixe-me dizer-lhe, não tenho interesse em pirralhas.\" \"Hmm? Então, apenas me deixe ficar\"."
+      },
+      "cover": "https://uploads.mangadex.org/covers/80c4c4bc-be9c-400a-8cc0-57b1d0b8a87f/a0e289f6-2cb1-4886-bbfe-aa76dede0a77.jpg",
+      "people": [
+        {
+          "name": "Shimesaba (しめさば )",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Adachi Imaru",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "theme",
+          "name": "office workers"
+        },
+        {
+          "kind": "theme",
+          "name": "harem"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "a4fc1b66-17e2-416c-a2b2-80899ba78214",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "789642f8-ca89-4e4e-8f7b-eee4d17ea08b",
+      "title": {
+        "en": "Demon Slayer: Kimetsu no Yaiba",
+        "es": "Guardianes De La Noche",
+        "fr": "Les Rôdeurs de la Nuit",
+        "ru": "Клинок, рассекающий демонов",
+        "id": "ดาบพิฆาตอสูร เล่ม",
+        "zh-Hant": "滅鬼之刃",
+        "zh-Hans": "灭鬼之刃",
+        "ja": "鬼滅の刃",
+        "ko": "귀멸의 칼날",
+        "ar": "قاتل الشياطين",
+        "sq": "Shpata e shaktërrimit të demonit",
+        "ka": "დემონების მკვეთი ხმალი",
+        "vi": "Thanh Gươm Diệt Quỷ",
+        "ja-Latn": "Kimetsu no Yaiba"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Demon Slayer"
+        },
+        {
+          "lang": "zh-Hant",
+          "text": "鬼滅之刃"
+        },
+        {
+          "lang": "zh-Hans",
+          "text": "鬼灭之刃"
+        },
+        {
+          "lang": "en",
+          "text": "Blade of Demon Destruction"
+        },
+        {
+          "lang": "vi",
+          "text": "Lưỡi Gươm Diệt Quỷ"
+        }
+      ],
+      "description": {
+        "en": "Since ancient times, rumors have abounded of man-eating demons lurking in the woods. Because of this, the local townsfolk never venture outside at night. Legend has it that a demon slayer also roams the night, hunting down these bloodthirsty demons.\nEver since the death of his father, Tanjirou has taken it upon himself to support his mother and five siblings. Although their lives may be hardened by tragedy, they've found happiness. But that ephemeral warmth is shattered one day when Tanjirou finds his family slaughtered and the lone survivor, his sister Nezuko, turned into a demon. Adding to this sorrow, a demon hunter named Tomioka Giyuu arrived and was about to finish Nezuko off, but to his surprise she and Tanjiro started to protect each other. Seeing this oddity and Tanjiro's promising fighting skills, Giyuu decides to send them to his old mentor to be trained.\nSo begins Tanjiro's life as a demon hunter, bound on a quest to cure his sister and find the one who murdered his entire family.\n\nAlternative English: MANGA Plus",
+        "ru": "Танджиро - старший сын в семье, потерявшей кормильца. Однажды он уходит в другой город, чтобы продать древесный уголь, но в конце концов остаётся на ночь в чужом доме, вместо того, чтобы идти домой. А всё из-за слухов о демоне, который разгуливает в горах под покровом темноты. Утром парень вернётся домой живым и невредимым… Но его ждут ужасные известия.",
+        "vi": "Thanh Gươm Diệt Quỷ còn có tên gọi khác là Lưỡi Gươm Diệt Quỷ hay Yaiba Kimetsu. Phim Thanh Gươm Diệt Quỷ: Kimetsu No Yaiba. Vào thời xa xưa, có một truyền thuyết về những con quỷ ăn thịt người luôn lãng vãng trong cánh rừng sâu. Vì điều này, người dân trong làng không bao giờ đi ra ngoài vào trời tối. Truyền thuyến cũng kể rằng có một Sát Quỷ Nhân luôn xuất hiện vào ban đêm để tiêu diệt những con quỷ khát máu này. Đối với chàng trai trẻ Tanjiro, câu chuyện dân gian ấy đã trở thành hiện thực cay đắng mà cậu phải hứng chịu...Sau khi cha cậu qua đời, Tanjiro luôn cố gắng hết sức để trở thành trụ cột trong gia đình. Dù cuộc sống vất vả, cực khổ, những gia đình của cậu vẫn luôn ngập tràn hạnh phúc. Nhưng niềm hạnh phúc ấy cũng không kéo dài lâu được. Một ngày nọ, khi Tanjiro trở về, cậu phát hiện gia đình mình đã bị sát hại dã man, và chỉ có một người duy nhất sống sót, đó là em gái Nezuko của cậu. Nhưng bi kịch thay, Nezuko đã trở thành con quỷ đáng sợ. Tuy nhiên, cô vẫn còn giữ một chút nhân tính. Đó là thời điểm bắt đầu cuộc chiến đơn độc của Tanjiro, tiêu diệt quỷ và tìm cách biến em gái mình trở lại làm người."
+      },
+      "cover": "https://uploads.mangadex.org/covers/789642f8-ca89-4e4e-8f7b-eee4d17ea08b/60530e72-f76f-45d5-b6f9-f95e05058fc3.png",
+      "people": [
+        {
+          "name": "Gotouge Koyoharu",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "historical"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "martial arts"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2016
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "049f4ad7-7d6f-48b6-9db7-c0857c94c2e9",
+          "relation": "other"
+        },
+        {
+          "ref": "1202a775-9c92-4fcf-bc0b-38acae993f6e",
+          "relation": "other"
+        },
+        {
+          "ref": "19817564-b244-43ab-acca-df217c52ca58",
+          "relation": "other"
+        },
+        {
+          "ref": "23016da7-82f2-4ebf-9d9f-124afe466670",
+          "relation": "other"
+        },
+        {
+          "ref": "2adac7c4-ea0e-4263-881a-b841bf43427c",
+          "relation": "other"
+        },
+        {
+          "ref": "2bc81d93-fa49-4574-a964-7add794767a1",
+          "relation": "other"
+        },
+        {
+          "ref": "2d5e2462-e22a-4ee2-8893-7e3958dcc952",
+          "relation": "other"
+        },
+        {
+          "ref": "2d77f59b-b776-433f-a8a9-b3656004e0d7",
+          "relation": "other"
+        },
+        {
+          "ref": "3177ab26-84c3-4209-ae66-2bce15ed1032",
+          "relation": "other"
+        },
+        {
+          "ref": "3635c849-5b99-4cd2-832f-690c8fb437c1",
+          "relation": "other"
+        },
+        {
+          "ref": "3895fccb-0f92-42dc-b81e-02e441a1aac8",
+          "relation": "other"
+        },
+        {
+          "ref": "38d09cf4-f7c9-41c2-807b-2600e8125e00",
+          "relation": "other"
+        },
+        {
+          "ref": "4578c5bb-0830-4f89-9e54-fa0a59c2cd3f",
+          "relation": "other"
+        },
+        {
+          "ref": "4ac3a809-b0d9-4922-99c4-6f7ac82e7026",
+          "relation": "other"
+        },
+        {
+          "ref": "4cf9b3e6-8e9a-4236-8f25-8f647d36765c",
+          "relation": "other"
+        },
+        {
+          "ref": "4fcab71f-d346-48eb-8a92-e5e2b0f56c3f",
+          "relation": "other"
+        },
+        {
+          "ref": "502583b9-adf5-4362-bc67-94390fe667b3",
+          "relation": "other"
+        },
+        {
+          "ref": "56c635a2-eea6-486f-b5c6-e9c13202546c",
+          "relation": "other"
+        },
+        {
+          "ref": "5bfa324e-318a-482e-8a13-77029469e669",
+          "relation": "other"
+        },
+        {
+          "ref": "60a7bdfb-48b2-48f9-936b-d52d8dc9b6e3",
+          "relation": "other"
+        },
+        {
+          "ref": "62040a44-0935-46b7-a691-5ae5833af0ae",
+          "relation": "other"
+        },
+        {
+          "ref": "6cd76fc2-7f74-4a73-b7a4-d4e4364bcdd4",
+          "relation": "other"
+        },
+        {
+          "ref": "7015958e-31c8-44a5-8263-3db8dce5ea36",
+          "relation": "other"
+        },
+        {
+          "ref": "75079148-e8fc-4b39-b07e-607b0c5a50d9",
+          "relation": "other"
+        },
+        {
+          "ref": "7d78b4d9-d8a9-4663-90e5-35626118b2b5",
+          "relation": "other"
+        },
+        {
+          "ref": "7e19c079-3a9d-4f61-88e7-b9c72eb69705",
+          "relation": "other"
+        },
+        {
+          "ref": "8f62ca8d-dc68-4123-bfa6-1e9d025afa49",
+          "relation": "other"
+        },
+        {
+          "ref": "905e8c2d-5232-4555-b1af-d9c4bd6180da",
+          "relation": "other"
+        },
+        {
+          "ref": "93544e34-44cc-4561-94af-3de15e0d7267",
+          "relation": "other"
+        },
+        {
+          "ref": "93871747-a462-463a-a945-9960aeb0df26",
+          "relation": "other"
+        },
+        {
+          "ref": "93f6e4e5-1e3c-4e93-9690-841fdaa02a9a",
+          "relation": "other"
+        },
+        {
+          "ref": "9d212622-9a79-4497-840f-a7f787283a57",
+          "relation": "other"
+        },
+        {
+          "ref": "9f8f8709-7c3a-4a0f-b6de-569a8015318a",
+          "relation": "other"
+        },
+        {
+          "ref": "9fecbee0-370c-4c20-a54b-32fe40854b14",
+          "relation": "other"
+        },
+        {
+          "ref": "a2159ddf-9c28-4eb5-87e6-5f3d760de1c3",
+          "relation": "other"
+        },
+        {
+          "ref": "a350bd7f-127b-466c-8020-31327a1567fd",
+          "relation": "other"
+        },
+        {
+          "ref": "a70997d0-8780-42c1-bb6a-bcb71ea465fd",
+          "relation": "other"
+        },
+        {
+          "ref": "ae6258b4-6482-48c0-9e6a-2b293d79cb3c",
+          "relation": "other"
+        },
+        {
+          "ref": "b0962a0c-cc0f-4be0-b0ef-f68b93592f28",
+          "relation": "other"
+        },
+        {
+          "ref": "b22fb8e5-78d5-48cd-ae65-38856381c619",
+          "relation": "other"
+        },
+        {
+          "ref": "b24789af-2846-4e9c-822d-cca9efc40d31",
+          "relation": "other"
+        },
+        {
+          "ref": "b592c2f3-ffb1-46c7-9f74-9f43c6f931d6",
+          "relation": "other"
+        },
+        {
+          "ref": "b7ec82e5-6dfa-4e93-be33-ae1b1e137a5d",
+          "relation": "other"
+        },
+        {
+          "ref": "bc58d60e-9b1b-4e08-a1b8-3b264a794980",
+          "relation": "other"
+        },
+        {
+          "ref": "c118add8-9920-43e9-820f-6dc9042a636c",
+          "relation": "other"
+        },
+        {
+          "ref": "c3d79282-0f81-4805-ae4d-33f7c78ed332",
+          "relation": "other"
+        },
+        {
+          "ref": "c8827111-00d4-4133-b8d3-9b7720bf6863",
+          "relation": "other"
+        },
+        {
+          "ref": "cbb1cc57-ff2f-4240-a80a-60e54cc3fd96",
+          "relation": "other"
+        },
+        {
+          "ref": "cc600f4e-741f-4b49-bfb3-831b194c467a",
+          "relation": "other"
+        },
+        {
+          "ref": "cdeb0798-cab2-49d3-a861-640d5e18ff5b",
+          "relation": "other"
+        },
+        {
+          "ref": "d6b7ec86-6989-4b16-8c4c-596684762ac0",
+          "relation": "other"
+        },
+        {
+          "ref": "de684fbc-0972-4fef-9e58-40cbe70a3e93",
+          "relation": "other"
+        },
+        {
+          "ref": "df9db16c-4df6-4d97-8844-77b960514904",
+          "relation": "other"
+        },
+        {
+          "ref": "dfd1e3a8-0cf6-4796-bade-a3f6d80847d4",
+          "relation": "other"
+        },
+        {
+          "ref": "e1c8194a-f3df-4954-b755-98c214098cea",
+          "relation": "other"
+        },
+        {
+          "ref": "e460e77b-c73a-4e7c-8240-4ee20288e928",
+          "relation": "other"
+        },
+        {
+          "ref": "e70dbfc8-68e7-4a2f-b1d7-f28c1dcf5df9",
+          "relation": "other"
+        },
+        {
+          "ref": "ee281951-a1fe-4f02-84ee-cb0af6cdd79e",
+          "relation": "other"
+        },
+        {
+          "ref": "ef8acdd2-8732-48b3-a383-5bfbc3edc334",
+          "relation": "other"
+        },
+        {
+          "ref": "f25a8b44-0ee1-4025-8c81-f996d887649c",
+          "relation": "other"
+        },
+        {
+          "ref": "f63f49c3-ed28-44ab-bdc9-1c726bceb96c",
+          "relation": "other"
+        },
+        {
+          "ref": "fa3fbc48-88a6-4a9e-be84-c916ae6b07ea",
+          "relation": "other"
+        },
+        {
+          "ref": "fafb44a7-73b8-4a21-87dd-236617b2c0b3",
+          "relation": "other"
+        },
+        {
+          "ref": "fb70f4f3-07f4-47ef-bc7c-b8cb92ea8649",
+          "relation": "other"
+        },
+        {
+          "ref": "fd83f12a-4743-4b9b-ab61-50ae5b6dc7b2",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "af38f328-8df1-4b4c-a272-e737625c3ddc",
+      "title": {
+        "ja-Latn": "Senpai ga Uzai Kouhai no Hanashi",
+        "ja": "先輩がうざい後輩の話",
+        "el": "Ο Senpai Μου Είναι Ενοχλητικός",
+        "pt-BR": "Meu Senpai é Irritante",
+        "ro": "Senpai-ul meu este enervant",
+        "tr": "Senpai'si Uyuz Kouhai'nin Hikayesi",
+        "uk": "Мій семпай дратує",
+        "vi": "Lão Senpai phiền phức của tôi",
+        "en": "My Senpai is Annoying"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Senpai ga Urusai Kouhai no Hanashi"
+        },
+        {
+          "lang": "en",
+          "text": "A Story About A Junior Who's Annoyed By Her Senior"
+        }
+      ],
+      "description": {
+        "en": "Futaba Igarashi is a diminutive office lady who finds that her towering and boisterous work senpai Harumi Takeda always gets in her hair, but he always has her back, he always keeps her company, and she starts noticing that her heart is slowly veering towards him…\n\nWon 1st place in the 2018 Next Manga Awards Web Category.\n\n+++ Difference to volumes\nPixiv/Twitter (Web) to volume mapping:\n| Web Ch. | Volume Ch. | Change | Difference\n| :--- | :--- | :--- | :--- |\n| 64 | v.4 64 | | 0 |\n| 65 | v.4 64.5 | - | 1 |\n| 66 | v.4 65 | | 1 |\n| 79 | v.4 77.5 | - | 2 |\n| 146.5 | v. 5. 145 | + | 1 |\n| 149.5 | v. 8 149 | + | 0 |\n| 150.5 | v. 8 151 | + | 1 |\n| 153.5 | v. 8 155 | + | 2 |\n| 154.5 | v. 8 157 | + | 3 |\n+++",
+        "fr": "Futaba Igarashi est une petite employée de bureau qui trouve que son imposant et turbulent collègue Harumi Takeda lui met toujours des bâtons dans les roues, mais il la soutient toujours, il lui tient toujours compagnie, et elle commence à remarquer que son cœur est lentement en train de pencher vers lui...",
+        "ja": "ちょっぴりガサツだけど面倒見のいい先輩・武田と、そんな彼に素直になれない（？）後輩・五十嵐。\n\n今日も五十嵐は武田をうざいと思いつつ、本当はまんざらでもなかったりやっぱり本当にうざいときもあったりと自覚のない二人の微妙な距離感にもだえちゃうことまちがいなし！",
+        "uk": "Іґараші - працьовита молода офісна жінка. Такеда - семпай з роботи, нервує її постійно - і все ж вона стає все ближче до нього. Кожен день наповнений комічними невдачами та романтичними моментами, коли Іґараші намагається збалансувати роботу, життя та кохання.",
+        "pt-BR": "Igarashi é uma jovem esforçada que trabalha em um escritório. Takeda, o senpai acima dela no trabalho, a irrita constantemente - e ainda assim ela se encontra cada vez mais próxima dele. Todos os dias são repletos de contratempos cômicos e momentos românticos enquanto Igarashi tenta equilibrar trabalho, vida e amor."
+      },
+      "cover": "https://uploads.mangadex.org/covers/af38f328-8df1-4b4c-a272-e737625c3ddc/a3673b0d-7bab-42ff-aab0-c4c54c9fc563.jpg",
+      "people": [
+        {
+          "name": "Shiro Manta",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "office workers"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        },
+        {
+          "kind": "demographic",
+          "name": "shoujo"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2017
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "3d46bc72-c743-487f-ac44-b5e6b12f616e",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "73bc69fa-9ba9-4533-a243-ebc11651339f",
+      "title": {
+        "en": "The Villainess Turns the Hourglass",
+        "ko": "악녀는 모래시계를 되돌린다",
+        "ko-Latn": "Agnyeoneun Molaesigyeleul Doedollinda",
+        "fr": "La vilaine retourne le sablier",
+        "es": "La villana retrocede el reloj de arena",
+        "id": "Penjahat Membalikkan Jam Pasir",
+        "ru": "Злодейка, перевернувшая песочные часы",
+        "ja": "悪女は砂時計をひっくり返す",
+        "zh-Hans": "时光沙漏·逆转命运的少女",
+        "zh-Hant": "惡女翻轉時光沙漏",
+        "th": "ย้อนเวลากลับมาร้าย",
+        "uk": "Лиходійка перевертає пісочний годинник",
+        "mn": "Элсэн цаг хадгалагч хорон санаатан",
+        "hu": "A gazemberség megfordítja a homokórát"
+      },
+      "altTitles": [
+        {
+          "lang": "ko-Latn",
+          "text": "Agnyeo'neun Moraesi'gye'reul Dwedollinda"
+        },
+        {
+          "lang": "en",
+          "text": "The Villainess Reverses the Hourglass"
+        },
+        {
+          "lang": "id",
+          "text": "Penjahat wanita membalikkan jam pasir"
+        },
+        {
+          "lang": "ru",
+          "text": "Песочные часы злодейки"
+        },
+        {
+          "lang": "zh-Hans",
+          "text": "恶女翻转时光沙漏"
+        },
+        {
+          "lang": "zh-Hans",
+          "text": "反派女主的时间沙漏"
+        },
+        {
+          "lang": "uk",
+          "text": "Лиходійка, що перевернула пісочний годинник"
+        },
+        {
+          "lang": "fr",
+          "text": "L'antagoniste retourne le sablier"
+        }
+      ],
+      "description": {
+        "de": "Nachdem ihre Mutter niederen Standes einen Grafen heiratete, genoss Aria ein Leben voller Luxus während sie ihre vornehme Stiefschwester Mielle schikanierte. Einige Jahre später steht Aria kurz vor ihrer Hinrichtung, als Mielle verrät, dass sie Aria auf gemeine Weise dazu gebracht hat, diesen schlechten Ruf aufzubauen, der sie letztendlich an den Pranger gebracht hat. Gerade als Aria sich verzweifelt wünscht, sie könnte ihr Schicksal ändern, sieht sie eine merkwürdige Sanduhr, die sie zurück in die Vergangenheit führt. Jetzt kann Aria Mielle zerstören, indem sie ihre eigene Taktik gegen sie anwendet. Wie eine wahre Schurkin. Die Kraft der Sanduhr ist auf ihrer Seite ... Kann Aria Mielle wirklich alles nehmen oder werden ihre Handlungen die Vergangenheit auf eine Weise verändern, die sie sich selbst nicht hätte vorstellen können? Der Comic zum Hit-Roman.",
+        "en": "With the marriage of her prostitute mother to the Count, Aria’s status in society skyrocketed immediately. After leading a life of luxury, Aria unfairly meets death because of her sister Mielle’s schemes. And right before she dies, she sees an hourglass fall as if it were a fantasy. And just like that, she was miraculously brought back to the past.\n\n“I want to become a very elegant person, just like my sister, Mielle.”\n\nIn order to face the villainess, she must become an even more wicked villainess. This was the new path Aria chose to take revenge on Mielle who murdered both her and her mother.\n\nAfter her lowly mother married a count, Aria enjoyed a life full of luxury while harassing her gentle stepsister Mielle. Several years later, Aria is about to be executed when Mielle reveals that she wickedly tricked Aria into building the bad reputation that ultimately brought her to the scaffold. Just as Aria desperately wishes she could change her fate, she sees a curious hourglass that takes her back into the past.\n\nNow, Aria can destroy Mielle by using her own tactics against her like a true villainess. The power of the hourglass is on her side...\n\nCan Aria take everything from Mielle, or will her actions change the past in ways she couldn't have imagined? Based on the hit novel.",
+        "hu": "Miután alázatos édesanyja hozzáment egy grófhoz, Aria luxussal teli életet élt, miközben szelíd mostohatestvérét, Mielle-t zaklatta. Néhány évvel később Aria kivégzése előtt áll, amikor Mielle felfedi, hogy gonosz módon rávette Ariát, hogy építse azt a rossz hírnevet, amely végül az állványhoz juttatta. Ahogy Aria kétségbeesetten szeretné, ha megváltoztathatná a sorsát, egy furcsa homokórát lát, amely visszarepíti a múltba. Most Aria elpusztíthatja Mielle-t, ha saját taktikáját alkalmazza ellene, mint egy igazi gazember. A homokóra ereje az ő oldalán áll... Aria mindent elvehet Mielle-től, vagy tettei olyan módon változtatják meg a múltat, ahogyan azt elképzelni sem tudta?",
+        "id": "Dengan perkawinan ibu pelacurnya dengan Count, status Aria di masyarakat langsung meroket. Setelah menjalani kehidupan yang mewah, Aria secara tidak adil menemui ajalnya karena rencana adik perempuannya Mielle. Dan tepat sebelum dia meninggal, dia melihat jam pasir jatuh seolah-olah itu sebuah fantasi. Dan begitu saja, dia secara ajaib dibawa kembali ke masa lalu. “Aku ingin menjadi orang yang sangat elegan, seperti adikku, Mielle.” Untuk menghadapi penjahat, dia harus menjadi penjahat yang lebih jahat. Ini adalah jalan baru yang Aria pilih untuk membalas dendam pada Mielle yang membunuh dia dan ibunya.",
+        "ja": "私は、悪女となって復讐する――。\n\n母親が身体を売ることで生きながらえてきた・アリア。\nしかし母親が伯爵と結婚することになり、夢にまで見た貴族の一員となり、人生が180度変化する。\nそんな中、妹である・ミエールの策略で母が殺され、アリア自身も死の一歩手前に…。\nその刹那、謎の砂時計が発動し、アリアは過去へと飛んだ。\nそしてアリアは決意する。ミエールを超える悪女になって生き抜くことを――。",
+        "ko": "매춘부였던 어머니가 백작과 결혼하며 벼락출세하게 된 아리아.\n사치에 물든 삶을 살던 아리아는 여동생 미엘르의 계략에 의해 억울한 죽음을 맞이하게 된다.\n죽기 직전, 마치 환상처럼 떨어져 내리는 모래시계를 봄과 동시에 기적처럼 과거로 회귀하게 되는데...!\n\n\"저는, 제 동생 미엘르처럼 아주 우아한 사람이 되고 싶어요.\"\n\n악녀를 상대하기 위해서는 악녀를 뛰어넘는 악녀가 되어야 한다.\n그것이 자신과 자신의 어머니를 죽인 미엘르에게 철저히 복수하기 위해 아리아가 새로운 삶을 살아가기로 한 방식이었다.",
+        "ru": "Социальный статус Арии круто изменился после свадьбы её матери-проститутки и графа. Начав жить в роскоши, девочка встретила несправедливую смерть из-за коварного плана сводной младшей сестры. Накануне смерти, словно иллюзия, упавшие песочные часы, как чудо посреди весны, вернули её в прошлое! \"Я хочу стать такой же утончённой, как моя сестрёнка Миэлли\". Для того чтобы повергнуть злодейку, нужно стать злодейкой, превосходящей её. Для безукоризненной мести сестре за убийство себя и своей матери Ария решает начать жить с чистого листа.",
+        "th": "อาเรียโดนน้องสาวใส่ร้ายจนถูกประหาร ซึ่งก่อนตายได้มองเห็นนาฬิกาทรายและคิดอยากย้อนกลับไป ซึ่งนางก็ได้ย้อนอดีตกลับไปจริงๆ",
+        "tr": "Fahişe annesinin Kont ile evlenmesiyle, Aria’nın toplumdaki statüsü hızla yükseldi. Lüks bir hayat sürdükten sonra Aria, kız kardeşi Mielle’in planları yüzünden haksız yere ölümle burun buruna geldi ve ölmeden hemen önce, bir kum saatinin bir büyü gibi düştüğünü görüyor ve aynen böyle, mucizevi bir şekilde geçmişe geri geldi. \"Tıpkı kız kardeşim Mielle gibi çok zarif bir insan olmak istiyorum.\" Kötülükle yüzleşmek için, daha da kötü bir kötü bir insan haline gelmelidir. Bu, Aria'nın hem kendisini hem de annesini öldüren Mielle'den intikam almak için seçtiği yeni yoldu.",
+        "uk": "Після того, як її скромна мати вийшла заміж за графа, Арія насолоджувалася життям, сповненим розкоші, знущаючись над своєю ніжною зведеною сестрою Міель. Кілька років по тому, коли Арію збираються стратити, виявляється, що Міель підступно обдурила Арію, зіпсувавши її репутацію. І коли Арія відчайдушно побажала змінити свою долю, вона бачить дивний пісочний годинник, який повертає її в минуле. Тепер Арія може знищити Міель, використовуючи проти неї її ж тактику, як справжня лиходійка. Сила пісочного годинника на її боці... Чи зможе Арія забрати у Міель все, або ж її дії змінять минуле так, як вона навіть не могла собі уявити?",
+        "zh-Hans": "出身不好的阿丽亚随母亲嫁入伯爵家后，一直遭受妹妹米艾尔的陷害。蒙冤惨死的她，在死前最后一刻，翻转了时间的沙漏，重生回自己小时候。这一世她决定成为像米艾尔一样‘优雅’的人，想要惩罚恶女，只有变得比她更恶毒！",
+        "pt-BR": "Com o casamento de sua mãe prostituta com o conde, o status de Aria na sociedade disparou imediatamente. Depois de levar uma vida de luxo, Aria se depara com a morte injustamente por causa dos planos de sua irmã Mielle. E logo antes de morrer, ela vê uma ampulheta cair como se fosse uma fantasia. E assim, ela foi milagrosamente trazida de volta ao passado. \"Quero me tornar uma pessoa elegante, assim como minha irmã, Mielle.\" Para enfrentar a vilã, ela deve se tornar uma vilã ainda mais perversa. Este foi o novo caminho que Aria escolheu para se vingar de Mielle, que assassinou ela e sua mãe."
+      },
+      "cover": "https://uploads.mangadex.org/covers/73bc69fa-9ba9-4533-a243-ebc11651339f/5bd5b399-bfae-492b-a322-a4085b8cafd2.jpg",
+      "people": [
+        {
+          "name": "Sansobee (산소비)",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Ant Studio (앤트스튜디오)",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "time travel"
+        },
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "villainess"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2020
+      },
+      "original": "ko",
+      "direction": "vertical",
+      "related": [
+        {
+          "ref": "c1f672ea-70a2-4ecc-a3f7-c04699379a92",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "d8f9afe2-aa44-4bc6-9145-eebb1f282372",
+      "title": {
+        "ja-Latn": "Giji Harem",
+        "ja": "疑似ハーレム",
+        "en": "Pseudo Harem",
+        "pt-BR": "Harém de Mentirinha",
+        "id": "Harem Semu",
+        "ru": "Псевдогарем",
+        "uk": "Псевдогарем",
+        "zh-Hant": "模擬後宮",
+        "zh-Hans": "模拟后宫体验",
+        "vi": "Hậu Cung Giả Tạo",
+        "ur": "Nakli Harem",
+        "be": "Псеўдагарэм",
+        "ar": "الحريم المزيف"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Giji-Harem"
+        },
+        {
+          "lang": "ur",
+          "text": "نقلی حریم"
+        }
+      ],
+      "description": {
+        "en": "The story of Nanakura Rin of the Drama Club, who has indisputable talent as an actress, and her senpai in the same club, Kitahama Eiji. With the power of her acting, Rin teases Eiji with a variety of personas, giving him the harem he's always dreamed of!",
+        "fr": "Voici l'histoire de Nanakura Rin du club de drama, ayant un talent indiscutable en tant qu'actrice, et de son senpai Kitahama Eiji. Grâce à ses talents d'actrice, Rin taquine Eiji avec multiples personnalités, lui donnant le harem dont il a toujours rêvé.",
+        "it": "Questa è la storia di Nanakura Rin del club di teatro, che ha un talento indiscutibile come attrice, e del suo senpai Kitahama Eiji. Grazie al suo talento di attrice, Rin prende in giro Eiji con molteplici personalità, dandogli l'harem che ha sempre sognato.",
+        "pl": "Historia dwojga członków Klubu Teatralnego – Rin Nanakury i jej Senpaia – Kitahamy Eijiego.\nRin, przy użyciu swoich aktorskich umiejętności, odgrywa różnorodne postacie, tworząc tym samym Senpaiowi jego wymarzony harem!",
+        "pt": "Rin Nanakura, uma talentosa atriz do clube de teatro, e o seu veterano no mesmo clube, Eiji Kitahama. Com suas habilidade de atuação, Rin brinca com Eiji fazendo várias personagens, e montando o harém (de uma pessoa só) que ele sempre sonhou!",
+        "uk": "Історія про Нанакуру Рін, яка має талант до акторства, та Кітахаму Ейджі - її семпая, який мріє про власний гарем.",
+        "pt-BR": "A história de Nanakura Rin do Clube de Drama, que tem talento indiscutível como atriz, e seu senpai do mesmo clube, Kitahama Eiji. Com o poder de sua atuação, Rin provoca Eiji com uma variedade de personagens, dando-lhe o harém com que ele sempre sonhou!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/d8f9afe2-aa44-4bc6-9145-eebb1f282372/8cc1aa08-c214-44ab-8b59-dcce6f73ca84.jpg",
+      "people": [
+        {
+          "name": "Saitou Yuu",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "0ba090c6-2c66-4448-a0da-4b9acd365b6f",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "4301d363-ee02-43f4-ae24-4cbf29a74830",
+      "title": {
+        "ja-Latn": "Oyasumi Punpun",
+        "pt-BR": "Boa noite Punpun!",
+        "fr": "Bonne nuit Punpun",
+        "es": "Buenas noches, Punpun",
+        "it": "Buona notte Punpun",
+        "pl": "Dobranoc Punpun!",
+        "fil": "Good Night Pung Pung",
+        "fi": "Hyvää yötä Punpun",
+        "tr": "İyi Uykular Punpun",
+        "ru": "Спокойной ночи, Пунпун",
+        "ar": "طابت ليلتك پُنپُن",
+        "ja": "おやすみプンプン",
+        "zh-Hans": "晚安，布布",
+        "ko": "잘자 뿡뿡",
+        "ne": "शुभ रात्री पुनपुन",
+        "uk": "Надобраніч, Пунпун",
+        "en": "Goodnight Punpun",
+        "sr": "Laku Noć Punpune",
+        "id": "Selamat Malam, Punpun",
+        "kk": "Қайырлы түн, Пунпун",
+        "de": "Gute Nacht, Punpun"
+      },
+      "altTitles": [
+        {
+          "lang": "uk",
+          "text": "На добраніч, Пунпун"
+        }
+      ],
+      "description": {
+        "en": "Punpun Onodera is a normal 11-year-old boy living in Japan. Hopelessly idealistic and romantic, Punpun begins to see his life take a subtle—though nonetheless startling—turn to the adult when he meets the new girl in his class, Aiko Tanaka. It is then that the quiet boy learns just how fickle maintaining a relationship can be, and the surmounting difficulties of transitioning from a naïve boyhood to a convoluted adulthood. When his father assaults his mother one night, Punpun realizes another thing: those whom he looked up to were not as impressive as he once thought.\n\nAs his problems increase, Punpun's once shy demeanor turns into voluntary reclusiveness. Rather than curing him of his problems and conflicting emotions, this merely intensifies them, sending him down the dark path of maturity in this grim coming-of-age saga.",
+        "sr": "Laku noć, Punpune priča o odrastanju običnog klinca u gradu kao i svakom drugom. Njegova porodica je disfunkcionalna, nije najbistriji ni najmarljiviji đak i jedino što mu ide od ruke je što može da razgovara sa Bogom kada god to poželi. Ipak, sve to će se promeniti kada u njegovo odeljenje dođe Aiko, a iz njegovog doma odu roditelji.\n\nPunpun želi da osvoji Nobelovu nagradu i spasi svet.\nPunpun želi da se njegovi ne svađaju toliko.\nPunpun želi da se dopadne svojoj simpatiji.\nPazi šta želiš, Punpune.\n\n„Laku noć, Punpune je uspeo ono što su retki planetarno popularni serijali doživeli, a to je da prevaziđe svoju nametnutu ciljanu publiku (tinejdžeri i mladići) i postane manga van žanra, manga iz koje mladi upijaju i uče dok se stariji podsećaju i prihvataju.“\n\n– Aleksandar Nešić, sa websajta Lagune",
+        "uk": "Онодера Пунпун — звичайний японський 11-річний хлопчик. Його безнадійно ідеалістичні та наївні погляди на життя починають повільно, та все ж неминуче змінюватися, коли до його класу переходить нова дівчина - Танака Аіко. Пунпун дізнається наскільки непостійними можуть бути стосунки, наскільки важким може бути дорослішання і наскільки сильно світ відрізняється від того, яким він його колись уявляв.",
+        "pt-BR": "Punpun Onodera é um garoto normal de 11 anos que mora no Japão. Inconsequentemente idealista e romântico, Punpun começa a ver sua vida tomar um rumo sutil — embora ao mesmo tempo surpreendente — rumo à vida adulta quando conhece a nova garota da sua turma, Aiko Tanaka. É então que o garoto quieto aprende o quão instável pode ser manter um relacionamento, e as dificuldades crescentes de fazer a transição de uma infância ingênua para uma vida adulta complicada. Quando seu pai agride sua mãe certa noite, Punpun percebe outra coisa: aqueles que ele admirava não eram tão impressionantes quanto ele pensava.\n\nÀ medida que seus problemas aumentam, o comportamento tímido de Punpun se transforma em reclusão voluntária. Em vez de curá-lo de seus problemas e emoções conflitantes, isso apenas os intensifica, levando-o por um caminho sombrio rumo à maturidade nesta sombria história de amadurecimento."
+      },
+      "cover": "https://uploads.mangadex.org/covers/4301d363-ee02-43f4-ae24-4cbf29a74830/0295431e-ccb9-4599-900f-0a1bc7380561.jpg",
+      "people": [
+        {
+          "name": "Asano Inio",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "tag",
+          "name": "sexual violence"
+        },
+        {
+          "kind": "genre",
+          "name": "philosophical"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "theme",
+          "name": "delinquents"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2007
+      },
+      "original": "ja"
+    }
+  ],
+  "next": 20
+}

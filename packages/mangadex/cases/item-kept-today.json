@@ -1,0 +1,97 @@
+{
+  "call": "item",
+  "args": [
+    "33de3015-67a5-43dc-86db-1b9790c5d560",
+    {
+      "kind": "chapter",
+      "mangaId": "004ae1de-8a05-494b-b8ff-2f3e0ef4ea89",
+      "chapterId": "33de3015-67a5-43dc-86db-1b9790c5d560",
+      "language": "en",
+      "chapter": {
+        "id": "33de3015-67a5-43dc-86db-1b9790c5d560",
+        "mangaId": "004ae1de-8a05-494b-b8ff-2f3e0ef4ea89",
+        "volume": null,
+        "chapter": null,
+        "title": "",
+        "language": "en",
+        "pages": 8,
+        "externalUrl": null,
+        "publishAt": "2025-10-18T06:48:44+00:00",
+        "groups": []
+      },
+      "manga": {
+        "id": "004ae1de-8a05-494b-b8ff-2f3e0ef4ea89",
+        "title": {
+          "en": "Spy x Family — trick or treat!! (Doujinshi)"
+        },
+        "altTitles": [
+          {
+            "ru": "Семья шпиона: Конфеты или жизнь!"
+          }
+        ],
+        "originalLanguage": "ja",
+        "contentRating": "safe",
+        "demographic": "",
+        "status": "completed",
+        "year": null,
+        "languages": [
+          "ru",
+          "en"
+        ],
+        "tags": [
+          {
+            "id": "0234a31e-a729-4e28-9d6a-3f87c4966b9e",
+            "name": "Oneshot",
+            "group": "format"
+          },
+          {
+            "id": "423e2eae-a7a2-4a8b-ac03-a8351462d71d",
+            "name": "Romance",
+            "group": "genre"
+          },
+          {
+            "id": "4d32cc48-9f00-4cca-9b5a-a839f0764984",
+            "name": "Comedy",
+            "group": "genre"
+          },
+          {
+            "id": "b13b2a48-c720-44a9-9c77-39c9979373fb",
+            "name": "Doujinshi",
+            "group": "format"
+          },
+          {
+            "id": "e197df38-d0e7-43b5-9b09-2842d0c326dd",
+            "name": "Web Comic",
+            "group": "format"
+          },
+          {
+            "id": "e5301a23-ebd9-49dd-a0cb-2add944c7fe9",
+            "name": "Slice of Life",
+            "group": "genre"
+          }
+        ],
+        "authors": [
+          {
+            "id": "15ef36ee-121e-474e-9ef5-5863eae6d24e",
+            "name": "Kerria"
+          }
+        ],
+        "artists": [
+          {
+            "id": "15ef36ee-121e-474e-9ef5-5863eae6d24e",
+            "name": "Kerria"
+          }
+        ],
+        "cover": "84f0f49d-4c4f-4a75-8c40-ef823c67f366.jpg"
+      }
+    }
+  ],
+  "asks": [
+    "get-api-mangadex-org-manga-004ae1de-8a05-494b-b8ff-2f3e0ef4ea89-21e9d065"
+  ],
+  "proves": [
+    "S9.5",
+    "S9.2"
+  ],
+  "gives": "item-kept-today.answer.json"
+}

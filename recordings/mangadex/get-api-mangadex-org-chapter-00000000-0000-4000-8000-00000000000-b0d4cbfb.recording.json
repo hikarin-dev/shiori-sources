@@ -1,0 +1,18 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://api.mangadex.org/chapter/00000000-0000-4000-8000-000000000000",
+    "headers": {}
+  },
+  "answer": {
+    "status": 404,
+    "url": "https://api.mangadex.org/chapter/00000000-0000-4000-8000-000000000000",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "207",
+      "x-cache": "MISS"
+    },
+    "body": "get-api-mangadex-org-chapter-00000000-0000-4000-8000-00000000000-b0d4cbfb.json"
+  },
+  "at": "2026-12-10T11:57:19.678Z"
+}

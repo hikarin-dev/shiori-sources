@@ -1,0 +1,10 @@
+{
+  "call": "cover",
+  "args": [
+    "https://uploads.mangadex.org/covers/6b958848-c885-4735-9201-12ee77abcb3c/165260a4-6d0e-4164-966a-b7412a5b8a15.jpg"
+  ],
+  "asks": [
+    "get-uploads-mangadex-org-covers-6b958848-c885-4735-9201-12ee77ab-2221578c"
+  ],
+  "gives": "cover.answer.json"
+}

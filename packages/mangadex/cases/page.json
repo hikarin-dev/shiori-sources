@@ -1,0 +1,14 @@
+{
+  "call": "page",
+  "args": [
+    {
+      "chapter": "33de3015-67a5-43dc-86db-1b9790c5d560",
+      "file": "1-c0c4707881d198d712dbbcb65e652643dc7793cfb19ec07c00c092cf7788974e.png"
+    }
+  ],
+  "asks": [
+    "get-api-mangadex-org-at-home-server-33de3015-67a5-43dc-86db-1b97-cc651016",
+    "get-cmdxd98sb0x3yprd-mangadex-network-data-849497972bb711b5e828d-b89765df"
+  ],
+  "gives": "page.answer.json"
+}

@@ -1,0 +1,14 @@
+{
+  "call": "pages",
+  "args": [
+    "e1bb87cb-dae2-4b53-837e-970945421de8",
+    {
+      "externalUrl": "https://mangaplus.shueisha.co.jp/viewer/1001834"
+    }
+  ],
+  "asks": [],
+  "proves": [
+    "S2.8"
+  ],
+  "throws": "not-found"
+}

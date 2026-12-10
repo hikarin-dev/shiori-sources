@@ -1,0 +1,68 @@
+# mangadex
+
+What was learned about the site while writing this source.
+
+## References
+
+- Keiyoushi extensions, MangaDex (the reader-extension collection's source):
+  https://github.com/keiyoushi/extensions-source/tree/main/src/all/mangadex, chiefly
+  https://github.com/keiyoushi/extensions-source/blob/main/src/all/mangadex/src/eu/kanade/tachiyomi/extension/all/mangadex/MangaDex.kt
+  (with `Dto.kt`, `Filters.kt`, `build.gradle.kts` beside it). Facts taken: the API's endpoints and
+  parameters, 3 requests a second on `api.mangadex.org`, 20 titles a list page, the feed at 500 chapters a
+  request, the "no group" placeholder group, an external chapter with no pages (or one replaced page) being
+  unreadable, MD@Home base addresses reused for 5 minutes, the languages MangaDex serves and their codes.
+- gallery-dl, MangaDex extractor: https://github.com/mikf/gallery-dl/blob/master/gallery_dl/extractor/mangadex.py
+  Facts taken: `data` is the original pages (`data-saver` the reduced ones), a 429's wait is in
+  `X-RateLimit-Retry-After`, a chapter with an `externalUrl` and no pages is read on the publisher's site.
+- MangaDex API documentation, limits: https://api.mangadex.org/docs/2-limitations/
+  About 5 requests a second an address; `GET /at-home/server/{id}` 40 a minute; `X-RateLimit-Remaining` and
+  `X-RateLimit-Retry-After` (a UNIX time); a 429 for `*.mangadex.org`, then a temporary ban answered as 403;
+  a `User-Agent` is required and must not be a browser's posed; `offset + limit` at most 10 000.
+- MangaDex API documentation, reading a chapter: https://api.mangadex.org/docs/04-chapter/retrieving-chapter/
+  Page address `{baseUrl}/data/{hash}/{file}`; the base address is good for 15 minutes, after which a 403
+  says to ask `/at-home/server` again; each picture from a base address not on `mangadex.org` is reported to
+  `POST https://api.mangadex.network/report` with `url`, `success`, `cached` (`X-Cache` starts `HIT`), `bytes`
+  and `duration`.
+- MangaDex API documentation, search: https://api.mangadex.org/docs/03-manga/search/
+  `title`, `includedTags[]` by the tag's id (from `GET /manga/tag`), `status[]`, `publicationDemographic[]`;
+  the list's own order is the latest uploaded chapter first; pornographic titles are hidden by default.
+- MangaDex API documentation, enumerations: https://api.mangadex.org/docs/3-enumerations/
+  Language code exceptions (`zh` Simplified, `zh-hk` Traditional, `pt-br`, `es-la`, `ja-ro`, `ko-ro`,
+  `zh-ro`), content ratings, demographics, statuses, the orders and the relations.
+
+## Continuity
+
+Today's refs, page keys and kept shapes were read from the continuity sheet of the app's repository
+(`plans/source-spec-research/continuity/mangadex.md`) and from the code it cites. Today's galleries carry the
+source key `mangadex.org`; this package's id is `mangadex`, as it was asked for (see the hand-over).
+
+## What's odd
+
+- **A series is every language at once.** MangaDex keeps one title with its chapters in many languages. The
+  source reads the person's chapter languages from a setting (`languages`, English by default, as the site's
+  own "chapter languages" choice), and lists, searches and rosters ask for those alone.
+- **Two kinds of id look the same.** A title and a chapter are both UUIDs. Galleries people already have are
+  mostly chapters (keyed by the chapter's UUID) and some titles. `item` takes either: what was kept says
+  which (today's `sourceMetadata` carries `kind`, `mangaId`, `chapterId`), and a bare id is tried as a title,
+  then as a chapter.
+- **A chapter's address doesn't name its series.** `reads` answers the chapter's id as the ref to open, with
+  `{ kind: 'chapter' }` kept, and `item` finds the series from the chapter (one request more).
+- **Pages are on MangaDex@Home nodes** whose base address is handed out per chapter by `/at-home/server`, is
+  good for a while (kept 5 minutes in `h.cache`, the reference's span) and can sit on any port. A page is
+  `{ chapter, file }`; `page` asks for the base address, fetches the original (`data`), on a refusal asks for a
+  new base address once and tries once more, and reports each transfer as the delivery network asks.
+- **Descriptions are Markdown.** Links, emphasis, rules and headings are read into plain text.
+- **External chapters** (an `externalUrl` and no pages of its own) are listed with the lock `external`.
+- **Volumes.** A release with a volume number and no chapter number is a whole volume (`kind: 'volume'`),
+  as today's galleries treat it; it's listed after the chapters.
+- **The feed's `includeEmptyPages` and `includeExternalUrl` are three-way.** Left out, the feed gives every
+  chapter; `1` gives the empty or external ones alone (seen in this build's first recordings, which listed
+  nothing but external chapters), `0` leaves them out. The source leaves both out.
+- **Chapters the site has taken down** (`isUnavailable`) are left out, as the API leaves them out by default:
+  the model has no lock for a chapter that is gone for good. A title can so list a language
+  (`availableTranslatedLanguages`) and have no chapter in it to read.
+- **A locked chapter keeps its publisher's address** (`extra.externalUrl`), and `pages` handed it fails at once.
+- **The transfer report** (`api.mangadex.network/report`) answered 522 to both reports sent while recording.
+- **Covers** are the original file at `uploads.mangadex.org/covers/{title}/{file}`.
+- **What's left out:** the links to other sites (`attributes.links`), stats (they cost a request of their
+  own), and the alternative "first volume" covers.

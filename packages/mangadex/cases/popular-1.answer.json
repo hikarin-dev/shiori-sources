@@ -1,0 +1,3091 @@
+{
+  "items": [
+    {
+      "ref": "32d76d19-8a05-4db0-9fc2-e0b0648fe9d0",
+      "title": {
+        "ko-Latn": "Na Honjaman Level-Up",
+        "ko": "나 혼자만 레벨업",
+        "en": "Solo Leveling",
+        "ja-Latn": "Ore Dake Level Up na Ken",
+        "ru": "Поднятие уровня в одиночку",
+        "ja": "俺だけレベルアップな件",
+        "zh-Hans": "我独自升级",
+        "zh-Hant": "我獨自升級",
+        "la": "Solo Adtritio",
+        "tr": "Yalnız Seviye Atlama",
+        "pt-BR": "Jogador solo",
+        "ro": "Singur îmi ridic nivelul",
+        "uk": "Тільки я візьму новий рівень",
+        "fa": "سولو لولینگ",
+        "hi": "केवल मैं स्तर बढ़ाता हूं",
+        "ne": "सोलो लेभलिङ",
+        "id": "Aku Level Up Sendiri",
+        "ka": "სოლო ლეველინგი",
+        "ar": "سولو ليفيلنغ",
+        "bn": "সোলো লেভেলিং",
+        "he": "שחקן בודד",
+        "hu": "Egyéni szintlépés",
+        "ta": "சோலோ லெவெலிங்",
+        "vi": "Tôi Thăng Cấp Một Mình"
+      },
+      "altTitles": [
+        {
+          "lang": "ko-Latn",
+          "text": "Na Honjaman Lebel-eob"
+        },
+        {
+          "lang": "en",
+          "text": "I level up alone"
+        },
+        {
+          "lang": "en",
+          "text": "I am the only the one who levels up"
+        },
+        {
+          "lang": "tr",
+          "text": "Sadece Ben Seviye Atlayabiliyorum"
+        },
+        {
+          "lang": "en",
+          "text": "I Alone Level-Up"
+        },
+        {
+          "lang": "pt-BR",
+          "text": "Upando sozinho"
+        },
+        {
+          "lang": "fa",
+          "text": "تکرو"
+        },
+        {
+          "lang": "id",
+          "text": "Grinding Sendiri"
+        },
+        {
+          "lang": "tr",
+          "text": "Ben yanlız gelişirim"
+        },
+        {
+          "lang": "tr",
+          "text": "Tek başına seviye atlama"
+        },
+        {
+          "lang": "ar",
+          "text": "الإرتقاء بالمستوى منفردًا"
+        },
+        {
+          "lang": "ja",
+          "text": "俺だけレベルアップな件〜外伝〜"
+        },
+        {
+          "lang": "hi",
+          "text": "सोलो लेवलिंग"
+        },
+        {
+          "lang": "en",
+          "text": "Only I Level up"
+        }
+      ],
+      "description": {
+        "de": "Als sich vor zehn Jahren das „Gate“ öffnete und unsere Welt sich mit der von Monstern verband, erhielten einige normale Menschen die Macht, diese Monster zu jagen. Sie sind als die „Hunter“ bekannt. Doch nicht alle Hunter sind mächtig. Mein Name ist Jin-Woo Sung, ich bin ein Hunter mit Rang E. Ich bin ein Hunter, der selbst in den einfachsten Dungeons sein Leben riskieren muss, der „weltschwächste“. Da ich keine einzige, hervorstechende Fähigkeit habe, schaffte ich es kaum, das nötige Geld für den Zutritt zu den schwächsten Dungeons zu verdienen … jedenfalls, bis ich in einem Rang D Dungeon einen versteckten Dungeon mit der höchstmöglichen Schwierigkeit fand! Als ich dort letztendlich meinen Tod akzeptiert hatte, erhielt ich eine seltsame Macht, einen Questlog, den nur ich sehen konnte, ein Geheimnis, mit dem ich mein Level steigern konnte! Wenn ich die Quests erfülle und basierend auf den gestellten Aufgaben trainiere und Monster jage, steigt mein Level. Ich werde vom weltschwächsten Hunter zum stärksten Rang S Hunter!\n\n- Book <German Edition>\n\n- <German Edition>",
+        "en": "10 years ago, after “the Gate” that connected the real world with the monster world opened, some of the ordinary, everyday people received the power to hunt monsters within the Gate. They are known as “Hunters”. However, not all Hunters are powerful. My name is Sung Jin-Woo, an E-rank Hunter. I’m someone who has to risk his life in the lowliest of dungeons, the “World’s Weakest”. Having no skills whatsoever to display, I barely earned the required money by fighting in low-leveled dungeons… at least until I found a hidden dungeon with the hardest difficulty within the D-rank dungeons! In the end, as I was accepting death, I suddenly received a strange power, a quest log that only I could see, a secret to leveling up that only I know about! If I trained in accordance with my quests and hunted monsters, my level would rise. Changing from the weakest Hunter to the strongest S-rank Hunter!\n\nLinks:\n\n- Official English Translation <Pocket Comics> | <WebNovel> | <Tapas>\n- Alternate Official Raw - Kakao Webtoon",
+        "fr": "Lorsque d’étranges portails sont apparus aux quatre coins du monde, l’humanité a dû trouver parade pour ne pas finir massacrée entre les griffes des monstres qu’ils ont apportés avec eux. La solution ? Les chasseurs ! Ces combattants intrépides n’hésitent pas à foncer au cœur des donjons dimensionnels pour combattre les créatures qu’ils abritent, et y collecter des trésors.\n\n- 1st Trailer | ENG | JP\n\n- 2nd Trailer | ENG | JP\n\n- S2 <Return> PV\n\n- Original Webtoon <Webtoon kakao>\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <Japanese Edition>\n\n- Book <German Edition>\n\n- Book <English Edition>\n\n- Book <Italian Edition>\n\n- Official English Translation <Pocket Comics> | <WebNovel> | <Tapas>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official Indonesian Translation\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Thai Translation\n\n- Original LNovel Book <Aladin>\n- Original LNovel Book <Yes24>\n- <Japanese Edition> Web | Book\n\n- <English Edition> Web | Book\n\n- <German Edition>",
+        "id": "Dunia diserang monster! Muncullah \"hunter\" untuk menyerang monster-monster itu. Di kalangan hunter, ada yang disebut hunter terlemah di dunia. Itulah julukan Seong Jinwoo. Masuk rumah sakit adalah kebiasaannya setelah masuk ke dungeon. Suatu hari, saat melakukan raid, suatu peristiwa tragis menimpanya. Peristiwa itu hampir merenggut nyawanya. Namun, saat tersadar, dia mendapati dirinya masih hidup dan melihat sesuatu yang tidak bisa dilihat orang lain. Sejak saat itu, kehidupan Seong Jinwoo berubah. Inilah perjalanan Seong Jinwoo untuk menjadi hunter terkuat di dunia!\n\n- 1st Trailer | ENG | JP\n\n- 2nd Trailer | ENG | JP\n\n- S2 <Return> PV\n\n- Original Webtoon <Webtoon kakao>\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <Japanese Edition>\n\n- Book <German Edition>\n\n- Book <English Edition>\n\n- Book <Italian Edition>\n\n- Official English Translation <Pocket Comics> | <WebNovel> | <Tapas>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official Indonesian Translation\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Thai Translation\n\n- Original LNovel Book <Aladin>\n- Original LNovel Book <Yes24>\n- <Japanese Edition> Web | Book\n\n- <English Edition> Web | Book\n\n- <German Edition>",
+        "it": "10 anni fa, dopo l'apertura di “Portali” che connettono il mondo reale con quello dei mostri, gente comune ha ricevuto il potere di cacciare i mostri all'interno dei Portali. Sono conosciuti come \"Hunter\". Tuttavia, non tutti gli Hunter sono potenti. Il mio nome è Sung Jin-Woo, un Hunter di grado E, il \"più debole al mondo\". Senza particolari abilità a mia disposizione, guadagno la mia paga combattendo in dungeon di basso livello… Almeno finché non ho trovato un dungeon della massima difficoltà nascosto in un dungeon di grado D! Alla fine, mentre mi accingevo ad accettare la morte, ho ricevuto uno strano potere, un'interfaccia per le missioni che solo io posso vedere, un segreto per aumentare di livello di cui solo io sono a conoscenza! La trasformazione dal più debole al più forte Hunter di grado S!\n\n- 1st Trailer | ENG | JP\n\n- 2nd Trailer | ENG | JP\n\n- S2 <Return> PV\n\n- Original Webtoon <Webtoon kakao>\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <Japanese Edition>\n\n- Book <German Edition>\n\n- Book <English Edition>\n\n- Book <Italian Edition>\n\n- Official English Translation <Pocket Comics> | <WebNovel> | <Tapas>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official Indonesian Translation\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Thai Translation\n\n- Original LNovel Book <Aladin>\n- Original LNovel Book <Yes24>\n- <Japanese Edition> Web | Book\n\n- <English Edition> Web | Book\n\n- <German Edition>",
+        "ja": "十数年前、異次元と現世界を結ぶ通路”ゲート”というものが現れてからハンターと呼ばれる覚醒者たちが出現した。 ハンターはゲート内のダンジョンに潜むモンスターを倒し対価を得る人たちだ。しかし全てのハンターが強者とは限らない。 人類最弱兵器と呼ばれるE級ハンター「水篠 旬」 母親の病院代を稼ぐため嫌々ながらハンターを続けている。 ある日、D級ダンジョンに隠された高難易度の二重ダンジョンに遭遇した「旬」は死の直前に特別な能力を授かる。 「旬」にだけ見えるデイリークエストウィンドウ…！？ 「旬」ひとりだけが知ってるレベルアップの秘密… 毎日届くクエストをクリアし、モンスターを倒せばレベルアップする…！？ 果たして「旬」ひとりのレベルアップはどこまで続くのかーー！！\n\n- 1st Trailer | ENG | JP\n\n- 2nd Trailer | ENG | JP\n\n- S2 <Return> PV\n\n- Original Webtoon <Webtoon kakao>\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <Japanese Edition>\n\n- Book <German Edition>\n\n- Book <English Edition>\n\n- Book <Italian Edition>\n\n- Official English Translation <Pocket Comics> | <WebNovel> | <Tapas>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official Indonesian Translation\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Thai Translation\n\n- Original LNovel Book <Aladin>\n- Original LNovel Book <Yes24>\n- <Japanese Edition> Web | Book\n\n- <English Edition> Web | Book\n\n- <German Edition>",
+        "ka": "E-კლასის მონადირე ჯინვუ სუნგი ყველაზე სუსტია. ყველა ზემოდან უყურებს, მას არც ფული აქვს, არც სხვა სამუშაო პერსპექტივა. ასე რომ, როდესაც მისი პარტია იპოვის დამალულ დუნგეონს, ის გადაწყვეტს გამოიყენოს ეს შანსი თავისი ცხოვრების უკეთესობისკენ შესაცვლელად… მაგრამ ის შესაძლებლობა, რომელსაც ის აღმოაჩენს, ოდნავ განსხვავდება იმისგან, რაც მას ჰქონდა მხედველობაში…",
+        "ko": "10여 년 전,\n다른 차원과 이쪽 세계를 이어 주는 통로 ‘게이트’가 열리고\n평범한 이들 중 각성한 자들이 생겨났다.\n\n게이트 안의 던전에서 마물을 사냥하는 각성자.\n그들을 일컬어 ‘헌터’라 부른다.\n\n그러나 모든 헌터가 강한 것은 아니다.\n\n내 이름은 성진우.\nE급 헌터다.\n\n저급 던전에서조차 죽을 고비를 넘겨야 하는\n‘인류 최약병기’.\n\n무엇 하나 내세울 것 없는 형편에\n저급 던전으로 근근이 생계를 이어가던 그는,\nD급 던전 속에 숨겨진\n최악의 난이도의 이중 던전을 만난다.\n\n그리고 결국… 죽음을 맞이하려던 순간,\n그는 기이한 능력을 얻게 된다.\n\n오직 그에게만 보이는 게임 퀘스트 창!\n오직 그만이 알게 된 레벨 업의 비밀!\n\n퀘스트를 따라 수련하고\n몬스터를 사냥하면 레벨이 오른다.\n오직 그 혼자만!\n\n최약체 헌터에서 최강 헌터로 각성하다!\n\n추공 작가의 인기 판무 소설 <나 혼자만 레벨업>이\n웹툰으로 드디어 등장!\n\n- 1st Trailer | ENG | JP\n\n- 2nd Trailer | ENG | JP\n\n- S2 <Return> PV\n\n- Original Webtoon <Webtoon kakao>\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <Japanese Edition>\n\n- Book <German Edition>\n\n- Book <English Edition>\n\n- Book <Italian Edition>\n\n- Official English Translation <Pocket Comics> | <WebNovel> | <Tapas>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official Indonesian Translation\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Thai Translation\n\n- Original LNovel Book <Aladin>\n- Original LNovel Book <Yes24>\n- <Japanese Edition> Web | Book\n\n- <English Edition> Web | Book\n\n- <German Edition>",
+        "pl": "Dziesięć lat temu otworzyły się wrota łączące inne światy z naszym. Krótko po tym pojawili się Łowcy, osoby dysponujące mocą by móc walczyć wewnątrz wrót. Historia nasza skupia się na Sung Jin-woo, który jest łowcą rangi-E, nazywanym najsłabszym łowcą. Po incydencie z podwójnym lochem będąc bliskim śmierci zyskuje on nadludzką siłę i jako jedyny może zdobywać doświadczenie by stać się silniejszym. Od najsłabszego do najsilniejszego.\n\n- 1st Trailer | ENG | JP\n\n- 2nd Trailer | ENG | JP\n\n- S2 <Return> PV\n\n- Original Webtoon <Webtoon kakao>\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <Japanese Edition>\n\n- Book <German Edition>\n\n- Book <English Edition>\n\n- Book <Italian Edition>\n\n- Official English Translation <Pocket Comics> | <WebNovel> | <Tapas>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official Indonesian Translation\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Thai Translation\n\n- Original LNovel Book <Aladin>\n- Original LNovel Book <Yes24>\n- <Japanese Edition> Web | Book\n\n- <English Edition> Web | Book\n\n- <German Edition>",
+        "ru": "10 лет назад, после того, как открылись «Врата», соединившие реальный мир с параллельным, некоторые из людей получили силу охотиться на монстров внутри «Врат». Они известны как «Охотники». Однако не все Охотники сильные. Меня зовут Сун Джин-Ву, охотник E-ранга. Я тот, кто рискует своей жизнью в самых низких уровнях подземелья. Не имея никаких сверхсильных навыков, я едва зарабатывал необходимые деньги, сражаясь в низкоуровневых подземельях... по крайней мере, пока я не нашел скрытое подземелье с самыми трудными проблемами в подземельях D-ранга! В конце концов, когда я чуть не умер, я внезапно получил странную силу, журнал квестов, который мог видеть только я, секрет для поднятия уровня, о котором знаю только я! Если я тренировался в соответствии с моими квестами и охотился на монстров, то мой уровень повышался. Переход от самого слабого Охотника к самому сильному, Охотнику S-ранга!\n\n- 1st Trailer | ENG | JP\n\n- 2nd Trailer | ENG | JP\n\n- S2 <Return> PV\n\n- Original Webtoon <Webtoon kakao>\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <Japanese Edition>\n\n- Book <German Edition>\n\n- Book <English Edition>\n\n- Book <Italian Edition>\n\n- Official English Translation <Pocket Comics> | <WebNovel> | <Tapas>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official Indonesian Translation\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Thai Translation\n\n- Original LNovel Book <Aladin>\n- Original LNovel Book <Yes24>\n- <Japanese Edition> Web | Book\n\n- <English Edition> Web | Book\n\n- <German Edition>",
+        "th": "10 ปีก่อน 'เกต' ที่พาทะลุสู่อีกมิติหนึ่งได้เปิดขึ้น ภายในเกตมีมอนสเตอร์ตัวร้ายที่เหล่าผู้คนที่ถูกปลุกพลังจะต้องกำราบ\nคนเหล่านั้นได้รับการขนานนามว่า 'ฮันเตอร์' แต่ทว่า ไม่ใช่ฮันเตอร์ทุกคนที่จะแข็งแกร่ง\nซองจินอู ผู้ได้รับฉายาว่าเป็นอาวุธที่กากที่สุดในมวลมนุษยชาติ คือฮันเตอร์แรงค์ E ที่แม้กระทั่งในดันเจี้ยนแรงค์ต่ำๆ ชีวิตเขาก็ยังแขวนบนเส้นด้าย\nแต่หลังจากที่ได้เข้าไปในดับเบิลดันเจี้ยนและรอดชีวิตกลับมา เขาก็เปลี่ยนไป\nจากฮันเตอร์ที่กากที่สุด เขาจะกลายเป็นผู้ที่แกร่งที่สุด!\n\n- 1st Trailer | ENG | JP\n\n- 2nd Trailer | ENG | JP\n\n- S2 <Return> PV\n\n- Original Webtoon <Webtoon kakao>\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <Japanese Edition>\n\n- Book <German Edition>\n\n- Book <English Edition>\n\n- Book <Italian Edition>\n\n- Official English Translation <Pocket Comics> | <WebNovel> | <Tapas>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official Indonesian Translation\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Thai Translation\n\n- Original LNovel Book <Aladin>\n- Original LNovel Book <Yes24>\n- <Japanese Edition> Web | Book\n\n- <English Edition> Web | Book\n\n- <German Edition>",
+        "zh-Hans": "10年前，世界与其他次元连接的“门”被打开，各种魔物不断出现，于是乎能力各异的猎魔者也随之出现，被称为“猎人”。程肖宇是一名实力最弱的E级猎人，在一次挑战任务中，遇到了可怕的隐藏挑战。生死存亡之际，他居然获得了升级系统！在系统的利用下，他能成为最强猎人吗\n\n- 1st Trailer | ENG | JP\n\n- 2nd Trailer | ENG | JP\n\n- S2 <Return> PV\n\n- Original Webtoon <Webtoon kakao>\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <Japanese Edition>\n\n- Book <German Edition>\n\n- Book <English Edition>\n\n- Book <Italian Edition>\n\n- Official English Translation <Pocket Comics> | <WebNovel> | <Tapas>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official Indonesian Translation\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Thai Translation\n\n- Original LNovel Book <Aladin>\n- Original LNovel Book <Yes24>\n- <Japanese Edition> Web | Book\n\n- <English Edition> Web | Book\n\n- <German Edition>",
+        "es-419": "Sung Jinwoo es un cazador de rango E, considerado como el nivel más bajo dentro de la Asociación de cazadores, por lo que se le conoce como “El cazador más débil”. Día tras día pone en peligro su vida y se embarca en misiones del rango más bajo para poder sufragar los gastos de su madre enferma; sin embargo, en una de esas misiones, lo que en un principio parecía un raid de rango D termina por ser una mazmorra de un nivel inusitado y las cosas empiezan a torcerse… ¿Lograrán Sung y sus compañeros salir con vida?",
+        "pt-BR": "Dez anos atrás, depois do \"Portal\" que conecta o mundo real com um mundo de montros se abriu, algumas pessoas comuns receberam o poder de caçar os monstros do portal. Eles são conhecidos como caçadores. Porém, nem todos os caçadores são fortes. Meu nome é Sung Jin-Woo, um caçador de rank E. Eu sou alguém que tem que arriscar a própria vida nas dungeons mais fracas, \"O mais fraco do mundo\". Sem ter nenhuma habilidade à disposição, eu mal consigo dinheiro nas dungeons de baixo nível… Ao menos até eu encontrar uma dungeon escondida com a maior dificuldade dentro do Rank D! No fim, enquanto aceitava minha morte, eu ganhei um novo poder…\n\n- 1st Trailer | ENG | JP\n\n- 2nd Trailer | ENG | JP\n\n- S2 <Return> PV\n\n- Original Webtoon <Webtoon kakao>\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <Japanese Edition>\n\n- Book <German Edition>\n\n- Book <English Edition>\n\n- Book <Italian Edition>\n\n- Official English Translation <Pocket Comics> | <WebNovel> | <Tapas>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official Indonesian Translation\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Thai Translation\n\n- Original LNovel Book <Aladin>\n- Original LNovel Book <Yes24>\n- <Japanese Edition> Web | Book\n\n- <English Edition> Web | Book\n\n- <German Edition>",
+        "zh-Hant": "十幾年前，世界上出現了\n連接異次元與這個世界的通道「傳送門」，\n而人群中還出現了覺醒之人。\n\n在傳送門裡狩獵魔物的覺醒者們，\n又被稱為「獵人」。\n\n然而並不是所有獵人都很強。\n\n我叫成振宇，\n是個E級獵人。\n\n我是連在低級地下城裡都得拼命\n才能死裡逃生的「人類最弱兵器」。\n\n- 1st Trailer | ENG | JP\n\n- 2nd Trailer | ENG | JP\n\n- S2 <Return> PV\n\n- Original Webtoon <Webtoon kakao>\n\n- Original Book <Yes24>\n- Original Book <Aladin>\n- Book <Japanese Edition>\n\n- Book <German Edition>\n\n- Book <English Edition>\n\n- Book <Italian Edition>\n\n- Official English Translation <Pocket Comics> | <WebNovel> | <Tapas>\n\n- Official Traditional Chinese Translation\n\n- Official Simplified Chinese Translation\n\n- Official Indonesian Translation\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Thai Translation\n\n- Original LNovel Book <Aladin>\n- Original LNovel Book <Yes24>\n- <Japanese Edition> Web | Book\n\n- <English Edition> Web | Book\n\n- <German Edition>"
+      },
+      "cover": "https://uploads.mangadex.org/covers/32d76d19-8a05-4db0-9fc2-e0b0648fe9d0/e90bdc47-c8b9-4df7-b2c0-17641b645ee1.jpg",
+      "people": [
+        {
+          "name": "h-goon (현군)",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Chugong (추공)",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Gi So-Ryeong (기소령)",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "REDICE Studio (레드아이스 스튜디오)",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Jang Sung-Rak (장성락)",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "original": "ko",
+      "direction": "vertical",
+      "related": [
+        {
+          "ref": "0e88ed2f-5a70-454c-b189-a115700e7a4f",
+          "relation": "other"
+        },
+        {
+          "ref": "685383ff-58e1-4739-873e-dfddaa87a7dd",
+          "relation": "other"
+        },
+        {
+          "ref": "83ff1ad8-7ec5-4134-a8a1-40f1b37a4cc7",
+          "relation": "other"
+        },
+        {
+          "ref": "ade0306c-f4b6-4890-9edb-1ddf04df2039",
+          "relation": "sequel"
+        },
+        {
+          "ref": "c3ea5ce6-f659-4fe9-95b6-520cec9fcb13",
+          "relation": "sequel"
+        },
+        {
+          "ref": "d6c1f26b-095a-411e-ae8f-faca5c39538a",
+          "relation": "other"
+        },
+        {
+          "ref": "f2c9a1fa-790d-4582-b141-3fabac41485a",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "aa6c76f7-5f5f-46b6-a800-911145f81b9b",
+      "title": {
+        "ja-Latn": "Sono Bisque Doll wa Koi o Suru",
+        "ja": "その着せ替え人形は恋をする",
+        "en": "My Dress-Up Darling",
+        "ar": "ماي دريس-أب دارلينغ",
+        "fr": "Sexy Cosplay Doll",
+        "de": "More than a Doll",
+        "hi": "എന്റെ വസ്ത്രധാരണം പ്രിയേ",
+        "ne": "ड्रेस-अप पुतली प्रेममा पर्छ",
+        "pl": "Projekt Cosplay",
+        "pt-BR": "Minha Adorável Cosplayer",
+        "ru": "Эта фарфоровая кукла влюбилась",
+        "es-419": "Esa muñeca de porcelana está enamorada",
+        "th": "หนุ่มเย็บผ้ากับสาวนักคอสเพลย์",
+        "uk": "Ця порцелянова лялечка закохалася",
+        "vi": "Cô Nàng Nổi Loạn X Chàng Thợ May",
+        "ko": "그 장난감 인형은 사랑을 한다",
+        "zh-Hans": "更衣人偶墜入愛河",
+        "zh-Hant": "戀上換裝娃娃"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Sono Bisque Doll ha Koi wo Suru"
+        },
+        {
+          "lang": "en",
+          "text": "The Bisque Doll Falls In Love"
+        },
+        {
+          "lang": "en",
+          "text": "The Bisque Doll Is Falling In Love"
+        },
+        {
+          "lang": "vi",
+          "text": "Nàng Búp Bê Thử Đồ Của Tôi Biết Yêu"
+        }
+      ],
+      "description": {
+        "en": "Wakana Gojou is a fifteen year old high-school boy who was socially traumatized in the past due to his passions. That incident left a mark on him that made him into a social recluse. Until one day he had an encounter with Kitagawa who is a sociable gyaru, who is the complete opposite of him. They soon share their passions with one another which leads to their odd relationship.",
+        "fr": "Wakana Gojo est un lycéen solitaire. Son rêve est de devenir artisan et de fabriquer les poupées traditionnelles pour le Hina Matsuri. Mais comme cette passion n’est pas très virile, il la cache et ne se fait pas remarquer. Jusqu’au jour ou Marine Kitagawa, la fille la plus populaire du lycée, le voit se servir d’une machine à coudre ! Contre toute attente elle lui demande de devenir son couturier pour réaliser… des tenues de cosplay !\n\nMaison d'édition FR : Kana",
+        "ja": "いつも友人の輪の中心にいるギャル系美少女、喜多川海夢。クラスメートの五条新菜は、彼女を“別世界の人間”だと思っていた。雛人形の頭師を目指す新菜が、放課後被服実習室で作業していると、そこに現れたのは…まさかの…！？",
+        "tr": "Wakana Gojou, vadesi geçmiş tutkuları nedeniyle toplumsal travmaları olan 15 yaşında bir liselidir. Bu olayın bıraktığı iz onu toplumdan uzak biri haline getirdi. Bir gün kendisinin tam zıttı, arkadaş canlısı bir gal olan Kitagawa ile karşılaşır. Kısa zamanda garip ilişkilerini yönlendiren tutkularını paylaşırlar.",
+        "uk": "Вакана Ґоджьо — п’ятнадцятилітній учень старшої школи, в минулому отримав серйозну психологічну травму на фоні свого захоплення. Внаслідок чого хлопець ізолював себе від соціуму і почав вести затворницький образ життя.\nТак було би і на далі, але в життя Ґоджьо буквально увірвалась Кітаґава — дружелюбна і комунікабельна дівчина, повна його протилежність. Досить швидко вони розділили хоббі один одного, що і привело до їх досить дивних, але міцних відносин.",
+        "vi": "Wakana Gojou 15 tuổi là 1 học sinh cao trung từng bị tổn thương tâm lý trong quá khứ do sở thích kỳ lạ của mình. Chuyện đó đã khiến cậu trở nên nhút nhát, rụt rè. Cho tới ngày nọ Gojou tình cờ gặp Kitagawa – một Gyaru – người có tính cách trái ngược hoàn toàn với cậu ấy. 2 người họ hóa ra đều có những điểm chung và đã tạo thành một mối quan hệ hài hước",
+        "es-419": "Wakana Gojou es un joven de quince años de edad que se vio traumatizado socialmente en el pasado debido a sus pasiones. Ese incidente le dejó una marca que lo convirtió en un recluso social. Hasta que un día tuvo un encuentro con Kitagawa, una gyaru sociable, que es todo lo contrario a él. Pronto comparten sus pasiones entre sí, lo que da lugar a su extraña relación.",
+        "pt-BR": "Wakana Gojou é um garoto de quinze anos que foi socialmente traumatizado no passado devido a suas paixões. Aquele incidente deixou uma marca nele que o fez ser um recluso social. Até que um dia ele teve um encontro com Kitagawa, que é um gyaru sociável, que é o completo oposto dele. Eles logo compartilham suas paixões uns com os outros, o que leva a um relacionamento estranho."
+      },
+      "cover": "https://uploads.mangadex.org/covers/aa6c76f7-5f5f-46b6-a800-911145f81b9b/d3e909b9-c667-48a5-beec-ac96f23fa228.jpg",
+      "people": [
+        {
+          "name": "Fukuda Shinichi",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "gyaru"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "199a4cdf-d807-4e3d-ae80-61e4fbc3c50e",
+          "relation": "other"
+        },
+        {
+          "ref": "455b533c-76d8-4cd2-822e-4fd08064c382",
+          "relation": "other"
+        },
+        {
+          "ref": "60e5060e-d23a-4847-83e4-b9f1c0690624",
+          "relation": "other"
+        },
+        {
+          "ref": "842fe7b3-aad1-4c24-aea8-c885c2b3763f",
+          "relation": "other"
+        },
+        {
+          "ref": "89952dbc-bdda-433c-8611-a484c9ff8df6",
+          "relation": "other"
+        },
+        {
+          "ref": "8af2042c-fc5a-4180-a270-819e9ea1707e",
+          "relation": "other"
+        },
+        {
+          "ref": "8dbbf7b2-6e49-4bf1-a0f8-50b43af72f3f",
+          "relation": "other"
+        },
+        {
+          "ref": "96724e36-aa77-4cf9-ac46-5947d7a9639c",
+          "relation": "other"
+        },
+        {
+          "ref": "9c1ff711-fd24-49d3-b1ae-4f1a9ee4ad7d",
+          "relation": "other"
+        },
+        {
+          "ref": "cad9b0e5-a318-4c69-8097-cb81c5f3a57b",
+          "relation": "other"
+        },
+        {
+          "ref": "f6923bf3-5d92-4544-83e1-21b32b5610cb",
+          "relation": "other"
+        },
+        {
+          "ref": "f6ded04e-1799-4ee6-87dd-16d81ea9efed",
+          "relation": "other"
+        },
+        {
+          "ref": "fa27edc5-b7d9-4b22-827c-93185e810f42",
+          "relation": "other"
+        },
+        {
+          "ref": "ffbfa849-af5b-49f9-b026-cb8f685476b5",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "77bee52c-d2d6-44ad-a33a-1734c1fe696a",
+      "title": {
+        "ja-Latn": "Kage no Jitsuryokusha ni Naritakute!",
+        "en": "The Eminence in Shadow",
+        "ru": "Восхождение в тени",
+        "ja": "陰の実力者になりたくて！",
+        "ko": "숨은 실력자가 되고싶어서",
+        "uk": "Сходження у тіні",
+        "es-419": "La Eminencia en las Sombras",
+        "vi": "Ta Muốn Trở Thành Chúa Tể Bóng Tối!"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "I Want To Be The Eminence In Shadow!"
+        },
+        {
+          "lang": "en",
+          "text": "To Be a Power in the Shadows!"
+        }
+      ],
+      "description": {
+        "en": "Just like how everyone adored heroes in their childhood, a certain young man adored those powers hidden in shadows. Ninjas, rogues, shadowy mentor types, that sort of deal.\nAfter hiding his strength and living the mediocre life of a NPC by day while undergoing frenzied training by night, he finally reincarnates into a different world and gains ultimate power.\nThe young man who is only pretending to be a power in the shadows… his subordinates who took him more seriously than he expected… and a giant organization in the shadows that gets accidentally trampled…\nThis is the story of a young boy who had adored powers in shadows possibly eventually reigning over the world of shadows in another world.",
+        "ru": "Подобно тому, как некоторые в детстве боготворят героев, один юноша обожал силы, скрывающиеся в тени. Скрыв свою силу и прожив посредственную жизнь посредственного персонажа, проходя в это время через безумные ночные тренировки, он в конце концов перерождается в ином мире, обретая абсолютную силу. Юноша, отыгрывающий роль скрывающейся в тени силы, его неправильно всё понимающие подчинённые и огромная стёртая в пыль теневая организация… Это история о юноше, обожавшем скрывающиеся во мраке силы, который, вероятно, в итоге обретёт власть над теневой стороной иного мира.\n\n- Japanese Light Novel (Bookwalker)\n- Japanese Light Novel (Amazon.co.jp)\n- LN Vol. 1 Youtube Promo,with Kentarou Kumagai (熊谷健太郎) voicing the MC (Cid Kagenou)",
+        "es-419": "Tal cual como todos adoraban héroes en su niñez, cierto adolescente adoraba los poderes que se esconden en las sombras. Tras haber ocultado su fuerza y viviendo la vida mediocre de un mob durante el día y entrenando descontroladamente por la noche, él finalmente reencarna en un mundo diferente y gana el poder definitivo. El adolescente que solo juega a ser una eminencia en las sombras, sus subordinados confusos, y una gigante organización en las sombras que es pisoteada... Esta es la historia de un adolescente que adoraba esos poderes en las sombras y que posiblemente llegue a reinar en las sombras de otro mundo."
+      },
+      "cover": "https://uploads.mangadex.org/covers/77bee52c-d2d6-44ad-a33a-1734c1fe696a/6079dd31-838b-4d61-87c4-121f3ad19158.jpg",
+      "people": [
+        {
+          "name": "Sakano Anri",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Aizawa Daisuke",
+          "roles": [
+            "story"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "martial arts"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "theme",
+          "name": "harem"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2018
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "4a9fb2f2-f1d7-455a-9250-fb8507745cd2",
+          "relation": "other"
+        },
+        {
+          "ref": "63f65509-4fd1-4476-9987-dd99d32b1764",
+          "relation": "other"
+        },
+        {
+          "ref": "91d928a1-7237-4d03-abc3-4b1440cc7d55",
+          "relation": "other"
+        },
+        {
+          "ref": "fc4eede2-4fc9-4fdc-8904-7ea7ae56d773",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "e1e38166-20e4-4468-9370-187f985c550e",
+      "title": {
+        "ja-Latn": "Mato Seihei no Slave",
+        "ja": "魔都精兵のスレイブ",
+        "en": "Chained Soldier",
+        "zh-Hans": "魔都精兵的奴隶",
+        "fr": "Demon slave",
+        "de": "Demon Slave",
+        "el": "Ο Αλυσοδεμένος Στρατιώτης",
+        "id": "Budak Korps Elite Kota Iblis",
+        "ru": "Раб спецотряда демонического города",
+        "es": "El esclavo de la élite de soldados de Mato",
+        "tr": "Cehennem Askerlerinin Kölesi",
+        "uk": "Раб елітних військ магічного міста",
+        "uz": "Zanjirlangan Askar",
+        "vi": "Nô Lệ Của Đội Tinh Nhuệ Ma Đô"
+      },
+      "altTitles": [
+        {
+          "lang": "el",
+          "text": "Ο Σκλάβος των Επίλεκτων Στρατιωτών της Μαγικής Πόλης"
+        },
+        {
+          "lang": "vi",
+          "text": "Nô Lệ Của Ma Đô Tinh Binh"
+        }
+      ],
+      "description": {
+        "en": "The demon-filled dimension known as \"Mato\" has opened to threaten humanity, and a type of \"peach\" tree that grows there yields fruit that confers special powers to those who eat it, giving humanity a fighting chance, but this only works for women. As such, as protectors of humanity, women rise in social status while men are relegated to second-class citizens scraping for basic occupation and acknowledgment.\n\nCue Yuuki Wakura, a domestically crafty and laborious high school senior whose older sister was taken during a Mato event 5 years before; while lamenting the hardships of the life ahead of him, an event opens before him, and while being rescued from demons by Captain Kyouka of the Anti-Demon Corps, she confers him powers as her \"slave\" and turns him into a mighty beast mount that mows down the demons.\n\nHowever, there is a surprising price to pay for being her \"slave\"... and it's not him who has to pay it.",
+        "fr": "La dimension démoniaque connue sous le nom de \"Mato\" s'est ouverte pour menacer l'humanité, et une sorte de \"pêcher\" qui y pousse donne des fruits qui confèrent des pouvoirs spéciaux à ceux qui les mangent, donnant à l'humanité une chance de se battre, mais cela ne fonctionne que pour les femmes. Ainsi, en tant que protectrices de l'humanité, les femmes gagnent en statut social tandis que les hommes sont relégués à des citoyens de seconde zone qui se battent pour une occupation et une reconnaissance de base.\n\nCue Yuuki Wakura, une lycéenne rusée et laborieuse dont la sœur aînée a été enlevée lors d'un événement du Mato 5 ans auparavant ; alors qu'elle se lamente sur les difficultés de la vie qui l'attend, un événement s'ouvre devant elle, et alors qu'elle est sauvée des démons par le capitaine Kyouka du Corps Anti-Démon, elle lui confère ses pouvoirs d'\"esclave\" et le transforme en un puissant monticule animal qui fauche les démons.\n\nCependant, il y a un prix surprenant à payer pour être son \"esclave\"… et ce n'est pas lui qui doit le payer.\n\nLinks:\n- Artist's Twitter",
+        "ja": "日本各地に異空間『魔都』が出現―― 魔都に存在する『桃』が女性にのみ特異な能力をもたらすことにより、『魔防隊』と呼ばれる女性兵が組織された。ある日、鬱屈した人生を過ごしていた男子高校生・和倉 優希は突発的に発生した魔都の入り口へと迷い込んでしまう。そこで出会った『魔防隊』七番組の美しき組長・羽前 京香に「お前を私の奴隷にする」と宣言され…！？",
+        "ru": "Эта боевая фентезийная манга повествует о нескольких героинях, что защищают людей в альтернативном пространстве, именуемом Мато (Город Демонов).",
+        "vi": "Chiều không gian đầy quỷ dữ được gọi là \"Ma đô\" đã mở ra đe dọa đối với loài người. Tại đó, có một loài \"đào\" ban cho kẻ ăn sức mạnh đặc biệt, giúp nhân loại có cơ hội chiến đấu, tuy nhiên, chỉ có nữ giới mới có thể sử dụng thứ sức mạnh \"trái đào\" ấy. Bởi vậy mà phụ nữ trở thành những người bảo vệ loài người, địa vị xã hội tăng cao, trong khi nam giới bị giáng xuống tầng lớp công dân hạng hai, giành giật nhau những công việc cơ bản và sự thừa nhận.\n\nNhân vật chính Yuuki Wakura, một nam sinh chăm chỉ yêu nội trợ, chị gái cậu đã bị bắt trong một sự kiện của Ma đô 5 năm về trước. Khi đang than thở về những khó khăn gặp phải, cậu đã bị lũ quỷ tấn công. Nhờ được đội trưởng Kyouka của Đội chống Quỷ kịp thời ứng cứu, cậu chấp nhận trở thành \"nô lệ\" của cô để có thể sở hữu sức mạnh tiêu diệt bầy quỷ.\n\nBất ngờ thay, việc làm \"nô lệ\" đòi hỏi một cái giá tương xứng...và người phải trả giá lại không phải là cậu.",
+        "pt-BR": "A dimensão cheia de demônios conhecida como \"Mato\" se abriu para ameaçar a humanidade, e uma espécie de \"pessegueiro\" que ali cresce produz frutos que conferem poderes especiais a quem os come, dando à humanidade uma chance de lutar, mas isso só funciona para mulheres. Como tal, como protetoras da humanidade, as mulheres ascendem no estatuto social, enquanto os homens são relegados a cidadãos de segunda classe, em busca de uma ocupação básica e de reconhecimento.\n\nYuuki Wakura é um estudante do último ano do ensino médio, astuto e trabalhoso, cuja irmã mais velha foi raptada durante um evento em Mato, 5 anos antes; enquanto lamenta as dificuldades da vida que tem pela frente, um evento se abre diante dele, e ao ser resgatado dos demônios pela Capitã Kyouka do Corpo Anti-Demônio, ela confere a ele poderes como seu \"escravo\" e o transforma em uma poderosa montaria bestial. que destrói os demônios.\n\nNo entanto, há um preço surpreendente a pagar por ele ser seu “escravo”… e não é ele quem tem que pagar."
+      },
+      "cover": "https://uploads.mangadex.org/covers/e1e38166-20e4-4468-9370-187f985c550e/1febd9f8-a3dd-4780-97cd-5cc1621d45be.jpg",
+      "people": [
+        {
+          "name": "Takahiro",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Takemura Youhei",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "theme",
+          "name": "harem"
+        },
+        {
+          "kind": "theme",
+          "name": "military"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "monster girls"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "erotica",
+      "status": "ongoing",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "140458f7-be02-424b-98ac-1aa0cd9f45f9",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "801513ba-a712-498c-8f57-cae55b38cc92",
+      "title": {
+        "ja-Latn": "Berserk",
+        "ja": "ベルセルク",
+        "ko": "베르세르크",
+        "zh-Hans": "烙印勇士",
+        "zh-Hant": "劍風傳奇",
+        "ar": "برسرك",
+        "be": "Бярсерк",
+        "de": "Berserk",
+        "he": "ברזרק",
+        "ne": "बर्सर्क",
+        "fa": "برزرک",
+        "ru": "Берсерк",
+        "th": "เบอร์เซิร์ก",
+        "uk": "Берсерк",
+        "bg": "Берсерк",
+        "bn": "রণোন্মত্ত",
+        "en": "Berserk",
+        "id": "Berserk"
+      },
+      "altTitles": [
+        {
+          "lang": "ar",
+          "text": "بيرسيرك"
+        },
+        {
+          "lang": "th",
+          "text": "เทพมรณะ"
+        }
+      ],
+      "description": {
+        "bg": "Гътс, известен като Черният мечоносец, търси убежище от демоничните сили, привлечени към него и жена му заради демоничния белег по вратовете им, както и възмездие срещу човека, обрекъл го на съдбата на нечестива жертва. Разчитайки единствено на титаничната си сила, закалена през суровото детство сред наемници, на гигантски меч и на желязна протеза на лявата ръка, Гътс трябва да се бори с мрачната си съдба, докато същевременно се сражава с ярост, способна да го лиши от човешката му същност.",
+        "en": "Guts, known as the Black Swordsman, seeks sanctuary from the demonic forces attracted to him and his woman because of a demonic mark on their necks, and also vengeance against the man who branded him as an unholy sacrifice. Aided only by his titanic strength gained from a harsh childhood lived with mercenaries, a gigantic sword, and an iron prosthetic left hand, Guts must struggle against his bleak destiny, all the while fighting with a rage that might strip him of his humanity.\n\nWon the 6th Osamu Tezuka Cultural Prize Excellence Award in 2002.\n\nNote: Following Miura Kentarou's death in 2021, the series has been taken over by Kouji Mori, who supervises the series with art done by Studio Gaga.",
+        "es": "Guts, conocido como el Espadachín Negro, busca refugio de las fuerzas demoníacas que se sienten atraídas por él y su mujer debido a una marca demoníaca en el cuello, además de vengarse del hombre que lo marcó como un sacrificio impío. Únicamente con la ayuda de su fuerza titánica, adquirida tras una dura infancia vivida con mercenarios, una espada gigantesca y una prótesis de hierro en la mano izquierda, Guts deberá luchar contra su sombrío destino, al tiempo que combate con una rabia que podría despojarle de su humanidad.",
+        "id": "Berserk menceritakan perjalanan Guts, seorang pendekar pedang bayaran yang hidup penuh kekerasan di dunia gelap penuh perang, monster, dan pengkhianatan. Setelah bergabung dengan kelompok tentara Band of the Hawk yang dipimpin karismatik Griffith, hidup Guts berubah drastis. Persahabatan, ambisi, cinta, dan tragedi besar kemudian menyeretnya ke perjalanan balas dendam sekaligus perjuangan melawan takdir yang brutal.",
+        "ja": "巨大な剣を背負い、鉄の義手をつけた剣士・ガッツ。彼の行くところ、血の雨が降り、死体の山が築かれる…！",
+        "ru": "Гатс – Черный Мечник, за которым охотятся демоны. Мечник стремится найти все убежища демонов и отомстить человеку, сделавшего их него «жертвенную овечку». Черный Мечник противостоит жестокой судьбе благодаря непоколебимой воле, невероятной силе, и, конечно же, меча. Постоянные сражения со злом приближает Гатса к параллельному миру тьмы, лишая его человечности. Берсерк – сложная, но сильная история о сражениях и злой судьбе.",
+        "th": "เบอร์เซิร์ก เป็นชื่อมังงะ แนวดาร์ค แฟนตาซี ของญี่ปุ่น วาดโดยเคนทาโร่ มิอุระ มีการดำเนินเรื่องเกิดขึ้นในยุคกลางของยุโรป โดยได้รับอิทธิพลมาจากโลกแห่งจินตนิมิตด้านมืด มีตัวละครเอกของเรื่องคือ กัทส์ ทหารรับจ้างผู้โดดเดี่ยวและ กริฟฟิท หัวหน้าของกลุ่มทหารรับจ้างที่รวมตัวกันภายใต้ชื่อ กองพันเหยี่ยว\n\nShopee (ไทย)",
+        "tr": "Kara Kılıç Ustası olarak anılan Guts, vücutlarındaki şeytani damga yüzünden onlara musallat olan şeytani güçlerden, kadınını ve kendisini korumanın bir yolunu aramaktadır. Aynı zamanda onu damgalayan ve bir kurban konumuna düşüren adamdan intikam almaya çalışmaktadır. Paralı askerlerle geçirdiği zorlu çocukluk yıllarının getirdiği tecrübeler sayesinde elde ettiği büyük gücü, devasa bir kılıç ve protez bir kol ile destekleyen Guts, karamsar kaderiyle mücadele etmek zorundadır. Tüm bunları yaparken, insani benliğini kaybetmesine neden olabilecek öfkeyle başa çıkmalıdır.\n\nTheWildDeer'dan Dorylaion tarafından biraz yorum katılarak sitedeki ingilizce açıklamadan çevrilmiştir.",
+        "uk": "Його ім'я Ґатс, Чорний Мечник. Він могутній воїн, про якого говорять лишень пошепки. У нього є велетенський меч , рука зі заліза й шрами від незліченних боїв і тортур. А ще його плоть позначена Тавром — нечестивим символом, який притягує сили пітьми й робить Ґатса їхньою жертвою. Але Ґатс не прийме таку долю спокійно: він порубає на фарш війська проклятих, як і будь-кого, кому стане дурості стати на його шляху! Ґатс іде в товаристві ельфа Пака (більше докучайла, ніж товариша) темним і закривавленим шляхом, який приведе лише до загибелі... Чи помсти.",
+        "es-419": "Guts, conocido como el Espadachín Negro, busca refugio de las fuerzas demoníacas que se sienten atraídas por él y su mujer debido a una marca demoníaca en el cuello, además de vengarse del hombre que lo marcó como un sacrificio impío. Únicamente con la ayuda de su fuerza titánica, adquirida tras una dura infancia vivida con mercenarios, una espada gigantesca y una prótesis de hierro en la mano izquierda, Guts deberá luchar contra su sombrío destino, al tiempo que combate con una rabia que podría despojarle de su humanidad.",
+        "pt-BR": "Guts, conhecido como o Espadachim Negro, busca refúgio das forças demoníacas atraídas por ele e sua mulher por causa de uma marca demoníaca em seus pescoços, e também vingança contra o homem que o marcou como um sacrifício profano. Ajudado apenas por sua força titânica adquirida de uma infância dura vivida com mercenários, uma espada gigantesca e uma mão esquerda protética de ferro, Guts deve lutar contra seu destino sombrio, enquanto luta com uma raiva que pode despojá-lo de sua humanidade."
+      },
+      "cover": "https://uploads.mangadex.org/covers/801513ba-a712-498c-8f57-cae55b38cc92/81e1c82d-6672-400c-8c58-4ff9bfb89031.jpg",
+      "people": [
+        {
+          "name": "Miura Kentarou",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Mori Kouji",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Studio Gaga",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "theme",
+          "name": "survival"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "tag",
+          "name": "sexual violence"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "theme",
+          "name": "military"
+        },
+        {
+          "kind": "genre",
+          "name": "philosophical"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "horror"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "erotica",
+      "status": "ongoing",
+      "years": {
+        "start": 1989
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "163e2b98-ed3c-4350-ad56-fc8e21b7394c",
+          "relation": "other"
+        },
+        {
+          "ref": "4a5d677d-e3ac-4c23-a6bf-bb92c984fee4",
+          "relation": "other"
+        },
+        {
+          "ref": "5a143603-d575-4062-9528-12c2ddb83af3",
+          "relation": "other"
+        },
+        {
+          "ref": "77994aef-fe9a-418b-97a8-12b306a8dbdc",
+          "relation": "other"
+        },
+        {
+          "ref": "827702e2-770e-4dac-b516-198ff2d853a5",
+          "relation": "other"
+        },
+        {
+          "ref": "96423ba1-d4cf-4acc-a633-88f622361445",
+          "relation": "other"
+        },
+        {
+          "ref": "d9e2f26e-c762-41a6-bb71-b6ae18cadde2",
+          "relation": "other"
+        },
+        {
+          "ref": "fab932f0-385e-46c2-b67a-f7e68ad85208",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "e78a489b-6632-4d61-b00b-5206f5b8b22b",
+      "title": {
+        "ja-Latn": "Tensei Shitara Slime datta Ken",
+        "en": "That Time I Got Reincarnated as a Slime",
+        "fr": "Moi, quand je me réincarne en Slime",
+        "pl": "Odrodzony jako galareta",
+        "it": "Vita da Slime",
+        "ru": "О моём перерождении в слизь",
+        "th": "เกิดใหม่ทั้งทีก็เป็นสไลม์ไปซะแล้ว",
+        "zh-Hant": "关于我转生后成为史莱姆的那件事",
+        "ja": "転生したらスライムだった件",
+        "ko": "전생했더니 슬라임이었던 건에 대하여",
+        "es": "Aquella Vez que me Convertí en Slime",
+        "ar": "ذلك الوقت الذي تجسدت فيه كسلايم",
+        "fi": "Kun jälleensynnyin hirviönä",
+        "tr": "O zaman bir balçık olarak reenkarne oldum",
+        "de": "Meine Wiedergeburt als Schleim in einer anderen Welt",
+        "vi": "Lúc Đó Tôi Đã Chuyển Sinh Thành Slime",
+        "es-419": "Aquella Vez que me Convertí en Slime"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Regarding Reincarnated to Slime"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Tensei Slime"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "TenSli"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "TenSura"
+        },
+        {
+          "lang": "en",
+          "text": "In Regards to My Reincarnation as a Slime"
+        },
+        {
+          "lang": "tr",
+          "text": "O zaman bir slime olarak reenkarne oldum"
+        }
+      ],
+      "description": {
+        "en": "The ordinary Mikami Satoru found himself dying after being stabbed by a slasher. It should have been the end of his meager 37 years, but he found himself deaf and blind after hearing a mysterious voice.\nHe had been reincarnated into a slime!\n\nWhile complaining about becoming the weak but famous slime and enjoying the life of a slime at the same time, Mikami Satoru met with the Catastrophe-level monster “Storm Dragon Veldora”, and his fate began to move.\n\nLinks:\n- Alternative Official English - K MANGA (U.S. Only), INKR, Azuki, Coolmic, Manga Planet",
+        "ru": "37-летний японец-холостяк был зарезан на улице каким-то мерзавцем-грабителем. Тут бы и истории конец, да всё обернулось иначе, неожиданно он переродился слизью в фэнтезийном мире. Но что может сделать, пускай и разумная, но слизь?\n\nLinks:\n- Anime Season 1 on ANN",
+        "es-419": "Un hombre, que al tratar de salvar a su compañero de trabajo y su novia, fue apuñalado por un ladrón que escapaba. Mientras moría desangrado escuchó una voz extraña. Esta voz escuchó su lamento de haber muerto virgen y a causa de eso le dio la Habilidad Única \"Gran Sabio\" ¿Fue esto una burla? Ahora él ha reencarnado como un Slime en otro mundo, ¿Será este el inicio de una emocionante aventura?",
+        "pt-BR": "Depois de ser morto por um ladrão que fugia, um rapaz normal de 37 anos de idade se encontra reencarnado em um outro mundo como um slime cego com habilidades únicas. Com um novo nome \"Rimuru Tempest\" ele chegou depois de conhecer seu novo amigo, o \"nível catástrofe\", Dragão da Tempestade Verudora, ele começa sua vida de slime em outro mundo com seu crescente número de seguidores."
+      },
+      "cover": "https://uploads.mangadex.org/covers/e78a489b-6632-4d61-b00b-5206f5b8b22b/420ec3c0-2dab-47f2-8f9e-a9e0c3faf16d.jpg",
+      "people": [
+        {
+          "name": "Fuse",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Kawakami Taiki",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "samurai"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2015
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "0d20230b-60de-4f02-b898-b477748ee667",
+          "relation": "other"
+        },
+        {
+          "ref": "0e620699-0033-4b54-beb6-1bd82e6ee02e",
+          "relation": "other"
+        },
+        {
+          "ref": "1180743d-8e38-4c00-b767-c53169fadc6a",
+          "relation": "other"
+        },
+        {
+          "ref": "1f284c6f-73f2-48db-a43b-2c35c40b1021",
+          "relation": "other"
+        },
+        {
+          "ref": "40633ae0-794a-4dc7-b318-30774ef9908d",
+          "relation": "other"
+        },
+        {
+          "ref": "4c0f5ac2-37e9-421e-934f-b1351f9ee6b3",
+          "relation": "other"
+        },
+        {
+          "ref": "4fd9e91c-696f-468a-bf0c-a4d26468851c",
+          "relation": "other"
+        },
+        {
+          "ref": "536dc0ce-6954-490c-829b-ddfd7990bbb2",
+          "relation": "other"
+        },
+        {
+          "ref": "58703998-d847-42a2-9ff4-9c671d36772f",
+          "relation": "other"
+        },
+        {
+          "ref": "5ede3032-6278-439f-a06b-c3f6d1493554",
+          "relation": "other"
+        },
+        {
+          "ref": "615a8f24-4289-437d-b0b7-c32e5b9d09b0",
+          "relation": "other"
+        },
+        {
+          "ref": "61d81be6-2759-4cc4-9815-7952a3449149",
+          "relation": "other"
+        },
+        {
+          "ref": "7afb9330-261e-4717-8042-8d41b2b3deba",
+          "relation": "other"
+        },
+        {
+          "ref": "7b650718-55d6-4094-afe6-95f59e8d0c4c",
+          "relation": "other"
+        },
+        {
+          "ref": "7d580248-cf9c-4fb6-925e-343ffb3dcc7e",
+          "relation": "other"
+        },
+        {
+          "ref": "a1343483-8779-4b6f-b919-9025a89d98c3",
+          "relation": "other"
+        },
+        {
+          "ref": "b956fd7d-f50a-4e2b-94d7-84bd9aa125e1",
+          "relation": "other"
+        },
+        {
+          "ref": "bd76862b-640c-4448-b721-5a22b6691774",
+          "relation": "other"
+        },
+        {
+          "ref": "c2972668-1107-4c2f-a06b-aaa2252906fb",
+          "relation": "other"
+        },
+        {
+          "ref": "c8e83aab-43e8-425c-bd55-e7fa7fd666f7",
+          "relation": "other"
+        },
+        {
+          "ref": "cab847c6-2748-4259-b9f4-c62bffd51311",
+          "relation": "other"
+        },
+        {
+          "ref": "e2d738e5-340f-4b24-aef3-e624623154a0",
+          "relation": "other"
+        },
+        {
+          "ref": "f0e05005-4ac8-4f5b-aca9-8762ede16daa",
+          "relation": "other"
+        },
+        {
+          "ref": "f1c79d23-d306-40e5-8b47-17cab7408f1a",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "a77742b1-befd-49a4-bff5-1ad4e6b0ef7b",
+      "title": {
+        "ja-Latn": "Chainsaw Man",
+        "uk": "Людина-бензопила",
+        "ru": "Человек-бензопила",
+        "ja": "チェンソーマン",
+        "zh-Hans": "电锯人",
+        "zh-Hant": "鏈鋸人",
+        "tr": "Testere Adam",
+        "kk": "Шынжырлы ара адам",
+        "ro": "Omul Drujbă",
+        "en": "Chainsaw Man"
+      },
+      "altTitles": [
+        {
+          "lang": "zh-Hant",
+          "text": "電鋸人"
+        }
+      ],
+      "description": {
+        "en": "Broke young man + chainsaw dog demon = Chainsaw Man!\n\nThe name says it all! Denji's life of poverty is changed forever when he merges with his pet chainsaw dog, Pochita! Now he's living in the big city and an official Devil Hunter. But he's got a lot to learn about his new job and chainsaw powers!",
+        "fr": "Pour rembourser ses dettes, Denji, jeune homme dans la dèche la plus totale, est exploité en tant que Devil Hunter avec son chien-démon-tronçonneuse, “Pochita”. Mais suite à une cruelle trahison, il voit enfin une possibilité de se tirer des bas-fonds où il croupit ! Devenu surpuissant après sa fusion avec Pochita, Denji est recruté par une organisation et part à la chasse aux démons…\n\nMaison d'édition FR : Kazé / Crunchyroll"
+      },
+      "cover": "https://uploads.mangadex.org/covers/a77742b1-befd-49a4-bff5-1ad4e6b0ef7b/6e518bd1-5f60-446b-8832-bfe6bf74834b.jpg",
+      "people": [
+        {
+          "name": "Fujimoto Tatsuki",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "horror"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "192b2c21-e762-4927-8261-dc96adf11b0c",
+          "relation": "other"
+        },
+        {
+          "ref": "61325e33-e80b-443d-9b81-53b857b6ecdb",
+          "relation": "other"
+        },
+        {
+          "ref": "65cfafb6-2f7e-4f9e-9c19-db6915b3165b",
+          "relation": "other"
+        },
+        {
+          "ref": "6767bf31-1d6d-4215-9264-469555c7c513",
+          "relation": "other"
+        },
+        {
+          "ref": "89911b68-1f85-445c-95d9-a188f6469a86",
+          "relation": "other"
+        },
+        {
+          "ref": "8d5d7c3b-eb95-4e58-838f-4da6c2cbee1f",
+          "relation": "other"
+        },
+        {
+          "ref": "94e1bcf0-4c18-4a4f-8843-d1039bd5d6b4",
+          "relation": "other"
+        },
+        {
+          "ref": "a0d05d57-4a2c-4d4b-9aa6-7b99bed425ca",
+          "relation": "other"
+        },
+        {
+          "ref": "b1d12720-49d7-4730-9945-1cd8737d97e4",
+          "relation": "other"
+        },
+        {
+          "ref": "c63e5e58-f6b1-422f-bd41-1efaca70476b",
+          "relation": "other"
+        },
+        {
+          "ref": "ca56f180-bba8-4d5c-a6e7-39f42d4a3413",
+          "relation": "other"
+        },
+        {
+          "ref": "e896c48c-3150-437d-ba57-d8567eb399ae",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "b0b721ff-c388-4486-aa0f-c2b0bb321512",
+      "title": {
+        "ja-Latn": "Sousou no Frieren",
+        "en": "Frieren: Beyond Journey's End",
+        "ru": "Фрирен, провожающая в последний путь",
+        "ja": "葬送のフリーレン",
+        "zh-Hant": "葬送的芙莉蓮",
+        "ko": "장송의 프리렌",
+        "th": "คำอธิษฐานในวันที่จากลา Frieren",
+        "el": "Φρίρεν: Πέρα από το Τέλος του Ταξιδιού",
+        "de": "Frieren: Nach dem Ende der Reise",
+        "es-419": "Frieren: Más allá del final",
+        "vi": "Pháp Sư Tiễn Táng Frieren"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Frieren at the Funeral"
+        },
+        {
+          "lang": "en",
+          "text": "Frieren: Remnants Of The Departed"
+        },
+        {
+          "lang": "es-419",
+          "text": "Frieren: Más allá del fin del viaje"
+        }
+      ],
+      "description": {
+        "el": "Έχοντας νικήσει τον βασιλιά των δαιμόνων, το ταξίδι μιας δεκαετίας φτάνει στο τέλος του και μια νέα εποχή ειρήνης ξεκινά. Η ζωή όμως συνεχίζεται, ειδικά για την Φρίρεν, πως ως ξωτικό έχει ακόμα αιώνες ζωής μπροστά της. Με τις δεκαετίες να περνάνε, η Φρίρεν έρχεται αντιμέτωπη με την μεταβλητότητα του κόσμου και την παροδικότητα των ανθρώπων. Μετά από μια τελευταία συνάντηση με όλη την παλιά της ομάδα, συνειδητοποιεί ότι ο χρόνος που πέρασε με τους φίλους της ήταν υπερβολικά σύντομος και ότι δεν θα έχει ποτέ την ευκαιρία να τους μάθει καλύτερα. Έρχοντας αντιμέτωπη με την αλήθεια αυτή, η Φρίρεν αποφασίζει να ξεκινήσει ένα ακόμα ταξίδι αλλά αυτή τη φορά έχοντας σκοπό να μάθει το τι σημαίνει να είσαι άνθρωπος.",
+        "en": "The adventure is over but life goes on for an elf mage just beginning to learn what living is all about. Elf mage Frieren and her courageous fellow adventurers have defeated the Demon King and brought peace to the land. With the great struggle over, they all go their separate ways to live a quiet life. But as an elf, Frieren, nearly immortal, will long outlive the rest of her former party. How will she come to terms with the mortality of her friends? How can she find fulfillment in her own life, and can she learn to understand what life means to the humans around her? Frieren begins a new journey to find the answer.",
+        "es": "Frieren es una elfa, y como para todos los de su raza, los años pasan en un suspiro… pero no es así para sus antiguos compañeros de batalla, a los que Frieren verá morir y envejecer. De repente Frieren se da cuenta de que pese a que la vida avanza a un ritmo más lento para ella, las experiencias con sus seres queridos se le escapan de las manos. Un aire nostálgico envuelve a este manga fantástico tan entrañable que ha vendido ya más de 2,5 millones de copias en Japón.",
+        "fr": "Que deviennent les héros une fois le mal vaincu ?\nDans ce coffret collector : un jeu de 54 cartes entièrement personnalisé aux couleurs de la série et le manga avec une jaquette alternative réversible !\n\nAlors que Frieren et ses compagnons font halte dans la citadelle de Heiß, Stark propose à Fern d'aller en rendez-vous, sur le ton de la plaisanterie... et contre toute attente, la jeune fille accepte ! Sur les conseils de l'elfe, qui n'y connaît pas grand-chose, le guerrier emmène donc son amie faire le tour de la ville, ce qui leur permet de se rapprocher un peu.\n\nAprès cette pause bienvenue, les trois aventuriers repartent sur les routes et arrivent au haut-plateau du Nord, une zone extrêmement dangereuse où pullulent aussi bien des monstres coriaces que des démons retors... Parviendront-ils à survivre dans cette région hostile ?",
+        "vi": "Tổ đội anh hùng đã đánh bại được quỷ vương và kết thúc cuộc hành trình của họ. Nhưng thế chưa phải là hết, cuộc đời của cô nàng pháp sư Elf này sẽ còn rất dài, hơn cả những người đồng đội cũ của cô, một cuộc phiêu lưu mới để cô trải qua nhiều cung bậc cảm xúc, cũng như là học hỏi thêm về con người.",
+        "es-419": "Tras cumplir su misión de derrotar al Rey Demonio, la maga elfo Frieren, el héroe Himmel, el sacerdote Heiter y el guerrero Eisen regresan a casa después de un viaje de una década donde disolverán su grupo y tomarán sus propios caminos. Pero el tiempo pasa de forma distinta para los elfos, Frieren comienza a ser testigo de como sus excompañeros sufren sus estragos y comienzan a morir lentamente y uno a uno. Antes de fallecer, Heiter el sacerdote, le impone a Frieren un aprendiz humana llamada Fern. Llevados por la afición que tiene la alfa por recolectar hechizos mágicos, ambos emprenderán una aventura, llena de magia e introspección, que los llevará a revisitar lugares que había conocido en su anterior travesía, mientras enfrenta el pesar que le causa descubrir todas las posibilidades que ha desperdiciado en su viaje que le hubiesen posibilitado entablar una relación más cercana con sus compañeros ahora fallecidos.",
+        "zh-Hant": "在打倒了魔王的勇者一行人当中，魔法使芙莉莲是精灵，她和其他三人有不一样的地方。 生活在“之后”的世界里，她感受到了什么—— 留下来的人们所编织的葬送与祈祷又意味着什么—— 故事从“冒险的结束”开始。 这是讲述英雄们的活法的，后日谈奇幻作品！"
+      },
+      "cover": "https://uploads.mangadex.org/covers/b0b721ff-c388-4486-aa0f-c2b0bb321512/b9a049b0-186b-4714-a83e-bb965458914a.jpg",
+      "people": [
+        {
+          "name": "Yamada Kanehito",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Abe Tsukasa",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "hiatus",
+      "years": {
+        "start": 2020
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "03f3f742-e2da-4f3c-b057-0bb9da6757ee",
+          "relation": "other"
+        },
+        {
+          "ref": "11180e45-12ba-47e4-a985-cb88c217195b",
+          "relation": "other"
+        },
+        {
+          "ref": "140458f7-be02-424b-98ac-1aa0cd9f45f9",
+          "relation": "other"
+        },
+        {
+          "ref": "1d55e985-8379-41bc-aeca-acd069bcadd0",
+          "relation": "other"
+        },
+        {
+          "ref": "1e46de27-70a0-4aca-8192-b5a3c589ddfd",
+          "relation": "other"
+        },
+        {
+          "ref": "2062949e-2ff0-402b-9919-e35084208be6",
+          "relation": "other"
+        },
+        {
+          "ref": "48e38031-2e40-43ad-9766-09fe9864e388",
+          "relation": "other"
+        },
+        {
+          "ref": "5d938a16-b45b-4922-b77e-7ccf8dbf38b4",
+          "relation": "other"
+        },
+        {
+          "ref": "64a93898-3c15-4285-b304-3f23a6d825c6",
+          "relation": "other"
+        },
+        {
+          "ref": "72819479-d7c8-4e92-b62b-e58e9c8b4421",
+          "relation": "other"
+        },
+        {
+          "ref": "7c9462f1-dab2-4b1e-913d-55806fe94213",
+          "relation": "other"
+        },
+        {
+          "ref": "81335419-9d87-4a01-a1ea-de6348f19b38",
+          "relation": "other"
+        },
+        {
+          "ref": "829d5943-a4eb-47e3-9dce-ef2d6c519e12",
+          "relation": "other"
+        },
+        {
+          "ref": "8af7e88b-2586-4a89-a6ab-16028c821b1a",
+          "relation": "other"
+        },
+        {
+          "ref": "8edc81f2-bb70-4100-9df7-2552a14e5d75",
+          "relation": "other"
+        },
+        {
+          "ref": "9906dfa8-52c9-40ac-8eef-1099a85c8611",
+          "relation": "other"
+        },
+        {
+          "ref": "a3f81ae7-31b1-4319-9d4c-47d387c8b23e",
+          "relation": "other"
+        },
+        {
+          "ref": "b256dd98-1e69-4348-af24-8df8ddad6db2",
+          "relation": "other"
+        },
+        {
+          "ref": "b5097dd6-a42f-4dba-b281-0609378e939f",
+          "relation": "other"
+        },
+        {
+          "ref": "d1e038c4-d931-4525-9b1b-b943e2a7d7e1",
+          "relation": "other"
+        },
+        {
+          "ref": "e5afc3bc-c054-4b71-a182-a7e5ae9a4417",
+          "relation": "other"
+        },
+        {
+          "ref": "ee794d7d-322e-450f-bff3-1f52ded9a039",
+          "relation": "other"
+        },
+        {
+          "ref": "f90624a8-7964-44da-bd33-78a4c748ef6e",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "1389d660-b9b1-4c6a-81af-eab4dbf3f22b",
+      "title": {
+        "ja-Latn": "Isekai Meikyuu de Harem o",
+        "ja": "異世界迷宮でハーレムを",
+        "en": "A Harem in the Fantasy World Dungeon",
+        "ko": "이 세계 미궁에서 노예 하렘을",
+        "zh-Hans": "在异世界迷宫开后宫",
+        "ru": "Гарем рабов в лабиринте другого мира",
+        "vi": "Lập Dàn Harem Tại Dị Giới"
+      },
+      "description": {
+        "en": "A man was about to commit suicide and decides to search for a way to die in the internet, but then he found an odd site that asked a lot of questions and had a point based system that allows you to create skills and abilities for a character. He took interest in it and when he finished setting his character he was asked: \"You will now be transported to a world with the settings you choose, coming back is not possible, do you still accept?\" Without thinking much of it he pressed YES and found himself in another world with the skills and abilities he chose to have.",
+        "ja": "怪しげなウェブサイトでゲームキャラメイクをしたら何故か異世界で目覚めた道夫。しかしその世界の「奴隷」制度を知った道夫はゲーム設定時に獲得したスキルを使い夢のハーレム生活を送るため冒険に出るのだった！",
+        "pt-BR": "Um homem estava prestes a cometer suicídio e decide procurar uma maneira de morrer na internet, mas depois encontrou um site estranho que fez muitas perguntas e teve um sistema baseado em pontos que permite que você crie várias habilidades para um personagem . Ele se interessou por isso e, quando ele acabou de definir o seu personagem, lhe foi perguntado: Você será agora transportado para um mundo com as configurações que você escolher, voltar não é possível, você ainda aceita?. Então, sem pensar muito, ele Pressionou SIM e encontrou-se em outro mundo com as habilidades que escolheu ter."
+      },
+      "cover": "https://uploads.mangadex.org/covers/1389d660-b9b1-4c6a-81af-eab4dbf3f22b/950599ce-fe8c-4e60-b982-d7d2b864e50d.jpg",
+      "people": [
+        {
+          "name": "Sogano Shachi",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Hyouju Issei",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "theme",
+          "name": "harem"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "monster girls"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "erotica",
+      "status": "ongoing",
+      "years": {
+        "start": 2017
+      },
+      "original": "ja"
+    },
+    {
+      "ref": "28c77530-dfa1-4b05-8ec3-998960ba24d4",
+      "title": {
+        "ja-Latn": "Otome Game Sekai wa Mob ni Kibishii Sekai desu",
+        "ja": "乙女ゲー世界はモブに厳しい世界です",
+        "en": "Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs",
+        "ko": "여성향 게임 세계는 엑스트라에게 어려운 세상입니다",
+        "zh-Hant": "女性向遊戲世界對路人角色很不友好",
+        "fr": "Mon Destin... Entre Les Mains Des Femmes",
+        "ru": "Мир отомэ-игр — это тяжёлый мир для мобов",
+        "th": "ชีวิตตัวประกอบอย่างตูช่างอยู่ยากเมื่ออยู่ในโลกเกมจีบหนุ่ม",
+        "vi": "Thế Giới Otomegame Thật Khắc Nghiệt Với Nhân Vật Quần Chúng"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Otomege Sekai wa Mob ni Kibishii Sekai desu"
+        }
+      ],
+      "description": {
+        "en": "Leon, a former Japanese worker, was reincarnated into an \"otome game\" world, and despaired at how it was a world where females hold dominance over males. It was as if men were just livestock that served as stepping stones for females in this world. The only exceptions were the game's romantic targets, a group of handsome men led by the crown prince. In these bizarre circumstances, Leon held one weapon: his knowledge from his previous world, where his brazen sister had forced him to complete this game.",
+        "ja": "乙女ゲー世界に転生してしまったリオン。男は女を養うだけの家畜の様な境遇に、過去のゲーム攻略知識を使い、図らずも反旗を翻す。 イケメン死すべし！",
+        "pt-BR": "Leon, um ex-trabalhador japonês, reencarnou em um mundo de “otome game” e se desesperou com a forma como era um mundo onde as mulheres detêm o domínio sobre os homens. Era como se os homens fossem apenas animais que serviram como degraus para as fêmeas neste mundo. As únicas exceções eram os alvos românticos do jogo, um grupo de homens bonitos liderados pelo príncipe herdeiro. Nestas circunstâncias bizarras, Leon tem apenas uma arma: seu conhecimento do seu mundo anterior, que ele obteve após completar o jogo, depois de ser forçado por sua irmã a jogá-lo. Leon, que realmente só quer viver tranquilamente na periferia do país, usa seu conhecimento para bater de frente contra as mulheres e esses homens bonitos."
+      },
+      "cover": "https://uploads.mangadex.org/covers/28c77530-dfa1-4b05-8ec3-998960ba24d4/59acf82f-745f-4192-bffb-47d75bb1113a.jpg",
+      "people": [
+        {
+          "name": "Mishima Yomu",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Shiosato Jun",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "mecha"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "video games"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "theme",
+          "name": "harem"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "villainess"
+        },
+        {
+          "kind": "theme",
+          "name": "delinquents"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "000b6cbb-f99a-4588-8afb-4bc6065bc2bf",
+          "relation": "other"
+        },
+        {
+          "ref": "17fec99a-7bb4-4686-8d2e-679e4b1c59ee",
+          "relation": "other"
+        },
+        {
+          "ref": "40f64672-147b-4350-ad41-6c1c76d961e8",
+          "relation": "other"
+        },
+        {
+          "ref": "9be6ffd0-1ea2-4e3e-b877-bce703d1338f",
+          "relation": "other"
+        },
+        {
+          "ref": "b36b5d8e-55f5-4c21-9baa-118e849a813a",
+          "relation": "other"
+        },
+        {
+          "ref": "b3e639ca-cedb-4d7d-af03-9b17e9a76c1b",
+          "relation": "sequel"
+        },
+        {
+          "ref": "b5b21ce6-06ca-4eba-a33a-30bc77d3b3f6",
+          "relation": "other"
+        },
+        {
+          "ref": "d3a1bb58-a049-4817-8909-917d96f6c88a",
+          "relation": "other"
+        },
+        {
+          "ref": "eaa6589a-a5a7-4f72-8351-e46ed2010818",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "d8a959f7-648e-4c8d-8f23-f1f3f8e129f3",
+      "title": {
+        "ja-Latn": "One Punch-Man",
+        "ja": "ワンパンマン",
+        "en": "One-Punch Man",
+        "zh-Hans": "一拳超人",
+        "ko": "원펀맨",
+        "ne": "वान्-पन्च् म्यान्",
+        "ar": "ون بنش مان",
+        "th": "วันพันช์แมน",
+        "he": "איש האגרוף הבודד",
+        "kk": "Бірұрман",
+        "de": "ONE-PUNCH MAN",
+        "pt-BR": "One-Punch Man",
+        "uk": "Ванпанчмен",
+        "es": "El hombre de un solo golpe",
+        "bn": "এক মুষ্ট্যাঘাত মনুষ্য",
+        "vi": "Nhất Quyền Nhân",
+        "ur": "ون پنچ مین (ایک مکے والا آدمی)",
+        "tr": "Tek Yumruk",
+        "fa": "مرد تکمشتی",
+        "ru": "Ванпанчмен"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Wanpanman"
+        },
+        {
+          "lang": "en",
+          "text": "One Punch Man"
+        },
+        {
+          "lang": "en",
+          "text": "OPM"
+        },
+        {
+          "lang": "zh-Hans",
+          "text": "一击男"
+        },
+        {
+          "lang": "ar",
+          "text": "رجل اللكمة الواحدة"
+        },
+        {
+          "lang": "he",
+          "text": "וואן פאנץ' מן"
+        },
+        {
+          "lang": "kk",
+          "text": "Уанпанчмен"
+        },
+        {
+          "lang": "vi",
+          "text": "Đấm Phát Chết Luôn"
+        },
+        {
+          "lang": "fa",
+          "text": "وانپانچمن"
+        }
+      ],
+      "description": {
+        "en": "After rigorously training for three years, the ordinary Saitama has gained immense strength which allows him to take out anyone and anything with just one punch. He decides to put his new skill to good use by becoming a hero. However, he quickly becomes bored with easily defeating monsters, and wants someone to give him a challenge to bring back the spark of being a hero.\n\nUpon bearing witness to Saitama's amazing power, Genos, a cyborg, is determined to become Saitama's apprentice. During this time, Saitama realizes he is neither getting the recognition that he deserves nor known by the people due to him not being a part of the Hero Association. Wanting to boost his reputation, Saitama decides to have Genos register with him, in exchange for taking him in as a pupil. Together, the two begin working their way up toward becoming true heroes, hoping to find strong enemies and earn respect in the process.\n\nNotes:\n- Because some groups use the web version of the manga while others use the magazine version, the numbering won't match between different languages.\n- Because a takedown notice was sent to MangaDex from the owners of this series, fan translations of One Punch Man are currently unavailable to be uploaded. The series can be read in its entirety at the official Shonen Jump website, with the first and latest three chapters available at any time and the rest accessible with a Shonen Jump membership (which costs about $2 a month and can be accessed via a VPN if you are outside the US).",
+        "fa": "در جهان اَبَر قهرمان ها قهرمانی بسیار قدرتمند و شکست ناپذیر وجود داره که به (مرد تک مشتی) معروفه چون اون تمامی دشمنان و رقیب هاشو فقط با یک مشت از میدان به در میکنه. بعد از مدتی سایتاما دیگه از مبارزاتش لذت نمیبره و احساساتی مثل هیجان و ترس رو در خودش فراموش میکنه! و همراه تنها شاگردش که یک سایبورگ هست به انتظار رقیبی خوب ، ماجراهایی رو دنبال میکنن و……",
+        "ru": "Манга повествует о молодом человеке по имени Сайтама. Он — герой, обычный герой. Основная его проблема в том, что он вышибает дух из злодеев одним ударом. А это очень скучно…",
+        "tr": "Üç yıllık sıkı bir eğitimden sonra, Saitama, tek bir yumrukla herkesi ve her şeyi alt etmesine izin veren muazzam bir güç kazandı. Bir kahraman olarak yeni becerisini iyi bir şekilde kullanmaya karar verir. Bununla birlikte, canavarları kolayca yenmekten çabucak sıkılır ve kahraman olma kıvılcımını geri getirmek için birinin ona meydan okumasını ister.\nBir cyborg olan Genos, Saitama'nın inanılmaz gücüne tanık olduktan sonra, Saitama'nın çırağı olmaya kararlıdır. Bu süre zarfında Saitama, Kahraman Derneği'nin bir parçası olmadığı için ne hak ettiği takdiri görmediğini ne de insanlar tarafından tanınmadığını fark eder. İtibarını artırmak isteyen Saitama, Genos'u öğrenci olarak alması karşılığında kendisine kaydettirmeye karar verir. İkisi birlikte, güçlü düşmanlar bulmayı ve bu süreçte saygı kazanmayı umarak gerçek kahramanlar olma yolunda ilerlemeye başlar.",
+        "pt-BR": "One-Punch Man conta a história de Saitama, um super-herói extremamente poderoso, que se entediou com a ausência dos desafios nas suas lutas contra o mau e procura encontrar um oponente digno para lutar."
+      },
+      "cover": "https://uploads.mangadex.org/covers/d8a959f7-648e-4c8d-8f23-f1f3f8e129f3/27b3803c-8e9b-4094-bb09-597906541a15.jpg",
+      "people": [
+        {
+          "name": "ONE",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Murata Yuusuke",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "superhero"
+        },
+        {
+          "kind": "theme",
+          "name": "martial arts"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2012
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "0cad2d89-a02d-455f-a027-74f52f81eb7f",
+          "relation": "other"
+        },
+        {
+          "ref": "0ea2f16b-8fbf-48bf-97c4-7649bb3c4044",
+          "relation": "other"
+        },
+        {
+          "ref": "29c42e49-d6f5-4084-9cec-771f5660c90f",
+          "relation": "other"
+        },
+        {
+          "ref": "5ea5f435-49ae-4328-9062-fec7affbe879",
+          "relation": "other"
+        },
+        {
+          "ref": "636c607c-44b0-4c1a-8592-d0a602de95d9",
+          "relation": "other"
+        },
+        {
+          "ref": "6431a544-f126-449d-ac00-64df39f549a7",
+          "relation": "other"
+        },
+        {
+          "ref": "7a2438d6-67d4-40db-8a53-879354b894d1",
+          "relation": "other"
+        },
+        {
+          "ref": "7e52445d-ea1e-4fc9-90ec-1120c49fddcd",
+          "relation": "other"
+        },
+        {
+          "ref": "8f8c4f0e-93f5-433e-ba13-017746b485ec",
+          "relation": "other"
+        },
+        {
+          "ref": "8f8c4f0e-93f5-433e-ba13-017746b485ec",
+          "relation": "other"
+        },
+        {
+          "ref": "9147871d-eb19-4acf-8530-233b88e4fe91",
+          "relation": "other"
+        },
+        {
+          "ref": "b7d069cb-4ab9-4c21-a20b-38f7c269be4e",
+          "relation": "other"
+        },
+        {
+          "ref": "ed9d3980-a9f4-465e-a299-aa4e7197ea28",
+          "relation": "other"
+        },
+        {
+          "ref": "f004b6bd-4961-40c3-b40c-1648e1b70273",
+          "relation": "other"
+        },
+        {
+          "ref": "f0af90c5-05ea-411b-8cc6-8070765898df",
+          "relation": "other"
+        },
+        {
+          "ref": "fc102424-d94b-4a1b-98bc-d5062cd768d6",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "bd6d0982-0091-4945-ad70-c028ed3c0917",
+      "title": {
+        "ja-Latn": "Mushoku Tensei: Isekai Ittara Honki Dasu",
+        "pt-BR": "A Reencarnação do Vagabundo: Vou dar meu melhor se for para outro mundo",
+        "en": "Mushoku Tensei: Jobless Reincarnation",
+        "fr": "Mushoku Tensei : Nouvelle vie, nouvelle chance",
+        "ru": "Реинкарнация безработного: История о приключениях в другом мире",
+        "th": "เกิดชาตินี้พี่ต้องเทพ",
+        "zh-Hans": "无职转生~在异世界认真地活下去~",
+        "ja": "無職転生 ～異世界行ったら本気だす～",
+        "ko": "무직전생 ～다른 세계 가면 진심 낸다～",
+        "it": "Mushoku Tensei: Jobless Reincarnation",
+        "de": "Mushoku Tensei: In dieser Welt mach ich alles anders",
+        "es": "Mushoku Tensei: Reencarnación desde cero",
+        "fa": "موشوکو تنسی: تناسخ علاف",
+        "zh-Hant": "無職轉生～在異世界認真地活下去～",
+        "ms": "Penjelmaan Semula yang Menganggur: Jika Saya Pergi ke Dunia Lain, Saya Akan Menjadi Serius",
+        "vi": "Thất nghiệp chuyển sinh: Sống hết mình sau khi tới thế giới khác",
+        "ar": "موشوكو تينسي",
+        "tr": "Mushoku Tensei: İşsiz Reenkarnasyon"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Jobless Reincarnation: It Will be All Out if I Go to Another World"
+        },
+        {
+          "lang": "en",
+          "text": "Mr. No-Job's New Life: If I Go to a Parallel World, Then I'll Get Serious"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Mushoku Tensei"
+        },
+        {
+          "lang": "en",
+          "text": "Mushoku Tensei: If I Get to a Parallel Universe I'll Bring Out my True Effort"
+        },
+        {
+          "lang": "ru",
+          "text": "Реинкарнация безработного: Попав в другой мир, я стану сёръёзнее"
+        },
+        {
+          "lang": "pt-BR",
+          "text": "Jobless Reincarnation: I Will Seriously Try If I Go to Another World"
+        },
+        {
+          "lang": "it",
+          "text": "Reincarnazione senza lavoro: Ci proverò seriamente se vado in un altro mondo"
+        },
+        {
+          "lang": "fr",
+          "text": "Réincarnation sans emploi : j'essaierai sérieusement si je vais dans un autre monde"
+        },
+        {
+          "lang": "ru",
+          "text": "Реинкарнация безработного: Я серьёзно постараюсь, если отправлюсь в другой мир"
+        },
+        {
+          "lang": "fa",
+          "text": "موشوکو تنسی"
+        },
+        {
+          "lang": "tr",
+          "text": "Mushoku Tensei: Paralel Evrene Taşındığımda Her Şeyi Yapacağım"
+        },
+        {
+          "lang": "en",
+          "text": "Jobless Reincarnation: I Will Go All Out When I'm Transported to Another World"
+        }
+      ],
+      "description": {
+        "en": "A 34-year-old NEET gets killed in a traffic accident and finds himself in a world of magic. Rather than waking up as a full-grown mage, he gets reincarnated as a newborn baby, retaining the memories of his past life. Before he can even properly move his body, he resolves to never make the same mistakes he made in his first life ever again and instead live a life with no regrets with the new one that was given to him. Because he has the knowledge of a middle-aged man, by the age of two, he has already become a prodigy and possesses power unthinkable for anyone his age and even older. Thus begins the chronicles of Rudeus Greyrat, son of swordsman Paul and healer Zenith, as he enters a new world to become the strongest mage known to man, with powers rivaling even the gods themselves.",
+        "ru": "34-летнего отаку-затворника выгнали из дома родственники после похорон его родителей. Этот жирный и уродливый девственник без гроша в кармане осознал, что его жизнь подошла к концу. Затем он понял, что его жизнь вообще могла бы быть намного лучше, если бы тот мог избавиться от тёмных страниц своей жизни. Пребывая в сожалениях, мужчина увидел, как грузовик со спящим водителем быстро надвигается на трёх школьников. Собрав все свои силы, он попытался спасти их и погиб.\n\nА открыв глаза, он обнаружил, что переродился в мире меча и магии как Рудеус Грейрат. Получив в этом мире новую жизнь, Рудеус решил, что в этот раз проживёт свою жизнь на полную, безо всяких сожалений!\n\nИ так началось приключение человека, пожелавшего заново начать свою жизнь.\n\nAlternative Raw: http://seiga.nicovideo.jp/comic/23831",
+        "es-419": "La historia trata sobre un muchacho que se encierra en su casa tras sufrir una enorme humillación pública sin atreverse a salir durante varios años debido a los traumas que esto le ocasionó. Incapaz de soportar esto, se encerró en casa sin querer salir ni volver a ver a sus compañeros y durante años el miedo a salir creció y creció, acabando por convertirse en una carga para su familia… hasta el día en que sus padres murieron y sus hermanos lo expulsaron de su hogar por el parásito en el que se había convertido. En ese momento, aunque tarde, se arrepintió de su actitud y se puso a pensar que su vida podría haber sido decente si él le hubiera puesto más esfuerzo. Justo cuando estaba a punto de iniciar su nuevo cambio, ve un camión en movimiento a gran velocidad dirigiéndose a tres estudiantes de secundaria. Reuniendo todas las fuerzas que tenía logra salvarlos, pero a cambio él termina siendo atropellado por el camión, muriendo al instante. Cuando abrió los ojos, él había reencarnado en un mundo de espadas y magia como Rudeus Greyrat. Nacido en este nuevo mundo, con una nueva vida, Rudeus decidió que, “Esta vez, realmente voy a vivir mi vida al máximo sin arrepentimientos”. De este modo se inicia el viaje de un hombre que anhela reiniciar su vida."
+      },
+      "cover": "https://uploads.mangadex.org/covers/bd6d0982-0091-4945-ad70-c028ed3c0917/6a9f3d32-b7bb-478a-9c76-54868276c26f.jpg",
+      "people": [
+        {
+          "name": "Rifujin na Magonote",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Fujikawa Yuka",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "theme",
+          "name": "harem"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2014
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "0cf4aafe-2093-417a-9303-8db8907f5210",
+          "relation": "other"
+        },
+        {
+          "ref": "1589a417-8a2c-43b7-943b-f048d994aa22",
+          "relation": "other"
+        },
+        {
+          "ref": "1746880a-bf08-4a5e-8138-400186ff7505",
+          "relation": "other"
+        },
+        {
+          "ref": "220531d5-3cef-4466-9799-9ae63255307a",
+          "relation": "other"
+        },
+        {
+          "ref": "27fd4ff6-7d13-4c37-ac24-c11e6ed0c80d",
+          "relation": "other"
+        },
+        {
+          "ref": "2a3ec8cc-0c48-40c5-9aa9-9555a2975a08",
+          "relation": "other"
+        },
+        {
+          "ref": "34dc3745-b069-45e7-8bf8-de422281b952",
+          "relation": "other"
+        },
+        {
+          "ref": "41c60ded-ce8b-45dc-a9b3-fe0e74ac5fe6",
+          "relation": "other"
+        },
+        {
+          "ref": "47a8e14f-efaa-454f-ae63-80079aea5f1e",
+          "relation": "other"
+        },
+        {
+          "ref": "4f4610f9-3df4-4753-9018-60c5c63a18bc",
+          "relation": "other"
+        },
+        {
+          "ref": "5a5bfc0a-b27d-4ec0-abb4-ad48f4127452",
+          "relation": "other"
+        },
+        {
+          "ref": "5c5a4803-1b8c-4125-a1eb-5ed9ade810a7",
+          "relation": "other"
+        },
+        {
+          "ref": "5f73d1f3-47df-45fa-9445-29c3aa88c995",
+          "relation": "other"
+        },
+        {
+          "ref": "601f23b5-1078-4bf2-8cb9-17bec9589e67",
+          "relation": "other"
+        },
+        {
+          "ref": "62d12fd8-7a7d-4c10-9b2b-d14c735e02f1",
+          "relation": "other"
+        },
+        {
+          "ref": "6fdd9a1b-2a4b-4fdf-abd0-99a77883867f",
+          "relation": "other"
+        },
+        {
+          "ref": "76451283-5fda-4a12-9557-d3faba30eac0",
+          "relation": "other"
+        },
+        {
+          "ref": "a30ccc8a-73b3-478f-bf56-ae429d516f8a",
+          "relation": "other"
+        },
+        {
+          "ref": "a4451dc0-3e04-4df4-b029-2d8d96541f1a",
+          "relation": "other"
+        },
+        {
+          "ref": "a52bf0bf-469b-4ae0-b229-6861823b04c1",
+          "relation": "other"
+        },
+        {
+          "ref": "b756224a-108d-4a74-9cd7-36297f94f883",
+          "relation": "other"
+        },
+        {
+          "ref": "bccb04d1-0e8d-4a05-8686-a8c1b0c71042",
+          "relation": "other"
+        },
+        {
+          "ref": "c91e6219-1c10-4e80-ad9a-5c18e6a40bb2",
+          "relation": "other"
+        },
+        {
+          "ref": "d44c8d22-934c-4a4a-9346-0afd21264cca",
+          "relation": "other"
+        },
+        {
+          "ref": "dc481ed5-4925-4f3c-bac1-e73f1e7ed338",
+          "relation": "other"
+        },
+        {
+          "ref": "e0bb6dfc-3e90-4d29-86be-7db35901fd24",
+          "relation": "other"
+        },
+        {
+          "ref": "ebc9c78d-4fda-49db-8a03-e222a356251a",
+          "relation": "other"
+        },
+        {
+          "ref": "ec560634-cc06-4f53-ab27-98d14fe438cc",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "a96676e5-8ae2-425e-b549-7f15dd34a6d8",
+      "title": {
+        "ja-Latn": "Komi-san wa Komyushou Desu.",
+        "en": "Komi Can't Communicate",
+        "ru": "У Коми-сан проблемы с общением",
+        "th": "โฉมงามพูดไม่เก่งกับผองเพื่อนไม่เต็มเต็ง",
+        "ja": "古見さんは、コミュ症です。",
+        "ko": "코미 양은, 커뮤증이에요",
+        "ar": "كومي سان لا يمكنها التواصل",
+        "vi": "Komi - Nữ thần sợ giao tiếp",
+        "fr": "Komi cherche ses mots",
+        "tr": "Komi Konuşmaktan Korkuyor",
+        "pt": "Komi não consegue se comunicar",
+        "id": "Komi Sulit Berkomunikasi",
+        "ms": "Komi Tidak Boleh Berkomunikasi",
+        "hu": "Komi-san Kommunikációs Zavarral Küzd",
+        "cs": "Komi-san nemůže komunikovat",
+        "pl": "Komi-san nie móc komunikuje",
+        "es": "Komi-san no puede comunicarse",
+        "pt-BR": "Senhorita Komi não consegue se comunicar",
+        "mn": "Коми-сан харилцаж чаддаггүй",
+        "uk": "У Комі-сан проблеми зі спілкуванням",
+        "fa": "کومی نمیتواند صحبت کند",
+        "ne": "कोमी सञ्चार गर्न सक्दैन।",
+        "zh-Hant": "古見同學是溝通魯蛇。",
+        "zh-Hans": "古见同学有交流障碍症"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Comi-san ha Comyusho Desu."
+        },
+        {
+          "lang": "en",
+          "text": "Komi-san Can't Communicate."
+        },
+        {
+          "lang": "en",
+          "text": "Komi-san Has a Communication Disorder."
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Komi-san wa, Communication Shougai desu."
+        },
+        {
+          "lang": "en",
+          "text": "Miss Komi Is Bad at Communication."
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Furumi-san wa, Komyu-shōdesu."
+        },
+        {
+          "lang": "pl",
+          "text": "Komi-san nie móc porozumiewa"
+        },
+        {
+          "lang": "pt",
+          "text": "Senhora Komi não consegue se comunicar"
+        },
+        {
+          "lang": "ru",
+          "text": "Коми-сан ва, комюсё: дэсу"
+        },
+        {
+          "lang": "ar",
+          "text": "كومي لا تستطيع التواصل"
+        },
+        {
+          "lang": "zh-Hant",
+          "text": "古見同學有交流障礙症"
+        },
+        {
+          "lang": "ko",
+          "text": "코미 양은 커뮤증입니다"
+        },
+        {
+          "lang": "vi",
+          "text": "Komi Không Thể Giao Tiếp"
+        }
+      ],
+      "description": {
+        "en": "Komi-san is a beautiful and admirable girl that no one can take their eyes off of. Almost the whole school sees her as the cold beauty that's out of their league, but Tadano Hitohito knows the truth: she's just really bad at communicating with others.\n\nKomi-san, who wishes to fix this bad habit of hers, tries to improve it with the help of Tadano-kun by achieving her goal of having 100 friends.\n\nLinks:\n- Alternative Official English - VIZ Manga Chapters",
+        "es": "Hitohito Tadano acaba de empezar la secundaria alta anhelando que sea pura paz y tranquilidad, pero sus planes se truncan cuando termina sentado al lado de la perfecta Shoko Komi. Ella es linda, inteligente, educada y hasta huele bien. Pero tiene 0 dotes sociales y no sabe cómo corno comunicarse con los demás. Es ahí que Tadano se sube al pony y se propone ayudarla a su compañera hasta que se haga de cien amigos, y con suerte algo más.",
+        "pl": "Komi-san jest piękną i godną podziwu dziewczyną, od której nikt nie może oderwać oczu. Prawie cała szkoła postrzega ją jako zimne piękno, które jest poza ich zasięgiem, ale Tadano Hitohito zna prawdę: młoda piękność po prostu źle komunikuje się z innymi. Komi-san, chce to zmienić, a ma jej w tym pomóc Tadano.",
+        "es-419": "El viaje a 100 amigos comienza con una sola conversación. El mayor sueño de la estudiante de secundaria socialmente ansiosa Shouko Komi es hacer amigos, ¡pero todos en la escuela confunden su ansiedad social paralizante con una reserva fría! Con todo el cuerpo estudiantil manteniendo su distancia y Komi incapaz de pronunciar una sola palabra, la amistad podría estar siempre fuera de su alcance. Tadano Hitohito es un chico ordinario total, y así es como le gusta. Vive para mezclarse con el fondo. Todo eso cambia cuando se encuentra solo en un salón de clases el primer día de la escuela secundaria con la legendaria Komi. Rápidamente se da cuenta de que ella no es distante, sino que tiene problemas para comunicarse con los demás. ¡Ahora ha hecho su misión ayudarla en su búsqueda para hacer 100 amigos!",
+        "pt-BR": "Komi-san é uma bela e admirável garota que ninguém consegue tirar os olhos. Quase todos da escola a veem como alguém fora do alcance, mas Tadano Shigeo sabe a verdade: ela apenas não sabe como se comunicar com os outras pessoas. Komi-san, que deseja corrigir este mau hábito dela, tenta melhorar com a ajuda do Tadano-kun..."
+      },
+      "cover": "https://uploads.mangadex.org/covers/a96676e5-8ae2-425e-b549-7f15dd34a6d8/f8f44329-1dd7-4301-9ec7-a4a76182e8eb.jpg",
+      "people": [
+        {
+          "name": "Oda Tomohito",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2016
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "09806089-7a7d-41c3-a9e6-0f53b43d64ef",
+          "relation": "other"
+        },
+        {
+          "ref": "2917e1b1-06c0-45fe-b30b-6688d83859b2",
+          "relation": "other"
+        },
+        {
+          "ref": "2b214f77-deee-4144-810a-2ca771d5840f",
+          "relation": "other"
+        },
+        {
+          "ref": "3e8df40e-e2b3-4336-987b-f3e52d00ce5f",
+          "relation": "other"
+        },
+        {
+          "ref": "4bf151e7-5389-410f-a8a8-5df11d46a98a",
+          "relation": "other"
+        },
+        {
+          "ref": "60e5c222-f0aa-4f14-baba-b18207321d5e",
+          "relation": "other"
+        },
+        {
+          "ref": "82478f68-943e-4391-b445-f2f9b0007b95",
+          "relation": "other"
+        },
+        {
+          "ref": "973de049-748a-4446-98b9-dfea826f61a5",
+          "relation": "other"
+        },
+        {
+          "ref": "cb655d77-f369-4a06-9a35-b38c00f34e9b",
+          "relation": "other"
+        },
+        {
+          "ref": "d6448e6b-4409-4380-b74e-1629c6d1d1a7",
+          "relation": "other"
+        },
+        {
+          "ref": "dafa95c2-7c5e-47f8-be11-6d75bd7bee1e",
+          "relation": "other"
+        },
+        {
+          "ref": "fb569d12-1e00-47e3-86cd-793b4eae715c",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "58bc83a0-1808-484e-88b9-17e167469e23",
+      "title": {
+        "ja-Latn": "Lv2 kara Cheat datta Moto Yuusha Kouho no Mattari Isekai Life",
+        "ja": "Lv2からチートだった元勇者候補のまったり異世界ライフ",
+        "en": "Chillin' in Another World with Level 2 Super Cheat Powers",
+        "ko": "LV2부터 치트였던 전직 용사후보의 유유자적 이세계 라이프",
+        "zh-Hans": "勇者候补的悠闲的异世界生活",
+        "pt-BR": "O ex-candidato a herói, que esteve em lv2, almeja ter uma vida pacífica em outro mundo",
+        "ru": "Непринужденная жизнь в другом мире экс-кандидата в герои, оказавшегося читером со 2 уровня",
+        "uk": "Спокійне життя колишнього висуванця в герої, котрий виявився читером із 2 рівня",
+        "vi": "Cuộc Sống Thảnh Thơi Tại Dị Giới Gian Lận Của Cựu Ứng Viên Dũng Giả Từ Cấp Độ Hai",
+        "zh-Hant": "勇者候補的悠閒的異世界生活"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Chillin Different World Life of the EX-Brave Candidate was Cheat from Lv 2"
+        }
+      ],
+      "description": {
+        "en": "Banaza, who was summoned to the magic kingdom of Klyrode as a Hero candidate, was disqualified as a Hero because of his ordinary abilities. He was supposed to be returned to his original world, but due to the magical kingdom's mistake, he became unable to return to his original world. However, the moment he reached Level 2, he acquired every single possible skill and kind of magic, turning him into a super cheat with infinite skills! Despite this, he takes Fenrys of the demons as his wife, and fully enjoys his newly-married life with an easygoing smile. He changes his name to Flio and tries to lead his life quietly, but things are a bit chaotic with the likes of a pet saber, four freeloading female knights, a Majin, and even an ex-Demon Lord. However, even with all of this chaos, he still manages to enjoy his life peacefully.",
+        "fr": "Un jour, Banaza a été invoqué dans un autre monde, le Royaume magique de Cryroad en tant que candidat Héroïque. Malheureusement, Banaza fût disqualifié des candidats Héroïque car ces statistiques étaient très basique. Alors, le Royaume décida de l'emmener loin du château car il était inutile. Mais alors qu'il se retrouva tout seul, un ennemi apparu devant lui, avec quelques difficultés, il réussit à vaincre l'ennemi, c'est alors qu'il monta de niveau, mais pas tout à fait normalement…",
+        "ja": "栄えある勇者候補として異世界に召喚された青年バナザは、能力値の低さから勇者失格の烙印を押され国外追放処分となる。なんとか生き延びるべくモンスターを倒すと、レベルが２に上がり彼のステータスが見慣れない「∞」の記号に変わっていた……。突然のステータス変化に戸惑いながらもマイペースに生きていくことを決意するが、魔族の娘フェンリースと運命的な出会いを果たし――!?",
+        "ru": "Баназа был призван в волшебное королевство Крайроуд в качестве кандидата в герои, но на нём поставили крест, так как тот имел навыки обычного гражданина. Изначально он хотел вернуться в свой мир, но из-за ошибки представителей королевства не смог этого сделать и был вынужден остаться жить в другом мире. Сменив имя на Фурио, он решил жить в своё удовольствие. И вот так, прогуливаясь по новому для себя миру, он победил слизь, получил второй уровень и, взглянув после этого на характеристики, увидел, что все они имеют значение «∞». С этого и начинается его непринуждённая жизнь в другом мире.\n\n(source: readmanga)",
+        "uk": "Баназу, звичайного торговця, викликають до іншого світу і нарікають Героєм. Проте увагою він був оточений зовсім недовго - як тільки виявилось, що його здібності не відрізняються від здібностей пересічної людини, бідолаху виставили за двері без можливості повернутись додому. Так і почалось його спокійне життя у зовсім чужому світі, але як тільки він досягнув 2 рівня...",
+        "vi": "Banaza là một thương nhân luôn chăm chỉ làm việc mỗi ngày đã bị đột nhiên triệu hồi tới Vương Quốc Ma Pháp Klyrode xa lạ làm ứng viên dũng sĩ. Tuy nhiên, anh đã bị đánh trượt vì chỉ có cấp độ 1 giống như dân thường. Không những vậy, anh còn không thể trở về vì sai lầm của chính quyền... Banza đã rời vương đô để tới vùng biên cảnh và phải chiến đấu với slime để giữ mạng. Thế rồi, câu chuyện có bước chuyển biến lớn sau khi anh thay đổi hình dáng và tên họ. Một ma thú đã phải lòng anh đi tới hôn nhân. Thế là họ cùng nhau hướng tới một cuộc sống thảnh thơi, không phân biệt chủng tộc!",
+        "pt-BR": "Banaza foi invocado ao reino mágico de Cryroad como candidato a herói. No entanto, por ter especificações como as de uma pessoa comum, ele foi desqualificado e não pôde voltar ao seu mundo devido a um erro das pessoas que o invocaram. Sendo apenas nível 2, Banaza obterá forças além de sua compreensão.\n\nLinks:\n- Author's Twitter"
+      },
+      "cover": "https://uploads.mangadex.org/covers/58bc83a0-1808-484e-88b9-17e167469e23/0d6b4727-2a84-43a7-85ec-0f7d307033e3.jpg",
+      "people": [
+        {
+          "name": "Kinojo Miya",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Itomachi Akine",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "monster girls"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja"
+    },
+    {
+      "ref": "da88b8f1-0b6f-4e69-a07f-ec1c624b2aa7",
+      "title": {
+        "ja-Latn": "Tensei Coliseum: Saijaku Skill de Saikyou no Onna-tachi o Koryaku Shite Dorei Harem Tsukurimasu",
+        "ja": "転生コロシアム～最弱スキルで最強の女たちを攻略して奴隷ハーレム作ります～",
+        "en": "Reincarnation Coliseum: The Weakest Skill Conquers the Strongest Women and Creates a Harem",
+        "id": "Reinkarnasi Colosseum: Menggunakan Keterampilan Terlemah untuk Mengalahkan Wanita Terkuat dan Membuat Harem Budak",
+        "zh-Hant": "轉生競技場～用最弱技能擊敗最強的女人們打造奴隸後宮～",
+        "zh-Hans": "转生奴隶角斗场",
+        "es-419": "Coliseo de Reencarnación: Utilizar las Habilidades Más Débiles para Atacar a las Mujeres Más Fuertes y Crear un Harén de Esclavas",
+        "ko": "전생 콜로세움 ～최약 스킬로 최강의 여자들을 공략해 노예 할렘 만듭니다～",
+        "vi": "Đấu Trường Chuyển Sinh",
+        "es": "Coliseo de Reencarnación: Utilizar las Habilidades Más Débiles para Atacar a las Mujeres Más Fuertes y Crear un Harén de Esclavas"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Reincarnation Colosseum: Using the Weakest Skills in Order to Defeat the Strongest Women and Create a Slave Harem"
+        },
+        {
+          "lang": "ja",
+          "text": "転コロ"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "TenColi"
+        },
+        {
+          "lang": "en",
+          "text": "ReColi"
+        }
+      ],
+      "description": {
+        "en": "His grades are average. His physical fitness is average. But when it comes to games, high school student Mikagami Kouji is a battle-worn veteran. After being summoned to another world by a magic circle, he's given only the Copy skill, which is derided as useless trash in this world. Enslaved as a gladiator by his summoner, Head Priestess Zayd, Mikagami is forced to fight in the horrible Battle Coliseum. Losing means getting raped. In this moment, as despair turns to hope, this is Mikagami's chance to grow!!",
+        "es": "Koji Mikagami, es un estudiante mediocre y su forma física es regular. Sin embargo, cuando se trata de videojuegos, resulta que es un gamer compulsivo.\nFue invocado a otro mundo y la habilidad que obtuvo fue \"Copiar\", que en ese mundo es una habilidad inútil.\nDebido a eso, es esclavizado como gladiador por su invocadora la tetona Sacerdotisa Zayd, donde se dice que será violado si pierde, Mikagami es atormentado por el miedo y la desesperación, pero en el proceso, se da cuenta de algo que hace su desesperación se convierte en esperanza, y el Coliseo se convierta en el único escenario de Mikagami.",
+        "id": "Siswa sekolah menengah Kouji Mikagami, memiliki nilai pelajaran biasa dan kemampuan atletik biasa, tapi \"dia tidak banyak kalah\" dalam bermain game, entah kenapa saat bermain game dia tiba-tiba dipanggil ke dunia lain. Sebuah cerita yang dimulai dengan apa yang terjadi. Meskipun mengkonsumsi 1.000 batu ajaib tingkat tinggi untuk melakukan pemanggilan, fakta bahwa ia hanya memiliki \"Skill Copy\" kemampuan terlemah membuat marah pendeta, dan akhirnya Mikagami dijadikan budak gladiator di Colosseum. Mikagami yang kesal dengan situasi yang tiba-tiba menyadari bahwa situasinya seperti dalam game, dan dengan kemampuan terlemahnya dia akan membuat budak harem di dunia lain.",
+        "es-419": "Koji Mikagami, es un estudiante mediocre y su forma física es regular. Sin embargo, cuando se trata de videojuegos, resulta que es un gamer compulsivo.\nFue invocado a otro mundo y la habilidad que obtuvo fue \"Copiar\", que en ese mundo es una habilidad inútil.\nDebido a eso, es esclavizado como gladiador por su invocadora la tetona Sacerdotisa Zayd, donde se dice que será violado si pierde, Mikagami es atormentado por el miedo y la desesperación, pero en el proceso, se da cuenta de algo que hace su desesperación se convierte en esperanza, y el Coliseo se convierta en el único escenario de Mikagami."
+      },
+      "cover": "https://uploads.mangadex.org/covers/da88b8f1-0b6f-4e69-a07f-ec1c624b2aa7/521c0f0b-4d31-449c-a5a2-6bcd86b950b7.jpg",
+      "people": [
+        {
+          "name": "Harawata Saizou",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "zunta",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "theme",
+          "name": "genderswap"
+        },
+        {
+          "kind": "theme",
+          "name": "loli"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "theme",
+          "name": "ninja"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "tag",
+          "name": "sexual violence"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "theme",
+          "name": "harem"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "erotica",
+      "status": "ongoing",
+      "years": {
+        "start": 2022
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "4129ff9b-c278-43db-adc5-113ca63e0247",
+          "relation": "other"
+        },
+        {
+          "ref": "8d986bde-22c5-4c54-8ad5-1f8354dc58ec",
+          "relation": "other"
+        },
+        {
+          "ref": "9c255ac5-550d-4a52-9673-6162a32e2226",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "d86cf65b-5f6c-437d-a0af-19a31f94ec55",
+      "title": {
+        "ja-Latn": "Ijiranaide, Nagatoro-san",
+        "id": "Jangan goda aku, Nagatoro",
+        "es-419": "No te burles de mi, Nagatoro",
+        "fr": "Arrête de me chauffer, Nagatoro",
+        "ru": "Не издевайся, Нагаторо",
+        "ja": "イジらないで、長瀞さん",
+        "ko": "괴롭히지 말아요, 나가토로 양",
+        "de": "Neck mich nicht, Nagatoro-san",
+        "zh-Hant": "不要欺負我，長瀞同學",
+        "th": "ยัยตัวแสบแอบน่ารัก นางาโทโระ",
+        "ar": "لا تلعبي معي يا آنسة ناغاتورو",
+        "it": "Non tormentarmi, Nagatoro!",
+        "fa": "اذیتم نکن، ناگاتورو سان",
+        "he": "אל תשתעשעי איתי, נאגאטורו",
+        "en": "Don't Toy With Me, Miss Nagatoro!",
+        "uk": "Не дражни мене, Нагаторо-сан",
+        "cs": "Nehraj si se mnou Nagatoro",
+        "es": "No me rayes, Nagatoro",
+        "pt-BR": "Não Mexa Comigo, Nagatoro",
+        "pl": "Nie drocz się ze mną, Nagatoro!",
+        "vi": "Đừng bắt nạt anh nữa, Nagatoro!!!",
+        "tr": "Uğraşma Benimle Nagatoro-san"
+      },
+      "altTitles": [
+        {
+          "lang": "es-419",
+          "text": "No me Molestes, Nagatoro-san"
+        },
+        {
+          "lang": "en",
+          "text": "Please Don't Bully Me, Nagatoro"
+        },
+        {
+          "lang": "vi",
+          "text": "Đừng chọc anh nữa mà, Nagatoro-san"
+        }
+      ],
+      "description": {
+        "en": "Naoto Hachiouji —our spineless— MC (Known also as \"Senpai\") is a second-year high school student and a loner who spends his afternoons at the Arts Club room. He attracts the attention of one of his schoolmates, a sadistic freshman girl named Nagatoro. However, in between the bullying and teasing, something else begins to blossom.\n\nA lovey-dovey(…?) story between a shy nerd and an S-Dere (Sadistic Tsundere) begins.\n\nLinks:\n\n- Alternative Official English - K Manga (U.S. Only)",
+        "es": "Naoto Hachioji está en segundo de bachillerato, es un chico tan tímido e introvertido como buen dibujante. Un día, mientras busca un sitio donde sentarse a dibujar en la biblioteca, se le caen las páginas del manga que hacía, justo al lado de un grupo de chicas que, al verlas, se ríen de él en su cara y se van… excepto una estudiante de primero, Hayase Nagatoro, que básicamente empieza a darle caña hasta hacerlo llorar.\n\nDesde entonces, Nagatoro y consecuentemente sus amigas, no van a parar de rayar a su “senpai” y molestarlo de todas las maneras posibles… Pero hay tres cosas a tener en cuenta: Nagatoro es especialmente tocanarices cuando están a solas, se molesta bastante si sus amigas se pasan con él, y en definitiva lo que ella busca es que su senpai salga de su burbuja autoimpuesta para que se divierta y conozca un poco el mundo que lo rodea… y quizás algo más…",
+        "ja": "憎たらしいけど愛おしい。苦しいのに傍にいたい。あなたの中の何かが目覚める、“Sデレ少女”の物語。",
+        "pl": "Naoto Hachiouji to nieśmiały chłopak, którego mało co przeraża tak, jak wredne dziewczyny. Nic więc dziwnego, że jego największym szkolnym koszmarem zostaje Nagatoro – koleżanka z niższego roku, która obrała go sobie za cel, regularnie serwując mu atrakcje z pogranicza wojskowej fali i końskich zalotów. Choć wydawać by się mogło, że szkolne życie chłopaka na zawsze pozostanie pasmem nieszczęść, nieoczekiwanie relacja tych dwojga zaczyna zmierzać w niespodziewanym kierunku…\n\n(źródło: Studio JG)",
+        "ru": "Нагаторо - переведённая ученица в старшей школе, которой нравится дразнить своего семпая. Но он всё стерпит. И пусть ему придётся пройти через все виды издевательств - он всё простит, потому что влюблён.",
+        "es-419": "A la estudiante de preparatoria Hayase Nagatoro le encanta pasar su tiempo libre haciendo una cosa, ¡y eso es molestar a su Senpai! Después de que Nagatoro y sus amigos se topan con los dibujos del aspirante a artista, disfrutan molestando sin piedad al tímido Senpai. Nagatoro decide continuar con su cruel juego y lo visita a diario para poder obligar a Senpai a hacer lo que le interese en ese momento, especialmente si eso lo hace sentir incómodo. Ligeramente interesado por Nagatoro y algo temeroso de ella, Senpai está constantemente involucrado en sus payasadas mientras sus intereses, pasatiempos, apariencia e incluso personalidad se usan en su contra mientras ella se entretiene a sus expensas. A medida que pasa el tiempo, Senpai se da cuenta de que no le desagrada la presencia de Nagatoro, y los dos desarrollan una amistad incómoda mientras uno soporta pacientemente las payasadas del otro.",
+        "pt-BR": "Nagatoro é uma menina de primeiro ano na escola que adora fazer bullying com seu Senpai. Mas ele aceita isso, mesmo depois de ter passado por todos os tipos de situações humilhantes e embaraçosas, porque ele está apaixonado por ela."
+      },
+      "cover": "https://uploads.mangadex.org/covers/d86cf65b-5f6c-437d-a0af-19a31f94ec55/5e4a4e0e-b2a6-4e7e-8e6e-169a8d26c7a8.jpg",
+      "people": [
+        {
+          "name": "774 (Nanashi)",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "sports"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "gyaru"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2017
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "1cf13b4c-fa1c-4832-a4ce-969d10c37a65",
+          "relation": "other"
+        },
+        {
+          "ref": "2a4bc9ec-2d70-428a-8b46-27f6218ed267",
+          "relation": "other"
+        },
+        {
+          "ref": "546668d6-b91a-4c4f-8391-29f3e7e5bd86",
+          "relation": "other"
+        },
+        {
+          "ref": "9c4dbf10-10c3-496d-95d4-53b6bd8eccd7",
+          "relation": "other"
+        },
+        {
+          "ref": "b20ad1dc-23df-427d-bc64-00db3051cb19",
+          "relation": "other"
+        },
+        {
+          "ref": "b775fa6f-a72e-444c-b78b-a21c370490df",
+          "relation": "other"
+        },
+        {
+          "ref": "bd251d1a-0d27-454e-89c1-f2951fb03cee",
+          "relation": "other"
+        },
+        {
+          "ref": "df26bf01-110d-4b7c-9b7a-964ca39a784e",
+          "relation": "other"
+        },
+        {
+          "ref": "e7913068-ddf7-4aa4-9be6-35c204efb27a",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "7643e9f6-8455-4a58-b7e8-bf6cd00f5251",
+      "title": {
+        "ja-Latn": "Tsuki ga Michibiku Isekai Douchuu",
+        "ja": "月が導く異世界道中",
+        "en": "Tsukimichi: Moonlit Fantasy",
+        "ko": "달이 이끄는 이세계 여행길",
+        "ko-Latn": "Dali Ikkeuneun Isegye Yeohaenggil",
+        "zh-Hans": "月光下的异世界之旅",
+        "fr": "Un voyage dans un autre monde, éclairé par la lune",
+        "id": "Rembulan Menuntun Arah di Dunia Lain",
+        "pt-BR": "UMA JORNADA PARA OUTRO MUNDO LIDERADA PELA LUA",
+        "ru": "Лунный бог, приключение и другой мир",
+        "vi": "Nguyệt Đạo Dị Giới"
+      },
+      "description": {
+        "en": "High school student Misumi Makoto is called into a fantasy world by the god Tsukuyomi, in order to be a hero. However, powerful others in this world aren't as thrilled to have him there, and they kick him to the edge of the world just as Tsukuyomi declares that he must leave Makoto to find his own way. Now it's up to Makoto to find his own way!\n\nOfficial English Light Novel",
+        "fr": "Makoto Misumi, lycéen japonais de 17 ans de petite taille et vice président du club de kyūdō de son école, se fait envoyer soudainement dans un autre monde par le dieu Tsukuyomi, qui lui apprend que ses parents sont originaires de celui-ci et qu'ils ont conclu un pacte avec la déesse locale pour être envoyé au Japon.\n\nMais la dite déesse le trouve trop laid pour être un héros dans la guerre entre humains et démons qui déchire son monde et le lâche littéralement dans les confins de celui-ci avec seulement la capacité de comprendre les langues des êtres non-humains. Tsukuyomi intervient et lui donne une partie de sa force.\n\nMakoto rencontrera Ema une orc qui sera sa première amie et fera de Shin, une dragonne qui se métamorphosera en jolie femme, son premier serviteur. Celle-ci voit avec le pouvoir de Makoto un de ses pouvoirs devenir un \"autre espace\" qui accueillera au fil des rencontres dans ce monde de magie et d'épée de nombreuses personnes.",
+        "ja": "主人公・深澄真（みすみ・まこと）はごく普通の高校生……だったはずが、両親の都合で異世界へ召喚されることに。しかもその世界の唯一神である女神に「顔が不細工」と罵られ、問答無用で最果ての荒野に飛ばされてしまう。人の温もりを求めて荒野をさまよう真だが、出会うのはなぜか人外ばかり。ようやく仲間にした美女ふたりも、元竜に元巨大蜘蛛というクセ者ぞろい。とことん不運、されどチートな真の異世界珍道中のゆくえは――！？",
+        "pt-BR": "O estudante Misumi Makoto é invocado para outro mundo, para ser o herói. Mas a Deusa do outro mundo não gosta desse herói, por isso o envia para o fim do mundo. Agora Makoto tem de encontrar o seu próprio caminho nesse novo mundo de fantasia!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/7643e9f6-8455-4a58-b7e8-bf6cd00f5251/3e7b9cc7-7fd9-4cbe-bc4f-cb457eac3300.jpg",
+      "people": [
+        {
+          "name": "Azumi Kei",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Kino Kotora",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "theme",
+          "name": "harem"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "monster girls"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2015
+      },
+      "original": "ja"
+    },
+    {
+      "ref": "eb2d1a45-d4e7-4e32-a171-b5b029c5b0cb",
+      "title": {
+        "ja-Latn": "Kumo desu ga, Nani ka?",
+        "tr": "Örümceğim ben, ne olmuş?",
+        "lt": "AÅ¡ voras, ir kas iÅ¡ to?",
+        "id": "Aku ini laba laba, lalu apa ?",
+        "sv": "Jag är en spindel, vadå då?",
+        "no": "Jeg er en edderkopp, hva så?",
+        "pl": "No i co z tego że jestem pająkiem?",
+        "it": "Sono un ragno, e quindi?",
+        "es": "Soy una araña, ¿y qué?",
+        "ru": "Да, я паук, и что же?",
+        "ar": "أنا عنكبوت، وماذا في ذلك؟",
+        "fa": "من یک عنکبوتم. خب که چی؟",
+        "th": "แมงมุมแล้วไง, ข้องใจเหรอคะ?",
+        "zh-Hans": "不过是蜘蛛什么的",
+        "ja": "蜘蛛ですが、なにか？",
+        "ko": "거미입니다만, 문제라도?",
+        "de": "Ich bin eine Spinne, na und?!",
+        "pt-BR": "Então eu sou uma aranha, e daí?",
+        "kk": "Өрмекшімін, не ал?",
+        "en": "So I’m a Spider, So What?",
+        "vi": "Tôi là nhện đấy, có sao không?",
+        "uk": "Так, я павук, і що з того?",
+        "zh-Hant": "轉生成蜘蛛又怎樣！"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "kumoko"
+        },
+        {
+          "lang": "ru",
+          "text": "Да, я паук, и что с того?"
+        },
+        {
+          "lang": "zh-Hans",
+          "text": "转生成蜘蛛又怎样！"
+        },
+        {
+          "lang": "ru",
+          "text": "Да, я Паук, ц чmо с mоƨо? (Macedonian)"
+        }
+      ],
+      "description": {
+        "en": "When a mysterious explosion killed an entire class full of high school students, the souls of everyone in class were transported into a fantasy world and reincarnated. While some students were reincarnated as princes or prodigies, others were not as blessed.\nOur heroine, who was the lowest in the class, discovered that she was reincarnated as a spider! Now at the bottom of the food chain, she needs to adapt to the current situation with willpower in order to live. Stuck in a dangerous labyrinth filled with monsters, it's eat or be eaten!\nThis is the story of a spider doing whatever she can in order to survive!",
+        "ru": "В результате необъяснимого происшествия с участием пикселей класс обычных японских школьников погибает, но перерождается в другом мире. А нашей героине, которая была самой непопулярной в классе, повезло куда больше. Она переродилась пауком в подземелье, полном опасностей. Сможет ли она, используя лишь свою хитрость и удачу, выжить?",
+        "pt-BR": "Quando uma misteriosa explosão mata toda uma classe cheia de alunos do ensino médio, as almas de todos na sala de aula são transportadas para um mundo de fantasia e reencarnados. Enquanto alguns estudantes foram reencarnados como príncipes ou prodígios, outros não foram tão abençoados. Nossa heroína, que era a menor na classe, descobriu que ela estava reencarnado como uma aranha!? Agora, na parte inferior da cadeia alimentar, ela precisa se adaptar à situação atual com a força de vontade para viver! Preso em um labirinto perigoso, repleto de monstros, é comer ou ser comido! Esta é a história de uma aranha fazendo tudo o que puder para sobreviver!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/eb2d1a45-d4e7-4e32-a171-b5b029c5b0cb/4ac61d4b-77d6-4946-b24f-0935eafa0305.jpg",
+      "people": [
+        {
+          "name": "Baba Okina",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Kakashi Asahiro",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "survival"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "monster girls"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2015
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "19e58e5a-4ecc-4f77-8b01-1ba7c615295d",
+          "relation": "other"
+        },
+        {
+          "ref": "93a571cd-9932-4960-bd68-35aef497a32e",
+          "relation": "other"
+        },
+        {
+          "ref": "f4cc68e3-2cbb-4af0-b362-49e4fae6aff5",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "9d3d3403-1a87-4737-9803-bc3d99db1424",
+      "title": {
+        "ja-Latn": "Ki ni Natteru Hito ga Otoko ja Nakatta",
+        "ja": "気になってる人が男じゃなかった",
+        "fr": "Le garçon qui l'intéressait n'en était en fait pas un",
+        "ru": "Парень, которым она увлечена, на самом деле не парень",
+        "az": "Onun maraqlandığı oğlan əslində heç oğlan deyilmiş",
+        "tr": "Hoşlandığı Çocuk Meğer Erkek Değilmiş",
+        "zh-Hans": "我在意的人不是异性",
+        "zh-Hant": "我在意的人不是異性",
+        "zh-Latn": "Wǒ zàiyì de rén bùshì yìxìng",
+        "id": "Pria Yang Dia Suka Ternyata Sama Sekali Bukan Pria",
+        "th": "คนที่เธอปิ๊งความจริงไม่ใช่ผู้ชาย",
+        "es-419": "El chico que le gustaba no era un chico",
+        "vi": "Người Mà Tôi Để Ý Đến Không Phải Là Đàn Ông",
+        "uk": "Хлопець, який їй сподобався, — не хлопець",
+        "ca": "El noi en què estava interessada no era en cap cas un noi",
+        "en": "The Guy She Was Interested in Wasn't a Guy at All",
+        "es": "El Chico Que Me Gusta No Es Un Chico",
+        "pt-BR": "O cara de que estou a fim não era um cara?!"
+      },
+      "altTitles": [
+        {
+          "lang": "fr",
+          "text": "She wasn't a guy (Mangetsu)"
+        },
+        {
+          "lang": "en",
+          "text": "The Green Yuri"
+        }
+      ],
+      "description": {
+        "az": "Bu twitter qısa hekayəsi məktəbdən kənarda oğlan kimi səhv saldığı orta məktəbli qızla onun sinif yoldaşı arasındakı sevgi hekayəsini təsvir edir. Nəhayət,qızlar rok musiqisindəki ortaq zövqləri üzərində birləşirlər.",
+        "ca": "L'Aya, una estudiant que va a la moda, perd el cap pel treballador d'una botiga de discos.\nTé un aire de misteri, un gran estil i un gust musical impecable.\nTot i això, ella no sap que aquest treballador és de fet una companya de classe, la Mitsuki!",
+        "en": "Fashionable and upbeat high schooler Aya falls head over heels for an employee at a local CD shop. He’s got an air of mystery about him, always dressed well, and has impeccable taste in music. Little does she know — this supposedly male employee is actually her female classmate Mitsuki!\n\nMitsuki generally keeps to herself, but since her seat is right next to Aya’s, she can't help but be extremely aware of the other’s crush. Revealing the truth is out of the question — but perhaps getting closer to Aya wouldn’t be so bad...\n\n*Overwhelming winner in the Web category of the 2023 Tsugimanga Awards (by Kadokawa).*",
+        "es": "Aya, una estudiante de secundaria alegre y de moda, se enamora perdidamente de un empleado de una tienda de CD local.\nTiene un aire de misterio, un gran estilo y un gusto musical impecable.\nLo que ella no sabe es que...",
+        "fr": "Une histoire très appréciée sur Twitter sur fond de musique de Rock.\n\nAya, une populaire lycéenne tombe sous le charme du discret vendeur du magasin de musique qu'elle fréquente.\n\nRetour en classe, elle raconte toute l'histoire à ses amies et comment elle a un faible pour ce garçon aux airs de prince charmant.\n\nCe qu'elle ne sait pas c'est que ce mystérieux vendeur n'est en fait que sa voisine de bureau, Mitsuki, qu'elle a confondu pour un jeune homme.\n\nComment leur relation va-t-elle évoluer ? Arriveront-elles à expliquer ce quiproquo ?",
+        "id": "Series Pendek Twitter yang menggambarkan cerita tentang Gyaru dan Teman Sekelasnya.\nGyaru yang suka musik rock dan sering mendatangi toko kaset jatuh cinta ke pekerja paruh waktu yang bekerja disitu, tapi sedikit dia tahu ternyata pekerjanya itu perempuan dan teman sekelasnya.",
+        "tr": "Modayı seven ve enerjiyle dolu lise öğrencisi Aya, bir CD mağazasındaki çalışana sırılsıklam âşık oluyor. Âşık olduğu kişinin etrafında bir gizem havası var, her zaman şık kıyafetler giyiyor ve mükemmel bir müzik zevki var. Ancak bilmediği bir şey var: Bu sözde erkek çalışan aslında onun sınıfındaki kızlardan biri olan Mitsuki!\n\nMitsuki genelde kendi hâlinde takılıyor ancak oturduğu sıra Aya'nın hemen yanında olduğu için onun hoşlandığı kişiyi sürekli duymadan edemiyor. Gerçeği ortaya çıkarmak söz konusu bile değil ama belki de Aya ile yakınlaşmak çok da kötü bir fikir olmayabilir...",
+        "uk": "Популярна серія коротких манґ у твіттері, в якій розповідається про історію кохання між ґяру та її однокласницею, яку вона помилково сприймає як хлопця поза школою, через їхню взаємну любов до рок-музики.",
+        "pt-BR": "Uma Gyaru/Gal que não se parece tanto com suas amigas (Gyarus também) frequenta uma loja de CD's e se apaixona pelo funcionário(?) de meio período do local.\nMas mal sabe ela que o funcionário(?) na realidade é uma menina e é uma das suas colegas de classe."
+      },
+      "cover": "https://uploads.mangadex.org/covers/9d3d3403-1a87-4737-9803-bc3d99db1424/fac191d0-96c1-4ebb-bf79-b7616d7162ac.jpg",
+      "people": [
+        {
+          "name": "Arai Sumiko",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "girls' love"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "music"
+        },
+        {
+          "kind": "theme",
+          "name": "gyaru"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2022
+      },
+      "original": "ja"
+    },
+    {
+      "ref": "d7037b2a-874a-4360-8a7b-07f2899152fd",
+      "title": {
+        "ja-Latn": "Mairimashita! Iruma-kun",
+        "ja": "魔入りました！入間くん",
+        "en": "Welcome to Demon School! Iruma-kun",
+        "ko": "마에 들어갔습니다! 이루마 군",
+        "zh-Hans": "入间同学入魔了！",
+        "fr": "Iruma à l’école des démons",
+        "id": "Selamat datang di sekolah iblis! Iruma-kun",
+        "ne": "इरुमालाई डिमन स्कूलमा स्वागत छ!",
+        "pl": "Iruma w Szkole Demonów",
+        "ru": "Приди же в Мир Демонов, Ирума-кун!",
+        "es": "Iruma-kun en el instituto demoníaco",
+        "th": "อิรุมะคุง ผจญในแดนปิศาจ!",
+        "tr": "İşte Şeytan Geliyor! Iruma-kun",
+        "vi": "Vào Ma Giới Rồi Đấy! Iruma-kun",
+        "zh-Hant": "入間同學入魔了！",
+        "ar": "إيروما-كن في مدرسة الشياطين",
+        "fa": "به مدرسه شیاطین خوش اومدی ایروما!"
+      },
+      "altTitles": [
+        {
+          "lang": "tr",
+          "text": "Şeytan Okuluna Hoş Geldin, Iruma-kun"
+        },
+        {
+          "lang": "vi",
+          "text": "Iruma Giá Đáo"
+        }
+      ],
+      "description": {
+        "en": "Hopeless pushover Iruma Suzuki has found himself in a devil of a predicament... His trashy parents have sold off his soul, and he now has to live and attend school in the Netherworld. But with his unique survival skills and doting demon grandfather’s support, Iruma will surely make it through this hellish experience. He'll just need to subjugate rival classmates, summon familiars, and more, all while never revealing that he's human... Easy as *aleph, bet, gimel*, right?",
+        "es": "Con una vida bastante desgraciada y unos padres vagos y avaros, Iruma es arrastrado al infierno contra su voluntad después de que estos lo vendan a un demonio. Pero para su sorpresa, la vida que le depara el inframundo es mucho mejor que la que tenía con su familia.\n\nBajo la tutela de su nuevo dueño, un poderoso, pero solitario demonio que sólo quería cumplir su anhelo de tener un nieto, empieza a asistir a un instituto del que este es director después de firmar cierto contrato con él.\n\nAhora, Iruma tiene que intentar adaptarse al mundo de los demonios mientras esconde su naturaleza humana y se enfrenta a los distintos desafíos que lo esperan en su nuevo instituto. ¡Su nueva vida demoníaca acaba de empezar!",
+        "ja": "両親の私欲で悪魔に売られた不憫な少年・入間くん。孫のいない悪魔に溺愛されて悪魔の学校に通うことになり！？",
+        "ru": "Четырнадцатилетний Судзуки Ирума только что был брошен и продан демону его безответственными родителями! Тем не менее, к своему удивлению, он оказывается теперь живет с демоном, как его приёмный внук. Затем он поступил в школу, где его дед — Салливан, работает в качестве директора. Так начинается необычайная школьная жизнь Ирумы-куна среди потусторонних, встречая много красочных лиц, принимая на себя сложные задачи, и сталкиваясь со своим истинным — я, когда он поднимается, чтобы стать кем-то великим. Уютная волшебная повседневность с случайным городским терроризмом.",
+        "tr": "On dört yaşındaki Iruma Suzuki hiçbir isteğe hayır diyemez. Sorumsuz ailesi, onları geçinmek için onu tehlikeli işlerden tehlikeli işlere koşturtur ve sonra bir gün onu bir iblise satarlar! Ancak iblis, Iruma'yı torunu olarak evlat edinmek isteyince çok şaşırır. Bu isteği reddedemeyen Iruma, büyük iblis Sullivan'ın torunu olur. Yeni sevecen iblis dedesi onu, Sullivan'ın tesadüfen müdürü olduğu İblis Okulu Babyls'e kaydettirir. Böylece Iruma-kun'un diğer dünyadakiler arasındaki sıra dışı okul hayatı başlar; birçok renkli iblisle tanışır, zorlu mücadelelere atılır ve büyük biri olmak için yükselirken gerçek benliğiyle yüzleşir.",
+        "vi": "Mairimashita! Iruma-kun là câu chuyện kể về cậu bé Suzuki Iruma, người đã bị bố mẹ mình kí khế ước bán cho ác ma để đổi lấy tiền tài và bình an. Cậu bé Iruma đáng thương từ lúc mới biết đi (1 tuổi) đã phải \"ra xã hội\" lăn lộn, buôn ba khắp nơi với hai vị phụ huynh \"tưng tửng\" cho đến ngày một Ác Ma đến rước cậu đến Ma giới theo khế ước. Tưởng chừng như sắp vào bụng quỷ thì vị Ác Ma già nua này đã khóc lóc yêu cầu cậu làm cháu trai ông ta, với bản tính lương thiện và tốt bụng đến cả bản thân mình cũng phải kinh ngạc, cậu bất đắc dĩ đã đồng ý lời đề nghị đó và nhập học trường Ác Ma theo ý ông ta. Chuyện gì sẽ xảy ra tiếp theo, mời các bạn theo dõi cuộc sống học đường đầy bất thường của Iruma-kun.",
+        "pt-BR": "Iruma Suzuki, de quatorze anos, não pode dizer não a nenhum pedido. Seus pais irresponsáveis o fazem trabalhar em empregos perigosos para sustentá-los, e então um dia eles o vendem para um demônio! Mas, para sua surpresa, o demônio quer adotar Iruma como seu neto?\n\nIncapaz de recusar seu pedido, Iruma torna-se neto do grande demônio Sullivan. Seu novo avô demônio amoroso o matricula na Demon School Babyls - onde Sullivan é coincidentemente o diretor. Assim começa a extraordinária vida escolar de Iruma-kun entre o outro mundo, encontrando muitos demônios coloridos, enfrentando desafios assustadores e enfrentando seu verdadeiro eu enquanto ele se torna alguém grande.\n\n[ 1° TEMP. DO ANIME ADAPTOU ATÉ: Vol. 7, Cap 44. ]\n[ 2° TEMP. DO ANIME ADAPTOU ATÉ: Vol. 11, Cap 94. ]\n[ 3° TEMP. DO ANIME ADAPTOU ATÉ: Vol. 17, metade do Cap 147.]"
+      },
+      "cover": "https://uploads.mangadex.org/covers/d7037b2a-874a-4360-8a7b-07f2899152fd/59ab55ed-a537-426e-b755-6337740df580.jpg",
+      "people": [
+        {
+          "name": "Nishi Osamu",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "crossdressing"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2017
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "4a904949-da95-4d7d-8b39-9af045ccc25e",
+          "relation": "other"
+        },
+        {
+          "ref": "61526d2c-1a12-402e-9072-76d4a8010cbd",
+          "relation": "other"
+        },
+        {
+          "ref": "a2263632-9329-4e3d-95d5-ee9022128581",
+          "relation": "other"
+        },
+        {
+          "ref": "c8a49176-cf28-42e5-960e-8efd2d903323",
+          "relation": "other"
+        },
+        {
+          "ref": "ea47525d-99df-45b5-9103-dd853f49f8c3",
+          "relation": "other"
+        }
+      ]
+    }
+  ],
+  "next": 20
+}

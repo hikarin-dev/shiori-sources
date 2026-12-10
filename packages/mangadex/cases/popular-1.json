@@ -1,0 +1,15 @@
+{
+  "call": "list",
+  "args": [
+    "popular",
+    null
+  ],
+  "asks": [
+    "get-api-mangadex-org-manga-8289682b"
+  ],
+  "proves": [
+    "S3.1",
+    "S3.6"
+  ],
+  "gives": "popular-1.answer.json"
+}

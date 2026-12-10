@@ -1,0 +1,18 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://api.mangadex.org/manga/00000000-0000-4000-8000-000000000000?includes%5B%5D=author&includes%5B%5D=artist&includes%5B%5D=cover_art",
+    "headers": {}
+  },
+  "answer": {
+    "status": 404,
+    "url": "https://api.mangadex.org/manga/00000000-0000-4000-8000-000000000000?includes%5B%5D=author&includes%5B%5D=artist&includes%5B%5D=cover_art",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "205",
+      "x-cache": "MISS"
+    },
+    "body": "get-api-mangadex-org-manga-00000000-0000-4000-8000-000000000000-c39719f6.json"
+  },
+  "at": "2026-12-10T11:57:19.352Z"
+}

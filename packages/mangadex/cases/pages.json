@@ -1,0 +1,10 @@
+{
+  "call": "pages",
+  "args": [
+    "33de3015-67a5-43dc-86db-1b9790c5d560"
+  ],
+  "asks": [
+    "get-api-mangadex-org-at-home-server-33de3015-67a5-43dc-86db-1b97-cc651016"
+  ],
+  "gives": "pages.answer.json"
+}

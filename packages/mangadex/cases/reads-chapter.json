@@ -1,0 +1,11 @@
+{
+  "call": "reads",
+  "args": [
+    "https://mangadex.org/chapter/33de3015-67a5-43dc-86db-1b9790c5d560/1"
+  ],
+  "asks": [],
+  "proves": [
+    "S1.15"
+  ],
+  "gives": "reads-chapter.answer.json"
+}

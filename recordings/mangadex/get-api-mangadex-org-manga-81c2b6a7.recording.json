@@ -1,0 +1,18 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://api.mangadex.org/manga?limit=20&offset=0&includes%5B%5D=author&includes%5B%5D=artist&includes%5B%5D=cover_art&publicationDemographic%5B%5D=seinen&includedTags%5B%5D=4d32cc48-9f00-4cca-9b5a-a839f0764984&availableTranslatedLanguage%5B%5D=en",
+    "headers": {}
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://api.mangadex.org/manga?limit=20&offset=0&includes%5B%5D=author&includes%5B%5D=artist&includes%5B%5D=cover_art&publicationDemographic%5B%5D=seinen&includedTags%5B%5D=4d32cc48-9f00-4cca-9b5a-a839f0764984&availableTranslatedLanguage%5B%5D=en",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "129480",
+      "x-cache": "MISS"
+    },
+    "body": "get-api-mangadex-org-manga-81c2b6a7.json"
+  },
+  "at": "2026-12-10T11:55:41.558Z"
+}

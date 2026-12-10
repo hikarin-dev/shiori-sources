@@ -1,0 +1,250 @@
+{
+  "items": [
+    {
+      "ref": "e1bb87cb-dae2-4b53-837e-970945421de8",
+      "number": 1,
+      "volume": 1,
+      "posted": 1564098548,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "en",
+      "lock": {
+        "kind": "external"
+      },
+      "extra": {
+        "externalUrl": "https://mangaplus.shueisha.co.jp/viewer/1001834"
+      }
+    },
+    {
+      "ref": "ab796bce-84b4-4ea8-bf9a-d90c22c63bd0",
+      "number": 2,
+      "volume": 1,
+      "posted": 1564098552,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "en",
+      "lock": {
+        "kind": "external"
+      },
+      "extra": {
+        "externalUrl": "https://mangaplus.shueisha.co.jp/viewer/1001835"
+      }
+    },
+    {
+      "ref": "d772e1cd-d1a3-4b25-9aef-788306dbb838",
+      "number": 3,
+      "volume": 1,
+      "posted": 1564098558,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "en",
+      "lock": {
+        "kind": "external"
+      },
+      "extra": {
+        "externalUrl": "https://mangaplus.shueisha.co.jp/viewer/1001836"
+      }
+    },
+    {
+      "ref": "a5371e7a-ba10-4633-997a-a6e382a4f511",
+      "number": 4,
+      "volume": 1,
+      "posted": 1787766649,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "en",
+      "lock": {
+        "kind": "external"
+      },
+      "extra": {
+        "externalUrl": "https://mangaplus.shueisha.co.jp/viewer/1001837"
+      }
+    },
+    {
+      "ref": "11f36591-a50c-4f2f-a2e0-47f80c28dc8e",
+      "number": 4.5,
+      "volume": 1,
+      "posted": 1789312345,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "en",
+      "lock": {
+        "kind": "external"
+      },
+      "extra": {
+        "externalUrl": "https://mangaplus.shueisha.co.jp/viewer/1030387"
+      }
+    },
+    {
+      "ref": "647715bc-697c-4d66-a0e7-195f5d5be043",
+      "number": 134,
+      "posted": 1778425591,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "en",
+      "lock": {
+        "kind": "external"
+      },
+      "extra": {
+        "externalUrl": "https://mangaplus.shueisha.co.jp/viewer/1029051"
+      }
+    },
+    {
+      "ref": "3075db9c-b799-4b30-9f07-3bece4f36c7c",
+      "number": 137,
+      "posted": 1787766656,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "en",
+      "lock": {
+        "kind": "external"
+      },
+      "extra": {
+        "externalUrl": "https://mangaplus.shueisha.co.jp/viewer/1029348"
+      }
+    },
+    {
+      "ref": "107bd8b9-803c-4ed7-9306-dd8f6241c52a",
+      "number": 138,
+      "posted": 1787766661,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "en",
+      "lock": {
+        "kind": "external"
+      },
+      "extra": {
+        "externalUrl": "https://mangaplus.shueisha.co.jp/viewer/1029618"
+      }
+    },
+    {
+      "ref": "752dcb2c-8c46-4f47-95eb-e423054255bf",
+      "number": 139.1,
+      "posted": 1785683215,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "en",
+      "lock": {
+        "kind": "external"
+      },
+      "extra": {
+        "externalUrl": "https://mangaplus.shueisha.co.jp/viewer/1029986"
+      }
+    },
+    {
+      "ref": "7dc623b9-6bb2-48e6-941d-0ecdef49edc4",
+      "number": 139.2,
+      "posted": 1786892793,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "en",
+      "lock": {
+        "kind": "external"
+      },
+      "extra": {
+        "externalUrl": "https://mangaplus.shueisha.co.jp/viewer/1029987"
+      }
+    },
+    {
+      "ref": "8b72ca26-2c21-4db8-aacd-23d2df82021f",
+      "number": 140,
+      "posted": 1788102680,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "en",
+      "lock": {
+        "kind": "external"
+      },
+      "extra": {
+        "externalUrl": "https://mangaplus.shueisha.co.jp/viewer/1029988"
+      }
+    },
+    {
+      "ref": "59e0345a-a60a-4554-9a57-73b2845cb52d",
+      "number": 141,
+      "posted": 1791731483,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "en",
+      "lock": {
+        "kind": "external"
+      },
+      "extra": {
+        "externalUrl": "https://mangaplus.shueisha.co.jp/viewer/1030388"
+      }
+    },
+    {
+      "ref": "9ff73a51-34fd-421f-9c3f-f91578e119db",
+      "number": 142,
+      "posted": 1792941000,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "en",
+      "lock": {
+        "kind": "external"
+      },
+      "extra": {
+        "externalUrl": "https://mangaplus.shueisha.co.jp/viewer/1030623"
+      }
+    },
+    {
+      "ref": "61175057-58a1-4078-a8b4-063ee7ba94c0",
+      "number": 143,
+      "posted": 1794150693,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "en",
+      "lock": {
+        "kind": "external"
+      },
+      "extra": {
+        "externalUrl": "https://mangaplus.shueisha.co.jp/viewer/1030624"
+      }
+    },
+    {
+      "ref": "b31bdb6a-7460-40e3-b130-45ac1131f4cd",
+      "number": 144,
+      "posted": 1795360281,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "en",
+      "lock": {
+        "kind": "external"
+      },
+      "extra": {
+        "externalUrl": "https://mangaplus.shueisha.co.jp/viewer/1030916"
+      }
+    },
+    {
+      "ref": "2b9d20c2-15f1-4e6a-9f1e-c29252449bc1",
+      "number": 145,
+      "posted": 1796569871,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "en",
+      "lock": {
+        "kind": "external"
+      },
+      "extra": {
+        "externalUrl": "https://mangaplus.shueisha.co.jp/viewer/1031242"
+      }
+    }
+  ],
+  "next": null
+}

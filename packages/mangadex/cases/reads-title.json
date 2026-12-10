@@ -1,0 +1,11 @@
+{
+  "call": "reads",
+  "args": [
+    "https://mangadex.org/title/6b958848-c885-4735-9201-12ee77abcb3c/spy-family"
+  ],
+  "asks": [],
+  "proves": [
+    "S1.15"
+  ],
+  "gives": "reads-title.answer.json"
+}

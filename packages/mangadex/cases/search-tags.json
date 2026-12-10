@@ -1,0 +1,28 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ]
+    }
+  ],
+  "asks": [
+    "get-api-mangadex-org-manga-tag-ecc0634c",
+    "get-api-mangadex-org-manga-81c2b6a7"
+  ],
+  "proves": [
+    "S3.5",
+    "S4.6"
+  ],
+  "gives": "search-tags.answer.json"
+}

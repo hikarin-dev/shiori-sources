@@ -1,0 +1,18 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://api.mangadex.org/manga/tag",
+    "headers": {}
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://api.mangadex.org/manga/tag",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "12713",
+      "x-cache": "HIT (fresh)"
+    },
+    "body": "get-api-mangadex-org-manga-tag-ecc0634c.json"
+  },
+  "at": "2026-12-10T11:55:40.774Z"
+}

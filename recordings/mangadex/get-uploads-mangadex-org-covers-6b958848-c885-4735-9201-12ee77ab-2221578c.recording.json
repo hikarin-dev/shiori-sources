@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://uploads.mangadex.org/covers/6b958848-c885-4735-9201-12ee77abcb3c/165260a4-6d0e-4164-966a-b7412a5b8a15.jpg",
+    "headers": {
+      "referer": "https://mangadex.org/"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://uploads.mangadex.org/covers/6b958848-c885-4735-9201-12ee77abcb3c/165260a4-6d0e-4164-966a-b7412a5b8a15.jpg",
+    "headers": {
+      "content-type": "image/jpeg",
+      "content-length": "23",
+      "last-modified": "Tue, 03 Nov 2026 15:22:45 GMT",
+      "x-cache": "HIT"
+    },
+    "body": "get-uploads-mangadex-org-covers-6b958848-c885-4735-9201-12ee77ab-2221578c.jpg"
+  },
+  "at": "2026-12-10T11:57:17.826Z"
+}

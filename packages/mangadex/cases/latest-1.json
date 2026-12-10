@@ -1,0 +1,11 @@
+{
+  "call": "list",
+  "args": [
+    "latest",
+    null
+  ],
+  "asks": [
+    "get-api-mangadex-org-manga-0f93aef7"
+  ],
+  "gives": "latest-1.answer.json"
+}
