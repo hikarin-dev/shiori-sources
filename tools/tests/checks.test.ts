@@ -42,8 +42,8 @@ async function evidence(more: Case[] = [], m: Manifest = manifest): Promise<Evid
   const dir = join(import.meta.dirname, 'fixtures/example');
   const [boot, source] = await Promise.all([bootScript(), sourceScript(dir)]);
   const all = [...cases, ...more];
-  const out = await withBrowser((run) => run({ mode: 'replay', boot, source, manifest: m, recordings, cases: all }));
-  return { pkg: { id: 'example', dir, manifest: m, cases: all }, out, answers, recordings, lint: [], others: [], accepted: [], today: {} };
+  const out = await withBrowser((run) => run({ mode: 'replay', boot, source, manifest: m, recordings, exchanges: [], cases: all }));
+  return { pkg: { id: 'example', dir, manifest: m, cases: all, recordings: '' }, out, answers, recordings, lint: [], others: [], accepted: [], today: {} };
 }
 
 test('one verdict per point of the spec: what the cases prove passes, what nothing proves is untested', async () => {

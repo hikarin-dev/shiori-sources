@@ -229,7 +229,10 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
     },
   };
   const notBuilt = (what: string) => () => none(`this tester doesn't check ${what} yet`);
-  tester['S5.3'] = notBuilt('site pages');
+  tester['S5.3'] = () => each(done.filter(({ r }) => r.exchanged.length), 'no case asks a site page yet', ({ c, faults }) => {
+    const fault = faults.find((f) => f.includes('site page') || f.includes('recording(s)'));
+    return fault ? `${c.name}: ${fault}` : null;
+  });
   tester['S6.2'] = notBuilt('arranged pictures');
   tester['S10.1'] = notBuilt('families');
   tester['S10.2'] = notBuilt('families');

@@ -33,8 +33,8 @@ test('the release job\'s packing: a package under its version with the index bes
   try {
     const [boot, source] = await Promise.all([bootScript(), sourceScript(dir)]);
     const examined = async (m: Manifest): Promise<Examined> => {
-      const out = await withBrowser((run) => run({ mode: 'replay', boot, source, manifest: m, recordings, cases }));
-      const evidence: Evidence = { pkg: { id: 'example', dir, manifest: m, cases }, out, answers: new Map(), recordings, lint: [], others: [], accepted: [], today: {} };
+      const out = await withBrowser((run) => run({ mode: 'replay', boot, source, manifest: m, recordings, exchanges: [], cases }));
+      const evidence: Evidence = { pkg: { id: 'example', dir, manifest: m, cases, recordings: '' }, out, answers: new Map(), recordings, lint: [], others: [], accepted: [], today: {} };
       return { pkg: evidence.pkg, evidence, all: verdicts(evidence), waits: [], hash: 'the-hash', liveIsCurrent: false };
     };
     const index: Index = { format: 1, spec: '1', made: '', packages: [] };
@@ -52,7 +52,7 @@ test('the release job\'s packing: a package under its version with the index bes
 
     // The published script, as a host would load it: the same case answers the same.
     const packed = readFileSync(join(at, 'source.js'), 'utf8');
-    const out = await withBrowser((run) => run({ mode: 'replay', boot, source: packed, manifest: published, recordings, cases }));
+    const out = await withBrowser((run) => run({ mode: 'replay', boot, source: packed, manifest: published, recordings, exchanges: [], cases }));
     assert.deepEqual([out.failed, (out.ran[0]!.value as { title: string }).title], [undefined, 'First']);
 
     assert.deepEqual(await pack(await examined(manifest), index, dist), { said: 'example 1 (unchanged)', news: [] });
@@ -68,7 +68,7 @@ test('a package whose site pages run a function carries page.js: in the index by
   const dist = mkdtempSync(join(tmpdir(), 'sources-dist-'));
   try {
     const m = pagedManifest();
-    const evidence: Evidence = { pkg: { id: m.id, dir: PAGED_DIR, manifest: m, cases: [] }, out: { calls: ['derive', 'item', 'list', 'pages'], ran: [], said: [] },
+    const evidence: Evidence = { pkg: { id: m.id, dir: PAGED_DIR, manifest: m, cases: [], recordings: '' }, out: { calls: ['derive', 'item', 'list', 'pages'], ran: [], said: [] },
       answers: new Map(), recordings: [], lint: [], others: [], accepted: [], today: {} };
     const index: Index = { format: 1, spec: '1', made: '', packages: [] };
     const x: Examined = { pkg: evidence.pkg, evidence, all: verdicts(evidence), waits: [], hash: sha('the authored files'), liveIsCurrent: false };

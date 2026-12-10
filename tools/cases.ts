@@ -1,11 +1,14 @@
 // tools/cases.ts — a case against what its run gave: the answer whole, the code it failed with, and exactly
-// the recordings it lists, in order (tester.md, Cases).
+// the recordings it lists, in order, its exchanges with site pages among them (tester.md, Cases).
 import type { Json } from './host.ts';
-import type { Case, Ran } from './replay/shapes.ts';
+import type { Case, Outcome, Ran } from './replay/shapes.ts';
 
 /** JSON with its keys in order, so two values that are the same read the same. */
 export const stable = (value: unknown): string => JSON.stringify(value, (_key, v: unknown) =>
   (v && typeof v === 'object' && !Array.isArray(v) ? Object.fromEntries(Object.entries(v).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))) : v));
+
+/** The recordings a call asked for, requests and exchanges with site pages together, in the order it asked. */
+export const recordingsOf = (o: Outcome): (string | null)[] => [...o.asked, ...o.exchanged].sort((a, b) => a.seq - b.seq).map((x) => x.recording);
 
 /** What is wrong between a case and its run, in plain words. Empty where it passes. */
 export function caseFaults(c: Case, ran: Ran, answer: Json | undefined): string[] {
@@ -18,7 +21,8 @@ export function caseFaults(c: Case, ran: Ran, answer: Json | undefined): string[
   else if (stable(ran.value) !== stable(answer)) faults.push('its answer isn\'t the one accepted');
 
   for (const ask of ran.asked) if (ask.recording === null) faults.push(`it asked for a request that was never recorded: ${ask.method} ${ask.url}`);
-  const asked = ran.asked.map((ask) => ask.recording).filter((name): name is string => name !== null);
+  for (const e of ran.exchanged) if (e.recording === null) faults.push(`it asked the site page "${e.page}" for an exchange that was never recorded: ${e.route} ${JSON.stringify(e.value ?? null)}`);
+  const asked = recordingsOf(ran).filter((name): name is string => name !== null);
   if (stable(asked) !== stable(c.asks)) faults.push(`it must ask for exactly ${c.asks.length} recording(s) in order, and asked for ${asked.length}: ${asked.join(', ') || 'none'}`);
 
   if (stable(ran.again.value) !== stable(ran.value) || ran.again.error?.code !== ran.error?.code) faults.push('asked again in the frame it had used, it answered otherwise (S1.4)');

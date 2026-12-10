@@ -1,13 +1,13 @@
 // tools/replay/page.ts — the tester's page. It runs where sources run: each case's call goes to the source in
 // a walled frame of its own, through the library's host half itself (the same gate, budget and checks a host
-// runs). In replay the sender answers from recordings and the clock is the page's own, so pace and back-off
-// are checked without waiting. In live the sender is the one the tester was started with.
+// runs). In replay the sender and the site pages answer from recordings and the clock is the page's own, so pace
+// and back-off are checked without waiting. In live the sender is the one the tester was started with.
 import {
-  Budgets, PictureCap, Source, VirtualClock, asSourceError, initFor, openFrame, paceOf, realClock,
+  Budgets, PictureCap, Source, SourceError, VirtualClock, asSourceError, initFor, isCode, openFrame, paceOf, realClock,
   type Card, type Clock, type Finding, type How, type Incoming, type Item, type Json, type Outgoing, type PictureAnswer, type Sender,
   type SourceHost, type TrafficEntry,
 } from '../host.ts';
-import type { Asked, Input, Loaded, Outcome, Output, PictureSeen, Ran, RefSeen } from './shapes.ts';
+import { exchangeKey, type Asked, type Exchanged, type Input, type Loaded, type LoadedExchange, type Outcome, type Output, type PictureSeen, type Ran, type RefSeen } from './shapes.ts';
 
 type Port = Parameters<typeof Source.open>[1];
 /** What the tester's own process sends for the page, in live: the request as handed, the answer with its body in base64. */
@@ -54,6 +54,7 @@ function invoke(source: Source, call: string, args: Json[], fresh: boolean): Pro
 async function run(input: Input, send: Send | undefined): Promise<Output> {
   const { manifest } = input;
   const byKey = new Map<string, Loaded>(input.recordings.map((r) => [keyOf(r.request), r]));
+  const byExchange = new Map<string, LoadedExchange>(input.exchanges.map((e) => [exchangeKey(e.exchange), e]));
   const ran: Ran[] = [];
   let calls: string[] = [];
 
@@ -62,7 +63,10 @@ async function run(input: Input, send: Send | undefined): Promise<Output> {
     const virtual = input.mode === 'replay' ? new VirtualClock(Date.parse(named?.at ?? '') || Date.UTC(2026, 0, 1)) : null;
     const clock: Clock = virtual ?? realClock;
     let asked: Asked[] = [];
+    let exchanged: Exchanged[] = [];
     let told: Outcome['told'] = [];
+    // Where the next request or exchange stands among what the call asked.
+    const turn = () => asked.length + exchanged.length;
     const findings: Ran['findings'] = [];
     const traffic: TrafficEntry[] = [];
 
@@ -74,7 +78,7 @@ async function run(input: Input, send: Send | undefined): Promise<Output> {
           told.push({ url: request.url, ...(request.body !== undefined ? { body: request.body } : {}) });
           return { status: 204, url: request.url, headers: {}, read: async () => new ArrayBuffer(0) };
         }
-        const entry: Asked = { ...plain, picture: request.cache, at: clock.now(), recording: null };
+        const entry: Asked = { ...plain, picture: request.cache, at: clock.now(), recording: null, seq: turn() };
         asked.push(entry);
         let answer: { status: number; url: string; headers: Record<string, string>; bytes: Uint8Array };
         if (send) {
@@ -99,7 +103,17 @@ async function run(input: Input, send: Send | undefined): Promise<Output> {
       sender, clock,
       secret: async () => undefined,
       arrange: async () => { throw new Error('this tester doesn\'t arrange pictures yet'); },
-      page: async () => { throw new Error('this tester doesn\'t replay site pages yet'); },
+      // A site page's exchange is answered from its recording: in replay no page exists (requests.md, Site pages).
+      async page(_id, name, route, value) {
+        const entry: Exchanged = { page: name, route, ...(value !== undefined ? { value } : {}), at: clock.now(), recording: null, seq: turn() };
+        exchanged.push(entry);
+        const recorded = byExchange.get(exchangeKey(entry));
+        if (!recorded) throw new SourceError('unavailable', 'an exchange with a site page that was never recorded');
+        entry.recording = recorded.name;
+        const { answer } = recorded;
+        if (answer.ok) return answer.value;
+        throw new SourceError(isCode(answer.code) ? answer.code : 'changed', answer.message, answer.status !== undefined ? { status: answer.status } : {});
+      },
       setting: async (_source, id) => c.settings?.[id],
       ...(virtual ? { hold: () => virtual.hold() } : {}),
       finding: (_id, call, finding: Finding) => { findings.push({ ...finding, call }); },
@@ -108,11 +122,12 @@ async function run(input: Input, send: Send | undefined): Promise<Output> {
     const frame = await openFrame(document, input.boot, input.source, initFor(manifest, host));
     const outcome = async (work: () => Promise<unknown>): Promise<Outcome> => {
       asked = [];
+      exchanged = [];
       told = [];
-      const mine = asked, said = told;
-      try { return { value: await seen(await work()), asked: mine, told: said }; } catch (thrown) {
+      const mine = asked, pages = exchanged, said = told;
+      try { return { value: await seen(await work()), asked: mine, exchanged: pages, told: said }; } catch (thrown) {
         const error = asSourceError(thrown);
-        return { error: { code: error.code, message: error.message }, asked: mine, told: said };
+        return { error: { code: error.code, message: error.message }, asked: mine, exchanged: pages, told: said };
       }
     };
     try {

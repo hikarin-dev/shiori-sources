@@ -3,8 +3,8 @@ import assert from 'node:assert/strict';
 import { caseFaults, stable } from '../cases.ts';
 import { lacks } from '../release.ts';
 import { readPicture } from '../host.ts';
-import { madeUp, nameOf, standIn } from '../store.ts';
-import type { Asked, Case, Ran } from '../replay/shapes.ts';
+import { exchangeName, madeUp, nameOf, standIn } from '../store.ts';
+import type { Asked, Case, Exchanged, Ran } from '../replay/shapes.ts';
 
 test('a picture\'s stand-in is a made-up file the library reads as the same type and size, and whole', () => {
   for (const type of ['image/png', 'image/jpeg', 'image/gif', 'image/webp', 'image/avif'] as const) {
@@ -25,8 +25,9 @@ test('a recording is named by what it asked: readable, and apart from another re
   assert.equal(new Set([a, b, c]).size, 3);
 });
 
-const asked = (recording: string | null): Asked => ({ method: 'GET', url: 'https://api.example.org/x', headers: {}, session: false, as: 'client', picture: false, at: 0, recording });
-const ran = (more: Partial<Ran>): Ran => ({ name: 'c', value: { ref: 'a1', title: 'T' }, asked: [asked('one')], told: [], again: { value: { title: 'T', ref: 'a1' }, asked: [], told: [] }, findings: [], refs: [], traffic: [], ...more });
+const asked = (recording: string | null, seq = 0): Asked => ({ method: 'GET', url: 'https://api.example.org/x', headers: {}, session: false, as: 'client', picture: false, at: 0, recording, seq });
+const exchanged = (recording: string | null, seq: number): Exchanged => ({ page: 'reader', route: 'list', value: 'popular', at: 0, recording, seq });
+const ran = (more: Partial<Ran>): Ran => ({ name: 'c', value: { ref: 'a1', title: 'T' }, asked: [asked('one')], exchanged: [], told: [], again: { value: { title: 'T', ref: 'a1' }, asked: [], exchanged: [], told: [] }, findings: [], refs: [], traffic: [], ...more });
 const c = (more: Partial<Case> = {}): Case => ({ name: 'c', call: 'item', args: ['a1'], asks: ['one'], gives: 'c.answer.json', ...more });
 
 test('a case passes on the accepted answer whole and exactly its recordings, in order', () => {
@@ -36,12 +37,22 @@ test('a case passes on the accepted answer whole and exactly its recordings, in 
   assert.match(caseFaults(c(), ran({}), undefined)[0]!, /no accepted answer/);
   assert.match(caseFaults(c({ asks: [] }), ran({}), { ref: 'a1', title: 'T' })[0]!, /exactly 0 recording/);
   assert.match(caseFaults(c({ asks: ['one', 'two'] }), ran({}), { ref: 'a1', title: 'T' })[0]!, /exactly 2 recording/);
-  assert.match(caseFaults(c(), ran({ asked: [asked('one'), asked(null)] }), { ref: 'a1', title: 'T' })[0]!, /never recorded/);
-  assert.match(caseFaults(c(), ran({ again: { value: { ref: 'a1', title: 'Second time' }, asked: [], told: [] } }), { ref: 'a1', title: 'T' })[0]!, /S1\.4/);
+  assert.match(caseFaults(c(), ran({ asked: [asked('one'), asked(null, 1)] }), { ref: 'a1', title: 'T' })[0]!, /never recorded/);
+  assert.match(caseFaults(c(), ran({ again: { value: { ref: 'a1', title: 'Second time' }, asked: [], exchanged: [], told: [] } }), { ref: 'a1', title: 'T' })[0]!, /S1\.4/);
+});
+
+test('a case\'s exchanges with site pages are recordings it lists, in their place among its requests', () => {
+  const both = ran({ asked: [asked('one', 0), asked('two', 2)], exchanged: [exchanged('page', 1)] });
+  assert.deepEqual(caseFaults(c({ asks: ['one', 'page', 'two'] }), both, { ref: 'a1', title: 'T' }), []);
+  assert.match(caseFaults(c({ asks: ['one', 'two', 'page'] }), both, { ref: 'a1', title: 'T' })[0]!, /exactly 3 recording/);
+  assert.match(caseFaults(c({ asks: ['one', 'two'] }), ran({ asked: [asked('one', 0), asked('two', 2)], exchanged: [exchanged(null, 1)] }), { ref: 'a1', title: 'T' })[0]!, /site page "reader" for an exchange that was never recorded/);
+  const name = exchangeName({ page: 'reader', route: 'list', value: 'popular' });
+  assert.match(name, /^page-reader-list-[0-9a-f]{8}$/);
+  assert.notEqual(name, exchangeName({ page: 'reader', route: 'list', value: 'latest' }));
 });
 
 test('a case that must fail passes only on that code', () => {
-  const failed = ran({ value: undefined, error: { code: 'not-found', message: 'gone' }, again: { error: { code: 'not-found', message: 'gone' }, asked: [], told: [] } });
+  const failed = ran({ value: undefined, error: { code: 'not-found', message: 'gone' }, again: { error: { code: 'not-found', message: 'gone' }, asked: [], exchanged: [], told: [] } });
   assert.deepEqual(caseFaults(c({ throws: 'not-found', gives: undefined }), failed, undefined), []);
   assert.match(caseFaults(c({ throws: 'sign-in', gives: undefined }), failed, undefined)[0]!, /failed as "not-found"/);
   assert.match(caseFaults(c({ throws: 'not-found', gives: undefined }), ran({}), undefined)[0]!, /it answered/);

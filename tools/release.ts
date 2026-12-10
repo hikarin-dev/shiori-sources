@@ -12,7 +12,7 @@ import { points, todays, verdicts, waiting, type Evidence, type LiveRecord, type
 import { SPEC, manifestFaults, needsOf, type CallName, type Index, type IndexEntry, type Json, type Manifest, type Published } from './host.ts';
 import { lintPackage } from './lint.ts';
 import { plainSender } from './sender.ts';
-import { readAnswer, readPackage, readRecordings, type Package } from './store.ts';
+import { readAnswer, readExchanges, readPackage, readRecordings, type Package } from './store.ts';
 import { withBrowser } from './replay/run.ts';
 import type { Input } from './replay/shapes.ts';
 
@@ -45,7 +45,7 @@ function typeFaults(pkg: Package): Linted[] {
 
 async function inputOf(pkg: Package, mode: Input['mode']): Promise<Input> {
   const [boot, source] = await Promise.all([bootScript(), sourceScript(pkg.dir, pkg.family)]);
-  return { mode, boot, source, manifest: pkg.manifest, recordings: readRecordings(pkg.id), cases: pkg.cases };
+  return { mode, boot, source, manifest: pkg.manifest, recordings: readRecordings(pkg.recordings), exchanges: readExchanges(pkg.recordings), cases: pkg.cases };
 }
 const liveFile = (pkg: Package) => join(pkg.dir, 'live.json');
 const accepted = (id: string): string[] => (existsSync(join(ROOT, 'accepted.json')) ? (json(join(ROOT, 'accepted.json')) as Record<string, string[]>)[id] ?? [] : []);
@@ -64,7 +64,7 @@ export async function examine(id: string): Promise<Examined> {
   const record = existsSync(liveFile(pkg)) ? json(liveFile(pkg)) as LiveRecord : undefined;
   const liveIsCurrent = record?.sourceHash === hash;
   const evidence: Evidence = {
-    pkg, out, answers, recordings: readRecordings(id), lint, accepted: accepted(id), today: todays(),
+    pkg, out, answers, recordings: readRecordings(pkg.recordings), lint, accepted: accepted(id), today: todays(),
     others: packageIds().filter((other) => other !== id).map((other) => readPackage(other).manifest),
     ...(record && liveIsCurrent ? { live: record } : {}),
   };

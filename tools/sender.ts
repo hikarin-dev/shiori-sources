@@ -24,7 +24,7 @@ export const spent = (id: string): number => (existsSync(spentFile(id)) ? (JSON.
  * budget is spent.
  */
 export function plainSender(id: string, manifest: Manifest, o: { fresh?: boolean; keep?: boolean } = {}) {
-  const have = new Map<string, Loaded>(o.fresh ? [] : readRecordings(id).map((r) => [r.name, r]));
+  const have = new Map<string, Loaded>(o.fresh ? [] : readRecordings(recordingsDir(id)).map((r) => [r.name, r]));
   const hosts = declaredHosts(manifest.hosts);
   const always = [...KEPT,
     ...(manifest.signs ?? []).flatMap((s) => [s.header, typeof s.wait === 'object' ? s.wait.header : undefined]).filter((h): h is string => !!h),
@@ -55,7 +55,7 @@ export function plainSender(id: string, manifest: Manifest, o: { fresh?: boolean
     const answer = { status: response.status, url: response.url || request.url, headers: answered, bytes };
     const recording: Loaded = o.keep === false
       ? { request: { ...asked, headers }, answer: { ...answer, body: '' }, at: new Date().toISOString(), name: nameOf(asked), bytes: Buffer.from(bytes).toString('base64') }
-      : writeRecording(id, { ...asked, headers }, answer, keep(request.url));
+      : writeRecording(recordingsDir(id), { ...asked, headers }, answer, keep(request.url));
     have.set(recording.name, recording);
     return { ...recording.answer, bytes: recording.bytes, recording: recording.name };
   };

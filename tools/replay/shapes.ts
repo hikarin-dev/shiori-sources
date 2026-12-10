@@ -12,6 +12,17 @@ export interface Recording {
 /** A recording as a run carries it: its name in the store, and its body's bytes in base64. */
 export interface Loaded extends Recording { name: string; bytes: string }
 
+/** An exchange with a site page, recorded the same way (tester.md, Recordings): what was sent, and what came back. */
+export interface Exchange {
+  exchange: { page: string; route: string; value?: Json };
+  answer: { ok: true; value: Json } | { ok: false; code: string; message: string; status?: number };
+  at: string;
+}
+/** An exchange as a run carries it: its name in the store. */
+export interface LoadedExchange extends Exchange { name: string }
+/** What a run looks an exchange up by: the page, the route and the value, as a request is by what it asks. */
+export const exchangeKey = (e: Exchange['exchange']): string => JSON.stringify([e.page, e.route, e.value ?? null]);
+
 /** One call with what it needs and what it must give (tester.md, Cases). `name` is its file's. */
 export interface Case {
   name: string; call: string; args: Json[]; asks: string[]; gives?: string; throws?: string; proves?: string[];
@@ -26,6 +37,7 @@ export interface Input {
   source: string;
   manifest: Manifest;
   recordings: Loaded[];
+  exchanges: LoadedExchange[];
   cases: Case[];
 }
 
@@ -38,11 +50,15 @@ export interface Asked {
   /** The recording that answered it. Null in replay where none did. */
   recording: string | null;
   status?: number;
+  /** Its place among what the call asked, requests and exchanges together. */
+  seq: number;
 }
+/** One exchange with a site page, as the library asked it. */
+export interface Exchanged { page: string; route: string; value?: Json; at: number; recording: string | null; seq: number }
 /** A picture an answer carried, by what can be compared. */
 export interface PictureSeen { picture: true; type: string; width: number; height: number; size: number; sha256: string }
 export interface Outcome {
-  value?: Json; error?: { code: string; message: string }; asked: Asked[];
+  value?: Json; error?: { code: string; message: string }; asked: Asked[]; exchanged: Exchanged[];
   /** The reports the call made (`h.tell`). The tester sends none: what one says here is of a stand-in. */
   told: { url: string; body?: string }[];
 }

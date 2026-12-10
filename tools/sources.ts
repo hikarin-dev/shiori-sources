@@ -4,14 +4,14 @@
 import { join } from 'node:path';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { ROOT, bootScript, sourceScript } from './build.ts';
-import { caseFaults } from './cases.ts';
+import { caseFaults, recordingsOf } from './cases.ts';
 import { points } from './checks.ts';
 import { manifestFaults, type Json } from './host.ts';
 import { lintPackage } from './lint.ts';
 import { examine, live, release, reportOf, stops } from './release.ts';
 import { scaffold } from './scaffold.ts';
 import { LIVE_REQUESTS, plainSender, spent } from './sender.ts';
-import { readAnswer, readPackage, readRecordings, writeAnswer, writeCase, type Package } from './store.ts';
+import { readAnswer, readExchanges, readPackage, readRecordings, writeAnswer, writeCase, type Package } from './store.ts';
 import { withBrowser } from './replay/run.ts';
 import type { Case, Input, Ran } from './replay/shapes.ts';
 
@@ -34,7 +34,7 @@ async function input(pkg: Package, mode: Input['mode'], cases: Case[]): Promise<
   const faults = manifestFaults(pkg.manifest);
   if (faults.length) throw new Error(`the manifest doesn't fit:\n${faults.map((f) => `  ${f.point} ${f.at} ${f.says}`).join('\n')}`);
   const [boot, source] = await Promise.all([bootScript(), sourceScript(pkg.dir, pkg.family)]);
-  return { mode, boot, source, manifest: pkg.manifest, recordings: readRecordings(pkg.id), cases };
+  return { mode, boot, source, manifest: pkg.manifest, recordings: readRecordings(pkg.recordings), exchanges: readExchanges(pkg.recordings), cases };
 }
 const answerOf = (pkg: Package, c: Case): Json | undefined => (c.gives ? readAnswer(join(pkg.dir, 'cases'), c.gives) : undefined);
 function tell(pkg: Package, c: Case, ran: Ran): boolean {
@@ -55,7 +55,7 @@ async function record(id: string, names: string[]): Promise<number> {
   if (out.failed) throw new Error(out.failed);
   for (const ran of out.ran) {
     const c = cases.find((one) => one.name === ran.name)!;
-    const asks = ran.asked.map((ask) => ask.recording).filter((name): name is string => name !== null);
+    const asks = recordingsOf(ran).filter((name): name is string => name !== null);
     const { gives: _gives, throws: _throws, ...kept } = c;
     if (ran.error) writeCase(join(pkg.dir, 'cases'), { ...kept, asks, throws: ran.error.code });
     else {

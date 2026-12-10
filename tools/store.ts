@@ -1,14 +1,16 @@
-// tools/store.ts — what's on disk: a package's manifest and cases, and the recordings kept by request, apart
-// from the code that asked (tester.md). A picture is never kept: its stand-in is, of the same type and size.
+// tools/store.ts — what's on disk: a package's manifest and cases, and the recordings kept by request (and by
+// exchange with a site page), apart from the code that asked (tester.md). A picture is never kept: its stand-in
+// is, of the same type and size.
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT } from './build.ts';
 import { headerSize } from '../../app/js/page-size.js';
 import { EXT, pictureType, withFamily, type Json, type Manifest, type PictureType } from './host.ts';
-import type { Case, Loaded, Recording } from './replay/shapes.ts';
+import { exchangeKey, type Case, type Exchange, type Loaded, type LoadedExchange, type Recording } from './replay/shapes.ts';
 
-export interface Package { id: string; dir: string; manifest: Manifest; family?: string; cases: Case[] }
+/** A package as its author wrote it, and the folder its recordings are kept in. */
+export interface Package { id: string; dir: string; manifest: Manifest; family?: string; cases: Case[]; recordings: string }
 
 const json = (file: string): unknown => JSON.parse(readFileSync(file, 'utf8'));
 const write = (file: string, value: unknown) => writeFileSync(file, `${JSON.stringify(value, null, 2)}\n`);
@@ -22,7 +24,7 @@ export function readPackage(id: string): Package {
   const own = json(join(dir, 'manifest.json')) as Record<string, Json>;
   const family = typeof own.family === 'string' ? own.family : undefined;
   const manifest = (family ? withFamily(own, json(join(ROOT, 'families', family, 'family.json')) as Record<string, Json>) : own) as unknown as Manifest;
-  return { id, dir, manifest, ...(family ? { family } : {}), cases: readCases(join(dir, 'cases')) };
+  return { id, dir, manifest, ...(family ? { family } : {}), cases: readCases(join(dir, 'cases')), recordings: recordingsDir(id) };
 }
 /** A case's own file is `<name>.json`; the answer it must give is beside it, named by its `gives`. */
 export function readCases(dir: string): Case[] {
@@ -37,30 +39,38 @@ export function writeCase(dir: string, c: Case): void {
 export const readAnswer = (dir: string, file: string): Json => json(join(dir, file)) as Json;
 export const writeAnswer = (dir: string, file: string, value: Json): void => write(join(dir, file), value);
 
-export function readRecordings(id: string): Loaded[] {
-  const dir = recordingsDir(id);
+/** The recordings of requests in `dir` (a package's `recordings`). */
+export function readRecordings(dir: string): Loaded[] {
   if (!existsSync(dir)) return [];
   return readdirSync(dir).filter((file) => file.endsWith('.recording.json')).sort().map((file) => {
     const recording = json(join(dir, file)) as Recording;
     return { ...recording, name: file.slice(0, -'.recording.json'.length), bytes: readFileSync(join(dir, recording.answer.body)).toString('base64') };
   });
 }
+/** The recorded exchanges with site pages in `dir`: each one file, `<name>.exchange.json`. */
+export function readExchanges(dir: string): LoadedExchange[] {
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir).filter((file) => file.endsWith('.exchange.json')).sort()
+    .map((file) => ({ ...(json(join(dir, file)) as Exchange), name: file.slice(0, -'.exchange.json'.length) }));
+}
 
 const keyOf = (r: { method: string; url: string; body?: string }) => `${r.method} ${r.url}\n${r.body ?? ''}`;
+const words = (text: string) => text.replace(/[^A-Za-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const hash8 = (text: string) => createHash('sha256').update(text).digest('hex').slice(0, 8);
 /** A recording's name: what it asked, readable, and a few characters of its request's hash. */
 export function nameOf(request: { method: string; url: string; body?: string }): string {
   const url = new URL(request.url);
-  const words = `${url.hostname}${url.pathname}`.replace(/[^A-Za-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
-  return `${request.method.toLowerCase()}-${words}-${createHash('sha256').update(keyOf(request)).digest('hex').slice(0, 8)}`;
+  return `${request.method.toLowerCase()}-${words(`${url.hostname}${url.pathname}`).slice(0, 60)}-${hash8(keyOf(request))}`;
 }
+/** An exchange's name, the same way: the page and the route, and a few characters of the hash of what was sent. */
+export const exchangeName = (e: Exchange['exchange']): string => `page-${words(`${e.page}-${e.route}`).slice(0, 60)}-${hash8(exchangeKey(e))}`;
 
 const TEXT_EXT: [RegExp, string][] = [[/json/, 'json'], [/html/, 'html'], [/xml/, 'xml'], [/javascript/, 'js'], [/^text\//, 'txt']];
 /**
  * Writes one recording. A picture's bytes are dropped here and its stand-in kept. Of the answer's headers
  * only `keep` are kept: the ones the library or the source reads. Cookies and the rest never reach the disk.
  */
-export function writeRecording(id: string, request: Recording['request'], answer: { status: number; url: string; headers: Record<string, string>; bytes: Uint8Array }, keep: string[]): Loaded {
-  const dir = recordingsDir(id);
+export function writeRecording(dir: string, request: Recording['request'], answer: { status: number; url: string; headers: Record<string, string>; bytes: Uint8Array }, keep: string[]): Loaded {
   mkdirSync(dir, { recursive: true });
   const name = nameOf(request);
   const picture = pictureType(answer.bytes);
@@ -71,6 +81,14 @@ export function writeRecording(id: string, request: Recording['request'], answer
   writeFileSync(join(dir, recording.answer.body), answer.bytes);
   write(join(dir, `${name}.recording.json`), recording);
   return { ...recording, name, bytes: Buffer.from(answer.bytes).toString('base64') };
+}
+/** Writes one exchange with a site page, into `dir`. */
+export function writeExchange(dir: string, exchange: Exchange['exchange'], answer: Exchange['answer']): LoadedExchange {
+  mkdirSync(dir, { recursive: true });
+  const recorded: Exchange = { exchange, answer, at: new Date().toISOString() };
+  const name = exchangeName(exchange);
+  write(join(dir, `${name}.exchange.json`), recorded);
+  return { ...recorded, name };
 }
 
 const bytes = (...parts: (number[] | string)[]) => new Uint8Array(parts.flatMap((p) => (typeof p === 'string' ? [...p].map((c) => c.charCodeAt(0)) : p)));

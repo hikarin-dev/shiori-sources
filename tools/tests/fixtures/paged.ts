@@ -17,6 +17,6 @@ export const pagedManifest = (more: Partial<Manifest> = {}): Manifest => ({
     { name: 'reader', url: 'https://www.example.org/reader', run: 'read', routes: ['list'] },
     { name: 'gate', url: 'https://www.example.org/reader', run: 'gate', routes: ['token'], earns: { from: 'token', header: 'x-token', on: ['api.example.org'], refused: [403] } },
   ],
-  lists: ['popular'], refs: { item: { link: '{home}/title/{ref}', reads: ['{home}/title/{ref}'] } }, gives: ['cover'],
+  lists: ['popular', 'latest'], refs: { item: { link: '{home}/title/{ref}', reads: ['{home}/title/{ref}'] } }, gives: ['cover'],
   ...more,
 });
