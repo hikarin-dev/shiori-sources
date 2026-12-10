@@ -21,7 +21,8 @@ Every request passes here, and the rules hold whatever a source asks for.
   where its host's rule says so, and a key only as `auth.key` says. A source never sees either.
 - **L1.5 `referer`, `origin` and the name a request carries** are sent as the host's rule
   declares, the same from every host.
-- **L1.6 Text is never answered from an HTTP cache.** A picture may be.
+- **L1.6 Text is never answered from an HTTP cache.** A picture may be: a permission, which a
+  host that keeps no HTTP cache simply doesn't use.
 - **L1.7 Sizes are capped:** 16 MB for text, 64 MB for a picture, and the host's own limit for an
   archive.
 - **L1.8 A token a site page earned** is attached here and renewed here
@@ -112,7 +113,8 @@ A source answers `pages` and pictures. Everything around them is here.
   SHA-256 before it installs it, and asks the person again when an update reaches a host the
   version before didn't.
 - **H8 Versions.** The host refuses a package it's too old for, and keeps the one it has running
-  (Versions, below).
+  (Versions, below). A host that reads its packages from a folder and keeps no copies has none
+  to keep: there the package is listed, with what it needs, and not run.
 - **H9 A test of the ways out.** Each host keeps a test that tries every known way of sending
   something from the frame. A way found later is added once.
 
@@ -137,8 +139,10 @@ How strongly the wall is held differs by host, and the difference is deliberate:
 
 - **Where a person installs packages from an address,** the wall is real. The frame has a
   session of its own with its network shut: every request cancelled, a proxy that leads nowhere,
-  no peer connections outside that proxy, no navigating away, no windows. A content policy is a
-  second layer that names what a source tried.
+  no peer connections outside that proxy, no navigating away, no windows. And one setting of the
+  whole host, since no session can refuse it: no page looks a name up because a hint asked it to
+  (`dns-prefetch`; a lookup goes to whoever answers for the name). A content policy is a second
+  layer that names what a source tried.
 - **Where the packages were bundled when the host was built,** the wall is a guard against
   accident. It's there so a source that works there works everywhere, not for safety.
 

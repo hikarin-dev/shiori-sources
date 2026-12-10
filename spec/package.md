@@ -189,6 +189,10 @@ The published manifest carries these too. An author never writes them:
 | `needs` | What it asks of a host beyond requests: `page` where it declares `pages`, `check` where one of them earns a pass (Site pages) |
 | `sourceHash` | SHA-256 over the authored files, by which the live record is matched to the code it ran against |
 
+A host reads a published manifest with the library's check for one: these four fields, each of
+its kind, and the rest held to the schema an author's manifest is. A manifest in a working folder
+is its author's, and has none of the four.
+
 ## Hosts
 
 `hosts` lists every host the source's requests reach, and the host of each address the manifest
