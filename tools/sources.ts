@@ -2,9 +2,14 @@
 // package goes through here, so there is one way to ask a site (counted, at the source's pace) and one way a
 // case is run.
 import { join } from 'node:path';
-import { bootScript, sourceScript } from './build.ts';
+import { mkdirSync, writeFileSync } from 'node:fs';
+import { ROOT, bootScript, sourceScript } from './build.ts';
 import { caseFaults } from './cases.ts';
+import { points } from './checks.ts';
 import { manifestFaults, type Json } from './host.ts';
+import { lintPackage } from './lint.ts';
+import { examine, live, release, reportOf, stops } from './release.ts';
+import { scaffold } from './scaffold.ts';
 import { LIVE_REQUESTS, plainSender, spent } from './sender.ts';
 import { readAnswer, readPackage, readRecordings, writeAnswer, writeCase, type Package } from './store.ts';
 import { withBrowser } from './replay/run.ts';
@@ -12,11 +17,17 @@ import type { Case, Input, Ran } from './replay/shapes.ts';
 
 const USAGE = `npm run sources -- <command>
 
+  new <id> --kind <works|series|both> [--family <name>]
+                        write a new package to start from.
   record <id> [case…]   run cases against the site: what was already recorded is free, the rest is asked once,
                         recorded and counted (${LIVE_REQUESTS} live requests for a build). Writes each case's
                         \`asks\` and the answer it gave, for the author to read and accept.
   replay <id>           run every case from the recordings, offline, and say what fails.
-  spent <id>            how many live requests the build has used.`;
+  lint <id>             read the package's files and say what breaks a rule.
+  check <id>            the type check, the lint, replay and the tester's own checks: one verdict per point.
+  live <id>             ask the real site for every case afresh (counted) and write live.json.
+  spent <id>            how many live requests the build has used.
+  release [id…]         the release job: pack every package that passes, and write the index.`;
 
 async function input(pkg: Package, mode: Input['mode'], cases: Case[]): Promise<Input> {
   const faults = manifestFaults(pkg.manifest);
@@ -68,10 +79,64 @@ async function replay(id: string): Promise<number> {
   return passed.every(Boolean) ? 0 : 1;
 }
 
+function made(id: string, flags: string[]): number {
+  const value = (name: string) => { const at = flags.indexOf(name); return at < 0 ? undefined : flags[at + 1]; };
+  const kind = value('--kind');
+  if (kind !== 'works' && kind !== 'series' && kind !== 'both') throw new Error('say what it holds: --kind works, series or both');
+  const family = value('--family');
+  for (const file of scaffold(ROOT, id, { kind, ...(family ? { family } : {}) })) console.log(`wrote ${file}`);
+  return 0;
+}
+
+function linted(id: string): number {
+  const found = lintPackage(readPackage(id).dir);
+  for (const f of found) console.log(`${f.review ? 'look' : 'FAIL'}  ${f.point}  ${f.file}${f.line ? `:${f.line}` : ''}  ${f.says}`);
+  console.log(found.length ? `${found.filter((f) => !f.review).length} to fix, ${found.filter((f) => f.review).length} for the owner's look.` : 'The lint finds nothing.');
+  return found.some((f) => !f.review) ? 1 : 0;
+}
+
+async function check(id: string): Promise<number> {
+  const x = await examine(id);
+  const words = new Map(points().map((p) => [p.id, p.words]));
+  const by = (is: string) => Object.entries(x.all).filter(([, verdict]) => verdict.is === is);
+  for (const is of ['fail', 'untested', 'n/a'] as const) {
+    for (const [point, verdict] of by(is)) console.log(`${is.padEnd(8)}  ${point.padEnd(6)}  ${words.get(point)}${verdict.why ? `: ${verdict.why}` : ''}`);
+  }
+  for (const wait of x.waits) console.log(`waits for the owner: ${wait}`);
+  for (const line of x.evidence.out.said) console.log(`the page said: ${line}`);
+  mkdirSync(join(ROOT, '.work', id), { recursive: true });
+  writeFileSync(join(ROOT, '.work', id, 'report.json'), `${JSON.stringify(reportOf(x, 0), null, 2)}\n`);
+  const why = stops(x);
+  console.log(`${by('pass').length} pass, ${by('fail').length} fail, ${by('untested').length} untested, ${by('n/a').length} not applicable.${x.liveIsCurrent ? '' : ' No run against the site for this code yet.'}`);
+  console.log(why.length ? `Not ready for release: ${why.length} thing(s) in the way.` : 'Ready for release.');
+  return why.length ? 1 : 0;
+}
+
+async function ranLive(id: string): Promise<number> {
+  const record = await live(id);
+  for (const [name, verdict] of Object.entries(record.cases)) console.log(`${verdict === 'same' ? 'same' : 'FAIL'}  ${name}${verdict === 'same' ? '' : `  ${verdict}`}`);
+  console.log(`Hosts the answers named: ${record.hosts.join(', ') || 'none'}`);
+  console.log(`${record.requests} asked of the site; ${spent(id)} of ${LIVE_REQUESTS} live requests used. Wrote live.json.`);
+  return Object.values(record.cases).every((verdict) => verdict === 'same') ? 0 : 1;
+}
+
+async function released(ids: string[]): Promise<number> {
+  const result = await release(ids.length ? ids : undefined);
+  for (const line of result.released) console.log(`released  ${line}`);
+  for (const [id, why] of Object.entries(result.stopped)) { console.log(`stopped   ${id}`); for (const line of why) console.log(`          ${line}`); }
+  for (const line of result.news) console.log(`new       ${line}`);
+  return Object.keys(result.stopped).length ? 1 : 0;
+}
+
 const [command, id, ...rest] = process.argv.slice(2);
 try {
   if (command === 'record' && id) process.exitCode = await record(id, rest);
   else if (command === 'replay' && id) process.exitCode = await replay(id);
+  else if (command === 'new' && id) process.exitCode = made(id, rest);
+  else if (command === 'lint' && id) process.exitCode = linted(id);
+  else if (command === 'check' && id) process.exitCode = await check(id);
+  else if (command === 'live' && id) process.exitCode = await ranLive(id);
+  else if (command === 'release') process.exitCode = await released([id, ...rest].filter((one): one is string => !!one));
   else if (command === 'spent' && id) console.log(`${spent(id)} of ${LIVE_REQUESTS} live requests used.`);
   else console.log(USAGE);
 } catch (thrown) {

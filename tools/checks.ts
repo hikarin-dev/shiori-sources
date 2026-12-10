@@ -216,7 +216,8 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
   const proofs: Record<string, (id: string) => Part> = {
     schema: (id) => { const found = schema.filter((f) => f.point === id); return found.length ? failed(found.slice(0, 3).map((f) => `${f.at} ${f.says}`).join('; ')) : pass; },
     lint: (id) => { const found = e.lint.filter((f) => f.point === id && !f.review); return found.length ? failed(found.slice(0, 3).map((f) => `${f.file}${f.line ? `:${f.line}` : ''} ${f.says}`).join('; ')) : pass; },
-    tester: (id) => tester[id]?.() ?? none('the tester has no check for it'),
+    // A manifest that doesn't fit yet can't be read by a check: the point stays unproved, and the schema says why.
+    tester: (id) => { try { return tester[id]?.() ?? none('the tester has no check for it'); } catch (thrown) { return none(`it couldn't be checked: ${thrown instanceof Error ? thrown.message : String(thrown)}`); } },
     case: (id) => {
       const offered = done.filter(({ c }) => c.proves?.includes(id));
       if (!offered.length) return none('no case is offered as its proof (`proves`)');

@@ -20,9 +20,10 @@ export const spent = (id: string): number => (existsSync(spentFile(id)) ? (JSON.
 
 /**
  * A sender for one run. What was already recorded is answered from the store, free, unless `fresh`; anything
- * else is asked of the site once, recorded, and counted. It stops when the budget is spent.
+ * else is asked of the site once in a run, counted, and recorded unless `keep` is false. It stops when the
+ * budget is spent.
  */
-export function plainSender(id: string, manifest: Manifest, o: { fresh?: boolean } = {}) {
+export function plainSender(id: string, manifest: Manifest, o: { fresh?: boolean; keep?: boolean } = {}) {
   const have = new Map<string, Loaded>(o.fresh ? [] : readRecordings(id).map((r) => [r.name, r]));
   const keep = [...KEPT, ...manifest.hosts.flatMap((h) => (typeof h === 'string' ? [] : h.sees ?? [])),
     ...(manifest.signs ?? []).flatMap((s) => [s.header, typeof s.wait === 'object' ? s.wait.header : undefined]).filter((h): h is string => !!h),
@@ -47,7 +48,10 @@ export function plainSender(id: string, manifest: Manifest, o: { fresh?: boolean
     // The body is as decoded here, so the length the answer said is the decoded one's.
     const answered: Record<string, string> = { ...Object.fromEntries(response.headers), 'content-length': String(bytes.length) };
     delete answered['content-encoding'];
-    const recording = writeRecording(id, { ...asked, headers }, { status: response.status, url: response.url || request.url, headers: answered, bytes }, keep);
+    const answer = { status: response.status, url: response.url || request.url, headers: answered, bytes };
+    const recording: Loaded = o.keep === false
+      ? { request: { ...asked, headers }, answer: { ...answer, body: '' }, at: new Date().toISOString(), name: nameOf(asked), bytes: Buffer.from(bytes).toString('base64') }
+      : writeRecording(id, { ...asked, headers }, answer, keep);
     have.set(recording.name, recording);
     return { ...recording.answer, bytes: recording.bytes, recording: recording.name };
   };

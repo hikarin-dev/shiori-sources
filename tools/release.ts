@@ -1,0 +1,184 @@
+// tools/release.ts — examining a package and releasing it (tester.md). `examine` is the whole of the proof:
+// the type check, the lint, a replay of every case, and the tester's own checks. The release job runs it
+// itself, trusts no report it's handed, stops where a point owed isn't proved, and is the one way a package
+// reaches the folder hosts load from.
+import { execFileSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { join, relative } from 'node:path';
+import { ROOT, bootScript, sourceScript } from './build.ts';
+import { stable } from './cases.ts';
+import { points, verdicts, waiting, type Evidence, type LiveRecord, type Linted, type Verdict } from './checks.ts';
+import { SPEC, manifestFaults, needsOf, type CallName, type Index, type IndexEntry, type Json, type Manifest, type Published } from './host.ts';
+import { lintPackage } from './lint.ts';
+import { plainSender } from './sender.ts';
+import { readAnswer, readPackage, readRecordings, type Package } from './store.ts';
+import { withBrowser } from './replay/run.ts';
+import type { Input } from './replay/shapes.ts';
+
+const DIST = join(ROOT, 'dist');
+const sha = (data: string | Uint8Array) => createHash('sha256').update(data).digest('hex');
+const json = (file: string): unknown => JSON.parse(readFileSync(file, 'utf8'));
+const write = (file: string, value: unknown) => writeFileSync(file, `${JSON.stringify(value, null, 2)}\n`);
+export const packageIds = (): string[] => (existsSync(join(ROOT, 'packages')) ? readdirSync(join(ROOT, 'packages')).filter((id) => existsSync(join(ROOT, 'packages', id, 'manifest.json'))).sort() : []);
+
+/** The files an author wrote that make the source what it is, and their hash (package.md, `sourceHash`). */
+function authored(pkg: Package): string[] {
+  const own = ['manifest.json', 'source.ts', 'site.ts', 'page.ts'].map((file) => join(pkg.dir, file));
+  const shared = pkg.family ? ['family.json', 'source.ts', 'page.ts'].map((file) => join(ROOT, 'families', pkg.family!, file)) : [];
+  return [...own, ...shared].filter((file) => existsSync(file));
+}
+export const sourceHash = (pkg: Package): string => sha(authored(pkg).map((file) => `${relative(ROOT, file).replace(/\\/g, '/')}\n${sha(readFileSync(file))}`).join('\n'));
+
+/** The type check over the repository, as the faults it finds in this package's own files (S1.2). */
+function typeFaults(pkg: Package): Linted[] {
+  let said = '';
+  try { execFileSync(process.execPath, [join(ROOT, 'node_modules/typescript/bin/tsc'), '--noEmit', '--pretty', 'false'], { cwd: ROOT, encoding: 'utf8', stdio: 'pipe' }); } catch (thrown) {
+    said = `${(thrown as { stdout?: string }).stdout ?? ''}`;
+  }
+  const mine = authored(pkg).map((file) => relative(ROOT, file).replace(/\\/g, '/'));
+  return said.split(/\r?\n/).flatMap((line): Linted[] => {
+    const found = /^(.+?)\((\d+),\d+\): error (TS\d+: .+)$/.exec(line);
+    return found && mine.includes(found[1]!.replace(/\\/g, '/')) ? [{ point: 'S1.2', file: found[1]!, line: Number(found[2]), says: found[3]! }] : [];
+  });
+}
+
+async function inputOf(pkg: Package, mode: Input['mode']): Promise<Input> {
+  const [boot, source] = await Promise.all([bootScript(), sourceScript(pkg.dir, pkg.family)]);
+  return { mode, boot, source, manifest: pkg.manifest, recordings: readRecordings(pkg.id), cases: pkg.cases };
+}
+const liveFile = (pkg: Package) => join(pkg.dir, 'live.json');
+const accepted = (id: string): string[] => (existsSync(join(ROOT, 'accepted.json')) ? (json(join(ROOT, 'accepted.json')) as Record<string, string[]>)[id] ?? [] : []);
+
+export interface Examined { pkg: Package; evidence: Evidence; all: Record<string, Verdict>; waits: string[]; hash: string; liveIsCurrent: boolean }
+
+/** Everything that proves a package, run now. */
+export async function examine(id: string): Promise<Examined> {
+  const pkg = readPackage(id);
+  const hash = sourceHash(pkg);
+  const lint: Linted[] = [...lintPackage(pkg.dir), ...typeFaults(pkg)];
+  const runnable = !manifestFaults(pkg.manifest).length && pkg.cases.length > 0;
+  const out = runnable ? await withBrowser(async (run) => run(await inputOf(pkg, 'replay'))) : { calls: [], ran: [], said: [] };
+  if (out.failed) lint.push({ point: 'S1.2', file: 'source.ts', says: out.failed });
+  const answers = new Map<string, Json>(pkg.cases.flatMap((c) => (c.gives && existsSync(join(pkg.dir, 'cases', c.gives)) ? [[c.name, readAnswer(join(pkg.dir, 'cases'), c.gives)] as [string, Json]] : [])));
+  const record = existsSync(liveFile(pkg)) ? json(liveFile(pkg)) as LiveRecord : undefined;
+  const liveIsCurrent = record?.sourceHash === hash;
+  const evidence: Evidence = {
+    pkg, out, answers, recordings: readRecordings(id), lint, accepted: accepted(id),
+    others: packageIds().filter((other) => other !== id).map((other) => readPackage(other).manifest),
+    ...(record && liveIsCurrent ? { live: record } : {}),
+  };
+  const all = verdicts(evidence);
+  return { pkg, evidence, all, waits: waiting(evidence, all), hash, liveIsCurrent };
+}
+
+/** The tester's verdict on a source as it stands (tester.md, The report). */
+export function reportOf(x: Examined, version: number) {
+  const record = existsSync(liveFile(x.pkg)) ? json(liveFile(x.pkg)) as LiveRecord : undefined;
+  return {
+    spec: SPEC, id: x.pkg.id, version, made: new Date().toISOString(), mode: 'replay' as const, points: x.all, gives: x.pkg.manifest.gives,
+    ...(record ? { live: { at: record.at, current: x.liveIsCurrent } } : {}),
+  };
+}
+
+// The shape of a value: what kind each field is, a list as the fields its entries have between them.
+function shape(value: unknown): unknown {
+  if (Array.isArray(value)) return [value.map(shape).reduce((all: unknown, one) => (isRecord(all) && isRecord(one) ? { ...all, ...one } : one), undefined) ?? 'nothing'];
+  if (isRecord(value)) return Object.fromEntries(Object.entries(value).filter(([key]) => key !== 'extra' && key !== 'sha256' && key !== 'size').map(([key, v]) => [key, shape(v)]));
+  return value === null ? 'null' : typeof value;
+}
+const isRecord = (value: unknown): value is Record<string, unknown> => typeof value === 'object' && value !== null && !Array.isArray(value);
+// What `was` has that `now` lacks, by path.
+function lacking(was: unknown, now: unknown, at = ''): string[] {
+  if (Array.isArray(was)) return Array.isArray(now) ? (was[0] === 'nothing' || now[0] === 'nothing' ? [] : lacking(was[0], now[0], `${at}[]`)) : [at || 'the answer'];
+  if (isRecord(was)) return isRecord(now) ? Object.keys(was).flatMap((key) => (key in now ? lacking(was[key], now[key], `${at}.${key}`) : [`${at}.${key}`])) : [at || 'the answer'];
+  return [];
+}
+
+/**
+ * The run against the real site: every case asked afresh, at the source's pace, counted. Each call must still
+ * answer what its recordings showed, by shape (the site's content moves on; its fields mustn't go missing).
+ */
+export async function live(id: string): Promise<LiveRecord & { cases: Record<string, string> }> {
+  const pkg = readPackage(id);
+  if (pkg.manifest.pages?.length || pkg.manifest.auth) throw new Error('this tester can\'t run a source with site pages or a sign-in against its site yet: that needs a host\'s runner');
+  const sender = plainSender(id, pkg.manifest, { fresh: true, keep: false });
+  const out = await withBrowser(async (run) => run(await inputOf(pkg, 'live'), sender.send as never));
+  if (out.failed) throw new Error(out.failed);
+  const cases: Record<string, string> = {};
+  const hosts = new Set<string>();
+  for (const ran of out.ran) {
+    const c = pkg.cases.find((one) => one.name === ran.name)!;
+    for (const found of JSON.stringify(ran.value ?? null).matchAll(/https:\/\/([a-z0-9.-]+)/gi)) hosts.add(found[1]!.toLowerCase());
+    if (c.throws) cases[c.name] = ran.error?.code === c.throws ? 'same' : `must fail as "${c.throws}", and ${ran.error ? `failed as "${ran.error.code}"` : 'answered'}`;
+    else if (ran.error) cases[c.name] = `failed as "${ran.error.code}": ${ran.error.message}`;
+    else {
+      const lost = c.gives ? lacking(shape(readAnswer(join(pkg.dir, 'cases'), c.gives)), shape(ran.value)) : ['no accepted answer to compare with'];
+      cases[c.name] = lost.length ? `the site's answer now lacks ${lost.slice(0, 5).join(', ')}` : 'same';
+    }
+  }
+  const same = Object.values(cases).every((verdict) => verdict === 'same');
+  const reached = out.ran.some((ran) => ran.asked.length > 0);
+  const record = {
+    at: new Date().toISOString(), sourceHash: sourceHash(pkg), requests: sender.live(), hosts: [...hosts].sort(), cases,
+    points: { 'S3.15': same ? 'pass' as const : 'fail' as const, ...(reached ? { 'S1.10': same ? 'pass' as const : 'fail' as const, 'S4.3': same ? 'pass' as const : 'fail' as const } : {}) },
+  };
+  write(liveFile(pkg), record);
+  return record;
+}
+
+/** Why a package can't be released, in plain words. Empty where it can. */
+export function stops(x: Examined): string[] {
+  const owed = points().filter((p) => p.of === 'source');
+  return [
+    ...owed.filter((p) => x.all[p.id]?.is === 'fail').map((p) => `${p.id} fails (${p.words}): ${x.all[p.id]!.why}`),
+    ...owed.filter((p) => x.all[p.id]?.is === 'untested').map((p) => `${p.id} is untested (${p.words}): ${x.all[p.id]!.why}`),
+    ...x.waits.map((wait) => `waits for the owner: ${wait}`),
+    ...(existsSync(liveFile(x.pkg)) ? (x.liveIsCurrent ? [] : ['its live record is of older code: run it against the site again']) : ['it has no live record']),
+  ];
+}
+
+/**
+ * The release job, for the packages named or for all. Each one that passes is packed under its version, and
+ * the index is written beside them. A package whose packed files are the last version's keeps that version.
+ */
+export async function release(ids: string[] = packageIds()): Promise<{ released: string[]; stopped: Record<string, string[]>; news: string[] }> {
+  const index: Index = existsSync(join(DIST, 'index.json')) ? json(join(DIST, 'index.json')) as Index : { format: 1, spec: SPEC.split('.')[0]!, made: '', packages: [] };
+  const released: string[] = [], stopped: Record<string, string[]> = {}, news: string[] = [];
+  for (const id of ids) {
+    const x = await examine(id);
+    const why = stops(x);
+    if (why.length) { stopped[id] = why; continue; }
+    const last = index.packages.find((entry) => entry.id === id);
+    const fixed: Omit<Published, 'version'> = { ...x.pkg.manifest, calls: x.evidence.out.calls as CallName[], needs: needsOf(x.pkg.manifest), sourceHash: x.hash };
+    const source = await sourceScript(x.pkg.dir, x.pkg.family);
+    const same = last !== undefined && last.files['source.js'] === sha(source) && stable(withoutVersion(json(join(DIST, last.path, 'manifest.json')))) === stable(fixed);
+    const version = same ? last.version : (last?.version ?? 0) + 1;
+    if (same) { released.push(`${id} ${version} (unchanged)`); continue; }
+    const path = `packages/${id}/${version}/`;
+    mkdirSync(join(DIST, path), { recursive: true });
+    const files: Record<string, string> = {
+      'manifest.json': `${JSON.stringify({ ...fixed, version }, null, 2)}\n`, 'source.js': source,
+      'report.json': `${JSON.stringify(reportOf(x, version), null, 2)}\n`,
+    };
+    for (const [name, text] of Object.entries(files)) writeFileSync(join(DIST, path, name), text);
+    const m: Manifest = x.pkg.manifest;
+    const entry: IndexEntry = {
+      id, version, spec: m.spec, name: m.name, ...(m.names ? { names: m.names } : {}), kind: m.kind, adult: m.adult, languages: m.languages,
+      hosts: m.hosts.map((h) => (typeof h === 'string' ? h : h.host)), needs: needsOf(m), path,
+      files: Object.fromEntries(Object.entries(files).map(([name, text]) => [name, sha(text)])),
+    };
+    // What's new for the owner: a host it didn't reach before, and each point newly marked not applicable.
+    for (const host of entry.hosts) if (last && !last.hosts.includes(host)) news.push(`${id} now also reaches ${host}`);
+    const before = last ? (json(join(DIST, last.path, 'report.json')) as { points: Record<string, Verdict> }).points : {};
+    for (const [point, verdict] of Object.entries(x.all)) if (verdict.is === 'n/a' && verdict.evidence !== undefined && before[point]?.is !== 'n/a') news.push(`${id}: ${point} is marked not applicable: ${verdict.why} (${verdict.evidence})`);
+    index.packages = [...index.packages.filter((other) => other.id !== id), entry].sort((a, b) => (a.id < b.id ? -1 : 1));
+    released.push(`${id} ${version}`);
+  }
+  if (released.length) {
+    mkdirSync(DIST, { recursive: true });
+    write(join(DIST, 'index.json'), { ...index, made: new Date().toISOString() });
+  }
+  return { released, stopped, news };
+}
+const withoutVersion = (manifest: unknown) => { const { version: _version, ...rest } = manifest as Published; return rest; };
