@@ -1,0 +1,104 @@
+// tools/scaffold.ts — a new package for an author to start from: a manifest whose every value still to give
+// says so, a source whose required calls fail as `changed` until they're written, an empty `cases/`, and the
+// notes' headings. Nothing in it passes the schema, the lint or the tester until the author fills it in.
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { ID, SPEC } from './host.ts';
+import { PLACEHOLDER } from './lint.ts';
+
+const KINDS = ['works', 'series', 'both'] as const;
+const fill = (what: string) => `${PLACEHOLDER}: ${what}`;
+
+function manifestOf(id: string, kind: typeof KINDS[number], family: Record<string, unknown> | null, name?: string): Record<string, unknown> {
+  const own = {
+    spec: SPEC,
+    id,
+    name: fill('the site\'s name, as it is shown everywhere'),
+    home: fill('the site\'s front page, an https address'),
+  };
+  if (family) {
+    return {
+      ...own, family: name,
+      ...(family.kind !== kind ? { kind } : {}),
+      hosts: [fill('every host its requests reach, as "example.org" or a rule')],
+      site: { [PLACEHOLDER]: `its own values for what differs from the family (families/${name}/family.json)` },
+    };
+  }
+  const ref = { link: fill('the address of its page, as "{home}/g/{ref}"'), reads: [fill('the addresses that are its page')] };
+  return {
+    ...own,
+    kind,
+    adult: fill('true or false'),
+    languages: [fill('the languages it serves works in, as "en"')],
+    hosts: [fill('every host its requests reach, as "example.org" or a rule')],
+    pace: { basis: { from: fill('published, reference, measured or default (traffic.md)') } },
+    lists: [fill('its lists, as "latest" or { "id", "name" }')],
+    refs: { item: ref, ...(kind === 'works' ? {} : { chapter: { ...ref, of: fill('its series\' ref, as "{ref}"') } }) },
+    gives: [],
+  };
+}
+
+function sourceOf(id: string, kind: typeof KINDS[number]): string {
+  return `// ${id}: ${fill('what this source reads, in a line.')}
+// Each call fails as \`changed\` until it's written (spec/calls.md). \`open\` is handed \`(h, site)\`: name them
+// once a call needs them.
+import { defineSource, fail } from '../../lib/index.ts';
+
+export default defineSource(() => ({
+  // list(kind, next, how?): one part of a list the manifest names, as { items, next }.
+  list: async () => fail('changed', '${fill('list is not written yet')}'),
+  // item(ref, kept?): the ${kind === 'works' ? 'work' : kind === 'series' ? 'series' : 'work or series'}, with everything its own answer carries.
+  item: async () => fail('changed', '${fill('item is not written yet')}'),
+${kind === 'works' ? '' : '  // chapters(ref, next, kept?) goes here where `item` doesn\'t carry a series\' chapters.\n'}  // pages(ref, kept?): one entry per page, in order.
+  pages: async () => fail('changed', '${fill('pages is not written yet')}'),
+  // derive(kept): the item again from what it kept, with no request.
+  derive: () => fail('changed', '${fill('derive is not written yet')}'),
+}));
+`;
+}
+
+const NOTES = (id: string) => `# ${id}
+
+What was learned about the site while writing this source.
+
+## References
+
+Each reference the source was researched from, one to an item, with its address.
+
+- ${fill('a reference\'s name: its https address')}
+
+## What's odd
+
+- ${fill('what about the site is odd, and how the source deals with it')}
+`;
+
+/**
+ * Writes `packages/<id>/` under `root` and answers the files written, from `root`. Refuses an id that isn't
+ * valid, a package that's there already, and a family that isn't. A `NOTES.md` written while researching is
+ * kept as it is.
+ */
+export function scaffold(root: string, id: string, o: { kind: 'works' | 'series' | 'both'; family?: string }): string[] {
+  if (!ID.test(id)) throw new Error(`"${id}" isn't an id: it fits ${ID}`);
+  if (!KINDS.includes(o.kind)) throw new Error(`"${String(o.kind)}" isn't a kind: works, series or both`);
+  let family: Record<string, unknown> | null = null;
+  if (o.family !== undefined) {
+    const file = join(root, 'families', o.family, 'family.json');
+    if (!ID.test(o.family) || !existsSync(file)) throw new Error(`there is no family "${o.family}"`);
+    family = JSON.parse(readFileSync(file, 'utf8')) as Record<string, unknown>;
+  }
+  const dir = join(root, 'packages', id);
+  const there = existsSync(dir) ? readdirSync(dir) : [];
+  if (there.some((name) => name !== 'NOTES.md')) throw new Error(`packages/${id} is there already`);
+
+  const written: string[] = [];
+  const write = (name: string, text: string) => {
+    writeFileSync(join(dir, name), text);
+    written.push(`packages/${id}/${name}`);
+  };
+  mkdirSync(join(dir, 'cases'), { recursive: true });
+  write('manifest.json', `${JSON.stringify(manifestOf(id, o.kind, family, o.family), null, 2)}\n`);
+  if (!family) write('source.ts', sourceOf(id, o.kind));
+  written.push(`packages/${id}/cases/`);
+  if (!there.includes('NOTES.md')) write('NOTES.md', NOTES(id));
+  return written;
+}
