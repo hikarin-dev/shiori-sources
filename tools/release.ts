@@ -151,8 +151,42 @@ export function stops(x: Examined): string[] {
 }
 
 /**
+ * Packs one examined package into `dist` under its version, and puts it in the index. A package whose packed
+ * files are the last version's keeps that version, and nothing is written.
+ */
+export async function pack(x: Examined, index: Index, dist: string): Promise<{ said: string; news: string[] }> {
+  const id = x.pkg.id;
+  const news: string[] = [];
+  const last = index.packages.find((entry) => entry.id === id);
+  const fixed: Omit<Published, 'version'> = { ...x.pkg.manifest, calls: x.evidence.out.calls as CallName[], needs: needsOf(x.pkg.manifest), sourceHash: x.hash };
+  const source = await sourceScript(x.pkg.dir, x.pkg.family);
+  const same = last !== undefined && last.files['source.js'] === sha(source) && stable(withoutVersion(json(join(dist, last.path, 'manifest.json')))) === stable(fixed);
+  const version = same ? last.version : (last?.version ?? 0) + 1;
+  if (same) return { said: `${id} ${version} (unchanged)`, news };
+  const path = `packages/${id}/${version}/`;
+  mkdirSync(join(dist, path), { recursive: true });
+  const files: Record<string, string> = {
+    'manifest.json': `${JSON.stringify({ ...fixed, version }, null, 2)}\n`, 'source.js': source,
+    'report.json': `${JSON.stringify(reportOf(x, version), null, 2)}\n`,
+  };
+  for (const [name, text] of Object.entries(files)) writeFileSync(join(dist, path, name), text);
+  const m: Manifest = x.pkg.manifest;
+  const entry: IndexEntry = {
+    id, version, spec: m.spec, name: m.name, ...(m.names ? { names: m.names } : {}), kind: m.kind, adult: m.adult, languages: m.languages,
+    hosts: m.hosts.map((h) => (typeof h === 'string' ? h : h.host)), needs: needsOf(m), path,
+    files: Object.fromEntries(Object.entries(files).map(([name, text]) => [name, sha(text)])),
+  };
+  // What's new for the owner: a host it didn't reach before, and each point newly marked not applicable.
+  for (const host of entry.hosts) if (last && !last.hosts.includes(host)) news.push(`${id} now also reaches ${host}`);
+  const before = last ? (json(join(dist, last.path, 'report.json')) as { points: Record<string, Verdict> }).points : {};
+  for (const [point, verdict] of Object.entries(x.all)) if (verdict.is === 'n/a' && verdict.evidence !== undefined && before[point]?.is !== 'n/a') news.push(`${id}: ${point} is marked not applicable: ${verdict.why} (${verdict.evidence})`);
+  index.packages = [...index.packages.filter((other) => other.id !== id), entry].sort((a, b) => (a.id < b.id ? -1 : 1));
+  return { said: `${id} ${version}`, news };
+}
+
+/**
  * The release job, for the packages named or for all. Each one that passes is packed under its version, and
- * the index is written beside them. A package whose packed files are the last version's keeps that version.
+ * the index is written beside them.
  */
 export async function release(ids: string[] = packageIds()): Promise<{ released: string[]; stopped: Record<string, string[]>; news: string[] }> {
   const index: Index = existsSync(join(DIST, 'index.json')) ? json(join(DIST, 'index.json')) as Index : { format: 1, spec: SPEC.split('.')[0]!, made: '', packages: [] };
@@ -161,31 +195,9 @@ export async function release(ids: string[] = packageIds()): Promise<{ released:
     const x = await examine(id);
     const why = stops(x);
     if (why.length) { stopped[id] = why; continue; }
-    const last = index.packages.find((entry) => entry.id === id);
-    const fixed: Omit<Published, 'version'> = { ...x.pkg.manifest, calls: x.evidence.out.calls as CallName[], needs: needsOf(x.pkg.manifest), sourceHash: x.hash };
-    const source = await sourceScript(x.pkg.dir, x.pkg.family);
-    const same = last !== undefined && last.files['source.js'] === sha(source) && stable(withoutVersion(json(join(DIST, last.path, 'manifest.json')))) === stable(fixed);
-    const version = same ? last.version : (last?.version ?? 0) + 1;
-    if (same) { released.push(`${id} ${version} (unchanged)`); continue; }
-    const path = `packages/${id}/${version}/`;
-    mkdirSync(join(DIST, path), { recursive: true });
-    const files: Record<string, string> = {
-      'manifest.json': `${JSON.stringify({ ...fixed, version }, null, 2)}\n`, 'source.js': source,
-      'report.json': `${JSON.stringify(reportOf(x, version), null, 2)}\n`,
-    };
-    for (const [name, text] of Object.entries(files)) writeFileSync(join(DIST, path, name), text);
-    const m: Manifest = x.pkg.manifest;
-    const entry: IndexEntry = {
-      id, version, spec: m.spec, name: m.name, ...(m.names ? { names: m.names } : {}), kind: m.kind, adult: m.adult, languages: m.languages,
-      hosts: m.hosts.map((h) => (typeof h === 'string' ? h : h.host)), needs: needsOf(m), path,
-      files: Object.fromEntries(Object.entries(files).map(([name, text]) => [name, sha(text)])),
-    };
-    // What's new for the owner: a host it didn't reach before, and each point newly marked not applicable.
-    for (const host of entry.hosts) if (last && !last.hosts.includes(host)) news.push(`${id} now also reaches ${host}`);
-    const before = last ? (json(join(DIST, last.path, 'report.json')) as { points: Record<string, Verdict> }).points : {};
-    for (const [point, verdict] of Object.entries(x.all)) if (verdict.is === 'n/a' && verdict.evidence !== undefined && before[point]?.is !== 'n/a') news.push(`${id}: ${point} is marked not applicable: ${verdict.why} (${verdict.evidence})`);
-    index.packages = [...index.packages.filter((other) => other.id !== id), entry].sort((a, b) => (a.id < b.id ? -1 : 1));
-    released.push(`${id} ${version}`);
+    const packed = await pack(x, index, DIST);
+    released.push(packed.said);
+    news.push(...packed.news);
   }
   if (released.length) {
     mkdirSync(DIST, { recursive: true });
