@@ -137,6 +137,14 @@ What holds for all three:
   and resumes what waited once it passes ([host.md](host.md), H3).
 - **`page.ts` is handed a channel when the host puts it in the page,** and answers only what
   comes over it. It never decides whom to trust by looking at an origin.
+- **`at` says when the function is put in the page,** before the page's own scripts or once it
+  has loaded. An exchange is answered only once the page has loaded, either way.
+- **An exchange is held to a text request's limits:** its time, and its answer's size. One that
+  runs past its time fails as `unavailable` and the page is closed. It is never tried again by
+  the host.
+- **The route that earns a token is one of the page's `routes`,** and only the library asks it:
+  `h.page` refuses it. A token is sent on the source's requests to the hosts named, and not on a
+  `tell`, nor to a host a redirect leads to.
 - **In replay** no page exists. The recorder keeps each exchange with a page (what was sent,
   what came back) and replay answers from those. `page.ts` itself is proved only by `live`.
 
