@@ -8,7 +8,7 @@ import { pageScript } from '../build.ts';
 import type { Sent } from '../sender.ts';
 import type { Input, Output } from './shapes.ts';
 
-function chromePath(): string {
+export function chromePath(): string {
   const found = [process.env.CHROME_PATH, 'C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe',
     '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '/usr/bin/google-chrome', '/usr/bin/chromium'].find((p) => p && existsSync(p));
   if (!found) throw new Error('Chrome not found (set CHROME_PATH)');
