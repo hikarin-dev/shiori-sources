@@ -78,6 +78,10 @@ A source answers `pages` and pictures. Everything around them is here.
   report says while any is a guess. A page still arriving counts by the part that has come. The
   bar never moves back, and it's whole only when the job is done. One report, the same from
   every host, so no source and no host counts for itself.
+  - While any count is a guess, the total is one too: a host shows no numbers then, only that
+    the job waits or has begun.
+  - A job waits only behind another job of its source. Alone on its source it has begun, from
+    its first report on.
 
 ## Storing (L6)
 

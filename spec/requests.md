@@ -159,7 +159,9 @@ key, a use of `crypto.subtle`), and a flagged source waits for the owner's look.
   full-quality file wherever the site serves a reduced one too.
 - **S6.2** A scrambled picture is put back with `h.arrange` and comes out the same picture,
   pixel for pixel.
-- **S6.3** Where the site offers a picture in several formats, the source never picks JXL.
+- **S6.3** Where the site offers a picture in several formats, the source never picks JXL. A page
+  answered in it all the same is never stored: it fails as `changed`, in a download and in
+  read-ahead.
 
 A picture's type is read from its bytes, never from its address or the header the site sent
 (L4.1). AVIF is stored as served. What the person may choose between (the original or a lighter
