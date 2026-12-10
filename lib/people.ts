@@ -7,7 +7,8 @@ import { text } from './absent.ts';
 export type Person = { name: string; roles?: Role[] };
 
 // What stands between two names in one text. "x" only as the sign "×": the letter is too often part of a name.
-const BETWEEN = /\s*(?:[,，、;；&＆/／・･×]|\sand\s)\s*/iu;
+// The middle dot isn't one: it joins the parts of one name written in katakana far more often than it parts two.
+const BETWEEN = /\s*(?:[,，、;；&＆/／×]|\sand\s)\s*/iu;
 
 /** The people one text names, or a list of texts names (one name each), each with `roles`. `undefined` for none. */
 export function people(value: unknown, roles?: Role[]): Person[] | undefined {

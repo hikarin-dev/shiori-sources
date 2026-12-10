@@ -7,7 +7,7 @@ const names = (v: unknown) => people(v)?.map((p) => p.name);
 test('one text naming several people', () => {
   assert.deepEqual(names('Ann, Bo & Cy'), ['Ann', 'Bo', 'Cy']);
   assert.deepEqual(names('Ann / Bo'), ['Ann', 'Bo']);
-  assert.deepEqual(names('アン・ボー'), ['アン', 'ボー']);
+  assert.deepEqual(names('アン・ボー'), ['アン・ボー'], 'a middle dot joins the parts of one name');
   assert.deepEqual(names('Ann; Bo'), ['Ann', 'Bo']);
   assert.deepEqual(names('Ann and Bo'), ['Ann', 'Bo']);
   assert.deepEqual(names('Ann × Bo'), ['Ann', 'Bo']);
