@@ -6,7 +6,7 @@ import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
-import { ROOT, bootScript, sourceScript } from './build.ts';
+import { ROOT, bootScript, pageScriptOf, sourceScript } from './build.ts';
 import { stable } from './cases.ts';
 import { points, todays, verdicts, waiting, type Evidence, type LiveRecord, type Linted, type Verdict } from './checks.ts';
 import { SPEC, manifestFaults, needsOf, type CallName, type Index, type IndexEntry, type Json, type Manifest, type Published } from './host.ts';
@@ -160,13 +160,16 @@ export async function pack(x: Examined, index: Index, dist: string): Promise<{ s
   const last = index.packages.find((entry) => entry.id === id);
   const fixed: Omit<Published, 'version'> = { ...x.pkg.manifest, calls: x.evidence.out.calls as CallName[], needs: needsOf(x.pkg.manifest), sourceHash: x.hash };
   const source = await sourceScript(x.pkg.dir, x.pkg.family);
-  const same = last !== undefined && last.files['source.js'] === sha(source) && stable(withoutVersion(json(join(dist, last.path, 'manifest.json')))) === stable(fixed);
+  // The page script, where a site page of it runs a function (package.md, What a package is).
+  const page = x.pkg.manifest.pages?.some((p) => p.run) ? await pageScriptOf(x.pkg.dir, x.pkg.family) : null;
+  const same = last !== undefined && last.files['source.js'] === sha(source) && last.files['page.js'] === (page === null ? undefined : sha(page))
+    && stable(withoutVersion(json(join(dist, last.path, 'manifest.json')))) === stable(fixed);
   const version = same ? last.version : (last?.version ?? 0) + 1;
   if (same) return { said: `${id} ${version} (unchanged)`, news };
   const path = `packages/${id}/${version}/`;
   mkdirSync(join(dist, path), { recursive: true });
   const files: Record<string, string> = {
-    'manifest.json': `${JSON.stringify({ ...fixed, version }, null, 2)}\n`, 'source.js': source,
+    'manifest.json': `${JSON.stringify({ ...fixed, version }, null, 2)}\n`, 'source.js': source, ...(page !== null ? { 'page.js': page } : {}),
     'report.json': `${JSON.stringify(reportOf(x, version), null, 2)}\n`,
   };
   for (const [name, text] of Object.entries(files)) writeFileSync(join(dist, path, name), text);

@@ -1,9 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { existsSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { runInNewContext } from 'node:vm';
 import { bootScript, sourceScript } from '../build.ts';
 import { verdicts, type Evidence } from '../checks.ts';
 import type { Index, Manifest, Published } from '../host.ts';
@@ -11,6 +12,8 @@ import { pack, type Examined } from '../release.ts';
 import { nameOf } from '../store.ts';
 import { withBrowser } from '../replay/run.ts';
 import type { Case, Loaded } from '../replay/shapes.ts';
+import { readInstalled } from '../../../desktop/source-library/packages.ts';
+import { PAGED_DIR, pagedManifest } from './fixtures/paged.ts';
 
 const manifest: Manifest = {
   spec: '1.0', id: 'example', name: 'Example', home: 'https://example.org', kind: 'series', adult: false, languages: ['en'],
@@ -58,5 +61,30 @@ test('the release job\'s packing: a package under its version with the index bes
     const wider = await pack(await examined({ ...manifest, hosts: [...manifest.hosts, 'more.example.org'] }), index, dist);
     assert.deepEqual(wider, { said: 'example 2', news: ['example now also reaches more.example.org'] });
     assert.deepEqual(index.packages.map((p) => [p.id, p.version]), [['example', 2]]);
+  } finally { rmSync(dist, { recursive: true, force: true }); }
+});
+
+test('a package whose site pages run a function carries page.js: in the index by its hash, read by the desktop host, and run as a site page runs it', async () => {
+  const dist = mkdtempSync(join(tmpdir(), 'sources-dist-'));
+  try {
+    const m = pagedManifest();
+    const evidence: Evidence = { pkg: { id: m.id, dir: PAGED_DIR, manifest: m, cases: [] }, out: { calls: ['derive', 'item', 'list', 'pages'], ran: [], said: [] },
+      answers: new Map(), recordings: [], lint: [], others: [], accepted: [], today: {} };
+    const index: Index = { format: 1, spec: '1', made: '', packages: [] };
+    const x: Examined = { pkg: evidence.pkg, evidence, all: verdicts(evidence), waits: [], hash: sha('the authored files'), liveIsCurrent: false };
+    assert.deepEqual(await pack(x, index, dist), { said: 'paged 1', news: [] });
+    writeFileSync(join(dist, 'index.json'), JSON.stringify(index));
+    const page = readFileSync(join(dist, 'packages/paged/1/page.js'), 'utf8');
+    assert.equal(index.packages[0]!.files['page.js'], sha(page));
+
+    const [installed] = await readInstalled({ index: dist });
+    assert.deepEqual([installed!.id, installed!.version, installed!.unavailable.map((r) => r.says), installed!.page], ['paged', 1, [], page], 'the desktop host reads it whole, and can run it');
+    // As the desktop host's site pages put it in a page and take the function a page's `run` names (site-pages.ts).
+    const siteClient = { list: async (kind: string) => ({ items: [{ ref: 'a1', title: `Listed ${kind}` }] }), token: async () => 'made-up' };
+    const ran = (run: string, route: string, value?: string) => runInNewContext(`(() => {\n${page}\n;return __page;\n})()[${JSON.stringify(run)}]`, { window: { siteClient } })(route, value) as Promise<unknown>;
+    assert.deepEqual(JSON.parse(JSON.stringify(await ran('read', 'list', 'popular'))), { items: [{ ref: 'a1', title: 'Listed popular' }] });
+    assert.equal(await ran('gate', 'token'), 'made-up');
+
+    assert.deepEqual(await pack(x, index, dist), { said: 'paged 1 (unchanged)', news: [] }, 'the same page script again is no new version');
   } finally { rmSync(dist, { recursive: true, force: true }); }
 });

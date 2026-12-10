@@ -1,5 +1,6 @@
 // tools/build.ts — the scripts a run needs, packed with esbuild: the frame's boot script (the library's own
-// file), a package's source as the one script a frame runs, and the tester's page.
+// file), a package's source as the one script a frame runs, its page script as a site's page runs it, and the
+// tester's page.
 import { build } from 'esbuild';
 import { existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -32,4 +33,15 @@ export function sourceScript(dir: string, family?: string): Promise<string> {
     : own('site.ts') ? `import family from ${from};\nimport site from './site.ts';\nexport default (h, s) => { const calls = family(h, s); return { ...calls, ...site(h, s, calls) }; };`
       : `export { default } from ${from};`;
   return pack({ contents, resolveDir: dir }, { globalName: '__source', footer: 'globalThis.source = __source.default;' });
+}
+
+/**
+ * A package's `page.ts` as the one script a host puts in a site's page: the module with the helpers it uses, leaving
+ * its exports at `__page`, where the host takes the function a page's `run` names. A site of a family with no
+ * `page.ts` of its own takes its family's. Null where neither has one.
+ */
+export function pageScriptOf(dir: string, family?: string): Promise<string> | null {
+  const own = join(dir, 'page.ts'), shared = family ? join(ROOT, 'families', family, 'page.ts') : null;
+  const entry = existsSync(own) ? own : shared && existsSync(shared) ? shared : null;
+  return entry ? pack(entry, { globalName: '__page' }) : null;
 }
