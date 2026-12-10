@@ -209,6 +209,12 @@ interface Auth {
   person's browser is signed in to, and there's nothing to do.
 - The library provides the window, the storing, the "signed in as" line and signing out. The
   source writes `account()` and nothing else.
+- The domains `cookies` names lie within the hosts the manifest declares. A sign-in that names
+  another site's isn't offered, and the source runs signed out: signing out must never clear
+  another site's cookies.
+- **On signing in or out a source lets go of what it had through the session as it was:** the
+  tokens its pages earned, its short-lived cache and the lists it kept, and its site pages are
+  closed. Its frame stays open, so a download under way goes on.
 
 Points:
 

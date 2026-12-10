@@ -50,7 +50,8 @@ Every request passes here, and the rules hold whatever a source asks for.
   and by the way its format ends. One cut short is a failed transfer and is tried again.
 - **L4.3** A sheet holding several thumbnails is fetched once and cut here.
 - **L4.4** `arrange` draws off the main thread and encodes without loss, at the picture's own
-  size.
+  size. What it's handed comes from a source and is checked first: a whole picture, read from
+  its bytes; at most 65,536 moves, each lying within the picture. Anything else is `changed`.
 - **L4.5** A picture is stored as served. Nothing is encoded again but what `arrange` made.
 
 ## Reading and downloading (L5)
