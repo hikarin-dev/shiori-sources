@@ -1,0 +1,81 @@
+import test, { after, before } from 'node:test';
+import assert from 'node:assert/strict';
+import { join } from 'node:path';
+import { bootScript, sourceScript } from '../build.ts';
+import type { Manifest } from '../host.ts';
+import { nameOf, standIn } from '../store.ts';
+import { withBrowser, type Run } from '../replay/run.ts';
+import type { Case, Input, Loaded } from '../replay/shapes.ts';
+
+const manifest: Manifest = {
+  spec: '1.0', id: 'example', name: 'Example', home: 'https://example.org', kind: 'series', adult: false, languages: ['en'],
+  hosts: ['example.org', { host: 'api.example.org', as: 'client' }, '*.cdn.example.net'],
+  pace: { interval: 1000, images: 3, basis: { from: 'published', url: 'https://example.org/limits' } },
+  lists: ['popular'], refs: { item: { link: '{home}/title/{ref}', reads: ['{home}/title/{ref}'] } }, gives: ['description'],
+};
+const png = Uint8Array.from(atob('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg=='), (c) => c.charCodeAt(0));
+const recorded = (url: string, body: unknown, status = 200): Loaded => {
+  const request = { method: 'GET' as const, url, headers: {} };
+  const bytes = body instanceof Uint8Array ? body : new TextEncoder().encode(JSON.stringify(body));
+  return { request, answer: { status, url, headers: { 'content-type': body instanceof Uint8Array ? 'image/png' : 'application/json' }, body: 'in memory' }, at: '2026-03-04T05:06:07.000Z', name: nameOf(request), bytes: Buffer.from(bytes).toString('base64') };
+};
+const recordings = [
+  recorded('https://api.example.org/list/popular?page=1', { titles: [{ id: 'a1', name: 'First' }, { id: 'b2', name: 'Second' }], more: true }),
+  recorded('https://api.example.org/list/popular?page=2', { titles: [{ id: 'c3', name: 'Third' }], more: false }),
+  recorded('https://api.example.org/title/a1', { id: 'a1', name: 'First', summary: 'About the first.' }),
+  recorded('https://api.example.org/pages/a1', ['https://a.cdn.example.net/a1/1.png']),
+  recorded('https://a.cdn.example.net/a1/1.png', standIn(png)!),
+];
+const named = (url: string) => nameOf({ method: 'GET', url });
+const one = (call: string, args: Case['args'], asks: string[] = []): Case => ({ name: `${call}-${String(args[0])}`, call, args, asks });
+
+let input: (cases: Case[]) => Input;
+let close: () => void;
+let run: Run;
+before(async () => {
+  const [boot, source] = await Promise.all([bootScript(), sourceScript(join(import.meta.dirname, 'fixtures/example'))]);
+  input = (cases) => ({ mode: 'replay', boot, source, manifest, recordings, cases });
+  await new Promise<void>((ready) => { void withBrowser((given) => new Promise<void>((done) => { run = given; close = done; ready(); })); });
+});
+after(() => close());
+
+test('a case\'s call runs in the source\'s walled frame, against the library itself, answered from the recordings', async () => {
+  const out = await run(input([one('list', ['popular']), one('item', ['a1']), one('pages', ['a1']), one('page', ['https://a.cdn.example.net/a1/1.png'])]));
+  assert.equal(out.failed, undefined);
+  assert.deepEqual(out.calls.sort(), ['derive', 'item', 'list', 'pages']);
+  const [list, item, pages, page] = out.ran;
+  assert.deepEqual(list!.value, { items: [{ ref: 'a1', title: 'First' }, { ref: 'b2', title: 'Second' }], next: 2 });
+  assert.deepEqual(list!.asked.map((a) => [a.recording, a.as, a.session]), [[named('https://api.example.org/list/popular?page=1'), 'client', false]]);
+  assert.deepEqual(item!.value, { ref: 'a1', title: 'First', description: 'About the first.', extra: { id: 'a1', name: 'First', summary: 'About the first.' } });
+  assert.deepEqual(pages!.value, [{ picture: 'https://a.cdn.example.net/a1/1.png' }]);
+  assert.deepEqual([(page!.value as { type: string }).type, (page!.value as { width: number }).width, page!.asked[0]!.picture], ['image/png', 1, true]);
+});
+
+test('S1.4 the call is run again in the used frame; S2.11 an item\'s `extra` derives the item with no request; S1.15 each ref\'s link reads back', async () => {
+  const out = await run(input([one('item', ['a1']), one('item', ['counts']), one('list', ['popular'])]));
+  const [item, counts, list] = out.ran;
+  assert.deepEqual(item!.again.value, item!.value);
+  assert.deepEqual([item!.derived!.value, item!.derived!.asked.length], [item!.value, 0]);
+  assert.deepEqual([counts!.value, counts!.again.value], [{ ref: 'counts', title: 'call 1' }, { ref: 'counts', title: 'call 2' }], 'what a source keeps between calls shows');
+  assert.deepEqual(list!.refs, [{ ref: 'a1', of: 'item', link: 'https://example.org/title/a1', reads: { ref: 'a1' }, short: 'a1' }, { ref: 'b2', of: 'item', link: 'https://example.org/title/b2', reads: { ref: 'b2' }, short: 'b2' }]);
+});
+
+test('S4.1 the frame offers what the spec lists and nothing else; a source that reaches for more fails', async () => {
+  const out = await run(input([one('item', ['offers']), one('item', ['reaches']), one('item', ['gone']), one('item', ['clock']), one('item', ['never-recorded'])]));
+  const [offers, reaches, gone, clock, never] = out.ran;
+  assert.equal((offers!.value as { title: string }).title, 'DOMParser URL TextDecoder crypto structuredClone');
+  assert.equal(reaches!.error?.code, 'changed');
+  assert.deepEqual(gone!.error, { code: 'not-found', message: 'the site says it was removed' });
+  assert.equal((clock!.value as { title: string }).title.slice(0, 4), '2026', 'the frame\'s clock is the run\'s');
+  assert.deepEqual([never!.error?.code, never!.asked.every((a) => a.recording === null)], ['unavailable', true], 'a request never recorded isn\'t answered');
+});
+
+test('S8.2 requests keep to the pace on the run\'s own clock, with no waiting', async () => {
+  const started = Date.now();
+  const cases = [{ name: 'two-parts', call: 'list', args: ['popular'], asks: [] }];
+  const first = (await run(input(cases))).ran[0]!;
+  const second = (await run({ ...input([{ ...cases[0]!, args: ['popular', 2] }]) })).ran[0]!;
+  assert.deepEqual(second.value, { items: [{ ref: 'c3', title: 'Third' }], next: null });
+  assert.ok(first.again.asked[0]!.at - first.asked[0]!.at >= 1000, 'the second request started an interval after the first');
+  assert.ok(Date.now() - started < 20_000);
+});

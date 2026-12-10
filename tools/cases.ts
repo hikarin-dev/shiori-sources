@@ -1,0 +1,26 @@
+// tools/cases.ts — a case against what its run gave: the answer whole, the code it failed with, and exactly
+// the recordings it lists, in order (tester.md, Cases).
+import type { Json } from './host.ts';
+import type { Case, Ran } from './replay/shapes.ts';
+
+/** JSON with its keys in order, so two values that are the same read the same. */
+export const stable = (value: unknown): string => JSON.stringify(value, (_key, v: unknown) =>
+  (v && typeof v === 'object' && !Array.isArray(v) ? Object.fromEntries(Object.entries(v).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))) : v));
+
+/** What is wrong between a case and its run, in plain words. Empty where it passes. */
+export function caseFaults(c: Case, ran: Ran, answer: Json | undefined): string[] {
+  const faults: string[] = [];
+  if (c.throws) {
+    if (!ran.error) faults.push(`it must fail as "${c.throws}", and it answered`);
+    else if (ran.error.code !== c.throws) faults.push(`it must fail as "${c.throws}", and it failed as "${ran.error.code}": ${ran.error.message}`);
+  } else if (ran.error) faults.push(`it failed as "${ran.error.code}": ${ran.error.message}`);
+  else if (answer === undefined) faults.push('it has no accepted answer yet (`gives`)');
+  else if (stable(ran.value) !== stable(answer)) faults.push('its answer isn\'t the one accepted');
+
+  for (const ask of ran.asked) if (ask.recording === null) faults.push(`it asked for a request that was never recorded: ${ask.method} ${ask.url}`);
+  const asked = ran.asked.map((ask) => ask.recording).filter((name): name is string => name !== null);
+  if (stable(asked) !== stable(c.asks)) faults.push(`it must ask for exactly ${c.asks.length} recording(s) in order, and asked for ${asked.length}: ${asked.join(', ') || 'none'}`);
+
+  if (stable(ran.again.value) !== stable(ran.value) || ran.again.error?.code !== ran.error?.code) faults.push('asked again in the frame it had used, it answered otherwise (S1.4)');
+  return faults;
+}
