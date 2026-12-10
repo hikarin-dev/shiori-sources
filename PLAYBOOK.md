@@ -10,12 +10,17 @@ npm run sources -- <command>
 | Command | What it does |
 |---|---|
 | `new <id> --kind <works\|series\|both> [--family <name>]` | Writes a new package to start from |
-| `record <id> [case…]` | Runs cases against the site. What's recorded already is free. The rest is asked once, recorded and counted |
+| `record <id> [case…]` | Runs cases against the site, in Shiori Desktop's runner. What's recorded already is free. The rest is asked once, recorded and counted |
 | `replay <id>` | Runs every case from the recordings, offline, and says what fails |
 | `check <id>` | The lint, the type check, replay, and every check the tester owns: one verdict per point |
-| `live <id> [case…]` | Asks the real site for every case afresh and writes `live.json`. With cases named, asks those alone again |
+| `live <id> [case…]` | Asks the real site for every case afresh, in Shiori Desktop's runner, and writes `live.json`. With cases named, asks those alone again |
 | `spent <id>` | How many of the build's live requests are used |
+| `sign-in <id>` | The owner's alone: opens the source's sign-in window and ends when it is closed. Never run it |
 | `release` | The release job. It runs on the owner's word, not as a step here |
+
+`record` and `live` run the package in Shiori Desktop's own runner, with nothing on the screen:
+its sender, its site pages and its session, which keeps the owner's sign-in between runs. They
+load the app's built `dist/`: if they say it's missing, stop and report it.
 
 ## Rules that hold at every step
 
@@ -23,8 +28,9 @@ npm run sources -- <command>
   same steps, one source after another.
 - **The site is asked only through `record` and `live`.** No script of your own, no `curl`, no
   browser, no web tool pointed at the site. Those two keep the source's declared pace and count
-  against **60 live requests for a build**. Check `spent` before recording, and plan each case so
-  it costs few. When the budget is spent, stop and say so.
+  every request that reaches the site, a site page's own included, against **60 live requests
+  for a build**. Check `spent` before recording, and plan each case so it costs few. When the
+  budget is spent, stop and say so.
   - References (step 2) are other people's code and published developer documentation, read with
     the ordinary tools. They aren't the site's pages or its API.
 - **Never try the site to find something out.** A parameter you aren't sure of is read from the
@@ -34,7 +40,8 @@ npm run sources -- <command>
 - **Never raise a pace to see what a site bears.** A limit comes from what the site publishes,
   from what a reference keeps to, or it's the library's default.
 - **Signing in is the owner's.** You never handle a password, a cookie or a token. Do every
-  signed-out call first, then stop once and ask.
+  signed-out call first, then stop once and ask the owner to run `npm run sources -- sign-in
+  <id>`. Once they have, `record` and `live` run signed in.
 - **A site is named only in its own package:** `packages/<id>/`, `families/<family>/` and
   `recordings/<id>/`. `lib/`, `tools/` and `spec/` name none.
 - **If the spec can't say what the site needs, stop and report it.** Don't work around it in code.
@@ -94,7 +101,8 @@ For one call at a time ([spec/calls.md](spec/calls.md)):
    accepting it.
 5. `replay <id>`.
 
-- A case may name `settings`, to run with something other than a setting's default.
+- A case may name `settings`, to run with something other than a setting's default. Such a case
+  runs only in replay for now: `record` and `live` refuse it.
 - A report (`h.tell`) is never sent from here. The run shows what it would have said: read it.
 
 The cases a source needs, at the least:

@@ -1,6 +1,6 @@
 // tools/build.ts — the scripts a run needs, packed with esbuild: the frame's boot script (the library's own
-// file), a package's source as the one script a frame runs, its page script as a site's page runs it, and the
-// tester's page.
+// file), a package's source as the one script a frame runs, its page script as a site's page runs it, the
+// tester's page and the development start's.
 import { build } from 'esbuild';
 import { existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -21,6 +21,8 @@ async function pack(entry: string | { contents: string; resolveDir: string }, mo
 export const bootScript = (): Promise<string> => pack(resolve(ROOT, '../src/sources/frame/boot.ts'));
 /** The tester's page. */
 export const pageScript = (): Promise<string> => pack(resolve(tools, 'replay/page.ts'));
+/** The tools' page in the development start's runner. */
+export const runnerScript = (): Promise<string> => pack(resolve(tools, 'runner/page.ts'));
 
 /**
  * A package's code as the one script a frame runs: the source's module with the helpers it uses, leaving its

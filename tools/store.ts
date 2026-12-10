@@ -6,7 +6,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 
 import { join } from 'node:path';
 import { ROOT } from './build.ts';
 import { headerSize } from '../../app/js/page-size.js';
-import { EXT, pictureType, withFamily, type Json, type Manifest, type PictureType } from './host.ts';
+import { EXT, declaredHosts, pictureType, withFamily, type Json, type Manifest, type PictureType } from './host.ts';
 import { exchangeKey, type Case, type Exchange, type Loaded, type LoadedExchange, type Recording } from './replay/shapes.ts';
 
 /** A package as its author wrote it, and the folder its recordings are kept in. */
@@ -16,6 +16,27 @@ const json = (file: string): unknown => JSON.parse(readFileSync(file, 'utf8'));
 const write = (file: string, value: unknown) => writeFileSync(file, `${JSON.stringify(value, null, 2)}\n`);
 export const packageDir = (id: string) => join(ROOT, 'packages', id);
 export const recordingsDir = (id: string) => join(ROOT, 'recordings', id);
+
+/** Live requests for a build of a source (tester.md, The budget of live requests). The number is this repository's, and only the owner changes it. */
+export const LIVE_REQUESTS = 60;
+const spentFile = (dir: string) => join(dir, 'spent.json');
+/** How many of the build's live requests are used, kept beside its recordings (`dir`). */
+export const spent = (dir: string): number => (existsSync(spentFile(dir)) ? (json(spentFile(dir)) as { spent: number }).spent : 0);
+/** Counts one more live request, at once, so a run that stops halfway has counted what it asked. */
+export function spend(dir: string): void {
+  mkdirSync(dir, { recursive: true });
+  write(spentFile(dir), { spent: spent(dir) + 1 });
+}
+
+// The headers the library reads of any answer, whatever its host.
+const READ = ['content-type', 'content-length', 'content-range', 'last-modified', 'retry-after', 'location'];
+/** The headers kept of an answer from `url`: what the library reads, and what its host's rule lets the source read. */
+export function keptHeaders(manifest: Manifest, url: string): string[] {
+  const signs = (manifest.signs ?? []).flatMap((s) => [s.header, typeof s.wait === 'object' ? s.wait.header : undefined]);
+  const holds = (manifest.buckets ?? []).flatMap((b) => (b.hold ? [b.hold.remaining, b.hold.resume] : []));
+  const sees = declaredHosts(manifest.hosts).ruleFor(new URL(url))?.sees ?? [];
+  return [...READ, ...signs, ...holds, ...sees].filter((h): h is string => !!h).map((h) => h.toLowerCase());
+}
 
 /** A package as its author wrote it. A site of a family gets its family's fields (package.md, Families). */
 export function readPackage(id: string): Package {

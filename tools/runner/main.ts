@@ -1,0 +1,140 @@
+// tools/runner/main.ts — the development start: Shiori Desktop's own host for installed sources, started by the tools
+// (start.ts) with the app's Electron, for one job (host.md, Where development runs). It wires the app's real modules as
+// the app's main process does: the wall around each source's frame, the sender on the sources' own session
+// (`persist:sources`), the site pages on that same session, the sign-in window, and the surface the runner page asks
+// through; the package is the working folder the tools built, listed as unreleased. Its runner page loads the host the
+// site was built with (assets/installed-sources.js) and runs the job's cases one at a time (page.ts); what reaches the
+// site is recorded on its way (recorder.ts) and counted against the budget of live requests where it leaves.
+//
+// The data folder is its own and is kept between runs, so a site signed in to stays signed in and no library is
+// touched. Nothing is shown: every window is hidden, but the sign-in window a job of `sign-in` opens for the owner.
+// It ends once its job is done, or as soon as the process that started it is gone.
+import { app, BrowserWindow, ipcMain, net, protocol, session, type IpcMainInvokeEvent } from 'electron';
+import { readFileSync, writeFileSync } from 'node:fs';
+import { readFile } from 'node:fs/promises';
+import { createServer } from 'node:http';
+import type { AddressInfo } from 'node:net';
+import { extname, join, resolve, sep } from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { builtSite } from '../../../build/built.mjs';
+import { prepareSession, signInWindows } from '../../../desktop/source-sign-in.js';
+import { readInstalled } from '../../../desktop/source-library/packages.ts';
+import { onSession } from '../../../desktop/source-library/sender.ts';
+import { sitePages } from '../../../desktop/source-library/site-pages.ts';
+import { sourceLibrary } from '../../../desktop/source-library/surface.ts';
+import { NO_HINTS, WALL, wall } from '../../../desktop/source-library/wall.ts';
+import { LIVE_REQUESTS, spend, spent } from '../store.ts';
+import { recorder, type Handler } from './recorder.ts';
+import type { Job, Prepare, Ran, Result } from './shapes.ts';
+
+const DESKTOP = resolve(import.meta.dirname, '../../../desktop');
+const job = JSON.parse(readFileSync(process.env.SHIORI_DEVELOP_JOB!, 'utf8')) as Job;
+const prepared: Prepare = job.prepare ? await import(pathToFileURL(job.prepare).href) as Prepare : {};
+const finish = (result: Partial<Result>, code: number) => {
+  writeFileSync(job.result, JSON.stringify({ ran: [], live: 0, hosts: [], said: [], ...result } satisfies Result));
+  app.exit(code);
+};
+
+// As the app's main process starts (desktop/main.js): its data folder, no HTTP cache, the wall's one setting.
+app.setPath('userData', job.profile);
+app.commandLine.appendSwitch('disable-http-cache');
+app.commandLine.appendSwitch(...NO_HINTS);
+protocol.registerSchemesAsPrivileged([WALL]);
+prepared.early?.(app);
+app.on('window-all-closed', () => {});
+// Gone with the process that started it.
+const parent = Number(process.env.SHIORI_DEVELOP_PARENT);
+setInterval(() => { try { process.kill(parent, 0); } catch { app.exit(1); } }, 1000).unref();
+
+app.whenReady().then(async () => {
+  const sources = session.fromPartition('persist:sources');
+  prepareSession(sources);
+  prepared.session?.(sources);
+  const installed = () => readInstalled({ working: job.working });
+  if (job.mode === 'sign-in') {
+    await signInWindows({ sources: [], installed, session: sources, BrowserWindow: prepared.BrowserWindow ?? BrowserWindow }).signIn(job.id);
+    await sources.cookies.flushStore();
+    finish({}, 0);
+    return;
+  }
+  const listed = (await installed()).find((p) => p.id === job.id);
+  if (!listed?.script) { finish({ failed: `the package can't run in the host: ${listed?.unavailable.map((r) => r.says).join('; ') ?? 'it isn\'t listed'}` }, 1); return; }
+
+  // Every request that reaches the network on the sources' session counts, a site page's own among them, from the
+  // moment it leaves; once the budget is spent, nothing more leaves.
+  let live = 0;
+  const hosts = new Set<string>();
+  sources.webRequest.onBeforeSendHeaders((details, answer) => {
+    if (!/^(?:https?|wss?):/.test(details.url)) { answer({}); return; }
+    if (spent(job.recordings) >= LIVE_REQUESTS) { answer({ cancel: true }); return; }
+    spend(job.recordings);
+    live++;
+    hosts.add(new URL(details.url).host);
+    answer({});
+  });
+
+  const site = builtSite();
+  const server = await serve(site, job.runner);
+  let runner: BrowserWindow | null = null;
+  // The main process's own handlers, with the recorder in front of those that reach a site.
+  const own = new Map<string, Handler>();
+  const recording = recorder({ mode: job.mode, dir: job.recordings, manifest: job.manifest, real: (channel) => own.get(channel)! });
+  sourceLibrary({
+    ipc: { handle: (channel: string, handler: Handler) => {
+      own.set(channel, handler);
+      const first = recording.handlers[channel] ?? handler;
+      ipcMain.handle(channel, (event: IpcMainInvokeEvent, ...args: unknown[]) => {
+        if (event.sender !== runner?.webContents) throw new Error('not available');
+        return first(event, ...args);
+      });
+    } } as never,
+    isRunner: (contents) => contents === runner?.webContents,
+    client: `Shiori/${(JSON.parse(readFileSync(join(DESKTOP, 'package.json'), 'utf8')) as { version: string }).version}`,
+    installed,
+    boot: () => readFile(join(site, 'source-frame', 'boot.js'), 'utf8'),
+    wall: () => wall({ session: session.fromPartition('source-wall'), BrowserWindow, dir: join(site, 'source-frame'), preload: join(DESKTOP, 'source-relay-preload.cjs') }),
+    network: () => ({ ...onSession(net as never, sources), ...(prepared.resolve ? { resolve: prepared.resolve } : {}) }),
+    pages: () => sitePages({ session: sources, BrowserWindow }),
+  });
+  // The preload gives the runner page the sources' surface where the main process answers it its config.
+  ipcMain.on('shiori:config', (event) => { event.returnValue = event.sender === runner?.webContents ? { url: server.url, token: '' } : null; });
+
+  const said: string[] = [];
+  const ran: Ran[] = [];
+  try {
+    runner = new BrowserWindow({ show: false, webPreferences: { preload: join(DESKTOP, 'preload.cjs'), contextIsolation: true, sandbox: true } });
+    runner.webContents.on('console-message', (details) => { if (details.level === 'warning' || details.level === 'error') said.push(details.message); });
+    await runner.loadURL(`${server.url}/runner.html`);
+    const contents = runner.webContents;
+    await contents.executeJavaScript('shioriDevelop.ready()');
+    for (const c of job.cases) {
+      recording.begin();
+      const out = await contents.executeJavaScript(`shioriDevelop.run(${JSON.stringify(job.id)}, ${JSON.stringify({ call: c.call, args: c.args })})`) as Pick<Ran, 'value' | 'error'>;
+      ran.push({ name: c.name, ...out, ...recording.end() });
+    }
+  } finally {
+    server.close();
+    await sources.cookies.flushStore();
+  }
+  finish({ ran, live, hosts: [...hosts].sort(), said }, 0);
+}).catch((e: Error) => finish({ failed: String(e?.stack ?? e) }, 1));
+
+// The runner page, and the built site its module and that module's own imports come from, on this machine alone.
+async function serve(site: string, script: string): Promise<{ url: string; close(): void }> {
+  const TYPES: Record<string, string> = { '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json', '.css': 'text/css', '.wasm': 'application/wasm' };
+  const own: Record<string, [string, string]> = {
+    // Its own scripts alone, as the app's runner page allows: everything it asks for goes through the surface.
+    '/runner.html': ['text/html; charset=utf-8', `<!doctype html><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'self'"><title>runner</title><script src="/runner.js"></script>`],
+    '/runner.js': ['text/javascript; charset=utf-8', script],
+  };
+  const server = createServer((req, res) => {
+    const path = decodeURIComponent(new URL(req.url ?? '/', 'http://runner').pathname);
+    const mine = own[path];
+    if (mine) { res.writeHead(200, { 'content-type': mine[0] }).end(mine[1]); return; }
+    const file = resolve(site, `.${path}`);
+    if (!file.startsWith(site + sep)) { res.writeHead(404).end(); return; }
+    readFile(file).then((body) => res.writeHead(200, { 'content-type': TYPES[extname(file)] ?? 'application/octet-stream' }).end(body), () => res.writeHead(404).end());
+  });
+  await new Promise<void>((done) => server.listen(0, '127.0.0.1', done));
+  return { url: `http://127.0.0.1:${(server.address() as AddressInfo).port}`, close: () => { server.closeAllConnections(); server.close(); } };
+}

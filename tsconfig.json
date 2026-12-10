@@ -17,7 +17,8 @@
     "noUnusedParameters": true,
     "noFallthroughCasesInSwitch": true,
     "resolveJsonModule": true,
-    "types": ["node"]
+    "types": ["node"],
+    "paths": { "electron": ["../desktop/node_modules/electron"] }
   },
   "include": ["lib", "tools", "packages", "families"]
 }

@@ -28,17 +28,32 @@ Everything here is TypeScript, run by Node as it stands (Node 24 or later: no bu
 - `npm test` runs the helpers' and the tools' own tests. `npm run typecheck` checks every file.
 - The library's host half lives in the app's repository (`src/sources/` of the checkout this folder sits in). `lib/host.ts` is the one file that reaches it.
 
+## How a site is asked
+
+`record`, `live` and `sign-in` run the package in Shiori Desktop's own runner, started for
+development (`tools/runner/`): the app's Electron, its sender, its site pages and its session,
+with the package loaded as its working folder. Nothing is shown on the screen. `replay` and
+`check` need none of it: they run offline, in a browser, from the recordings.
+
+- **Build the app first.** In the app's folder: `npm install` there and in `desktop/`, then
+  `npm run build`. The runner loads the built `dist/`.
+- **Its data folder is `.runner/`** (ignored by git), kept between runs: the session's cookies,
+  so a site is signed in to once. It holds no one's library. Delete it to start signed out.
+- **`sign-in <id>` is the owner's alone.** It opens the source's sign-in window (an `auth` of the
+  kind `window`) on that session and ends when the window is closed. An agent never runs it.
+- **Every request that reaches the site counts**, a site page's own included, against 60 live
+  requests for a build. A build whose budget is spent is refused before anything starts.
+
 ## What the tools don't do yet
 
 The spec says what a tool does when it's whole. Until then:
 
-- **`record` and `live` ask through a plain sender of the tester's own,** not a host's runner. So a
-  source with a sign-in or a site page can't be run against its site, and whether a host needs its
-  `referer` or `origin` can't be seen (a browser host shows it).
+- **A case that names `settings` runs only in replay.** The runner runs each setting at its
+  default, so `record` and `live` refuse such a case.
 - **Recordings are kept whole.** Nothing trims one to what the cases read.
 - **A stand-in can't be drawn,** so a source that puts a scrambled page back can't be replayed.
-- **`arrange`, site pages, thumbnail sheets, archives and families** have no check: their points
-  read "this tester doesn't check … yet".
+- **`arrange`, thumbnail sheets, archives and families** have no check: their points read "this
+  tester doesn't check … yet".
 - **`today.json` has a stored page's key for the sites rebuilt so far.** One is added, from the
   site's continuity sheet, before its source is rebuilt.
 - **There's no `bench`.**

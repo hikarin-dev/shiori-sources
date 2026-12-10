@@ -1,17 +1,18 @@
 // tools/sources.ts — the one command: `npm run sources -- <command> <id> …`. Everything an author does to a
-// package goes through here, so there is one way to ask a site (counted, at the source's pace) and one way a
-// case is run.
+// package goes through here, so there is one way to ask a site (the host's runner, started for development:
+// counted, at the source's pace) and one way a case is run.
 import { join } from 'node:path';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { ROOT, bootScript, sourceScript } from './build.ts';
-import { caseFaults, recordingsOf } from './cases.ts';
+import { caseFaults } from './cases.ts';
 import { points } from './checks.ts';
 import { manifestFaults, type Json } from './host.ts';
 import { lintPackage } from './lint.ts';
 import { examine, live, release, reportOf, stops } from './release.ts';
+import { record } from './record.ts';
 import { scaffold } from './scaffold.ts';
-import { LIVE_REQUESTS, plainSender, spent } from './sender.ts';
-import { readAnswer, readExchanges, readPackage, readRecordings, writeAnswer, writeCase, type Package } from './store.ts';
+import { LIVE_REQUESTS, readAnswer, readExchanges, readPackage, readRecordings, recordingsDir, spent, type Package } from './store.ts';
+import { signIn } from './runner/start.ts';
 import { withBrowser } from './replay/run.ts';
 import type { Case, Input, Ran } from './replay/shapes.ts';
 
@@ -19,22 +20,25 @@ const USAGE = `npm run sources -- <command>
 
   new <id> --kind <works|series|both> [--family <name>]
                         write a new package to start from.
-  record <id> [case…]   run cases against the site: what was already recorded is free, the rest is asked once,
-                        recorded and counted (${LIVE_REQUESTS} live requests for a build). Writes each case's
-                        \`asks\` and the answer it gave, for the author to read and accept.
+  record <id> [case…]   run cases in the host's runner, against the site: what was already recorded is free, the
+                        rest is asked once, recorded and counted (${LIVE_REQUESTS} live requests for a build). Writes
+                        each case's \`asks\` and the answer it gave, for the author to read and accept.
   replay <id>           run every case from the recordings, offline, and say what fails.
   lint <id>             read the package's files and say what breaks a rule.
   check <id>            the type check, the lint, replay and the tester's own checks: one verdict per point.
-  live <id> [case…]     ask the real site for every case afresh (counted) and write live.json. With cases
-                        named, ask those alone again and put their verdicts into the record of this code.
+  live <id> [case…]     ask the real site for every case afresh, in the host's runner (counted), and write
+                        live.json. With cases named, ask those alone again and put their verdicts into the
+                        record of this code.
+  sign-in <id>          the owner's alone: open the source's sign-in window, on the runner's own session, and
+                        end when it is closed. Nothing else ever shows a window.
   spent <id>            how many live requests the build has used.
   release [id…]         the release job: pack every package that passes, and write the index.`;
 
-async function input(pkg: Package, mode: Input['mode'], cases: Case[]): Promise<Input> {
+async function input(pkg: Package, cases: Case[]): Promise<Input> {
   const faults = manifestFaults(pkg.manifest);
   if (faults.length) throw new Error(`the manifest doesn't fit:\n${faults.map((f) => `  ${f.point} ${f.at} ${f.says}`).join('\n')}`);
   const [boot, source] = await Promise.all([bootScript(), sourceScript(pkg.dir, pkg.family)]);
-  return { mode, boot, source, manifest: pkg.manifest, recordings: readRecordings(pkg.recordings), exchanges: readExchanges(pkg.recordings), cases };
+  return { mode: 'replay', boot, source, manifest: pkg.manifest, recordings: readRecordings(pkg.recordings), exchanges: readExchanges(pkg.recordings), cases };
 }
 const answerOf = (pkg: Package, c: Case): Json | undefined => (c.gives ? readAnswer(join(pkg.dir, 'cases'), c.gives) : undefined);
 function tell(pkg: Package, c: Case, ran: Ran): boolean {
@@ -46,35 +50,22 @@ function tell(pkg: Package, c: Case, ran: Ran): boolean {
   return !faults.length;
 }
 
-async function record(id: string, names: string[]): Promise<number> {
+async function recorded(id: string, names: string[]): Promise<number> {
   const pkg = readPackage(id);
-  const cases = pkg.cases.filter((c) => !names.length || names.includes(c.name));
-  if (!cases.length) throw new Error(names.length ? `no case named ${names.join(', ')}` : 'the package has no case yet');
-  const sender = plainSender(id, pkg.manifest);
-  const out = await withBrowser(async (run) => run(await input(pkg, 'live', cases), sender.send as never));
-  if (out.failed) throw new Error(out.failed);
+  const out = await record(pkg, names);
   for (const ran of out.ran) {
-    const c = cases.find((one) => one.name === ran.name)!;
-    const asks = recordingsOf(ran).filter((name): name is string => name !== null);
-    const { gives: _gives, throws: _throws, ...kept } = c;
-    if (ran.error) writeCase(join(pkg.dir, 'cases'), { ...kept, asks, throws: ran.error.code });
-    else {
-      writeAnswer(join(pkg.dir, 'cases'), `${c.name}.answer.json`, ran.value ?? null);
-      writeCase(join(pkg.dir, 'cases'), { ...kept, asks, gives: `${c.name}.answer.json` });
-    }
-    console.log(`${ran.error ? `failed as "${ran.error.code}": ${ran.error.message}` : 'answered'}  ${c.name}  (${asks.length} request${asks.length === 1 ? '' : 's'})`);
-    for (const finding of ran.findings) console.log(`      note ${finding.point} ${finding.at} ${finding.says}`);
+    console.log(`${ran.error ? `failed as "${ran.error.code}": ${ran.error.message}` : 'answered'}  ${ran.name}  (${ran.asks.length} recording${ran.asks.length === 1 ? '' : 's'})`);
     for (const report of ran.told) console.log(`      a report, not sent from here: ${report.url} ${report.body ?? ''}`);
   }
   for (const line of out.said) console.log(`      the page said: ${line}`);
-  console.log(`${sender.live()} asked of the site now; ${spent(id)} of ${LIVE_REQUESTS} live requests used.`);
+  console.log(`${out.live} asked of the site now; ${spent(pkg.recordings)} of ${LIVE_REQUESTS} live requests used.`);
   return 0;
 }
 
 async function replay(id: string): Promise<number> {
   const pkg = readPackage(id);
   if (!pkg.cases.length) throw new Error('the package has no case yet');
-  const out = await withBrowser(async (run) => run(await input(pkg, 'replay', pkg.cases)));
+  const out = await withBrowser(async (run) => run(await input(pkg, pkg.cases)));
   if (out.failed) throw new Error(out.failed);
   const passed = out.ran.map((ran) => tell(pkg, pkg.cases.find((c) => c.name === ran.name)!, ran));
   for (const line of out.said) console.log(`      the page said: ${line}`);
@@ -116,10 +107,12 @@ async function check(id: string): Promise<number> {
 }
 
 async function ranLive(id: string, names: string[]): Promise<number> {
-  const record = await live(id, names);
+  const pkg = readPackage(id);
+  const { record, said, live: asked } = await live(pkg, names);
   for (const [name, verdict] of Object.entries(record.cases)) console.log(`${verdict === 'same' ? 'same' : 'FAIL'}  ${name}${verdict === 'same' ? '' : `  ${verdict}`}`);
+  for (const line of said) console.log(`      the page said: ${line}`);
   console.log(`Hosts its requests reached: ${record.hosts.join(', ') || 'none'}`);
-  console.log(`${record.requests} asked of the site; ${spent(id)} of ${LIVE_REQUESTS} live requests used. Wrote live.json.`);
+  console.log(`${asked} asked of the site now; ${spent(pkg.recordings)} of ${LIVE_REQUESTS} live requests used. Wrote live.json.`);
   return Object.values(record.cases).every((verdict) => verdict === 'same') ? 0 : 1;
 }
 
@@ -133,14 +126,15 @@ async function released(ids: string[]): Promise<number> {
 
 const [command, id, ...rest] = process.argv.slice(2);
 try {
-  if (command === 'record' && id) process.exitCode = await record(id, rest);
+  if (command === 'record' && id) process.exitCode = await recorded(id, rest);
   else if (command === 'replay' && id) process.exitCode = await replay(id);
   else if (command === 'new' && id) process.exitCode = made(id, rest);
   else if (command === 'lint' && id) process.exitCode = linted(id);
   else if (command === 'check' && id) process.exitCode = await check(id);
   else if (command === 'live' && id) process.exitCode = await ranLive(id, rest);
   else if (command === 'release') process.exitCode = await released([id, ...rest].filter((one): one is string => !!one));
-  else if (command === 'spent' && id) console.log(`${spent(id)} of ${LIVE_REQUESTS} live requests used.`);
+  else if (command === 'sign-in' && id) { await signIn(readPackage(id)); console.log('The sign-in window was closed.'); }
+  else if (command === 'spent' && id) console.log(`${spent(recordingsDir(id))} of ${LIVE_REQUESTS} live requests used.`);
   else console.log(USAGE);
 } catch (thrown) {
   console.error(thrown instanceof Error ? thrown.message : String(thrown));

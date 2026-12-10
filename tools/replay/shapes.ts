@@ -31,8 +31,8 @@ export interface Case {
 }
 
 export interface Input {
-  /** `replay` answers from the recordings on a clock of the tester's own. `live` asks the site, at the world's pace. */
-  mode: 'replay' | 'live';
+  /** Answered from the recordings on a clock of the tester's own. */
+  mode: 'replay';
   boot: string;
   source: string;
   manifest: Manifest;

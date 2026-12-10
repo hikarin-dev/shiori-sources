@@ -1,0 +1,69 @@
+// tools/runner/shapes.ts — what the development start hands its main process (a job, written as a file before
+// Electron starts) and what the main process hands back (a result, written as a file before it ends).
+import type { App, BrowserWindow, Session } from 'electron';
+import type { Json, Manifest } from '../host.ts';
+import type { Case } from '../replay/shapes.ts';
+
+export interface Job {
+  /**
+   * `record`: what is recorded already is answered from the recordings; the rest is asked of the site and recorded.
+   * `live`: every request is asked of the site afresh, and nothing is written. `sign-in`: the source's sign-in
+   * window alone, until it is closed.
+   */
+  mode: 'record' | 'live' | 'sign-in';
+  id: string;
+  /** The package's manifest, as the tools read it. */
+  manifest: Manifest;
+  /** The working folder built for the run: the manifest, `source.js` and `page.js`, as the desktop host reads them. */
+  working: string;
+  /** Where the package's recordings are kept, and the count of its live requests. */
+  recordings: string;
+  /** The data folder the host keeps between runs: its sessions, the site's cookies among them. */
+  profile: string;
+  /** The tools' runner page's script. */
+  runner: string;
+  cases: Case[];
+  /** Where the main process writes its Result. */
+  result: string;
+  /** A module of the tools' own tests that prepares the session for a stand-in site (Prepare). */
+  prepare?: string;
+}
+
+/** One case as it ran in the host's runner. */
+export interface Ran {
+  name: string;
+  value?: Json;
+  error?: { code: string; message: string };
+  /** The recordings it asked for, requests and exchanges with site pages together, in the order it asked. */
+  asks: string[];
+  /** How many exchanges with site pages it made. */
+  pages: number;
+  /** The reports it made (`h.tell`), none of them sent. */
+  told: { url: string; body?: string }[];
+}
+
+export interface Result {
+  ran: Ran[];
+  /** How many requests reached the network in this run, and the hosts they reached. */
+  live: number;
+  hosts: string[];
+  /** What the runner page said: its errors and warnings. */
+  said: string[];
+  /** Why the run didn't go through its cases. */
+  failed?: string;
+}
+
+/**
+ * What a module of the tools' own tests may give the development start, to reach a stand-in site as the real one
+ * would be reached: never part of the app, and never passed but by a test.
+ */
+export interface Prepare {
+  /** Before the app is ready: its own switches (a resolver rule that leads the site's names to the stand-in). */
+  early?(app: App): void;
+  /** The sources' session, once made (the stand-in's certificate trusted there). */
+  session?(session: Session): void;
+  /** What a name resolves to, for the sender's own check of where a request goes. */
+  resolve?(host: string): Promise<string[]>;
+  /** The windows the sign-in makes (kept hidden by a test). */
+  BrowserWindow?: typeof BrowserWindow;
+}

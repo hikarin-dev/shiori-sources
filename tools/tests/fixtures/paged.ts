@@ -1,9 +1,14 @@
 // fixtures/paged.ts — the made-up package with site pages (fixtures/paged/): its manifest, as its author would write
-// it. Every name in it is one set aside for examples.
+// it, and the stand-in site it asks, over https on loopback (the desktop tests' own stand-in, desktop/tests/fixtures/
+// mock-site.ts). Every name in them is one set aside for examples.
+import { randomUUID } from 'node:crypto';
 import { join } from 'node:path';
+import { mockSite } from '../../../../desktop/tests/fixtures/mock-site.ts';
 import type { Manifest } from '../../host.ts';
 
 export const PAGED_DIR = join(import.meta.dirname, 'paged');
+/** The module the tools' tests hand the development start, to reach the stand-in site (runner/shapes.ts Prepare). */
+export const STAND_IN = join(import.meta.dirname, 'stand-in.ts');
 
 export const pagedManifest = (more: Partial<Manifest> = {}): Manifest => ({
   spec: '1.0', id: 'paged', name: 'Paged', home: 'https://www.example.org', kind: 'series', adult: false, languages: ['en'],
@@ -17,6 +22,49 @@ export const pagedManifest = (more: Partial<Manifest> = {}): Manifest => ({
     { name: 'reader', url: 'https://www.example.org/reader', run: 'read', routes: ['list'] },
     { name: 'gate', url: 'https://www.example.org/reader', run: 'gate', routes: ['token'], earns: { from: 'token', header: 'x-token', on: ['api.example.org'], refused: [403] } },
   ],
-  lists: ['popular', 'latest'], refs: { item: { link: '{home}/title/{ref}', reads: ['{home}/title/{ref}'] } }, gives: ['cover'],
+  lists: ['popular', 'latest'], refs: { item: { link: '{home}/title/{ref}', reads: ['{home}/title/{ref}'] } }, gives: ['cover', 'description'],
   ...more,
 });
+
+/** A whole picture, as the site serves one. */
+export const PNG = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==', 'base64');
+
+/** One request as the stand-in site saw it. */
+export interface Seen { host: string; path: string; cookie: string | null; token: string | null }
+
+/**
+ * The stand-in site. Its page holds the site's own client: a list read by the page itself, and a token it asks the
+ * site for. Its API answers only a token it gave; its page lists set a cookie on a first visit; its pictures are
+ * whole; the pages of `never` are never answered. Changed (`changed`), its items lose their summary. `seen` is the
+ * truth of what reached it.
+ */
+export async function standInSite() {
+  const seen: Seen[] = [];
+  const tokens = new Set<string>();
+  const state = { changed: false };
+  const page = `<!doctype html><meta charset="utf-8"><title>Reader</title><script>
+    window.siteClient = {
+      async list(kind) { return { items: [{ ref: 'a1', title: 'Listed ' + kind }] }; },
+      async token() { return (await fetch('/token')).text(); },
+    };</script>`;
+  const site = await mockSite((req, res) => {
+    const host = String(req.headers.host).replace(/:\d+$/, ''), path = req.url ?? '/';
+    seen.push({ host, path, cookie: req.headers.cookie ?? null, token: (req.headers['x-token'] as string | undefined) ?? null });
+    const json = (value: unknown) => res.writeHead(200, { 'content-type': 'application/json' }).end(JSON.stringify(value));
+    if (host === 'www.example.org' && path === '/reader') res.writeHead(200, { 'content-type': 'text/html' }).end(page);
+    else if (host === 'www.example.org' && path === '/sign-in') {
+      res.writeHead(200, { 'content-type': 'text/html', 'set-cookie': `signed=${randomUUID()}; Path=/; Secure; Max-Age=86400` }).end('<!doctype html><title>Sign in</title><p>Signed in.');
+    }
+    else if (host === 'www.example.org' && path === '/token') { const token = `tok-${randomUUID()}`; tokens.add(token); res.writeHead(200, { 'content-type': 'text/plain' }).end(token); }
+    else if (host === 'www.example.org' && path === '/pages/never') { /* never answered */ }
+    else if (host === 'www.example.org' && path.startsWith('/pages/')) {
+      if (!req.headers.cookie?.includes('visit=')) res.setHeader('set-cookie', `visit=${randomUUID()}; Path=/; Secure; Max-Age=86400`);
+      json([`https://img.example.org/${path.slice(7)}/1.png`]);
+    } else if (host === 'api.example.org' && path.startsWith('/item/')) {
+      if (!tokens.has(String(req.headers['x-token']))) { res.writeHead(403).end(); return; }
+      json({ title: `Item ${path.slice(6)}`, ...(state.changed ? {} : { summary: 'About it.' }) });
+    } else if (host === 'img.example.org' && path.endsWith('.png')) res.writeHead(200, { 'content-type': 'image/png', 'content-length': String(PNG.length) }).end(PNG);
+    else res.writeHead(404).end();
+  });
+  return { ...site, seen, tokens, state, close: () => { site.server.closeAllConnections(); site.server.close(); } };
+}

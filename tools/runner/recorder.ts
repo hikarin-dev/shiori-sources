@@ -1,0 +1,117 @@
+// tools/runner/recorder.ts — what the host's runner sent and got back, recorded (tester.md, Recordings). It stands
+// between the runner page and the main process's handlers of the installed sources (desktop/source-library/surface.ts)
+// for the calls that reach a site: a request ('sources:send', then 'sources:read' for its body) and an exchange with a
+// site page ('sources:page'). So what is recorded is what the host's own sender and site pages sent and were answered.
+//
+// - In `record`, what is recorded already is answered from the recordings, and never reaches the site; the rest is
+//   asked through the host and written. In `live`, everything is asked, and nothing is written.
+// - A report (`h.tell`) is never sent: it would be of a stand-in picture. It is answered at once, and noted.
+// - An answer's body is read whole here before its head is handed on, so a picture is handed on as its stand-in, of
+//   the length it says: what the case answers is what replay will.
+// - Of an answer's headers, a recording keeps those the library or the source reads. A token a site page earns is
+//   recorded as a stand-in ("token-1"), and put in its place wherever a request carried it, so no token is kept and
+//   replay sends what was recorded. A route that earns a token is always asked of the page: a stand-in earns nothing.
+import type { IpcMainInvokeEvent } from 'electron';
+import type { Asked } from '../../../desktop/source-library/sender.ts';
+import type { PageAnswer } from '../../../desktop/source-library/site-pages.ts';
+import type { Manifest } from '../host.ts';
+import { exchangeName, keptHeaders, nameOf, readExchanges, readRecordings, standIn, writeExchange, writeRecording } from '../store.ts';
+import type { Exchange, Loaded, LoadedExchange } from '../replay/shapes.ts';
+
+export type Handler = (event: IpcMainInvokeEvent, ...args: any[]) => unknown;
+type Head = { status: number; url: string; headers: Record<string, string> };
+type Read = { bytes: ArrayBuffer } | { over: true } | { failed: string };
+
+/** The longest body read here: a picture's cap (L1.7). The gate holds each answer to its own. */
+const WHOLE = 64 * 1024 * 1024;
+const buffer = (bytes: Uint8Array) => bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength) as ArrayBuffer;
+
+export interface Recorder {
+  /** The handlers that stand in front of the main process's own, by channel. */
+  handlers: Record<string, Handler>;
+  /** A case begins: what it asks is noted from here. */
+  begin(): void;
+  /** The case has ended: the recordings it asked for in order, how many of them were exchanges, and the reports it made. */
+  end(): { asks: string[]; pages: number; told: { url: string; body?: string }[] };
+}
+
+export function recorder(o: { mode: 'record' | 'live'; dir: string; manifest: Manifest; real(channel: string): Handler }): Recorder {
+  const record = o.mode === 'record';
+  const have = new Map<string, Loaded>(record ? readRecordings(o.dir).map((r) => [r.name, r]) : []);
+  const exchanged = new Map<string, LoadedExchange>(record ? readExchanges(o.dir).map((e) => [e.name, e]) : []);
+  const earning = new Set((o.manifest.pages ?? []).flatMap((p) => (typeof p.earns === 'object' ? [`${p.name}\n${p.earns.from}`] : [])));
+  // Each token a page earned in this run, and its stand-in.
+  const tokens = new Map<string, string>();
+  const scrub = (text: string) => [...tokens].reduce((out, [token, stand]) => out.split(token).join(stand), text);
+  // The body of each answer this side has read, by the runner page's number for its request, until the page reads it.
+  const held = new Map<number, Read>();
+  let asks: string[] = [];
+  let pages = 0;
+  let told: { url: string; body?: string }[] = [];
+
+  const send: Handler = async (event, id, asked: Asked, ask: number): Promise<Head> => {
+    if (asked.tell) {
+      told.push({ url: asked.url, ...(asked.body !== undefined ? { body: asked.body } : {}) });
+      held.set(ask, { bytes: new ArrayBuffer(0) });
+      return { status: 204, url: asked.url, headers: {} };
+    }
+    const headers = { ...asked.headers, ...(asked.referer ? { referer: asked.referer } : {}), ...(asked.origin ? { origin: asked.origin } : {}) };
+    const request = {
+      method: asked.method, url: scrub(asked.url), ...(asked.body !== undefined ? { body: scrub(asked.body) } : {}),
+      headers: Object.fromEntries(Object.entries(headers).map(([name, value]) => [name, scrub(value)])),
+    };
+    const name = nameOf(request);
+    const kept = have.get(name);
+    if (kept) {
+      asks.push(name);
+      held.set(ask, { bytes: buffer(Buffer.from(kept.bytes, 'base64')) });
+      return { status: kept.answer.status, url: kept.answer.url, headers: kept.answer.headers };
+    }
+    const head = await o.real('sources:send')(event, id, asked, ask) as Head;
+    const read = await o.real('sources:read')(event, ask, WHOLE) as Read;
+    if (!('bytes' in read)) { held.set(ask, read); return head; }
+    const real = new Uint8Array(read.bytes);
+    const bytes = standIn(real) ?? real;
+    // The body is as the sender decoded it, so the length an answer says is the decoded one's.
+    const answered: Record<string, string> = { ...head.headers, 'content-length': String(bytes.length) };
+    delete answered['content-encoding'];
+    held.set(ask, { bytes: buffer(bytes) });
+    asks.push(name);
+    if (!record) return { ...head, headers: answered };
+    const written = writeRecording(o.dir, request, { status: head.status, url: scrub(head.url), headers: answered, bytes }, keptHeaders(o.manifest, asked.url));
+    have.set(name, written);
+    return { status: head.status, url: head.url, headers: written.answer.headers };
+  };
+
+  const read: Handler = async (event, ask: number, most: number) => {
+    const body = held.get(ask);
+    if (!body) return o.real('sources:read')(event, ask, most);
+    held.delete(ask);
+    return 'bytes' in body && body.bytes.byteLength > most ? { over: true } : body;
+  };
+  const stop: Handler = async (event, ask: number) => (held.delete(ask) ? undefined : o.real('sources:stop')(event, ask));
+
+  const page: Handler = async (event, id, name: string, route: string, value: unknown): Promise<PageAnswer> => {
+    const sent: Exchange['exchange'] = { page: String(name), route: String(route), ...(value !== undefined ? { value: value as Exchange['exchange']['value'] } : {}) };
+    const named = exchangeName(sent);
+    const earns = earning.has(`${sent.page}\n${sent.route}`);
+    const kept = exchanged.get(named);
+    pages++;
+    if (kept && !earns) { asks.push(named); return kept.answer as PageAnswer; }
+    const answer = await o.real('sources:page')(event, id, name, route, value) as PageAnswer;
+    let recorded: Exchange['answer'] = answer;
+    if (earns && answer.ok && typeof answer.value === 'string' && answer.value) {
+      if (!tokens.has(answer.value)) tokens.set(answer.value, `token-${tokens.size + 1}`);
+      recorded = { ok: true, value: tokens.get(answer.value)! };
+    }
+    asks.push(named);
+    if (record) exchanged.set(named, writeExchange(o.dir, sent, recorded));
+    return answer;
+  };
+
+  return {
+    handlers: { 'sources:send': send, 'sources:read': read, 'sources:stop': stop, 'sources:page': page },
+    begin() { asks = []; pages = 0; told = []; },
+    end: () => ({ asks, pages, told }),
+  };
+}

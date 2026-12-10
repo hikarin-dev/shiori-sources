@@ -5,7 +5,6 @@ import { createServer } from 'node:http';
 import type { AddressInfo } from 'node:net';
 import puppeteer from 'puppeteer-core';
 import { pageScript } from '../build.ts';
-import type { Sent } from '../sender.ts';
 import type { Input, Output } from './shapes.ts';
 
 export function chromePath(): string {
@@ -15,7 +14,7 @@ export function chromePath(): string {
   return found;
 }
 
-export type Run = (input: Input, send?: (request: never) => Promise<Sent>) => Promise<Output & { said: string[] }>;
+export type Run = (input: Input) => Promise<Output & { said: string[] }>;
 
 /** Runs `work` with a browser open, and closes it after. */
 export async function withBrowser<T>(work: (run: Run) => Promise<T>): Promise<T> {
@@ -28,13 +27,12 @@ export async function withBrowser<T>(work: (run: Run) => Promise<T>): Promise<T>
     args: ['--no-first-run', '--no-default-browser-check', '--disable-extensions', '--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1'],
   });
   try {
-    return await work(async (input, send) => {
+    return await work(async (input) => {
       const page = await browser.newPage();
       const said: string[] = [];
       page.on('console', (message) => { if (message.type() === 'error' || message.type() === 'warn') said.push(message.text()); });
       page.on('pageerror', (error) => said.push(String(error)));
       try {
-        if (send) await page.exposeFunction('shioriSend', send);
         await page.goto(address);
         const output = await page.evaluate((given) => (globalThis as unknown as { shioriTester: { run(i: unknown): Promise<unknown> } }).shioriTester.run(given), input as never) as Output;
         return { ...output, said };
