@@ -170,6 +170,10 @@ read it. When either moves on, the library runs the source's `derive(kept)` over
 with no request, and writes the fields the model gained. That's how an addition to the model
 reaches the galleries people already have.
 
+A chapter's gallery keeps the chapter's own `extra`, which is what a call on the chapter is
+handed back, and its series' beside it, since the chapter's title, tags and people are the
+series'. A package in a working folder has no version: the gallery records none for it.
+
 - **S2.10** `extra` holds what `derive` needs to answer the item again, within its size.
 - **S2.11** `derive(extra)` of an item answers that same item, field for field, and makes no
   request.

@@ -47,7 +47,8 @@ interface Rates {
   with the same `shares` are one visitor: one pace (the slowest declared among them), one hold,
   one ban.
 - **`rates`** are what the library may do at most for this source, by job. Each has a default of
-  the library's: 2 pages ahead, 3 pages of a download at once, 2 downloads taking turns. They're
+  the library's: 2 pages ahead (and as many behind: read-ahead goes outwards from the page on
+  screen, host.md L5.2), 3 pages of a download at once, 2 downloads taking turns. They're
   numbers in the manifest and never code, so one place sets them.
 - **`signs`** say what this site's throttle, ban and quota look like
   ([requests.md](requests.md)).
