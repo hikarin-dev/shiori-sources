@@ -153,6 +153,9 @@ interface Words {
   …), the counts and the stats one by one (`counts.pages`, `stats.score`), and a chapter's as
   `chapter.number`, `chapter.posted` and so on. `ref`, `title` and `extra` are never listed.
 
+- **`adult` says the site as a whole is for adults:** most of what it lists is. A site of mixed
+  content says `false` and gives each item its `rating`, and the rating is what hides an item.
+
 - **S1.6** `id` is the package's folder name, fits `^[a-z0-9][a-z0-9.-]{1,62}$`, and never
   changes once released.
 - **S1.7** `defaults` holds only values of the model, and an item's own value replaces a default.
@@ -188,7 +191,8 @@ The published manifest carries these too. An author never writes them:
 
 ## Hosts
 
-`hosts` lists every host the source's requests reach. An entry is a pattern, or a rule that
+`hosts` lists every host the source's requests reach, and the host of each address the manifest
+itself names (S1.11). An entry is a pattern, or a rule that
 carries a pattern with what requests to it need ([requests.md](requests.md)).
 
 A **host pattern**:
@@ -210,7 +214,7 @@ Requests are `https` only.
   itself names (`home`, `icon`, a page's `url`, `auth.page`) is on a declared host.
 
 A host an answer names and no pattern covers is refused by the gate (L1.1), so S1.10 fails where
-it matters: in `live`, which records every host an answer named.
+it matters: in `live`, which records every host a request reached.
 
 ## Refs
 
@@ -307,13 +311,21 @@ interface Continuity {
 
 Points:
 
-- **S9.1** `id` is today's source key, as it is.
+- **S9.1** `id` is today's source key, as it is. A package whose `home` is a site in `today.json`
+  under another key fails.
 - **S9.2** Refs are the refs today's galleries are kept under, character for character.
 - **S9.3** Where an older form of ref exists, `moved` gives today's for it.
 - **S9.4** Stored pages are found: `continuity.pageKey` makes the keys today's galleries have.
+  The key made for the stored page `today.json` gives for the site is that page's, character for
+  character.
 - **S9.5** What a later call needs and a gallery keeps today (a token, a key in its address) is
   read from where it's kept today.
 - **S9.6** `derive` reads each shape today's galleries keep, as its site's continuity sheet lists
   them ([model.md](model.md)).
 
 These hold from the first gallery a rebuilt source stores.
+
+**`today.json`**, at the repository's root, says which sources people already have: for each
+key galleries carry today, the site's home, and one stored page's key with the ref and the page
+it's of. It's read from today's code. A source's author never writes it. A source is one people
+already have when the file names its id or its home, and these points are owed by it alone.

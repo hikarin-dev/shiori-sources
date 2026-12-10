@@ -25,7 +25,8 @@ const USAGE = `npm run sources -- <command>
   replay <id>           run every case from the recordings, offline, and say what fails.
   lint <id>             read the package's files and say what breaks a rule.
   check <id>            the type check, the lint, replay and the tester's own checks: one verdict per point.
-  live <id>             ask the real site for every case afresh (counted) and write live.json.
+  live <id> [case…]     ask the real site for every case afresh (counted) and write live.json. With cases
+                        named, ask those alone again and put their verdicts into the record of this code.
   spent <id>            how many live requests the build has used.
   release [id…]         the release job: pack every package that passes, and write the index.`;
 
@@ -41,6 +42,7 @@ function tell(pkg: Package, c: Case, ran: Ran): boolean {
   console.log(`${faults.length ? 'FAIL' : 'pass'}  ${c.name}  (${c.call}, ${ran.asked.length} request${ran.asked.length === 1 ? '' : 's'})`);
   for (const fault of faults) console.log(`      ${fault}`);
   for (const finding of ran.findings) console.log(`      note ${finding.point} ${finding.at} ${finding.says}`);
+  for (const report of ran.told) console.log(`      a report, not sent from here: ${report.url} ${report.body ?? ''}`);
   return !faults.length;
 }
 
@@ -62,6 +64,7 @@ async function record(id: string, names: string[]): Promise<number> {
     }
     console.log(`${ran.error ? `failed as "${ran.error.code}": ${ran.error.message}` : 'answered'}  ${c.name}  (${asks.length} request${asks.length === 1 ? '' : 's'})`);
     for (const finding of ran.findings) console.log(`      note ${finding.point} ${finding.at} ${finding.says}`);
+    for (const report of ran.told) console.log(`      a report, not sent from here: ${report.url} ${report.body ?? ''}`);
   }
   for (const line of out.said) console.log(`      the page said: ${line}`);
   console.log(`${sender.live()} asked of the site now; ${spent(id)} of ${LIVE_REQUESTS} live requests used.`);
@@ -112,10 +115,10 @@ async function check(id: string): Promise<number> {
   return why.length ? 1 : 0;
 }
 
-async function ranLive(id: string): Promise<number> {
-  const record = await live(id);
+async function ranLive(id: string, names: string[]): Promise<number> {
+  const record = await live(id, names);
   for (const [name, verdict] of Object.entries(record.cases)) console.log(`${verdict === 'same' ? 'same' : 'FAIL'}  ${name}${verdict === 'same' ? '' : `  ${verdict}`}`);
-  console.log(`Hosts the answers named: ${record.hosts.join(', ') || 'none'}`);
+  console.log(`Hosts its requests reached: ${record.hosts.join(', ') || 'none'}`);
   console.log(`${record.requests} asked of the site; ${spent(id)} of ${LIVE_REQUESTS} live requests used. Wrote live.json.`);
   return Object.values(record.cases).every((verdict) => verdict === 'same') ? 0 : 1;
 }
@@ -135,7 +138,7 @@ try {
   else if (command === 'new' && id) process.exitCode = made(id, rest);
   else if (command === 'lint' && id) process.exitCode = linted(id);
   else if (command === 'check' && id) process.exitCode = await check(id);
-  else if (command === 'live' && id) process.exitCode = await ranLive(id);
+  else if (command === 'live' && id) process.exitCode = await ranLive(id, rest);
   else if (command === 'release') process.exitCode = await released([id, ...rest].filter((one): one is string => !!one));
   else if (command === 'spent' && id) console.log(`${spent(id)} of ${LIVE_REQUESTS} live requests used.`);
   else console.log(USAGE);

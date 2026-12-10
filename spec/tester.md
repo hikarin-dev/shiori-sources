@@ -58,6 +58,7 @@ interface Case {
   gives?: string;              // the file holding the whole answer it must give…
   throws?: string;             // …or the code it must fail with
   proves?: string[];           // the points it's offered as proof of
+  settings?: Record<string, Json>;   // what the person chose, for this case: a setting it doesn't name has its default
 }
 ```
 
@@ -69,6 +70,9 @@ interface Case {
     `gives` then names. Committing that file is the acceptance.
   - A picture in an answer is compared by its type, its size and the hash of its bytes.
 - A family's cases run for each of its sites, with that site's values put in.
+- **A report (`h.tell`) is never sent by the tester,** in any mode. The picture it would report
+  is a stand-in, so what it says would be false. It's shown with the case's run, counts as no
+  request, and isn't in `asks`. A site first sees a source's reports from a host.
 
 ## The checks the tester owns
 
@@ -88,7 +92,6 @@ of the points beside it.
 | `reads(link(ref))` is `ref`, for every ref in every answer | S1.15 |
 | Every answer fits the model, with no empty value, no markup and no word outside its list | S2.1–S2.4 |
 | Chapter refs are unique, and volumes come after chapters | S2.5, S2.7 |
-| No request is made for a locked chapter's pages | S2.8 |
 | `extra` is within its size, and `derive(extra)` of each item answers that item with no request | S2.10, S2.11, S3.12 |
 | A list's parts move on: no item twice, and the last `next` is `null` | S3.1 |
 | A ref a list gave opens as an item, wherever a case has both | S3.2 |
@@ -103,6 +106,7 @@ of the points beside it.
 | An unscrambled picture is its stand-in's original, pixel for pixel | S6.2 |
 | The requests' times, on the tester's clock, keep to the pace and the buckets | S8.2 |
 | Two packages whose hosts overlap name the same `shares` | S8.4 |
+| Its id is the key today's galleries carry, and the key it makes for a stored page is that page's (`today.json`) | S9.1, S9.4 |
 | A family's cases pass with the site's values, and the calls its `site.ts` replaces are counted | S10.1, S10.2 |
 
 The rest are proved by a case (`where` points: the case shows the thing working), by `live`, or
@@ -140,7 +144,11 @@ Each point of a source is one of:
   - So what passes replay is what runs: the same parser, the same handles, the same scheduler.
 - **`live`** asks the real site once, by hand, in a host's runner started for development
   ([host.md](host.md)). It checks every point that can be checked live, that the recordings still
-  look like what the site answers, and it lists every host an answer named.
+  look like what the site answers, and it lists every host its requests reached.
+  - An answer is held to its recording's by shape: the fields it has. Which languages a text has
+    is the item's own, and isn't part of the shape.
+  - A case can be asked again alone. Its verdict replaces the old one in the record, which stays
+    a record of the same code.
 - **`bench`** is a short timing run at the declared pace, by hand: one list's part, one item,
   one chapter or about 30 pages. It never pushes a site, and it never fails a source. Its numbers
   stay in this repository (`bench.json`, beside the package) and are never packed.
@@ -184,7 +192,7 @@ interface Report {
   trusts it.
 - **The live record is the author's:** `live.json`, committed with the package, since a live run
   is made by hand. It carries its date, the hash of the files it ran against, its verdicts and
-  the hosts the answers named. The job copies its date into the report and says whether the code
+  the hosts its requests reached. The job copies its date into the report and says whether the code
   has changed since.
 - The app shows the report in the source's own settings, by point, in plain words, with "checked
   against the site on …". Replay proves the parser, not the site, so nothing there reads as

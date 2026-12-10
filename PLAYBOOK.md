@@ -13,7 +13,7 @@ npm run sources -- <command>
 | `record <id> [case…]` | Runs cases against the site. What's recorded already is free. The rest is asked once, recorded and counted |
 | `replay <id>` | Runs every case from the recordings, offline, and says what fails |
 | `check <id>` | The lint, the type check, replay, and every check the tester owns: one verdict per point |
-| `live <id>` | Asks the real site for every case afresh and writes `live.json` |
+| `live <id> [case…]` | Asks the real site for every case afresh and writes `live.json`. With cases named, asks those alone again |
 | `spent <id>` | How many of the build's live requests are used |
 | `release` | The release job. It runs on the owner's word, not as a step here |
 
@@ -27,6 +27,10 @@ npm run sources -- <command>
   it costs few. When the budget is spent, stop and say so.
   - References (step 2) are other people's code and published developer documentation, read with
     the ordinary tools. They aren't the site's pages or its API.
+- **Never try the site to find something out.** A parameter you aren't sure of is read from the
+  documentation or a reference. An example you need (a locked chapter, a whole-volume release) is
+  a ref a list you already recorded gave, or one a reference's documentation or tests name. One
+  you can't find that way is reported, never hunted for.
 - **Never raise a pace to see what a site bears.** A limit comes from what the site publishes,
   from what a reference keeps to, or it's the library's default.
 - **Signing in is the owner's.** You never handle a password, a cookie or a token. Do every
@@ -48,9 +52,11 @@ naming its `family`, with its own `site` values, and its cases are the family's
 
 In this order, stopping when the facts are enough:
 
-1. the extension for the site in the established open-source collection of reader extensions (or
-   the shared theme it's built on): endpoints, selectors, headers, limits, quirks;
-2. a downloader's extractor for the site, and other open readers' parsers;
+1. the site's extension in Keiyoushi's collection (`keiyoushi/extensions-source` on GitHub:
+   `src/<language>/<site>/`, or the shared theme it's built on under `lib-multisrc/`): endpoints,
+   selectors, headers, limits, quirks;
+2. gallery-dl's extractor for the site (`mikf/gallery-dl`: `gallery_dl/extractor/`, with its
+   examples in `test/results/`), and Kotatsu's parsers (`KotatsuApp/kotatsu-parsers`);
 3. the site's own published API documentation.
 
 - **Take facts, not code:** addresses, parameters, limits, quirks. Copy nothing and translate
@@ -62,7 +68,8 @@ In this order, stopping when the facts are enough:
 ### 3. Scaffold
 
 `npm run sources -- new <id> --kind …`. The id is the site's name in lower case, as people write
-it. For a site people already have galleries from, it's the id those galleries carry.
+it. For a site people already have galleries from, it's the key those galleries carry, as
+`today.json` lists it by the site's home. `check` fails any other.
 
 ### 4. Fill the manifest
 
@@ -86,6 +93,9 @@ For one call at a time ([spec/calls.md](spec/calls.md)):
    call and record again (what's recorded is free) until it is. Leaving the file as it stands is
    accepting it.
 5. `replay <id>`.
+
+- A case may name `settings`, to run with something other than a setting's default.
+- A report (`h.tell`) is never sent from here. The run shows what it would have said: read it.
 
 The cases a source needs, at the least:
 
@@ -115,7 +125,8 @@ Go round steps 5 and 6 until no point is `fail` or `untested`.
 ### 7. Live
 
 `live <id>`, once. It asks the site for every case afresh, so mind the budget. Commit the
-`live.json` it writes.
+`live.json` it writes. Where one case fails and is fixed in its case alone, `live <id> <case>`
+asks it again by itself.
 
 ### 8. Hand over
 

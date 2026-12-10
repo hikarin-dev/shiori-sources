@@ -19,6 +19,7 @@ export default defineSource((h) => ({
     if (ref === 'counts') return { ref, title: `call ${++calls}` };
     if (ref === 'clock') return { ref, title: new Date().toISOString() };
     if (ref === 'gone') fail('not-found', 'the site says it was removed');
+    if (ref === 'chosen') return { ref, title: String(await h.setting('order')) };
     const { json } = await h.fetch(`https://api.example.org/title/${ref}`, { as: 'json' });
     const got = json as { id: string; name: string; summary: string };
     return { ref: got.id, title: got.name, description: got.summary, extra: got };
@@ -26,6 +27,11 @@ export default defineSource((h) => ({
   pages: async (ref) => {
     const { json } = await h.fetch(`https://api.example.org/pages/${ref}`, { as: 'json' });
     return (json as string[]).map((picture) => ({ picture }));
+  },
+  page: async (picture) => {
+    const got = await h.picture(String(picture));
+    h.tell('https://api.example.org/report', { bytes: got.bytes.byteLength });
+    return got;
   },
   derive: (kept) => {
     const got = kept as { id: string; name: string; summary: string };

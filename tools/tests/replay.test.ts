@@ -12,6 +12,7 @@ const manifest: Manifest = {
   hosts: ['example.org', { host: 'api.example.org', as: 'client' }, '*.cdn.example.net'],
   pace: { interval: 1000, images: 3, basis: { from: 'published', url: 'https://example.org/limits' } },
   lists: ['popular'], refs: { item: { link: '{home}/title/{ref}', reads: ['{home}/title/{ref}'] } }, gives: ['description'],
+  settings: [{ id: 'order', name: 'Order', kind: 'one', options: ['new', 'old'], default: 'new' }],
 };
 const png = Uint8Array.from(atob('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg=='), (c) => c.charCodeAt(0));
 const recorded = (url: string, body: unknown, status = 200): Loaded => {
@@ -42,7 +43,7 @@ after(() => close());
 test('a case\'s call runs in the source\'s walled frame, against the library itself, answered from the recordings', async () => {
   const out = await run(input([one('list', ['popular']), one('item', ['a1']), one('pages', ['a1']), one('page', ['https://a.cdn.example.net/a1/1.png'])]));
   assert.equal(out.failed, undefined);
-  assert.deepEqual(out.calls.sort(), ['derive', 'item', 'list', 'pages']);
+  assert.deepEqual(out.calls.sort(), ['derive', 'item', 'list', 'page', 'pages']);
   const [list, item, pages, page] = out.ran;
   assert.deepEqual(list!.value, { items: [{ ref: 'a1', title: 'First' }, { ref: 'b2', title: 'Second' }], next: 2 });
   assert.deepEqual(list!.asked.map((a) => [a.recording, a.as, a.session]), [[named('https://api.example.org/list/popular?page=1'), 'client', false]]);
@@ -68,6 +69,16 @@ test('S4.1 the frame offers what the spec lists and nothing else; a source that 
   assert.deepEqual(gone!.error, { code: 'not-found', message: 'the site says it was removed' });
   assert.equal((clock!.value as { title: string }).title.slice(0, 4), '2026', 'the frame\'s clock is the run\'s');
   assert.deepEqual([never!.error?.code, never!.asked.every((a) => a.recording === null)], ['unavailable', true], 'a request never recorded isn\'t answered');
+});
+
+test('a report is noted and never sent, and counts as no request; a case answers the setting it names', async () => {
+  const address = 'https://a.cdn.example.net/a1/1.png';
+  const out = await run(input([one('page', [address], [named(address)]), one('item', ['chosen']), { ...one('item', ['chosen']), settings: { order: 'old' } }]));
+  const [page, byDefault, chosen] = out.ran;
+  assert.deepEqual(page!.asked.map((a) => a.url), [address], 'the picture alone was asked for');
+  assert.deepEqual(page!.told, [{ url: 'https://api.example.org/report', body: '{"bytes":58}' }]);
+  assert.equal(page!.error, undefined);
+  assert.deepEqual([(byDefault!.value as { title: string }).title, (chosen!.value as { title: string }).title], ['new', 'old']);
 });
 
 test('S8.2 requests keep to the pace on the run\'s own clock, with no waiting', async () => {

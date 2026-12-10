@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { caseFaults, stable } from '../cases.ts';
+import { lacks } from '../release.ts';
 import { readPicture } from '../host.ts';
 import { madeUp, nameOf, standIn } from '../store.ts';
 import type { Asked, Case, Ran } from '../replay/shapes.ts';
@@ -25,7 +26,7 @@ test('a recording is named by what it asked: readable, and apart from another re
 });
 
 const asked = (recording: string | null): Asked => ({ method: 'GET', url: 'https://api.example.org/x', headers: {}, session: false, as: 'client', picture: false, at: 0, recording });
-const ran = (more: Partial<Ran>): Ran => ({ name: 'c', value: { ref: 'a1', title: 'T' }, asked: [asked('one')], again: { value: { title: 'T', ref: 'a1' }, asked: [] }, findings: [], refs: [], traffic: [], ...more });
+const ran = (more: Partial<Ran>): Ran => ({ name: 'c', value: { ref: 'a1', title: 'T' }, asked: [asked('one')], told: [], again: { value: { title: 'T', ref: 'a1' }, asked: [], told: [] }, findings: [], refs: [], traffic: [], ...more });
 const c = (more: Partial<Case> = {}): Case => ({ name: 'c', call: 'item', args: ['a1'], asks: ['one'], gives: 'c.answer.json', ...more });
 
 test('a case passes on the accepted answer whole and exactly its recordings, in order', () => {
@@ -36,12 +37,18 @@ test('a case passes on the accepted answer whole and exactly its recordings, in 
   assert.match(caseFaults(c({ asks: [] }), ran({}), { ref: 'a1', title: 'T' })[0]!, /exactly 0 recording/);
   assert.match(caseFaults(c({ asks: ['one', 'two'] }), ran({}), { ref: 'a1', title: 'T' })[0]!, /exactly 2 recording/);
   assert.match(caseFaults(c(), ran({ asked: [asked('one'), asked(null)] }), { ref: 'a1', title: 'T' })[0]!, /never recorded/);
-  assert.match(caseFaults(c(), ran({ again: { value: { ref: 'a1', title: 'Second time' }, asked: [] } }), { ref: 'a1', title: 'T' })[0]!, /S1\.4/);
+  assert.match(caseFaults(c(), ran({ again: { value: { ref: 'a1', title: 'Second time' }, asked: [], told: [] } }), { ref: 'a1', title: 'T' })[0]!, /S1\.4/);
 });
 
 test('a case that must fail passes only on that code', () => {
-  const failed = ran({ value: undefined, error: { code: 'not-found', message: 'gone' }, again: { error: { code: 'not-found', message: 'gone' }, asked: [] } });
+  const failed = ran({ value: undefined, error: { code: 'not-found', message: 'gone' }, again: { error: { code: 'not-found', message: 'gone' }, asked: [], told: [] } });
   assert.deepEqual(caseFaults(c({ throws: 'not-found', gives: undefined }), failed, undefined), []);
   assert.match(caseFaults(c({ throws: 'sign-in', gives: undefined }), failed, undefined)[0]!, /failed as "not-found"/);
   assert.match(caseFaults(c({ throws: 'not-found', gives: undefined }), ran({}), undefined)[0]!, /it answered/);
+});
+
+test('against the site, an answer is held to the fields its recording had, not to the languages a text happened to have', () => {
+  const accepted = { items: [{ ref: 'a', title: { en: 'A', ja: 'エー' }, cover: 'https://example.org/a.png', tags: [{ kind: 'genre', name: 'x' }] }, { ref: 'b', title: 'B', description: { en: 'About b.' } }], next: 2 };
+  assert.deepEqual(lacks(accepted, { items: [{ ref: 'c', title: { ko: '씨' }, cover: 'https://example.org/c.png', tags: [{ kind: 'genre', name: 'y' }], description: { fr: 'De c.' } }], next: null }), []);
+  assert.deepEqual(lacks(accepted, { items: [{ ref: 'c', title: 'C', tags: [{ name: 'y' }] }], next: 3 }), ['.items[].cover', '.items[].tags[].kind', '.items[].description']);
 });

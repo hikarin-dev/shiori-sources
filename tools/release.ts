@@ -8,7 +8,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 
 import { join, relative } from 'node:path';
 import { ROOT, bootScript, sourceScript } from './build.ts';
 import { stable } from './cases.ts';
-import { points, verdicts, waiting, type Evidence, type LiveRecord, type Linted, type Verdict } from './checks.ts';
+import { points, todays, verdicts, waiting, type Evidence, type LiveRecord, type Linted, type Verdict } from './checks.ts';
 import { SPEC, manifestFaults, needsOf, type CallName, type Index, type IndexEntry, type Json, type Manifest, type Published } from './host.ts';
 import { lintPackage } from './lint.ts';
 import { plainSender } from './sender.ts';
@@ -64,7 +64,7 @@ export async function examine(id: string): Promise<Examined> {
   const record = existsSync(liveFile(pkg)) ? json(liveFile(pkg)) as LiveRecord : undefined;
   const liveIsCurrent = record?.sourceHash === hash;
   const evidence: Evidence = {
-    pkg, out, answers, recordings: readRecordings(id), lint, accepted: accepted(id),
+    pkg, out, answers, recordings: readRecordings(id), lint, accepted: accepted(id), today: todays(),
     others: packageIds().filter((other) => other !== id).map((other) => readPackage(other).manifest),
     ...(record && liveIsCurrent ? { live: record } : {}),
   };
@@ -81,10 +81,12 @@ export function reportOf(x: Examined, version: number) {
   };
 }
 
-// The shape of a value: what kind each field is, a list as the fields its entries have between them.
+// The shape of a value: what kind each field is, a list as the fields its entries have between them. A text
+// by language is one thing: which languages an item has is the item's own, and moves with the site's content.
+const TEXTS = new Set(['title', 'description', 'names']);
 function shape(value: unknown): unknown {
   if (Array.isArray(value)) return [value.map(shape).reduce((all: unknown, one) => (isRecord(all) && isRecord(one) ? { ...all, ...one } : one), undefined) ?? 'nothing'];
-  if (isRecord(value)) return Object.fromEntries(Object.entries(value).filter(([key]) => key !== 'extra' && key !== 'sha256' && key !== 'size').map(([key, v]) => [key, shape(v)]));
+  if (isRecord(value)) return Object.fromEntries(Object.entries(value).filter(([key]) => key !== 'extra' && key !== 'sha256' && key !== 'size').map(([key, v]) => [key, TEXTS.has(key) && isRecord(v) ? 'texts' : shape(v)]));
   return value === null ? 'null' : typeof value;
 }
 const isRecord = (value: unknown): value is Record<string, unknown> => typeof value === 'object' && value !== null && !Array.isArray(value);
@@ -95,32 +97,42 @@ function lacking(was: unknown, now: unknown, at = ''): string[] {
   return [];
 }
 
+/** What an accepted answer has that the site's answer now lacks, by path. */
+export const lacks = (accepted: unknown, now: unknown): string[] => lacking(shape(accepted), shape(now));
+
 /**
  * The run against the real site: every case asked afresh, at the source's pace, counted. Each call must still
  * answer what its recordings showed, by shape (the site's content moves on; its fields mustn't go missing).
+ * With cases named, those alone are asked again and their verdicts replace the old ones, in a record of this
+ * same code.
  */
-export async function live(id: string): Promise<LiveRecord & { cases: Record<string, string> }> {
+export async function live(id: string, names: string[] = []): Promise<LiveRecord & { cases: Record<string, string> }> {
   const pkg = readPackage(id);
+  const before = names.length ? (existsSync(liveFile(pkg)) ? json(liveFile(pkg)) as LiveRecord & { cases: Record<string, string> } : undefined) : undefined;
+  if (names.length && before?.sourceHash !== sourceHash(pkg)) throw new Error('there is no record of a whole run against this code to put a case\'s verdict into: run every case');
+  const unknown = names.filter((name) => !pkg.cases.some((c) => c.name === name));
+  if (unknown.length) throw new Error(`no case named ${unknown.join(', ')}`);
+  if (names.length) pkg.cases = pkg.cases.filter((c) => names.includes(c.name));
   if (pkg.manifest.pages?.length || pkg.manifest.auth) throw new Error('this tester can\'t run a source with site pages or a sign-in against its site yet: that needs a host\'s runner');
   const sender = plainSender(id, pkg.manifest, { fresh: true, keep: false });
   const out = await withBrowser(async (run) => run(await inputOf(pkg, 'live'), sender.send as never));
   if (out.failed) throw new Error(out.failed);
-  const cases: Record<string, string> = {};
-  const hosts = new Set<string>();
+  const cases: Record<string, string> = { ...before?.cases };
+  const hosts = new Set<string>(before?.hosts);
   for (const ran of out.ran) {
     const c = pkg.cases.find((one) => one.name === ran.name)!;
-    for (const found of JSON.stringify(ran.value ?? null).matchAll(/https:\/\/([a-z0-9.-]+)/gi)) hosts.add(found[1]!.toLowerCase());
+    for (const ask of [...ran.asked, ...ran.again.asked]) hosts.add(new URL(ask.url).host);
     if (c.throws) cases[c.name] = ran.error?.code === c.throws ? 'same' : `must fail as "${c.throws}", and ${ran.error ? `failed as "${ran.error.code}"` : 'answered'}`;
     else if (ran.error) cases[c.name] = `failed as "${ran.error.code}": ${ran.error.message}`;
     else {
-      const lost = c.gives ? lacking(shape(readAnswer(join(pkg.dir, 'cases'), c.gives)), shape(ran.value)) : ['no accepted answer to compare with'];
+      const lost = c.gives ? lacks(readAnswer(join(pkg.dir, 'cases'), c.gives), ran.value) : ['no accepted answer to compare with'];
       cases[c.name] = lost.length ? `the site's answer now lacks ${lost.slice(0, 5).join(', ')}` : 'same';
     }
   }
   const same = Object.values(cases).every((verdict) => verdict === 'same');
-  const reached = out.ran.some((ran) => ran.asked.length > 0);
+  const reached = hosts.size > 0;
   const record = {
-    at: new Date().toISOString(), sourceHash: sourceHash(pkg), requests: sender.live(), hosts: [...hosts].sort(), cases,
+    at: new Date().toISOString(), sourceHash: sourceHash(pkg), requests: (before?.requests ?? 0) + sender.live(), hosts: [...hosts].sort(), cases,
     points: { 'S3.15': same ? 'pass' as const : 'fail' as const, ...(reached ? { 'S1.10': same ? 'pass' as const : 'fail' as const, 'S4.3': same ? 'pass' as const : 'fail' as const } : {}) },
   };
   write(liveFile(pkg), record);

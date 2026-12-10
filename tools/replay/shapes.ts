@@ -13,7 +13,11 @@ export interface Recording {
 export interface Loaded extends Recording { name: string; bytes: string }
 
 /** One call with what it needs and what it must give (tester.md, Cases). `name` is its file's. */
-export interface Case { name: string; call: string; args: Json[]; asks: string[]; gives?: string; throws?: string; proves?: string[] }
+export interface Case {
+  name: string; call: string; args: Json[]; asks: string[]; gives?: string; throws?: string; proves?: string[];
+  /** What the person chose, by setting, for this case. A setting it doesn't name has its default. */
+  settings?: Record<string, Json>;
+}
 
 export interface Input {
   /** `replay` answers from the recordings on a clock of the tester's own. `live` asks the site, at the world's pace. */
@@ -37,7 +41,11 @@ export interface Asked {
 }
 /** A picture an answer carried, by what can be compared. */
 export interface PictureSeen { picture: true; type: string; width: number; height: number; size: number; sha256: string }
-export interface Outcome { value?: Json; error?: { code: string; message: string }; asked: Asked[] }
+export interface Outcome {
+  value?: Json; error?: { code: string; message: string }; asked: Asked[];
+  /** The reports the call made (`h.tell`). The tester sends none: what one says here is of a stand-in. */
+  told: { url: string; body?: string }[];
+}
 /** What the tester worked out for one ref an answer held, with no request (S1.14, S1.15). */
 export interface RefSeen { ref: string; of: 'item' | 'chapter'; link?: string | null; reads?: Json; short?: string; error?: string }
 

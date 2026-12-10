@@ -3,12 +3,12 @@
 // manifest marks it not applicable, with a reason. The checks here run on every source alike, and no package
 // can switch one off.
 import { createHash } from 'node:crypto';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT } from './build.ts';
 import { caseFaults, stable } from './cases.ts';
 import {
-  CODES, bucketInterval, declaredHosts, givenBy, givenByChapter, manifestFaults, paceOf, pattern, refFault, shortIdFault,
+  CODES, bucketInterval, declaredHosts, givenBy, givenByChapter, manifestFaults, paceOf, pageKey, pattern, refFault, shortIdFault,
   type Chapter, type Item, type Json, type Manifest,
 } from './host.ts';
 import { DECLARABLE } from '../lib/words.ts';
@@ -34,7 +34,17 @@ export interface Evidence {
   live?: LiveRecord;
   /** Points the owner has accepted for this source (`accepted.json`). */
   accepted: string[];
+  /** What people's galleries carry today (`today.json`). */
+  today: Record<string, Today>;
 }
+
+/**
+ * What people's galleries carry today, by the key they carry (`today.json`): the site's home, and one stored
+ * page's key with the ref and the page it is of. Read from today's code, never written by a source's author.
+ */
+export interface Today { home: string; page?: { of: 'item' | 'chapter'; ref: string; n: number; ext: string; key: string } }
+export const todays = (): Record<string, Today> => (existsSync(join(ROOT, 'today.json')) ? JSON.parse(readFileSync(join(ROOT, 'today.json'), 'utf8')) as Record<string, Today> : {});
+const homeOf = (address: unknown) => (typeof address === 'string' ? URL.parse(address)?.hostname.replace(/^www\./, '') : undefined);
 
 export const points = (): Point[] => (JSON.parse(readFileSync(join(ROOT, 'spec/points.json'), 'utf8')) as { points: Point[] }).points;
 
@@ -70,7 +80,9 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
     const faults = list.map(fault).filter((f): f is string => !!f);
     return faults.length ? failed(faults.slice(0, 3).join('; ')) : pass;
   };
-  const existing = manifest.continuity !== undefined;
+  // A site people already have galleries from: by its key, or by its home, so a new id for it is caught (S9.1).
+  const was = Object.entries(e.today).find(([key, today]) => key === manifest.id || today.home === homeOf(manifest.home));
+  const existing = was !== undefined;
 
   // ── The checks the tester owns, by point ──
   const tester: Record<string, () => Part> = {
@@ -94,9 +106,15 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       const byLasting = asked.filter(({ c, r }) => (r.value as { ref: string }).ref === c.args[0]);
       if (!byLasting.length) return failed('no case asks an item by the ref it answers');
       const byAnother = asked.filter(({ c, r }) => (r.value as { ref: string }).ref !== c.args[0]);
-      return !byAnother.length ? pass : each(byAnother, '', ({ c, r }) => {
-        const lasting = byLasting.find((other) => other.c.args[0] === (r.value as { ref: string }).ref);
-        return !lasting ? `${c.name} answers the ref ${(r.value as { ref: string }).ref}, which no case asks by` : lasting.r.asked.length > r.asked.length ? `by its lasting ref the item costs ${lasting.r.asked.length} requests, by another ${r.asked.length}` : null;
+      return !byAnother.length ? pass : each(byAnother, '', ({ c, r }) => (byLasting.some((other) => other.c.args[0] === (r.value as { ref: string }).ref) ? null : `${c.name} answers the ref ${(r.value as { ref: string }).ref}, which no case asks by`));
+    },
+    'S3.7': () => {
+      const asked = of('item');
+      const byLasting = asked.filter(({ c, r }) => (r.value as { ref: string }).ref === c.args[0]);
+      if (!byLasting.length) return none('no case asks an item by the ref it answers');
+      return each(byLasting, '', (lasting) => {
+        const cheaper = asked.find(({ c, r }) => (r.value as { ref: string }).ref === lasting.c.args[0] && c.args[0] !== lasting.c.args[0] && r.asked.length < lasting.r.asked.length);
+        return cheaper ? `by its lasting ref (${lasting.c.name}) the item costs ${lasting.r.asked.length} requests, and by another (${cheaper.c.name}) ${cheaper.r.asked.length}` : null;
       });
     },
     'S1.13': () => (existing ? pass : each([...items.map((i) => i.ref), ...chapters.map((ch) => ch.ref)], 'no case answers a ref yet', (ref) => { const fault = refFault(ref); return fault ? `the ref "${ref}" ${fault}` : null; })),
@@ -115,10 +133,6 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       const first = list.findIndex((ch) => ch.kind === 'volume');
       return list.slice(first).every((ch) => ch.kind === 'volume') ? null : `${name} lists a chapter after a volume`;
     }),
-    'S2.8': () => {
-      const locked = new Set(chapters.filter((ch) => ch.lock).map((ch) => ch.ref));
-      return each(done.filter(({ c }) => c.call === 'pages' && locked.has(String(c.args[0]))), 'no case asks a locked chapter\'s pages', ({ c, r }) => (r.asked.length ? `${c.name} made ${r.asked.length} request(s) for a locked chapter` : null));
-    },
     'S2.10': () => each(of('item'), 'no case answers an item yet', ({ c, r }) => (r.findings.some((f) => f.point === 'L3.4' && f.at.endsWith('extra')) ? `${c.name}: \`extra\` is over its size` : null)),
     'S2.11': () => each(of('item'), 'no case answers an item yet', ({ c, r }) => {
       const { stats: _stats, ...item } = r.value as unknown as Item;
@@ -198,6 +212,15 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
         }
         return null;
       });
+    },
+    'S9.1': () => (was![0] === manifest.id ? pass : failed(`people's galleries from ${was![1].home} carry the key "${was![0]}", and this package's id is "${manifest.id}"`)),
+    'S9.4': () => {
+      const page = was![1].page;
+      if (!page) return none('`today.json` has no stored page\'s key for it yet');
+      const rule = page.of === 'chapter' ? manifest.refs.chapter : manifest.refs.item;
+      if (!rule) return failed(`today's pages are a ${page.of}'s, and the manifest has no ref rule for one`);
+      const key = pageKey(manifest, rule, page.ref, page.n, page.ext);
+      return key === page.key ? pass : failed(`page ${page.n} of "${page.ref}" is stored today as ${page.key}, and this package would look for ${key}`);
     },
     'S8.4': () => {
       const mine = manifest.hosts.map((h) => (typeof h === 'string' ? h : h.host));

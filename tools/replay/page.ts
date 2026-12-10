@@ -62,12 +62,18 @@ async function run(input: Input, send: Send | undefined): Promise<Output> {
     const virtual = input.mode === 'replay' ? new VirtualClock(Date.parse(named?.at ?? '') || Date.UTC(2026, 0, 1)) : null;
     const clock: Clock = virtual ?? realClock;
     let asked: Asked[] = [];
+    let told: Outcome['told'] = [];
     const findings: Ran['findings'] = [];
     const traffic: TrafficEntry[] = [];
 
     const sender: Sender = {
       async send(request: Outgoing): Promise<Incoming> {
         const { signal: _signal, ...plain } = request;
+        // A report is never sent from here, in any mode: what it says would be of a stand-in, not of a transfer.
+        if (request.tell) {
+          told.push({ url: request.url, ...(request.body !== undefined ? { body: request.body } : {}) });
+          return { status: 204, url: request.url, headers: {}, read: async () => new ArrayBuffer(0) };
+        }
         const entry: Asked = { ...plain, picture: request.cache, at: clock.now(), recording: null };
         asked.push(entry);
         let answer: { status: number; url: string; headers: Record<string, string>; bytes: Uint8Array };
@@ -94,7 +100,7 @@ async function run(input: Input, send: Send | undefined): Promise<Output> {
       secret: async () => undefined,
       arrange: async () => { throw new Error('this tester doesn\'t arrange pictures yet'); },
       page: async () => { throw new Error('this tester doesn\'t replay site pages yet'); },
-      setting: async () => undefined,
+      setting: async (_source, id) => c.settings?.[id],
       ...(virtual ? { hold: () => virtual.hold() } : {}),
       finding: (_id, call, finding: Finding) => { findings.push({ ...finding, call }); },
     };
@@ -102,10 +108,11 @@ async function run(input: Input, send: Send | undefined): Promise<Output> {
     const frame = await openFrame(document, input.boot, input.source, initFor(manifest, host));
     const outcome = async (work: () => Promise<unknown>): Promise<Outcome> => {
       asked = [];
-      const mine = asked;
-      try { return { value: await seen(await work()), asked: mine }; } catch (thrown) {
+      told = [];
+      const mine = asked, said = told;
+      try { return { value: await seen(await work()), asked: mine, told: said }; } catch (thrown) {
         const error = asSourceError(thrown);
-        return { error: { code: error.code, message: error.message }, asked: mine };
+        return { error: { code: error.code, message: error.message }, asked: mine, told: said };
       }
     };
     try {

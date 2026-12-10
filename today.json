@@ -1,0 +1,81 @@
+{
+  "e-hentai.org": {
+    "home": "e-hentai.org"
+  },
+  "exhentai.org": {
+    "home": "exhentai.org"
+  },
+  "hdoujin.org": {
+    "home": "hdoujin.org"
+  },
+  "hentainexus.com": {
+    "home": "hentainexus.com"
+  },
+  "hitomi.la": {
+    "home": "hitomi.la"
+  },
+  "mangadex.org": {
+    "home": "mangadex.org",
+    "page": {
+      "of": "chapter",
+      "ref": "0f1e2d3c-4b5a-6978-8a9b-0c1d2e3f4a5b",
+      "n": 1,
+      "ext": "png",
+      "key": "mangadex://0f1e2d3c-4b5a-6978-8a9b-0c1d2e3f4a5b/1.png"
+    }
+  },
+  "mangafire.to": {
+    "home": "mangafire.to"
+  },
+  "naver-webtoon": {
+    "home": "comic.naver.com"
+  },
+  "nhentai.net": {
+    "home": "nhentai.net"
+  },
+  "niyaniya.moe": {
+    "home": "niyaniya.moe"
+  },
+  "omegascans.org": {
+    "home": "omegascans.org"
+  },
+  "toongod.org": {
+    "home": "toongod.org"
+  },
+  "webtoon": {
+    "home": "webtoons.com"
+  },
+  "shonen-jump-plus": {
+    "home": "shonenjumpplus.com"
+  },
+  "tonarinoyj": {
+    "home": "tonarinoyj.jp"
+  },
+  "comic-days": {
+    "home": "comic-days.com"
+  },
+  "sunday-webry": {
+    "home": "sunday-webry.com"
+  },
+  "comic-action": {
+    "home": "comic-action.com"
+  },
+  "comic-zenon": {
+    "home": "comic-zenon.com"
+  },
+  "magcomi": {
+    "home": "magcomi.com"
+  },
+  "kuragebunch": {
+    "home": "kuragebunch.com"
+  },
+  "comic-gardo": {
+    "home": "comic-gardo.com"
+  },
+  "comic-earthstar": {
+    "home": "comic-earthstar.com"
+  },
+  "comic-trail": {
+    "home": "comic-trail.com"
+  }
+}

@@ -73,7 +73,8 @@ Points:
 - **S3.3** Search, where the site has one.
 - **S3.4** Filters and orders, where the site serves them in the list's or the search's own
   request.
-- **S3.5** Tags in the search, where the site's search finds by tag in its one request.
+- **S3.5** Tags in the search, where the site's search finds by tag in its own request. A site
+  that finds by a tag's id may first fetch its list of tags, once, and keep it (S4.6).
 
 ### Details on cards
 
@@ -104,6 +105,8 @@ Points:
 
 - **S3.7** `item` answers by every ref the item is reached by, and gives its lasting ref
   (S1.12). Asked by the lasting ref it costs no more requests than by another.
+  - Where a chapter's address doesn't name its series, `reads` answers the chapter's own id as
+    `ref`, with what says so in `kept`, and `item` opens the series by it.
 - **S3.8** A series' whole roster comes in the chapter list's own requests. Never a request a
   chapter while listing.
 
@@ -213,7 +216,7 @@ type Move = [x: number, y: number, width: number, height: number, toX: number, t
   is never answered: the gate sends it where the manifest says.
 - **`tell`** posts JSON to a declared host and waits for nothing: outside the pace, its failure
   ignored, at most one for each picture the source fetched. It's for a site that asks its clients
-  to report each picture's transfer.
+  to report each picture's transfer. The tester sends none ([tester.md](tester.md)).
 
 ## What the frame offers
 

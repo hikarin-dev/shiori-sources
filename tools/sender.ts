@@ -3,7 +3,7 @@
 // runner can be started for development the recorder and `live` ask through that, and this file goes.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import type { Manifest, Outgoing } from './host.ts';
+import { declaredHosts, type Manifest, type Outgoing } from './host.ts';
 import { nameOf, readRecordings, recordingsDir, standIn, writeRecording } from './store.ts';
 import type { Loaded } from './replay/shapes.ts';
 
@@ -25,11 +25,15 @@ export const spent = (id: string): number => (existsSync(spentFile(id)) ? (JSON.
  */
 export function plainSender(id: string, manifest: Manifest, o: { fresh?: boolean; keep?: boolean } = {}) {
   const have = new Map<string, Loaded>(o.fresh ? [] : readRecordings(id).map((r) => [r.name, r]));
-  const keep = [...KEPT, ...manifest.hosts.flatMap((h) => (typeof h === 'string' ? [] : h.sees ?? [])),
+  const hosts = declaredHosts(manifest.hosts);
+  const always = [...KEPT,
     ...(manifest.signs ?? []).flatMap((s) => [s.header, typeof s.wait === 'object' ? s.wait.header : undefined]).filter((h): h is string => !!h),
-    ...(manifest.buckets ?? []).flatMap((b) => (b.hold ? [b.hold.remaining, b.hold.resume] : []))].map((h) => h.toLowerCase());
+    ...(manifest.buckets ?? []).flatMap((b) => (b.hold ? [b.hold.remaining, b.hold.resume] : []))];
+  // What's kept of an answer's headers: what the library reads, and what its host's rule lets the source read.
+  const keep = (url: string) => [...always, ...(hosts.ruleFor(new URL(url))?.sees ?? [])].map((h) => h.toLowerCase());
   let live = 0;
   const send = async (request: Omit<Outgoing, 'signal'>): Promise<Sent> => {
+    if (request.tell) return { failed: 'the tester sends no report' };
     const asked = { method: request.method, url: request.url, ...(request.body !== undefined ? { body: request.body } : {}) };
     const kept = have.get(nameOf(asked));
     if (kept) return { ...kept.answer, bytes: kept.bytes, recording: kept.name };
@@ -51,7 +55,7 @@ export function plainSender(id: string, manifest: Manifest, o: { fresh?: boolean
     const answer = { status: response.status, url: response.url || request.url, headers: answered, bytes };
     const recording: Loaded = o.keep === false
       ? { request: { ...asked, headers }, answer: { ...answer, body: '' }, at: new Date().toISOString(), name: nameOf(asked), bytes: Buffer.from(bytes).toString('base64') }
-      : writeRecording(id, { ...asked, headers }, answer, keep);
+      : writeRecording(id, { ...asked, headers }, answer, keep(request.url));
     have.set(recording.name, recording);
     return { ...recording.answer, bytes: recording.bytes, recording: recording.name };
   };

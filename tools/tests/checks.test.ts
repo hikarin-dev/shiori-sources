@@ -43,7 +43,7 @@ async function evidence(more: Case[] = [], m: Manifest = manifest): Promise<Evid
   const [boot, source] = await Promise.all([bootScript(), sourceScript(dir)]);
   const all = [...cases, ...more];
   const out = await withBrowser((run) => run({ mode: 'replay', boot, source, manifest: m, recordings, cases: all }));
-  return { pkg: { id: 'example', dir, manifest: m, cases: all }, out, answers, recordings, lint: [], others: [], accepted: [] };
+  return { pkg: { id: 'example', dir, manifest: m, cases: all }, out, answers, recordings, lint: [], others: [], accepted: [], today: {} };
 }
 
 test('one verdict per point of the spec: what the cases prove passes, what nothing proves is untested', async () => {
@@ -52,11 +52,27 @@ test('one verdict per point of the spec: what the cases prove passes, what nothi
   const is = (id: string) => all[id]!.is;
   for (const id of ['S1.1', 'S1.4', 'S1.12', 'S1.13', 'S1.14', 'S2.1', 'S2.2', 'S2.11', 'S3.2', 'S3.12', 'S3.13', 'S3.14', 'S4.4', 'S8.2', 'S8.4']) assert.equal(is(id), 'pass', `${id}: ${all[id]!.why}`);
   assert.equal(is('S3.1'), 'untested', 'parts move on and the last is null, but no case is offered as its proof');
+  assert.deepEqual([is('S3.7'), all['S3.7']!.why], ['untested', 'no case is offered as its proof (`proves`)'], 'the tester\'s own half of it holds');
   assert.match(all['S1.8']!.why!, /in `gives` and filled by no case: cover/);
   assert.deepEqual([is('S3.9'), is('S6.1'), is('S3.15'), is('S1.10')], ['untested', 'untested', 'untested', 'untested'], 'S1.10 also needs a run against the site');
   assert.deepEqual([is('S9.1'), is('S10.1'), all['S9.1']!.why], ['n/a', 'n/a', 'no one has galleries from it yet']);
   assert.equal(Object.keys(all).length, 74, 'every point a source owes has a verdict');
   assert.deepEqual(waiting(e, all), []);
+});
+
+test('S9 a site people already have galleries from is known by its key or its home, and held to both', async () => {
+  const page = { of: 'item' as const, ref: 'a1', n: 1, ext: 'png', key: 'example.org://a1/1.png' };
+  const e = await evidence();
+  e.today = { 'example.org': { home: 'example.org', page } };
+  const underAnotherId = verdicts(e);
+  assert.deepEqual([underAnotherId['S9.1']!.is, underAnotherId['S9.1']!.why], ['fail', 'people\'s galleries from example.org carry the key "example.org", and this package\'s id is "example"']);
+  assert.match(underAnotherId['S9.4']!.why!, /stored today as example\.org:\/\/a1\/1\.png, and this package would look for example:\/\/a1\/1\.png/);
+
+  e.pkg.manifest = { ...manifest, id: 'example.org' };
+  const asItself = verdicts(e);
+  assert.deepEqual([asItself['S9.1']!.is, asItself['S9.4']!.is], ['pass', 'pass'], asItself['S9.4']!.why);
+  e.today = { 'example.org': { home: 'example.org' } };
+  assert.deepEqual([verdicts(e)['S9.4']!.is, verdicts(e)['S9.4']!.why], ['untested', '`today.json` has no stored page\'s key for it yet']);
 });
 
 test('a source that keeps something between calls, a case that proves a point, and a point marked not applicable', async () => {

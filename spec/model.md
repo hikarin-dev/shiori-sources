@@ -142,21 +142,24 @@ once a source that offers them is installed: the source declares the word in its
 - **S2.2** Absence is absence. No empty text, no empty list, no `0` for a count the site doesn't
   give, no "unknown", "N/A" or "-", and no guess.
 - **S2.3** Text is text. No markup and no character entities: `<b>`, `&amp;` and `&#39;` are read
-  into what they stand for before the answer leaves.
+  into what they stand for before the answer leaves. A site's own words in angle brackets
+  (`<Name>`) aren't markup, and stay.
 - **S2.4** Languages are codes, times are seconds, and every word that comes from a list above is
   one of that list's.
 
 ## Chapters
 
 - **S2.5** A series lists every chapter the site lists, each with a ref of its own, no ref twice.
+  Where a site keeps one series in many languages, the list is the chapters in the languages the
+  person chose (a setting of the source's), and all of them where they chose none.
 - **S2.6** `number` is the site's own chapter number as a number, decimals kept. Where the site
   gives none and the name plainly holds one, the helper reads it from the name. Else it's left
   out.
 - **S2.7** A volume the site publishes as a release of its own is a chapter with `kind: 'volume'`,
   listed after the chapters. `volume` is another thing: the volume an ordinary chapter belongs
   to.
-- **S2.8** A chapter the person can't open is listed with its `lock`, never hidden, and its pages
-  are never asked for.
+- **S2.8** A chapter the person can't open is listed with its `lock`, never hidden. The library
+  asks for no locked chapter's pages (L5.5), so a source answers none.
 - **S2.9** A chapter the site lists before it's out is left out. No one can open it by any
   means, which makes it a different thing from a locked one.
 
