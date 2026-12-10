@@ -1,4 +1,4 @@
-# mangadex
+# mangadex.org
 
 What was learned about the site while writing this source.
 
@@ -34,7 +34,7 @@ What was learned about the site while writing this source.
 
 Today's refs, page keys and kept shapes were read from the continuity sheet of the app's repository
 (`plans/source-spec-research/continuity/mangadex.md`) and from the code it cites. Today's galleries carry the
-source key `mangadex.org`; this package's id is `mangadex`, as it was asked for (see the hand-over).
+source key `mangadex.org`, which is this package's id (S9.1).
 
 ## What's odd
 
@@ -61,8 +61,9 @@ source key `mangadex.org`; this package's id is `mangadex`, as it was asked for 
 - **Chapters the site has taken down** (`isUnavailable`) are left out, as the API leaves them out by default:
   the model has no lock for a chapter that is gone for good. A title can so list a language
   (`availableTranslatedLanguages`) and have no chapter in it to read.
-- **A locked chapter keeps its publisher's address** (`extra.externalUrl`), and `pages` handed it fails at once.
-- **The transfer report** (`api.mangadex.network/report`) answered 522 to both reports sent while recording.
+- **The transfer report** (`api.mangadex.network/report`) answered 522 to the reports the tester sent while
+  this source was first recorded. The tester has sent none since: what it reported was of a stand-in. Whether
+  the site takes the report as the source writes it is first seen from a host.
 - **Covers** are the original file at `uploads.mangadex.org/covers/{title}/{file}`.
 - **What's left out:** the links to other sites (`attributes.links`), stats (they cost a request of their
   own), and the alternative "first volume" covers.

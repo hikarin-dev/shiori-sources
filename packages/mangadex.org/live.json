@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-10T12:00:23.962Z",
-  "sourceHash": "cd8ea1761751c63a52e12f18d3730a2268d05aa9b9e9bb67892e40b3f25d9b74",
+  "at": "2026-12-10T12:14:54.176Z",
+  "sourceHash": "c09372eb17af34c71bc2b2d73eeb76aace1abc8750719fab4516abc0142488d0",
   "requests": 19,
   "hosts": [
-    "mangaplus.shueisha.co.jp",
-    "uploads.mangadex.org",
-    "www.wattpad.com"
+    "api.mangadex.org",
+    "cmdxd98sb0x3yprd.mangadex.network",
+    "uploads.mangadex.org"
   ],
   "cases": {
     "chapters-readable": "same",
@@ -20,7 +20,6 @@
     "latest-1": "same",
     "not-found": "same",
     "page": "same",
-    "pages-locked": "same",
     "pages": "same",
     "popular-1": "same",
     "popular-2": "same",

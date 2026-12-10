@@ -1,4 +1,4 @@
-// mangadex: MangaDex's titles, their chapters in the person's chosen languages and the chapters' pages, through
+// mangadex.org: MangaDex's titles, their chapters in the person's chosen languages and the chapters' pages, through
 // the site's public JSON API; pages come from the MangaDex@Home node the API names for each chapter.
 import {
   chapterNumber, compact, defineSource, fail, languageCode, lines, mergePeople, people, plain, seconds, status, tag, text,
@@ -207,8 +207,6 @@ function chapterOf(entity: unknown): Chapter {
     language: lang(a.translatedLanguage),
     pages: !external && pages > 0 ? pages : undefined,
     lock: external ? { kind: 'external' } : undefined,
-    // Where a locked chapter is read instead: what `pages` is handed back, so it asks nothing for it.
-    extra: external ? { externalUrl: String(a.externalUrl) } : undefined,
   });
 }
 
@@ -366,10 +364,9 @@ export default defineSource((h) => {
       };
     },
 
-    pages: async (ref, had) => {
+    pages: async (ref) => {
       const chapter = ref.toLowerCase();
       if (!UUID.test(chapter)) return fail('not-found', 'a chapter\'s id is a UUID');
-      if (isObj(had) && str(had.externalUrl)) return fail('not-found', 'the chapter is read on the publisher\'s site');
       const at = await atHome(chapter, true);
       return at.data.map((file) => ({ picture: { chapter, file } }));
     },
