@@ -58,6 +58,8 @@ A source answers `pages` and pictures. Everything around them is here.
 
 - **L5.1 The queue.** A download skips the pages already stored, by number, and resumes where
   it stopped. Overwriting stores each page over its old copy: a gallery is never emptied first.
+  A page's plain address that answers as gone or refused is asked for once more, from a page
+  list asked afresh.
 - **L5.2 Read-ahead** stores only what's missing around the page on screen, nearest first: that
   page, then outwards, the page after before the page before.
 - **L5.3 A series' roster comes first, whole.** Every chapter is written in one go from the
@@ -69,6 +71,12 @@ A source answers `pages` and pictures. Everything around them is here.
 - **L5.5 A locked chapter is never asked for.**
 - **L5.6 Details that cost a request a card** are asked after the cards are shown, and filled in
   where the cards are.
+- **L5.7 A job's progress is told by pages.** The pages already stored count from the start, so
+  a download taken up again shows where it stands. A series is measured by its pages, never by
+  its chapters: a chapter that hasn't said its count is guessed from the ones that have, and the
+  report says while any is a guess. A page still arriving counts by the part that has come. The
+  bar never moves back, and it's whole only when the job is done. One report, the same from
+  every host, so no source and no host counts for itself.
 
 ## Storing (L6)
 

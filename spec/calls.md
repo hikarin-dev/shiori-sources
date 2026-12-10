@@ -13,8 +13,13 @@ export default defineSource((h, site) => {
 });
 ```
 
-`open` is called once in a fresh frame and answers the source's calls. `h` is what the source is
-handed (below). `site` is the manifest's `site`, for a site of a family.
+`open` answers the source's calls. `h` is what the source is handed (below). `site` is the
+manifest's `site`, for a site of a family.
+
+**`open` is called afresh for each call,** never once for a frame. Each call so has handles of
+its own: the library knows every request by the call that made it (its place in line, its
+progress), and nothing a call set aside inside `open` is there for the next. `open` itself asks
+for nothing: a handle used outside a call fails.
 
 A source keeps nothing between calls (S1.4): no variable outside a call may carry a site's
 answer from one call to the next. What's worth keeping a short while goes in `h.cache`.
@@ -202,7 +207,7 @@ type Move = [x: number, y: number, width: number, height: number, toX: number, t
   The result is the same size, encoded without loss, and made off the main thread.
 - **`page`** asks a site page the manifest declares ([requests.md](requests.md), Site pages).
 - **`cache`** keeps a value a short while, for this source alone, in memory only: at most an
-  hour, and little of it. It's for what a site hands out for a time (a server's address, a small
+  hour, and little of it (200 values, each at most 64 KB as JSON). It's for what a site hands out for a time (a server's address, a small
   rules file).
 - **`setting`** answers what the person chose for one of the manifest's `settings`. A `secret`
   is never answered: the gate sends it where the manifest says.
@@ -223,6 +228,9 @@ frame's clock, which in replay is the time of the recording.
 **It doesn't have:** `fetch`, `XMLHttpRequest`, `WebSocket`, `EventSource`, `RTCPeerConnection`,
 `sendBeacon`, timers (`setTimeout`, `setInterval`), storage of any kind, cookies, workers, a
 canvas, or anything of a host's. A source that reaches for one fails in replay first.
+
+A call that neither asks nor answers for 30 seconds is taken for hung: it fails as `changed`, and
+the frame is closed.
 
 The helpers are packed beside the source and need none of those either: reading HTML and JSON,
 dates in any site's wording, language names to codes, chapter numbers out of names, people and

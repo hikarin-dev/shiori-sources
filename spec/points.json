@@ -112,6 +112,7 @@
     {"id":"L5.4","of":"library","proof":["library"],"words":"Archives are fetched and unpacked by the library"},
     {"id":"L5.5","of":"library","proof":["library"],"words":"A locked chapter is never asked for"},
     {"id":"L5.6","of":"library","proof":["library"],"words":"Card details that cost a request come after the cards"},
+    {"id":"L5.7","of":"library","proof":["library"],"words":"A job's progress is told by pages, counts what was there, and never moves back"},
     {"id":"L6.1","of":"library","proof":["library"],"words":"A gallery is known by source and ref, and never made twice"},
     {"id":"L6.2","of":"library","proof":["library"],"words":"What the source kept is stored with its versions"},
     {"id":"L6.3","of":"library","proof":["library"],"words":"Stored page keys follow the source's template"},

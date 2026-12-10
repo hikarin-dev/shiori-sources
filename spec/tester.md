@@ -30,6 +30,9 @@ interface Recording {
 }
 ```
 
+- **Each is two files:** `<name>.recording.json`, and beside it the answer's body as it came
+  (`answer.body` names it). A name is the request's method, host and path, and a few characters
+  of the hash of the whole request.
 - **They're kept by request, apart from the code that asked:** `recordings/<id>/`, one per
   request. Every build of a source reads the same store, and a rebuild asks the site only for
   what was never recorded.
@@ -62,6 +65,9 @@ interface Case {
   fewer.
 - The answer is compared whole. The author reads it once and accepts it. After that any change
   is a failure until it's accepted again.
+  - Recording a case writes its `asks` and the answer it gave, `cases/<name>.answer.json`, which
+    `gives` then names. Committing that file is the acceptance.
+  - A picture in an answer is compared by its type, its size and the hash of its bytes.
 - A family's cases run for each of its sites, with that site's values put in.
 
 ## The checks the tester owns

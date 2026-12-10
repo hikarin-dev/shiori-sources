@@ -28,6 +28,10 @@ What reaches a host is **the published package**, made by the release job alone
 computes, `source.js` (the source's module bundled with the helpers it uses and its family's
 code, its types taken out), `page.js` (`page.ts`, the same way), and `report.json`.
 
+`source.js` is one plain script, not a module: run in a frame, it leaves the source's `open` at
+`source`. So every host loads it the same way, as text written into the frame's own page, with no
+address to fetch it from and nothing to import.
+
 - **S1.1** The manifest fits the schema below: every needed field present, each of the right
   shape, and no field the schema doesn't know.
 - **S1.2** The package holds only the files named above, `source.ts` is one module whose
