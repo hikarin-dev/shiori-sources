@@ -1,0 +1,132 @@
+# Adding, extending or repairing a source
+
+One fixed sequence. Follow it in order and invent no machinery: everything a source needs is the
+spec ([spec/](spec/README.md)), the helpers ([lib/](lib/index.ts)) and the one command below.
+
+```
+npm run sources -- <command>
+```
+
+| Command | What it does |
+|---|---|
+| `new <id> --kind <works\|series\|both> [--family <name>]` | Writes a new package to start from |
+| `record <id> [case…]` | Runs cases against the site. What's recorded already is free. The rest is asked once, recorded and counted |
+| `replay <id>` | Runs every case from the recordings, offline, and says what fails |
+| `check <id>` | The lint, the type check, replay, and every check the tester owns: one verdict per point |
+| `live <id>` | Asks the real site for every case afresh and writes `live.json` |
+| `spent <id>` | How many of the build's live requests are used |
+| `release` | The release job. It runs on the owner's word, not as a step here |
+
+## Rules that hold at every step
+
+- **One agent, no helpers.** One source is one agent's work, start to end. Several sources are the
+  same steps, one source after another.
+- **The site is asked only through `record` and `live`.** No script of your own, no `curl`, no
+  browser, no web tool pointed at the site. Those two keep the source's declared pace and count
+  against **60 live requests for a build**. Check `spent` before recording, and plan each case so
+  it costs few. When the budget is spent, stop and say so.
+  - References (step 2) are other people's code and published developer documentation, read with
+    the ordinary tools. They aren't the site's pages or its API.
+- **Never raise a pace to see what a site bears.** A limit comes from what the site publishes,
+  from what a reference keeps to, or it's the library's default.
+- **Signing in is the owner's.** You never handle a password, a cookie or a token. Do every
+  signed-out call first, then stop once and ask.
+- **A site is named only in its own package:** `packages/<id>/`, `families/<family>/` and
+  `recordings/<id>/`. `lib/`, `tools/` and `spec/` name none.
+- **If the spec can't say what the site needs, stop and report it.** Don't work around it in code.
+  That's a fault of the spec to fix once, for every source.
+
+## The steps
+
+### 1. Family first
+
+Does the site run software a family in `families/` already covers? Then the source is a manifest
+naming its `family`, with its own `site` values, and its cases are the family's
+([spec/package.md](spec/package.md), Families). Skip to step 4, then 6.
+
+### 2. Research from references, never from scratch
+
+In this order, stopping when the facts are enough:
+
+1. the extension for the site in the established open-source collection of reader extensions (or
+   the shared theme it's built on): endpoints, selectors, headers, limits, quirks;
+2. a downloader's extractor for the site, and other open readers' parsers;
+3. the site's own published API documentation.
+
+- **Take facts, not code:** addresses, parameters, limits, quirks. Copy nothing and translate
+  nothing line by line. The references carry licences, and packages are published.
+- Where a reference copies a site's signer, table or key, the source uses a site page instead
+  ([spec/requests.md](spec/requests.md), Site pages). Never the copy.
+- Write what you found in `NOTES.md` as you go, each reference with its address.
+
+### 3. Scaffold
+
+`npm run sources -- new <id> --kind …`. The id is the site's name in lower case, as people write
+it. For a site people already have galleries from, it's the id those galleries carry.
+
+### 4. Fill the manifest
+
+[spec/package.md](spec/package.md) has every field. In particular:
+
+- `hosts`: every host a request reaches, each with what it must be sent (`referer`, `origin`,
+  `session`, `as`). Nothing a request doesn't need.
+- `pace`, `buckets`, `shares`, with their basis and its evidence ([spec/traffic.md](spec/traffic.md)).
+- `lists`, `search`, `filters`, `details`, `refs`, `defaults`, `words`, `auth`, `settings`.
+- `gives`: the model's fields the source fills. The tester holds you to exactly these.
+
+### 5. Write, record and replay, as one loop
+
+For one call at a time ([spec/calls.md](spec/calls.md)):
+
+1. Write the call in `source.ts`, with the helpers only. Answer in the model's shapes
+   ([spec/model.md](spec/model.md)): leave out what the site doesn't say, never an empty value.
+2. Write a case for it, `cases/<name>.json`, with its `call` and `args` and an empty `asks`.
+3. `record <id> <name>`. It writes the case's `asks` and the answer it gave.
+4. **Read the answer file whole.** Is every field right, against what the site shows? Fix the
+   call and record again (what's recorded is free) until it is. Leaving the file as it stands is
+   accepting it.
+5. `replay <id>`.
+
+The cases a source needs, at the least:
+
+| Case | Proves |
+|---|---|
+| a list's first part, and its next | parts move on, no item twice |
+| a list or a search short enough to end | the last part answers `next: null` |
+| a search, with a filter and an order where the site has them | search, filters, orders |
+| an item, by each kind of ref it's reached by | the item, its lasting ref |
+| a series' chapters | the whole roster in the list's own requests |
+| a work's or a chapter's pages | one entry per page |
+| one page's picture, and one cover's | pictures as served |
+| something that isn't there | the call fails as `not-found` |
+| each thing the manifest declares beyond these | that it works |
+
+### 6. Check
+
+`check <id>` gives one verdict per point of the spec.
+
+- **fail:** fix it.
+- **untested:** nothing proves it yet. Add the case that does.
+- **n/a:** the site hasn't the thing. Say so in the manifest's `na`, with the reason and the
+  evidence (an address, or the reference that shows it).
+
+Go round steps 5 and 6 until no point is `fail` or `untested`.
+
+### 7. Live
+
+`live <id>`, once. It asks the site for every case afresh, so mind the budget. Commit the
+`live.json` it writes.
+
+### 8. Hand over
+
+- Commit the package, its recordings and `NOTES.md` together, with a plain sentence saying what
+  the source does. No attribution lines.
+- Report: each point that is `n/a` and why, anything that waits for the owner (a required point
+  marked `n/a`, a declaration no case proves, code the lint flagged for a look), the live
+  requests used, and anything the spec couldn't say.
+
+## Extending or repairing
+
+The same steps from 5. For a repair, `record` the failing case again with what the site answers
+now, let `check` say what broke, and fix the call. For an extension, add the manifest's
+declaration, the call and its cases.
