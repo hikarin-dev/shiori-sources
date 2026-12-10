@@ -1,0 +1,286 @@
+# The package
+
+Points **S1** (the package), **S9** (continuity) and **S10** (families).
+
+## What a package is
+
+One folder, `packages/<id>/`, written by an author:
+
+| File | What it is | Needed |
+|---|---|---|
+| `manifest.json` | Everything that can be said as data. Strict JSON, so a host and the tester read it without running code | always |
+| `source.js` | The site's own parsing: one module, written against what it's handed and the helpers ([calls.md](calls.md)) | always, bar a site of a family |
+| `site.js` | For a site of a family: the few calls it must replace (Families) | only where data can't say it |
+| `page.js` | Functions that run inside the site's own page ([requests.md](requests.md), Site pages) | only for a source that declares `pages` with `run` |
+| `cases/` | The source's own cases ([tester.md](tester.md)) | always |
+| `NOTES.md` | What was learned about the site: the references read, with their addresses, and what's odd | always |
+| `live.json` | The record of the last run against the real site ([tester.md](tester.md)) | before its first release |
+
+`capture.js` is a reserved name (the spec's README says why).
+
+What reaches a host is **the published package**, made by the release job alone
+([tester.md](tester.md)): the manifest with a few fields the job computes, `source.js` bundled
+with the helpers it uses (and its family's code), `page.js` as written, and `report.json`.
+
+- **S1.1** The manifest fits the schema below: every needed field present, each of the right
+  shape, and no field the schema doesn't know.
+- **S1.2** The package holds only the files named above, and `source.js` is one module whose
+  default export is `open` ([calls.md](calls.md)).
+- **S1.3** `source.js`, `site.js` and `page.js` pass the lint: no `fetch` or other way to send a
+  request, no timers, no storage, no API of a host, no dynamic `import`, and no evaluating of text
+  (`eval`, `new Function`).
+- **S1.4** A source keeps nothing between calls. Each call gives the same answer in a fresh frame
+  as in a used one.
+- **S1.5** `NOTES.md` names each reference the source was researched from, with its address.
+
+## The manifest
+
+Types are written as TypeScript. These few are used in every file:
+
+```ts
+type Json        = null | boolean | number | string | Json[] | { [key: string]: Json };
+type Lang        = string;        // a BCP 47 code: 'en', 'ja', 'ja-Latn', 'zh-Hans'
+type Address     = string;        // an absolute https address
+type HostPattern = string;        // Hosts, below
+type Weekday     = 'mon' | 'tue' | 'wed' | 'thu' | 'fri' | 'sat' | 'sun';
+interface Named  { name: string; names?: Record<Lang, string> }
+//  `name` is in English or in Latin letters. `names` is for the languages that write it otherwise.
+```
+
+The manifest:
+
+```ts
+interface Manifest {
+  // Identity
+  spec: string;                    // the spec it was written against: "1.0"
+  id: string;                      // its key, for ever
+  name: string;                    // shown everywhere, readable in every language
+  names?: Record<Lang, string>;
+  home: Address;                   // the site's front page
+  icon?: Address;                  // the site's own icon, at a lasting address
+  kind: 'works' | 'series' | 'both';
+  adult: boolean;                  // for Safe Mode
+  languages: Lang[];               // the languages it serves works in
+  family?: string;                 // a site of a family: the family's id
+  site?: Record<string, Json>;     // …and its own values for that family
+
+  // Requests (requests.md, traffic.md)
+  hosts: (HostPattern | HostRule)[];
+  signs?: Sign[];
+  pace: Pace;
+  buckets?: Bucket[];
+  shares?: string;
+  rates?: Rates;
+  pages?: SitePage[];
+
+  // What it answers (calls.md, model.md)
+  lists: List[];
+  search?: Search;
+  filters?: Filter[];
+  details?: 'inline' | 'apart';
+  refs: { item: RefRule; chapter?: RefRule };
+  defaults?: Defaults;
+  gives: string[];                 // the model's fields the site gives
+
+  // The person (requests.md)
+  auth?: Auth;
+  settings?: Setting[];
+
+  // Bookkeeping
+  continuity?: Continuity;
+  na?: Record<string, { reason: string; evidence: string }>;   // by point id
+}
+```
+
+Each group's types are in the file that owns its rules. The ones that belong here:
+
+```ts
+type List = string | (Named & { id: string });
+//  A string is a kind the app has a word for: 'popular', 'latest', 'ongoing', 'completed', 'new'.
+//  Anything else is a list the site names itself, shown by that name.
+
+interface Search {
+  tags?: TagKind[];                // kinds of tag its search finds by, in the same one request
+  sorts?: List[];                  // its orders, the first the one the site uses by itself
+}
+
+interface Filter extends Partial<Named> {
+  id: string;
+  kind: 'one' | 'many' | 'toggle' | 'text';
+  on?: string[];                   // 'search' and list ids. None: the search's
+  options?: (string | (Named & { id: string }))[];
+  default?: Json;
+}
+
+interface Defaults {               // true of everything the source has, and only that
+  category?: Category;
+  rating?: Rating;
+  language?: Lang;
+  original?: Lang;
+  direction?: 'rtl' | 'ltr' | 'vertical';
+  title?: Lang;                    // the language of a title given as plain text
+}
+```
+
+- **S1.6** `id` is the package's folder name, fits `^[a-z0-9][a-z0-9.-]{1,62}$`, and never
+  changes once released.
+- **S1.7** `defaults` holds only values of the model, and an item's own value replaces a default.
+  A default is a declaration about the whole site, never a guess about one item.
+- **S1.8** `gives` is exactly the set of model fields the source's cases fill. A field declared
+  and never filled fails, and so does a field filled and not declared.
+- **S1.9** Every point marked "not applicable" is in `na` with a reason and its evidence: the
+  address or the reference that shows the site lacks the thing.
+
+A filter and an order are owed only where the site serves the filtered answer in the same single
+request as the list or search itself, or where the answer already fetched carries what it filters
+by. Their kinds, values and defaults are today's:
+
+| `kind` | The control | Its value | Its default |
+|---|---|---|---|
+| `one` | one of `options` | an option's id | the first option, unless `default` names one |
+| `many` | any of `options` | the ids chosen, in their order | none |
+| `toggle` | on or off | `true` or `false` | `false` |
+| `text` | words, in the site's own terms | the words, trimmed | `''` |
+
+### What the release job adds
+
+The published manifest carries these too. An author never writes them:
+
+| Field | What it is |
+|---|---|
+| `version` | A whole number, one more than the last published package whose files differed. So no one forgets to raise it, and packing again after a helper changes raises it by itself |
+| `calls` | The calls `source.js` has, read from the module, so a host knows them without running it |
+| `needs` | What it asks of a host beyond requests: `page` where it declares `pages`, `check` where one of them earns a pass (Site pages) |
+| `sourceHash` | SHA-256 over the authored files, by which the live record is matched to the code it ran against |
+
+## Hosts
+
+`hosts` lists every host the source's requests reach. An entry is a pattern, or a rule that
+carries a pattern with what requests to it need ([requests.md](requests.md)).
+
+A **host pattern**:
+
+- is a host name in lower case: `api.example.org`;
+- may start with `*.` for one or more whole labels in front: `*.example.org` fits
+  `a.example.org` and `a.b.example.org`, and never `example.org` itself;
+- may hold one `*` inside a label for any run of letters, digits and hyphens, an empty run
+  included: `img*.example.org` fits `img.example.org` and `img12.example.org`;
+- writes its last two labels in full, so a pattern never covers a domain someone else can
+  register;
+- may end with a port, `:8443`, or `:*` for any. With none it's 443 alone.
+
+Requests are `https` only.
+
+- **S1.10** Every request a source makes goes to a host its manifest declares, the hosts an
+  answer names (a picture server handed out per request) included.
+- **S1.11** Each pattern writes its last two labels in full, and every address the manifest
+  itself names (`home`, `icon`, a page's `url`, `auth.page`) is on a declared host.
+
+A host an answer names and no pattern covers is refused by the gate (L1.1), so S1.10 fails where
+it matters: in `live`, which records every host an answer named.
+
+## Refs
+
+A source names each item and each chapter with a **ref**: a string of its own, opaque to everyone
+else. Identity in the library is the pair (the source's `id`, the ref).
+
+```ts
+interface RefRule {
+  shape?: string;      // the ref's parts, where it has some: "{title}~{chapter}"
+  of?: string;         // a chapter's: its series' ref, made of those parts: "{title}"
+  link?: string;       // the address of its own page at the site, as a template
+  reads?: string[];    // patterns of the addresses that are its page
+  short?: string;      // its short id, as a template. Left out: the ref itself
+}
+```
+
+- **Templates and patterns** are text with holes, `{name}`. A hole's name is `ref`, a part named
+  in `shape`, `home` (the manifest's, with no slash at the end), or a name of the source's own.
+  - A hole fits one path segment or one parameter's value. `{name:8}` takes the first 8
+    characters.
+  - A name of the source's own (say `{token}`) is something the site needs beside the ref.
+    `reads` takes it from the address and it travels with the ref as **kept** ([calls.md](calls.md));
+    `link` fills it in from there.
+  - A pattern fits whatever the scheme, a leading `www.`, a slash at the end, the fragment and
+    any parameter it doesn't name.
+- **A chapter's address opens its series.** `refs.chapter.reads` fits a chapter's page, and `of`
+  says which series it belongs to, so a pasted chapter link opens that series' item.
+- **The short id** is what's shown wherever an id is shown. It's read from the ref alone, with no
+  request, and it's only shown: identity is always the ref.
+- **Where a template can't say it,** `source.js` exports `link(ref, kept)`, `reads(address)` or
+  `shortId(ref)` in its place: plain functions that make no request ([calls.md](calls.md)).
+
+Points:
+
+- **S1.12** One lasting ref per item. An item reached by several refs answers its lasting one,
+  and answers the same when asked by it.
+- **S1.13** A ref is the site's own id for the thing: at most 128 characters, starting with a
+  letter or a digit, of letters, digits and `. _ ~ : -`. It's never an address, never holds
+  anything that changes (a page number, a token that expires, a server's name), and is never 13
+  or more digits alone, which is the app's own id space. (An existing source's refs stay as they
+  are: S9.2.)
+- **S1.14** Every ref has a short id of at most 24 characters from `[A-Za-z0-9_-]`, never an
+  address. Where the site's id is longer, the short id is its first 8 characters.
+- **S1.15** A source whose items have addresses of their own gives `link` and `reads`.
+  `reads(link(ref))` is `ref`, for every ref, and `link` answers an address a person can open.
+
+## Families
+
+Many sites run the same software. A **family** is one `source.js` and one set of cases for every
+site on it: `families/<family>/`, with a `family.json` holding the manifest fields its sites
+share.
+
+- **A site of a family is a manifest.** It names its `family` and gives what's its own: `id`,
+  `name`, `home`, `hosts`, and `site`, its values for what differs (a list's path, a label's
+  selector).
+  - Its other fields come from `family.json`. A field the site's manifest writes replaces the
+    family's whole; only `site` is joined key by key.
+  - The family's templates may use `{home}`, so a link or a page's address needs nothing written
+    per site.
+- **Each site is still a source of its own:** its own id, pace, settings, report and published
+  package. The release job packs the family's code into each.
+- **Where data can't say it, a small `site.js`:** its default export is a function like `open`,
+  handed the family's own calls as a third argument, and it answers only the calls it replaces.
+  It's held to the same lint and the same tester.
+- **Cases:** the family's cases run for each site with that site's values put in. A site adds
+  recordings of its own only where its answers differ in shape.
+
+Points:
+
+- **S10.1** A site of a family is a manifest, plus a `site.js` only for calls its values can't
+  express. The report counts the calls a site replaces.
+- **S10.2** The family's cases pass for the site with its own values.
+- **S10.3** The site passes `live` by itself. A family's pass proves nothing about a site.
+
+## Continuity
+
+People have galleries from the sources that exist today. A source that replaces one must find
+them, and never make them a second time.
+
+```ts
+interface Continuity {
+  pageKey?: string;    // the template of its stored pages' keys, where it isn't the library's
+  moves?: boolean;     // it has `moved(ref, kept)` for refs kept under an older form
+}
+```
+
+- **The stored page key** is how a stored page is found again and skipped. The library's own is
+  `{id}://{ref}/{n}.{ext}`, where a ref with a `shape` is written as its parts in order, with a
+  slash between them. An existing
+  source declares the template its galleries already use. A key always ends `/{n}.{ext}`: the
+  page's number in its work or chapter, and the picture's real type.
+- **`moved(ref, kept)`** answers today's ref for a gallery kept under an older form, or `null`.
+  It's a plain function with no request. The library runs it once over that source's galleries.
+
+Points:
+
+- **S9.1** `id` is today's source key, as it is.
+- **S9.2** Refs are the refs today's galleries are kept under, character for character.
+- **S9.3** Where an older form of ref exists, `moved` gives today's for it.
+- **S9.4** Stored pages are found: `continuity.pageKey` makes the keys today's galleries have.
+- **S9.5** What a later call needs and a gallery keeps today (a token, a key in its address) is
+  read from where it's kept today.
+- **S9.6** `derive` reads each shape today's galleries keep, as its site's continuity sheet lists
+  them ([model.md](model.md)).
+
+These hold from the first gallery a rebuilt source stores.

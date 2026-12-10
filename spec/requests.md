@@ -1,0 +1,228 @@
+# Requests, site pages, pictures and accounts
+
+Points **S4** (requests), **S5** (site pages), **S6** (pictures) and **S7** (accounts and
+settings).
+
+## Requests
+
+Every request a source makes goes through **the gate**: the library's host half, which decides
+when it's sent ([traffic.md](traffic.md)) and holds it to the rules below whatever the code asks
+([host.md](host.md), L1).
+
+### What a request may be
+
+| | Allowed |
+|---|---|
+| Method | `GET`, or `POST` with no body, a JSON body or a form |
+| Where | A declared host, over `https`. A redirect only to another declared host. Never a private or loopback address |
+| Headers a source sets | `accept`, `x-requested-with`, `range`. The body's `content-type` follows from `json` or `form` |
+| Headers the manifest declares | `referer` and `origin`, by host |
+| Headers no one sets | `cookie` and `authorization`: the gate attaches the session and the key itself |
+| Reading part of a file | `range`, by bytes. The answer says the whole file's length |
+| What comes back | Text, JSON or bytes, the status, the final address, and these headers: `content-type`, `content-length`, `content-range`, `last-modified`, `retry-after`, plus any the host's rule names in `sees` |
+
+### What a host's rule declares
+
+```ts
+interface HostRule {
+  host: HostPattern;
+  referer?: Address;                  // sent as `Referer` on every request to it
+  origin?: string;                    // sent as `Origin`
+  session?: boolean;                  // its requests carry the site's session. Left out: they carry none
+  as?: 'browser' | 'client';          // whose name its requests carry. Left out: a browser's
+  retry?: { on: number[]; wait: number; times: number };
+  sees?: string[];                    // answer headers the source may also read
+}
+```
+
+- **`referer` and `origin` are declared, never set on a request.** A browser forbids a page from
+  setting either, so the extension can send them only by a rule per host. Declared that way, both
+  hosts send the same. One value per host: a `referer` that changes with each request can't be
+  said in 1.0.
+- **`session`** says the site's cookies go with requests to this host. Which session that is
+  depends on where the source runs: in Shiori Desktop the sources' own, signed in there; in the
+  extension the person's own browser's. A host that must be sent none (a picture server, an API
+  that refuses cookies) leaves it out.
+- **`as`** says whose name a request carries. `browser` is a browser's. `client` is the app's own
+  name and version, for an API whose rules ask a client to say who it is and never to pose as a
+  browser.
+- **`retry`** names statuses worth another try after a wait, in milliseconds, for a host known to
+  fail a first try. It's data so that a source never waits by itself. (Failures of the network,
+  timeouts and 5xx are retried by the library for every source.)
+
+Points:
+
+- **S4.1** Every request goes through `h.fetch`, `h.picture`, `h.page` or `h.tell`. There's no
+  other way out, and the source doesn't look for one.
+- **S4.2** A source sets only `accept`, `x-requested-with` and `range`.
+- **S4.3** What the manifest declares for a host is what its recorded requests carried, no more
+  and no less. A `referer` declared and not needed is taken out.
+- **S4.4** A source never waits and never asks twice by itself, bar one more try after dropping
+  something it had cached (a stale address, old rules).
+- **S4.5** A source never evaluates text a site sent. It reads the values it needs out of a
+  script as text.
+- **S4.6** Rules a site ships as a script and changes at will (which server holds which file)
+  are fetched when needed and kept a short while in `h.cache`. They're never written into the
+  source.
+
+### What an answer means
+
+The library reads a code from every answer ([traffic.md](traffic.md), Errors). What it can't know
+by itself, the manifest declares:
+
+```ts
+interface Sign {
+  is: 'throttled' | 'banned' | 'quota' | 'sign-in' | 'check' | 'not-found' | 'unavailable';
+  on?: HostPattern[];                 // left out: every declared host
+  status?: number | number[];
+  header?: string;                    // the answer has this header…
+  value?: string;                     // …holding this text
+  text?: string;                      // the answer's text holds this
+  empty?: true;                       // the answer has no body
+  redirect?: string;                  // it redirects to an address this pattern fits
+  wait?: number | { header: string }; // for `throttled`: seconds to hold, or the header that says
+}
+```
+
+Every condition a sign gives must hold. Signs are tried in order, before the library's own
+reading. A sign with `redirect` is how a redirect can be a signal: the request is answered as the
+sign says, and the redirect is never followed.
+
+- **S4.7** What a throttle, a ban, a used-up quota and a browser check look like on this site is
+  declared in `signs`, wherever a reference or the site's own answers show it.
+
+## Site pages
+
+Some sites can be asked only by their own page: the page signs each request, or it earns a token
+from a check, or a check passes only in a real page. A source for such a site declares the page,
+and stays a package like any other.
+
+```ts
+interface SitePage {
+  name: string;
+  url: Address;                       // the page to open, on a declared host
+  run?: string;                       // the function of `page.js` to run in it
+  at?: 'start' | 'ready';             // before the page's own scripts, or once it has loaded
+  routes?: string[];                  // what `h.page(name, route)` may ask of it
+  earns?: 'session' | Token;
+}
+
+interface Token {
+  from: string;                       // the route of `page.js` that answers the token
+  param?: string;                     // sent as this parameter…
+  header?: string;                    // …or as this header
+  on: HostPattern[];                  // on requests to these hosts
+  refused: number[];                  // the statuses that say the token is no longer good
+}
+```
+
+There are three uses, and a page may have more than one:
+
+- **A page that asks for the source** (`run`, `routes`). `h.page(name, route, value)` sends plain
+  values to the function `run` names and gets plain values back. The function runs in the site's
+  page, in the page's own world, and uses the site's own client to ask.
+- **A page that earns a token** (`earns` as a `Token`). The library asks the page for the token,
+  sends it on every request to the hosts named, and when one is refused drops it, earns it once
+  more and tries once more. A second refusal is the `check` error. The source never sees the
+  token.
+- **A page that earns a pass** (`earns: 'session'`). Where a request meets a `check` sign, the
+  library opens the page on the same session, waits for it to load clear of the check, and tries
+  the request once more. Still checked, it's the `check` error.
+
+What holds for all three:
+
+- **A request through a page is a request.** The source takes its turn at the gate before the
+  page sends it, so it counts against the same budget.
+- **A check that needs a person** is the `check` error. The host shows the page to the person
+  and resumes what waited once it passes ([host.md](host.md), H3).
+- **`page.js` is handed a channel when the host puts it in the page,** and answers only what
+  comes over it. It never decides whom to trust by looking at an origin.
+- **In replay** no page exists. The recorder keeps each exchange with a page (what was sent,
+  what came back) and replay answers from those. `page.js` itself is proved only by `live`.
+
+Points:
+
+- **S5.1** `page.js` serves the routes its manifest lists and refuses any other.
+- **S5.2** A source uses the site's own client and never a copy of it. No signer, table or key
+  is copied out of a site's code where a site page can make the request, and a site's own
+  scrambling of its data is read through a site page, never by a decoder carried in the source.
+- **S5.3** Every exchange with a site page is recorded, and the source's cases replay from them.
+- **S5.4** `page.js` passes `live` against the real site.
+
+A reference client that copies a site's signer gives the addresses to ask. It never gives the
+method. The lint flags what looks like a copy (long tables of constants, text that looks like a
+key, a use of `crypto.subtle`), and a flagged source waits for the owner's look.
+
+## Pictures
+
+- **S6.1** A picture is stored as the site served it, never encoded again, and it's the site's
+  full-quality file wherever the site serves a reduced one too.
+- **S6.2** A scrambled picture is put back with `h.arrange` and comes out the same picture,
+  pixel for pixel.
+- **S6.3** Where the site offers a picture in several formats, the source never picks JXL.
+
+A picture's type is read from its bytes, never from its address or the header the site sent
+(L4.1). AVIF is stored as served. What the person may choose between (the original or a lighter
+file) is one of the source's `settings`, with the best as its default.
+
+## Accounts
+
+```ts
+interface Auth {
+  kind: 'window' | 'cookies' | 'key';
+  unlocks: ('all' | 'adult' | 'bought' | 'original' | 'limits')[];
+  page?: Address;                     // `window`: the site's own sign-in page
+  cookies?: string[];                 // `window`, `cookies`: the domains signing out clears
+  asks?: string[];                    // `cookies`: the names of the cookies to paste
+  key?: {                             // `key`: how the key is sent
+    setting: string;                  // the `secret` setting that holds it
+    header?: string;                  // as this header…
+    param?: string;                   // …or as this parameter
+    format?: string;                  // around the key: "Key {key}"
+    on: HostPattern[];
+  };
+}
+```
+
+| `kind` | How the person signs in |
+|---|---|
+| `window` | On the site's own sign-in page, in a window of Shiori Desktop. Its cookies are kept on the sources' session |
+| `cookies` | By pasting the named cookies, for a site whose sign-in page can't be used in such a window |
+| `key` | By entering an API key the site gave them |
+
+- A source with no `auth` has no sign-in.
+- **Sign-in is offered only for what it unlocks:** `all` (the site shows nothing signed out),
+  `adult` (adult or hidden titles), `bought` (bought, rented or members' chapters), `original`
+  (the original-quality file) or `limits` (higher limits). Never for comments, follows or
+  anything else the app doesn't use.
+- Signing in happens in Shiori Desktop. In the extension a source's requests carry whatever the
+  person's browser is signed in to, and there's nothing to do.
+- The library provides the window, the storing, the "signed in as" line and signing out. The
+  source writes `account()` and nothing else.
+
+Points:
+
+- **S7.1** `auth.unlocks` names at least one thing, and each is something the source gives.
+- **S7.2** `account()` answers who is signed in, or `null` for no one, in one request.
+- **S7.3** A source never asks for, reads or sends a cookie, a password or a key.
+- **S7.4** What needs a sign-in and hasn't one fails as `sign-in`, never as `changed` or as an
+  empty answer.
+
+## Settings
+
+```ts
+interface Setting extends Named {
+  id: string;
+  kind: 'toggle' | 'one' | 'many' | 'text' | 'secret' | 'number';
+  options?: (string | (Named & { id: string }))[];
+  default?: Json;
+  min?: number; max?: number;         // `number`
+}
+```
+
+A source ships no screen of its own. What it lets the person choose (a server, a quality, a
+language, a key) is declared, the app draws it with its own controls, the library stores it, and
+the source reads it with `h.setting`.
+
+- **S7.5** Everything the person can choose about a source is a declared setting, each with a
+  default that works.

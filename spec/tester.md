@@ -1,0 +1,202 @@
+# The tester
+
+How each point is proved: recordings, cases, the checks no package can change, the three modes,
+the report and the release job.
+
+The agent that writes a source also records the site's answers and writes what its cases expect.
+So a source's own cases prove little by themselves. Most of the proof is in checks the tester
+owns and runs on every source alike.
+
+## Recordings
+
+A recording is a fact about a site: a request, and what the site answered.
+
+```ts
+interface Recording {
+  request: {
+    method: 'GET' | 'POST';
+    url: Address;
+    body?: Json | string;
+    headers: Record<string, string>;   // what the source set, and what the manifest declared
+  };
+  answer: {
+    status: number;
+    url: Address;                      // the final address
+    headers: Record<string, string>;   // the ones a source may read
+    body: string;                      // the name of the file beside it
+  };
+  at: string;                          // when it was recorded
+  signedIn?: true;                     // recorded on a signed-in session
+}
+```
+
+- **They're kept by request, apart from the code that asked:** `recordings/<id>/`, one per
+  request. Every build of a source reads the same store, and a rebuild asks the site only for
+  what was never recorded.
+- **Text is real, and nothing personal stays.** Cookies, tokens, keys and account names are
+  scrubbed as a recording is written.
+- **Pictures are stand-ins:** made-up pictures of the same type and size, so no page of a work
+  is kept here. A scrambled page's stand-in is scrambled the same way.
+- **An exchange with a site page** is recorded the same way: the route, what was sent and what
+  came back.
+- The recorder trims a recording to what the cases read.
+
+## Cases
+
+A case is one call with what it needs and what it must give: `cases/<name>.json`.
+
+```ts
+interface Case {
+  call: string;                // 'list', 'item', 'pages', …
+  args: Json[];
+  asks: string[];              // the recordings it must ask for, in order
+  gives?: string;              // the file holding the whole answer it must give…
+  throws?: string;             // …or the code it must fail with
+  proves?: string[];           // the points it's offered as proof of
+}
+```
+
+- A case asks for exactly the recordings it lists. One more request fails it, and so does one
+  fewer.
+- The answer is compared whole. The author reads it once and accepts it. After that any change
+  is a failure until it's accepted again.
+- A family's cases run for each of its sites, with that site's values put in.
+
+## The checks the tester owns
+
+These run on every source, over every case, and no package can switch one off. Each is the proof
+of the points beside it.
+
+| The check | Points |
+|---|---|
+| The manifest fits the schema, and its patterns are well made | S1.1, S1.6, S1.7, S1.9, S1.11, S4.7, S7.1, S7.5, S8.1, S8.3 |
+| The package's files and their lint | S1.2, S1.3, S1.5, S4.1, S4.2, S4.5, S5.1, S5.2, S7.3 |
+| Each case runs in a fresh frame, and again in a used one, with the same answer | S1.4 |
+| The fields the cases' answers fill are exactly `gives` | S1.8 |
+| Every request went to a declared host | S1.10 |
+| An item asked by its lasting ref answers that ref, at no more requests than by another | S1.12, S3.7 |
+| Every ref in every answer meets the ref rule and has a short id that meets its own | S1.13, S1.14 |
+| `reads(link(ref))` is `ref`, for every ref in every answer | S1.15 |
+| Every answer fits the model, with no empty value, no markup and no word outside its list | S2.1–S2.4 |
+| Chapter refs are unique, and volumes come after chapters | S2.5, S2.7 |
+| No request is made for a locked chapter's pages | S2.8 |
+| `extra` is within its size, and `derive(extra)` of each item answers that item with no request | S2.10, S2.11, S3.12 |
+| A list's parts move on: no item twice, and the last `next` is `null` | S3.1 |
+| A ref a list gave opens as an item, wherever a case has both | S3.2 |
+| A series' roster took no request a chapter | S3.8 |
+| A work's page count is the number of entries `pages` gave | S3.9 |
+| Every request was recorded, and every recording a case names was asked for | S3.13, S5.3 |
+| A call that fails throws a code | S3.14 |
+| The source reached for nothing outside its handles | S4.1 |
+| Each request carried what the manifest declares for its host, and nothing a source may not set | S4.3 |
+| No call waited, and none asked again by itself more than once | S4.4 |
+| A picture a call answers is the recording's, byte for byte, unless it was arranged, and none is JXL | S6.1, S6.3 |
+| An unscrambled picture is its stand-in's original, pixel for pixel | S6.2 |
+| The requests' times, on the tester's clock, keep to the pace and the buckets | S8.2 |
+| Two packages whose hosts overlap name the same `shares` | S8.4 |
+| A family's cases pass with the site's values, and the calls its `site.js` replaces are counted | S10.1, S10.2 |
+
+The rest are proved by a case (`where` points: the case shows the thing working), by `live`, or
+by the owner's look ([points.json](points.json) says which).
+
+## Verdicts
+
+Each point of a source is one of:
+
+| Verdict | Meaning |
+|---|---|
+| `pass` | Proved |
+| `fail` | Disproved |
+| `untested` | Nothing proves it yet. It counts as lacking |
+| `n/a` | The site hasn't the thing. It needs a reason and its evidence in the manifest's `na` |
+
+- **The list of points is the spec's, never the manifest's.** A thing a source leaves out isn't
+  skipped: its points show as `untested` until they pass or are marked `n/a` with a reason.
+- **A source is done** when no point it owes is `fail` or `untested`, and nothing waits for the
+  owner.
+- **Only three things wait for the owner:** a `required` point marked `n/a`, anything the
+  manifest declares that no case proves, and code the lint flags as a possible copy of a site's
+  client (S5.2). The release job stops on each until the owner has recorded their acceptance in
+  `accepted.json`, the one file only they edit.
+  - A `where` point the site lacks is `n/a` with its evidence, listed, and the release goes on.
+  - A release lists every `n/a` that's new since the last, so the owner can send any back.
+
+## The three modes
+
+- **`replay`** is offline, over the recordings. It runs on every change.
+  - It runs where sources run: a walled frame in a headless browser, against the library's host
+    half itself. One browser a run, a fresh frame a case.
+  - The gate runs on a clock the tester owns, so pace, turns and back-off are checked without
+    waiting.
+  - So what passes replay is what runs: the same parser, the same handles, the same scheduler.
+- **`live`** asks the real site once, by hand, in a host's runner started for development
+  ([host.md](host.md)). It checks every point that can be checked live, that the recordings still
+  look like what the site answers, and it lists every host an answer named.
+- **`bench`** is a short timing run at the declared pace, by hand: one list's part, one item,
+  one chapter or about 30 pages. It never pushes a site, and it never fails a source. Its numbers
+  stay in this repository (`bench.json`, beside the package) and are never packed.
+
+### The budget of live requests
+
+Writing a source is a loop of asking the site. So the recorder counts: **60 live requests for a
+build of a source**, and it stops when they're spent. Everything already recorded is free.
+
+- A look at the site while researching goes through the recorder too, and counts.
+- The number is this repository's, and only the owner changes it.
+- Requests go out at the source's declared pace, never faster.
+
+## The report
+
+`report.json` is the tester's verdict on one version of one source.
+
+```ts
+interface Report {
+  spec: string;                        // "1.0"
+  id: string;
+  version: number;
+  made: string;                        // when
+  mode: 'replay';
+  points: Record<string, {
+    is: 'pass' | 'fail' | 'untested' | 'n/a';
+    why?: string;                      // a failure's reason, or an n/a's
+    evidence?: string;                 // an n/a's
+  }>;
+  gives: string[];                     // the model's fields it fills
+  replaces?: string[];                 // a family's site: the calls its `site.js` replaces
+  live?: {
+    at: string;                        // when the site was last asked
+    current: boolean;                  // whether that run was against this version's code
+  };
+}
+```
+
+- **The published report is the release job's own.** The job runs the lint and replay itself and
+  writes the report into the package. A report an author made is for the author, and nothing
+  trusts it.
+- **The live record is the author's:** `live.json`, committed with the package, since a live run
+  is made by hand. It carries its date, the hash of the files it ran against, its verdicts and
+  the hosts the answers named. The job copies its date into the report and says whether the code
+  has changed since.
+- The app shows the report in the source's own settings, by point, in plain words, with "checked
+  against the site on …". Replay proves the parser, not the site, so nothing there reads as
+  "works today".
+
+## The release job
+
+The one way a package is made.
+
+1. It reads the manifest against the schema and lints the files.
+2. It replays every case and runs every check above.
+3. It stops where a point owed is `fail` or `untested`, where something waits for the owner, or
+   where there's no live record.
+4. It packs `source.js` with the helpers it uses (and its family's code), and computes
+   `version`, `calls`, `needs` and `sourceHash` ([package.md](package.md)).
+5. It writes the package under `packages/<id>/<version>/` and the index beside them
+   ([host.md](host.md)), all into one folder.
+6. It lists what's new for the owner: each new `n/a`, and each host pattern a source didn't
+   reach before.
+
+- A host loads packages from that folder, or from the address it's later published at, and from
+  nowhere else, bar a development start that says so.
+- When the helpers change, every package is packed again, so no two sources read a date or a
+  language differently.

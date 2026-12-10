@@ -1,0 +1,167 @@
+# The model
+
+Points **S2**. The shapes a source answers in, for every kind of site.
+
+A source answers in these shapes and nothing else. The helpers turn a site's own words into them
+(a language's name into its code, "3 hours ago" into seconds, a status in any language into the
+model's word), so `source.js` mostly picks values out of a page and hands them to a helper. The
+library's host half then checks every answer against this file before the app sees it (L3).
+
+**Draft until the calibration ends, then frozen.** From the freeze a field or a word can be
+added. None is renamed, retyped or removed.
+
+## An item
+
+A work or a series. Every field but `ref` and `title` is optional, and **a field the site doesn't
+give is left out**.
+
+```ts
+interface Item {
+  ref: string;                               // its lasting ref (package.md, Refs)
+  title: Text;                               // by language
+  altTitles?: { lang?: Lang; text: string }[];
+  description?: Text;                        // plain text; paragraphs split by a blank line
+  cover?: Picture;
+  people?: { name: string; roles?: Role[] }[];
+  tags?: { kind: TagKind; name: string }[];
+  category?: Category;
+  rating?: Rating;
+  status?: 'ongoing' | 'completed' | 'hiatus' | 'cancelled';
+  years?: { start?: number; end?: number };
+  posted?: Seconds;                          // a work: when it was posted. A series: its first release
+  updated?: Seconds;                         // the site's own "last updated"
+  language?: Lang;                           // the language it's served in
+  original?: Lang;                           // the language it was made in
+  counts?: { pages?: number; chapters?: number; volumes?: number };
+  direction?: 'rtl' | 'ltr' | 'vertical';    // the reader's first setting for it
+  schedule?: Weekday[];                      // 'mon' … 'sun'
+  links?: { site: string; id?: string; url: Address }[];        // its page on other sites
+  related?: { ref: string; relation: Relation; title?: string }[];
+  uploader?: string;
+  chapters?: Chapter[];                      // a series, where the item's own answer lists them
+  pageHints?: { width: number; height: number }[];              // a work, where its answer has them
+  thumbs?: boolean;                          // a work whose pages have thumbnails (calls.md)
+  stats?: Stats;                             // for a card in Browse. Never stored as a field
+  extra?: Json;                              // what the source keeps of its own answer
+}
+
+interface Chapter {
+  ref: string;
+  kind?: 'volume';                           // a release of its own, listed apart from chapters
+  number?: number;                           // the site's own number, decimals kept (23.5)
+  volume?: number;                           // the volume an ordinary chapter belongs to
+  title?: string;
+  posted?: Seconds;
+  groups?: string[];                         // who released it
+  language?: Lang;
+  pages?: number;                            // where the list itself says
+  lock?: { kind: LockKind; freeAt?: Seconds };
+  thumbnail?: Picture;
+  extra?: Json;
+}
+
+type Text     = string | Record<Lang, string>;
+type Seconds  = number;                      // since 1970, UTC
+type Picture  = Address | Json;              // an address the library fetches, or a value for `cover()` / `page()`
+type Role     = 'story' | 'art' | 'author' | 'original' | 'translator';
+type TagKind  = 'tag' | 'tag:female' | 'tag:male' | 'tag:mixed' | 'genre' | 'theme' | 'demographic'
+              | 'format' | 'parody' | 'character' | 'group' | 'cosplayer' | 'magazine' | 'publisher'
+              | 'event' | 'location' | 'other';
+type Category = 'manga' | 'doujinshi' | 'manhwa' | 'manhua' | 'novel' | 'artist cg' | 'game cg'
+              | 'image set' | 'cosplay' | 'western' | 'asian porn' | 'anime' | 'misc';
+type Rating   = 'safe' | 'suggestive' | 'erotica' | 'pornographic';
+type Relation = 'similar' | 'translation' | 'newer' | 'older' | 'prequel' | 'sequel' | 'other';
+type LockKind = 'paid' | 'rental' | 'sign-in' | 'early' | 'external';
+type Stats    = { score?: number; votes?: number; favourites?: number; views?: number; rank?: number };
+```
+
+**A card** is an item as a list or a search gives it: the same shape, with whatever of it the
+list's own answer carries. It needs `ref` and `title`.
+
+## What the fields mean
+
+- **`title` and `description` are by language.** `{ en: '…', ja: '…', 'ja-Latn': '…' }`, where
+  `ja-Latn` is Japanese in Latin letters. Plain text stands for one title in the language
+  `defaults.title` names, or in no known language where it names none. The app picks which to
+  show and makes its own short title.
+- **`people` carry roles.** `story`, `art`, `author` (made it, with no more said), `original`
+  (made the work this one is drawn from) and `translator`. A person the site gives no role has
+  none.
+- **`tags` have kinds.** A source that knows a tag's kind says it. The app parses nothing out of
+  a name.
+- **`category` says what kind of work it is or where it comes from.** There's no "webtoon"
+  category: a webtoon is a `manhwa` (or whatever its origin is) with the format tag `long strip`
+  and the direction `vertical`.
+- **`related`** names other items of the same source:
+  - `similar`: the site recommends it beside this one;
+  - `translation`: the same work in another language. A source leaves the item itself out;
+  - `newer`, `older`: another upload of the same work;
+  - `prequel`, `sequel`: story order;
+  - `other`: anything else. The site's own word stays in `extra`.
+- **`pageHints` give a page's shape, never its size.** They're for laying pages out before they
+  load. A source answers the site's numbers as they are (a thumbnail's will do), and nothing
+  reads them as pixels.
+- **`lock`** marks a chapter the person can't open now: `paid`, `rental`, `sign-in` (free once
+  signed in), `early` (paid now, free later) or `external` (read on another site).
+  - `freeAt` is a hint for when to look again. A chapter opens when the source's list says so,
+    never because a time has passed. So a date known only to the day is fine.
+- **`stats`** change all the time, so they're for a card in Browse only. Nothing stores them as
+  fields. A source that wants them later keeps them in `extra`.
+- **`extra`** is the source's own bag: what it needs to read its answer again. The raw answer
+  where that's small, else the values it took, in the site's own terms. At most 128 KB as JSON.
+  - It's handed back to the source as `kept` with every later call on the item ([calls.md](calls.md)),
+    so what the site needs beside the ref (a token) lives here.
+  - A card may carry a small one, for what opening the item needs.
+
+## What's never in an answer
+
+- **S2.1** Every answer fits the shapes above. (A field the library doesn't know is dropped, not
+  refused: L3.2.)
+- **S2.2** Absence is absence. No empty text, no empty list, no `0` for a count the site doesn't
+  give, no "unknown", "N/A" or "-", and no guess.
+- **S2.3** Text is text. No markup and no character entities: `<b>`, `&amp;` and `&#39;` are read
+  into what they stand for before the answer leaves.
+- **S2.4** Languages are codes, times are seconds, and every word that comes from a list above is
+  one of that list's.
+
+## Chapters
+
+- **S2.5** A series lists every chapter the site lists, each with a ref of its own, no ref twice.
+- **S2.6** `number` is the site's own chapter number as a number, decimals kept. Where the site
+  gives none and the name plainly holds one, the helper reads it from the name. Else it's left
+  out.
+- **S2.7** A volume the site publishes as a release of its own is a chapter with `kind: 'volume'`,
+  listed after the chapters. `volume` is another thing: the volume an ordinary chapter belongs
+  to.
+- **S2.8** A chapter the person can't open is listed with its `lock`, never hidden, and its pages
+  are never asked for.
+- **S2.9** A chapter the site lists before it's out is left out. No one can open it by any
+  means, which makes it a different thing from a locked one.
+
+## Kept, and `derive`
+
+A gallery stores its item's `extra`, with the versions of the source and of the model that last
+read it. When either moves on, the library runs the source's `derive(kept)` over what's stored,
+with no request, and writes the fields the model gained. That's how an addition to the model
+reaches the galleries people already have.
+
+- **S2.10** `extra` holds what `derive` needs to answer the item again, within its size.
+- **S2.11** `derive(extra)` of an item answers that same item, field for field, and makes no
+  request.
+
+## A list of words can grow
+
+A relation, a lock kind, a tag kind, a role, a category and a status are each a list, and a later
+version may add a word to any of them. The library reads a word it doesn't know as the list's
+general one (L3.3):
+
+| List | A word it doesn't know reads as |
+|---|---|
+| relation | `other` |
+| tag kind | `other` |
+| lock kind | locked, with no kind |
+| role | a person with no role |
+| category | `misc` |
+| status | left out |
+
+So a source written against a newer version still works on a library one step behind.

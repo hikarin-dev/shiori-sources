@@ -1,0 +1,195 @@
+# The library's host half, and a host
+
+Points **L1**, **L3–L6** (the library's host half) and **H** (a host). Also: versions, the index,
+and where development runs.
+
+The host half is written once, in the public app repository, and names no site. Every host runs
+that same code, and the tester replays against it. A host supplies only the few things that
+differ by place (H).
+
+## The gate (L1)
+
+Every request passes here, and the rules hold whatever a source asks for.
+
+- **L1.1 Declared hosts only,** over `https`. A redirect is followed only to another declared
+  host, each step checked. Anything else is refused and the call fails.
+- **L1.2 Never a private, loopback or link-local address:** not as a name, and not as what a
+  name resolves to, wherever the host can tell.
+- **L1.3 Only the headers a source may set** ([requests.md](requests.md)). `cookie` and
+  `authorization` are never taken from a source.
+- **L1.4 The session and the key are attached here.** A request carries the site's session only
+  where its host's rule says so, and a key only as `auth.key` says. A source never sees either.
+- **L1.5 `referer`, `origin` and the name a request carries** are sent as the host's rule
+  declares, the same from every host.
+- **L1.6 Text is never answered from an HTTP cache.** A picture may be.
+- **L1.7 Sizes are capped:** 16 MB for text, 64 MB for a picture, and the host's own limit for an
+  archive.
+- **L1.8 A token a site page earned** is attached here and renewed here
+  ([requests.md](requests.md), Site pages).
+
+## Answers are checked (L3)
+
+- **L3.1** Every answer is checked against the model before the app takes it. One that doesn't
+  fit fails the call as `changed`.
+- **L3.2** A field the library doesn't know is dropped, never refused. So a source written
+  against a newer model still answers.
+- **L3.3** A word the library doesn't know, in a list that can grow, reads as the list's general
+  one ([model.md](model.md)).
+- **L3.4** Sizes are capped: 2,000 characters for a text, 20,000 for a description, 20,000
+  entries for a list, 128 KB for `extra`.
+- **L3.5** An address in an answer is `https`. A picture's is on a declared host.
+
+## Pictures (L4)
+
+- **L4.1** A picture's type is read from its bytes. A page of markup served with a picture's
+  status is caught here.
+- **L4.2** A picture is checked whole before it's stored: against the length the answer gave,
+  and by the way its format ends. One cut short is a failed transfer and is tried again.
+- **L4.3** A sheet holding several thumbnails is fetched once and cut here.
+- **L4.4** `arrange` draws off the main thread and encodes without loss, at the picture's own
+  size.
+- **L4.5** A picture is stored as served. Nothing is encoded again but what `arrange` made.
+
+## Reading and downloading (L5)
+
+A source answers `pages` and pictures. Everything around them is here.
+
+- **L5.1 The queue.** A download skips the pages already stored, by number, and resumes where
+  it stopped. Overwriting stores each page over its old copy: a gallery is never emptied first.
+- **L5.2 Read-ahead** stores only what's missing around the page on screen, nearest first: that
+  page, then outwards, the page after before the page before.
+- **L5.3 A series' roster comes first, whole.** Every chapter is written in one go from the
+  chapter list, each with what the list gives. Page counts the list lacks are filled in after,
+  by `pages`, nearest the chapter being read first, a failing chapter skipped. It stops if the
+  series is deleted.
+- **L5.4 An archive** is fetched with progress and unpacked here. Its pages are its pictures in
+  the natural order of their names, and their number must be the work's page count.
+- **L5.5 A locked chapter is never asked for.**
+- **L5.6 Details that cost a request a card** are asked after the cards are shown, and filled in
+  where the cards are.
+
+## Storing (L6)
+
+- **L6.1** A gallery is known by its source's `id` and its ref. One found is used, never made a
+  second time.
+- **L6.2** A gallery stores its item's `extra`, with the version of the source and of the model
+  that last read it.
+- **L6.3** A stored page's key comes from the source's template ([package.md](package.md),
+  Continuity) and ends with the page's number and the picture's real type.
+- **L6.4** When the source's or the model's version moves on, `derive` is run over what's
+  stored, with no request, and the new fields are written.
+- **L6.5** `stats` are never stored as fields.
+
+## What a host supplies (H)
+
+- **H1 A sender.** It sends what the gate hands it and nothing else: the method, the body, the
+  headers, the `referer` and `origin`, the session or none, a browser's name or the app's own. It
+  follows no redirect by itself, streams what comes back, can be stopped, and reports the
+  status, the final address and the headers.
+- **H2 Sessions.** One session for sources, apart from the app's own. A sign-in window opens on
+  it. Signing out clears the cookies of the domains the manifest names. Secrets are kept where
+  the host keeps secrets, and no source can read them.
+- **H3 Site pages.** The host opens a declared page on the sources' session, runs the named
+  function of `page.js` in the page's own world at the moment the manifest says, and hands it a
+  channel only the two share. On `check` it shows the page to the person and resumes what waited
+  once it passes. It closes a page no one has used for a while.
+- **H4 The frame** a source runs in (The wall, below).
+- **H5 Stores and reports:** where pages, galleries, settings and the traffic log are kept, and
+  where a job's progress is told.
+- **H6 Saying what it can't host.** A source whose `needs` the host can't give is listed as
+  unavailable there, with the reason. It's never run in part.
+- **H7 Checking before installing.** The host checks each file of a package against the index's
+  SHA-256 before it installs it, and asks the person again when an update reaches a host the
+  version before didn't.
+- **H8 Versions.** The host refuses a package it's too old for, and keeps the one it has running
+  (Versions, below).
+- **H9 A test of the ways out.** Each host keeps a test that tries every known way of sending
+  something from the frame. A way found later is added once.
+
+What each host can't give today is a fact about the host, kept with it, and never part of this
+spec.
+
+## The wall
+
+A source meets the same environment in every host and in the tester:
+
+- a frame of its own, on an origin of its own, never the app's;
+- one frame deeper than the walled page. The walled page hosts the source's frame and nothing
+  else, since a page's policy can't stop the page navigating itself and its parent's can;
+- nothing but what [calls.md](calls.md) lists under "What the frame offers";
+- one way out: a message port to the library's host half;
+- no sight of another source's answers, settings or keys.
+
+`page.js` runs in the site's page, which is the site's own sandbox, and is handed nothing of the
+app's but its channel.
+
+How strongly the wall is held differs by host, and the difference is deliberate:
+
+- **Where a person installs packages from an address,** the wall is real. The frame has a
+  session of its own with its network shut: every request cancelled, a proxy that leads nowhere,
+  no peer connections outside that proxy, no navigating away, no windows. A content policy is a
+  second layer that names what a source tried.
+- **Where the packages were bundled when the host was built,** the wall is a guard against
+  accident. It's there so a source that works there works everywhere, not for safety.
+
+## Versions
+
+- **`spec` is `major.minor`.** Within a major the spec only adds.
+- **A minor counts what a host must provide:** a handle, a manifest field, a rule of the host
+  half. The helpers aren't in it, since they travel inside each package. So most new sources
+  need no new host.
+- **A package that needs a newer minor than the host has** isn't installed or updated. The
+  person is offered an update of the host, and the version installed keeps running.
+- **A package of another major** is treated the same. One major is live at a time, and the index
+  says which.
+- **The model's version is the spec's.**
+
+## The index
+
+The release job writes one `index.json` beside the packages. It's the only file that ever
+changes: a package's files live under their version and are never rewritten.
+
+```ts
+interface Index {
+  format: 1;
+  spec: string;                    // the major that's live: "1"
+  made: string;                    // when, as an ISO time
+  packages: IndexEntry[];
+}
+
+interface IndexEntry {
+  id: string;
+  version: number;
+  spec: string;                    // "1.0"
+  name: string; names?: Record<Lang, string>;
+  kind: 'works' | 'series' | 'both';
+  adult: boolean;
+  languages: Lang[];
+  hosts: HostPattern[];            // every pattern it reaches, for "this update also reaches…"
+  needs: string[];
+  path: string;                    // "packages/<id>/<version>/"
+  files: Record<string, string>;   // each file's name → its SHA-256, in hex
+}
+```
+
+- Everything in an entry but `path` and `files` is copied from the published manifest, so a host
+  can list sources before it fetches any.
+- A host fetches the index, then a package's files from `path`, and checks each against `files`
+  (H7).
+- Where the index is published, and whether it's signed, isn't part of 1.0.
+
+## Where development runs
+
+The recorder, `live` and `bench` ask a real site. They run in one place only: **a host's own
+runner, started for development.**
+
+- The runner loads the package from its working folder, says plainly that it's unreleased, and
+  the tester drives it.
+- It asks the site as a person's use will: the real sender, real site pages, real sessions. The
+  owner signs in there. An agent never handles a password or a cookie.
+- It keeps a data folder of its own between runs, so a site is signed in to once and no library
+  of the owner's is touched.
+- **It's the only way anyone asks a site while writing a source.** No script of one's own, no
+  browser tool, no other sender. Each would have a pace and a session of its own, outside the
+  budget of live requests ([tester.md](tester.md)).
+- A source only one kind of host can run is developed in that host's runner.

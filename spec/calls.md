@@ -1,0 +1,222 @@
+# The calls
+
+Points **S3**. What `source.js` writes, what it's handed, and what its frame offers.
+
+## The module
+
+```js
+export default function open(h, site) {
+  return { list, search, item, pages, derive /* … */ };
+}
+```
+
+`open` is called once in a fresh frame and answers the source's calls. `h` is what the source is
+handed (below). `site` is the manifest's `site`, for a site of a family.
+
+A source keeps nothing between calls (S1.4): no variable outside a call may carry a site's
+answer from one call to the next. What's worth keeping a short while goes in `h.cache`.
+
+## The calls
+
+`next` is `null` for the first part and then the source's own cursor, any JSON. `kept` is the
+`extra` of the card or of the stored gallery the ref came from ([model.md](model.md)). Every call
+is asynchronous bar the four at the end.
+
+| Call | Answers | Owed |
+|---|---|---|
+| `list(kind, next, how?)` | `{ items: Card[], next }` | required |
+| `search(query, next, how?)` | `{ items: Card[], next }` | where the site has a search |
+| `detailsOf(cards)` | `Card[]`, in the same order | with `details: 'apart'` |
+| `item(ref, kept?)` | `Item` | required |
+| `chapters(ref, next, kept?)` | `{ items: Chapter[], next }` | a series whose `item` doesn't carry them |
+| `pages(ref, kept?)` | `Page[]` | required |
+| `page(picture)` | `PictureAnswer` | where a page isn't a plain address |
+| `cover(picture)` | `PictureAnswer` | where a cover or thumbnail isn't a plain address |
+| `thumbs(ref, next, kept?)` | `{ items: Thumb[], next }` | where the site serves a work's page thumbnails |
+| `archive(ref, kept?)` | `{ url: Address }` | where the site offers a work as one file |
+| `account()` | `{ name: string }` or `null` | with `auth` of kind `window` or `cookies` |
+| `derive(kept)` | `Item` | required |
+| `link(ref, kept?)` | an address or `null` | only where `refs.*.link` can't say it |
+| `reads(address)` | `{ ref, kept?, chapter? }` or `null`: the item's ref, and the chapter's where the address is a chapter's | only where `refs.*.reads` can't say it |
+| `shortId(ref)` | text | only where `refs.*.short` can't say it |
+| `moved(ref, kept)` | a ref or `null` | with `continuity.moves` |
+
+```ts
+interface Page  { picture: Picture; width?: number; height?: number }
+interface Thumb { page: number; picture: Picture | { picture: Picture; x: number; y: number; w: number; h: number } }
+interface How   { filters?: Record<string, Json>; sort?: string; tags?: { kind: TagKind; name: string }[] }
+```
+
+### Lists and search
+
+- `list(kind)` is asked by a kind the manifest's `lists` names. `how` arrives only where the
+  person chose a filter or an order that isn't its default.
+- A part is what the site's own page shows at once, in as few requests as the site allows.
+- `search` may be asked with an empty query and `how`: the site's list under those filters.
+- Tags the person typed arrive as `how.tags`, in the model's kinds, only where every one is a
+  kind `search.tags` names. The source turns them into the site's own syntax, in the same one
+  request.
+
+Points:
+
+- **S3.1** At least one list. Its parts move on by `next`: no part repeats an item of an earlier
+  one, and the last answers `next: null`.
+- **S3.2** A ref a list or a search gives opens as an item.
+- **S3.3** Search, where the site has one.
+- **S3.4** Filters and orders, where the site serves them in the list's or the search's own
+  request.
+- **S3.5** Tags in the search, where the site's search finds by tag in its one request.
+
+### Details on cards
+
+A card may carry more than a title and a cover: page and chapter counts, tags, a language. The
+manifest says how they're come by:
+
+| `details` | Meaning |
+|---|---|
+| left out | The list's answer carries none |
+| `inline` | The list's own answer carries them. Never a request more for them |
+| `apart` | They cost a request a card. The library shows the cards first, then asks `detailsOf` and fills them in, behind everything else on the source ([traffic.md](traffic.md)) |
+
+- **S3.6** Details on cards, where the list's answer carries them (`inline`) or the site serves
+  them at a request a card (`apart`).
+
+### Items
+
+`item` answers a work or a series, in the model's shape, with everything its own answer carries.
+
+- A series gives its chapters either in `item` (where the item's own answer lists them) or
+  through `chapters`, a part a request. The library asks every part and builds the roster: the
+  whole series appears at once, in the chapter list's own requests.
+- What the roster lacks (each chapter's page count) the library fills in afterwards by asking
+  `pages`, nearest the chapter being read first, a few at a time, behind what the person waits
+  for. A source writes nothing for it.
+
+Points:
+
+- **S3.7** `item` answers by every ref the item is reached by, and gives its lasting ref
+  (S1.12). Asked by the lasting ref it costs no more requests than by another.
+- **S3.8** A series' whole roster comes in the chapter list's own requests. Never a request a
+  chapter while listing.
+
+### Pages and pictures
+
+- `pages(ref)` answers one entry per page, in order, for a work or a chapter. Its place in the
+  list is the page's number.
+- **A picture that's a plain address needs no code.** Where a page's, a cover's or a thumbnail's
+  `picture` is an address on a declared host, the library fetches it through the source's picture
+  slots. `page` and `cover` are written only where more is needed: a picture to unscramble, an
+  address that goes stale, a transfer to report.
+- A page value that can go stale (an address with a token) is the source's to refresh: in
+  `page`, on the status that says so, it drops what it cached, asks again once, and tries once
+  more. Both requests take their turn at the gate like any other.
+- `thumbs` answers a part of a work's page thumbnails, a part being what one request of the site
+  gives. A thumbnail may be a piece of a sheet that holds several, and the library cuts it out.
+- `archive` answers the address of one file holding the whole work. The library fetches it with
+  progress, within a size limit, and reads the pages out of it in the order of their names. The
+  source makes whatever request yields that address itself.
+
+Points:
+
+- **S3.9** `pages` gives one entry per page. Where the item says a page count, it's that many.
+- **S3.10** Page thumbnails, where the site serves them.
+- **S3.11** A whole-work archive, where the site offers one.
+
+### The plain functions
+
+`derive`, `link`, `reads`, `shortId` and `moved` make no request and wait for nothing.
+
+- **S3.12** `derive`, `link`, `reads`, `shortId` and `moved` make no request.
+
+### Every call
+
+- **S3.13** A call makes the requests its case lists and no other.
+- **S3.14** A call that can't answer throws an error with one of the codes
+  ([traffic.md](traffic.md), Errors). It never answers an empty or half-made value in an error's
+  place.
+- **S3.15** Every call the source has answers against the real site, and its recordings still
+  look like what the site answers.
+
+## What a source is handed
+
+Every handle is asynchronous.
+
+```ts
+interface Handles {
+  fetch(url: Address, o?: FetchOptions): Promise<Answer>;
+  picture(url: Address, o?: { see?: number[] }): Promise<PictureAnswer>;
+  arrange(picture: PictureAnswer, moves: Move[]): Promise<PictureAnswer>;
+  page(name: string, route: string, value?: Json): Promise<Json>;
+  cache: {
+    get(key: string): Promise<Json | undefined>;
+    set(key: string, value: Json, seconds: number): Promise<void>;
+    drop(key: string): Promise<void>;
+  };
+  setting(id: string): Promise<Json>;
+  tell(url: Address, json: Json): void;
+}
+
+interface FetchOptions {
+  method?: 'GET' | 'POST';
+  json?: Json;                            // a POST's body, sent as JSON
+  form?: Record<string, string>;          // …or as a form
+  headers?: { accept?: string; 'x-requested-with'?: string; range?: string };
+  as?: 'text' | 'json' | 'bytes';         // how to read the answer. 'text' where left out
+  see?: number[];                         // statuses the source wants to see for itself
+}
+
+interface Answer {
+  url: Address;                           // the final address
+  status: number;
+  headers: Record<string, string>;        // the few a source may read (requests.md)
+  text?: string; json?: Json; bytes?: ArrayBuffer;
+  total?: number;                         // the whole file's length, for a ranged read
+}
+
+interface PictureAnswer {
+  bytes: ArrayBuffer;
+  type: string;                           // read from the bytes
+  width: number; height: number;          // read from the file's header
+  took: number;                           // milliseconds the transfer took
+  headers: Record<string, string>;
+}
+
+type Move = [x: number, y: number, width: number, height: number, toX: number, toY: number];
+```
+
+- **`fetch`** asks through the source's gate, at its pace ([traffic.md](traffic.md)). Only an
+  answer of 2xx resolves, unless its status is in `see`. Anything else throws the code the
+  library reads from the answer.
+- **`picture`** asks for a picture through the picture slots. The library types it by its bytes
+  and checks it's whole (L4).
+- **`arrange`** puts a scrambled picture back. Each move draws one rectangle of the picture as
+  served at another place, over the picture as served, so what no move covers stays where it is.
+  The result is the same size, encoded without loss, and made off the main thread.
+- **`page`** asks a site page the manifest declares ([requests.md](requests.md), Site pages).
+- **`cache`** keeps a value a short while, for this source alone, in memory only: at most an
+  hour, and little of it. It's for what a site hands out for a time (a server's address, a small
+  rules file).
+- **`setting`** answers what the person chose for one of the manifest's `settings`. A `secret`
+  is never answered: the gate sends it where the manifest says.
+- **`tell`** posts JSON to a declared host and waits for nothing: outside the pace, its failure
+  ignored, at most one for each picture the source fetched. It's for a site that asks its clients
+  to report each picture's transfer.
+
+## What the frame offers
+
+A source runs in a frame of its own ([host.md](host.md), The wall), the same in every host and in
+the tester.
+
+**It has:** the language's own built-ins, `URL` and `URLSearchParams`, `TextEncoder` and
+`TextDecoder`, `atob` and `btoa`, `crypto.subtle` and `crypto.getRandomValues`, `DOMParser`,
+`Intl`, `DecompressionStream` and `CompressionStream`, and `structuredClone`. `Date` is the
+frame's clock, which in replay is the time of the recording.
+
+**It doesn't have:** `fetch`, `XMLHttpRequest`, `WebSocket`, `EventSource`, `RTCPeerConnection`,
+`sendBeacon`, timers (`setTimeout`, `setInterval`), storage of any kind, cookies, workers, a
+canvas, or anything of a host's. A source that reaches for one fails in replay first.
+
+The helpers are packed beside the source and need none of those either: reading HTML and JSON,
+dates in any site's wording, language names to codes, chapter numbers out of names, people and
+their roles, tag kinds, a picture's size from its bytes, and the moves for common ways of
+scrambling.
