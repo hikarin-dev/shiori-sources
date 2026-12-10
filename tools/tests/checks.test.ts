@@ -1,0 +1,75 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { join } from 'node:path';
+import { bootScript, sourceScript } from '../build.ts';
+import { verdicts, waiting, type Evidence } from '../checks.ts';
+import type { Json, Manifest } from '../host.ts';
+import { nameOf } from '../store.ts';
+import { withBrowser } from '../replay/run.ts';
+import type { Case, Loaded } from '../replay/shapes.ts';
+
+// The made-up source of the tester's tests, with cases as an author would write them, run once.
+const manifest: Manifest = {
+  spec: '1.0', id: 'example', name: 'Example', home: 'https://example.org', kind: 'series', adult: false, languages: ['en'],
+  hosts: ['example.org', { host: 'api.example.org', as: 'client' }, '*.cdn.example.net'],
+  pace: { interval: 1000, images: 3, basis: { from: 'published', url: 'https://example.org/limits' } },
+  lists: ['popular'], refs: { item: { link: '{home}/title/{ref}', reads: ['{home}/title/{ref}'] } }, gives: ['description', 'cover'],
+};
+const recorded = (url: string, body: unknown): Loaded => {
+  const request = { method: 'GET' as const, url, headers: {} };
+  return { request, answer: { status: 200, url, headers: { 'content-type': 'application/json' }, body: 'in memory' }, at: '2026-03-04T05:06:07.000Z', name: nameOf(request), bytes: Buffer.from(JSON.stringify(body)).toString('base64') };
+};
+const urls = { one: 'https://api.example.org/list/popular?page=1', two: 'https://api.example.org/list/popular?page=2', a1: 'https://api.example.org/title/a1' };
+const recordings = [
+  recorded(urls.one, { titles: [{ id: 'a1', name: 'First' }, { id: 'b2', name: 'Second' }], more: true }),
+  recorded(urls.two, { titles: [{ id: 'c3', name: 'Third' }], more: false }),
+  recorded(urls.a1, { id: 'a1', name: 'First', summary: 'About the first.' }),
+];
+const named = (url: string) => nameOf({ method: 'GET', url });
+const cases: Case[] = [
+  { name: 'list-1', call: 'list', args: ['popular'], asks: [named(urls.one)], gives: 'x' },
+  { name: 'list-2', call: 'list', args: ['popular', 2], asks: [named(urls.two)], gives: 'x' },
+  { name: 'item', call: 'item', args: ['a1'], asks: [named(urls.a1)], gives: 'x' },
+  { name: 'gone', call: 'item', args: ['gone'], asks: [], throws: 'not-found' },
+];
+const answers = new Map<string, Json>([
+  ['list-1', { items: [{ ref: 'a1', title: 'First' }, { ref: 'b2', title: 'Second' }], next: 2 }],
+  ['list-2', { items: [{ ref: 'c3', title: 'Third' }], next: null }],
+  ['item', { ref: 'a1', title: 'First', description: 'About the first.', extra: { id: 'a1', name: 'First', summary: 'About the first.' } }],
+]);
+
+async function evidence(more: Case[] = [], m: Manifest = manifest): Promise<Evidence> {
+  const dir = join(import.meta.dirname, 'fixtures/example');
+  const [boot, source] = await Promise.all([bootScript(), sourceScript(dir)]);
+  const all = [...cases, ...more];
+  const out = await withBrowser((run) => run({ mode: 'replay', boot, source, manifest: m, recordings, cases: all }));
+  return { pkg: { id: 'example', dir, manifest: m, cases: all }, out, answers, recordings, lint: [], others: [], accepted: [] };
+}
+
+test('one verdict per point of the spec: what the cases prove passes, what nothing proves is untested', async () => {
+  const e = await evidence();
+  const all = verdicts(e);
+  const is = (id: string) => all[id]!.is;
+  for (const id of ['S1.1', 'S1.4', 'S1.12', 'S1.13', 'S1.14', 'S2.1', 'S2.2', 'S2.11', 'S3.2', 'S3.12', 'S3.13', 'S3.14', 'S4.4', 'S8.2', 'S8.4']) assert.equal(is(id), 'pass', `${id}: ${all[id]!.why}`);
+  assert.equal(is('S3.1'), 'untested', 'parts move on and the last is null, but no case is offered as its proof');
+  assert.match(all['S1.8']!.why!, /in `gives` and filled by no case: cover/);
+  assert.deepEqual([is('S3.9'), is('S6.1'), is('S3.15'), is('S1.10')], ['untested', 'untested', 'untested', 'untested'], 'S1.10 also needs a run against the site');
+  assert.deepEqual([is('S9.1'), is('S10.1'), all['S9.1']!.why], ['n/a', 'n/a', 'no one has galleries from it yet']);
+  assert.equal(Object.keys(all).length, 74, 'every point a source owes has a verdict');
+  assert.deepEqual(waiting(e, all), []);
+});
+
+test('a source that keeps something between calls, a case that proves a point, and a point marked not applicable', async () => {
+  const kept: Case = { name: 'counts', call: 'item', args: ['counts'], asks: [], gives: 'x' };
+  const proving = cases.map((c) => (c.name === 'list-2' ? { ...c, proves: ['S3.1'] } : c));
+  const e = await evidence([kept], { ...manifest, na: { 'S3.3': { reason: 'the site has no search', evidence: 'https://example.org/' }, 'S3.9': { reason: 'made up', evidence: 'none' } } });
+  e.pkg.cases = [...proving, kept];
+  e.answers.set('counts', { ref: 'counts', title: 'call 1' });
+  const all = verdicts(e);
+  assert.deepEqual([all['S1.4']!.is, all['S1.4']!.why], ['fail', 'counts answers otherwise in a used frame']);
+  assert.equal(all['S3.1']!.is, 'pass');
+  assert.deepEqual(all['S3.3'], { is: 'n/a', why: 'the site has no search', evidence: 'https://example.org/' });
+  assert.deepEqual(waiting(e, all), ['S3.9 is required and marked not applicable: made up'], 'a required point marked not applicable waits for the owner');
+  e.accepted = ['S3.9'];
+  assert.deepEqual(waiting(e, all), []);
+});
