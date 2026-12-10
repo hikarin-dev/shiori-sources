@@ -1,0 +1,3 @@
+# Every file keeps LF line endings on every machine: the release job hashes the packages' files,
+# and a line ending changed on checkout would change the hash.
+* text=auto eol=lf
