@@ -4,7 +4,7 @@ Points **S2**. The shapes a source answers in, for every kind of site.
 
 A source answers in these shapes and nothing else. The helpers turn a site's own words into them
 (a language's name into its code, "3 hours ago" into seconds, a status in any language into the
-model's word), so `source.js` mostly picks values out of a page and hands them to a helper. The
+model's word), so `source.ts` mostly picks values out of a page and hands them to a helper. The
 library's host half then checks every answer against this file before the app sees it (L3).
 
 **Draft until the calibration ends, then frozen.** From the freeze a field or a word can be
@@ -68,8 +68,10 @@ type TagKind  = 'tag' | 'tag:female' | 'tag:male' | 'tag:mixed' | 'genre' | 'the
               | 'format' | 'parody' | 'character' | 'group' | 'cosplayer' | 'magazine' | 'publisher'
               | 'event' | 'location' | 'other';
 type Category = 'manga' | 'doujinshi' | 'manhwa' | 'manhua' | 'novel' | 'artist cg' | 'game cg'
-              | 'image set' | 'cosplay' | 'western' | 'asian porn' | 'anime' | 'misc';
-type Rating   = 'safe' | 'suggestive' | 'erotica' | 'pornographic';
+              | 'image set' | 'cosplay' | 'western' | 'anime' | 'misc'
+              | string;                      // …or a word the source declares (below)
+type Rating   = 'safe' | 'suggestive'
+              | string;                      // …or a word the source declares, ranking above these
 type Relation = 'similar' | 'translation' | 'newer' | 'older' | 'prequel' | 'sequel' | 'other';
 type LockKind = 'paid' | 'rental' | 'sign-in' | 'early' | 'external';
 type Stats    = { score?: number; votes?: number; favourites?: number; views?: number; rank?: number };
@@ -112,6 +114,26 @@ list's own answer carries. It needs `ref` and `title`.
   - It's handed back to the source as `kept` with every later call on the item ([calls.md](calls.md)),
     so what the site needs beside the ref (a token) lives here.
   - A card may carry a small one, for what opening the item needs.
+
+## Categories and ratings a source declares
+
+The app ships the categories and ratings written out above, and no other. The rest exist only
+once a source that offers them is installed: the source declares the word in its manifest
+(`words`, [package.md](package.md)), and its answers may then carry it.
+
+| List | Word | Name | Ranks |
+|---|---|---|---|
+| category | `asian porn` | Asian Porn | |
+| rating | `erotica` | Erotica | above `suggestive` |
+| rating | `pornographic` | Pornographic | above `erotica` |
+
+- **This table is where such a word is spelled.** A source declares a word of this table, by its
+  spelling and its name here, so every source says one thing one way. A word no source has
+  needed yet is added here first.
+- **The words stay what they were.** Nothing about what a category or a rating means changes.
+  Only where the word is written changes: in the sources that bring it, never in the app.
+- A chapter's `lock.kind` is always written by a source. Read by a library that doesn't know
+  the kind, the lock has none.
 
 ## What's never in an answer
 
@@ -163,5 +185,8 @@ general one (L3.3):
 | role | a person with no role |
 | category | `misc` |
 | status | left out |
+
+A rating isn't in this table: one the library doesn't know, and the source didn't declare,
+doesn't fit.
 
 So a source written against a newer version still works on a library one step behind.

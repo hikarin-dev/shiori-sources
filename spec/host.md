@@ -38,6 +38,8 @@ Every request passes here, and the rules hold whatever a source asks for.
 - **L3.4** Sizes are capped: 2,000 characters for a text, 20,000 for a description, 20,000
   entries for a list, 128 KB for `extra`.
 - **L3.5** An address in an answer is `https`. A picture's is on a declared host.
+- **L3.6** The library's own code holds only the categories and ratings the app ships. One a
+  source declares is known for that source's answers, with the name to show for it.
 
 ## Pictures (L4)
 
@@ -90,7 +92,7 @@ A source answers `pages` and pictures. Everything around them is here.
   it. Signing out clears the cookies of the domains the manifest names. Secrets are kept where
   the host keeps secrets, and no source can read them.
 - **H3 Site pages.** The host opens a declared page on the sources' session, runs the named
-  function of `page.js` in the page's own world at the moment the manifest says, and hands it a
+  function of `page.ts` in the page's own world at the moment the manifest says, and hands it a
   channel only the two share. On `check` it shows the page to the person and resumes what waited
   once it passes. It closes a page no one has used for a while.
 - **H4 The frame** a source runs in (The wall, below).
@@ -120,7 +122,7 @@ A source meets the same environment in every host and in the tester:
 - one way out: a message port to the library's host half;
 - no sight of another source's answers, settings or keys.
 
-`page.js` runs in the site's page, which is the site's own sandbox, and is handed nothing of the
+`page.ts` runs in the site's page, which is the site's own sandbox, and is handed nothing of the
 app's but its channel.
 
 How strongly the wall is held differs by host, and the difference is deliberate:

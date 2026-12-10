@@ -19,6 +19,14 @@ against and (from P2) the tools that test and pack them. Nothing here ships insi
 The plan this follows is `plans/source-spec.md` in the app's checkout. The phases (P1, P2, …) are
 that plan's.
 
+## How it is written
+
+Everything here is TypeScript, run by Node as it stands (Node 24 or later: no build step for tools or tests).
+
+- `npm install` once, for the type checker, the bundler and the browser driver.
+- `npm test` runs the helpers' and the tools' own tests. `npm run typecheck` checks every file.
+- The library's host half lives in the app's repository (`src/sources/` of the checkout this folder sits in). `lib/host.ts` is the one file that reaches it.
+
 ## Rules of this repository
 
 - **The spec, the helpers and the tools name no site.** Sites are named only in `packages/`,

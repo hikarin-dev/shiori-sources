@@ -9,24 +9,30 @@ One folder, `packages/<id>/`, written by an author:
 | File | What it is | Needed |
 |---|---|---|
 | `manifest.json` | Everything that can be said as data. Strict JSON, so a host and the tester read it without running code | always |
-| `source.js` | The site's own parsing: one module, written against what it's handed and the helpers ([calls.md](calls.md)) | always, bar a site of a family |
-| `site.js` | For a site of a family: the few calls it must replace (Families) | only where data can't say it |
-| `page.js` | Functions that run inside the site's own page ([requests.md](requests.md), Site pages) | only for a source that declares `pages` with `run` |
+| `source.ts` | The site's own parsing: one module, written against what it's handed and the helpers ([calls.md](calls.md)) | always, bar a site of a family |
+| `site.ts` | For a site of a family: the few calls it must replace (Families) | only where data can't say it |
+| `page.ts` | Functions that run inside the site's own page ([requests.md](requests.md), Site pages) | only for a source that declares `pages` with `run` |
 | `cases/` | The source's own cases ([tester.md](tester.md)) | always |
 | `NOTES.md` | What was learned about the site: the references read, with their addresses, and what's odd | always |
 | `live.json` | The record of the last run against the real site ([tester.md](tester.md)) | before its first release |
 
-`capture.js` is a reserved name (the spec's README says why).
+`capture.ts` is a reserved name (the spec's README says why).
+
+**Code is written in TypeScript,** against the library's own types: the model, the manifest and
+the handles are the same declarations the library reads answers with. So a source that answers
+the wrong shape fails the type check, before anything runs. Only what Node can run as it stands
+is used (no `enum`, no `namespace`), and an import names its file in full: `'../../lib/index.ts'`.
 
 What reaches a host is **the published package**, made by the release job alone
-([tester.md](tester.md)): the manifest with a few fields the job computes, `source.js` bundled
-with the helpers it uses (and its family's code), `page.js` as written, and `report.json`.
+([tester.md](tester.md)), and it holds JavaScript: the manifest with a few fields the job
+computes, `source.js` (the source's module bundled with the helpers it uses and its family's
+code, its types taken out), `page.js` (`page.ts`, the same way), and `report.json`.
 
 - **S1.1** The manifest fits the schema below: every needed field present, each of the right
   shape, and no field the schema doesn't know.
-- **S1.2** The package holds only the files named above, and `source.js` is one module whose
-  default export is `open` ([calls.md](calls.md)).
-- **S1.3** `source.js`, `site.js` and `page.js` pass the lint: no `fetch` or other way to send a
+- **S1.2** The package holds only the files named above, `source.ts` is one module whose
+  default export is `open` ([calls.md](calls.md)), and every code file passes the type check.
+- **S1.3** `source.ts`, `site.ts` and `page.ts` pass the lint: no `fetch` or other way to send a
   request, no timers, no storage, no API of a host, no dynamic `import`, and no evaluating of text
   (`eval`, `new Function`).
 - **S1.4** A source keeps nothing between calls. Each call gives the same answer in a fresh frame
@@ -80,6 +86,7 @@ interface Manifest {
   details?: 'inline' | 'apart';
   refs: { item: RefRule; chapter?: RefRule };
   defaults?: Defaults;
+  words?: Words;                   // the categories and ratings it adds to the app's own
   gives: string[];                 // the model's fields the site gives
 
   // The person (requests.md)
@@ -122,6 +129,26 @@ interface Defaults {               // true of everything the source has, and onl
 }
 ```
 
+```ts
+type Word = Named & { id: string };   // the word its answers carry, and the name to show for it
+interface Words {
+  category?: Word[];
+  rating?: Word[];                 // in order, mildest first
+}
+```
+
+- **`words` is how the lists of categories and ratings grow.** The app ships a few of each
+  ([model.md](model.md)) and none that an app store would object to. A source that gives another
+  declares it here, and the app knows the word from then on, by the name the source gave. So the
+  app's own code carries no word its sources didn't bring.
+  - A word is the spec's: its spelling and its name are in the model's list of words a source
+    may declare, so two sources never name one thing two ways.
+  - A rating a source declares ranks above every rating the app ships, and the declared ones
+    rank in the order written. So the app can hide it without knowing the word.
+- **`gives` names fields of the model:** an item's by their names (`cover`, `tags`, `people`,
+  …), the counts and the stats one by one (`counts.pages`, `stats.score`), and a chapter's as
+  `chapter.number`, `chapter.posted` and so on. `ref`, `title` and `extra` are never listed.
+
 - **S1.6** `id` is the package's folder name, fits `^[a-z0-9][a-z0-9.-]{1,62}$`, and never
   changes once released.
 - **S1.7** `defaults` holds only values of the model, and an item's own value replaces a default.
@@ -130,6 +157,8 @@ interface Defaults {               // true of everything the source has, and onl
   and never filled fails, and so does a field filled and not declared.
 - **S1.9** Every point marked "not applicable" is in `na` with a reason and its evidence: the
   address or the reference that shows the site lacks the thing.
+- **S1.16** A category or a rating outside the app's own is declared in `words`, by the spec's
+  spelling and name for it.
 
 A filter and an order are owed only where the site serves the filtered answer in the same single
 request as the list or search itself, or where the answer already fetched carries what it filters
@@ -149,7 +178,7 @@ The published manifest carries these too. An author never writes them:
 | Field | What it is |
 |---|---|
 | `version` | A whole number, one more than the last published package whose files differed. So no one forgets to raise it, and packing again after a helper changes raises it by itself |
-| `calls` | The calls `source.js` has, read from the module, so a host knows them without running it |
+| `calls` | The calls `source.ts` has, read from the module, so a host knows them without running it |
 | `needs` | What it asks of a host beyond requests: `page` where it declares `pages`, `check` where one of them earns a pass (Site pages) |
 | `sourceHash` | SHA-256 over the authored files, by which the live record is matched to the code it ran against |
 
@@ -207,7 +236,7 @@ interface RefRule {
   says which series it belongs to, so a pasted chapter link opens that series' item.
 - **The short id** is what's shown wherever an id is shown. It's read from the ref alone, with no
   request, and it's only shown: identity is always the ref.
-- **Where a template can't say it,** `source.js` exports `link(ref, kept)`, `reads(address)` or
+- **Where a template can't say it,** `source.ts` exports `link(ref, kept)`, `reads(address)` or
   `shortId(ref)` in its place: plain functions that make no request ([calls.md](calls.md)).
 
 Points:
@@ -226,7 +255,7 @@ Points:
 
 ## Families
 
-Many sites run the same software. A **family** is one `source.js` and one set of cases for every
+Many sites run the same software. A **family** is one `source.ts` and one set of cases for every
 site on it: `families/<family>/`, with a `family.json` holding the manifest fields its sites
 share.
 
@@ -239,7 +268,7 @@ share.
     per site.
 - **Each site is still a source of its own:** its own id, pace, settings, report and published
   package. The release job packs the family's code into each.
-- **Where data can't say it, a small `site.js`:** its default export is a function like `open`,
+- **Where data can't say it, a small `site.ts`:** its default export is a function like `open`,
   handed the family's own calls as a third argument, and it answers only the calls it replaces.
   It's held to the same lint and the same tester.
 - **Cases:** the family's cases run for each site with that site's values put in. A site adds
@@ -247,7 +276,7 @@ share.
 
 Points:
 
-- **S10.1** A site of a family is a manifest, plus a `site.js` only for calls its values can't
+- **S10.1** A site of a family is a manifest, plus a `site.ts` only for calls its values can't
   express. The report counts the calls a site replaces.
 - **S10.2** The family's cases pass for the site with its own values.
 - **S10.3** The site passes `live` by itself. A family's pass proves nothing about a site.

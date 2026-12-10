@@ -78,7 +78,7 @@ Where two proofs are named, both must hold.
 
 Each is an addition for a later version, not a gap:
 
-- capture while a person reads on the site (`capture.js`): written with the extension's host;
+- capture while a person reads on the site (`capture.ts`): written with the extension's host;
 - sign-in by OAuth: no site needs it yet;
 - a `referer` that changes with each request;
 - reading rules as data in place of code;

@@ -1,13 +1,16 @@
 # The calls
 
-Points **S3**. What `source.js` writes, what it's handed, and what its frame offers.
+Points **S3**. What `source.ts` writes, what it's handed, and what its frame offers.
 
 ## The module
 
-```js
-export default function open(h, site) {
-  return { list, search, item, pages, derive /* … */ };
-}
+```ts
+import { defineSource } from '../../lib/index.ts';
+
+export default defineSource((h, site) => {
+  // …the calls, written here so they can use `h`…
+  return { list, item, pages, derive };
+});
 ```
 
 `open` is called once in a fresh frame and answers the source's calls. `h` is what the source is
@@ -107,6 +110,9 @@ Points:
   `picture` is an address on a declared host, the library fetches it through the source's picture
   slots. `page` and `cover` are written only where more is needed: a picture to unscramble, an
   address that goes stale, a transfer to report.
+  - It's one or the other for the whole source. A source with `page` is handed every page's
+    `picture` as it answered it, whatever it is. A source without one answers addresses only.
+    The same holds for `cover`, which serves covers and thumbnails.
 - A page value that can go stale (an address with a token) is the source's to refresh: in
   `page`, on the status that says so, it drops what it cached, asks again once, and tries once
   more. Both requests take their turn at the gate like any other.
@@ -188,7 +194,9 @@ type Move = [x: number, y: number, width: number, height: number, toX: number, t
   answer of 2xx resolves, unless its status is in `see`. Anything else throws the code the
   library reads from the answer.
 - **`picture`** asks for a picture through the picture slots. The library types it by its bytes
-  and checks it's whole (L4).
+  and checks it's whole (L4). A status in `see` is thrown to the source at once, with nothing
+  tried again.
+- **An error from a handle** carries its code and, where an answer was read, its `status`.
 - **`arrange`** puts a scrambled picture back. Each move draws one rectangle of the picture as
   served at another place, over the picture as served, so what no move covers stays where it is.
   The result is the same size, encoded without loss, and made off the main thread.

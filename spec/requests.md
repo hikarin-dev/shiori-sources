@@ -101,14 +101,14 @@ and stays a package like any other.
 interface SitePage {
   name: string;
   url: Address;                       // the page to open, on a declared host
-  run?: string;                       // the function of `page.js` to run in it
+  run?: string;                       // the function of `page.ts` to run in it
   at?: 'start' | 'ready';             // before the page's own scripts, or once it has loaded
   routes?: string[];                  // what `h.page(name, route)` may ask of it
   earns?: 'session' | Token;
 }
 
 interface Token {
-  from: string;                       // the route of `page.js` that answers the token
+  from: string;                       // the route of `page.ts` that answers the token
   param?: string;                     // sent as this parameter…
   header?: string;                    // …or as this header
   on: HostPattern[];                  // on requests to these hosts
@@ -135,19 +135,19 @@ What holds for all three:
   page sends it, so it counts against the same budget.
 - **A check that needs a person** is the `check` error. The host shows the page to the person
   and resumes what waited once it passes ([host.md](host.md), H3).
-- **`page.js` is handed a channel when the host puts it in the page,** and answers only what
+- **`page.ts` is handed a channel when the host puts it in the page,** and answers only what
   comes over it. It never decides whom to trust by looking at an origin.
 - **In replay** no page exists. The recorder keeps each exchange with a page (what was sent,
-  what came back) and replay answers from those. `page.js` itself is proved only by `live`.
+  what came back) and replay answers from those. `page.ts` itself is proved only by `live`.
 
 Points:
 
-- **S5.1** `page.js` serves the routes its manifest lists and refuses any other.
+- **S5.1** `page.ts` serves the routes its manifest lists and refuses any other.
 - **S5.2** A source uses the site's own client and never a copy of it. No signer, table or key
   is copied out of a site's code where a site page can make the request, and a site's own
   scrambling of its data is read through a site page, never by a decoder carried in the source.
 - **S5.3** Every exchange with a site page is recorded, and the source's cases replay from them.
-- **S5.4** `page.js` passes `live` against the real site.
+- **S5.4** `page.ts` passes `live` against the real site.
 
 A reference client that copies a site's signer gives the addresses to ask. It never gives the
 method. The lint flags what looks like a copy (long tables of constants, text that looks like a

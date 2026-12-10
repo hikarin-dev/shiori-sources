@@ -39,6 +39,8 @@ interface Recording {
   is kept here. A scrambled page's stand-in is scrambled the same way.
 - **An exchange with a site page** is recorded the same way: the route, what was sent and what
   came back.
+- **A recording is what a host's sender sent and got.** So each step of a redirect is a
+  recording of its own.
 - The recorder trims a recording to what the cases read.
 
 ## Cases
@@ -70,6 +72,7 @@ of the points beside it.
 | The check | Points |
 |---|---|
 | The manifest fits the schema, and its patterns are well made | S1.1, S1.6, S1.7, S1.9, S1.11, S4.7, S7.1, S7.5, S8.1, S8.3 |
+| Every word the manifest declares is in the spec's list, by its spelling and name | S1.16 |
 | The package's files and their lint | S1.2, S1.3, S1.5, S4.1, S4.2, S4.5, S5.1, S5.2, S7.3 |
 | Each case runs in a fresh frame, and again in a used one, with the same answer | S1.4 |
 | The fields the cases' answers fill are exactly `gives` | S1.8 |
@@ -94,7 +97,7 @@ of the points beside it.
 | An unscrambled picture is its stand-in's original, pixel for pixel | S6.2 |
 | The requests' times, on the tester's clock, keep to the pace and the buckets | S8.2 |
 | Two packages whose hosts overlap name the same `shares` | S8.4 |
-| A family's cases pass with the site's values, and the calls its `site.js` replaces are counted | S10.1, S10.2 |
+| A family's cases pass with the site's values, and the calls its `site.ts` replaces are counted | S10.1, S10.2 |
 
 The rest are proved by a case (`where` points: the case shows the thing working), by `live`, or
 by the owner's look ([points.json](points.json) says which).
@@ -162,7 +165,7 @@ interface Report {
     evidence?: string;                 // an n/a's
   }>;
   gives: string[];                     // the model's fields it fills
-  replaces?: string[];                 // a family's site: the calls its `site.js` replaces
+  replaces?: string[];                 // a family's site: the calls its `site.ts` replaces
   live?: {
     at: string;                        // when the site was last asked
     current: boolean;                  // whether that run was against this version's code
@@ -185,11 +188,11 @@ interface Report {
 
 The one way a package is made.
 
-1. It reads the manifest against the schema and lints the files.
+1. It reads the manifest against the schema, type-checks the files and lints them.
 2. It replays every case and runs every check above.
 3. It stops where a point owed is `fail` or `untested`, where something waits for the owner, or
    where there's no live record.
-4. It packs `source.js` with the helpers it uses (and its family's code), and computes
+4. It packs `source.ts` with the helpers it uses (and its family's code) into `source.js`, and computes
    `version`, `calls`, `needs` and `sourceHash` ([package.md](package.md)).
 5. It writes the package under `packages/<id>/<version>/` and the index beside them
    ([host.md](host.md)), all into one folder.

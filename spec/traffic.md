@@ -47,7 +47,8 @@ interface Rates {
   with the same `shares` are one visitor: one pace (the slowest declared among them), one hold,
   one ban.
 - **`rates`** are what the library may do at most for this source, by job. Each has a default of
-  the library's. They're numbers in the manifest and never code, so one place sets them.
+  the library's: 2 pages ahead, 3 pages of a download at once, 2 downloads taking turns. They're
+  numbers in the manifest and never code, so one place sets them.
 - **`signs`** say what this site's throttle, ban and quota look like
   ([requests.md](requests.md)).
 
@@ -87,7 +88,7 @@ Points:
 - **L2.6 A throttle slows everything.** A `throttled` answer holds every request to the source
   until the time it names, never sooner, and 30 seconds where it names none. The pace is then
   halved, and it steps back toward the declared pace after every 20 answers in a row with no
-  such sign.
+  such sign. Each further throttle halves it again, to an eighth at most.
 - **L2.7 A ban or a used-up quota stops the source.** Every job on it stops and nothing more is
   asked, until the person explicitly starts something again.
 - **L2.8 Failures are retried here, and only here.** A failure of the network, a timeout (20
