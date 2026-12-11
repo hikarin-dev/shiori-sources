@@ -5,30 +5,40 @@
   "home": "https://hitomi.la",
   "kind": "works",
   "adult": true,
-  "languages": ["en", "id", "jv", "ca", "ceb", "cs", "da", "de", "et", "es", "eo", "fr", "it", "hi", "hu", "pl", "pt", "vi", "tr", "ru", "uk", "ar", "ko", "zh", "ja"],
+  "languages": ["en", "id", "jv", "ca", "ceb", "cs", "da", "de", "et", "es", "eo", "fr", "hi", "is", "it", "km", "la", "hu", "nl", "no", "pl", "pt", "ro", "sq", "sk", "sr", "fi", "sv", "fil", "vi", "tr", "el", "bg", "mn", "ru", "uk", "he", "ar", "fa", "th", "my", "ko", "zh", "ja"],
   "hosts": [
     "hitomi.la",
-    {
-      "host": "*.gold-usergeneratedcontent.net",
-      "referer": "https://hitomi.la/"
-    }
+    { "host": "*.gold-usergeneratedcontent.net", "referer": "https://hitomi.la/" }
   ],
   "pace": {
-    "basis": { "from": "default" }
+    "interval": 0,
+    "concurrency": 5,
+    "basis": { "from": "reference", "url": "https://github.com/keiyoushi/extensions-source/blob/0231fdbaa5ec585ae2189199e6740ce8af0506c3/src/all/hitomi/src/eu/kanade/tachiyomi/extension/all/hitomi/Hitomi.kt#L494-L511" }
   },
-  "lists": ["latest", "popular"],
+  "lists": [
+    "latest",
+    { "id": "published", "name": "Recently published" },
+    "popular"
+  ],
   "search": {
-    "tags": ["tag", "tag:female", "tag:male", "parody", "character", "group"]
+    "tags": ["tag", "tag:female", "tag:male", "parody", "character", "group"],
+    "sorts": [
+      "latest",
+      { "id": "published", "name": "Recently published" },
+      "popular",
+      { "id": "popular-week", "name": "Popular this week" },
+      { "id": "popular-month", "name": "Popular this month" },
+      { "id": "popular-year", "name": "Popular this year" }
+    ]
   },
   "filters": [
     {
       "id": "language",
       "name": "Language",
       "kind": "one",
-      "on": ["latest", "popular", "search"],
+      "on": ["latest", "published", "popular", "search"],
       "options": [
         { "id": "all", "name": "All" },
-        { "id": "english", "name": "English" },
         { "id": "indonesian", "name": "Indonesian" },
         { "id": "javanese", "name": "Javanese" },
         { "id": "catalan", "name": "Catalan" },
@@ -37,19 +47,39 @@
         { "id": "danish", "name": "Danish" },
         { "id": "german", "name": "German" },
         { "id": "estonian", "name": "Estonian" },
+        { "id": "english", "name": "English" },
         { "id": "spanish", "name": "Spanish" },
         { "id": "esperanto", "name": "Esperanto" },
         { "id": "french", "name": "French" },
-        { "id": "italian", "name": "Italian" },
         { "id": "hindi", "name": "Hindi" },
+        { "id": "icelandic", "name": "Icelandic" },
+        { "id": "italian", "name": "Italian" },
+        { "id": "khmer", "name": "Khmer" },
+        { "id": "latin", "name": "Latin" },
         { "id": "hungarian", "name": "Hungarian" },
+        { "id": "dutch", "name": "Dutch" },
+        { "id": "norwegian", "name": "Norwegian" },
         { "id": "polish", "name": "Polish" },
         { "id": "portuguese", "name": "Portuguese" },
+        { "id": "romanian", "name": "Romanian" },
+        { "id": "albanian", "name": "Albanian" },
+        { "id": "slovak", "name": "Slovak" },
+        { "id": "serbian", "name": "Serbian" },
+        { "id": "finnish", "name": "Finnish" },
+        { "id": "swedish", "name": "Swedish" },
+        { "id": "tagalog", "name": "Tagalog" },
         { "id": "vietnamese", "name": "Vietnamese" },
         { "id": "turkish", "name": "Turkish" },
+        { "id": "greek", "name": "Greek" },
+        { "id": "bulgarian", "name": "Bulgarian" },
+        { "id": "mongolian", "name": "Mongolian" },
         { "id": "russian", "name": "Russian" },
         { "id": "ukrainian", "name": "Ukrainian" },
+        { "id": "hebrew", "name": "Hebrew" },
         { "id": "arabic", "name": "Arabic" },
+        { "id": "persian", "name": "Persian" },
+        { "id": "thai", "name": "Thai" },
+        { "id": "burmese", "name": "Burmese" },
         { "id": "korean", "name": "Korean" },
         { "id": "chinese", "name": "Chinese" },
         { "id": "japanese", "name": "Japanese" }
@@ -66,55 +96,45 @@
         { "id": "month", "name": "This month" },
         { "id": "year", "name": "This year" }
       ]
+    },
+    {
+      "id": "category",
+      "name": "Category",
+      "kind": "one",
+      "on": ["latest", "published", "popular", "search"],
+      "options": [
+        { "id": "all", "name": "All" },
+        { "id": "doujinshi", "name": "Doujinshi" },
+        { "id": "manga", "name": "Manga" },
+        { "id": "artistcg", "name": "Artist CG" },
+        { "id": "gamecg", "name": "Game CG" },
+        { "id": "imageset", "name": "Image set" },
+        { "id": "anime", "name": "Anime" }
+      ]
+    },
+    {
+      "id": "exclude",
+      "name": "Leave out tags (by commas)",
+      "kind": "text",
+      "on": ["search"]
     }
   ],
   "details": "inline",
   "refs": {
-    "item": {
-      "link": "{home}/reader/{ref}.html"
-    }
+    "item": { "link": "{home}/reader/{ref}.html" }
   },
   "gives": ["altTitles", "cover", "people", "tags", "category", "years", "posted", "language", "counts.pages", "links", "related", "pageHints", "thumbs"],
-  "continuity": {
-    "pageKey": "hitomi://{ref}/{n}.{ext}"
-  },
+  "continuity": { "pageKey": "hitomi://{ref}/{n}.{ext}" },
   "na": {
-    "S1.16": {
-      "reason": "Every category the site uses is one of the app's own (doujinshi, manga, artist CG, game CG, image set, anime), and it gives no rating: the whole site is for adults (`adult`).",
-      "evidence": "https://github.com/keiyoushi/extensions-source/blob/0231fdbaa5ec585ae2189199e6740ce8af0506c3/src/all/hitomi/src/eu/kanade/tachiyomi/extension/all/hitomi/Filters.kt (the site's types)"
-    },
-    "S2.7": {
-      "reason": "A source of works: a gallery is one work with its pages, never chapters or volumes.",
-      "evidence": "https://github.com/keiyoushi/extensions-source/blob/0231fdbaa5ec585ae2189199e6740ce8af0506c3/src/all/hitomi/src/eu/kanade/tachiyomi/extension/all/hitomi/Hitomi.kt (one chapter a gallery)"
-    },
-    "S2.8": {
-      "reason": "A source of works: no chapters, so none is locked.",
-      "evidence": "https://github.com/keiyoushi/extensions-source/blob/0231fdbaa5ec585ae2189199e6740ce8af0506c3/src/all/hitomi/src/eu/kanade/tachiyomi/extension/all/hitomi/Hitomi.kt (one chapter a gallery)"
-    },
-    "S2.9": {
-      "reason": "A source of works: no chapters, so none is listed before it's out.",
-      "evidence": "https://github.com/keiyoushi/extensions-source/blob/0231fdbaa5ec585ae2189199e6740ce8af0506c3/src/all/hitomi/src/eu/kanade/tachiyomi/extension/all/hitomi/Hitomi.kt (one chapter a gallery)"
-    },
-    "S3.11": {
-      "reason": "The site offers no gallery as one file: every client fetches its pages one by one from the picture servers.",
-      "evidence": "https://github.com/H2Owater425/node-hitomi/blob/main/source/structures/media.ts (an image a request), and https://github.com/KotatsuApp/kotatsu-parsers/blob/master/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/HitomiLaParser.kt (getPages)"
-    },
-    "S5.1": {
-      "reason": "No site page: the gallery files, lists, word index and picture rules are public files read as data.",
-      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/master/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/HitomiLaParser.kt (plain requests only)"
-    },
-    "S5.3": {
-      "reason": "No site page: the gallery files, lists, word index and picture rules are public files read as data.",
-      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/master/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/HitomiLaParser.kt (plain requests only)"
-    },
-    "S5.4": {
-      "reason": "No site page: the gallery files, lists, word index and picture rules are public files read as data.",
-      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/master/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/HitomiLaParser.kt (plain requests only)"
-    },
-    "S6.2": {
-      "reason": "Pages are served as plain pictures, not scrambled.",
-      "evidence": "https://github.com/H2Owater425/node-hitomi/blob/main/source/structures/media.ts (an image is fetched and used as it is)"
-    },
+    "S1.16": { "reason": "Every category the site uses is one of the app's own (doujinshi, manga, artist CG, game CG, image set, anime), and it gives no rating: the whole site is for adults (`adult`).", "evidence": "https://github.com/keiyoushi/extensions-source/blob/0231fdbaa5ec585ae2189199e6740ce8af0506c3/src/all/hitomi/src/eu/kanade/tachiyomi/extension/all/hitomi/Filters.kt (the site's types)" },
+    "S2.7": { "reason": "A source of works: a gallery is one work with its pages, never chapters or volumes.", "evidence": "https://github.com/keiyoushi/extensions-source/blob/0231fdbaa5ec585ae2189199e6740ce8af0506c3/src/all/hitomi/src/eu/kanade/tachiyomi/extension/all/hitomi/Hitomi.kt (one chapter a gallery)" },
+    "S2.8": { "reason": "A source of works: no chapters, so none is locked.", "evidence": "https://github.com/keiyoushi/extensions-source/blob/0231fdbaa5ec585ae2189199e6740ce8af0506c3/src/all/hitomi/src/eu/kanade/tachiyomi/extension/all/hitomi/Hitomi.kt (one chapter a gallery)" },
+    "S2.9": { "reason": "A source of works: no chapters, so none is listed before it's out.", "evidence": "https://github.com/keiyoushi/extensions-source/blob/0231fdbaa5ec585ae2189199e6740ce8af0506c3/src/all/hitomi/src/eu/kanade/tachiyomi/extension/all/hitomi/Hitomi.kt (one chapter a gallery)" },
+    "S3.11": { "reason": "The site offers no gallery as one file: every client fetches its pages one by one from the picture servers.", "evidence": "https://github.com/H2Owater425/node-hitomi/blob/main/source/structures/media.ts (an image a request), and https://github.com/KotatsuApp/kotatsu-parsers/blob/master/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/HitomiLaParser.kt (getPages)" },
+    "S5.1": { "reason": "No site page: the gallery files, lists, word index and picture rules are public files read as data.", "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/master/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/HitomiLaParser.kt (plain requests only)" },
+    "S5.3": { "reason": "No site page: the gallery files, lists, word index and picture rules are public files read as data.", "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/master/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/HitomiLaParser.kt (plain requests only)" },
+    "S5.4": { "reason": "No site page: the gallery files, lists, word index and picture rules are public files read as data.", "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/master/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/HitomiLaParser.kt (plain requests only)" },
+    "S6.2": { "reason": "Pages are served as plain pictures, not scrambled.", "evidence": "https://github.com/H2Owater425/node-hitomi/blob/main/source/structures/media.ts (an image is fetched and used as it is)" },
     "S7.2": {
       "reason": "No sign-in: the site has no accounts; everything is read signed out.",
       "evidence": "https://github.com/H2Owater425/node-hitomi/issues/46 (\"does not require account registration\"), and every case here was recorded signed out"
