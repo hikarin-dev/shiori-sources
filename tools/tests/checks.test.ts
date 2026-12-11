@@ -6,7 +6,7 @@ import { verdicts, waiting, type Evidence } from '../checks.ts';
 import type { Json, Manifest } from '../host.ts';
 import { nameOf } from '../store.ts';
 import { withBrowser } from '../replay/run.ts';
-import type { Case, Loaded } from '../replay/shapes.ts';
+import type { Case, Loaded, Ran } from '../replay/shapes.ts';
 
 // The made-up source of the tester's tests, with cases as an author would write them, run once.
 const manifest: Manifest = {
@@ -73,6 +73,27 @@ test('S9 a site people already have galleries from is known by its key or its ho
   assert.deepEqual([asItself['S9.1']!.is, asItself['S9.4']!.is], ['pass', 'pass'], asItself['S9.4']!.why);
   e.today = { 'example.org': { home: 'example.org' } };
   assert.deepEqual([verdicts(e)['S9.4']!.is, verdicts(e)['S9.4']!.why], ['untested', '`today.json` has no stored page\'s key for it yet']);
+});
+
+test('S9.3 a match moved answers is held to its series\' chapter list, as the cases recorded it', async () => {
+  const e = await evidence();
+  e.today = { example: { home: 'example.org' } };
+  const ran = (name: string, value: Json): Ran => {
+    const outcome = { value, asked: [], exchanged: [], told: [] };
+    return { name, ...outcome, again: outcome, findings: [], refs: [], traffic: [] };
+  };
+  const add = (name: string, call: string, args: Json[], value: Json, proves?: string[]) => {
+    e.pkg.cases = [...e.pkg.cases, { name, call, args, asks: [], gives: 'x', ...(proves ? { proves } : {}) }];
+    e.answers.set(name, value);
+    e.out.ran = [...e.out.ran, ran(name, value)];
+  };
+  add('moved-old', 'moved', ['4567', { titleHid: 's1' }], { series: 's1', match: { number: 2, language: 'en' } }, ['S9.3']);
+  const s93 = () => verdicts(e)['S9.3']!;
+  assert.deepEqual([s93().is, s93().why], ['fail', 'moved-old answers a match in "s1", and no case lists that series\' chapters']);
+  add('chapters-s1', 'chapters', ['s1', null], { items: [{ ref: 's1~a', number: 1, language: 'en' }, { ref: 's1~b', number: 2, language: 'en' }], next: null });
+  assert.equal(s93().is, 'pass', s93().why);
+  add('moved-none', 'moved', ['4568', { titleHid: 's1' }], { series: 's1', match: { number: 2, language: 'fr' } });
+  assert.deepEqual([s93().is, s93().why], ['fail', 'moved-none\'s match finds no chapter in "s1" as its cases recorded it']);
 });
 
 test('a source that keeps something between calls, a case that proves a point, and a point marked not applicable', async () => {

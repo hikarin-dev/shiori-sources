@@ -49,12 +49,20 @@ is asynchronous bar the four at the end.
 | `link(ref, kept?)` | an address or `null` | only where `refs.*.link` can't say it |
 | `reads(address)` | `{ ref, kept?, chapter? }` or `null`: the item's ref, and the chapter's where the address is a chapter's | only where `refs.*.reads` can't say it |
 | `shortId(ref)` | text | only where `refs.*.short` can't say it |
-| `moved(ref, kept)` | a ref or `null` | with `continuity.moves` |
+| `moved(ref, kept)` | `Moved` or `null` ([package.md](package.md), Continuity) | with `continuity.moves` |
 
 ```ts
 interface Page  { picture: Picture; width?: number; height?: number }
 interface Thumb { page: number; picture: Picture | { picture: Picture; x: number; y: number; w: number; h: number } }
 interface How   { filters?: Record<string, Json>; sort?: string; tags?: { kind: TagKind; name: string }[] }
+type Moved = string | { series: string; match: Match };   // today's ref, or what finds it in its series
+interface Match {
+  number: number;                  // its number
+  kind?: 'volume';                 // a volume. Left out: a chapter
+  language?: Lang;
+  posted?: Seconds;                // when it was posted, where the gallery kept it
+  extra?: Record<string, Json>;    // values its `extra` holds, where several share its number
+}
 ```
 
 ### Lists and search

@@ -326,15 +326,26 @@ interface Continuity {
   slash between them. An existing
   source declares the template its galleries already use. A key always ends `/{n}.{ext}`: the
   page's number in its work or chapter, and the picture's real type.
-- **`moved(ref, kept)`** answers today's ref for a gallery kept under an older form, or `null`.
+- **`moved(ref, kept)`** answers where a gallery kept under an older form lives now, or `null`.
   It's a plain function with no request. The library runs it once over that source's galleries.
+  - Where a rule turns the older ref into today's, it answers today's ref.
+  - Where only the site's list can say (the site gave its chapters new ids, and the old one is
+    in none of today's answers), it answers the series and what finds the chapter in it:
+    `{ series, match }` ([calls.md](calls.md)). The library matches it when it next lists that
+    series' chapters. Of those of its number and kind (and language, where `match` says one), it
+    takes the one posted at `posted`, else the one whose `extra` holds every value `match.extra`
+    names, else the first. The gallery takes that chapter's ref and keeps its pages.
+  - A gallery that nothing matches stays as it is, and so does one whose match already has a
+    gallery, its own or one moved before it. Nothing is ever made a second time.
 
 Points:
 
 - **S9.1** `id` is today's source key, as it is. A package whose `home` is a site in `today.json`
   under another key fails.
 - **S9.2** Refs are the refs today's galleries are kept under, character for character.
-- **S9.3** Where an older form of ref exists, `moved` gives today's for it.
+- **S9.3** Where an older form of ref exists, `moved` gives today's for it, or what finds it in
+  its series' list. A case proves each form, and a match is held to that series' chapter list as
+  a case recorded it.
 - **S9.4** Stored pages are found: `continuity.pageKey` makes the keys today's galleries have.
   The key made for the stored page `today.json` gives for the site is that page's, character for
   character.
