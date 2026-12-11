@@ -57,6 +57,12 @@ Limits are never found by pushing a site until it refuses. They come from what t
 publishes, from what an established client keeps to, or from the library's own traffic log of
 ordinary use.
 
+- **A reference that sets no limit of its own still keeps to one:** its HTTP client's (OkHttp,
+  for Mihon's and Keiyoushi's: five requests at once to a host). That is a `reference` basis,
+  and so is what the site's own page asks at once (its 25 cards' files together, say), with the
+  page's address. The library's default is for a site where nothing at all is known, never for
+  one a reference already reads: a list part shouldn't take far longer than the site's own page.
+
 Points:
 
 - **S8.1** `pace` has a basis with its evidence: the address of the published limit or of the

@@ -110,7 +110,9 @@ list's own answer carries. It needs `ref` and `title`.
 - **`stats`** change all the time, so they're for a card in Browse only. Nothing stores them as
   fields. A source that wants them later keeps them in `extra`.
 - **`extra`** is the source's own bag: what it needs to read its answer again. The raw answer
-  where that's small, else the values it took, in the site's own terms. At most 128 KB as JSON.
+  where that's small, else the values it took, in the site's own terms. At most 128 KB as JSON:
+  past that it keeps what a later call needs most (what finds the pages again first), and leaves
+  the rest to be asked again.
   - It's handed back to the source as `kept` with every later call on the item ([calls.md](calls.md)),
     so what the site needs beside the ref (a token) lives here.
   - A card may carry a small one, for what opening the item needs.

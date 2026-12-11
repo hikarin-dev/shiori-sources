@@ -152,21 +152,19 @@ What holds for all three:
 Points:
 
 - **S5.1** `page.ts` serves the routes its manifest lists and refuses any other.
-- **S5.2** A source uses the site's own client and never a copy of it. No signer, table or key
-  is copied out of a site's code where a site page can make the request, and a site's own
-  scrambling of its data is read through a site page, never by a decoder carried in the source.
-  - **Reading what a site publishes isn't a copy** (the owner, 2026-12-11: "i guess it's fine",
-    for Hitomi's picture addresses and word index). A file of current values the site's own pages
-    fetch, read as data and never run (S4.5), or a public index in a format a reference
-    describes, may be read, and the short steps its pages take with them written in the source.
-    A secret (a signer, key or table hidden so only the site's client can ask) still needs a site
-    page. Code the lint flags still waits for the owner's look before a release.
+- **S5.2** A source may carry what it needs of the site's own client (a signer, a table, a key,
+  the steps its pages take with values the site publishes) wherever that is faster, lighter or
+  more efficient than a site page. A site page is for what can't be done that way. `NOTES.md`
+  says where each carried piece came from and why it's the better way. (The owner, 2026-12-11:
+  what matters is the app's own code; in a source, outside the app, carrying the site's logic is
+  fine where it's better for performance, speed or efficiency.) A site's own scrambling of its
+  data is read through a site page, never by a decoder carried in the source.
 - **S5.3** Every exchange with a site page is recorded, and the source's cases replay from them.
 - **S5.4** `page.ts` passes `live` against the real site.
 
-A reference client that copies a site's signer gives the addresses to ask. It never gives the
-method. The lint flags what looks like a copy (long tables of constants, text that looks like a
-key, a use of `crypto.subtle`), and a flagged source waits for the owner's look.
+Nothing a source carries is ever run as the site sent it (S4.5): the source holds its own code.
+The lint lists what looks carried (long tables of constants, text that looks like a key, a use of
+`crypto.subtle`), so the report says what a change at the site would break. Nothing waits on it.
 
 ## Pictures
 
