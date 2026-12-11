@@ -64,8 +64,11 @@ shape (`extra`), so `derive` reads both, and `pages` reads the pages from what w
   with gg.js asked afresh.
 - **Full-size pages.** The first build fetched the AVIF of a 2480×3508 page and got 2036×2880: the site's AVIF is
   reduced. No reference says which format is the full-size one; node-hitomi lists webp (always there) and avif as the
-  full-size formats. The source serves webp, the one format not known to be reduced, and its page case's recording
-  shows the size it comes at.
+  full-size formats. The source serves webp, the one format not then known to be reduced. Its page case's
+  recording came back at 2037×2880 for the same 2480×3508 page: the webp is reduced too, to the same 2880 high. The
+  original files (`/images/`) are gone (node-hitomi issue 46, Keiyoushi pull request 8204), and no reference names
+  another path, so the site's full-size file isn't reached; it waits for the owner. The site wasn't tried for one.
+  Webp stays: it's there for every page, animated ones too, and today's galleries mostly keep `.webp` pages.
 - **Covers and page thumbnails** are the site's big thumbnails (`webpbigtn`), on the server gg.js names.
 - **A title** is given as written; the site gives no language for it. `japanese_title`, where it differs, is an
   alternative title in Japanese.
