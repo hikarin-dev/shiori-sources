@@ -121,7 +121,7 @@ interface Filter extends Partial<Named> {
   id: string;
   kind: 'one' | 'many' | 'toggle' | 'text';
   on?: string[];                   // 'search' and list ids. None: the search's
-  options?: (string | (Named & { id: string }))[];
+  options?: (string | (Named & { id: string }))[];   // an option's id is one word, as every id
   default?: Json;
 }
 

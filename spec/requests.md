@@ -157,8 +157,10 @@ Points:
   more efficient than a site page. A site page is for what can't be done that way. `NOTES.md`
   says where each carried piece came from and why it's the better way. (The owner, 2026-12-11:
   what matters is the app's own code; in a source, outside the app, carrying the site's logic is
-  fine where it's better for performance, speed or efficiency.) A site's own scrambling of its
-  data is read through a site page, never by a decoder carried in the source.
+  fine where it's better for performance, speed or efficiency.) That includes a decoder for the
+  site's own scrambling of its data (the owner, 2026-12-11: "these source parsers we're making
+  lives outside that jurisdiction"). None of this is allowed in a source built into the app and
+  distributed with it: there, no copy of the site's code, no decrypting, no unscrambling.
 - **S5.3** Every exchange with a site page is recorded, and the source's cases replay from them.
 - **S5.4** `page.ts` passes `live` against the real site.
 
