@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-11T08:21:13.134Z",
+  "sourceHash": "a85c116d5b9f5529c2b8c78d9fc8738c042b2f3f6e8bb673f1fc0e1e411b37a3",
+  "requests": 18,
+  "hosts": [
+    "l1n.mfcdn2.xyz",
+    "mangafire.to",
+    "s.mfcdn.nl"
+  ],
+  "cases": {
+    "chapters": "same",
+    "cover": "same",
+    "derive-older": "same",
+    "derive-today-chapter": "same",
+    "derive-today-title": "same",
+    "item-kept-older": "same",
+    "item-kept-today": "same",
+    "item": "same",
+    "latest-1": "same",
+    "link-chapter": "same",
+    "moved-chapter": "same",
+    "moved-volume": "same",
+    "not-found": "same",
+    "page": "same",
+    "pages-volume": "same",
+    "pages": "same",
+    "popular-1": "same",
+    "popular-2": "same",
+    "reads-chapter": "same",
+    "reads-older-chapter": "same",
+    "reads-older-reader": "same",
+    "reads-older-title": "same",
+    "reads-title": "same",
+    "reads-volume": "same",
+    "search-filtered": "same",
+    "search-last": "same",
+    "search-rated": "same",
+    "search-tags": "same",
+    "search": "same"
+  },
+  "points": {
+    "S3.15": "pass",
+    "S1.10": "pass",
+    "S4.3": "pass"
+  }
+}
