@@ -246,6 +246,9 @@ interface RefRule {
   in `shape`, `home` (the manifest's, with no slash at the end), or a name of the source's own.
   - A hole fits one path segment or one parameter's value. `{name:8}` takes the first 8
     characters.
+  - Where a segment holds several holes, each but the last stops at the first text that follows
+    it: `{ref}-{slug}` reads `ab12-some-title` as `ab12` and `some-title`. Where the first part
+    may itself hold that text, `reads` is written in code.
   - A name of the source's own (say `{token}`) is something the site needs beside the ref.
     `reads` takes it from the address and it travels with the ref as **kept** ([calls.md](calls.md));
     `link` fills it in from there.
