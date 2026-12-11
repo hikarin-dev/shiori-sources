@@ -165,14 +165,14 @@ const pageAddress = (rules: Rules, hash: string) => `https://w${1 + serverOf(rul
 const thumbAddress = (size: 'big' | 'small') => (rules: Rules, hash: string) =>
   `https://${String.fromCharCode(97 + serverOf(rules, imageId(hash)))}tn.${CDN}/webp${size}tn/${hash.slice(-1)}/${hash.slice(-3, -1)}/${hash}.webp`;
 
-/** gg.js read as text: its default server, each `case` list with the server it names, and `b`. */
+/** gg.js read as text: its default server, each `case` list with the server it names, and `b`, however spaced. */
 function rulesOf(js: string | undefined): Rules {
-  const d = /var o = (\d+)/.exec(js ?? '')?.[1];
-  const b = /\bb: '([^']*)'/.exec(js ?? '')?.[1];
+  const d = /\bvar\s+o\s*=\s*(\d+)/.exec(js ?? '')?.[1];
+  const b = /\bb\s*:\s*['"]([^'"]*)['"]/.exec(js ?? '')?.[1];
   if (!js || d === undefined || b === undefined) return fail('changed', 'gg.js isn\'t as expected');
   const on: [number, number[]][] = [];
   let pending: number[] = [];
-  for (const m of js.matchAll(/case (\d+):|o = (\d+); break;/g)) {
+  for (const m of js.matchAll(/\bcase\s+(\d+)\s*:|\bo\s*=\s*(\d+)\s*;\s*break\s*;/g)) {
     if (m[1] !== undefined) pending.push(Number(m[1]));
     else { on.push([Number(m[2]), pending]); pending = []; }
   }
