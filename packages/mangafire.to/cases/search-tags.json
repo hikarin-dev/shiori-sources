@@ -1,5 +1,7 @@
 {
-  "asks": [],
+  "asks": [
+    "get-mangafire-to-api-titles-feac6081"
+  ],
   "call": "search",
   "args": [
     "",

@@ -1,5 +1,7 @@
 {
-  "asks": [],
+  "asks": [
+    "get-mangafire-to-api-titles-3d57b29e"
+  ],
   "call": "list",
   "args": [
     "new",

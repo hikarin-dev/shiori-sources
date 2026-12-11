@@ -280,7 +280,7 @@ export default defineSource((h) => {
 
   return {
     list: async (kind, next) => {
-      const order = kind === 'popular' || kind === 'latest' ? ORDERS[kind]! : fail('changed', `there is no list "${kind}"`);
+      const order = kind === 'popular' || kind === 'latest' || kind === 'new' ? ORDERS[kind]! : fail('changed', `there is no list "${kind}"`);
       return titles([[order, 'desc']], next);
     },
 
