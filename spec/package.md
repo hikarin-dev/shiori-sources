@@ -227,7 +227,8 @@ Requests are `https` only.
 - **S1.10** Every request a source makes goes to a host its manifest declares, the hosts an
   answer names (a picture server handed out per request) included.
 - **S1.11** Each pattern writes its last two labels in full (bar one `#`), and every address the
-  manifest itself names (`home`, `icon`, a page's `url`, `auth.page`) is on a declared host.
+  manifest itself names (`home`, `icon`, a page's `url`, `auth.page`, a sign's `page`) is on a
+  declared host.
 
 A host an answer names and no pattern covers is refused by the gate (L1.1), so S1.10 fails where
 it matters: in `live`, which records every host a request reached.

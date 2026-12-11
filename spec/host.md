@@ -107,8 +107,9 @@ A source answers `pages` and pictures. Everything around them is here.
   the host keeps secrets, and no source can read them.
 - **H3 Site pages.** The host opens a declared page on the sources' session, runs the named
   function of `page.ts` in the page's own world at the moment the manifest says, and hands it a
-  channel only the two share. On `check` it shows the page to the person and resumes what waited
-  once it passes. It closes a page no one has used for a while. The site's own scripts can
+  channel only the two share. On `check` it shows the person the page that earns the pass, or
+  else the page the `check` sign names, on the same session, and resumes what waited once it
+  passes. It closes a page no one has used for a while. The site's own scripts can
   neither read nor forge what passes between the function and the host. The page goes only to
   the hosts the manifest declares, opens no window, downloads nothing and is granted nothing.
 - **H4 The frame** a source runs in (The wall, below).
