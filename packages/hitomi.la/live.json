@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-11T07:44:47.256Z",
+  "sourceHash": "ab6873016112bad8ec1d05c3cba54c9541533b268c344cc95d363c08e8683159",
+  "requests": 48,
+  "hosts": [
+    "btn.gold-usergeneratedcontent.net",
+    "ltn.gold-usergeneratedcontent.net",
+    "w2.gold-usergeneratedcontent.net"
+  ],
+  "cases": {
+    "cover": "same",
+    "derive-today": "same",
+    "item": "same",
+    "latest-1": "same",
+    "latest-end": "same",
+    "not-found": "same",
+    "page": "same",
+    "pages-kept-today": "same",
+    "pages": "same",
+    "reads-galleries": "same",
+    "reads-reader": "same",
+    "reads-typed": "same",
+    "search": "same",
+    "thumbs": "same"
+  },
+  "points": {
+    "S3.15": "pass",
+    "S1.10": "pass",
+    "S4.3": "pass"
+  }
+}

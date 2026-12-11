@@ -1,0 +1,46 @@
+{
+  "call": "list",
+  "args": [
+    "latest",
+    null,
+    {
+      "filters": {
+        "language": "japanese"
+      }
+    }
+  ],
+  "asks": [
+    "get-ltn-gold-usergeneratedcontent-net-index-japanese-nozomi-bc19733c",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4396366-js-a20893a7",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4396355-js-49885fca",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4396343-js-cb265e9f",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4396336-js-9b753fbf",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4396333-js-5620d574",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4396332-js-bd90a9c0",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4396331-js-b2a83e2e",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4396329-js-8610d8e4",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4396328-js-c3e4d8ff",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4396327-js-3c2542ca",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4396326-js-35f9d969",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4396325-js-27d41826",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4396324-js-23ce3ff5",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4396323-js-989dac9a",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4396322-js-4041a594",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4396321-js-f0254fcb",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4396320-js-559932cc",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4396318-js-8a2829d3",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4396294-js-1841af44",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4396276-js-3a01da7c",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4396274-js-285f1c96",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4396267-js-30a4b76e",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4396266-js-28617cab",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4396257-js-ea609101",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4396256-js-490b7718"
+  ],
+  "proves": [
+    "S3.1",
+    "S3.4",
+    "S3.6"
+  ],
+  "gives": "latest-1.answer.json"
+}

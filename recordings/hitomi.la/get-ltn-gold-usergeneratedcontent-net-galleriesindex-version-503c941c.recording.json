@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://ltn.gold-usergeneratedcontent.net/galleriesindex/version",
+    "headers": {
+      "referer": "https://hitomi.la/"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://ltn.gold-usergeneratedcontent.net/galleriesindex/version",
+    "headers": {
+      "content-type": "application/octet-stream",
+      "content-length": "10",
+      "last-modified": "Fri, 11 Dec 2026 06:52:18 GMT"
+    },
+    "body": "get-ltn-gold-usergeneratedcontent-net-galleriesindex-version-503c941c.bin"
+  },
+  "at": "2026-12-11T07:42:25.880Z"
+}

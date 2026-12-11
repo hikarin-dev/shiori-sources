@@ -1,0 +1,14 @@
+{
+  "call": "item",
+  "args": [
+    "4381850"
+  ],
+  "asks": [
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4381850-js-df2ce2af"
+  ],
+  "proves": [
+    "S3.7",
+    "S9.2"
+  ],
+  "gives": "item.answer.json"
+}
