@@ -215,14 +215,19 @@ A **host pattern**:
   included: `img*.example.org` fits `img.example.org` and `img12.example.org`;
 - writes its last two labels in full, so a pattern never covers a domain someone else can
   register;
+- bar one `#`, for a site that spreads its servers over numbered domains: in the label before the
+  last, beside at least three letters of that label written in full, it stands for a number of
+  one to three digits. `*.cdn#.net` fits `a.cdn1.net` and `a.cdn27.net`, never `a.cdn.net` or
+  `a.cdnx.net`. A numbered domain the site hasn't taken could be someone else's, so a `#` is
+  declared only where the site's own answers show two or more of its numbers;
 - may end with a port, `:8443`, or `:*` for any. With none it's 443 alone.
 
 Requests are `https` only.
 
 - **S1.10** Every request a source makes goes to a host its manifest declares, the hosts an
   answer names (a picture server handed out per request) included.
-- **S1.11** Each pattern writes its last two labels in full, and every address the manifest
-  itself names (`home`, `icon`, a page's `url`, `auth.page`) is on a declared host.
+- **S1.11** Each pattern writes its last two labels in full (bar one `#`), and every address the
+  manifest itself names (`home`, `icon`, a page's `url`, `auth.page`) is on a declared host.
 
 A host an answer names and no pattern covers is refused by the gate (L1.1), so S1.10 fails where
 it matters: in `live`, which records every host a request reached.
