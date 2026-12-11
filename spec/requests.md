@@ -62,9 +62,11 @@ Points:
   something it had cached (a stale address, old rules).
 - **S4.5** A source never evaluates text a site sent. It reads the values it needs out of a
   script as text.
-- **S4.6** Rules a site ships as a script and changes at will (which server holds which file)
-  are fetched when needed and kept a short while in `h.cache`. They're never written into the
-  source.
+- **S4.6** Rules a site ships as a script and changes at will (which server holds which file,
+  a value it turns over by the hour or the day) are fetched when needed and kept a short while
+  in `h.cache`. They're never written into the source: a copy would be wrong by the site's next
+  change. What holds from one build of the site's client to the next (a signer, a table, a key)
+  is S5.2's, and may be carried as it says.
 
 ### What an answer means
 
