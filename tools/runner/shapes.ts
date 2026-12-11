@@ -33,7 +33,8 @@ export interface Job {
 export interface Ran {
   name: string;
   value?: Json;
-  error?: { code: string; message: string };
+  /** Its failure: the code, the words, and the status of the site's answer where one was read. */
+  error?: { code: string; message: string; status?: number };
   /** The recordings it asked for, requests and exchanges with site pages together, in the order it asked. */
   asks: string[];
   /** How many exchanges with site pages it made. */

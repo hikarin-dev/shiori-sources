@@ -57,9 +57,10 @@ async function recorded(id: string, names: string[]): Promise<number> {
     console.log(`${ran.error ? `failed as "${ran.error.code}": ${ran.error.message}` : 'answered'}  ${ran.name}  (${ran.asks.length} recording${ran.asks.length === 1 ? '' : 's'})`);
     for (const report of ran.told) console.log(`      a report, not sent from here: ${report.url} ${report.body ?? ''}`);
   }
+  for (const { name, why } of out.unwritten) console.log(`NOT WRITTEN  ${name}: ${why}. Fix the source and record it again.`);
   for (const line of out.said) console.log(`      the page said: ${line}`);
   console.log(`${out.live} asked of the site now; ${spent(pkg.recordings)} of ${budget(pkg.recordings)} live requests used.`);
-  return 0;
+  return out.unwritten.length ? 1 : 0;
 }
 
 async function replay(id: string): Promise<number> {

@@ -68,6 +68,10 @@ interface Case {
   is a failure until it's accepted again.
   - Recording a case writes its `asks` and the answer it gave, `cases/<name>.answer.json`, which
     `gives` then names. Committing that file is the acceptance.
+  - A call that fails writes the code it failed with as `throws`, but never the source's own
+    fault: a `changed` with no site's answer behind it (its code threw, or its answer didn't fit
+    the model) leaves the case as it was, and the recorder says so. Where a site's answer truly
+    is what the source can't read, its author writes `throws` by hand.
   - A picture in an answer is compared by its type, its size and the hash of its bytes.
 - A family's cases run for each of its sites, with that site's values put in.
 - **A report (`h.tell`) is never sent by the tester,** in any mode. The picture it would report
