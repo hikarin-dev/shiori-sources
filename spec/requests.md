@@ -56,7 +56,8 @@ Points:
   other way out, and the source doesn't look for one.
 - **S4.2** A source sets only `accept`, `x-requested-with` and `range`.
 - **S4.3** What the manifest declares for a host is what its recorded requests carried, no more
-  and no less. A `referer` declared and not needed is taken out.
+  and no less. A `referer` or `origin` is declared only where a reference sends it or the site's
+  published documentation asks for it, never found out by trying the site.
 - **S4.4** A source never waits and never asks twice by itself, bar one more try after dropping
   something it had cached (a stale address, old rules).
 - **S4.5** A source never evaluates text a site sent. It reads the values it needs out of a

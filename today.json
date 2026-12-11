@@ -12,7 +12,14 @@
     "home": "hentainexus.com"
   },
   "hitomi.la": {
-    "home": "hitomi.la"
+    "home": "hitomi.la",
+    "page": {
+      "of": "item",
+      "ref": "1234567",
+      "n": 1,
+      "ext": "webp",
+      "key": "hitomi://1234567/1.webp"
+    }
   },
   "mangadex.org": {
     "home": "mangadex.org",

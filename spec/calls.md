@@ -22,7 +22,9 @@ progress), and nothing a call set aside inside `open` is there for the next. `op
 for nothing: a handle used outside a call fails.
 
 A source keeps nothing between calls (S1.4): no variable outside a call may carry a site's
-answer from one call to the next. What's worth keeping a short while goes in `h.cache`.
+answer from one call to the next. What's worth keeping a short while goes in `h.cache`. It lasts
+as long as the host keeps the source open; the tester opens the source afresh for every case, in
+replay and against the site, so a case's requests never depend on the cases run before it.
 
 ## The calls
 

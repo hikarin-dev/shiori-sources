@@ -6,6 +6,8 @@
 // accents or punctuation, so "Chinese (Simplified)" and "chinese simplified" are one key.
 const NAMES: Record<string, string> = {
   'english': 'en',
+  'javanese': 'jv',
+  'cebuano': 'ceb',
   'japanese': 'ja', '日本語': 'ja', 'にほんご': 'ja',
   'japanese romaji': 'ja-Latn', 'japanese romanized': 'ja-Latn', 'romaji': 'ja-Latn',
   'korean': 'ko', '한국어': 'ko', '조선말': 'ko',

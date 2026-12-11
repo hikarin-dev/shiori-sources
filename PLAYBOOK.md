@@ -71,6 +71,9 @@ In this order, stopping when the facts are enough:
   nothing line by line. The references carry licences, and packages are published.
 - Where a reference copies a site's signer, table or key, the source uses a site page instead
   ([spec/requests.md](spec/requests.md), Site pages). Never the copy.
+- **Where none of the three covers the site,** another public project or a published developer
+  write-up about the site may stand in, on the same terms (facts, not code). Name each in
+  `NOTES.md` and say in the hand-over that the named references were missing.
 - Write what you found in `NOTES.md` as you go, each reference with its address.
 
 ### 3. Scaffold
@@ -111,7 +114,7 @@ The cases a source needs, at the least:
 | Case | Proves |
 |---|---|
 | a list's first part, and its next | parts move on, no item twice |
-| a list or a search short enough to end | the last part answers `next: null` |
+| a list or a search short enough to end | the last part answers `next: null` (a cursor near a long list's end is enough) |
 | a search, with a filter and an order where the site has them | search, filters, orders |
 | an item, by each kind of ref it's reached by | the item, its lasting ref |
 | a series' chapters | the whole roster in the list's own requests |
