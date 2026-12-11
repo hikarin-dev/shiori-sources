@@ -75,7 +75,8 @@ In this order, stopping when the facts are enough:
   This is about the site's logic. Another project's code is still facts only (above).
 - **Where none of the three covers the site,** another public project or a published developer
   write-up about the site may stand in, on the same terms (facts, not code). Name each in
-  `NOTES.md` and say in the hand-over that the named references were missing.
+  `NOTES.md` and say in the hand-over that the named references were missing. A reference taken
+  down may be read at its last commit in its repository's history, the commit named.
 - Write what you found in `NOTES.md` as you go, each reference with its address.
 
 ### 3. Scaffold

@@ -276,8 +276,21 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
 /** What waits for the owner before a release (tester.md, Verdicts): each needs their word in `accepted.json`. What looks carried from a site's client is listed by `check`, and waits for no one (S5.2). */
 export function waiting(e: Evidence, all: Record<string, Verdict>): string[] {
   const list = points();
+  const { manifest } = e.pkg;
   const required = list.filter((p) => p.owed === 'required' && all[p.id]?.is === 'n/a' && !e.accepted.includes(p.id)).map((p) => `${p.id} is required and marked not applicable: ${all[p.id]!.why}`);
-  return required;
+  const proved = e.pkg.cases;
+  const args = (c: { args?: unknown[] }, at: number) => (Array.isArray(c.args) ? c.args[at] : undefined);
+  // Each keyed as accepted.json names it ("list:popular", "search", "filter:period").
+  const unproved: [string, string][] = [
+    ...(manifest.lists ?? []).map((list) => (typeof list === 'string' ? list : (list as { id: string }).id))
+      .filter((id) => !proved.some((c) => c.call === 'list' && args(c, 0) === id)).map((id): [string, string] => [`list:${id}`, `the list "${id}" is declared and no case asks it`]),
+    ...(manifest.search && !proved.some((c) => c.call === 'search') ? [['search', 'search is declared and no case asks it'] as [string, string]] : []),
+    ...(manifest.filters ?? []).filter((f) => !proved.some((c) => {
+      const how = args(c, 2) as { filters?: Record<string, unknown> } | undefined;
+      return (c.call === 'list' || c.call === 'search') && how?.filters?.[f.id] !== undefined;
+    })).map((f): [string, string] => [`filter:${f.id}`, `the filter "${f.id}" is declared and no case chooses it`]),
+  ];
+  return [...required, ...unproved.filter(([key]) => !e.accepted.includes(key)).map(([, why]) => why)];
 }
 
 export type { Case, Ran };

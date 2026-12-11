@@ -88,4 +88,8 @@ test('a source that keeps something between calls, a case that proves a point, a
   assert.deepEqual(waiting(e, all), ['S3.9 is required and marked not applicable: made up'], 'a required point marked not applicable waits for the owner');
   e.accepted = ['S3.9'];
   assert.deepEqual(waiting(e, all), []);
+  e.pkg.manifest = { ...e.pkg.manifest, lists: [...e.pkg.manifest.lists, 'never-asked'] };
+  assert.deepEqual(waiting(e, all), ['the list "never-asked" is declared and no case asks it'], 'a declaration no case proves waits for the owner');
+  e.accepted = ['S3.9', 'list:never-asked'];
+  assert.deepEqual(waiting(e, all), []);
 });

@@ -1,6 +1,7 @@
 // index.ts — everything a source imports: `import { … } from '../../lib/index.ts'`. The helpers, and the
 // model's types (types only, so none of the host half is packed with a source).
 export type * from './host.ts';
+export { CATEGORIES, RATINGS } from './host.ts';
 export * from './define.ts';
 export * from './absent.ts';
 export * from './html.ts';

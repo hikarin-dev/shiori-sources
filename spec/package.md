@@ -89,7 +89,7 @@ interface Manifest {
   lists: List[];
   search?: Search;
   filters?: Filter[];
-  details?: 'inline' | 'apart';
+  details?: 'inline' | 'apart';    // 'inline' too where each card costs a request of its own
   refs: { item: RefRule; chapter?: RefRule };
   defaults?: Defaults;
   words?: Words;                   // the categories and ratings it adds to the app's own
