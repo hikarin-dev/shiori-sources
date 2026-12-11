@@ -97,7 +97,7 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
     },
     'S1.10': () => {
       const hosts = declaredHosts(manifest.hosts);
-      const refused = done.find(({ r }) => r.error?.message.includes('a host the manifest declares'));
+      const refused = done.find(({ r }) => r.error?.message.includes('a host the manifest doesn\'t declare'));
       if (refused) return failed(`${refused.c.name}: ${refused.r.error!.message}`);
       return each(done.flatMap(({ c, r }) => [...r.asked, ...r.again.asked].map((a) => ({ a, name: c.name }))), 'no case asks anything yet', ({ a, name }) => (hosts.fits(new URL(a.url)) ? null : `${name} reached ${new URL(a.url).host}`));
     },
