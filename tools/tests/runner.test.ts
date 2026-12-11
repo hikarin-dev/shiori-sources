@@ -10,7 +10,7 @@ import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { caseFaults } from '../cases.ts';
 import type { Manifest } from '../host.ts';
-import { record } from '../record.ts';
+import { ownFault, record } from '../record.ts';
 import { inputOf, live } from '../release.ts';
 import { develop, signIn, writeWorking } from '../runner/start.ts';
 import { madeUp, readAnswer, readCases, spent, type Package } from '../store.ts';
@@ -209,6 +209,14 @@ function processesNaming(text: string): number[] {
     : spawnSync('pgrep', ['-f', text], { encoding: 'utf8' }).stdout;
   return found.split(/\s+/).filter(Boolean).map(Number).filter((pid) => pid !== process.pid);
 }
+
+test('a recording never makes the source\'s own fault a case\'s expected failure', () => {
+  assert.equal(ownFault({ code: 'changed', message: 'Cannot read properties of undefined (reading \'title\')' }), true, 'its own code threw');
+  assert.equal(ownFault({ code: 'changed', message: 'item.title is needed' }), true, 'its answer didn\'t fit the model');
+  assert.equal(ownFault({ code: 'changed', message: 'the answer is not JSON', status: 200 }), false, 'a site\'s answer it can\'t read is written');
+  assert.equal(ownFault({ code: 'not-found', message: 'the site says it was removed' }), false, 'a code it gave itself, from what the site said, is written');
+  assert.equal(ownFault({ code: 'check', message: 'the site answered 403', status: 403 }), false);
+});
 
 test('the working folder the tools write is read by the desktop host: manifest, source.js and page.js', async () => {
   const base = mkdtempSync(join(tmpdir(), 'sources-working-'));

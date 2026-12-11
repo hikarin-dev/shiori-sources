@@ -39,8 +39,9 @@ builtSite();
 const desktop = join(ROOT, '../desktop');
 const electron = createRequire(join(desktop, 'package.json'))('electron') as string;
 const hidden = join(desktop, 'tests/fixtures/real-app-hidden.cjs');
-// The hosts the package declares, as Chromium's list of what goes past a proxy has them (a name, or `*.name`).
-const allow = [...new Set(pkg.manifest.hosts.map((h) => (typeof h === 'string' ? h : h.host).replace(/:(?:\d+|\*)$/, '')))].join(';');
+// The hosts the package declares, as Chromium's list of what goes past a proxy has them (a name, or `*.name`). A
+// numbered label's `#` goes as `*`, which Chromium reads: the app's gate still holds each request to its digits.
+const allow = [...new Set(pkg.manifest.hosts.map((h) => (typeof h === 'string' ? h : h.host).replace(/:(?:\d+|\*)$/, '').replace('#', '*')))].join(';');
 
 const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 const freePort = (wanted = 0) => new Promise<number>((resolve, reject) => {

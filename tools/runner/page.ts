@@ -21,13 +21,13 @@ const ready = (async () => {
 
 (globalThis as unknown as { shioriDevelop: unknown }).shioriDevelop = {
   ready: () => ready.then(() => true),
-  async run(id: string, c: { call: string; args: Json[] }): Promise<{ value: Json } | { error: { code: string; message: string } }> {
+  async run(id: string, c: { call: string; args: Json[] }): Promise<{ value: Json } | { error: { code: string; message: string; status?: number } }> {
     const host = await ready;
     try {
       return { value: await host.use(id, async (source) => { try { return await seen(await invoke(source, c.call, c.args, false)); } finally { source.close(); } }) };
     } catch (thrown) {
       const error = asSourceError(thrown);
-      return { error: { code: error.code, message: error.message } };
+      return { error: { code: error.code, message: error.message, ...(error.status !== undefined ? { status: error.status } : {}) } };
     }
   },
 };

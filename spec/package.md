@@ -155,6 +155,11 @@ interface Words {
   …), the counts and the stats one by one (`counts.pages`, `stats.score`), and a chapter's as
   `chapter.number`, `chapter.posted` and so on. `ref`, `title` and `extra` are never listed.
 
+- **An id of the source's own** (a list's, a filter's, an option's, a setting's, a page's, a
+  route's) is one word: lower case letters, digits, `-` and `_`, starting with a letter, at most
+  40 characters. A site's own value written with an underscore (`on_hiatus`) is one word, and an
+  option takes it as it is.
+
 - **`adult` says the site as a whole is for adults:** most of what it lists is. A site of mixed
   content says `false` and gives each item its `rating`, and the rating is what hides an item.
 
@@ -210,14 +215,20 @@ A **host pattern**:
   included: `img*.example.org` fits `img.example.org` and `img12.example.org`;
 - writes its last two labels in full, so a pattern never covers a domain someone else can
   register;
+- bar one `#`, for a site that spreads its servers over numbered domains: in the label before the
+  last, beside at least three letters of that label written in full, it stands for a number of
+  one to three digits. `*.cdn#.net` fits `a.cdn1.net` and `a.cdn27.net`, never `a.cdn.net` or
+  `a.cdnx.net`. A numbered domain the site hasn't taken could be someone else's, so a `#` is
+  declared only where the site's own answers show two or more of its numbers;
 - may end with a port, `:8443`, or `:*` for any. With none it's 443 alone.
 
 Requests are `https` only.
 
 - **S1.10** Every request a source makes goes to a host its manifest declares, the hosts an
   answer names (a picture server handed out per request) included.
-- **S1.11** Each pattern writes its last two labels in full, and every address the manifest
-  itself names (`home`, `icon`, a page's `url`, `auth.page`) is on a declared host.
+- **S1.11** Each pattern writes its last two labels in full (bar one `#`), and every address the
+  manifest itself names (`home`, `icon`, a page's `url`, `auth.page`, a sign's `page`) is on a
+  declared host.
 
 A host an answer names and no pattern covers is refused by the gate (L1.1), so S1.10 fails where
 it matters: in `live`, which records every host a request reached.
@@ -241,6 +252,9 @@ interface RefRule {
   in `shape`, `home` (the manifest's, with no slash at the end), or a name of the source's own.
   - A hole fits one path segment or one parameter's value. `{name:8}` takes the first 8
     characters.
+  - Where a segment holds several holes, each but the last stops at the first text that follows
+    it: `{ref}-{slug}` reads `ab12-some-title` as `ab12` and `some-title`. Where the first part
+    may itself hold that text, `reads` is written in code.
   - A name of the source's own (say `{token}`) is something the site needs beside the ref.
     `reads` takes it from the address and it travels with the ref as **kept** ([calls.md](calls.md));
     `link` fills it in from there.
@@ -312,15 +326,26 @@ interface Continuity {
   slash between them. An existing
   source declares the template its galleries already use. A key always ends `/{n}.{ext}`: the
   page's number in its work or chapter, and the picture's real type.
-- **`moved(ref, kept)`** answers today's ref for a gallery kept under an older form, or `null`.
+- **`moved(ref, kept)`** answers where a gallery kept under an older form lives now, or `null`.
   It's a plain function with no request. The library runs it once over that source's galleries.
+  - Where a rule turns the older ref into today's, it answers today's ref.
+  - Where only the site's list can say (the site gave its chapters new ids, and the old one is
+    in none of today's answers), it answers the series and what finds the chapter in it:
+    `{ series, match }` ([calls.md](calls.md)). The library matches it when it next lists that
+    series' chapters. Of those of its number and kind (and language, where `match` says one), it
+    takes the one posted at `posted`, else the one whose `extra` holds every value `match.extra`
+    names, else the first. The gallery takes that chapter's ref and keeps its pages.
+  - A gallery that nothing matches stays as it is, and so does one whose match already has a
+    gallery, its own or one moved before it. Nothing is ever made a second time.
 
 Points:
 
 - **S9.1** `id` is today's source key, as it is. A package whose `home` is a site in `today.json`
   under another key fails.
 - **S9.2** Refs are the refs today's galleries are kept under, character for character.
-- **S9.3** Where an older form of ref exists, `moved` gives today's for it.
+- **S9.3** Where an older form of ref exists, `moved` gives today's for it, or what finds it in
+  its series' list. A case proves each form, and a match is held to that series' chapter list as
+  a case recorded it.
 - **S9.4** Stored pages are found: `continuity.pageKey` makes the keys today's galleries have.
   The key made for the stored page `today.json` gives for the site is that page's, character for
   character.

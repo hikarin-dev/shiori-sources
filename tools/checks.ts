@@ -8,8 +8,8 @@ import { join } from 'node:path';
 import { ROOT } from './build.ts';
 import { caseFaults, stable } from './cases.ts';
 import {
-  CODES, bucketInterval, declaredHosts, givenBy, givenByChapter, manifestFaults, paceOf, pageKey, pattern, refFault, shortIdFault,
-  type Chapter, type Item, type Json, type Manifest,
+  CODES, bucketInterval, declaredHosts, givenBy, givenByChapter, manifestFaults, matchMoved, paceOf, pageKey, pattern, refFault, shortIdFault,
+  type Chapter, type Item, type Json, type Manifest, type Moved,
 } from './host.ts';
 import { DECLARABLE } from '../lib/words.ts';
 import type { Package } from './store.ts';
@@ -97,7 +97,7 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
     },
     'S1.10': () => {
       const hosts = declaredHosts(manifest.hosts);
-      const refused = done.find(({ r }) => r.error?.message.includes('a host the manifest declares'));
+      const refused = done.find(({ r }) => r.error?.message.includes('a host the manifest doesn\'t declare'));
       if (refused) return failed(`${refused.c.name}: ${refused.r.error!.message}`);
       return each(done.flatMap(({ c, r }) => [...r.asked, ...r.again.asked].map((a) => ({ a, name: c.name }))), 'no case asks anything yet', ({ a, name }) => (hosts.fits(new URL(a.url)) ? null : `${name} reached ${new URL(a.url).host}`));
     },
@@ -215,6 +215,15 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       });
     },
     'S9.1': () => (was![0] === manifest.id ? pass : failed(`people's galleries from ${was![1].home} carry the key "${was![0]}", and this package's id is "${manifest.id}"`)),
+    // A match moved answers is found in its series' chapter list, as the cases that list that series recorded it.
+    'S9.3': () => each(of('moved'), 'no case asks moved yet', ({ c, r }) => {
+      const to = r.value as Moved | null;
+      if (to === null || typeof to === 'string') return null;
+      const listed = answered.flatMap(({ c: other, r: got }): Chapter[] => (other.call === 'chapters' && other.args[0] === to.series ? (got.value as unknown as { items: Chapter[] }).items
+        : other.call === 'item' && (got.value as unknown as Item).ref === to.series ? (got.value as unknown as Item).chapters ?? [] : []));
+      if (!listed.length) return `${c.name} answers a match in "${to.series}", and no case lists that series' chapters`;
+      return matchMoved(to.match, listed) ? null : `${c.name}'s match finds no chapter in "${to.series}" as its cases recorded it`;
+    }),
     'S9.4': () => {
       const page = was![1].page;
       if (!page) return none('`today.json` has no stored page\'s key for it yet');

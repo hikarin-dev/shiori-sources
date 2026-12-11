@@ -62,9 +62,11 @@ Points:
   something it had cached (a stale address, old rules).
 - **S4.5** A source never evaluates text a site sent. It reads the values it needs out of a
   script as text.
-- **S4.6** Rules a site ships as a script and changes at will (which server holds which file)
-  are fetched when needed and kept a short while in `h.cache`. They're never written into the
-  source.
+- **S4.6** Rules a site ships as a script and changes at will (which server holds which file,
+  a value it turns over by the hour or the day) are fetched when needed and kept a short while
+  in `h.cache`. They're never written into the source: a copy would be wrong by the site's next
+  change. What holds from one build of the site's client to the next (a signer, a table, a key)
+  is S5.2's, and may be carried as it says.
 
 ### What an answer means
 
@@ -82,6 +84,7 @@ interface Sign {
   empty?: true;                       // the answer has no body
   redirect?: string;                  // it redirects to an address this pattern fits
   wait?: number | { header: string }; // for `throttled`: seconds to hold, or the header that says
+  page?: Address;                     // for `check`: the site's page a person passes it on
 }
 ```
 
@@ -89,8 +92,16 @@ Every condition a sign gives must hold. Signs are tried in order, before the lib
 reading. A sign with `redirect` is how a redirect can be a signal: the request is answered as the
 sign says, and the redirect is never followed.
 
+A site that asks a person to pass a check (a captcha, a challenge page) is answered with the
+`check` code, by a sign. The person passes it in Shiori Desktop's window, on the sources' session,
+on a page of the site: the page that earns a pass (Site pages, below) where the source declares
+one, and else the page the sign names in `page`, where the site shows its check (its front page,
+where nothing more is known). The pass the site gives is a cookie of that session, so the
+source's next requests carry it.
+
 - **S4.7** What a throttle, a ban, a used-up quota and a browser check look like on this site is
-  declared in `signs`, wherever a reference or the site's own answers show it.
+  declared in `signs`, wherever a reference or the site's own answers show it. A `check` sign
+  names its `page`, unless a site page earns the pass.
 
 ## Site pages
 
@@ -135,7 +146,8 @@ What holds for all three:
 - **A request through a page is a request.** The source takes its turn at the gate before the
   page sends it, so it counts against the same budget.
 - **A check that needs a person** is the `check` error. The host shows the page to the person
-  and resumes what waited once it passes ([host.md](host.md), H3).
+  (this page, or the `check` sign's `page`) and resumes what waited once it passes
+  ([host.md](host.md), H3).
 - **`page.ts` is handed a channel when the host puts it in the page,** and answers only what
   comes over it. It never decides whom to trust by looking at an origin.
 - **`at` says when the function is put in the page,** before the page's own scripts or once it

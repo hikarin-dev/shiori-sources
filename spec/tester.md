@@ -68,6 +68,10 @@ interface Case {
   is a failure until it's accepted again.
   - Recording a case writes its `asks` and the answer it gave, `cases/<name>.answer.json`, which
     `gives` then names. Committing that file is the acceptance.
+  - A call that fails writes the code it failed with as `throws`, but never the source's own
+    fault: a `changed` with no site's answer behind it (its code threw, or its answer didn't fit
+    the model) leaves the case as it was, and the recorder says so. Where a site's answer truly
+    is what the source can't read, its author writes `throws` by hand.
   - A picture in an answer is compared by its type, its size and the hash of its bytes.
 - A family's cases run for each of its sites, with that site's values put in.
 - **A report (`h.tell`) is never sent by the tester,** in any mode. The picture it would report
@@ -107,6 +111,7 @@ of the points beside it.
 | The requests' times, on the tester's clock, keep to the pace and the buckets | S8.2 |
 | Two packages whose hosts overlap name the same `shares` | S8.4 |
 | Its id is the key today's galleries carry, and the key it makes for a stored page is that page's (`today.json`) | S9.1, S9.4 |
+| A match `moved` answers finds a chapter in its series' chapter list, as the cases recorded it | S9.3 |
 | A family's cases pass with the site's values, and the calls its `site.ts` replaces are counted | S10.1, S10.2 |
 
 The rest are proved by a case (`where` points: the case shows the thing working), by `live`, or
@@ -169,6 +174,9 @@ build of a source**, and it stops when they're spent. Everything already recorde
 - **Every request on the sources' session counts:** a source's own, a site page's load, and what
   that page loads in turn. The sign-in window's don't: they're the owner's own hand.
 - A build whose budget is spent is refused before the runner is started.
+- **The count is kept beside the build's recordings** (`spent.json`) and committed with them, as
+  a grant is. So a build taken up in another checkout or on another branch counts on from where
+  it stood, and the history shows what each step spent. Only the tools write it.
 - **An exchange with a site page is a recording too,** kept as a file of its own beside the
   requests' (what was sent, what came back). A token a page earned is written as a placeholder,
   never as itself, and the route that earns one is always asked afresh.
