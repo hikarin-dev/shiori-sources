@@ -84,8 +84,8 @@ function made(id: string, flags: string[]): number {
 
 function linted(id: string): number {
   const found = lintPackage(readPackage(id).dir);
-  for (const f of found) console.log(`${f.review ? 'look' : 'FAIL'}  ${f.point}  ${f.file}${f.line ? `:${f.line}` : ''}  ${f.says}`);
-  console.log(found.length ? `${found.filter((f) => !f.review).length} to fix, ${found.filter((f) => f.review).length} for the owner's look.` : 'The lint finds nothing.');
+  for (const f of found) console.log(`${f.review ? 'carries' : 'FAIL'}  ${f.point}  ${f.file}${f.line ? `:${f.line}` : ''}  ${f.says}`);
+  console.log(found.length ? `${found.filter((f) => !f.review).length} to fix, ${found.filter((f) => f.review).length} carried from the site, listed.` : 'The lint finds nothing.');
   return found.some((f) => !f.review) ? 1 : 0;
 }
 
@@ -97,6 +97,7 @@ async function check(id: string): Promise<number> {
     for (const [point, verdict] of by(is)) console.log(`${is.padEnd(8)}  ${point.padEnd(6)}  ${words.get(point)}${verdict.why ? `: ${verdict.why}` : ''}`);
   }
   for (const wait of x.waits) console.log(`waits for the owner: ${wait}`);
+  for (const f of x.evidence.lint.filter((l) => l.review)) console.log(`carries   ${f.point}  ${f.file}${f.line ? `:${f.line}` : ''}  ${f.says}`);
   for (const line of x.evidence.out.said) console.log(`the page said: ${line}`);
   mkdirSync(join(ROOT, '.work', id), { recursive: true });
   writeFileSync(join(ROOT, '.work', id, 'report.json'), `${JSON.stringify(reportOf(x, 0), null, 2)}\n`);

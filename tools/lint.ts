@@ -7,7 +7,7 @@ import { dirname, join, resolve } from 'node:path';
 import { parse } from 'acorn';
 import { SOURCE_HEADERS, withFamily, type Json } from './host.ts';
 
-/** One thing a file breaks. `review`: it fails nothing, and waits for the owner's look (S5.2). */
+/** One thing a file breaks. `review`: it fails nothing and waits for no one: what looks carried from a site's client, listed (S5.2). */
 export interface LintFinding { point: string; file: string; line?: number; says: string; review?: true }
 
 /** What the scaffold leaves where the author has yet to write something. Any left is unfinished. */

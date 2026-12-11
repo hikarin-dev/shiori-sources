@@ -127,9 +127,9 @@ Each point of a source is one of:
   skipped: its points show as `untested` until they pass or are marked `n/a` with a reason.
 - **A source is done** when no point it owes is `fail` or `untested`, and nothing waits for the
   owner.
-- **Only three things wait for the owner:** a `required` point marked `n/a`, anything the
-  manifest declares that no case proves, and code the lint flags as a possible copy of a site's
-  client (S5.2). The release job stops on each until the owner has recorded their acceptance in
+- **Only two things wait for the owner:** a `required` point marked `n/a`, and anything the
+  manifest declares that no case proves. What the lint lists as carried from a site's client
+  (S5.2) is reported and waits for no one. The release job stops on each until the owner has recorded their acceptance in
   `accepted.json`, the one file only they edit.
   - A `where` point the site lacks is `n/a` with its evidence, listed, and the release goes on.
   - A release lists every `n/a` that's new since the last, so the owner can send any back.

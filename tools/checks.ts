@@ -273,12 +273,11 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
   return all;
 }
 
-/** What waits for the owner before a release (tester.md, Verdicts): each needs their word in `accepted.json`. */
+/** What waits for the owner before a release (tester.md, Verdicts): each needs their word in `accepted.json`. What looks carried from a site's client is listed by `check`, and waits for no one (S5.2). */
 export function waiting(e: Evidence, all: Record<string, Verdict>): string[] {
   const list = points();
   const required = list.filter((p) => p.owed === 'required' && all[p.id]?.is === 'n/a' && !e.accepted.includes(p.id)).map((p) => `${p.id} is required and marked not applicable: ${all[p.id]!.why}`);
-  const copies = e.lint.filter((f) => f.review && !e.accepted.includes(f.point)).map((f) => `${f.file}${f.line ? `:${f.line}` : ''} may be a copy of the site's own client (${f.point}): ${f.says}`);
-  return [...required, ...copies];
+  return required;
 }
 
 export type { Case, Ran };
