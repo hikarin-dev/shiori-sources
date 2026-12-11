@@ -7,9 +7,9 @@
   "asks": [
     "get-mangafire-to-api-titles-869e1102"
   ],
-  "gives": "popular-1.answer.json",
   "proves": [
     "S3.1",
     "S3.6"
-  ]
+  ],
+  "gives": "popular-1.answer.json"
 }

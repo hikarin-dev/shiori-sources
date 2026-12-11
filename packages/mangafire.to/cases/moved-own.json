@@ -1,0 +1,19 @@
+{
+  "asks": [],
+  "call": "moved",
+  "args": [
+    "29rn4~7978879",
+    {
+      "titleHid": "29rn4",
+      "chapterId": "7978879",
+      "slug": "firefly-wedding",
+      "number": 1,
+      "language": "en",
+      "type": "official"
+    }
+  ],
+  "proves": [
+    "S9.3"
+  ],
+  "gives": "moved-own.answer.json"
+}

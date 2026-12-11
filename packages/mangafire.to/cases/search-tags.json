@@ -1,7 +1,5 @@
 {
-  "asks": [
-    "get-mangafire-to-api-titles-93c868b7"
-  ],
+  "asks": [],
   "call": "search",
   "args": [
     "",
@@ -16,7 +14,8 @@
           "kind": "theme",
           "name": "zombies"
         }
-      ]
+      ],
+      "sort": "rated"
     }
   ],
   "proves": [

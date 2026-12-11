@@ -25,11 +25,7 @@
       "referer": "https://mangafire.to/"
     },
     {
-      "host": "*.mfcdn1.xyz",
-      "referer": "https://mangafire.to/"
-    },
-    {
-      "host": "*.mfcdn2.xyz",
+      "host": "*.mfcdn#.xyz",
       "referer": "https://mangafire.to/"
     }
   ],
@@ -40,7 +36,8 @@
         "mangafire.to"
       ],
       "status": 403,
-      "text": "captcha_required"
+      "text": "captcha_required",
+      "page": "https://mangafire.to/"
     }
   ],
   "pace": {
@@ -52,7 +49,8 @@
   },
   "lists": [
     "popular",
-    "latest"
+    "latest",
+    "new"
   ],
   "search": {
     "tags": [
@@ -65,7 +63,11 @@
         "name": "Best match"
       },
       "latest",
-      "popular"
+      "popular",
+      {
+        "id": "rated",
+        "name": "Highest rated"
+      }
     ]
   },
   "filters": [
@@ -106,7 +108,7 @@
           "name": "Finished"
         },
         {
-          "id": "hiatus",
+          "id": "on_hiatus",
           "name": "On hiatus"
         },
         {
@@ -114,7 +116,7 @@
           "name": "Discontinued"
         },
         {
-          "id": "upcoming",
+          "id": "not_yet_released",
           "name": "Not yet released"
         }
       ]
@@ -170,6 +172,7 @@
     "chapter.number",
     "chapter.title",
     "chapter.posted",
+    "chapter.groups",
     "chapter.language",
     "chapter.kind"
   ],

@@ -2,18 +2,18 @@
 // through the JSON API the site's own pages use (`/api/…`), each request signed as the site's client signs it.
 import {
   CATEGORIES, category, compact, defineSource, fail, mergePeople, people, plain, seconds, tag, text,
-  type Chapter, type How, type Item, type Json, type Part, type Read, type Status,
+  type Chapter, type How, type Item, type Json, type Moved, type Part, type Read, type Status,
 } from '../../lib/index.ts';
 
 const HOME = 'https://mangafire.to';
 const LIST_SIZE = 50;       // titles a list's part, as the reference asks
 const ROSTER_SIZE = 200;    // chapters a request, as the reference asks
-// Galleries kept today under an older form of ref: a volume's id was kept as this plus its id.
+// Galleries kept under the oldest form of ref: a chapter's id alone, a volume's as this plus its id.
 const OLD_VOLUME_BASE = 900000000000;
 const RATINGS = ['safe', 'suggestive', 'erotica', 'pornographic'];
 const STATUSES: Record<string, Status> = { releasing: 'ongoing', finished: 'completed', on_hiatus: 'hiatus', discontinued: 'cancelled' };
-// The status filter's options, by the site's own words where they differ.
-const STATUS_IDS: Record<string, string> = { hiatus: 'on_hiatus', upcoming: 'not_yet_released' };
+// Who released a chapter: the site tells its publisher's release from a fan's.
+const RELEASES: Record<string, string> = { official: 'Official', unofficial: 'Unofficial' };
 // The site's codes that aren't the model's.
 const CODES: Record<string, string> = { 'es-la': 'es-419', 'pt-br': 'pt-BR' };
 // Links to other sites, by the site's own key.
@@ -21,6 +21,7 @@ const LINKS: Record<string, string> = { mal: 'MyAnimeList', al: 'AniList', mu: '
 // The orders of a list or a search, as the site's parameter.
 const ORDERS: Record<string, string> = {
   relevance: 'order[relevance]', latest: 'order[chapter_updated_at]', popular: 'order[views_30d]', new: 'order[created_at]',
+  rated: 'order[score]',
 };
 // The site's genres and themes by name, as its search finds them (by id). The site's own values, as the reference
 // lists them: a name missing here finds nothing.
@@ -106,8 +107,10 @@ function api(path: string, params: Params = []): string {
 
 // ── A title ──
 
-function cover(p: unknown): string | undefined {
-  return isObj(p) ? str(p.large) ?? str(p.medium) ?? str(p.small) : undefined;
+/** The poster at its full size (an item's), or at the size the site's own cards show (`card`: 300px wide). */
+function cover(p: unknown, card = false): string | undefined {
+  if (!isObj(p)) return undefined;
+  return card ? str(p.medium) ?? str(p.large) ?? str(p.small) : str(p.large) ?? str(p.medium) ?? str(p.small);
 }
 const kindOf = (type: unknown) => category(typeof type === 'string' ? type : undefined, CATEGORIES);
 const statusOf = (s: unknown) => (typeof s === 'string' && Object.hasOwn(STATUSES, s) ? STATUSES[s] : undefined);
@@ -122,7 +125,7 @@ function cardOf(t: unknown): Item {
   if (!ref || !title) return fail('changed', 'a title has no id or no name');
   const year = num(t.year);
   return compact<Item>({
-    ref, title, cover: cover(t.poster), category: kindOf(t.type), status: statusOf(t.status),
+    ref, title, cover: cover(t.poster, true), category: kindOf(t.type), status: statusOf(t.status),
     years: year ? { start: year } : undefined,
     stats: num(t.rank) ? { rank: num(t.rank) } : undefined,
   });
@@ -171,11 +174,13 @@ function chapterOf(hid: string, slug: string | undefined, c: unknown): Chapter {
   const id = str(c.id)!;
   const number = num(c.number);
   const language = lang(c.language);
+  const release = typeof c.type === 'string' ? RELEASES[c.type] : undefined;
   return compact<Chapter>({
     ref: `${hid}~${id}`,
     number,
     title: text(c.name),
     posted: seconds(num(c.createdAt)),
+    groups: release ? [release] : undefined,
     language,
     extra: compact({ titleHid: hid, chapterId: id, slug, number, language: str(c.language), type: str(c.type) }) as Json,
   });
@@ -206,13 +211,19 @@ const slugIn = (kept: Json | undefined): string | undefined => {
   return str(kept.slug) ?? (isObj(kept.title) ? str(kept.title.slug) : undefined);
 };
 
+// A chapter's page is written as the reference writes it, `{id}-chapter-{number}-{language}` (the site's code for
+// the language), where what was kept says its number and language; a volume's is `volume/{id}`. A gallery still
+// kept under the site's own newer id (not yet moved) links to the page the site gives that id.
 function linkOf(ref: string, kept?: Json): string | null {
   const { hid, id } = partsOf(ref);
-  if (!/^[A-Za-z0-9]+$/.test(hid)) return null;
+  if (!/^[A-Za-z0-9]+$/.test(hid) || (id !== undefined && !/^(?:v-)?[A-Za-z0-9]+$/.test(id))) return null;
   const slug = slugIn(kept);
   const title = `${HOME}/title/${hid}${slug ? `-${slug}` : ''}`;
   if (!id) return title;
-  return id.startsWith('v-') ? `${title}/volume/${id.slice(2)}` : `${title}/chapter/${id}`;
+  if (id.startsWith('v-')) return `${title}/volume/${id.slice(2)}`;
+  const k = isObj(kept) ? kept : {};
+  const number = num(k.number), code = str(k.language);
+  return number !== undefined && code && /^\d+$/.test(id) ? `${title}/${id}-chapter-${number}-${code}` : `${title}/chapter/${id}`;
 }
 
 function readsOf(address: string): Read | null {
@@ -223,11 +234,15 @@ function readsOf(address: string): Read | null {
   if (first === 'title' && second) {
     const hid = /^([A-Za-z0-9]+)(?:-|$)/.exec(second)?.[1];
     if (!hid) return null;
-    if (third === 'chapter' && fourth && /^\d+$/.test(fourth)) return { ref: hid, chapter: `${hid}~${fourth}` };
-    if (third === 'volume' && fourth && /^\d+$/.test(fourth)) return { ref: hid, chapter: `${hid}~v-${fourth}` };
-    const older = third ? /^(\d+)-chapter-/.exec(third) : null;
-    if (older) return { ref: hid, chapter: `${hid}~${older[1]}` };
-    return third ? null : { ref: hid };
+    if (!third) return { ref: hid };
+    // The API's ids are numbers. The site's own pages now name a chapter or a volume by an id of letters and
+    // digits that no answer of the API gives: such an address opens its series.
+    if ((third === 'chapter' || third === 'volume') && fourth) {
+      if (!/^\d+$/.test(fourth)) return /^[A-Za-z0-9]+$/.test(fourth) ? { ref: hid } : null;
+      return { ref: hid, chapter: `${hid}~${third === 'volume' ? 'v-' : ''}${fourth}` };
+    }
+    const older = /^(\d+)-chapter-/.exec(third);
+    return older ? { ref: hid, chapter: `${hid}~${older[1]}` } : null;
   }
   // The site's addresses before its rebuild: /manga/{slug}.{hid} and /read/{slug}.{hid}/{lang}/chapter-{n}.
   if ((first === 'manga' || first === 'read') && second) {
@@ -274,7 +289,7 @@ export default defineSource((h) => {
       const q = text(query);
       if (q) params.push(['keyword', q]);
       for (const value of asList(how?.filters?.type)) params.push(['types[]', String(value)]);
-      for (const value of asList(how?.filters?.status)) params.push(['statuses[]', STATUS_IDS[String(value)] ?? String(value)]);
+      for (const value of asList(how?.filters?.status)) params.push(['statuses[]', String(value)]);
       for (const value of asList(how?.filters?.rating)) params.push(['content_rating[]', String(value)]);
       for (const t of how?.tags ?? []) {
         const name = t.name.toLowerCase();
@@ -300,12 +315,12 @@ export default defineSource((h) => {
       const slug = slugIn(kept);
       const at = isObj(next) ? next : { l: 0, p: 1 };
       const l = typeof at.l === 'number' ? at.l : 0, p = typeof at.p === 'number' ? at.p : 1;
-      // The person's languages; none chosen, every language the title has.
+      // The person's languages that the title has, where what was kept names the title's (a request less for each
+      // it lacks); none of them, or none chosen, every language the title has.
+      const had = (isObj(kept) && isObj(kept.title) ? asList(kept.title.languages) : []).filter((x): x is string => typeof x === 'string');
       let chosen = await languages();
-      if (!chosen.length) {
-        const had = isObj(kept) && isObj(kept.title) ? asList(kept.title.languages) : [];
-        chosen = (had.length ? had : asList((await title(hid)).languages)).filter((x): x is string => typeof x === 'string');
-      }
+      if (had.length) chosen = chosen.filter((c) => had.includes(c));
+      if (!chosen.length) chosen = had.length ? had : asList((await title(hid)).languages).filter((x): x is string => typeof x === 'string');
       const language = chosen[l];
       if (!language) return { items: [], next: null };
       const { body } = await json(api(`/titles/${hid}/chapters`, [['language', language], ['sort', 'number'], ['order', 'desc'], ['page', p], ['limit', ROSTER_SIZE]]), [404]);
@@ -313,7 +328,9 @@ export default defineSource((h) => {
       const items = body.items.map((c) => chapterOf(hid, slug, c));
       if (isObj(body.meta) && body.meta.hasNext === true) return { items, next: { l, p: p + 1 } };
       if (l + 1 < chosen.length) return { items, next: { l: l + 1, p: 1 } };
-      // Volumes the site releases whole, in the chosen languages, after every chapter.
+      // Volumes the site releases whole, in the chosen languages, after every chapter: asked unless what was kept
+      // says the title has none.
+      if (isObj(kept) && isObj(kept.title) && kept.title.hasVolumes === false) return { items, next: null };
       const { body: volumes } = await json(api(`/titles/${hid}/volumes`));
       const wanted = new Set(chosen);
       const whole = asList(volumes.items).filter((v) => isObj(v) && wanted.has(String(v.language))).map((v) => volumeOf(hid, slug, v));
@@ -344,12 +361,34 @@ export default defineSource((h) => {
     link: linkOf,
     reads: readsOf,
 
-    // An older ref: a chapter's id alone, or a volume's id past OLD_VOLUME_BASE, with its title's id in what was kept.
-    moved: (ref, kept) => {
-      const hid = isObj(kept) ? str(kept.titleHid) : undefined;
-      if (!hid || !/^\d{1,12}$/.test(ref)) return null;
-      const n = Number(ref);
-      return n > OLD_VOLUME_BASE ? `${hid}~v-${n - OLD_VOLUME_BASE}` : `${hid}~${ref}`;
-    },
+    moved: movedOf,
   };
 });
+
+// ── Galleries kept under another form of ref ──
+// Today's galleries keep `{ kind: 'chapter', titleHid, chapterId, language, chapter }` (NOTES.md, Continuity), and
+// are under one of two refs this source never gives: a bare number (a chapter's id in the site's earlier form, a
+// volume's past OLD_VOLUME_BASE), or `{hid}~{id}` with an id of letters and digits that the site's own pages use
+// now and its API answers nowhere. Neither turns into the API's id by a rule, so the gallery is found in its
+// series' list in its language: by its number and kind, then the time it was posted (which the site kept), then
+// the API's id where the bare number may be it, and whether it is the official release. The source's own
+// chapters keep no `kind: 'chapter'`, and a title's ref is the same in every form.
+function movedOf(ref: string, kept: Json): Moved | null {
+  if (!isObj(kept) || kept.kind !== 'chapter') return null;
+  const hid = str(kept.titleHid);
+  const c = isObj(kept.chapter) ? kept.chapter : {};
+  const number = typeof c.number === 'string' && c.number.trim() ? Number(c.number) : num(c.number);
+  if (!hid || number === undefined || !Number.isFinite(number)) return null;
+  const old = /^\d{1,12}$/.test(ref) ? Number(ref) : undefined;
+  const id = partsOf(ref).id ?? '';
+  const volume = old !== undefined ? old >= OLD_VOLUME_BASE : id.startsWith('v-') || c.kind === 'volume';
+  const language = lang(either(kept, 'language') ?? c.language);
+  const extra: Record<string, Json> = {};
+  if (old !== undefined) extra.chapterId = volume ? `v-${old - OLD_VOLUME_BASE}` : String(old);
+  if (!volume && typeof c.type === 'string' && c.type) extra.type = c.type;
+  const posted = volume ? undefined : seconds(num(either(c, 'createdAt', 'created_at')));
+  return {
+    series: hid,
+    match: compact({ number, kind: volume ? 'volume' as const : undefined, language, posted, extra: Object.keys(extra).length ? extra : undefined }),
+  };
+}

@@ -1,0 +1,9 @@
+{
+  "asks": [],
+  "call": "list",
+  "args": [
+    "new",
+    null
+  ],
+  "gives": "new-1.answer.json"
+}

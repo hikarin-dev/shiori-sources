@@ -8,11 +8,11 @@
     "get-mangafire-to-api-titles-29rn4-chapters-18ddb5b6",
     "get-mangafire-to-api-titles-29rn4-volumes-73a33a1c"
   ],
-  "gives": "chapters.answer.json",
   "proves": [
     "S2.5",
     "S2.6",
     "S2.7",
     "S9.2"
-  ]
+  ],
+  "gives": "chapters.answer.json"
 }
