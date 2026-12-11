@@ -3,7 +3,10 @@ import assert from 'node:assert/strict';
 import { caseFaults, stable } from '../cases.ts';
 import { lacks } from '../release.ts';
 import { readPicture } from '../host.ts';
-import { exchangeName, madeUp, nameOf, standIn } from '../store.ts';
+import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { LIVE_REQUESTS, budget, exchangeName, madeUp, nameOf, spend, spent, standIn } from '../store.ts';
 import type { Asked, Case, Exchanged, Ran } from '../replay/shapes.ts';
 
 test('a picture\'s stand-in is a made-up file the library reads as the same type and size, and whole', () => {
@@ -62,4 +65,18 @@ test('against the site, an answer is held to the fields its recording had, not t
   const accepted = { items: [{ ref: 'a', title: { en: 'A', ja: 'エー' }, cover: 'https://example.org/a.png', tags: [{ kind: 'genre', name: 'x' }] }, { ref: 'b', title: 'B', description: { en: 'About b.' } }], next: 2 };
   assert.deepEqual(lacks(accepted, { items: [{ ref: 'c', title: { ko: '씨' }, cover: 'https://example.org/c.png', tags: [{ kind: 'genre', name: 'y' }], description: { fr: 'De c.' } }], next: null }), []);
   assert.deepEqual(lacks(accepted, { items: [{ ref: 'c', title: 'C', tags: [{ name: 'y' }] }], next: 3 }), ['.items[].cover', '.items[].tags[].kind', '.items[].description']);
+});
+
+test('a build\'s budget is the number, and what the owner granted that build above it', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'sources-budget-'));
+  try {
+    assert.equal(budget(dir), LIVE_REQUESTS, 'no grant: the number');
+    for (let i = 0; i < 3; i++) spend(dir);
+    assert.equal(spent(dir), 3);
+    writeFileSync(join(dir, 'granted.json'), JSON.stringify({ granted: 120, on: '2026-12-11', for: 'a run in the real app' }));
+    assert.equal(budget(dir), LIVE_REQUESTS + 120, 'the grant, added');
+    assert.equal(spent(dir), 3, 'what is spent stays as counted');
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
 });

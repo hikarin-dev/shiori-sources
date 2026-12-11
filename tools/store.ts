@@ -19,6 +19,12 @@ export const recordingsDir = (id: string) => join(ROOT, 'recordings', id);
 
 /** Live requests for a build of a source (tester.md, The budget of live requests). The number is this repository's, and only the owner changes it. */
 export const LIVE_REQUESTS = 60;
+const grantedFile = (dir: string) => join(dir, 'granted.json');
+/**
+ * A build's budget: the number, and what the owner has granted this build above it (`granted.json` beside its
+ * recordings, `dir`: how many, the day, what for). A grant is written on the owner's word alone.
+ */
+export const budget = (dir: string): number => LIVE_REQUESTS + (existsSync(grantedFile(dir)) ? (json(grantedFile(dir)) as { granted: number }).granted : 0);
 const spentFile = (dir: string) => join(dir, 'spent.json');
 /** How many of the build's live requests are used, kept beside its recordings (`dir`). */
 export const spent = (dir: string): number => (existsSync(spentFile(dir)) ? (json(spentFile(dir)) as { spent: number }).spent : 0);

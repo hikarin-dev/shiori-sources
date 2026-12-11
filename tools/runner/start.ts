@@ -10,7 +10,7 @@ import { join } from 'node:path';
 import { builtSite } from '../../../build/built.mjs';
 import { windowSignIn } from '../../../desktop/source-library/packages.ts';
 import { ROOT, pageScriptOf, runnerScript, sourceScript } from '../build.ts';
-import { LIVE_REQUESTS, spent, type Package } from '../store.ts';
+import { budget, spent, type Package } from '../store.ts';
 import type { Case } from '../replay/shapes.ts';
 import type { Job, Result } from './shapes.ts';
 
@@ -40,7 +40,7 @@ export async function writeWorking(pkg: Package, dir: string): Promise<void> {
 
 /** Runs `cases` in the host's runner: `record` answers what is recorded and records the rest, `live` asks everything afresh. */
 export async function develop(pkg: Package, mode: 'record' | 'live', cases: Case[], o: Start = {}): Promise<Result> {
-  if (spent(pkg.recordings) >= LIVE_REQUESTS) throw new Error(`the budget of ${LIVE_REQUESTS} live requests is spent: only the owner raises it`);
+  if (spent(pkg.recordings) >= budget(pkg.recordings)) throw new Error(`the budget of ${budget(pkg.recordings)} live requests is spent: only the owner raises it`);
   const chosen = cases.filter((c) => c.settings && Object.keys(c.settings).length);
   if (chosen.length) throw new Error(`the host's runner chooses no setting, so a case that names settings can't run in it yet: ${chosen.map((c) => c.name).join(', ')}`);
   const result = await run(pkg, mode, cases, { timeout: LONGEST, ...o });

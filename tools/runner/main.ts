@@ -23,7 +23,7 @@ import { onSession } from '../../../desktop/source-library/sender.ts';
 import { sitePages } from '../../../desktop/source-library/site-pages.ts';
 import { sourceLibrary } from '../../../desktop/source-library/surface.ts';
 import { NO_HINTS, WALL, wall } from '../../../desktop/source-library/wall.ts';
-import { LIVE_REQUESTS, spend, spent } from '../store.ts';
+import { budget, spend, spent } from '../store.ts';
 import { recorder, type Handler } from './recorder.ts';
 import type { Job, Prepare, Ran, Result } from './shapes.ts';
 
@@ -66,7 +66,7 @@ app.whenReady().then(async () => {
   const hosts = new Set<string>();
   sources.webRequest.onBeforeSendHeaders((details, answer) => {
     if (!/^(?:https?|wss?):/.test(details.url)) { answer({}); return; }
-    if (spent(job.recordings) >= LIVE_REQUESTS) { answer({ cancel: true }); return; }
+    if (spent(job.recordings) >= budget(job.recordings)) { answer({ cancel: true }); return; }
     spend(job.recordings);
     live++;
     hosts.add(new URL(details.url).host);

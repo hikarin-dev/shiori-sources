@@ -30,7 +30,8 @@ load the app's built `dist/`: if they say it's missing, stop and report it.
   browser, no web tool pointed at the site. Those two keep the source's declared pace and count
   every request that reaches the site, a site page's own included, against **60 live requests
   for a build**. Check `spent` before recording, and plan each case so it costs few. When the
-  budget is spent, stop and say so.
+  budget is spent, stop and say so: only the owner grants a build more (`granted.json` beside
+  its recordings), and never an agent.
   - References (step 2) are other people's code and published developer documentation, read with
     the ordinary tools. They aren't the site's pages or its API.
 - **Never try the site to find something out.** A parameter you aren't sure of is read from the

@@ -160,6 +160,9 @@ build of a source**, and it stops when they're spent. Everything already recorde
 
 - A look at the site while researching goes through the recorder too, and counts.
 - The number is this repository's, and only the owner changes it.
+- **The owner can grant one build more.** The grant is written beside the build's recordings
+  (`granted.json`: how many, the day, what for), on the owner's word and no one else's, and
+  the tools add it to the number for that build alone.
 - Requests go out at the source's declared pace, never faster.
 - **Every request on the sources' session counts:** a source's own, a site page's load, and what
   that page loads in turn. The sign-in window's don't: they're the owner's own hand.

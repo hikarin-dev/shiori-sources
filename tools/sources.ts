@@ -11,7 +11,7 @@ import { lintPackage } from './lint.ts';
 import { examine, live, release, reportOf, stops } from './release.ts';
 import { record } from './record.ts';
 import { scaffold } from './scaffold.ts';
-import { LIVE_REQUESTS, readAnswer, readExchanges, readPackage, readRecordings, recordingsDir, spent, type Package } from './store.ts';
+import { LIVE_REQUESTS, budget, readAnswer, readExchanges, readPackage, readRecordings, recordingsDir, spent, type Package } from './store.ts';
 import { signIn } from './runner/start.ts';
 import { withBrowser } from './replay/run.ts';
 import type { Case, Input, Ran } from './replay/shapes.ts';
@@ -58,7 +58,7 @@ async function recorded(id: string, names: string[]): Promise<number> {
     for (const report of ran.told) console.log(`      a report, not sent from here: ${report.url} ${report.body ?? ''}`);
   }
   for (const line of out.said) console.log(`      the page said: ${line}`);
-  console.log(`${out.live} asked of the site now; ${spent(pkg.recordings)} of ${LIVE_REQUESTS} live requests used.`);
+  console.log(`${out.live} asked of the site now; ${spent(pkg.recordings)} of ${budget(pkg.recordings)} live requests used.`);
   return 0;
 }
 
@@ -112,7 +112,7 @@ async function ranLive(id: string, names: string[]): Promise<number> {
   for (const [name, verdict] of Object.entries(record.cases)) console.log(`${verdict === 'same' ? 'same' : 'FAIL'}  ${name}${verdict === 'same' ? '' : `  ${verdict}`}`);
   for (const line of said) console.log(`      the page said: ${line}`);
   console.log(`Hosts its requests reached: ${record.hosts.join(', ') || 'none'}`);
-  console.log(`${asked} asked of the site now; ${spent(pkg.recordings)} of ${LIVE_REQUESTS} live requests used. Wrote live.json.`);
+  console.log(`${asked} asked of the site now; ${spent(pkg.recordings)} of ${budget(pkg.recordings)} live requests used. Wrote live.json.`);
   return Object.values(record.cases).every((verdict) => verdict === 'same') ? 0 : 1;
 }
 
@@ -134,7 +134,7 @@ try {
   else if (command === 'live' && id) process.exitCode = await ranLive(id, rest);
   else if (command === 'release') process.exitCode = await released([id, ...rest].filter((one): one is string => !!one));
   else if (command === 'sign-in' && id) { await signIn(readPackage(id)); console.log('The sign-in window was closed.'); }
-  else if (command === 'spent' && id) console.log(`${spent(recordingsDir(id))} of ${LIVE_REQUESTS} live requests used.`);
+  else if (command === 'spent' && id) console.log(`${spent(recordingsDir(id))} of ${budget(recordingsDir(id))} live requests used.`);
   else console.log(USAGE);
 } catch (thrown) {
   console.error(thrown instanceof Error ? thrown.message : String(thrown));
