@@ -1,0 +1,26 @@
+{
+  "asks": [
+    "get-mangafire-to-api-titles-93c868b7"
+  ],
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "theme",
+          "name": "zombies"
+        }
+      ]
+    }
+  ],
+  "proves": [
+    "S3.5"
+  ],
+  "gives": "search-tags.answer.json"
+}

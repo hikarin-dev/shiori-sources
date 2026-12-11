@@ -1,0 +1,14 @@
+{
+  "call": "item",
+  "args": [
+    "29rn4"
+  ],
+  "asks": [
+    "get-mangafire-to-api-titles-29rn4-7ca81cdc"
+  ],
+  "gives": "item.answer.json",
+  "proves": [
+    "S3.7",
+    "S9.2"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "asks": [
+    "get-mangafire-to-api-titles-ad3e2b52"
+  ],
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "filters": {
+        "type": [
+          "manga"
+        ],
+        "status": [
+          "finished"
+        ]
+      },
+      "sort": "latest"
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "gives": "search-filtered.answer.json"
+}

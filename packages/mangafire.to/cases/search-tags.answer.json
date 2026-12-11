@@ -1,0 +1,536 @@
+{
+  "items": [
+    {
+      "ref": "0xk",
+      "title": "Sankarea: Undying Love",
+      "cover": "https://s.mfcdn.nl/images/poster/6/b3/6b3130e33302b402257a01babf23e136.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2009
+      },
+      "stats": {
+        "rank": 5138
+      }
+    },
+    {
+      "ref": "4vk",
+      "title": "Is This a Zombie?",
+      "cover": "https://s.mfcdn.nl/images/poster/d/83/d8338e318e1ffa236b86859d67b60356.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2010
+      }
+    },
+    {
+      "ref": "ymz",
+      "title": "Rosario+Vampire: Season II",
+      "cover": "https://s.mfcdn.nl/images/poster/c/b2/cb292e4e595a90d4f3ca8fe930b75500.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2007
+      },
+      "stats": {
+        "rank": 3980
+      }
+    },
+    {
+      "ref": "opy",
+      "title": "Immortal Regis",
+      "cover": "https://s.mfcdn.nl/images/poster/f/b0/fb01bb151bdf5ebd61144844e24f0b5a.webp",
+      "category": "manhwa",
+      "status": "completed",
+      "years": {
+        "start": 2006
+      }
+    },
+    {
+      "ref": "wpl",
+      "title": "Blood Lad",
+      "cover": "https://s.mfcdn.nl/images/poster/5/4c/54c543609b20348e0e73138083aca4ee.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2009
+      },
+      "stats": {
+        "rank": 9237
+      }
+    },
+    {
+      "ref": "rlly",
+      "title": "Demon Princess VS",
+      "cover": "https://s.mfcdn.nl/images/poster/b/8b/b8b4f20e57a592c089c97709cefa5241.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2007
+      }
+    },
+    {
+      "ref": "020k",
+      "title": "Wake Up Deadman",
+      "cover": "https://s.mfcdn.nl/images/poster/d/73/d73821beea2824b405aff5d8b75b0ff6.webp",
+      "category": "manhwa",
+      "status": "completed",
+      "years": {
+        "start": 2010
+      }
+    },
+    {
+      "ref": "kwz6",
+      "title": "Magetsukan Kitan",
+      "cover": "https://s.mfcdn.nl/images/poster/9/2e/92e8ca65c368eedcfcdb5a5563226191.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2003
+      }
+    },
+    {
+      "ref": "6v97",
+      "title": "The Gamer",
+      "cover": "https://s.mfcdn.nl/images/poster/5/c3/5c3cd58e4bad95ddc4cd446dba315ff9.webp",
+      "category": "manhwa",
+      "status": "completed",
+      "years": {
+        "start": 2013
+      },
+      "stats": {
+        "rank": 443
+      }
+    },
+    {
+      "ref": "3706",
+      "title": "Highschool of the Dead",
+      "cover": "https://s.mfcdn.nl/images/poster/f/a1/fa17a8fc75884d3c26fa70803adb917c.webp",
+      "category": "manga",
+      "status": "cancelled",
+      "years": {
+        "start": 2006
+      },
+      "stats": {
+        "rank": 7197
+      }
+    },
+    {
+      "ref": "k319",
+      "title": "Corpse Princess",
+      "cover": "https://s.mfcdn.nl/images/poster/c/7f/c7fc45b162ee2ef6658654c7062683ac.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2005
+      }
+    },
+    {
+      "ref": "6w80",
+      "title": "The Living Dead!",
+      "cover": "https://s.mfcdn.nl/images/poster/5/a1/5a1fc1e9bfdc213d32fb43f131c890b0.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2010
+      }
+    },
+    {
+      "ref": "mvr7",
+      "title": "Zombie-Loan",
+      "cover": "https://s.mfcdn.nl/images/poster/f/8e/f8e3cd4e2b6e21ef42da42aed5c4a014.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2002
+      }
+    },
+    {
+      "ref": "5w89",
+      "title": "Vampire (KUSUNOKI Kei)",
+      "cover": "https://s.mfcdn.nl/images/poster/7/24/724cee1f8f8a0a6cb0bca126b206e9c1.webp",
+      "status": "completed",
+      "years": {
+        "start": 1990
+      }
+    },
+    {
+      "ref": "wq37",
+      "title": "Dawn: Chilly Hands",
+      "cover": "https://s.mfcdn.nl/images/poster/f/e4/fe4e5f1333698ff962cfaad533ca27d1.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2002
+      }
+    },
+    {
+      "ref": "v7m2",
+      "title": "Embalming: THE ANOTHER TALE OF FRANKENSTEIN",
+      "cover": "https://s.mfcdn.nl/images/poster/8/71/871569f27dd4f77cfd1d5f6a26627b25.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2008
+      }
+    },
+    {
+      "ref": "jw48",
+      "title": "Undead",
+      "cover": "https://s.mfcdn.nl/images/poster/1/3a/13a0f3b2835f5c16abbd968b031be3d8.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2008
+      }
+    },
+    {
+      "ref": "4v7o",
+      "title": "Afterlife Jaunte",
+      "cover": "https://s.mfcdn.nl/images/poster/8/0e/80e56fc67f54b4305fc915122f8a94f9.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2010
+      }
+    },
+    {
+      "ref": "p8o6",
+      "title": "Monster Musume: Everyday Life with Monster Girls",
+      "cover": "https://s.mfcdn.nl/images/poster/8/16/8161c09011f7cd972ec85d29417a7641.webp",
+      "category": "manga",
+      "status": "ongoing",
+      "years": {
+        "start": 2012
+      },
+      "stats": {
+        "rank": 1143
+      }
+    },
+    {
+      "ref": "zq0l",
+      "title": "Zombie-Bitch SAKINA is in Bitch-girl?",
+      "cover": "https://s.mfcdn.nl/images/poster/3/7b/37bc261099182c9f05821ec22ac030f5.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2011
+      }
+    },
+    {
+      "ref": "l423",
+      "title": "The Bestest Method of Vampire Breeding",
+      "cover": "https://s.mfcdn.nl/images/poster/7/58/7580a1221f44369737c582d1578b8245.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2011
+      }
+    },
+    {
+      "ref": "q20j",
+      "title": "Magical Girl Apocalypse",
+      "cover": "https://s.mfcdn.nl/images/poster/3/2a/32af53abe353bd7cc18e692ce64688fe.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2012
+      },
+      "stats": {
+        "rank": 4887
+      }
+    },
+    {
+      "ref": "q3vn",
+      "title": "Luna Lunatic",
+      "cover": "https://s.mfcdn.nl/images/poster/e/69/e69a0cfb9a19dac410517b38ea1a5216.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2000
+      }
+    },
+    {
+      "ref": "88ky",
+      "title": "Zombie Cherry",
+      "cover": "https://s.mfcdn.nl/images/poster/f/cd/fcd8dc7f5424a1871bf90a57653118cf.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2012
+      }
+    },
+    {
+      "ref": "o5p4",
+      "title": "Zombie Romanticism",
+      "cover": "https://s.mfcdn.nl/images/poster/c/2c/c2c808befdb7f4a6ee97df5d04398936.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2008
+      }
+    },
+    {
+      "ref": "j742",
+      "title": "Maou na Ore to Ghoul no Yubiwa",
+      "cover": "https://s.mfcdn.nl/images/poster/f/77/f77b69a812aa58571a81d09163322a6b.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2012
+      }
+    },
+    {
+      "ref": "zv0m",
+      "title": "Necro;Chronicle",
+      "cover": "https://s.mfcdn.nl/images/poster/3/70/370f4aba2fd2cffb7158c211f8424d90.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2013
+      }
+    },
+    {
+      "ref": "180m",
+      "title": "Girls' Day Out of the Living Dead",
+      "cover": "https://s.mfcdn.nl/images/poster/8/df/8df5ae860f81f290e59c58fd93d97d8c.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2012
+      }
+    },
+    {
+      "ref": "261l",
+      "title": "Hana yori mo Yaiba no Gotoku",
+      "cover": "https://s.mfcdn.nl/images/poster/0/6b/06b1cac97fb6d05abff68f5758546129.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2013
+      }
+    },
+    {
+      "ref": "lqzn",
+      "title": "Dream of a Life Time: The Ghost Story Collections of Shimatsuya Risuke",
+      "cover": "https://s.mfcdn.nl/images/poster/6/23/623a0ab8ec813f90125110f0076c60de.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2013
+      }
+    },
+    {
+      "ref": "qwnj",
+      "title": "Regina Rena: To the Unforgiven",
+      "cover": "https://s.mfcdn.nl/images/poster/e/d2/ed201a55e9631f234e9434013af726bb.webp",
+      "category": "manhwa",
+      "status": "hiatus",
+      "years": {
+        "start": 2021
+      },
+      "stats": {
+        "rank": 9224
+      }
+    },
+    {
+      "ref": "x3v3",
+      "title": "Mortals of the Doom",
+      "cover": "https://s.mfcdn.nl/images/poster/1/5b/15b7236cffcfcf2440c688ec3ee61f59.webp",
+      "category": "manhua",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "stats": {
+        "rank": 1183
+      }
+    },
+    {
+      "ref": "0zyr",
+      "title": "Lollipop Chainsaw",
+      "cover": "https://s.mfcdn.nl/images/poster/6/c7/6c7499b47a7de4284b2b018f14e7740b.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2013
+      }
+    },
+    {
+      "ref": "167m",
+      "title": "Grandmaster of Demonic Cultivation: Mo Dao Zu Shi",
+      "cover": "https://s.mfcdn.nl/images/poster/3/4a/34ab32ab0bceee40cadfb234ce5bfc4f.webp",
+      "category": "manhua",
+      "status": "completed",
+      "years": {
+        "start": 2017
+      },
+      "stats": {
+        "rank": 1319
+      }
+    },
+    {
+      "ref": "zlr13",
+      "title": "Zombie Shoujo no Fujimi-san",
+      "cover": "https://s.mfcdn.nl/images/poster/f/c1/fc16b859ccf5411ccd2b7199351abda4.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2020
+      }
+    },
+    {
+      "ref": "zllyl",
+      "title": "Pale First Offense",
+      "cover": "https://s.mfcdn.nl/images/poster/7/05/70534b6eb9ea2c179c947c60f59ce615.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2017
+      }
+    },
+    {
+      "ref": "ojorz",
+      "title": "Amber (Yuno)",
+      "cover": "https://s.mfcdn.nl/images/poster/4/6b/46b21ce8fe39552bcc8d7ebc97c8bbd8.webp",
+      "category": "manhwa",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      }
+    },
+    {
+      "ref": "w15z7",
+      "title": "My First Love Childhood Friend Is Back as a Zombie!?",
+      "cover": "https://s.mfcdn.nl/images/poster/8/ce/8ceff8d5f8d70d36390fd5b56d882310.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2020
+      }
+    },
+    {
+      "ref": "zlx3m",
+      "title": "Dead Man's Switch",
+      "cover": "https://s.mfcdn.nl/images/poster/6/bc/6bcbb3a676a0592d4bfadfbed41f5c2a.webp",
+      "category": "manhwa",
+      "status": "completed",
+      "years": {
+        "start": 2022
+      },
+      "stats": {
+        "rank": 5059
+      }
+    },
+    {
+      "ref": "llrzq",
+      "title": "The Grim Reaper and an Argent Cavalier",
+      "cover": "https://s.mfcdn.nl/images/poster/9/fb/9fbe22ec56bab568b0c578cfb370d368.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2014
+      }
+    },
+    {
+      "ref": "kw95r",
+      "title": "Zombie Gunner",
+      "cover": "https://s.mfcdn.nl/images/poster/8/f9/8f9042b150708de47dd66cb4cdf5c645.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2017
+      }
+    },
+    {
+      "ref": "yq2w0",
+      "title": "Unlucky Boy Undead Girl",
+      "cover": "https://s.mfcdn.nl/images/poster/9/f1/9f1e83aa725fc62bbf28505e25fae897.webp",
+      "status": "completed",
+      "years": {
+        "start": 2015
+      }
+    },
+    {
+      "ref": "1noox",
+      "title": "First Love Zombie",
+      "cover": "https://s.mfcdn.nl/images/poster/8/bb/8bb6e1aca809afa22026caa80010f46b.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2015
+      },
+      "stats": {
+        "rank": 5002
+      }
+    },
+    {
+      "ref": "lln43",
+      "title": "Honda, Are You Alive?",
+      "cover": "https://s.mfcdn.nl/images/poster/b/f3/bf32b116916911fe0b13bba627cd75bf.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2016
+      }
+    },
+    {
+      "ref": "1n98p",
+      "title": "Toraware no Mi",
+      "cover": "https://s.mfcdn.nl/images/poster/9/f1/9f178204f476dd578eb7f646bda680ad.webp",
+      "category": "manga",
+      "status": "completed"
+    },
+    {
+      "ref": "m24w8",
+      "title": "Midnight Feeding in that Room",
+      "cover": "https://s.mfcdn.nl/images/poster/f/76/f76ac9e695239f68b4072d0c76ed664e.webp",
+      "category": "manga",
+      "status": "completed"
+    },
+    {
+      "ref": "rl6ro",
+      "title": "What Six Survivors Told…",
+      "cover": "https://s.mfcdn.nl/images/poster/6/61/6619eedc356f9123d2283c133a635c0f.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2020
+      }
+    },
+    {
+      "ref": "80pxq",
+      "title": "Creature Girls: A Hands-On Field Journal in Another World",
+      "cover": "https://s.mfcdn.nl/images/poster/2/e2/2e2616575f51d068d6a1d9d7b1476592.webp",
+      "category": "manga",
+      "status": "ongoing",
+      "years": {
+        "start": 2017
+      },
+      "stats": {
+        "rank": 1302
+      }
+    },
+    {
+      "ref": "m286v",
+      "title": "The Undying Girl and The Painter Who Doesn't Paint",
+      "cover": "https://s.mfcdn.nl/images/poster/9/cc/9ccaa5a33cbd75eed7278cf9e978bd3b.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2015
+      }
+    },
+    {
+      "ref": "pr176",
+      "title": "Notice of Game Service Termination",
+      "cover": "https://s.mfcdn.nl/images/poster/a/32/a32365146398c8f26800abce589551fc.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2017
+      }
+    }
+  ],
+  "next": 2
+}

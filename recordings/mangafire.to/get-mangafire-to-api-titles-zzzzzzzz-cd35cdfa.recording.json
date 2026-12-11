@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://mangafire.to/api/titles/zzzzzzzz?vrf=8sK3xtqdFdvjSkgXGGxM9Q",
+    "headers": {
+      "accept": "application/json",
+      "referer": "https://mangafire.to/"
+    }
+  },
+  "answer": {
+    "status": 404,
+    "url": "https://mangafire.to/api/titles/zzzzzzzz?vrf=8sK3xtqdFdvjSkgXGGxM9Q",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "77"
+    },
+    "body": "get-mangafire-to-api-titles-zzzzzzzz-cd35cdfa.json"
+  },
+  "at": "2026-12-11T08:19:08.619Z"
+}

@@ -1,0 +1,10 @@
+{
+  "call": "pages",
+  "args": [
+    "29rn4~7978879"
+  ],
+  "asks": [
+    "get-mangafire-to-api-chapters-7978879-99c485e5"
+  ],
+  "gives": "pages.answer.json"
+}

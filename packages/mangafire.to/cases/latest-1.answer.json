@@ -1,0 +1,564 @@
+{
+  "items": [
+    {
+      "ref": "1v3jp",
+      "title": "I'm the Brave Puppy That Will Save the Villainess",
+      "cover": "https://s.mfcdn.nl/images/poster/c/00/c00e414f3e34a6a57cab404862db34ec.webp",
+      "status": "completed",
+      "years": {
+        "start": 2024
+      }
+    },
+    {
+      "ref": "jz3vn",
+      "title": "The Cursed Villainess: Bought as a Toy, I Became the Perfect Prince's One and Only Obsession!?",
+      "cover": "https://s.mfcdn.nl/images/poster/d/6b/d6bc2c5977a80301b661a346829c4499.webp",
+      "category": "manga",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      }
+    },
+    {
+      "ref": "p4o99",
+      "title": "Living with My Teacher!",
+      "cover": "https://s.mfcdn.nl/images/poster/5/56/5566145db6a91c48eae3f7145f4a0420.webp",
+      "category": "manhwa",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "stats": {
+        "rank": 1025
+      }
+    },
+    {
+      "ref": "moz68",
+      "title": "The Crown Prince is Obsessed with the Girl of His Dreams",
+      "cover": "https://s.mfcdn.nl/images/poster/6/89/689986b9bb7923dfe4fe0167bd2fac6b.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2025
+      }
+    },
+    {
+      "ref": "wqjr4",
+      "title": "The Shrewd Lady Who's Overwhelmingly Loved",
+      "cover": "https://s.mfcdn.nl/images/poster/7/60/7606659c325154b8aca1de8574986465.webp",
+      "category": "manga",
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      }
+    },
+    {
+      "ref": "70wr8",
+      "title": "Return of the Immortal Monk",
+      "cover": "https://s.mfcdn.nl/images/poster/0/a9/0a9dc2d7583b7bf8ad32713549694dee.webp",
+      "category": "manhwa",
+      "status": "completed",
+      "years": {
+        "start": 2025
+      },
+      "stats": {
+        "rank": 4611
+      }
+    },
+    {
+      "ref": "l3wv3",
+      "title": "unOrdinary",
+      "cover": "https://s.mfcdn.nl/images/poster/d/c1/dc11bd4f625687ef4b9bfdb031f14543.webp",
+      "status": "ongoing",
+      "years": {
+        "start": 2016
+      },
+      "stats": {
+        "rank": 1084
+      }
+    },
+    {
+      "ref": "0x375",
+      "title": "Koushi Ankokuden",
+      "cover": "https://s.mfcdn.nl/images/poster/9/33/93391bed8d669f7a610601e9cbcc6bb1.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 1977
+      }
+    },
+    {
+      "ref": "ov668",
+      "title": "Perfect Yena",
+      "cover": "https://s.mfcdn.nl/images/poster/9/31/931d3e7e605fa0f16bb79fdc68e7d8fd.webp",
+      "category": "manhwa",
+      "status": "hiatus",
+      "years": {
+        "start": 2024
+      }
+    },
+    {
+      "ref": "8l33n",
+      "title": "Rengoku-Jima",
+      "cover": "https://s.mfcdn.nl/images/poster/3/c4/3c4b216fe821db1081e13fd3579cceaf.webp",
+      "category": "manhwa",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      }
+    },
+    {
+      "ref": "p86y6",
+      "title": "Disorder and Desire",
+      "cover": "https://s.mfcdn.nl/images/poster/8/09/809bdcc807351845e8841b847a68d8e8.webp",
+      "category": "manhwa",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "stats": {
+        "rank": 9891
+      }
+    },
+    {
+      "ref": "7k3w7",
+      "title": "The Kajoin Family's Bride",
+      "cover": "https://s.mfcdn.nl/images/poster/6/40/640fd6ccdd4582e007862bccc17e3955.webp",
+      "category": "manga",
+      "status": "ongoing"
+    },
+    {
+      "ref": "w88y7",
+      "title": "Romantic Mystery",
+      "cover": "https://s.mfcdn.nl/images/poster/4/79/479f7641093e539c5b70decf238ef2a3.webp",
+      "category": "manhwa",
+      "status": "completed",
+      "years": {
+        "start": 2025
+      }
+    },
+    {
+      "ref": "ovv35",
+      "title": "Your voice makes me melt meaning",
+      "cover": "https://s.mfcdn.nl/images/poster/e/63/e63b16a67a490a7f659375755a3199a0.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2024
+      }
+    },
+    {
+      "ref": "w60xl",
+      "title": "Get Out of Here!",
+      "cover": "https://s.mfcdn.nl/images/poster/0/fb/0fb6f30ba8b6690972f90e601246c40d.webp",
+      "category": "manhwa",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "stats": {
+        "rank": 1811
+      }
+    },
+    {
+      "ref": "7xyry",
+      "title": "The Noble's Useless Third Son Becomes the Ultimate Mage: ~Demon-Modding Every Spell by Tweaking My Parameters! Why Is My Rep Going up When I'm Just Fucking Around?~",
+      "cover": "https://s.mfcdn.nl/images/poster/4/cc/4cc1941b2cc34f8abcb984bb33ea95c2.webp",
+      "category": "manga",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "stats": {
+        "rank": 9779
+      }
+    },
+    {
+      "ref": "jll32",
+      "title": "Holy Knight, Please Let Me Go Already!",
+      "cover": "https://s.mfcdn.nl/images/poster/6/37/637cc7b5297dba258b8522dd7eca696e.webp",
+      "category": "manga",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      }
+    },
+    {
+      "ref": "2xw6q",
+      "title": "Love Potion Paradox",
+      "cover": "https://s.mfcdn.nl/images/poster/a/05/a058789a1bec880fcd25c2592cd4e261.webp",
+      "category": "manga",
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      }
+    },
+    {
+      "ref": "6174p",
+      "title": "Mr. Chairman, Don't Be a Jerk",
+      "cover": "https://s.mfcdn.nl/images/poster/9/9a/99a7c05ec44458409d5695139f5a0d55.webp",
+      "category": "manhwa",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      }
+    },
+    {
+      "ref": "l3wj3",
+      "title": "Nina the Starry Bride",
+      "cover": "https://s.mfcdn.nl/images/poster/7/e9/7e90153e76f02698ec3b9ec196c85a3e.webp",
+      "category": "manga",
+      "status": "ongoing",
+      "years": {
+        "start": 2019
+      },
+      "stats": {
+        "rank": 2116
+      }
+    },
+    {
+      "ref": "mq32x",
+      "title": "Astral Sutra",
+      "cover": "https://s.mfcdn.nl/images/poster/1/c2/1c2a2a013d9c2430b44f1f2a1c859364.webp",
+      "category": "manhua",
+      "status": "ongoing",
+      "years": {
+        "start": 2016
+      },
+      "stats": {
+        "rank": 186
+      }
+    },
+    {
+      "ref": "k3754",
+      "title": "Megami Haiboku: Tensei no Valnova",
+      "cover": "https://s.mfcdn.nl/images/poster/f/1b/f1b5c2cd0651d530f1b0e630900565e5.webp",
+      "category": "manga",
+      "status": "ongoing",
+      "years": {
+        "start": 2022
+      },
+      "stats": {
+        "rank": 4758
+      }
+    },
+    {
+      "ref": "42kvx",
+      "title": "My New Girlfriend Is Not Human?",
+      "cover": "https://s.mfcdn.nl/images/poster/9/9c/99c878b9b14ad5611805529c9a9cf3ec.webp",
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "rank": 41
+      }
+    },
+    {
+      "ref": "z8n4m",
+      "title": "Ijiwaru Onzoushi no Kani na Dokuga - Sono Kyuuai kara wa Nigerarenai",
+      "cover": "https://s.mfcdn.nl/images/poster/f/4c/f4c3d5a814b938532b2fd9a525408743.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2024
+      }
+    },
+    {
+      "ref": "y8m5z",
+      "title": "Azato Kawaii Watashi ga Yuushou",
+      "cover": "https://s.mfcdn.nl/images/poster/e/74/e74dcd27584d2fe22b02ab160ffa24c7.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2022
+      }
+    },
+    {
+      "ref": "n463n",
+      "title": "The Lazy Devil Decides to Fight God",
+      "cover": "https://s.mfcdn.nl/images/poster/a/31/a31eef9a724fbca8e7dfd614686e2bea.webp",
+      "category": "manhwa",
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "rank": 6377
+      }
+    },
+    {
+      "ref": "y8251",
+      "title": "Marui Kanojo to Zannen na Kareshi",
+      "cover": "https://s.mfcdn.nl/images/poster/4/9d/49d85adcbea74144ee4435e6df20f202.webp",
+      "category": "manga",
+      "status": "ongoing",
+      "years": {
+        "start": 2022
+      }
+    },
+    {
+      "ref": "yj6p0",
+      "title": "City of Sin",
+      "cover": "https://s.mfcdn.nl/images/poster/7/f6/7f6db572aea87df584ce0d68be114bd6.webp",
+      "category": "manhua",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "stats": {
+        "rank": 3595
+      }
+    },
+    {
+      "ref": "kx1y6",
+      "title": "The Abandoned Prince Treats an Enemy Soldier on the Frontline, but It Turns Out She's the Seventh Princess",
+      "cover": "https://s.mfcdn.nl/images/poster/4/83/4834bab48565c985fa60f5c8284dad1d.webp",
+      "category": "manga",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "stats": {
+        "rank": 1589
+      }
+    },
+    {
+      "ref": "9j2rq",
+      "title": "Folk Tale of No Regrets",
+      "cover": "https://s.mfcdn.nl/images/poster/6/2b/62baa85da053da94e25ceb637d28a50b.webp",
+      "category": "manhwa",
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      }
+    },
+    {
+      "ref": "8xw13",
+      "title": "The Most Handsome Man Becomes a Skeleton",
+      "cover": "https://s.mfcdn.nl/images/poster/d/ce/dce22c0cb138e7d8091732e0f9be1f79.webp",
+      "category": "manhwa",
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "rank": 3889
+      }
+    },
+    {
+      "ref": "kw5lv",
+      "title": "Checkpoint",
+      "cover": "https://s.mfcdn.nl/images/poster/e/dc/edcd06c81859c7fba46ed4d6c65f7576.webp",
+      "category": "manhwa",
+      "status": "hiatus",
+      "years": {
+        "start": 2016
+      },
+      "stats": {
+        "rank": 6977
+      }
+    },
+    {
+      "ref": "1o4wm",
+      "title": "The Amphisbaena's Kiss",
+      "cover": "https://s.mfcdn.nl/images/poster/d/8a/d8ae72d101467f00d29086c92b67d193.webp",
+      "category": "manga",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      }
+    },
+    {
+      "ref": "8xmqo",
+      "title": "History of the Kingdom of the Orcsen: How the Barbarian Orcish Nation Came to Burn Down the Peaceful Elfland",
+      "cover": "https://s.mfcdn.nl/images/poster/f/7d/f7d657694a61eafaae1b33882f4fac0a.webp",
+      "category": "manga",
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "rank": 4781
+      }
+    },
+    {
+      "ref": "8j1y",
+      "title": "Sweet Life",
+      "cover": "https://s.mfcdn.nl/images/poster/e/f6/ef6ed4e75bb06e1f92b2853ba16a1b79.webp",
+      "category": "manga",
+      "years": {
+        "start": 1990
+      },
+      "stats": {
+        "rank": 5070
+      }
+    },
+    {
+      "ref": "k24pr",
+      "title": "The Great Ape Soul (Westward Journey Series)",
+      "cover": "https://s.mfcdn.nl/images/poster/f/8f/f8fc6d69cc28bb4370563368ab9a4e35.webp",
+      "category": "manhua",
+      "status": "completed",
+      "years": {
+        "start": 2021
+      }
+    },
+    {
+      "ref": "6jy7z",
+      "title": "Stray Cat Selection Log",
+      "cover": "https://s.mfcdn.nl/images/poster/c/eb/cebdd03c1bfbd990966bc284ea5ba3fb.webp",
+      "category": "manhwa",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      }
+    },
+    {
+      "ref": "3vp5y",
+      "title": "Retro Game",
+      "cover": "https://s.mfcdn.nl/images/poster/4/4d/44daa9445c970806cc592add6941ca9a.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2023
+      }
+    },
+    {
+      "ref": "n9yon",
+      "title": "Red Envelope Fairy Group",
+      "cover": "https://s.mfcdn.nl/images/poster/0/4a/04a02953e593d3096aee9b1a6485867e.webp",
+      "category": "manhua",
+      "status": "ongoing",
+      "stats": {
+        "rank": 9816
+      }
+    },
+    {
+      "ref": "09vvk",
+      "title": "The 100,000x EXP Transcendent Hunter",
+      "cover": "https://s.mfcdn.nl/images/poster/4/02/402f0e5d33e247bfbcd84326cd6bcb83.webp",
+      "category": "manhwa",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "stats": {
+        "rank": 1043
+      }
+    },
+    {
+      "ref": "qq83j",
+      "title": "Inakamono ni wa Yoku Wakarimasen - Bon'yari Henkyou Haku Reijou wa, Danzai sa Reta Koushaku Reisoku wo Omochikaeri Suru",
+      "cover": "https://s.mfcdn.nl/images/poster/0/00/000a755ef176ac1158f22a467eaaa72c.webp",
+      "category": "manga",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      }
+    },
+    {
+      "ref": "1on9q",
+      "title": "Two Faces",
+      "cover": "https://s.mfcdn.nl/images/poster/9/b7/9b7facfd3f31e4be892422f9940b880e.webp",
+      "category": "manhwa",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      }
+    },
+    {
+      "ref": "7xm77",
+      "title": "Daddy Makeover From Playboy to Emperor",
+      "cover": "https://s.mfcdn.nl/images/poster/4/c0/4c01bead11ff7e109c4be3ba4d4bf434.webp",
+      "category": "manhua",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      }
+    },
+    {
+      "ref": "vqkk4",
+      "title": "Penholder",
+      "cover": "https://s.mfcdn.nl/images/poster/7/3b/73b7990b0337fa81053104db8931ad24.webp",
+      "category": "manhwa",
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      }
+    },
+    {
+      "ref": "lx0v6",
+      "title": "Juugo Yakyuu Shounen Hyouryuuki",
+      "cover": "https://s.mfcdn.nl/images/poster/9/25/9252272ccdbfc1700e98cdbd40f6bbb7.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2023
+      }
+    },
+    {
+      "ref": "rov7p",
+      "title": "Reborn as a Hatchling",
+      "cover": "https://s.mfcdn.nl/images/poster/a/01/a010d572477974162b0de80984122d01.webp",
+      "category": "manhwa",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "stats": {
+        "rank": 1527
+      }
+    },
+    {
+      "ref": "wqz9o",
+      "title": "The Player With 13 Hidden Traits",
+      "cover": "https://s.mfcdn.nl/images/poster/2/e9/2e97af3171412614c76dc6636008de83.webp",
+      "category": "manhwa",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "stats": {
+        "rank": 593
+      }
+    },
+    {
+      "ref": "qzvnv",
+      "title": "Ki Boorim",
+      "cover": "https://s.mfcdn.nl/images/poster/0/c8/0c8c2879c62560bec61a4adca94e8673.webp",
+      "category": "manhwa",
+      "status": "completed",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "rank": 5698
+      }
+    },
+    {
+      "ref": "k3r9r",
+      "title": "Norajuneun Yeoja",
+      "cover": "https://s.mfcdn.nl/images/poster/3/41/34151fc3287f8c5f7cdd83dc55d396a8.webp",
+      "category": "manhwa",
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      }
+    },
+    {
+      "ref": "72x48",
+      "title": "A Face You Shouldn't Show",
+      "cover": "https://s.mfcdn.nl/images/poster/a/4c/a4c5ce833a3a936271ce710625fc2b62.webp",
+      "category": "manga",
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "rank": 6636
+      }
+    }
+  ],
+  "next": 2
+}

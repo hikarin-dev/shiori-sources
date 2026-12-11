@@ -1,0 +1,10 @@
+{
+  "asks": [
+    "get-mangafire-to-api-titles-zzzzzzzz-cd35cdfa"
+  ],
+  "call": "item",
+  "args": [
+    "zzzzzzzz"
+  ],
+  "throws": "not-found"
+}

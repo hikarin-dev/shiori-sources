@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://mangafire.to/api/titles?keyword=firefly+wedding&languages%5B%5D=en&limit=50&order%5Brelevance%5D=desc&page=1&vrf=8sK3xtqdFZfetBhus6bRAvV-inOq1-uUuO9hVlsuGJKURZGuZCZRPtz7IDtCqK3T-ViXd01Dylfan9J6Vpuw4WHqwVcKbHlkIzY02H3YO8B9ejAp4g",
+    "headers": {
+      "accept": "application/json",
+      "referer": "https://mangafire.to/"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://mangafire.to/api/titles?keyword=firefly+wedding&languages%5B%5D=en&limit=50&order%5Brelevance%5D=desc&page=1&vrf=8sK3xtqdFZfetBhus6bRAvV-inOq1-uUuO9hVlsuGJKURZGuZCZRPtz7IDtCqK3T-ViXd01Dylfan9J6Vpuw4WHqwVcKbHlkIzY02H3YO8B9ejAp4g",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "26722"
+    },
+    "body": "get-mangafire-to-api-titles-2fc8d47a.json"
+  },
+  "at": "2026-12-11T08:19:09.728Z"
+}

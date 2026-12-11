@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://mangafire.to/api/titles?content_rating%5B%5D=safe&languages%5B%5D=en&limit=50&order%5Bviews_30d%5D=desc&page=1&vrf=8sK3xtqdFZdOu6WNqS1bZ0shnUDqyRXMnh4NlZ7aYIkwoHQabwhZ4Jh423M__AjCGVIvXnrqe877OJ_hsO4ShX6H6oUCuANvkvW7cL7fgK6NMsoh",
+    "headers": {
+      "accept": "application/json",
+      "referer": "https://mangafire.to/"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://mangafire.to/api/titles?content_rating%5B%5D=safe&languages%5B%5D=en&limit=50&order%5Bviews_30d%5D=desc&page=1&vrf=8sK3xtqdFZdOu6WNqS1bZ0shnUDqyRXMnh4NlZ7aYIkwoHQabwhZ4Jh423M__AjCGVIvXnrqe877OJ_hsO4ShX6H6oUCuANvkvW7cL7fgK6NMsoh",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "27825"
+    },
+    "body": "get-mangafire-to-api-titles-f45404a0.json"
+  },
+  "at": "2026-12-11T08:19:11.313Z"
+}

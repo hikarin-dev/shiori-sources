@@ -1,0 +1,10 @@
+{
+  "call": "pages",
+  "args": [
+    "29rn4~v-296076"
+  ],
+  "asks": [
+    "get-mangafire-to-api-volumes-296076-90db84c8"
+  ],
+  "gives": "pages-volume.answer.json"
+}

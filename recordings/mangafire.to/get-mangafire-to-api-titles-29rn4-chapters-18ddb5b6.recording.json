@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://mangafire.to/api/titles/29rn4/chapters?language=en&limit=200&order=desc&page=1&sort=number&vrf=8sK3xtqdFdvBw599za7vDZVbtvn_ePIL3w8wOD4qfbYpdlXcC94EF_uq-O27HosjFQ4EDi3RDpYn_pWlYXISkwiaEy9HncY9p9E",
+    "headers": {
+      "accept": "application/json",
+      "referer": "https://mangafire.to/"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://mangafire.to/api/titles/29rn4/chapters?language=en&limit=200&order=desc&page=1&sort=number&vrf=8sK3xtqdFdvBw599za7vDZVbtvn_ePIL3w8wOD4qfbYpdlXcC94EF_uq-O27HosjFQ4EDi3RDpYn_pWlYXISkwiaEy9HncY9p9E",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "17495"
+    },
+    "body": "get-mangafire-to-api-titles-29rn4-chapters-18ddb5b6.json"
+  },
+  "at": "2026-12-11T08:15:03.365Z"
+}

@@ -1,0 +1,14 @@
+{
+  "asks": [
+    "get-mangafire-to-api-titles-b0077a8d"
+  ],
+  "call": "list",
+  "args": [
+    "popular",
+    2
+  ],
+  "proves": [
+    "S3.1"
+  ],
+  "gives": "popular-2.answer.json"
+}

@@ -1,0 +1,512 @@
+{
+  "items": [
+    {
+      "ref": "29rn4",
+      "title": "Firefly Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "rank": 27
+      }
+    },
+    {
+      "ref": "jw0ny",
+      "title": "Firefly",
+      "cover": "https://s.mfcdn.nl/images/poster/a/93/a930fdeb14153a66fc44ff2683e988bd.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2008
+      }
+    },
+    {
+      "ref": "5k420",
+      "title": "When the Fireflies Glow",
+      "cover": "https://s.mfcdn.nl/images/poster/f/20/f20eb666a533e148b920ff1dbcbee850.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2016
+      }
+    },
+    {
+      "ref": "znq2",
+      "title": "Firefly Inn",
+      "cover": "https://s.mfcdn.nl/images/poster/1/c1/1c19ce832bc3a509292049d6211218a8.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 1974
+      }
+    },
+    {
+      "ref": "vzl2",
+      "title": "Datte, Kimi ga Warau kara",
+      "cover": "https://s.mfcdn.nl/images/poster/4/98/498d50791e87c2addf8463fd661af765.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2009
+      }
+    },
+    {
+      "ref": "x873",
+      "title": "Hotaru's Way",
+      "cover": "https://s.mfcdn.nl/images/poster/1/e7/1e7f13efa70a174253e20754f4225cd6.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2004
+      }
+    },
+    {
+      "ref": "42n0m",
+      "title": "A Silent Firefly Burns Itself",
+      "cover": "https://s.mfcdn.nl/images/poster/8/c8/8c8a6ffba4c34c3e9b985eb179a74806.webp",
+      "category": "manga",
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      }
+    },
+    {
+      "ref": "p816",
+      "title": "Touhou dj - Amidst the Firefly Lights",
+      "cover": "https://s.mfcdn.nl/images/poster/3/9c/39c2b5cb176ccbd302f2583c090f928f.webp",
+      "status": "completed",
+      "years": {
+        "start": 2007
+      }
+    },
+    {
+      "ref": "k3oqw",
+      "title": "Guilty",
+      "cover": "https://s.mfcdn.nl/images/poster/6/e9/6e96afbe668a29b7d9955faaa8b03fdb.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2017
+      }
+    },
+    {
+      "ref": "nlpm",
+      "title": "The firefly which does not cry",
+      "cover": "https://s.mfcdn.nl/images/poster/9/0a/90a8c424ae899caf6947f1c563b6834b.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2013
+      }
+    },
+    {
+      "ref": "3272",
+      "title": "To the Forest of the Firefly Lights",
+      "cover": "https://s.mfcdn.nl/images/poster/7/99/7995b532169f3ff07f7c22197399c678.webp",
+      "status": "completed",
+      "years": {
+        "start": 2002
+      }
+    },
+    {
+      "ref": "jvn08",
+      "title": "I Don't Exist in This Firefly City",
+      "cover": "https://s.mfcdn.nl/images/poster/a/bf/abfbdedbff0420dd93f17928992b3311.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2013
+      }
+    },
+    {
+      "ref": "ror4q",
+      "title": "A Swan for the Cat, Gold for the Firefly",
+      "cover": "https://s.mfcdn.nl/images/poster/8/05/80540854676d9c3d379b789d738da608.webp",
+      "category": "manga",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      }
+    },
+    {
+      "ref": "rkym",
+      "title": "Hua Jia",
+      "cover": "https://s.mfcdn.nl/images/poster/1/db/1db12b6c45d8bfbea5f24fa3c26f6d6e.webp",
+      "category": "manhua",
+      "status": "completed",
+      "years": {
+        "start": 2010
+      }
+    },
+    {
+      "ref": "8lzjq",
+      "title": "Wedding Blues",
+      "cover": "https://s.mfcdn.nl/images/poster/0/ee/0ee1760236f07052c1fc9cd1028ad26b.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2025
+      }
+    },
+    {
+      "ref": "2vqlq",
+      "title": "My Boyfriend's Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/e/83/e83a58f079c69088cce8f35a3e701d42.webp",
+      "category": "manhwa",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      }
+    },
+    {
+      "ref": "2vv42",
+      "title": "The Mountain God's Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/9/f7/9f7c9f7a23ac76e2716c502223edafda.webp",
+      "category": "manhwa",
+      "status": "completed",
+      "years": {
+        "start": 2025
+      }
+    },
+    {
+      "ref": "rr7qm",
+      "title": "Fox Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/5/46/546ce42955efac3c31c26545f19164d6.webp",
+      "status": "ongoing"
+    },
+    {
+      "ref": "rr01p",
+      "title": "Wedding Dress",
+      "cover": "https://s.mfcdn.nl/images/poster/1/6b/16b40163f3b31253626187d59c4a707b.webp",
+      "status": "completed",
+      "years": {
+        "start": 1981
+      }
+    },
+    {
+      "ref": "vy9v4",
+      "title": "Try Again",
+      "cover": "https://s.mfcdn.nl/images/poster/b/3d/b3d551db6f00e1df4247e870956449ad.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2000
+      }
+    },
+    {
+      "ref": "xxv0w",
+      "title": "Obscene Wedding: Netorare Bride",
+      "cover": "https://s.mfcdn.nl/images/poster/e/b0/eb0350a47911a53cc2ae481df94a8a4a.webp",
+      "category": "manhwa",
+      "status": "ongoing",
+      "years": {
+        "start": 2021
+      },
+      "stats": {
+        "rank": 9894
+      }
+    },
+    {
+      "ref": "9y03q",
+      "title": "The Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/1/cf/1cf77357296817868a0d1f5675a153a5.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2015
+      }
+    },
+    {
+      "ref": "616wz",
+      "title": "The Wedding-Night Affair",
+      "cover": "https://s.mfcdn.nl/images/poster/8/97/8970df90f2eb707757d7e5351b6c9dff.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2011
+      }
+    },
+    {
+      "ref": "k9lwr",
+      "title": "Heidelberg Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/5/0b/50bc33b4a5f81f372c867f594645248a.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 1998
+      }
+    },
+    {
+      "ref": "71828",
+      "title": "Ghost Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/c/99/c994fc8e061204a13f16f332f4ad126e.webp",
+      "category": "manhwa",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      }
+    },
+    {
+      "ref": "pw6o6",
+      "title": "Royal Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/f/3c/f3cdd9532d6b6c242c720a86224ccbce.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2010
+      }
+    },
+    {
+      "ref": "51v9q",
+      "title": "Marriage Chains",
+      "cover": "https://s.mfcdn.nl/images/poster/c/4c/c4c965917bb78ac1609e1f320273c618.webp",
+      "category": "manhwa",
+      "status": "completed",
+      "years": {
+        "start": 2023
+      }
+    },
+    {
+      "ref": "x2owv",
+      "title": "Unwanted Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/0/09/0095a3feeea7c20329de27999e7d6481.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2015
+      }
+    },
+    {
+      "ref": "r3y7m",
+      "title": "Honeymoon Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/1/79/179231bf46ac6fdac03998bb53159423.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2017
+      }
+    },
+    {
+      "ref": "ww50l",
+      "title": "Matilda's Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/a/60/a601dd2bce4e3458549f674009afd467.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2013
+      }
+    },
+    {
+      "ref": "30wky",
+      "title": "A May Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/7/05/70517c856b88eca142e91c9cac879fb2.webp",
+      "category": "manhwa",
+      "status": "completed",
+      "years": {
+        "start": 2024
+      }
+    },
+    {
+      "ref": "ol16z",
+      "title": "Scandalous Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/9/98/998e02291b76c0c25a70115fa3606650.webp",
+      "category": "manhwa",
+      "status": "completed",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "rank": 9283
+      }
+    },
+    {
+      "ref": "607x4",
+      "title": "Hatsukoi Moratorium",
+      "cover": "https://s.mfcdn.nl/images/poster/4/db/4db6533f413b1e61e90de45f00cf6886.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2004
+      }
+    },
+    {
+      "ref": "pwpk4",
+      "title": "Ninth Life Love",
+      "cover": "https://s.mfcdn.nl/images/poster/a/2c/a2ca5ee381ba65a739a3d1e76a6995ee.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2011
+      }
+    },
+    {
+      "ref": "61l3z",
+      "title": "Winter Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/8/ba/8baa06fd4552e536ddc74b5dcbafd891.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2016
+      }
+    },
+    {
+      "ref": "vq1x7",
+      "title": "Wedding Surprise",
+      "cover": "https://s.mfcdn.nl/images/poster/e/82/e8221eb5012f62d664c84f418d437cab.webp",
+      "status": "completed",
+      "years": {
+        "start": 2017
+      }
+    },
+    {
+      "ref": "j2048",
+      "title": "Wedding Strategy",
+      "cover": "https://s.mfcdn.nl/images/poster/2/fc/2fc0621001b1f35ae0c0e76e00a848ee.webp",
+      "category": "manhwa",
+      "status": "completed",
+      "years": {
+        "start": 2022
+      }
+    },
+    {
+      "ref": "200o5",
+      "title": "Doomsday Wedding!",
+      "cover": "https://s.mfcdn.nl/images/poster/9/93/99366fc8eed7342e116af2fadc36f365.webp",
+      "category": "manhwa",
+      "status": "completed",
+      "years": {
+        "start": 2025
+      },
+      "stats": {
+        "rank": 8864
+      }
+    },
+    {
+      "ref": "20w60",
+      "title": "Royal Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/6/11/6113905df445c20c6cc324e6d90099be.webp",
+      "category": "manhwa",
+      "status": "completed",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "rank": 9699
+      }
+    },
+    {
+      "ref": "oljv5",
+      "title": "Contractual Marriage Vows",
+      "cover": "https://s.mfcdn.nl/images/poster/2/22/2229c4021bc9476afe2782bd8d3bc12b.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2025
+      }
+    },
+    {
+      "ref": "6w7wz",
+      "title": "Wedding Peach: Young Love",
+      "cover": "https://s.mfcdn.nl/images/poster/8/e0/8e0893b1c6a7fc2436b2da7a8ce94cbf.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2004
+      }
+    },
+    {
+      "ref": "jp824",
+      "title": "Kitsch Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/b/62/b6239fc5d5f193b2830ac22c91ab3121.webp",
+      "category": "manhwa",
+      "status": "completed",
+      "years": {
+        "start": 2023
+      }
+    },
+    {
+      "ref": "59yov",
+      "title": "My Boss's Perfect Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/b/0c/b0cb3148d9133c4408f762a2db8fbd63.webp",
+      "category": "manhwa",
+      "status": "completed",
+      "years": {
+        "start": 2023
+      }
+    },
+    {
+      "ref": "pjqnq",
+      "title": "My Marital Delusions!",
+      "cover": "https://s.mfcdn.nl/images/poster/7/97/797cc9e472d3f928aeda045f7ffbef8d.webp",
+      "category": "manhwa",
+      "status": "completed",
+      "years": {
+        "start": 2020
+      }
+    },
+    {
+      "ref": "lrrkm",
+      "title": "Warm Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/d/47/d47d4dc72ff7c531974072da96719546.webp",
+      "category": "manhua",
+      "status": "completed",
+      "years": {
+        "start": 2017
+      }
+    },
+    {
+      "ref": "0q2rk",
+      "title": "Billionaire's Masked Bride",
+      "cover": "https://s.mfcdn.nl/images/poster/5/7a/57a3c0a2148f6d8da0a346f9adb36e26.webp",
+      "category": "manhua",
+      "status": "completed",
+      "years": {
+        "start": 2021
+      }
+    },
+    {
+      "ref": "xjopv",
+      "title": "Tengu's Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/a/e2/ae2e3f7c1d31e7b728aa3212b1e7b50f.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2017
+      }
+    },
+    {
+      "ref": "woqok",
+      "title": "Wedding Peach",
+      "cover": "https://s.mfcdn.nl/images/poster/9/12/9125fcbf28ef12f3589e9213a55a8234.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 1994
+      }
+    },
+    {
+      "ref": "5245j",
+      "title": "The Wedding of the Shadow Princess",
+      "cover": "https://s.mfcdn.nl/images/poster/f/06/f065876c48b7533e288e323d0e1c9448.webp",
+      "category": "manga",
+      "status": "completed",
+      "years": {
+        "start": 2017
+      }
+    },
+    {
+      "ref": "m2kkv",
+      "title": "Romance of Flash Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/6/5b/65b50bc8e9c6ccff8935e595481df1cd.webp",
+      "category": "manhua",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      }
+    }
+  ],
+  "next": 2
+}

@@ -1,0 +1,14 @@
+{
+  "asks": [
+    "get-mangafire-to-api-titles-2fc8d47a"
+  ],
+  "call": "search",
+  "args": [
+    "firefly wedding",
+    null
+  ],
+  "proves": [
+    "S3.3"
+  ],
+  "gives": "search.answer.json"
+}

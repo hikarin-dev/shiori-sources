@@ -1,0 +1,225 @@
+{
+  "ref": "29rn4",
+  "title": "Firefly Wedding",
+  "altTitles": [
+    {
+      "text": "Hotaru no Yomeiri"
+    },
+    {
+      "text": "ホタルの嫁入り"
+    },
+    {
+      "text": "Matrimonio de luciérnagas"
+    },
+    {
+      "text": "Весілля світлячків"
+    },
+    {
+      "text": "Đám cưới đom đóm"
+    },
+    {
+      "text": "जुनकिरी को विवाह"
+    },
+    {
+      "text": "萤火虫之婚"
+    },
+    {
+      "text": "螢火蟲之婚"
+    },
+    {
+      "text": "วิวาห์แห่งหิ่งห้อย"
+    },
+    {
+      "text": "반딧불이의 혼례"
+    },
+    {
+      "text": "Zaślubiny świetlików"
+    },
+    {
+      "text": "Casamento dos Vaga-lumes"
+    },
+    {
+      "text": "Đám cưới của đom đóm"
+    },
+    {
+      "text": "La boda de las luciérnagas"
+    },
+    {
+      "text": "Les noces des lucioles"
+    },
+    {
+      "text": "Свадьба светлячков"
+    },
+    {
+      "text": "螢火蟲的出嫁"
+    }
+  ],
+  "cover": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801.webp",
+  "people": [
+    {
+      "name": "TACHIBANA Oreco",
+      "roles": [
+        "story",
+        "art"
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "kind": "genre",
+      "name": "drama"
+    },
+    {
+      "kind": "genre",
+      "name": "romance"
+    },
+    {
+      "kind": "genre",
+      "name": "psychological"
+    },
+    {
+      "kind": "genre",
+      "name": "historical"
+    },
+    {
+      "kind": "genre",
+      "name": "tragedy"
+    },
+    {
+      "kind": "genre",
+      "name": "mature"
+    },
+    {
+      "kind": "theme",
+      "name": "survival"
+    },
+    {
+      "kind": "theme",
+      "name": "zombies"
+    },
+    {
+      "kind": "demographic",
+      "name": "shoujo"
+    },
+    {
+      "kind": "demographic",
+      "name": "josei"
+    }
+  ],
+  "category": "manga",
+  "rating": "suggestive",
+  "status": "completed",
+  "years": {
+    "start": 2023
+  },
+  "stats": {
+    "favourites": 11969
+  },
+  "extra": {
+    "kind": "title",
+    "titleHid": "29rn4",
+    "title": {
+      "hid": "29rn4",
+      "slug": "firefly-wedding",
+      "url": "https://mangafire.to/title/29rn4-firefly-wedding",
+      "title": "Firefly Wedding",
+      "type": "manga",
+      "status": "finished",
+      "contentRating": "suggestive",
+      "poster": {
+        "small": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@100.webp",
+        "medium": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@300.webp",
+        "large": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801.webp"
+      },
+      "altTitles": [
+        "Hotaru no Yomeiri",
+        "ホタルの嫁入り",
+        "Matrimonio de luciérnagas",
+        "Весілля світлячків",
+        "Đám cưới đom đóm",
+        "जुनकिरी को विवाह",
+        "萤火虫之婚",
+        "螢火蟲之婚",
+        "วิวาห์แห่งหิ่งห้อย",
+        "반딧불이의 혼례",
+        "Zaślubiny świetlików",
+        "Casamento dos Vaga-lumes",
+        "Đám cưới của đom đóm",
+        "La boda de las luciérnagas",
+        "Les noces des lucioles",
+        "Свадьба светлячков",
+        "螢火蟲的出嫁"
+      ],
+      "languages": [
+        "en",
+        "es-la",
+        "ja",
+        "pt-br"
+      ],
+      "hasVolumes": true,
+      "follows": 11969,
+      "year": 2023,
+      "latestChapter": 79.6,
+      "genres": [
+        {
+          "id": 6,
+          "title": "Drama"
+        },
+        {
+          "id": 26,
+          "title": "Romance"
+        },
+        {
+          "id": 536,
+          "title": "Psychological"
+        },
+        {
+          "id": 268922,
+          "title": "Historical"
+        },
+        {
+          "id": 268927,
+          "title": "Tragedy"
+        },
+        {
+          "id": 268931,
+          "title": "Mature"
+        }
+      ],
+      "themes": [
+        {
+          "id": 268962,
+          "title": "Survival"
+        },
+        {
+          "id": 268969,
+          "title": "Zombies"
+        }
+      ],
+      "demographics": [
+        {
+          "id": 268917,
+          "title": "Shoujo"
+        },
+        {
+          "id": 268919,
+          "title": "Josei"
+        }
+      ],
+      "formats": [],
+      "tags": [],
+      "authors": [
+        {
+          "id": 146486,
+          "title": "TACHIBANA Oreco"
+        }
+      ],
+      "artists": [
+        {
+          "id": 292507,
+          "title": "Tachibana Oreco"
+        }
+      ]
+    }
+  }
+}
