@@ -1,6 +1,6 @@
 # Shiori sources
 
-Private. Every source Shiori reads from lives here as a package, with the spec they're written
+Every source Shiori reads from lives here as a package, with the spec they're written
 against and (from P2) the tools that test and pack them. Nothing here ships inside the public app.
 
 ## What's here
