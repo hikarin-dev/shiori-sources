@@ -155,6 +155,12 @@ Points:
 - **S5.2** A source uses the site's own client and never a copy of it. No signer, table or key
   is copied out of a site's code where a site page can make the request, and a site's own
   scrambling of its data is read through a site page, never by a decoder carried in the source.
+  - **Reading what a site publishes isn't a copy** (the owner, 2026-12-11: "i guess it's fine",
+    for Hitomi's picture addresses and word index). A file of current values the site's own pages
+    fetch, read as data and never run (S4.5), or a public index in a format a reference
+    describes, may be read, and the short steps its pages take with them written in the source.
+    A secret (a signer, key or table hidden so only the site's client can ask) still needs a site
+    page. Code the lint flags still waits for the owner's look before a release.
 - **S5.3** Every exchange with a site page is recorded, and the source's cases replay from them.
 - **S5.4** `page.ts` passes `live` against the real site.
 

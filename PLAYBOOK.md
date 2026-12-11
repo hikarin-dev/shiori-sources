@@ -70,7 +70,8 @@ In this order, stopping when the facts are enough:
 - **Take facts, not code:** addresses, parameters, limits, quirks. Copy nothing and translate
   nothing line by line. The references carry licences, and packages are published.
 - Where a reference copies a site's signer, table or key, the source uses a site page instead
-  ([spec/requests.md](spec/requests.md), Site pages). Never the copy.
+  ([spec/requests.md](spec/requests.md), Site pages). Never the copy. Reading values or an index
+  the site publishes for every visitor isn't a copy (S5.2 says which is which).
 - **Where none of the three covers the site,** another public project or a published developer
   write-up about the site may stand in, on the same terms (facts, not code). Name each in
   `NOTES.md` and say in the hand-over that the named references were missing.
