@@ -7,17 +7,16 @@ import {
   type Finding, type Incoming, type Item, type Json, type Outgoing, type Sender, type SourceHost, type TrafficEntry,
 } from '../host.ts';
 import { invoke, seen } from './calls.ts';
-import { exchangeKey, type Asked, type Exchanged, type Input, type Loaded, type LoadedExchange, type Outcome, type Output, type Ran, type RefSeen } from './shapes.ts';
+import { exchangeKey, requestKey, type Asked, type Exchanged, type Input, type Loaded, type LoadedExchange, type Outcome, type Output, type Ran, type RefSeen } from './shapes.ts';
 
 type Port = Parameters<typeof Source.open>[1];
 const REFS = 12;   // refs of one answer the plain calls are tried on
 
 const fromBase64 = (text: string) => Uint8Array.from(atob(text), (c) => c.charCodeAt(0));
-const keyOf = (r: { method: string; url: string; body?: string }) => `${r.method} ${r.url}\n${r.body ?? ''}`;
 
 async function run(input: Input): Promise<Output> {
   const { manifest } = input;
-  const byKey = new Map<string, Loaded>(input.recordings.map((r) => [keyOf(r.request), r]));
+  const byKey = new Map<string, Loaded>(input.recordings.map((r) => [requestKey(r.request), r]));
   const byExchange = new Map<string, LoadedExchange>(input.exchanges.map((e) => [exchangeKey(e.exchange), e]));
   const ran: Ran[] = [];
   let calls: string[] = [];
@@ -43,7 +42,7 @@ async function run(input: Input): Promise<Output> {
         }
         const entry: Asked = { ...plain, picture: request.cache, at: clock.now(), recording: null, seq: turn() };
         asked.push(entry);
-        const recording = byKey.get(keyOf(request));
+        const recording = byKey.get(requestKey(request));
         if (!recording) throw new TypeError('never recorded');
         entry.recording = recording.name;
         const answer = { ...recording.answer, bytes: fromBase64(recording.bytes) };

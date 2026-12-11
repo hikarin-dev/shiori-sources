@@ -20,6 +20,14 @@ export interface Exchange {
 }
 /** An exchange as a run carries it: its name in the store. */
 export interface LoadedExchange extends Exchange { name: string }
+/**
+ * What a recording is found by: the method, the address, the body, and the part of the file a ranged read asks
+ * for (`range`, the one header a source sets that changes the answer). Without a range, as it always was.
+ */
+export function requestKey(r: { method: string; url: string; body?: string; headers?: Record<string, string> }): string {
+  const range = Object.entries(r.headers ?? {}).find(([name]) => name.toLowerCase() === 'range')?.[1];
+  return `${r.method} ${r.url}\n${r.body ?? ''}${range ? `\nrange: ${range}` : ''}`;
+}
 /** What a run looks an exchange up by: the page, the route and the value, as a request is by what it asks. */
 export const exchangeKey = (e: Exchange['exchange']): string => JSON.stringify([e.page, e.route, e.value ?? null]);
 

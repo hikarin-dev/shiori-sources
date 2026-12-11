@@ -14,6 +14,7 @@ import {
 import { DECLARABLE } from '../lib/words.ts';
 import type { Package } from './store.ts';
 import type { Asked, Case, Loaded, Output, PictureSeen, Ran } from './replay/shapes.ts';
+import { requestKey } from './replay/shapes.ts';
 
 export interface Point { id: string; of: 'source' | 'library' | 'host'; owed?: 'required' | 'where' | 'series' | 'works' | 'existing' | 'family'; proof: string[]; words: string }
 export interface Verdict { is: 'pass' | 'fail' | 'untested' | 'n/a'; why?: string; evidence?: string }
@@ -53,7 +54,7 @@ const pass: Part = { ok: true };
 const failed = (why: string): Part => ({ ok: false, why });
 const none = (why: string): Part => ({ none: why });
 const sha256 = (base64: string) => createHash('sha256').update(Buffer.from(base64, 'base64')).digest('hex');
-const sameRequest = (a: Asked) => `${a.method} ${a.url}\n${a.body ?? ''}`;
+const sameRequest = (a: Asked) => requestKey(a);
 
 export function verdicts(e: Evidence): Record<string, Verdict> {
   const { pkg: { manifest, cases, family }, out } = e;

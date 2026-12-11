@@ -80,3 +80,11 @@ test('a build\'s budget is the number, and what the owner granted that build abo
     rmSync(dir, { recursive: true, force: true });
   }
 });
+
+test('two ranged reads of one file are two recordings, and a read with no range keeps the name it always had', () => {
+  const url = 'https://data.example.org/index.bin';
+  const first = nameOf({ method: 'GET', url, headers: { range: 'bytes=0-15' } });
+  const later = nameOf({ method: 'GET', url, headers: { Range: 'bytes=16-31' } });
+  assert.notEqual(first, later);
+  assert.equal(nameOf({ method: 'GET', url, headers: { accept: 'application/json' } }), nameOf({ method: 'GET', url }));
+});

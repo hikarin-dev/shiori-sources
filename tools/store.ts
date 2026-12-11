@@ -7,7 +7,7 @@ import { join } from 'node:path';
 import { ROOT } from './build.ts';
 import { headerSize } from '../../app/js/page-size.js';
 import { EXT, declaredHosts, pictureType, withFamily, type Json, type Manifest, type PictureType } from './host.ts';
-import { exchangeKey, type Case, type Exchange, type Loaded, type LoadedExchange, type Recording } from './replay/shapes.ts';
+import { exchangeKey, requestKey, type Case, type Exchange, type Loaded, type LoadedExchange, type Recording } from './replay/shapes.ts';
 
 /** A package as its author wrote it, and the folder its recordings are kept in. */
 export interface Package { id: string; dir: string; manifest: Manifest; family?: string; cases: Case[]; recordings: string }
@@ -81,13 +81,12 @@ export function readExchanges(dir: string): LoadedExchange[] {
     .map((file) => ({ ...(json(join(dir, file)) as Exchange), name: file.slice(0, -'.exchange.json'.length) }));
 }
 
-const keyOf = (r: { method: string; url: string; body?: string }) => `${r.method} ${r.url}\n${r.body ?? ''}`;
 const words = (text: string) => text.replace(/[^A-Za-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const hash8 = (text: string) => createHash('sha256').update(text).digest('hex').slice(0, 8);
 /** A recording's name: what it asked, readable, and a few characters of its request's hash. */
-export function nameOf(request: { method: string; url: string; body?: string }): string {
+export function nameOf(request: { method: string; url: string; body?: string; headers?: Record<string, string> }): string {
   const url = new URL(request.url);
-  return `${request.method.toLowerCase()}-${words(`${url.hostname}${url.pathname}`).slice(0, 60)}-${hash8(keyOf(request))}`;
+  return `${request.method.toLowerCase()}-${words(`${url.hostname}${url.pathname}`).slice(0, 60)}-${hash8(requestKey(request))}`;
 }
 /** An exchange's name, the same way: the page and the route, and a few characters of the hash of what was sent. */
 export const exchangeName = (e: Exchange['exchange']): string => `page-${words(`${e.page}-${e.route}`).slice(0, 60)}-${hash8(exchangeKey(e))}`;
