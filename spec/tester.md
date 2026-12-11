@@ -169,6 +169,9 @@ build of a source**, and it stops when they're spent. Everything already recorde
 - **Every request on the sources' session counts:** a source's own, a site page's load, and what
   that page loads in turn. The sign-in window's don't: they're the owner's own hand.
 - A build whose budget is spent is refused before the runner is started.
+- **The count is kept beside the build's recordings** (`spent.json`) and committed with them, as
+  a grant is. So a build taken up in another checkout or on another branch counts on from where
+  it stood, and the history shows what each step spent. Only the tools write it.
 - **An exchange with a site page is a recording too,** kept as a file of its own beside the
   requests' (what was sent, what came back). A token a page earned is written as a placeholder,
   never as itself, and the route that earns one is always asked afresh.
