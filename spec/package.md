@@ -155,6 +155,11 @@ interface Words {
   …), the counts and the stats one by one (`counts.pages`, `stats.score`), and a chapter's as
   `chapter.number`, `chapter.posted` and so on. `ref`, `title` and `extra` are never listed.
 
+- **An id of the source's own** (a list's, a filter's, an option's, a setting's, a page's, a
+  route's) is one word: lower case letters, digits, `-` and `_`, starting with a letter, at most
+  40 characters. A site's own value written with an underscore (`on_hiatus`) is one word, and an
+  option takes it as it is.
+
 - **`adult` says the site as a whole is for adults:** most of what it lists is. A site of mixed
   content says `false` and gives each item its `rating`, and the rating is what hides an item.
 
