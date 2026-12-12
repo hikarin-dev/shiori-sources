@@ -1,0 +1,49 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "tags": [
+        {
+          "kind": "group",
+          "name": "tatsuwa no sato"
+        }
+      ],
+      "sort": "popular-year"
+    }
+  ],
+  "asks": [
+    "get-ltn-gold-usergeneratedcontent-net-group-popular-year-tatsuwa-1a1166fd",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3833820-js-d408d2e8",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4173752-js-f0ae90a5",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4218086-js-b368ad83",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3616715-js-a6660df7",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3616754-js-72703e70",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3838751-js-b3c6db6c",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4048247-js-0038bf04",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3863781-js-66871f19",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3892838-js-edc55d51",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3733665-js-a79062c3",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3638808-js-b5b4c3d4",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4198366-js-e21825fc",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3432138-js-1f93f2eb",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3638811-js-c3720d59",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4186387-js-c5bf9795",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4381850-js-df2ce2af",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4173789-js-f5fe4756",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3923353-js-ed553add",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3898965-js-0249c444",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3917967-js-8af1fd83",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3946173-js-848de744",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4013281-js-ba1b7715",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3898966-js-f7b7e053",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4185342-js-4e2a6a43",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3886587-js-2c08c1d0"
+  ],
+  "proves": [
+    "S3.4",
+    "S3.5"
+  ],
+  "gives": "search-tag-popular-year.answer.json"
+}
