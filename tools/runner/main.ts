@@ -98,6 +98,7 @@ app.whenReady().then(async () => {
   const recording = recorder({ mode: job.mode, dir: job.recordings, pictures: job.pictures, manifest: job.manifest, real: (channel) => own.get(channel)! });
   // The case running: the key goes only to one that runs signed in.
   let current: Case | null = null;
+  let pages = null as ReturnType<typeof sitePages> | null;
   sourceLibrary({
     ipc: { handle: (channel: string, handler: Handler) => {
       own.set(channel, handler);
@@ -113,7 +114,9 @@ app.whenReady().then(async () => {
     boot: () => readFile(join(site, 'source-frame', 'boot.js'), 'utf8'),
     wall: () => wall({ session: session.fromPartition('source-wall'), BrowserWindow, dir: join(site, 'source-frame'), preload: join(DESKTOP, 'source-relay-preload.cjs') }),
     network: () => ({ ...onSession(net as never, sources), ...(prepared.resolve ? { resolve: prepared.resolve } : {}) }),
-    pages: () => sitePages({ session: sources, BrowserWindow }),
+    // A site page stays open across the run's cases, as it stays across a source's calls in the app: each case's source
+    // is fresh (its frame, and what it keeps in h.cache), and closing it doesn't close the page. Closed when the run ends.
+    pages: () => { pages = sitePages({ session: sources, BrowserWindow }); return { ask: pages.ask, close: () => {} }; },
     secret: async (id, setting) => (current?.signedIn && id === job.id ? keys.get(id, setting) : undefined),
   });
   // The preload gives the runner page the sources' surface where the main process answers it its config.
@@ -134,6 +137,7 @@ app.whenReady().then(async () => {
       ran.push({ name: c.name, ...out, ...recording.end() });
     }
   } finally {
+    pages?.close(job.id);
     server.close();
     await sources.cookies.flushStore();
   }

@@ -127,13 +127,17 @@ test('live asks everything afresh: the same shape passes, a changed one fails, a
   await withStandIn(async (site, base) => {
     const data = join(base, 'data');
     let pkg = packageIn(base);
+    writeFileSync(join(pkg.dir, 'cases', 'list-again.json'), JSON.stringify({ call: 'list', args: ['popular'], asks: [] }));
+    pkg = reread(pkg);
     await record(pkg, [], { data, prepare: STAND_IN, timeout: 120_000 });
     pkg = reread(pkg);
     const recorded = spent(pkg.recordings);
 
     const before = site.seen.length;
     const same = await live(pkg, [], { data, prepare: STAND_IN, timeout: 120_000 });
-    assert.deepEqual(same.record.cases, { 'item-a1': 'same', 'list-popular': 'same', 'page-a1': 'same', 'pages-a1': 'same' });
+    assert.deepEqual(same.record.cases, { 'item-a1': 'same', 'list-again': 'same', 'list-popular': 'same', 'page-a1': 'same', 'pages-a1': 'same' });
+    // A site page stays open across the run's cases: each page (the reader, and the one that earns the token) loads once.
+    assert.equal(site.seen.slice(before).filter((s) => s.path === '/reader').length, 2);
     assert.deepEqual(same.record.hosts, ['api.example.org', 'img.example.org', 'www.example.org']);
     assert.equal(same.live, site.seen.length - before);
     assert.equal(same.record.requests, same.live);
