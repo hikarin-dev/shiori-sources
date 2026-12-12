@@ -17,8 +17,8 @@
 // - Credentials in a page's script: the value a signed-in page's script gives a name that carries a key or a token
 //   (SCRIPTED: `var apikey = "…"`, `"csrf_token": "…"`, `token: '…'`), 8 characters or more, stands in the same way
 //   ("apikey-1a2b3c4d").
-// - Credentials in a redirect's path: a long opaque segment (PASS: 24 characters or more of letters, digits, `-` and
-//   `_`, with a letter and a digit) of the address a signed-in request was redirected to (a download's signed pass),
+// - Credentials in a redirect's path: a long opaque segment (PASS: 24 characters or more of letters, digits and
+//   `-_.~=%+`, with a letter and a digit) of the address a signed-in request was redirected to (a download's signed pass),
 //   learnt from the redirect's `location` (`redirected`), stands in as "pass-1a2b3c4d" wherever it's met from then on:
 //   in that header, in the request that follows it, and in what that request was answered with.
 import { createHash } from 'node:crypto';
@@ -38,7 +38,7 @@ const FIRST_NUMBER = 100000001;
 export const SCRIPTED = ['api_key', 'apikey', 'api-key', 'access_token', 'auth_token', 'authtoken', 'csrf', 'csrf_token', 'csrftoken',
   'xsrf', 'xsrf_token', 'secret', 'session_id', 'sessionid', 'sid', 'token'];
 /** A path segment that is a pass, in the address a signed-in request was redirected to. */
-export const PASS = /^(?=[A-Za-z0-9_-]*[A-Za-z])(?=[A-Za-z0-9_-]*\d)[A-Za-z0-9_-]{24,}$/;
+export const PASS = /^(?=[\w.~=%+-]*[A-Za-z])(?=[\w.~=%+-]*\d)[\w.~=%+-]{24,}$/;
 
 export interface Personal {
   /** Learns whose account it is from an account answer: JSON as text, or the value itself. */
