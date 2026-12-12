@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-12T02:40:54.558Z",
-  "sourceHash": "cbefbcd69aab8136ee307a365a5109403c91d4bf361a4912608bf13f61213e68",
-  "requests": 27,
+  "at": "2026-12-12T03:06:26.518Z",
+  "sourceHash": "d706a7963fcf793f59f14b97e92657e61eded225d324b869e23752e20bc56680",
+  "requests": 29,
   "hosts": [
     "i2.nhentai.net",
     "nhentai.net",
@@ -28,9 +28,12 @@
     "pages": "same",
     "popular": "same",
     "reads-page": "same",
+    "reads-under": "same",
     "reads-www": "same",
     "search-all": "same",
+    "search-artist": "same",
     "search-filters": "same",
+    "search-language": "same",
     "search-month": "same",
     "search-popular": "same",
     "search-tags": "same",

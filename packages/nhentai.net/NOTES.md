@@ -99,6 +99,13 @@ owner's), the tags' names 15, the profile 45.
   asks `/tags/ids` for the whole part's ids together (100 a request, at most 3 a part, 15 requests a minute), and
   keeps the last 1000 names met (`h.cache`, an hour) so a later part asks only for those it hasn't met. A card keeps
   its ids in `extra` for that. Today's extension does the same, with its names kept in memory.
+- **A person and a language in the search.** An artist is a person in the role `art`, searched as `artist:"…"`
+  (`search.people`); a language is `language:english`, `japanese` or `chinese` (`search.languages`), the same terms
+  the language filter writes. A group is a tag of the kind `group` (`group:"…"`), as before. The scanlator has no
+  namespace in the search, so a translator can't be searched for. Cases: `search-artist` (the artist's six
+  galleries, one part), `search-language` (the same request as `latest-japanese`, so nothing more asked).
+- **A gallery's addresses.** `reads` takes any path under `/g/{id}` (the gallery's page, its pages', anything
+  further), as today's extension reads them.
 - **The search can't be asked with no words.** With none (a list, or a search of filters only) the source asks
   `pages:>0`, the site's own syntax for every gallery.
 - **Lists and filters.** The newest list is `/galleries`; the popular ones (now, this week, this month, all time)
@@ -144,13 +151,11 @@ owner's), the tags' names 15, the profile 45.
   is a thing the model has.
 - The search's date and favourites terms (`uploaded:<7d`, `favorites:>=100`) work when typed, as the site's own
   syntax; they're not filters of their own.
-- Searching by an artist (`artist:"…"`) or a language tag works when typed, but a card's artist or language can't be
-  pressed to search by it: the model's search tags are tag kinds, and an artist is a person, a language a field.
 
 ## What waits
 
 - **The API key.** Declared (`auth` of the kind `key`, the setting `key`, sent as `Authorization: Key …` to
   `nhentai.net` only). It unlocks the whole-gallery file (`archive`) and higher limits (`limits`). No key was had, so
   the archive is proved only signed out (it fails as `sign-in`), and `account()` only as no one (`/user` answers 401:
-  `null`). A case that downloads a gallery's file (S3.11) and one that names the key's owner (S7.2) wait for the
-  owner's key.
+  `null`). `archive` (S3.11) and `account` (S7.2) are cases that run signed in (`signedIn`), not recorded: they wait
+  for the owner's key (`npm run sources -- sign-in nhentai.net`, then `record nhentai.net archive account`).

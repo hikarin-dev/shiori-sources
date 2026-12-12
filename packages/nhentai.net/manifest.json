@@ -36,6 +36,8 @@
   ],
   "search": {
     "tags": ["tag", "parody", "character", "group"],
+    "people": ["art"],
+    "languages": ["en", "ja", "zh"],
     "sorts": [
       "latest",
       "popular",

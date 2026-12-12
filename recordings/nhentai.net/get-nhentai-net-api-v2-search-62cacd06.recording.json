@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://nhentai.net/api/v2/search?query=artist%3A%22araburu+kumaneko%22&sort=date&page=1",
+    "headers": {
+      "user-agent": "<client>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://nhentai.net/api/v2/search?query=artist%3A%22araburu+kumaneko%22&sort=date&page=1",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "2927"
+    },
+    "body": "get-nhentai-net-api-v2-search-62cacd06.json"
+  },
+  "at": "2026-12-12T03:04:35.485Z"
+}

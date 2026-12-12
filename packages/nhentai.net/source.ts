@@ -16,6 +16,10 @@ const KINDS = [...CATEGORIES, 'asian porn'];
 const NON_H = 'non-h';
 // The site's languages, as its search names them, by the filter's options.
 const LANGUAGES = ['english', 'japanese', 'chinese'];
+// The same, by the language's code: a search by a language (`search.languages`).
+const LANGUAGE_WORDS: Record<string, string> = { en: 'english', ja: 'japanese', zh: 'chinese' };
+// A person's role as the site's namespace in its search: an artist (`search.people`).
+const PEOPLE: Partial<Record<string, string>> = { art: 'artist' };
 // The site's categories, as its search names them (`category:artistcg`), by the filter's options.
 const CATEGORY_WORDS = ['doujinshi', 'manga', 'artistcg', 'gamecg', 'western', NON_H, 'imageset', 'cosplay', 'asianporn', 'misc'];
 // The least pages a gallery has, by the filter's options (`pages:>=20`).
@@ -198,8 +202,8 @@ export default defineSource((h) => {
     return { items, next: pages !== undefined ? (page < pages ? page + 1 : null) : (items.length ? page + 1 : null) };
   };
   const pageOf = (next: Json) => (typeof next === 'number' && Number.isInteger(next) && next > 1 ? next : 1);
-  // The tags and filters chosen, as terms of the site's own search: `tag:"…"`, `language:english`,
-  // `category:manga`, `pages:>=20`, and each tag left out as `-tag:"…"`.
+  // The tags, people, language and filters chosen, as terms of the site's own search: `tag:"…"`, `artist:"…"`,
+  // `language:english`, `category:manga`, `pages:>=20`, and each tag left out as `-tag:"…"`.
   const termsOf = (how?: How): string[] => {
     const terms: string[] = [];
     for (const t of how?.tags ?? []) {
@@ -207,6 +211,13 @@ export default defineSource((h) => {
       const name = text(t.name)?.replace(/"/g, '');
       if (ns && name) terms.push(`${ns}:"${name}"`);
     }
+    for (const p of how?.people ?? []) {
+      const ns = PEOPLE[p.role];
+      const name = text(p.name)?.replace(/"/g, '');
+      if (ns && name) terms.push(`${ns}:"${name}"`);
+    }
+    const word = how?.language ? LANGUAGE_WORDS[how.language] : undefined;
+    if (word) terms.push(`language:${word}`);
     const { language, category: kind, pages, not } = how?.filters ?? {};
     if (typeof language === 'string' && LANGUAGES.includes(language)) terms.push(`language:${language}`);
     if (typeof kind === 'string' && CATEGORY_WORDS.includes(kind)) terms.push(`category:${kind}`);
@@ -332,7 +343,8 @@ export default defineSource((h) => {
     reads: (address): Read | null => {
       const url = URL.parse(address);
       if (!url || !/^(?:www\.)?nhentai\.net$/i.test(url.hostname)) return null;
-      const m = /^\/g\/(\d+)(?:\/\d+)?\/?$/.exec(url.pathname);
+      // Any address under a gallery's: its own, its pages'.
+      const m = /^\/g\/(\d+)(?:\/|$)/.exec(url.pathname);
       return m ? { ref: m[1]! } : null;
     },
   };
