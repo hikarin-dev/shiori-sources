@@ -37,6 +37,21 @@ test('a credential in an address a signed-in request was answered with stands in
   assert.equal(mine.unscrub(`https://dl.example.org/a1.zip?sig=${sig}`), 'https://dl.example.org/a1.zip?sig=5f3a9c1e7b2d0a4c');
 });
 
+test('a credential a signed-in page\'s script holds stands in by its name and hash, and goes out as itself', () => {
+  const mine = personal();
+  const page = '<script>var apiuid = 1234;\nvar apikey = "4f1e9a0b2c3d5e6f7a8b";\nconst Token=\'zz-TOK.en_99\';</script>\n<div data-x=\'{"csrf_token": "c5rfV4lu3==", "tokens": "not-this-one", "title": "Keep this text"}\'>';
+  assert.equal(mine.scrub(page, false), page, 'not where it wasn\'t signed in');
+  const out = mine.scrub(page, true);
+  assert.doesNotMatch(out, /4f1e9a0b2c3d5e6f7a8b|zz-TOK\.en_99|c5rfV4lu3==/);
+  assert.match(out, /var apikey = "apikey-[0-9a-f]{8}";/);
+  assert.match(out, /const Token='token-[0-9a-f]{8}';/);
+  assert.match(out, /"csrf_token": "csrf_token-[0-9a-f]{8}"/);
+  assert.match(out, /"tokens": "not-this-one", "title": "Keep this text"/, 'another name, and what isn\'t a credential, stay');
+  assert.equal(mine.scrub(out, true), out, 'a stand-in stands');
+  const key = /apikey = "(apikey-[0-9a-f]{8})"/.exec(out)![1]!;
+  assert.equal(mine.unscrub(`{"method":"gdata","apikey":"${key}"}`), '{"method":"gdata","apikey":"4f1e9a0b2c3d5e6f7a8b"}');
+});
+
 test('the session\'s own values stand in from the first, a number as an account\'s id does, any other as <session>, and go out as themselves', () => {
   const mine = personal(['4821', 'made-up-pass-0123abcd', 'made-up-igneous', 'ab']);
   const body = 'member=4821; pass "made-up-pass-0123abcd" at /u/4821/x?i=made-up-igneous, 148213, ab';

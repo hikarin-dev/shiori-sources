@@ -14,6 +14,9 @@
 //   …. They are found as the account's values are, and stand in before anything is learnt.
 // - Credentials in addresses: the value of a parameter that signs a link or carries a token (SECRET), in what a
 //   signed-in request was answered, stands in as the parameter's name and a few characters of its hash ("sig-1a2b3c4d").
+// - Credentials in a page's script: the value a signed-in page's script gives a name that carries a key or a token
+//   (SCRIPTED: `var apikey = "…"`, `"csrf_token": "…"`, `token: '…'`), 8 characters or more, stands in the same way
+//   ("apikey-1a2b3c4d").
 import { createHash } from 'node:crypto';
 
 /** What stands for the account's name in a recording. */
@@ -27,6 +30,9 @@ const NAMES = ['name', 'username', 'user_name', 'display_name', 'displayName', '
 const IDS = ['id', 'user_id', 'userId', 'uid', 'member_id', 'memberId'];
 const WRAPS = ['user', 'account', 'me', 'profile', 'member', 'data', 'result', 'attributes'];
 const FIRST_NUMBER = 100000001;
+/** The names a page's script keeps a credential under. */
+export const SCRIPTED = ['api_key', 'apikey', 'api-key', 'access_token', 'auth_token', 'authtoken', 'csrf', 'csrf_token', 'csrftoken',
+  'xsrf', 'xsrf_token', 'secret', 'session_id', 'sessionid', 'sid', 'token'];
 
 export interface Personal {
   /** Learns whose account it is from an account answer: JSON as text, or the value itself. */
@@ -44,6 +50,9 @@ const escaped = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const alone = (form: string) => new RegExp(`(?<![\\p{L}\\p{N}_])${escaped(form)}(?![\\p{L}\\p{N}_])`, 'gu');
 const asBytes = (text: string) => Buffer.from(text, 'utf8').toString('latin1');
 const PARAM = new RegExp(`((?:[?&;]|\\\\u0026|&amp;)(?:${SECRET.join('|')})=)([^&#"'\\s<>\\\\]+)`, 'gi');
+// A script's `var name = "value"` (let, const), or `name: "value"` with the name quoted or not; group 1 is the name, 3 the value.
+const NAMED = `(?<![\\w$-])(?:var|let|const)\\s+(${SCRIPTED.join('|')})\\s*=\\s*|(?<![\\w$-])["']?(${SCRIPTED.join('|')})["']?\\s*:\\s*`;
+const SCRIPT = new RegExp(`((?:${NAMED})(["']))([A-Za-z0-9+/=_.~-]{8,})(?=\\4)`, 'gi');
 
 export function personal(session: string[] = []): Personal {
   // What is the owner's, and what stands in for it.
@@ -84,12 +93,14 @@ export function personal(session: string[] = []): Personal {
     scrub(text, signed, bytes = false) {
       let out = forms(bytes).reduce((acc, [real, stand]) => acc.replace(alone(real), () => stand), text);
       if (signed) {
-        out = out.replace(PARAM, (_all, at: string, value: string) => {
-          if (secrets.has(value)) return at + value;
-          const stand = `${at.replace(/^.*?([a-z_]+)=$/i, '$1').toLowerCase()}-${createHash('sha256').update(value).digest('hex').slice(0, 8)}`;
+        const standIn = (name: string, value: string) => {
+          if (secrets.has(value)) return value;
+          const stand = `${name.toLowerCase()}-${createHash('sha256').update(value).digest('hex').slice(0, 8)}`;
           secrets.set(stand, value);
-          return at + stand;
-        });
+          return stand;
+        };
+        out = out.replace(PARAM, (_all, at: string, value: string) => at + standIn(at.replace(/^.*?([a-z_]+)=$/i, '$1'), value));
+        out = out.replace(SCRIPT, (_all, at: string, declared: string | undefined, keyed: string | undefined, _quote: string, value: string) => at + standIn(declared ?? keyed!, value));
       }
       return out;
     },

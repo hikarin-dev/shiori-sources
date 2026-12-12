@@ -10,6 +10,7 @@ import { manifestFaults, type Json } from './host.ts';
 import { lintPackage, lintSite } from './lint.ts';
 import { awaySaid, examine, live, release, reportOf, stops } from './release.ts';
 import { record } from './record.ts';
+import { markReviewed } from './review.ts';
 import { scaffold } from './scaffold.ts';
 import { LIVE_REQUESTS, budget, packageDir, pruneRecordings, readAnswer, readExchanges, readPackage, readRecordings, recordingsDir, spent, type Package } from './store.ts';
 import { notSignedIn, signIn, signOut } from './runner/start.ts';
@@ -27,7 +28,9 @@ const USAGE = `npm run sources -- <command>
   lint <id|family>      read the package's files (a site's family's too) and say what breaks a rule; by a family's
                         name, its folder's alone.
   check <id>            the type check, the lint, replay and the tester's own checks: one verdict per point. Lists
-                        the recordings no case asks.
+                        the recordings no case asks, and those that say something of people other than the owner.
+  reviewed <id>         mark the recordings that say something of people reviewed, as they are now: after reading
+                        each and clearing by hand what no case reads.
   prune <id>            remove the recordings and exchanges no case asks (a recorded picture stays in the local
                         store, which every checkout shares).
   live <id> [case…]     ask the real site for every case afresh, in the host's runner (counted), and write
@@ -120,6 +123,8 @@ async function check(id: string): Promise<number> {
   if (x.signedOut.length) console.log(`${signInWait(x.pkg.manifest)}: ${x.signedOut.join(', ')} ${x.signedOut.length === 1 ? 'runs' : 'run'} signed in, and ${x.signedOut.length === 1 ? 'is' : 'are'} recorded once they have (npm run sources -- sign-in ${id}, then record ${x.signedOut.join(' ')})`);
   for (const name of x.unused) console.log(`unused    ${name}`);
   if (x.unused.length) console.log(`${x.unused.length} recording(s) no case asks: npm run sources -- prune ${id} removes them.`);
+  for (const { name, found } of x.people) console.log(`people    ${name}: ${Object.entries(found).map(([what, n]) => `${what} ×${n}`).join(', ')}`);
+  if (x.people.length) console.log(`${x.people.length} recording(s) say something of people other than the owner: read each before committing, clear by hand what no case reads, then npm run sources -- reviewed ${id}.`);
   for (const f of x.evidence.lint.filter((l) => l.review)) console.log(`carries   ${f.point}  ${f.file}${f.line ? `:${f.line}` : ''}  ${f.says}`);
   for (const line of x.evidence.out.said) console.log(`the page said: ${line}`);
   mkdirSync(join(ROOT, '.work', id), { recursive: true });
@@ -128,6 +133,12 @@ async function check(id: string): Promise<number> {
   console.log(`${by('pass').length} pass, ${by('fail').length} fail, ${by('untested').length} untested, ${by('n/a').length} not applicable.${x.liveIsCurrent ? '' : ' No run against the site for this code yet.'}`);
   console.log(why.length ? `Not ready for release: ${why.length} thing(s) in the way.` : 'Ready for release.');
   return why.length ? 1 : 0;
+}
+
+function reviewedAll(id: string): number {
+  const marked = markReviewed(readPackage(id).recordings);
+  console.log(marked.length ? `${marked.length} recording(s) that say something of people are marked reviewed as they are now.` : 'No recording says anything of people.');
+  return 0;
 }
 
 function pruned(id: string): number {
@@ -186,6 +197,7 @@ try {
   else if (command === 'lint' && id) process.exitCode = linted(id);
   else if (command === 'check' && id) process.exitCode = await check(id);
   else if (command === 'prune' && id) process.exitCode = pruned(id);
+  else if (command === 'reviewed' && id) process.exitCode = reviewedAll(id);
   else if (command === 'live' && id) process.exitCode = await ranLive(id, rest);
   else if (command === 'release') process.exitCode = await released([id, ...rest].filter((one): one is string => !!one));
   else if (command === 'sign-in' && id) process.exitCode = await signedIn(id);
