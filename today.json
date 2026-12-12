@@ -32,7 +32,14 @@
     }
   },
   "mangafire.to": {
-    "home": "mangafire.to"
+    "home": "mangafire.to",
+    "page": {
+      "of": "chapter",
+      "ref": "abc12~x9y8z",
+      "n": 1,
+      "ext": "jpg",
+      "key": "mangafire://abc12/x9y8z/1.jpg"
+    }
   },
   "naver-webtoon": {
     "home": "comic.naver.com"
