@@ -16,7 +16,9 @@
 //   and what the host attached by itself, as placeholders: the app's name as "<client>", the session's cookies as
 //   "<session>", and the person's key as "<key>", wherever the request carried it (a header, or a parameter). Where an
 //   answer's text holds the key or a token, it is written, and handed on, with the placeholder in its place.
-// - A request asked for a case that runs signed in is recorded as such (`signedIn`).
+// - A request asked for a case that runs signed in is recorded as such (`signedIn`). One that went signed in by the
+//   session (a sign-in in a window, or by pasting cookies) is another request than the same one signed out, as one with
+//   the key is: each is recorded apart, and a signed-in case is never answered from a signed-out recording.
 // - In `record`, what is the owner's stands in too (personal.ts): whose account it is, learnt by the signed-in `account`
 //   case (asked afresh, never answered from the recordings, and run first: record.ts), wherever the run meets it; and
 //   the credentials in the addresses a signed-in request was answered with. The stand-ins are handed on, and put back in
@@ -29,7 +31,7 @@ import type { Asked } from '../../../desktop/source-library/sender.ts';
 import type { PageAnswer } from '../../../desktop/source-library/site-pages.ts';
 import type { Manifest } from '../host.ts';
 import { exchangeName, keptHeaders, nameOf, readExchanges, readRecordings, rescrub, standIn, writeExchange, writeRecording } from '../store.ts';
-import { KEY, exchangeKey, type Exchange, type Loaded, type LoadedExchange } from '../replay/shapes.ts';
+import { KEY, exchangeKey, signedInBySession, type Exchange, type Loaded, type LoadedExchange } from '../replay/shapes.ts';
 import type { Json } from '../host.ts';
 import { personal } from './personal.ts';
 import type { Ran } from './shapes.ts';
@@ -112,7 +114,9 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: st
       method: asked.method, url: scrub(asked.url), ...(asked.body !== undefined ? { body: scrub(asked.body) } : {}),
       headers: Object.fromEntries(Object.entries(headers).map(([name, value]) => [name, scrub(value)])),
     };
-    const name = nameOf(request);
+    // Signed in by the session, it's another request than the same one signed out, recorded apart.
+    const bySession = signedInBySession(o.manifest, signedIn, asked.session);
+    const name = nameOf(request, bySession);
     const unplace = place(name);
     const kept = learns ? undefined : have.get(name);
     if (kept) {
@@ -136,7 +140,7 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: st
     delete answered['content-encoding'];
     held.set(ask, { bytes: buffer(bytes) });
     if (!record) return { ...head, headers: answered };
-    const written = writeRecording(o.dir, o.pictures, request, { status: head.status, url: scrub(head.url), headers: answered, bytes }, keptHeaders(o.manifest, asked.url), signedIn);
+    const written = writeRecording(o.dir, o.pictures, request, { status: head.status, url: scrub(head.url), headers: answered, bytes }, keptHeaders(o.manifest, asked.url), signedIn, bySession);
     have.set(name, written);
     return { status: head.status, url: head.url, headers: written.answer.headers };
   };
