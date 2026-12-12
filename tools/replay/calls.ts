@@ -15,7 +15,14 @@ export async function seen(value: unknown): Promise<Json> {
   return (value === undefined ? null : value) as Json;
 }
 
-/** A case's call on `source`, with its arguments; `fresh` asks past what the source kept. */
+/** Which rule of `refs` a ref a case names is read by: a chapter's where the case says `"chapter"`, else an item's. */
+const ofRef = (said: Json | undefined): 'item' | 'chapter' => (said === 'chapter' ? 'chapter' : 'item');
+
+/**
+ * A case's call on `source`, with its arguments; `fresh` asks past what the source kept. `link` and `shortId` are the
+ * library's, which read a ref by its rule in `refs`: a case names a chapter's ref by `"chapter"` after the ref and what
+ * it kept (`link`: `[ref, kept, "chapter"]`, `kept` null for none; `shortId`: `[ref, "chapter"]`).
+ */
 export function invoke(source: Source, call: string, args: Json[], fresh: boolean): Promise<unknown> {
   const ask = { fresh };
   const [a, b, c] = args;
@@ -32,9 +39,9 @@ export function invoke(source: Source, call: string, args: Json[], fresh: boolea
     case 'archive': return source.archive(a as string, b);
     case 'account': return source.account();
     case 'derive': return source.derive(a!);
-    case 'link': return source.link(a as string, b);
+    case 'link': return source.link(a as string, b ?? undefined, ofRef(c));
     case 'reads': return source.reads(a as string);
-    case 'shortId': return source.shortId(a as string);
+    case 'shortId': return source.shortId(a as string, ofRef(b));
     case 'moved': return source.moved(a as string, b ?? null);
     default: return Promise.reject(new Error(`there is no call "${call}"`));
   }

@@ -124,29 +124,49 @@ interface SitePage {
   routes?: string[];                  // what `h.page(name, route)` may ask of it
   earns?: 'session' | Token;
   hosts?: HostPattern[];              // more hosts the page itself may load from
+  check?: true;                       // it works only once a check the site shows in it is passed
 }
 
 interface Token {
   from: string;                       // the route of `page.ts` that answers the token
   param?: string;                     // sent as this parameter…
   header?: string;                    // …or as this header
-  on: HostPattern[];                  // on requests to these hosts
+  on: (string | Scope)[];             // on the requests these name
   refused: number[];                  // the statuses that say the token is no longer good
 }
+
+interface Scope {                     // requests named as a bucket names them (traffic.md)
+  match: string;                      // a host pattern, and a path's start
+  method?: 'GET' | 'POST';
+  path?: string;                      // a path's pattern, from its first /
+}
 ```
+
+A token's `on` names the requests it goes on, each as a bucket names the requests it holds: a
+host pattern (`api.example.org`), one with a path's start (`api.example.org/books/data/`), or a
+`Scope` that adds a method and a path's pattern. Where a site's API answers most of its paths
+without the token, `on` names only the paths that want it, so the rest are never held for a page
+to earn it.
 
 There are three uses, and a page may have more than one:
 
 - **A page that asks for the source** (`run`, `routes`). `h.page(name, route, value)` sends plain
   values to the function `run` names and gets plain values back. The function runs in the site's
   page, in the page's own world, and uses the site's own client to ask.
-- **A page that earns a token** (`earns` as a `Token`). The library asks the page for the token,
-  sends it on every request to the hosts named, and when one is refused drops it, earns it once
+- **A page that earns a token** (`earns` as a `Token`). The library asks the page for the token
+  before the first request `on` names, sends it on every such request and on no other, and when one is refused drops it, earns it once
   more and tries once more. A second refusal is the `check` error. The source never sees the
   token.
 - **A page that earns a pass** (`earns: 'session'`). Where a request meets a `check` sign, the
   library opens the page on the same session, waits for it to load clear of the check, and tries
   the request once more. Still checked, it's the `check` error.
+
+**A page behind a check** says `check: true`: the site shows a check in it (a challenge before its
+own scripts give what it's asked for), and the page does its work only once that's passed, which
+not every host's pages do. Its source then `needs` `check`, as one with a page that earns a pass
+does: a host whose pages don't pass such checks lists it as unavailable, and never runs it in
+part ([host.md](host.md), H6). Its cases that need the page say so (`needs`, [tester.md](tester.md),
+Cases), and are recorded in the runner of a host whose pages do.
 
 What holds for all three:
 
@@ -164,6 +184,15 @@ What holds for all three:
   ([host.md](host.md), H3).
 - **`page.ts` is handed a channel when the host puts it in the page,** and answers only what
   comes over it. It never decides whom to trust by looking at an origin.
+- **`page.ts` may wait for the page, and only by the host's `wait`.** Its function is handed
+  `(route, value, page)`; `page.wait(read, within?)` asks `read` until it gives a value (not
+  `undefined` or `null`) and gives it, or gives `undefined` once `within` milliseconds have passed
+  with none: 10 seconds at the most, and by default. It is for what the site's page sets in its
+  own time, such as a token its check leaves in its storage once the check is done. `page.ts` has
+  no timers of its own (S1.3), and the exchange's own limit (20 seconds) still holds.
+- **`page.ts` may read what the site keeps in its page,** its own `localStorage` and
+  `sessionStorage` (`getItem`, `key`, `length`), and hand a value back; it never writes them
+  (S1.3).
 - **`at` says when the function is put in the page,** before the page's own scripts or once it
   has loaded. An exchange is answered only once the page has loaded, either way.
 - **A page that loads is read as an answer is,** by the manifest's `signs` first and outside 2xx
@@ -260,7 +289,7 @@ interface Auth {
     the site's scripts) and ending with the session, so the session's own cookie store never
     holds them.
   - Once they're kept the window says so, and nothing more: it doesn't try them or say whose they
-    are. `account()` says that, as for any sign-in.
+    are. `account()` says that, as for any sign-in, where the site can.
   - Only what the person pastes. Nothing reads any browser's cookie store, nothing pretends to be
     a browser or a device it isn't, and nothing passes a site's check on the person's behalf.
 - **Sign-in is offered only for what it unlocks:** `all` (the site shows nothing signed out),
@@ -275,6 +304,11 @@ interface Auth {
   person's browser is signed in to, and there's nothing to do.
 - The library provides the window, the storing, the "signed in as" line and signing out. The
   source writes `account()` and nothing else.
+- **A sign-in the host keeps is a sign-in:** a key entered, cookies pasted, or the session its
+  window set (the cookies the window set, noted by name when it closes, while they're still
+  there). The person is shown as signed in, with the name `account()` gives, or with none where
+  it gives none or the source has no `account()` because the site names no account (or names it
+  only behind a check the host's pages don't pass).
 - The domains `cookies` names lie within the hosts the manifest declares. A sign-in that names
   another site's isn't offered, and the source runs signed out: signing out must never clear
   another site's cookies.
@@ -288,7 +322,8 @@ Points:
   `limits` comes with the pace or the buckets kept to while signed in, and only it has them.
 - **S7.2** `account()` answers who is signed in, or `null` for no one, in one request. With a key
   it answers whose key it is, where the site can say (an address that answers the key's own
-  account); where the site can't, the point is `n/a`, with the evidence.
+  account). Where the site names no account a source can reach, it has no `account()` and the
+  point is `n/a`, with the evidence: the host's kept sign-in says the person is signed in.
 - **S7.3** A source never asks for, reads or sends a cookie, a password or a key.
 - **S7.4** What needs a sign-in and hasn't one fails as `sign-in`, never as `changed` or as an
   empty answer.

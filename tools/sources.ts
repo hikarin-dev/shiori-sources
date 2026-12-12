@@ -8,13 +8,15 @@ import { caseFaults } from './cases.ts';
 import { points, signInWait } from './checks.ts';
 import { manifestFaults, type Json } from './host.ts';
 import { lintPackage, lintSite } from './lint.ts';
-import { awaySaid, examine, live, release, reportOf, stops } from './release.ts';
+import { awaySaid, elsewhereSaid, examine, inDesktop, live, release, reportOf, stops } from './release.ts';
 import { record } from './record.ts';
+import { markReviewed } from './review.ts';
 import { scaffold } from './scaffold.ts';
-import { LIVE_REQUESTS, budget, packageDir, readAnswer, readExchanges, readPackage, readRecordings, recordingsDir, spent, type Package } from './store.ts';
+import { LIVE_REQUESTS, budget, packageDir, pruneRecordings, readAnswer, readExchanges, readPackage, readRecordings, recordingsDir, spent, type Package } from './store.ts';
 import { notSignedIn, signIn, signOut } from './runner/start.ts';
 import { withBrowser } from './replay/run.ts';
-import { PICTURE_AWAY, picturesAway, type Case, type Input, type Ran } from './replay/shapes.ts';
+import { GIVES } from '../../desktop/source-library/packages.ts';
+import { PICTURE_AWAY, hostWait, neededElsewhere, picturesAway, waitsForHost, type Case, type Input, type Ran } from './replay/shapes.ts';
 
 const USAGE = `npm run sources -- <command>
 
@@ -26,7 +28,12 @@ const USAGE = `npm run sources -- <command>
   replay <id>           run every case from the recordings, offline, and say what fails.
   lint <id|family>      read the package's files (a site's family's too) and say what breaks a rule; by a family's
                         name, its folder's alone.
-  check <id>            the type check, the lint, replay and the tester's own checks: one verdict per point.
+  check <id>            the type check, the lint, replay and the tester's own checks: one verdict per point. Lists
+                        the recordings no case asks, and those that say something of people other than the owner.
+  reviewed <id>         mark the recordings that say something of people reviewed, as they are now: after reading
+                        each and clearing by hand what no case reads.
+  prune <id>            remove the recordings and exchanges no case asks (a recorded picture stays in the local
+                        store, which every checkout shares).
   live <id> [case…]     ask the real site for every case afresh, in the host's runner (counted), and write
                         live.json. With cases named, ask those alone again and put their verdicts into the
                         record of this code.
@@ -65,6 +72,7 @@ async function recorded(id: string, names: string[]): Promise<number> {
   }
   for (const { name, why } of out.unwritten) console.log(`NOT WRITTEN  ${name}: ${why}. Fix the source and record it again.`);
   waitingFor(pkg, out.waiting);
+  elsewhereFor(pkg, out.elsewhere);
   for (const line of out.said) console.log(`      the page said: ${line}`);
   console.log(`${out.live} asked of the site now; ${spent(pkg.recordings)} of ${budget(pkg.recordings)} live requests used.`);
   return out.unwritten.length ? 1 : 0;
@@ -74,11 +82,14 @@ async function replay(id: string): Promise<number> {
   const pkg = readPackage(id);
   if (!pkg.cases.length) throw new Error('the package has no case yet');
   const away = picturesAway(pkg.cases, readRecordings(pkg.recordings, pkg.pictures));
-  const out = await withBrowser(async (run) => run(await input(pkg, pkg.cases.filter((c) => !away.includes(c.name) && !pkg.unrecorded?.includes(c.name)))));
+  // A case that needs what this host can't give, never recorded, has nothing to replay until that host's runner records it.
+  const elsewhere = pkg.cases.filter((c) => waitsForHost(c, GIVES)).map((c) => c.name);
+  const out = await withBrowser(async (run) => run(await input(pkg, pkg.cases.filter((c) => !away.includes(c.name) && !pkg.unrecorded?.includes(c.name) && !elsewhere.includes(c.name)))));
   if (out.failed) throw new Error(out.failed);
   const passed = out.ran.map((ran) => tell(pkg, pkg.cases.find((c) => c.name === ran.name)!, ran));
   for (const name of away) console.log(`untested  ${name}: ${PICTURE_AWAY}. Record it again to have it (npm run sources -- record ${id} ${name})`);
   for (const name of pkg.unrecorded ?? []) console.log(`untested  ${name}: its family's case, not yet recorded for this site (npm run sources -- record ${id} ${name})`);
+  for (const name of elsewhere) console.log(`untested  ${name}: it ${hostWait(neededElsewhere(pkg.cases.find((c) => c.name === name)!, GIVES))}, and is recorded in that host's runner`);
   for (const line of out.said) console.log(`      the page said: ${line}`);
   console.log(`${passed.filter(Boolean).length} of ${passed.length} cases pass.${away.length ? ` ${away.length} untested: ${PICTURE_AWAY}.` : ''}`);
   return passed.every(Boolean) ? 0 : 1;
@@ -113,23 +124,45 @@ async function check(id: string): Promise<number> {
   }
   for (const wait of x.waits) console.log(`waits for the owner: ${wait}`);
   if (x.away.length) console.log(`untested: ${awaySaid(x)}`);
+  if (x.elsewhere.length) console.log(`waits for a host: ${elsewhereSaid(x)}`);
+  for (const line of x.needless) console.log(`FAIL      ${line}`);
   if (x.owedLive.length) console.log(`needs live: ${x.owedLive.join(', ')} ${x.owedLive.length === 1 ? 'asks the site and has' : 'ask the site and have'} no verdict against it since recorded (npm run sources -- live ${id} ${x.owedLive.join(' ')})`);
   if (x.signedOut.length) console.log(`${signInWait(x.pkg.manifest)}: ${x.signedOut.join(', ')} ${x.signedOut.length === 1 ? 'runs' : 'run'} signed in, and ${x.signedOut.length === 1 ? 'is' : 'are'} recorded once they have (npm run sources -- sign-in ${id}, then record ${x.signedOut.join(' ')})`);
+  for (const name of x.unused) console.log(`unused    ${name}`);
+  if (x.unused.length) console.log(`${x.unused.length} recording(s) no case asks: npm run sources -- prune ${id} removes them.`);
+  for (const { name, found } of x.people) console.log(`people    ${name}: ${Object.entries(found).map(([what, n]) => `${what} ×${n}`).join(', ')}`);
+  if (x.people.length) console.log(`${x.people.length} recording(s) say something of people other than the owner: read each before committing, clear by hand what no case reads, then npm run sources -- reviewed ${id}.`);
   for (const f of x.evidence.lint.filter((l) => l.review)) console.log(`carries   ${f.point}  ${f.file}${f.line ? `:${f.line}` : ''}  ${f.says}`);
   for (const line of x.evidence.out.said) console.log(`the page said: ${line}`);
   mkdirSync(join(ROOT, '.work', id), { recursive: true });
   writeFileSync(join(ROOT, '.work', id, 'report.json'), `${JSON.stringify(reportOf(x, 0), null, 2)}\n`);
   const why = stops(x);
+  const desktop = inDesktop(x.pkg.manifest);
+  if (desktop) console.log(`In Shiori Desktop: ${desktop}.`);
   console.log(`${by('pass').length} pass, ${by('fail').length} fail, ${by('untested').length} untested, ${by('n/a').length} not applicable.${x.liveIsCurrent ? '' : ' No run against the site for this code yet.'}`);
   console.log(why.length ? `Not ready for release: ${why.length} thing(s) in the way.` : 'Ready for release.');
   return why.length ? 1 : 0;
 }
 
+function reviewedAll(id: string): number {
+  const marked = markReviewed(readPackage(id).recordings);
+  console.log(marked.length ? `${marked.length} recording(s) that say something of people are marked reviewed as they are now.` : 'No recording says anything of people.');
+  return 0;
+}
+
+function pruned(id: string): number {
+  const removed = pruneRecordings(readPackage(id));
+  for (const name of removed) console.log(`removed   ${name}`);
+  console.log(removed.length ? `${removed.length} recording(s) no case asks are removed.` : 'Every recording is asked by a case.');
+  return 0;
+}
+
 async function ranLive(id: string, names: string[]): Promise<number> {
   const pkg = readPackage(id);
-  const { record, said, live: asked, waiting } = await live(pkg, names);
+  const { record, said, live: asked, waiting, elsewhere } = await live(pkg, names);
   for (const [name, verdict] of Object.entries(record.cases)) console.log(`${verdict === 'same' ? 'same' : 'FAIL'}  ${name}${verdict === 'same' ? '' : `  ${verdict}`}`);
   waitingFor(pkg, waiting);
+  elsewhereFor(pkg, elsewhere);
   for (const line of said) console.log(`      the page said: ${line}`);
   console.log(`Hosts its requests reached: ${record.hosts.join(', ') || 'none'}`);
   console.log(`${asked} asked of the site now; ${spent(pkg.recordings)} of ${budget(pkg.recordings)} live requests used. Wrote live.json.`);
@@ -139,6 +172,13 @@ async function ranLive(id: string, names: string[]): Promise<number> {
 // The cases a run left out, since they run signed in and the owner hasn't signed in: no key entered, or no session.
 function waitingFor(pkg: Package, names: string[] | undefined): void {
   if (names?.length) console.log(`NOT ASKED  ${names.join(', ')}: ${names.length === 1 ? 'it runs' : 'they run'} signed in, and ${notSignedIn(pkg.manifest)} (npm run sources -- sign-in ${pkg.id}).`);
+}
+
+// The cases a run left out, since they need what Shiori Desktop's runner can't give (`needs`).
+function elsewhereFor(pkg: Package, names: string[] | undefined): void {
+  if (!names?.length) return;
+  const needs = [...new Set(pkg.cases.filter((c) => names.includes(c.name)).flatMap((c) => neededElsewhere(c, GIVES)))];
+  console.log(`NOT ASKED  ${names.join(', ')}: ${names.length === 1 ? 'it' : 'they'} ${hostWait(needs)}, and ${names.length === 1 ? 'is' : 'are'} recorded and asked in that host's runner.`);
 }
 
 async function signedIn(id: string): Promise<number> {
@@ -173,6 +213,8 @@ try {
   else if (command === 'new' && id) process.exitCode = made(id, rest);
   else if (command === 'lint' && id) process.exitCode = linted(id);
   else if (command === 'check' && id) process.exitCode = await check(id);
+  else if (command === 'prune' && id) process.exitCode = pruned(id);
+  else if (command === 'reviewed' && id) process.exitCode = reviewedAll(id);
   else if (command === 'live' && id) process.exitCode = await ranLive(id, rest);
   else if (command === 'release') process.exitCode = await released([id, ...rest].filter((one): one is string => !!one));
   else if (command === 'sign-in' && id) process.exitCode = await signedIn(id);

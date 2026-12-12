@@ -20,7 +20,14 @@
     }
   },
   "hdoujin.org": {
-    "home": "hdoujin.org"
+    "home": "hdoujin.org",
+    "page": {
+      "of": "item",
+      "ref": "34567",
+      "n": 1,
+      "ext": "webp",
+      "key": "hdoujin://34567/1.webp"
+    }
   },
   "hentainexus.com": {
     "home": "hentainexus.com",
@@ -81,10 +88,25 @@
     }
   },
   "niyaniya.moe": {
-    "home": "niyaniya.moe"
+    "home": "niyaniya.moe",
+    "page": {
+      "of": "item",
+      "ref": "34567",
+      "n": 1,
+      "ext": "webp",
+      "key": "niyaniya://34567/1.webp"
+    }
   },
   "omegascans.org": {
-    "home": "omegascans.org"
+    "home": "omegascans.org",
+    "page": {
+      "of": "chapter",
+      "ref": "some-series~chapter-12",
+      "n": 1,
+      "ext": "jpg",
+      "key": "omegascans://some-series/chapter-12/1.jpg"
+    },
+    "chapter": "[a-z0-9][a-z0-9-]*~[a-z0-9][a-z0-9-]*"
   },
   "toongod.org": {
     "home": "toongod.org"

@@ -8,7 +8,7 @@ import { runInNewContext } from 'node:vm';
 import { bootScript, sourceScript } from '../build.ts';
 import { verdicts, type Evidence } from '../checks.ts';
 import type { Index, Manifest, Published } from '../host.ts';
-import { pack, type Examined } from '../release.ts';
+import { elsewhereSaid, inDesktop, pack, stops, type Examined } from '../release.ts';
 import { nameOf } from '../store.ts';
 import { withBrowser } from '../replay/run.ts';
 import type { Case, Loaded } from '../replay/shapes.ts';
@@ -35,7 +35,7 @@ test('the release job\'s packing: a package under its version with the index bes
     const examined = async (m: Manifest): Promise<Examined> => {
       const out = await withBrowser((run) => run({ mode: 'replay', boot, source, manifest: m, recordings, exchanges: [], cases }));
       const evidence: Evidence = { pkg: { id: 'example', dir, manifest: m, cases, recordings: '', pictures: '' }, out, answers: new Map(), recordings, lint: [], others: [], accepted: [], today: {} };
-      return { pkg: evidence.pkg, evidence, all: verdicts(evidence), waits: [], signedOut: [], away: [], owedLive: [], hash: 'the-hash', liveIsCurrent: false };
+      return { pkg: evidence.pkg, evidence, all: verdicts(evidence), waits: [], signedOut: [], away: [], owedLive: [], unused: [], people: [], elsewhere: [], needless: [], hash: 'the-hash', liveIsCurrent: false };
     };
     const index: Index = { format: 1, spec: '1', made: '', packages: [] };
 
@@ -64,6 +64,19 @@ test('the release job\'s packing: a package under its version with the index bes
   } finally { rmSync(dist, { recursive: true, force: true }); }
 });
 
+test('a package that needs a host whose site pages pass its site\'s check: its cases that need it wait for that host, and Shiori Desktop never runs it', () => {
+  const m = pagedManifest();
+  const behind: Manifest = { ...m, pages: m.pages!.map((p) => (p.name === 'gate' ? { ...p, check: true as const } : p)) };
+  assert.equal(inDesktop(m), null);
+  assert.match(inDesktop(behind)!, /^once released, Shiori Desktop lists it as unavailable and never runs it, not even in part \(it needs "check": H6\)/);
+  const cases: Case[] = [{ name: 'item-a1', call: 'item', args: ['a1'], asks: [], needs: ['check'] }, { name: 'list-popular', call: 'list', args: ['popular'], asks: ['x'], gives: 'x.json' }];
+  const evidence: Evidence = { pkg: { id: m.id, dir: PAGED_DIR, manifest: behind, cases, recordings: '', pictures: '' }, out: { calls: [], ran: [], said: [] },
+    answers: new Map(), recordings: [], lint: [], others: [], accepted: [], today: {} };
+  const x: Examined = { pkg: evidence.pkg, evidence, all: {}, waits: [], signedOut: [], away: [], owedLive: [], unused: [], people: [], elsewhere: ['item-a1'], needless: [], hash: '', liveIsCurrent: true };
+  assert.equal(elsewhereSaid(x), 'item-a1 needs a host Shiori Desktop\'s runner isn\'t, and waits for a host whose site pages pass the site\'s check (Shiori Desktop\'s don\'t): not ready until it is recorded and asked against the site in that host\'s runner');
+  assert.ok(stops(x).includes(elsewhereSaid(x)), 'it holds the release up');
+});
+
 test('a package whose site pages run a function carries page.js: in the index by its hash, read by the desktop host, and run as a site page runs it', async () => {
   const dist = mkdtempSync(join(tmpdir(), 'sources-dist-'));
   try {
@@ -71,7 +84,7 @@ test('a package whose site pages run a function carries page.js: in the index by
     const evidence: Evidence = { pkg: { id: m.id, dir: PAGED_DIR, manifest: m, cases: [], recordings: '', pictures: '' }, out: { calls: ['derive', 'item', 'list', 'pages'], ran: [], said: [] },
       answers: new Map(), recordings: [], lint: [], others: [], accepted: [], today: {} };
     const index: Index = { format: 1, spec: '1', made: '', packages: [] };
-    const x: Examined = { pkg: evidence.pkg, evidence, all: verdicts(evidence), waits: [], signedOut: [], away: [], owedLive: [], hash: sha('the authored files'), liveIsCurrent: false };
+    const x: Examined = { pkg: evidence.pkg, evidence, all: verdicts(evidence), waits: [], signedOut: [], away: [], owedLive: [], unused: [], people: [], elsewhere: [], needless: [], hash: sha('the authored files'), liveIsCurrent: false };
     assert.deepEqual(await pack(x, index, dist), { said: 'paged 1', news: [] });
     writeFileSync(join(dist, 'index.json'), JSON.stringify(index));
     const page = readFileSync(join(dist, 'packages/paged/1/page.js'), 'utf8');

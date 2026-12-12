@@ -1,0 +1,10 @@
+{
+  "call": "item",
+  "args": [
+    "i-possessed-the-body-of-a-delinquent-girl"
+  ],
+  "asks": [
+    "get-api-omegascans-org-series-i-possessed-the-body-of-a-delinque-58d0b80f"
+  ],
+  "gives": "item.answer.json"
+}

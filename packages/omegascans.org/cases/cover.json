@@ -1,0 +1,10 @@
+{
+  "call": "cover",
+  "args": [
+    "https://media.omegascans.org/file/zFSsXt/tz60qermv71wb5080a6921cn.webp"
+  ],
+  "asks": [
+    "get-media-omegascans-org-file-zFSsXt-tz60qermv71wb5080a6921cn-we-1f8b650e"
+  ],
+  "gives": "cover.answer.json"
+}

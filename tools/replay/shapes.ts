@@ -1,6 +1,6 @@
 // tools/replay/shapes.ts — what the tester's page is handed and what it hands back. Both sides of a run (the
 // page in the browser, the checks in Node) read these, and nothing else crosses between them.
-import type { Finding, Json, Manifest, TrafficEntry } from '../host.ts';
+import type { Finding, Json, Manifest, Need, TrafficEntry } from '../host.ts';
 
 /**
  * A fact about a site: a request, and what the site answered (tester.md, Recordings). A text body is the file beside it
@@ -88,9 +88,22 @@ export interface Case {
    * is handed the key. Until it's recorded (no `gives`, no `throws`), it waits for the owner (waitsForOwner).
    */
   signedIn?: true;
+  /**
+   * What it needs of its host beyond requests (package.md, `needs`): `check`, a host whose site pages pass the site's
+   * check. A runner whose host can't give it leaves it out; until it's recorded it waits for a host that can (waitsForHost).
+   */
+  needs?: Need[];
 }
 /** A case that needs the owner signed in and was never recorded: nothing proves it until they have. */
 export const waitsForOwner = (c: Pick<Case, 'signedIn' | 'gives' | 'throws'>): boolean => !!c.signedIn && !c.gives && !c.throws;
+/** Of what a case needs, what a host giving `gives` can't give: it's recorded and asked in the runner of a host that can. */
+export const neededElsewhere = (c: Pick<Case, 'needs'>, gives: readonly string[]): string[] => (c.needs ?? []).filter((need) => !gives.includes(need));
+/** A case that needs what `gives` lacks and was never recorded: nothing proves it until a host that gives it has. */
+export const waitsForHost = (c: Pick<Case, 'needs' | 'gives' | 'throws'>, gives: readonly string[]): boolean => neededElsewhere(c, gives).length > 0 && !c.gives && !c.throws;
+/** What a case that needs `needs` of a host waits for, said. */
+export const hostWait = (needs: string[]): string => (needs.includes('check')
+  ? 'waits for a host whose site pages pass the site\'s check (Shiori Desktop\'s don\'t)'
+  : `waits for a host that gives ${needs.map((need) => `"${need}"`).join(', ')}`);
 
 export interface Input {
   /** Answered from the recordings on a clock of the tester's own. */

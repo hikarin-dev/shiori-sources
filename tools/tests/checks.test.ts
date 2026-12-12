@@ -220,6 +220,15 @@ test('a case that runs signed in and was never recorded waits for the owner: the
   assert.equal(verdicts(e)['S7.2']!.why, 'no case is offered as its proof (`proves`)', 'once recorded it runs as any case (here it never ran)');
 });
 
+test('a case that needs a host whose site pages pass the site\'s check, never recorded, waits for that host: the points it proves are untested, and say so', async () => {
+  const e = await evidence();
+  const waits: Case = { name: 'item-behind', call: 'item', args: ['a1'], asks: [], proves: ['S7.2'], needs: ['check'] };
+  e.pkg.cases = [...e.pkg.cases, waits];
+  assert.deepEqual(verdicts(e)['S7.2'], { is: 'untested', why: 'waits for a host whose site pages pass the site\'s check (Shiori Desktop\'s don\'t): item-behind is recorded in its runner' });
+  e.pkg.cases = [...e.pkg.cases.filter((c) => c !== waits), { ...waits, throws: 'check' }];
+  assert.equal(verdicts(e)['S7.2']!.why, 'no case is offered as its proof (`proves`)', 'once recorded it runs as any case (here it never ran)');
+});
+
 test('S10.1 S10.2 a site of a family: its family\'s cases recorded for it as the family asks them, and a site.ts only for some calls', async () => {
   const dir = mkdtempSync(join(tmpdir(), 'sources-site-'));
   try {

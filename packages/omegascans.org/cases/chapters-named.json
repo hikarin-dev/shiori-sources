@@ -1,0 +1,22 @@
+{
+  "call": "chapters",
+  "args": [
+    "i-ended-up-in-the-world-of-murim",
+    null,
+    {
+      "kind": "title",
+      "titleKey": "i-ended-up-in-the-world-of-murim",
+      "series": {
+        "key": "i-ended-up-in-the-world-of-murim",
+        "id": 489
+      }
+    }
+  ],
+  "asks": [
+    "get-api-omegascans-org-chapter-query-3a6ca82d"
+  ],
+  "proves": [
+    "S2.6"
+  ],
+  "gives": "chapters-named.answer.json"
+}

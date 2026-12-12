@@ -112,8 +112,9 @@ A source answers `pages` and pictures. Everything around them is here.
   the host keeps secrets, and no source can read them: a key is entered in the source's
   settings, kept encrypted by the system's own store, handed to the gate alone, and removed by
   signing out. The host tells the library whether the
-  person is signed in to each source (a key entered, a session signed in), for the limits that
-  raises (L2.2).
+  person is signed in to each source (a key entered, cookies pasted, or the session its window
+  set: the cookies the window set, noted by name, still there), for the limits that raises
+  (L2.2), and to show them signed in whether or not the source's `account()` names them.
 - **H3 Site pages.** The host opens a declared page on the sources' session, runs the named
   function of `page.ts` in the page's own world at the moment the manifest says, and hands it a
   channel only the two share. On `check` it shows the person the page that earns the pass, or
@@ -230,14 +231,17 @@ runner, started for development.**
 - **It's the only way anyone asks a site while writing a source.** No script of one's own, no
   browser tool, no other sender. Each would have a pace and a session of its own, outside the
   budget of live requests ([tester.md](tester.md)).
-- A source only one kind of host can run is developed in that host's runner.
+- A source only one kind of host can run is developed in that host's runner. Of a source that
+  needs what a host can't give (`needs`), that host's runner runs the cases that don't need it,
+  and leaves out those that do for a host that can ([tester.md](tester.md), Cases).
 - It shows nothing on the screen but the sign-in window, which only the owner opens: the site's
   sign-in page; for a sign-in by pasting, Shiori Desktop's own window the cookies are pasted
   into; or, for a key, a small window the key is typed or pasted into. The key is kept
   encrypted in the runner's data folder, handed only to the cases that run signed in, and never
   shown, printed or written as itself; pasted cookies are kept as the app keeps them (encrypted,
   set on the runner's session while a case that runs signed in runs, as the key is handed only
-  to those), and never shown, printed or written as themselves either. Signing out removes them.
+  to those), and never shown, printed or written as themselves either; the session a sign-in
+  window set goes, the same way, only with the cases that run signed in. Signing out removes them.
 - It refuses to start for a build whose budget of live requests is spent, or beside an app that
   isn't built.
 - It chooses no settings yet. A case that names settings is asked there once a host lets a

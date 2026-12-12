@@ -12,7 +12,9 @@ npm run sources -- <command>
 | `new <id> --kind <works\|series\|both> [--family <name>]` | Writes a new package to start from |
 | `record <id> [case…]` | Runs cases against the site, in Shiori Desktop's runner. What's recorded already is free. The rest is asked once, recorded and counted |
 | `replay <id>` | Runs every case from the recordings, offline, and says what fails |
-| `check <id>` | The lint, the type check, replay, and every check the tester owns: one verdict per point |
+| `check <id>` | The lint, the type check, replay, and every check the tester owns: one verdict per point. Lists the recordings no case asks |
+| `prune <id>` | Removes the recordings and exchanges no case asks |
+| `reviewed <id>` | Marks the recordings `check` lists as saying something of people reviewed, as they are now |
 | `live <id> [case…]` | Asks the real site for every case afresh, in Shiori Desktop's runner, and writes `live.json`. With cases named, asks those alone again |
 | `spent <id>` | How many of the build's live requests are used |
 | `sign-in <id>` | The owner's alone: opens the source's sign-in window (for a sign-in by pasting, the window the site's cookies are pasted in; for a key, the window it's entered in) and ends when it is closed. Never run it |
@@ -54,6 +56,12 @@ waits for that one to end, it doesn't remove the hold.
     Desktop's window (its check loops or refuses there). Only then is it `cookies`, naming the
     cookies to paste from published references, with what was seen in the package's notes
     ([spec/requests.md](spec/requests.md), Accounts).
+- **A site behind a check Shiori Desktop's window doesn't pass** (it never clears there, the owner
+  has seen it) is read through a host whose pages do. Declare the page that sits behind it with
+  `"check": true`, and give each case that needs that page `"needs": ["check"]`. `record` and
+  `live` leave those cases out and run the rest; `check` says they wait for that host, and the
+  source isn't ready until they're recorded and asked there. Once released, Shiori Desktop lists
+  it as unavailable and never runs it in part: say so in the report.
 - **No recorded picture goes to GitHub.** `record` keeps a site's pictures outside git, on this
   computer alone ([spec/tester.md](spec/tester.md), Recordings), and git refuses them under
   `recordings/`. Never add one by hand. On another computer, a case whose picture isn't there is
@@ -126,6 +134,8 @@ For one call at a time ([spec/calls.md](spec/calls.md)):
 
 - A case may name `settings`, to run with something other than a setting's default. Such a case
   runs only in replay for now: `record` and `live` refuse it.
+- A `link` or `shortId` case of a chapter's ref says so: `"args": [ref, kept, "chapter"]` (`kept`
+  `null` for none), or `[ref, "chapter"]` for `shortId`. Without it the ref is read as an item's.
 - A report (`h.tell`) is never sent from here. The run shows what it would have said: read it.
 
 The cases a source needs, at the least:
@@ -163,6 +173,12 @@ source from being ready, and `check` names it under "needs live" with the comman
 
 ### 8. Hand over
 
+- Before committing, `prune <id>` when `check` lists recordings no case asks (`unused`): a case
+  recorded again or renamed leaves its old ones behind, and they'd be committed for nothing.
+- Read each recording `check` lists under `people` (other readers, buyers, commenters, uploaders,
+  emails): the answer is kept whole, so they're there as the site gave them. Clear by hand what no
+  case reads (empty the list or the text, as it was given), say so in `NOTES.md`, then
+  `reviewed <id>`. What a case does read stays, and is said in `NOTES.md`.
 - Commit the package, its recordings and `NOTES.md` together, with a plain sentence saying what
   the source does. No attribution lines. The pictures stay out: they're on this computer only.
 - Report: each point that is `n/a` and why, anything that waits for the owner (a required point

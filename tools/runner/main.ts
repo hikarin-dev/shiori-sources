@@ -11,8 +11,9 @@
 // and to no other. Nothing is shown: every window is hidden, but the sign-in window a job of `sign-in` opens for the
 // owner (the site's page, the app's window its cookies are pasted in, or the window a key is entered in). Cookies
 // pasted there are kept encrypted in the data folder as the app keeps them, and set on the session for each run while
-// a case that runs signed in runs: a case that doesn't runs without them, as it runs without the key. The values of
-// the cookies a sign-in kept are read for the recorder alone, which stands in for them.
+// a case that runs signed in runs: a case that doesn't runs without them, as it runs without the key. So does the
+// session a sign-in in a window set (withheld.ts). The values of the cookies a sign-in kept are read for the recorder
+// alone, which stands in for them.
 // It ends once its job is done, or as soon as the process that started it is gone.
 import { app, BrowserWindow, ipcMain, net, protocol, safeStorage, session, type IpcMainInvokeEvent } from 'electron';
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -24,7 +25,7 @@ import { pathToFileURL } from 'node:url';
 import { builtSite } from '../../../build/built.mjs';
 import { pastedRestorer, prepareSession, signInWindows } from '../../../desktop/source-sign-in.js';
 import { KEYS, PASTED, hasPasted, pastedCookies, sourceKeys } from '../../../desktop/source-library/keys.ts';
-import { pastedSignIn, readInstalled, windowSignIn, type Installed } from '../../../desktop/source-library/packages.ts';
+import { pastedSignIn, readInstalled, type Installed } from '../../../desktop/source-library/packages.ts';
 import { onSession } from '../../../desktop/source-library/sender.ts';
 import { sitePages } from '../../../desktop/source-library/site-pages.ts';
 import { sourceLibrary } from '../../../desktop/source-library/surface.ts';
@@ -33,7 +34,8 @@ import { budget, spend, spent } from '../store.ts';
 import type { Case } from '../replay/shapes.ts';
 import { enterKey } from './key.ts';
 import { recorder, type Handler } from './recorder.ts';
-import { keepSession, ofDomains, sessionNames } from './session.ts';
+import { notesIn, sessionNames } from './session.ts';
+import { restoreHeld, withholder } from './withheld.ts';
 import type { Job, Prepare, Ran, Result } from './shapes.ts';
 
 const DESKTOP = resolve(import.meta.dirname, '../../../desktop');
@@ -59,25 +61,26 @@ app.whenReady().then(async () => {
   const sources = session.fromPartition('persist:sources');
   prepareSession(sources);
   prepared.session?.(sources);
+  // A window's session a run killed outright left withheld is put back first.
+  await restoreHeld({ session: sources, profile: job.profile, id: job.id, crypt: safeStorage });
   const keys = sourceKeys(join(job.profile, KEYS), safeStorage);
   // The cookies pasted for a sign-in by pasting, kept encrypted as the app keeps them, and put back on the session as
   // the package is read, before it runs.
   const pasted = pastedCookies(join(job.profile, PASTED), safeStorage);
   const restore = pastedRestorer({ session: sources, store: pasted });
-  const installed = (): Promise<Installed[]> => readInstalled({ working: job.working }).then(restore);
+  // (A package that needs a host whose site pages pass its site's check runs here for the cases that don't need it: those
+  // that do are left out before the run, start.ts.)
+  const installed = (): Promise<Installed[]> => readInstalled({ working: job.working, gives: ['check'] }).then(restore);
   if (job.mode === 'sign-in' && job.manifest.auth?.kind === 'key') {
     const entered = await enterKey({ BrowserWindow: prepared.BrowserWindow ?? BrowserWindow, keys, manifest: job.manifest });
     finish(entered, 0);
     return;
   }
   if (job.mode === 'sign-in') {
-    // In a window, what it sets on the sign-in's domains is named (never a value) as the source's session.
-    const domains = windowSignIn(job.manifest)?.cookies ?? [];
-    const named = async () => (await sources.cookies.get({})).filter((c) => ofDomains(c.domain ?? '', domains)).map((c) => ({ domain: c.domain ?? '', name: c.name }));
-    const before = await named();
-    await signInWindows({ sources: [], installed, session: sources, BrowserWindow: prepared.BrowserWindow ?? BrowserWindow, pasted }).signIn(job.id);
+    // In a window, what it sets on the sign-in's domains is named (never a value) as the source's session, as Shiori
+    // Desktop names it.
+    await signInWindows({ sources: [], installed, session: sources, BrowserWindow: prepared.BrowserWindow ?? BrowserWindow, pasted, sessions: notesIn(job.profile) }).signIn(job.id);
     await sources.cookies.flushStore();
-    if (domains.length) keepSession(job.profile, job.id, before, await named());
     finish(job.manifest.auth?.kind === 'cookies' ? { kept: hasPasted(join(job.profile, PASTED), job.id) } : {}, 0);
     return;
   }
@@ -124,6 +127,9 @@ app.whenReady().then(async () => {
       }
     }
   };
+  // And the session a sign-in in a window set: taken off for a case that runs signed out, put back for one that runs
+  // signed in and when the run ends.
+  const windowed = await withholder({ session: sources, profile: job.profile, id: job.id, named: noted, crypt: safeStorage });
   let pages = null as ReturnType<typeof sitePages> | null;
   sourceLibrary({
     ipc: { handle: (channel: string, handler: Handler) => {
@@ -159,6 +165,7 @@ app.whenReady().then(async () => {
     for (const c of job.cases) {
       current = c;
       await pastedFor(c);
+      await windowed.forCase(!!c.signedIn);
       // (A signed-in case that says whose account it is teaches the recorder what is the owner's: record.ts runs it first.)
       recording.begin(!!c.signedIn, job.mode === 'record' && !!c.signedIn && c.call === 'account');
       const out = await contents.executeJavaScript(`shioriDevelop.run(${JSON.stringify(job.id)}, ${JSON.stringify({ call: c.call, args: c.args })})`) as Pick<Ran, 'value' | 'error'>;
@@ -167,6 +174,7 @@ app.whenReady().then(async () => {
   } finally {
     pages?.close(job.id);
     server.close();
+    await windowed.end();
     await sources.cookies.flushStore();
   }
   finish({ ran, live, hosts: [...hosts].sort(), said: said.map(recording.scrubbed) }, 0);

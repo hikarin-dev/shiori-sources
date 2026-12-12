@@ -11,10 +11,12 @@ import { stable } from './cases.ts';
 import { owedLive, points, todays, verdicts, waiting, type Evidence, type LiveRecord, type Linted, type Verdict } from './checks.ts';
 import { SPEC, manifestFaults, needsOf, type CallName, type Index, type IndexEntry, type Json, type Manifest, type Published } from './host.ts';
 import { lintSite, siteReplaces } from './lint.ts';
-import { readAnswer, readExchanges, readPackage, readRecordings, type Package } from './store.ts';
+import { toReview } from './review.ts';
+import { readAnswer, readExchanges, readPackage, readRecordings, unusedRecordings, type Package } from './store.ts';
 import { develop, type Start } from './runner/start.ts';
 import { withBrowser } from './replay/run.ts';
-import { picturesAway, waitsForOwner, type Case, type Input, type Loaded } from './replay/shapes.ts';
+import { GIVES } from '../../desktop/source-library/packages.ts';
+import { hostWait, neededElsewhere, picturesAway, waitsForHost, waitsForOwner, type Case, type Input, type Loaded } from './replay/shapes.ts';
 
 const DIST = join(ROOT, 'dist');
 const sha = (data: string | Uint8Array) => createHash('sha256').update(data).digest('hex');
@@ -45,7 +47,8 @@ function typeFaults(pkg: Package): Linted[] {
 
 /**
  * What replay is given to run every case of `pkg` from its recordings: all but those that wait for the owner to sign in,
- * those that ask for a recorded picture that isn't on this computer, and a family's cases not yet recorded for the site.
+ * those that wait for a host Shiori Desktop's runner isn't, those that ask for a recorded picture that isn't on this
+ * computer, and a family's cases not yet recorded for the site.
  */
 export async function inputOf(pkg: Package): Promise<Input> {
   const [boot, source] = await Promise.all([bootScript(), sourceScript(pkg.dir, pkg.family)]);
@@ -55,7 +58,7 @@ export async function inputOf(pkg: Package): Promise<Input> {
 /** The cases replay runs (inputOf). */
 export function replayed(pkg: Package, recordings: Loaded[]): Case[] {
   const away = picturesAway(pkg.cases, recordings);
-  return pkg.cases.filter((c) => !waitsForOwner(c) && !away.includes(c.name) && !pkg.unrecorded?.includes(c.name));
+  return pkg.cases.filter((c) => !waitsForOwner(c) && !waitsForHost(c, GIVES) && !away.includes(c.name) && !pkg.unrecorded?.includes(c.name));
 }
 /** What `check` and the release job say of the cases left out for a picture that isn't on this computer. */
 export const awaySaid = (x: Pick<Examined, 'pkg' | 'away'>): string => `${x.away.join(', ')} ${x.away.length === 1 ? 'asks' : 'ask'} for a recorded picture that isn't on this computer, and ${x.away.length === 1 ? 'is' : 'are'} left out: record ${x.away.length === 1 ? 'it' : 'them'} again to have it (npm run sources -- record ${x.pkg.id} ${x.away.join(' ')})`;
@@ -66,8 +69,17 @@ const accepted = (id: string): string[] => (existsSync(join(ROOT, 'accepted.json
  * `signedOut`: the cases that run signed in and wait for the owner to sign in before they are recorded. `away`: the cases
  * left out, as they ask for a recorded picture that isn't on this computer. `owedLive`: the cases that ask the site and
  * have no verdict against it since they were recorded, where the live record is of this code (checks.ts owedLive).
+ * `unused`: the recordings and exchanges no case asks, listed for the author to prune (they hold up no release).
+ * `people`: those that say something of people other than the owner and aren't reviewed as they are (review.ts), listed
+ * for the author to read before a commit (they hold up no release).
+ * `elsewhere`: the cases that need what Shiori Desktop's runner can't give (`needs`) and wait for the runner of a host
+ * that can: to be recorded, or asked against the site (they're never in `owedLive`). `needless`: the cases that name a
+ * need the manifest doesn't have, each said.
  */
-export interface Examined { pkg: Package; evidence: Evidence; all: Record<string, Verdict>; waits: string[]; signedOut: string[]; away: string[]; owedLive: string[]; hash: string; liveIsCurrent: boolean }
+export interface Examined {
+  pkg: Package; evidence: Evidence; all: Record<string, Verdict>; waits: string[]; signedOut: string[]; away: string[]; owedLive: string[];
+  unused: string[]; people: { name: string; found: Record<string, number> }[]; elsewhere: string[]; needless: string[]; hash: string; liveIsCurrent: boolean;
+}
 
 /** Everything that proves a package, run now. */
 export async function examine(id: string): Promise<Examined> {
@@ -88,9 +100,14 @@ export async function examine(id: string): Promise<Examined> {
     ...(record && liveIsCurrent ? { live: record } : {}),
   };
   const all = verdicts(evidence);
+  const owed = evidence.live ? owedLive(evidence) : [];
+  const elsewhere = pkg.cases.filter((c) => neededElsewhere(c, GIVES).length && (waitsForHost(c, GIVES) || owed.includes(c.name) || !evidence.live)).map((c) => c.name);
+  const needs = needsOf(pkg.manifest) as string[];
+  const needless = pkg.cases.flatMap((c) => (c.needs ?? []).filter((need) => !needs.includes(need)).map((need) => `${c.name} needs "${need}", which its manifest doesn't (${need === 'check' ? 'no site page says `check`, or earns a pass' : 'nothing in it needs that'})`));
   return {
     pkg, evidence, all, waits: waiting(evidence, all), signedOut: pkg.cases.filter(waitsForOwner).map((c) => c.name), away,
-    owedLive: evidence.live ? owedLive(evidence) : [], hash, liveIsCurrent,
+    owedLive: owed.filter((name) => !elsewhere.includes(name)), elsewhere, needless, unused: unusedRecordings(pkg.recordings, pkg.cases).map((one) => one.name),
+    people: toReview(pkg.recordings), hash, liveIsCurrent,
   };
 }
 
@@ -130,7 +147,7 @@ export const lacks = (accepted: unknown, now: unknown): string[] => lacking(shap
  * verdicts replace the old ones, in a record of this same code. Each verdict is kept with when it was given (`asked`),
  * so a case recorded again after it is known to need asking again.
  */
-export async function live(pkg: Package, names: string[] = [], o: Start = {}): Promise<{ record: LiveRecord & { cases: Record<string, string>; asked: Record<string, string> }; live: number; said: string[]; waiting: string[] }> {
+export async function live(pkg: Package, names: string[] = [], o: Start = {}): Promise<{ record: LiveRecord & { cases: Record<string, string>; asked: Record<string, string> }; live: number; said: string[]; waiting: string[]; elsewhere: string[] }> {
   const before = names.length ? (existsSync(liveFile(pkg)) ? json(liveFile(pkg)) as LiveRecord & { cases: Record<string, string> } : undefined) : undefined;
   if (names.length && before?.sourceHash !== sourceHash(pkg)) throw new Error('there is no record of a whole run against this code to put a case\'s verdict into: run every case');
   const unknown = names.filter((name) => !pkg.cases.some((c) => c.name === name));
@@ -168,7 +185,19 @@ export async function live(pkg: Package, names: string[] = [], o: Start = {}): P
     },
   };
   write(liveFile(pkg), record);
-  return { record, live: out.live, said: out.said, waiting: out.waiting ?? [] };
+  return { record, live: out.live, said: out.said, waiting: out.waiting ?? [], elsewhere: out.elsewhere ?? [] };
+}
+
+/** What `check` and the release job say of the cases that wait for a host Shiori Desktop's runner isn't. */
+export const elsewhereSaid = (x: Pick<Examined, 'pkg' | 'elsewhere'>): string => {
+  const needs = [...new Set(x.pkg.cases.filter((c) => x.elsewhere.includes(c.name)).flatMap((c) => neededElsewhere(c, GIVES)))];
+  return `${x.elsewhere.join(', ')} ${x.elsewhere.length === 1 ? 'needs' : 'need'} a host Shiori Desktop's runner isn't, and ${hostWait(needs)}: not ready until ${x.elsewhere.length === 1 ? 'it is' : 'they are'} recorded and asked against the site in that host's runner`;
+};
+/** What a package that needs what Shiori Desktop can't give is there, once released (host.md, H6). Null where it runs there. */
+export function inDesktop(m: Manifest): string | null {
+  const lacks = (needsOf(m) as string[]).filter((need) => !GIVES.includes(need));
+  if (!lacks.length) return null;
+  return `once released, Shiori Desktop lists it as unavailable and never runs it, not even in part (it needs ${lacks.map((need) => `"${need}"`).join(', ')}: H6); it runs in a host that gives ${lacks.length === 1 ? 'it' : 'them'}`;
 }
 
 /** Why a package can't be released, in plain words. Empty where it can. */
@@ -178,6 +207,8 @@ export function stops(x: Examined): string[] {
     ...owed.filter((p) => x.all[p.id]?.is === 'fail').map((p) => `${p.id} fails (${p.words}): ${x.all[p.id]!.why}`),
     ...owed.filter((p) => x.all[p.id]?.is === 'untested').map((p) => `${p.id} is untested (${p.words}): ${x.all[p.id]!.why}`),
     ...x.waits.map((wait) => `waits for the owner: ${wait}`),
+    ...(x.elsewhere.length ? [elsewhereSaid(x)] : []),
+    ...x.needless,
     ...(x.away.length ? [awaySaid(x)] : []),
     ...(existsSync(liveFile(x.pkg)) ? (x.liveIsCurrent ? [] : ['its live record is of older code: run it against the site again']) : ['it has no live record']),
   ];

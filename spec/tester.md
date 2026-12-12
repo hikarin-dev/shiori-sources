@@ -62,6 +62,11 @@ interface Recording {
     headers, its address), the value of a parameter that signs a link or carries a token
     (`sig`, `signature`, `token`, `access_token`, `auth`, `hmac`, `session`, `sid`) stands in as
     the parameter's name and a few characters of its hash (`sig=sig-1a2b3c4d`).
+  - **Credentials in a page's script.** In what a signed-in request was answered with, the value
+    a script gives a name that carries a key or a token (`var apikey = "…"`, `"csrf_token": "…"`,
+    `token: '…'`; the names are `api_key`, `apikey`, `access_token`, `auth_token`, `csrf`,
+    `csrf_token`, `xsrf`, `xsrf_token`, `secret`, `session_id`, `sid`, `token` and their like), 8
+    characters or more, stands in the same way (`apikey-1a2b3c4d`).
   - The stand-ins are what the source is handed and what its answers hold, and each goes out to
     the site as what it stands for, as a token does. So a request the source builds from them is
     recorded as it asked it (`/users/100000001/…`), and replay asks the same.
@@ -98,7 +103,23 @@ interface Recording {
     recorded, so a source may poll a page. A request asked again is answered by its one recording.
 - **A recording is what a host's sender sent and got.** So each step of a redirect is a
   recording of its own.
-- The recorder trims a recording to what the cases read.
+- **Every recording is one a case asks** (a case's `asks` names it). `check` lists any no case
+  asks, as `unused`: a case recorded again, renamed or removed leaves its old ones behind.
+  `prune` removes them and their bodies; a recorded picture stays in the local store, which every
+  checkout on the computer shares. An unused recording holds up no release, and is pruned before
+  a commit.
+- **A recording keeps the site's answer whole,** bar what is scrubbed above. It isn't trimmed
+  to what the cases read: a source reads pages, scripts and text by its own code, which no tool
+  can follow field by field, and an answer cut to what today's code reads would have to be asked
+  of the site again (counted) the day the source reads one field more.
+- **So what an answer says of other people is read before a commit.** `check` lists each
+  recording that says something of people other than the owner, as `people`: a field of JSON (an
+  answer, or JSON in a page) whose name says it names or identifies someone (who bought, a buyer,
+  a commenter, comments, a user, a user's id or name, an uploader, an account, a member, an owner,
+  a login, an email, an address, followers, readers) and holds something, and each email address.
+  The author reads each, clears by hand what no case reads (a list emptied, a text made empty),
+  and marks the rest reviewed (`reviewed`), as the recording is then: it's listed again only once
+  it changes. A listed recording holds up no release.
 
 ## Cases
 
@@ -114,11 +135,15 @@ interface Case {
   proves?: string[];           // the points it's offered as proof of
   settings?: Record<string, Json>;   // what the person chose, for this case: a setting it doesn't name has its default
   signedIn?: true;             // it needs the person signed in
+  needs?: Need[];              // what it needs of its host beyond requests: 'check'
 }
 ```
 
 - A case asks for exactly the recordings it lists. One more request fails it, and so does one
   fewer.
+- **A `link` or `shortId` case asks the library's,** which reads a ref by its rule in `refs`. Its
+  ref is an item's unless the case says `"chapter"` after the ref and what it kept: `link`'s
+  arguments are `[ref, kept, "chapter"]` (`kept` `null` for none), `shortId`'s `[ref, "chapter"]`.
 - The answer is compared whole. The author reads it once and accepts it. After that any change
   is a failure until it's accepted again.
   - Recording a case writes its `asks`, in the order the source asked whatever order the answers
@@ -139,12 +164,27 @@ interface Case {
     window closes, the runner names the cookies it set on the domains `auth.cookies` names (those
     that weren't there before it opened; all of them there, where it set none new) in its data
     folder. The source has a session while each is still in the runner's profile and unexpired.
+    Like pasted cookies, they go only with the cases that run signed in: for a case that doesn't
+    they're taken off the session (with whatever the site set under their names), and they're
+    put back as they were for a case that does and when the run ends. While they're off they're
+    held encrypted in the runner's profile, so a run killed outright leaves them to be put back
+    as the next run starts.
   - **Pasted cookies are kept as a key is,** encrypted in the runner's profile, and set on its
     session while a case that runs signed in runs: a case that doesn't runs without them (and
     without whatever the site set under their names), as it runs without the key. The source has
     a session while they're kept.
   - **The runner's profile is the user's, not a checkout's** ([host.md](host.md), Where
     development runs): the key and the session are kept once for every worktree.
+- **A case that needs what a host's runner can't give says `needs`:** `["check"]` where it asks
+  a site page behind a check (one that says `check`, or earns a pass) that the host's pages don't
+  pass. The source's manifest must need it too; a case that names a need its manifest doesn't
+  have holds the release up. That runner leaves such a case out of `record` and `live` ("NOT
+  ASKED", saying which host it waits for) and runs the rest; it's recorded and asked live in the
+  runner of a host whose pages pass the check. Until it's recorded each point it `proves` is
+  `untested`, waiting for that host, and `check` names the host it waits for and why; once it's
+  recorded it's replayed as any case, and still owes a verdict against the site from that host's
+  runner. A source that needs `check` is listed as unavailable by every host that can't give it,
+  and never run there in part (H6): `check` says so of each such host.
 - A family's cases run for each of its sites, with that site's values put in, each as the site
   recorded it ([package.md](package.md), Families).
 - **A report (`h.tell`) is never sent by the tester,** in any mode. The picture it would report
@@ -203,8 +243,8 @@ Each point of a source is one of:
 
 - **The list of points is the spec's, never the manifest's.** A thing a source leaves out isn't
   skipped: its points show as `untested` until they pass or are marked `n/a` with a reason.
-- **A source is done** when no point it owes is `fail` or `untested`, and nothing waits for the
-  owner.
+- **A source is done** when no point it owes is `fail` or `untested`, nothing waits for the
+  owner, and no case waits for a host (Cases, `needs`).
 - **Only two things wait for the owner:** a `required` point marked `n/a`, and anything the
   manifest declares that no case proves. What the lint lists as carried from a site's client
   (S5.2) is reported and waits for no one. The release job stops on each until the owner has recorded their acceptance in
