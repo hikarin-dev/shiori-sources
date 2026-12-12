@@ -1,0 +1,11 @@
+{
+  "call": "reads",
+  "args": [
+    "https://e-hentai.org/g/4398317/6ee72704b5/?p=0"
+  ],
+  "asks": [],
+  "proves": [
+    "S1.15"
+  ],
+  "gives": "reads-gallery.answer.json"
+}

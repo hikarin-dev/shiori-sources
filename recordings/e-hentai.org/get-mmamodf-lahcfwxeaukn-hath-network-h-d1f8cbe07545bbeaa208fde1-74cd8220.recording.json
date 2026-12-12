@@ -1,0 +1,17 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://mmamodf.lahcfwxeaukn.hath.network/h/d1f8cbe07545bbeaa208fde17f9b163b0d300b55-87550-1280-1871-wbp/keystamp=1797046200-2c787dc4cb;fileindex=287023041;xres=1280/WaifuMakerArt_Yuzu_x_Ichigo_Set_1_Request_Patreon_1.webp",
+    "headers": {}
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://mmamodf.lahcfwxeaukn.hath.network/h/d1f8cbe07545bbeaa208fde17f9b163b0d300b55-87550-1280-1871-wbp/keystamp=1797046200-2c787dc4cb;fileindex=287023041;xres=1280/WaifuMakerArt_Yuzu_x_Ichigo_Set_1_Request_Patreon_1.webp",
+    "headers": {
+      "content-type": "image/webp",
+      "content-length": "30"
+    },
+    "body": "get-mmamodf-lahcfwxeaukn-hath-network-h-d1f8cbe07545bbeaa208fde1-74cd8220.webp"
+  },
+  "at": "2026-12-12T03:22:29.330Z"
+}

@@ -1,0 +1,34 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "tags": [
+        {
+          "kind": "parody",
+          "name": "pokemon"
+        }
+      ],
+      "people": [
+        {
+          "name": "shamashiel",
+          "role": "art"
+        }
+      ],
+      "language": "en",
+      "filters": {
+        "category": [
+          "western"
+        ],
+        "rating": "two"
+      }
+    }
+  ],
+  "asks": [],
+  "proves": [
+    "S3.4",
+    "S3.5"
+  ],
+  "signedIn": true
+}
