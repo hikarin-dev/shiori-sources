@@ -464,3 +464,16 @@ export function lintPackage(dir: string): LintFinding[] {
   }
   return found;
 }
+
+/**
+ * A package's findings and, for a site of a family, its family's folder's too, named from the package's folder: the
+ * family's code is the site's own as much as anything in its package.
+ */
+export function lintSite(dir: string): LintFinding[] {
+  dir = resolve(dir);
+  let family: unknown;
+  try { family = (JSON.parse(readFileSync(join(dir, 'manifest.json'), 'utf8')) as Loose).family; } catch { family = undefined; }
+  const familyDir = typeof family === 'string' ? resolve(dir, '..', '..', 'families', family) : undefined;
+  if (!familyDir || !existsSync(join(familyDir, 'family.json'))) return lintPackage(dir);
+  return [...lintPackage(dir), ...lintPackage(familyDir).map((f) => ({ ...f, file: `../../families/${String(family)}/${f.file}` }))];
+}

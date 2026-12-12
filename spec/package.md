@@ -301,6 +301,8 @@ share.
 - **Where data can't say it, a small `site.ts`:** its default export is a function like `open`,
   handed the family's own calls as a third argument, and it answers only the calls it replaces.
   It's held to the same lint and the same tester.
+- **The family's code is each site's own:** the lint of a site (and its `check`) reads its
+  family's folder too, and `lint <family>` reads that folder alone.
 - **Cases:** the family's cases run for each site with that site's values put in. A site adds
   recordings of its own only where its answers differ in shape.
 
@@ -309,7 +311,8 @@ Points:
 - **S10.1** A site of a family is a manifest, plus a `site.ts` only for calls its values can't
   express. The report counts the calls a site replaces.
 - **S10.2** The family's cases pass for the site with its own values.
-- **S10.3** The site passes `live` by itself. A family's pass proves nothing about a site.
+- **S10.3** The site passes `live` by itself: its own run against its own site, whose live record
+  carries the point. A family's pass proves nothing about a site.
 
 ## Continuity
 

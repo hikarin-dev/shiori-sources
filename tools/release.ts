@@ -10,7 +10,7 @@ import { ROOT, bootScript, pageScriptOf, sourceScript } from './build.ts';
 import { stable } from './cases.ts';
 import { points, todays, verdicts, waiting, type Evidence, type LiveRecord, type Linted, type Verdict } from './checks.ts';
 import { SPEC, manifestFaults, needsOf, type CallName, type Index, type IndexEntry, type Json, type Manifest, type Published } from './host.ts';
-import { lintPackage } from './lint.ts';
+import { lintSite } from './lint.ts';
 import { readAnswer, readExchanges, readPackage, readRecordings, type Package } from './store.ts';
 import { develop, type Start } from './runner/start.ts';
 import { withBrowser } from './replay/run.ts';
@@ -68,7 +68,7 @@ export interface Examined { pkg: Package; evidence: Evidence; all: Record<string
 export async function examine(id: string): Promise<Examined> {
   const pkg = readPackage(id);
   const hash = sourceHash(pkg);
-  const lint: Linted[] = [...lintPackage(pkg.dir), ...typeFaults(pkg)];
+  const lint: Linted[] = [...lintSite(pkg.dir), ...typeFaults(pkg)];
   const recordings = readRecordings(pkg.recordings, pkg.pictures);
   const away = picturesAway(pkg.cases, recordings);
   const runnable = !manifestFaults(pkg.manifest).length && pkg.cases.some((c) => !waitsForOwner(c) && !away.includes(c.name));
@@ -144,7 +144,11 @@ export async function live(pkg: Package, names: string[] = [], o: Start = {}): P
   const paged = out.ran.some((ran) => ran.pages > 0) || before?.points['S5.4'] !== undefined;
   const record = {
     at: new Date().toISOString(), sourceHash: sourceHash(pkg), requests: (before?.requests ?? 0) + out.live, hosts: [...hosts].sort(), cases,
-    points: { 'S3.15': verdict, ...(reached ? { 'S1.10': verdict, 'S4.3': verdict } : {}), ...(paged ? { 'S5.1': verdict, 'S5.4': verdict } : {}) },
+    // A site of a family passes against its own site by this run alone (S10.3).
+    points: {
+      'S3.15': verdict, ...(reached ? { 'S1.10': verdict, 'S4.3': verdict } : {}), ...(paged ? { 'S5.1': verdict, 'S5.4': verdict } : {}),
+      ...(pkg.family ? { 'S10.3': verdict } : {}),
+    },
   };
   write(liveFile(pkg), record);
   return { record, live: out.live, said: out.said, waiting: out.waiting ?? [] };
