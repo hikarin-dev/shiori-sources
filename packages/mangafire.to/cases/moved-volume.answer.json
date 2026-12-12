@@ -3,9 +3,6 @@
   "match": {
     "number": 1,
     "kind": "volume",
-    "language": "en",
-    "extra": {
-      "chapterId": "v-296076"
-    }
+    "language": "en"
   }
 }

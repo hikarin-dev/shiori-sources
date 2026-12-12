@@ -1,0 +1,987 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/titles",
+      "params": {
+        "keyword": "firefly wedding",
+        "order": {
+          "relevance": "desc"
+        },
+        "languages": [
+          "en"
+        ],
+        "page": 1,
+        "limit": 50
+      }
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": [
+          {
+            "chapter_updated_at": 1796177715,
+            "content_rating": "suggestive",
+            "id": "29rn4",
+            "latest_chapter": 79.6,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@100.webp"
+            },
+            "rank": 26,
+            "rated_avg": 9.3,
+            "slug": "firefly-wedding",
+            "status": "finished",
+            "title": "Firefly Wedding",
+            "type": "manga",
+            "url": "/title/29rn4-firefly-wedding",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1783487467,
+            "content_rating": "erotica",
+            "id": "jw0ny",
+            "latest_chapter": 0,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/93/a930fdeb14153a66fc44ff2683e988bd.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/93/a930fdeb14153a66fc44ff2683e988bd@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/93/a930fdeb14153a66fc44ff2683e988bd@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "firefly",
+            "status": "finished",
+            "title": "Firefly",
+            "type": "manga",
+            "url": "/title/jw0ny-firefly",
+            "year": 2008
+          },
+          {
+            "chapter_updated_at": 1711629253,
+            "content_rating": "safe",
+            "id": "5k420",
+            "latest_chapter": 21,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/20/f20eb666a533e148b920ff1dbcbee850.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/20/f20eb666a533e148b920ff1dbcbee850@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/20/f20eb666a533e148b920ff1dbcbee850@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 5.5,
+            "slug": "hotarubi-no-tomoru-koro-nii",
+            "status": "finished",
+            "title": "When the Fireflies Glow",
+            "type": "manga",
+            "url": "/title/5k420-hotarubi-no-tomoru-koro-nii",
+            "year": 2016
+          },
+          {
+            "chapter_updated_at": 1711497296,
+            "content_rating": "suggestive",
+            "id": "znq2",
+            "latest_chapter": 5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/c1/1c19ce832bc3a509292049d6211218a8.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/c1/1c19ce832bc3a509292049d6211218a8@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/c1/1c19ce832bc3a509292049d6211218a8@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 4,
+            "slug": "firefly-inn",
+            "status": "finished",
+            "title": "Firefly Inn",
+            "type": "manga",
+            "url": "/title/znq2-firefly-inn",
+            "year": 1974
+          },
+          {
+            "chapter_updated_at": 1677399132,
+            "content_rating": "safe",
+            "id": "vzl2",
+            "latest_chapter": 5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/98/498d50791e87c2addf8463fd661af765.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/98/498d50791e87c2addf8463fd661af765@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/98/498d50791e87c2addf8463fd661af765@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "datte-kimi-ga-warau-kara",
+            "status": "finished",
+            "title": "Datte, Kimi ga Warau kara",
+            "type": "manga",
+            "url": "/title/vzl2-datte-kimi-ga-warau-kara",
+            "year": 2009
+          },
+          {
+            "chapter_updated_at": 1783304992,
+            "content_rating": "safe",
+            "id": "x873",
+            "latest_chapter": 91,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/e7/1e7f13efa70a174253e20754f4225cd6.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/e7/1e7f13efa70a174253e20754f4225cd6@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/e7/1e7f13efa70a174253e20754f4225cd6@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9.5,
+            "slug": "hotaru-no-hikari",
+            "status": "finished",
+            "title": "Hotaru's Way",
+            "type": "manga",
+            "url": "/title/x873-hotaru-no-hikari",
+            "year": 2004
+          },
+          {
+            "chapter_updated_at": 1759753028,
+            "content_rating": "erotica",
+            "id": "42n0m",
+            "latest_chapter": 5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/c8/8c8a6ffba4c34c3e9b985eb179a74806.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/c8/8c8a6ffba4c34c3e9b985eb179a74806@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/c8/8c8a6ffba4c34c3e9b985eb179a74806@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 8.5,
+            "slug": "nakanu-hotaru-wa-ao-ni-kogareruu",
+            "status": "releasing",
+            "title": "A Silent Firefly Burns Itself",
+            "type": "manga",
+            "url": "/title/42n0m-nakanu-hotaru-wa-ao-ni-kogareruu",
+            "year": 2024
+          },
+          {
+            "chapter_updated_at": 1711671408,
+            "content_rating": "safe",
+            "id": "p816",
+            "latest_chapter": 0,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/3/9c/39c2b5cb176ccbd302f2583c090f928f.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/3/9c/39c2b5cb176ccbd302f2583c090f928f@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/3/9c/39c2b5cb176ccbd302f2583c090f928f@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "touhou-dj-hotarubi-saichuu",
+            "status": "finished",
+            "title": "Touhou dj - Amidst the Firefly Lights",
+            "type": "other",
+            "url": "/title/p816-touhou-dj-hotarubi-saichuu",
+            "year": 2007
+          },
+          {
+            "chapter_updated_at": 1711648018,
+            "content_rating": "erotica",
+            "id": "k3oqw",
+            "latest_chapter": 63,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/e9/6e96afbe668a29b7d9955faaa8b03fdb.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/e9/6e96afbe668a29b7d9955faaa8b03fdb@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/e9/6e96afbe668a29b7d9955faaa8b03fdb@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 1,
+            "slug": "guilty-the-silent-firefly-gets-burned",
+            "status": "finished",
+            "title": "Guilty",
+            "type": "manga",
+            "url": "/title/k3oqw-guilty-the-silent-firefly-gets-burned",
+            "year": 2017
+          },
+          {
+            "chapter_updated_at": 1783305055,
+            "content_rating": "safe",
+            "id": "3272",
+            "latest_chapter": 64,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/99/7995b532169f3ff07f7c22197399c678.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/99/7995b532169f3ff07f7c22197399c678@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/99/7995b532169f3ff07f7c22197399c678@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "hotarubi-no-mori-ee",
+            "status": "finished",
+            "title": "To the Forest of the Firefly Lights",
+            "type": "other",
+            "url": "/title/3272-hotarubi-no-mori-ee",
+            "year": 2002
+          },
+          {
+            "chapter_updated_at": 1711332388,
+            "content_rating": "erotica",
+            "id": "nlpm",
+            "latest_chapter": 6,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/9/0a/90a8c424ae899caf6947f1c563b6834b.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/9/0a/90a8c424ae899caf6947f1c563b6834b@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/9/0a/90a8c424ae899caf6947f1c563b6834b@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "nakanai-hotaruu",
+            "status": "finished",
+            "title": "The firefly which does not cry",
+            "type": "manga",
+            "url": "/title/nlpm-nakanai-hotaruu",
+            "year": 2013
+          },
+          {
+            "chapter_updated_at": 1711364771,
+            "content_rating": "safe",
+            "id": "jvn08",
+            "latest_chapter": 10,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/bf/abfbdedbff0420dd93f17928992b3311.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/bf/abfbdedbff0420dd93f17928992b3311@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/bf/abfbdedbff0420dd93f17928992b3311@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "inai-boku-wa-hotarumachi-ni-iruu",
+            "status": "finished",
+            "title": "I Don't Exist in This Firefly City",
+            "type": "manga",
+            "url": "/title/jvn08-inai-boku-wa-hotarumachi-ni-iruu",
+            "year": 2013
+          },
+          {
+            "chapter_updated_at": 1795755602,
+            "content_rating": "safe",
+            "id": "ror4q",
+            "latest_chapter": 10,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/05/80540854676d9c3d379b789d738da608.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/05/80540854676d9c3d379b789d738da608@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/05/80540854676d9c3d379b789d738da608@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "a-swan-for-the-cat-gold-for-the-firefly",
+            "status": "releasing",
+            "title": "A Swan for the Cat, Gold for the Firefly",
+            "type": "manga",
+            "url": "/title/ror4q-a-swan-for-the-cat-gold-for-the-firefly",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1677400236,
+            "content_rating": "safe",
+            "id": "rkym",
+            "latest_chapter": 14,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/db/1db12b6c45d8bfbea5f24fa3c26f6d6e.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/db/1db12b6c45d8bfbea5f24fa3c26f6d6e@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/db/1db12b6c45d8bfbea5f24fa3c26f6d6e@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "huajia-dierbu",
+            "status": "finished",
+            "title": "Hua Jia",
+            "type": "manhua",
+            "url": "/title/rkym-huajia-dierbu",
+            "year": 2010
+          },
+          {
+            "chapter_updated_at": 1786308021,
+            "content_rating": "safe",
+            "id": "rr01p",
+            "latest_chapter": 0,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/6b/16b40163f3b31253626187d59c4a707b.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/6b/16b40163f3b31253626187d59c4a707b@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/6b/16b40163f3b31253626187d59c4a707b@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 6,
+            "slug": "wedding-dress",
+            "status": "finished",
+            "title": "Wedding Dress",
+            "type": "other",
+            "url": "/title/rr01p-wedding-dress",
+            "year": 1981
+          },
+          {
+            "chapter_updated_at": 1786302002,
+            "content_rating": "erotica",
+            "id": "xxv0w",
+            "latest_chapter": 169,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/e/b0/eb0350a47911a53cc2ae481df94a8a4a.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/e/b0/eb0350a47911a53cc2ae481df94a8a4a@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/e/b0/eb0350a47911a53cc2ae481df94a8a4a@100.webp"
+            },
+            "rank": 9841,
+            "rated_avg": 1,
+            "slug": "obscene-wedding-netorare-bride",
+            "status": "releasing",
+            "title": "Obscene Wedding: Netorare Bride",
+            "type": "manhwa",
+            "url": "/title/xxv0w-obscene-wedding-netorare-bride",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1783488027,
+            "content_rating": "safe",
+            "id": "vy9v4",
+            "latest_chapter": 6,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/3d/b3d551db6f00e1df4247e870956449ad.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/3d/b3d551db6f00e1df4247e870956449ad@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/3d/b3d551db6f00e1df4247e870956449ad@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "try-again",
+            "status": "finished",
+            "title": "Try Again",
+            "type": "manga",
+            "url": "/title/vy9v4-try-again",
+            "year": 2000
+          },
+          {
+            "chapter_updated_at": 1783972803,
+            "content_rating": "safe",
+            "id": "9y03q",
+            "latest_chapter": 18,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/cf/1cf77357296817868a0d1f5675a153a5.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/cf/1cf77357296817868a0d1f5675a153a5@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/cf/1cf77357296817868a0d1f5675a153a5@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "cancel-ni-goyoujin",
+            "status": "finished",
+            "title": "The Wedding",
+            "type": "manga",
+            "url": "/title/9y03q-cancel-ni-goyoujin",
+            "year": 2015
+          },
+          {
+            "chapter_updated_at": 1783487687,
+            "content_rating": "safe",
+            "id": "616wz",
+            "latest_chapter": 10,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/97/8970df90f2eb707757d7e5351b6c9dff.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/97/8970df90f2eb707757d7e5351b6c9dff@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/97/8970df90f2eb707757d7e5351b6c9dff@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "wedding-night",
+            "status": "finished",
+            "title": "The Wedding-Night Affair",
+            "type": "manga",
+            "url": "/title/616wz-wedding-night",
+            "year": 2011
+          },
+          {
+            "chapter_updated_at": 1783487585,
+            "content_rating": "safe",
+            "id": "k9lwr",
+            "latest_chapter": 1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/0b/50bc33b4a5f81f372c867f594645248a.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/0b/50bc33b4a5f81f372c867f594645248a@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/0b/50bc33b4a5f81f372c867f594645248a@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "kojou-no-romance",
+            "status": "finished",
+            "title": "Heidelberg Wedding",
+            "type": "manga",
+            "url": "/title/k9lwr-kojou-no-romance",
+            "year": 1998
+          },
+          {
+            "chapter_updated_at": 1783846803,
+            "content_rating": "safe",
+            "id": "71828",
+            "latest_chapter": 38.2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/99/c994fc8e061204a13f16f332f4ad126e.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/99/c994fc8e061204a13f16f332f4ad126e@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/99/c994fc8e061204a13f16f332f4ad126e@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "ghost-wedding",
+            "status": "finished",
+            "title": "Ghost Wedding",
+            "type": "manhwa",
+            "url": "/title/71828-ghost-wedding",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1783487447,
+            "content_rating": "safe",
+            "id": "pw6o6",
+            "latest_chapter": 24,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/3c/f3cdd9532d6b6c242c720a86224ccbce.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/3c/f3cdd9532d6b6c242c720a86224ccbce@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/3c/f3cdd9532d6b6c242c720a86224ccbce@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "royal-wedding",
+            "status": "finished",
+            "title": "Royal Wedding",
+            "type": "manga",
+            "url": "/title/pw6o6-royal-wedding",
+            "year": 2010
+          },
+          {
+            "chapter_updated_at": 1783487331,
+            "content_rating": "erotica",
+            "id": "51v9q",
+            "latest_chapter": 60,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/4c/c4c965917bb78ac1609e1f320273c618.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/4c/c4c965917bb78ac1609e1f320273c618@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/4c/c4c965917bb78ac1609e1f320273c618@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "marriage-chains",
+            "status": "finished",
+            "title": "Marriage Chains",
+            "type": "manhwa",
+            "url": "/title/51v9q-marriage-chains",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1783487396,
+            "content_rating": "safe",
+            "id": "x2owv",
+            "latest_chapter": 1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/09/0095a3feeea7c20329de27999e7d6481.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/09/0095a3feeea7c20329de27999e7d6481@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/09/0095a3feeea7c20329de27999e7d6481@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "ai-to-iu-na-no-moto-ni",
+            "status": "finished",
+            "title": "Unwanted Wedding",
+            "type": "manga",
+            "url": "/title/x2owv-ai-to-iu-na-no-moto-ni",
+            "year": 2015
+          },
+          {
+            "chapter_updated_at": 1783487396,
+            "content_rating": "erotica",
+            "id": "r3y7m",
+            "latest_chapter": 3.2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/79/179231bf46ac6fdac03998bb53159423.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/79/179231bf46ac6fdac03998bb53159423@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/79/179231bf46ac6fdac03998bb53159423@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "mitsugetsukon",
+            "status": "finished",
+            "title": "Honeymoon Wedding",
+            "type": "manga",
+            "url": "/title/r3y7m-mitsugetsukon",
+            "year": 2017
+          },
+          {
+            "chapter_updated_at": 1783487211,
+            "content_rating": "safe",
+            "id": "pwpk4",
+            "latest_chapter": 4,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/2c/a2ca5ee381ba65a739a3d1e76a6995ee.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/2c/a2ca5ee381ba65a739a3d1e76a6995ee@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/2c/a2ca5ee381ba65a739a3d1e76a6995ee@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "neko-no-yomeiri",
+            "status": "finished",
+            "title": "Ninth Life Love",
+            "type": "manga",
+            "url": "/title/pwpk4-neko-no-yomeiri",
+            "year": 2011
+          },
+          {
+            "chapter_updated_at": 1783487229,
+            "content_rating": "safe",
+            "id": "ww50l",
+            "latest_chapter": 1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/60/a601dd2bce4e3458549f674009afd467.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/60/a601dd2bce4e3458549f674009afd467@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/60/a601dd2bce4e3458549f674009afd467@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "kataomoi-no-hibi",
+            "status": "finished",
+            "title": "Matilda's Wedding",
+            "type": "manga",
+            "url": "/title/ww50l-kataomoi-no-hibi",
+            "year": 2013
+          },
+          {
+            "chapter_updated_at": 1783487149,
+            "content_rating": "safe",
+            "id": "61l3z",
+            "latest_chapter": 12,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/ba/8baa06fd4552e536ddc74b5dcbafd891.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/ba/8baa06fd4552e536ddc74b5dcbafd891@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/ba/8baa06fd4552e536ddc74b5dcbafd891@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "fuyu-no-wedding",
+            "status": "finished",
+            "title": "Winter Wedding",
+            "type": "manga",
+            "url": "/title/61l3z-fuyu-no-wedding",
+            "year": 2016
+          },
+          {
+            "chapter_updated_at": 1783487078,
+            "content_rating": "erotica",
+            "id": "30wky",
+            "latest_chapter": 6,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/05/70517c856b88eca142e91c9cac879fb2.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/05/70517c856b88eca142e91c9cac879fb2@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/05/70517c856b88eca142e91c9cac879fb2@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 6,
+            "slug": "a-may-wedding",
+            "status": "finished",
+            "title": "A May Wedding",
+            "type": "manhwa",
+            "url": "/title/30wky-a-may-wedding",
+            "year": 2024
+          },
+          {
+            "chapter_updated_at": 1790118002,
+            "content_rating": "erotica",
+            "id": "ol16z",
+            "latest_chapter": 49,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/9/98/998e02291b76c0c25a70115fa3606650.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/9/98/998e02291b76c0c25a70115fa3606650@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/9/98/998e02291b76c0c25a70115fa3606650@100.webp"
+            },
+            "rank": 9289,
+            "rated_avg": 9,
+            "slug": "scandalous-wedding",
+            "status": "finished",
+            "title": "Scandalous Wedding",
+            "type": "manhwa",
+            "url": "/title/ol16z-scandalous-wedding",
+            "year": 2024
+          },
+          {
+            "chapter_updated_at": 1783305927,
+            "content_rating": "safe",
+            "id": "j2048",
+            "latest_chapter": 85,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/fc/2fc0621001b1f35ae0c0e76e00a848ee.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/fc/2fc0621001b1f35ae0c0e76e00a848ee@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/fc/2fc0621001b1f35ae0c0e76e00a848ee@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 8.33,
+            "slug": "wedding-strategy",
+            "status": "finished",
+            "title": "Wedding Strategy",
+            "type": "manhwa",
+            "url": "/title/j2048-wedding-strategy",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1796093455,
+            "content_rating": "pornographic",
+            "id": "20w60",
+            "latest_chapter": 59,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/11/6113905df445c20c6cc324e6d90099be.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/11/6113905df445c20c6cc324e6d90099be@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/11/6113905df445c20c6cc324e6d90099be@100.webp"
+            },
+            "rank": 9557,
+            "rated_avg": 6,
+            "slug": "royal-wedding-bamilssi",
+            "status": "finished",
+            "title": "Royal Wedding",
+            "type": "manhwa",
+            "url": "/title/20w60-royal-wedding-bamilssi",
+            "year": 2024
+          },
+          {
+            "chapter_updated_at": 1783486934,
+            "content_rating": "safe",
+            "id": "vq1x7",
+            "latest_chapter": 0,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/e/82/e8221eb5012f62d664c84f418d437cab.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/e/82/e8221eb5012f62d664c84f418d437cab@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/e/82/e8221eb5012f62d664c84f418d437cab@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "wedding-surprise",
+            "status": "finished",
+            "title": "Wedding Surprise",
+            "type": "other",
+            "url": "/title/vq1x7-wedding-surprise",
+            "year": 2017
+          },
+          {
+            "chapter_updated_at": 1783486807,
+            "content_rating": "safe",
+            "id": "607x4",
+            "latest_chapter": 19,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/db/4db6533f413b1e61e90de45f00cf6886.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/db/4db6533f413b1e61e90de45f00cf6886@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/db/4db6533f413b1e61e90de45f00cf6886@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "shotgun-marriage",
+            "status": "finished",
+            "title": "Hatsukoi Moratorium",
+            "type": "manga",
+            "url": "/title/607x4-shotgun-marriage",
+            "year": 2004
+          },
+          {
+            "chapter_updated_at": 1786942802,
+            "content_rating": "safe",
+            "id": "200o5",
+            "latest_chapter": 50.1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/9/93/99366fc8eed7342e116af2fadc36f365.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/9/93/99366fc8eed7342e116af2fadc36f365@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/9/93/99366fc8eed7342e116af2fadc36f365@100.webp"
+            },
+            "rank": 9208,
+            "rated_avg": 6.67,
+            "slug": "doomsday-wedding",
+            "status": "finished",
+            "title": "Doomsday Wedding!",
+            "type": "manhwa",
+            "url": "/title/200o5-doomsday-wedding",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1783305832,
+            "content_rating": "safe",
+            "id": "oljv5",
+            "latest_chapter": 48,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/22/2229c4021bc9476afe2782bd8d3bc12b.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/22/2229c4021bc9476afe2782bd8d3bc12b@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/22/2229c4021bc9476afe2782bd8d3bc12b@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "chikai-ryaku-kekkon",
+            "status": "finished",
+            "title": "Contractual Marriage Vows",
+            "type": "manga",
+            "url": "/title/oljv5-chikai-ryaku-kekkon",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1713836491,
+            "content_rating": "safe",
+            "id": "6w7wz",
+            "latest_chapter": 19,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/e0/8e0893b1c6a7fc2436b2da7a8ce94cbf.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/e0/8e0893b1c6a7fc2436b2da7a8ce94cbf@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/e0/8e0893b1c6a7fc2436b2da7a8ce94cbf@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "wedding-peach-young-lovee",
+            "status": "finished",
+            "title": "Wedding Peach: Young Love",
+            "type": "manga",
+            "url": "/title/6w7wz-wedding-peach-young-lovee",
+            "year": 2004
+          },
+          {
+            "chapter_updated_at": 1759627714,
+            "content_rating": "erotica",
+            "id": "jp824",
+            "latest_chapter": 60,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/62/b6239fc5d5f193b2830ac22c91ab3121.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/62/b6239fc5d5f193b2830ac22c91ab3121@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/62/b6239fc5d5f193b2830ac22c91ab3121@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9.33,
+            "slug": "kitsch-weddingg",
+            "status": "finished",
+            "title": "Kitsch Wedding",
+            "type": "manhwa",
+            "url": "/title/jp824-kitsch-weddingg",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1783305699,
+            "content_rating": "safe",
+            "id": "59yov",
+            "latest_chapter": 74,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/0c/b0cb3148d9133c4408f762a2db8fbd63.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/0c/b0cb3148d9133c4408f762a2db8fbd63@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/0c/b0cb3148d9133c4408f762a2db8fbd63@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "my-bosss-perfect-wedding",
+            "status": "finished",
+            "title": "My Boss's Perfect Wedding",
+            "type": "manhwa",
+            "url": "/title/59yov-my-bosss-perfect-wedding",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1687538467,
+            "content_rating": "safe",
+            "id": "lrrkm",
+            "latest_chapter": 443,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/47/d47d4dc72ff7c531974072da96719546.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/47/d47d4dc72ff7c531974072da96719546@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/47/d47d4dc72ff7c531974072da96719546@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "warm-wedding",
+            "status": "finished",
+            "title": "Warm Wedding",
+            "type": "manhua",
+            "url": "/title/lrrkm-warm-wedding",
+            "year": 2017
+          },
+          {
+            "chapter_updated_at": 1763191770,
+            "content_rating": "safe",
+            "id": "pjqnq",
+            "latest_chapter": 119.3,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/97/797cc9e472d3f928aeda045f7ffbef8d.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/97/797cc9e472d3f928aeda045f7ffbef8d@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/97/797cc9e472d3f928aeda045f7ffbef8d@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 4.5,
+            "slug": "my-marital-delusionss",
+            "status": "finished",
+            "title": "My Marital Delusions!",
+            "type": "manhwa",
+            "url": "/title/pjqnq-my-marital-delusionss",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1683477665,
+            "content_rating": "safe",
+            "id": "0q2rk",
+            "latest_chapter": 114,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/7a/57a3c0a2148f6d8da0a346f9adb36e26.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/7a/57a3c0a2148f6d8da0a346f9adb36e26@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/7a/57a3c0a2148f6d8da0a346f9adb36e26@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 1,
+            "slug": "sultry-weddingg",
+            "status": "finished",
+            "title": "Billionaire's Masked Bride",
+            "type": "manhua",
+            "url": "/title/0q2rk-sultry-weddingg",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1796123857,
+            "content_rating": "safe",
+            "id": "xjopv",
+            "latest_chapter": 4,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/e2/ae2e3f7c1d31e7b728aa3212b1e7b50f.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/e2/ae2e3f7c1d31e7b728aa3212b1e7b50f@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/e2/ae2e3f7c1d31e7b728aa3212b1e7b50f@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "tengu-no-yomeirii",
+            "status": "finished",
+            "title": "Tengu's Wedding",
+            "type": "manga",
+            "url": "/title/xjopv-tengu-no-yomeirii",
+            "year": 2017
+          },
+          {
+            "chapter_updated_at": 1796123842,
+            "content_rating": "safe",
+            "id": "woqok",
+            "latest_chapter": 26.6,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/9/12/9125fcbf28ef12f3589e9213a55a8234.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/9/12/9125fcbf28ef12f3589e9213a55a8234@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/9/12/9125fcbf28ef12f3589e9213a55a8234@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 6,
+            "slug": "wedding-peachh",
+            "status": "finished",
+            "title": "Wedding Peach",
+            "type": "manga",
+            "url": "/title/woqok-wedding-peachh",
+            "year": 1994
+          },
+          {
+            "chapter_updated_at": 1757503685,
+            "content_rating": "safe",
+            "id": "5245j",
+            "latest_chapter": 12.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/06/f065876c48b7533e288e323d0e1c9448.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/06/f065876c48b7533e288e323d0e1c9448@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/06/f065876c48b7533e288e323d0e1c9448@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "kagehime-no-konreii",
+            "status": "finished",
+            "title": "The Wedding of the Shadow Princess",
+            "type": "manga",
+            "url": "/title/5245j-kagehime-no-konreii",
+            "year": 2017
+          },
+          {
+            "chapter_updated_at": 1711811848,
+            "content_rating": "suggestive",
+            "id": "m2kkv",
+            "latest_chapter": 140,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/5b/65b50bc8e9c6ccff8935e595481df1cd.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/5b/65b50bc8e9c6ccff8935e595481df1cd@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/5b/65b50bc8e9c6ccff8935e595481df1cd@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 6.75,
+            "slug": "romance-of-flash-wedding",
+            "status": "finished",
+            "title": "Romance of Flash Wedding",
+            "type": "manhua",
+            "url": "/title/m2kkv-romance-of-flash-wedding",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1783305185,
+            "content_rating": "safe",
+            "id": "xr0rw",
+            "latest_chapter": 72,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/2f/52f3495f8c1b40f3eb3545064445c736.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/2f/52f3495f8c1b40f3eb3545064445c736@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/2f/52f3495f8c1b40f3eb3545064445c736@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 3,
+            "slug": "wedding-impossiblee",
+            "status": "finished",
+            "title": "Wedding Impossible",
+            "type": "manhwa",
+            "url": "/title/xr0rw-wedding-impossiblee",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1709511757,
+            "content_rating": "erotica",
+            "id": "zl252",
+            "latest_chapter": 5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/72/072610d18437c7703beb47784b2fe03b.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/72/072610d18437c7703beb47784b2fe03b@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/72/072610d18437c7703beb47784b2fe03b@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "kindan-weddingg",
+            "status": "finished",
+            "title": "Kindan Wedding",
+            "type": "manga",
+            "url": "/title/zl252-kindan-weddingg",
+            "year": null
+          },
+          {
+            "chapter_updated_at": 1728021043,
+            "content_rating": "erotica",
+            "id": "02mq7",
+            "latest_chapter": 37,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/44/c4411e86fee0efe5930a5a9f78ced080.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/44/c4411e86fee0efe5930a5a9f78ced080@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/44/c4411e86fee0efe5930a5a9f78ced080@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "neko-x-nekoo",
+            "status": "finished",
+            "title": "Bottom x Bottom",
+            "type": "manga",
+            "url": "/title/02mq7-neko-x-nekoo",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1763190975,
+            "content_rating": "erotica",
+            "id": "1nx6p",
+            "latest_chapter": 169,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/e/c6/ec6f6b63e9dd31d27e2934636819bade.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/e/c6/ec6f6b63e9dd31d27e2934636819bade@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/e/c6/ec6f6b63e9dd31d27e2934636819bade@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "best-weddingg",
+            "status": "finished",
+            "title": "A Tycoon's Grandiose Wedding",
+            "type": "manhua",
+            "url": "/title/1nx6p-best-weddingg",
+            "year": 2016
+          }
+        ],
+        "meta": {
+          "has_more": true,
+          "limit": 50,
+          "page": 1
+        }
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-12T04:02:58.892Z"
+}

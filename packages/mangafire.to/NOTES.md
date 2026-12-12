@@ -4,110 +4,121 @@ What was learned about the site while writing this source.
 
 ## References
 
-- Keiyoushi extensions, MangaFire (multi-language): https://github.com/keiyoushi/extensions-source/tree/main/src/all/mangafire,
-  chiefly https://github.com/keiyoushi/extensions-source/blob/main/src/all/mangafire/src/eu/kanade/tachiyomi/extension/all/mangafire/MangaFire.kt
-  with `Dto.kt`, `Filters.kt`, `VrfSigner.kt`, `ChallengeSolverInterceptor.kt` and `build.gradle.kts` beside it, read at
-  commit `3a59f85357` (2026-12-07). Facts taken: the JSON API under `/api/` (`titles`, `titles/{hid}`,
-  `titles/{hid}/chapters`, `titles/{hid}/volumes`, `chapters/{id}`, `volumes/{id}`), its parameters (`languages[]`,
-  `order[…]`, `page`, `limit`, `keyword`, `types[]`, `genres_in[]`, `statuses[]`, `content_rating[]`), `meta.hasNext`
-  and `meta.lastPage`, two requests a second (`rateLimit(2)`), `Accept: application/json`, a `Referer` of the site's
-  home on every request (`KeiSource.headersBuilder`), the site's language codes (`es-la`, `pt-br`), the statuses'
-  words, the genres' ids, and the signature `vrf` (below). Also that a 403 answering `{"error":"captcha_required"}`
-  is the site's shape-picking check, passed in a browser (the `waf_pass` cookie).
-- The history of that folder: https://github.com/keiyoushi/extensions-source/commits/main/src/all/mangafire. Facts
-  taken: the site was rebuilt on this JSON API in July 2026 (commit `f91a65fb31`, 2026-07-08), the signature was
-  added on 2026-07-26 (`eafc5c6733`) and is unchanged since; before that the site's older `ajax` API was signed by
-  other means (`6a86fa9536`, 2025-10-11; `e2cc323da5`, 2025-11-04, which read the signature from a hidden page);
-  pages stopped being scrambled with the rebuild (`ImageInterceptor.kt` removed in `f91a65fb31`).
-- Keiyoushi's browser headers, for what an XHR sends: https://github.com/keiyoushi/extensions-source/blob/main/core/src/main/kotlin/keiyoushi/network/BrowserHeaders.kt
-  and https://github.com/keiyoushi/extensions-source/blob/main/core/src/main/kotlin/keiyoushi/source/KeiSource.kt
-  (no `X-Requested-With`; `Referer` the home).
+- The code today's galleries were made with (not part of this repository; read, not copied, 2026-12-12, the
+  owner's choice: this build is not clean room). Facts taken: the site's current API is `/api/v2`, signed inside an
+  obfuscated virtual machine of the site's client, its answers encoded (`application/octet-stream`) and decoded by
+  that same client; how the client is found in the site's page (below); the paths `titles`, `titles/{id}`,
+  `titles/{id}/chapters`, `titles/{id}/volumes`, `chapters/{id}`, `volumes/{id}` and `tags`; their parameters as
+  the site's own Browse page sends them (`keyword`, `order[field]`, `genres_in[]`, `genres_ex[]`, `theme_ids[]`,
+  `demographics[]`, `types[]`, `statuses[]`, `content_ratings[]`, `languages[]`, `authors[]`, `artists[]`,
+  `year_from`, `min_chap`, `genres_mode`, `theme_mode`, `page`, `limit`); the orders' fields (`chapter_updated_at`,
+  `views_30d`, `views_7d`, `views_total`, `trending`, `created_at`, `relevance`, `score`, `follows_total`, `title`,
+  `year`); the ids of the genres, formats, themes and demographics (the site's own `filter-options`); the language
+  codes (`es-la`, `pt-br`); the refs and page keys galleries carry; one release kept of each chapter number
+  (official first, then the newest); and how a gallery kept under the earlier ids is found again.
+- Keiyoushi extensions, MangaFire: https://github.com/keiyoushi/extensions-source/tree/main/src/all/mangafire, read
+  at commit `3a59f85357` (2026-12-07), and its history
+  (https://github.com/keiyoushi/extensions-source/commits/main/src/all/mangafire). Facts taken: two requests a
+  second (`rateLimit(2)`), the shape-picking check (`{"error":"captcha_required"}`, a 403, passed in a browser), the
+  site's rebuild on a JSON API in July 2026 and that pages stopped being scrambled then. It still reads the
+  site's earlier `/api/` (numeric chapter ids), not `/api/v2`.
 - gallery-dl, MangaFire extractor: https://github.com/mikf/gallery-dl/blob/master/gallery_dl/extractor/mangafire.py
-  Facts taken: the site's older addresses, `/manga/{slug}.{hid}` and `/read/{slug}.{hid}/{lang}/chapter-{n}`, so the
-  title's `hid` outlived the rebuild. It still reads the older `ajax` API, which the site no longer serves.
+  Facts taken: the site's older addresses, `/manga/{slug}.{hid}` and `/read/{slug}.{hid}/{lang}/chapter-{n}`.
 
-## The signature
+## The site's own client, in its page
 
-Every request under `/api/` carries a parameter `vrf`. It is made from the request's path after `/api` and its
-parameters sorted by name, written `name=value` joined by `&` (a list's names numbered: `languages[0]`,
-`languages[1]`), as UTF-8 bytes put through three rounds; in each round every byte becomes
-`table[(byte ^ key[i mod key length] ^ previous output byte) & 255]`, the first "previous" being the round's own
-starting byte; the result is written in URL-safe base64 without padding.
+The API answers only requests its own client made, and both halves of that (the signature, the encoded answers)
+change with the site's builds: an exported signer and plain JSON from `/api` in July 2026; a signer inside an
+obfuscated machine and encoded answers from `/api/v2` in December 2026. This source re-derives none of it. It
+asks the site's own client, in a hidden page of the site (`pages`: `site`, the front page, `run: api`,
+`at: start`, one route `get`).
 
-- **Where it came from:** the algorithm and the three rounds' tables, keys and starting bytes are the site's own
-  client's, as `VrfSigner.kt` (above) records them. The source's code is its own; the values are the site's.
-- **Why it's carried, not asked through a site page:** a request signed here is one request. A site page would load
-  the site's page (its document, scripts and styles, each a request on the sources' session) before it could sign
-  anything, and would have to reach into the site's bundled client to find its signer, which is as tied to the
-  client's build as the tables are. The tables have held since the site's July 2026 rebuild (above). When the site
-  changes them, every request answers 403 and the source fails as `unavailable`: the repair is the new rounds.
+- **Finding the client.** `page.ts` is put in before the page's own scripts. Axios, the site's HTTP library, gives
+  every client it makes its own `interceptors` by plain assignment in its constructor, so a setter for that one name
+  on `Object.prototype` sees each client the page makes, whatever its bundle calls it. The setter is taken away
+  when the page is first asked (it has loaded by then: an exchange is answered only once it has), so the page's
+  own objects are as they'd be. The API's client is the one with a base address and request steps of its own
+  (scored: `/api` in its base first, then its steps).
+- **Asking.** `get` takes `{ path, params }`, a path the source reads (the page refuses any other) and plain values.
+  It checks the client is held first (which sends nothing and may be asked any number of times), then sends once,
+  and answers `{ status, type, data }`: the decoded body, or what an error answer carried. Where no client is held
+  it fails, saying how many clients it saw and what the page is titled, so a page showing the site's check in
+  place of itself is told apart from a client made another way.
+- **What a request costs.** Each exchange is one request at the gate, at the source's pace. The page itself is
+  loaded once a session (about 30 requests on the sources' session: its document, scripts, styles and the
+  pictures and API calls of the front page), and closed when the source closes. The development runner closes the
+  source after every case, so `record` and `live` load it once a case that asks it.
+- **Why a page and not a carried signer (S5.2).** The earlier build carried the `/api/` signer's tables; `/api/`'s
+  chapter ids are numbers, and people's galleries are kept under `/api/v2`'s. `/api/v2`'s signer runs inside an
+  obfuscated machine that changes with the site's builds, and its answers are encoded: carrying both would be a copy
+  of the client, wrong at the site's next build. The page costs a load a session, and keeps working through
+  builds that change the signer or the encoding, as long as the site's client is made by axios.
+- **When it breaks:** `get` failing "the site's API client wasn't found" means the client is no longer made that
+  way; `changed` on an answer means a field moved; every id `not-found` means the ids changed again.
 
 ## Continuity
 
-Today's refs, page keys and kept shapes were read from the site's continuity sheet (not part of this repository).
-Galleries carry the key `mangafire.to` (this package's id), refs `{hid}` for a title, `{hid}~{id}` for a chapter
-and `{hid}~v-{id}` for a volume, and page keys `mangafire://{hid}/{id}/{n}.{ext}` (`continuity.pageKey`).
+Galleries carry the key `mangafire.to`, refs `{hid}` for a title, `{hid}~{id}` for a chapter and `{hid}~v-{id}` for
+a volume, with `/api/v2`'s ids, and page keys `mangafire://{hid}/{id}/{n}.{ext}` (`continuity.pageKey`). This
+source gives the same refs, character for character.
 
+- **Ids.** `/api/v2`'s chapter and volume ids are 5 to 7 letters and digits, and some are digits alone
+  (`29rn4~6030779`, chapter 61 of Firefly Wedding). `today.json`'s form of a stored chapter's ref asks for a letter
+  in the id, so S9.2 fails on those: the form is narrower than the ids galleries are kept under.
 - **Kept shapes.** A title's gallery keeps `{ kind: 'title', titleHid, title }`, a chapter's
-  `{ kind: 'chapter', seriesSourceId, titleHid, chapterId, language, title, chapter }`, where `title` is the API's
-  title with its own names (`title`, `contentRating`, `altTitles`, …) or the earlier names (`name`,
-  `content_rating`, `alt_titles`). An item keeps the first shape, with the API's title as it came. `derive` and
-  `item` read `titleHid` and `title` from either.
-- **Two families of chapter ids.** The site's own pages moved (December 2026) to a newer API of their own
-  (`/api/v2`, answers encoded, signed inside an obfuscated client) whose chapter and volume ids are letters and
-  digits; this source reads the JSON API under `/api/` that the reference still reads, whose ids are numbers.
-  Today's galleries are kept under the newer ids (`{hid}~{letters-and-digits}`) and, older still, under a bare
-  number. So this source's chapter refs are not today's, character for character (S9.2): the title's ref is,
-  and every chapter's gallery is moved.
-- **Moved, never guessed.** No rule turns either older id into the API's, so `moved` answers the series and a
-  match for every gallery kept as today's (`kind: 'chapter'`), whatever its ref: its number, kind and language
-  (the site's code read as the model's), when it was posted (`createdAt`, or `created_at`, seconds or
-  milliseconds: the site kept a release's time through both changes), whether it was the official release
-  (`type`), and, for a bare number, that number as the API's id (`chapterId`, a volume's as `v-` plus the
-  number less 900000000000): the bare numbers are of the site's earlier JSON era, whose ids the API still
-  answers, but nothing proves every one is, so the id only breaks a tie the time didn't. A gallery the list
-  doesn't match stays as it is. A title's gallery (`kind: 'title'`) and the source's own chapters (no `kind`)
-  answer `null`.
-- **Addresses read.** `/title/{hid}-{slug}`, its `/chapter/{id}` and `/volume/{id}` with a number for an id,
-  the older `/title/{hid}-{slug}/{id}-chapter-{n}-{lang}`, and the site's addresses before its rebuild
-  (`/manga/{slug}.{hid}`, `/read/{slug}.{hid}/{lang}/chapter-{n}`, which name no chapter's id and open the
-  title). A `/chapter/` or `/volume/` address with a newer id (letters and digits) opens its title: no answer
-  of the API names that id.
-- **Addresses written.** A chapter's as the reference writes it, `/title/{hid}-{slug}/{id}-chapter-{n}-{lang}`,
-  where what was kept gives its number and language (else `/chapter/{id}`); a volume's `/volume/{id}`; a
-  gallery not yet moved, the site's own page for its newer id. The address forms are several, and a chapter's
-  needs its number and language from what was kept, so `link` and `reads` stay functions: the template `{ref}-{slug}`
-  now fits a title's address, but no template says the rest.
+  `{ kind: 'chapter', seriesSourceId, titleHid, chapterId, language, title, chapter }`, where `title` is the title
+  as it was read: today's API's names (`id`, `alt_titles`, `content_rating`, `has_volumes`, `synopsis_html`), or the
+  camel-cased ones galleries kept (`hid`, `altTitles`, `contentRating`, `hasVolumes`), or the earlier ones (`name`).
+  An item keeps the first shape, with the title as `/api/v2` gave it. `derive` and `item` read every one.
+- **Moved.** A chapter kept under a bare number (1 to 12 digits) is of the site's earlier API, whose ids no answer
+  of today's names and no rule turns into today's; a volume's is 900000000000 plus its id. `moved` answers its
+  series and a match: its number, kind and language, when it was posted (`createdAt` or `created_at`, seconds or
+  milliseconds: the site kept a release's time through both changes), and whether it was the official release
+  (`type`, in `extra`). Since the roster lists one release a number, a fan release kept under a bare number whose
+  number now has an official release matches that one. Every other ref (today's form) answers `null`.
+- **Addresses read.** `/title/{hid}-{slug}`, its `/chapter/{id}` and `/volume/{id}` (today's ids, digits alone
+  among them), the earlier `/title/{hid}-{slug}/{id}-chapter-{n}-{lang}` (opens the series: nothing names its
+  chapter now), and the addresses before the July rebuild (`/manga/{slug}.{hid}`, `/read/{slug}.{hid}/…`, which
+  open the title).
+- **Addresses written.** `/title/{hid}-{slug}` (the slug where what was kept gives it), `/chapter/{id}` and
+  `/volume/{id}` under it, as the site's own pages write them.
 
 ## What's odd
 
-- **Chapters come twice.** Many numbers have an official and an unofficial release, both listed by the site
-  (`type`: `official` or `unofficial`). The source lists both, as the site does, keeps `type` in the
-  chapter's `extra`, and says who released each in `groups` (`Official`, `Unofficial`), as the reference
-  puts `type` in its chapters' scanlator, so the two of a number can be told apart.
-- **Volumes are a list of their own** (`/titles/{hid}/volumes`), in every language at once and in one answer.
-  The roster asks it once, after the last part of the chapters, and keeps the chosen languages' volumes.
+- **Releases.** Many numbers have an official and a fan release (`type`: `official`, `unofficial`). The roster
+  lists one of each number (the owner, 2026-12-12): the official one where there is one, else the newest; `groups`
+  says which (`Official`, `Unofficial`). The site lists a title's chapters by number, highest first, a number's
+  releases together; where a part ends inside a number, its releases wait for the next part (in its cursor), so the
+  choice is made from all of them.
+- **Volumes** are a list of their own (`/titles/{hid}/volumes`), asked a language at a time (without `language`
+  it answers English alone) after every chapter. A volume here gathers its chapters' pages: volume 1 of Firefly
+  Wedding is chapters 1 to 5.1, 283 pages, the same pictures. Its cover is the chapter's `thumbnail`, and each
+  chapter says its volume (`volume`).
 - **Languages.** The site serves a title's chapters one language a request. The source reads the person's
-  languages from its setting (`languages`, English by default); with none chosen, every language the title has.
-  Lists and search ask for titles with chapters in those languages (`languages[]`), as the reference does.
-- **Pictures are on several hosts:** covers on `s.mfcdn.nl`, pages on numbered domains: the recorded answers
-  show `mfcdn1.xyz` and `mfcdn2.xyz` (servers `l1n`, `pw6`, `q73`), so the pages' host is `*.mfcdn#.xyz`.
-- **Covers:** a card takes the poster at the size the site's own cards show (`medium`, 300px wide), an item
-  the full one (`large`).
-- **Cards carry details** (`type`, `status`, `year`, `rank`), so `details` is `inline`. `chapterUpdatedAt` is a
-  relative wording ("1w ago") and is left out; `latestChapter` is a chapter's number, not a count.
-- **Status filter ids** are the site's own (`on_hiatus`, `not_yet_released`).
-- **Orders** are the reference's (`Filters.kt`): `relevance`, `chapter_updated_at` (latest), `views_30d`
-  (popular), `created_at` (the `new` list), `score` (`rated`). It also lists `views_7d`, `views_total`,
-  `follows_total`, `title` and `year`, not declared here: each would need a case of its own.
-- **The chapter list** asks only the chosen languages the title has, where what was kept names them (the
-  title's own languages where none of the chosen is), and asks no volumes where what was kept says the title
-  has none (`hasVolumes`).
-- **Search by tag** finds genres and themes by their ids, from the reference's list of them (`Filters.kt`). A
-  name not in it finds nothing.
-- **Not found** is a 404 with `{"message": "No query results for model …"}`.
+  languages from its setting (`languages`, English by default); with none of them the title has, every language it
+  has. Lists and search ask for titles with chapters in those languages (`languages[]`); a search by a language
+  asks that one alone.
+- **Pictures are on several hosts:** covers on `s.mfcdn.nl`, pages on numbered domains (`l1n.mfcdn2.xyz` here,
+  `mfcdn1.xyz` too before), so the pages' host is `*.mfcdn#.xyz`.
+- **Covers:** a card takes the poster at the size the site's own cards show (`medium`, 300px wide), an item the
+  full one (`large`).
+- **Cards carry details** (`type`, `status`, `content_rating`, `year`, `rank`, `rated_avg`), so `details` is
+  `inline`. A title of `type` `other` has no category. `latest_chapter` is a number, not a count, and is left out.
+- **Item.** `/api/v2` gives the description (`synopsis_html`), alt titles, authors and artists, genres, themes,
+  demographics, formats and the site's own tags (each `{ id, name }`), links (`[{ site, url }]`), the score and
+  its votes (`rating: { average, count }`), follows and rank. It doesn't give a title's view counts, and its list
+  entries give no tags or people.
+- **Lists** are the site's orders: latest (chapter updated), popular (30 days), popular this week, of all time,
+  trending, new (added). 50 titles a part: the site's own pages ask fewer, and it answers 50.
+- **Search** finds by words, by genre, format, theme and demographic (by the ids above), by the site's own tags and
+  by a person (an author for `story`, an artist for `art`), each name looked up by `/tags?keyword=` (one request,
+  kept an hour), and by a language. A name the site doesn't have finds nothing. With no words, relevance is the
+  latest order, as the site's page has it. Several genres or themes chosen are all required (`*_mode=and`), as the
+  site's page asks.
+- **Filters:** genres (and formats) chosen and left out, themes, demographic, type, status, content rating, a first
+  year and a least number of chapters. Their option ids are the names in lower case; the site's ids are in the
+  source.
+- **Not found** is a 404 with `{"message": "No query results for model [App\\Models\\Title] …"}`.
 - **The check.** The site may answer 403 `{"error":"captcha_required"}` (a shape-picking test) and set a
-  `waf_pass` cookie once a person passes it in a browser. The source declares the answer as a `check` sign and
-  sends the sources' session to `mangafire.to`. No reference names the page where a person passes it, so the
-  sign names the site's front page, as the spec says where nothing more is known (the site's own pages ask
-  its API at once, so the front page meets the same check).
+  `waf_pass` cookie once a person passes it in a browser. An answer like that (or a 403 with a page of HTML) is the
+  `check` error; the sign names the site's front page, where the person passes it. A 429 is `throttled`.

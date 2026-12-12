@@ -1,13 +1,14 @@
 // mangafire.to: MangaFire's titles, their chapters and volumes in the person's chosen languages, and their pages,
-// through the JSON API the site's own pages use (`/api/…`), each request signed as the site's client signs it.
+// through the site's current API (`/api/v2`), asked by the site's own client in a hidden page of the site (page.ts):
+// the client signs each request and decodes each answer itself, so nothing of either is carried here.
 import {
   CATEGORIES, category, compact, defineSource, fail, mergePeople, people, plain, seconds, tag, text,
-  type Chapter, type How, type Item, type Json, type Moved, type Part, type Read, type Status,
+  type Chapter, type How, type Item, type Json, type Moved, type Part, type Read, type Status, type TagKind,
 } from '../../lib/index.ts';
 
 const HOME = 'https://mangafire.to';
-const LIST_SIZE = 50;       // titles a list's part, as the reference asks
-const ROSTER_SIZE = 200;    // chapters a request, as the reference asks
+const LIST_SIZE = 50;       // titles a list's part
+const ROSTER_SIZE = 200;    // chapters a request, as the site's own client asks
 // Galleries kept under the oldest form of ref: a chapter's id alone, a volume's as this plus its id.
 const OLD_VOLUME_BASE = 900000000000;
 const RATINGS = ['safe', 'suggestive', 'erotica', 'pornographic'];
@@ -16,178 +17,176 @@ const STATUSES: Record<string, Status> = { releasing: 'ongoing', finished: 'comp
 const RELEASES: Record<string, string> = { official: 'Official', unofficial: 'Unofficial' };
 // The site's codes that aren't the model's.
 const CODES: Record<string, string> = { 'es-la': 'es-419', 'pt-br': 'pt-BR' };
+const SITE_CODES: Record<string, string> = { 'es-419': 'es-la', 'pt-BR': 'pt-br' };
 // Links to other sites, by the site's own key.
 const LINKS: Record<string, string> = { mal: 'MyAnimeList', al: 'AniList', mu: 'MangaUpdates', md: 'MangaDex', mb: 'MangaBaka' };
-// The orders of a list or a search, as the site's parameter.
-const ORDERS: Record<string, string> = {
-  relevance: 'order[relevance]', latest: 'order[chapter_updated_at]', popular: 'order[views_30d]', new: 'order[created_at]',
-  rated: 'order[score]',
+// The orders of a list or a search: the site's field and its direction.
+const ORDERS: Record<string, [string, 'asc' | 'desc']> = {
+  relevance: ['relevance', 'desc'], latest: ['chapter_updated_at', 'desc'], popular: ['views_30d', 'desc'],
+  'popular-week': ['views_7d', 'desc'], 'popular-all': ['views_total', 'desc'], trending: ['trending', 'desc'],
+  new: ['created_at', 'desc'], rated: ['score', 'desc'], followed: ['follows_total', 'desc'], title: ['title', 'asc'],
+  year: ['year', 'desc'],
 };
-// The site's genres and themes by name, as its search finds them (by id). The site's own values, as the reference
-// lists them: a name missing here finds nothing.
-const GENRES: Record<string, number> = {
-  'action': 1, 'adult': 268929, 'adventure': 78, 'avant garde': 3, 'boys love': 4, 'comedy': 5, 'crime': 268921, 'demons': 77,
-  'drama': 6, 'ecchi': 7, 'fantasy': 79, 'girls love': 9, 'gourmet': 10, 'harem': 11, 'hentai': 268930, 'historical': 268922,
-  'horror': 530, 'isekai': 13, 'iyashikei': 531, 'josei': 15, 'kids': 532, 'magic': 539, 'magical girls': 268923,
-  'mahou shoujo': 533, 'martial arts': 534, 'mature': 268931, 'mecha': 19, 'medical': 268924, 'military': 535, 'music': 21,
-  'mystery': 22, 'parody': 23, 'philosophical': 268925, 'psychological': 536, 'reverse harem': 25, 'romance': 26,
-  'school': 73, 'sci-fi': 28, 'seinen': 537, 'shoujo': 30, 'shounen': 31, 'slice of life': 538, 'smut': 268932, 'space': 33,
-  'sports': 34, 'super power': 75, 'superhero': 268926, 'supernatural': 76, 'suspense': 37, 'thriller': 38, 'tragedy': 268927,
-  'vampire': 39, 'wuxia': 268928,
+const LISTS = new Set(['latest', 'popular', 'popular-week', 'popular-all', 'trending', 'new']);
+// The filters that choose any of their options, as the site's parameters.
+const MANY: Record<string, string> = {
+  genre: 'genres_in', 'not-genre': 'genres_ex', theme: 'theme_ids', demographic: 'demographics', type: 'types',
+  status: 'statuses', rating: 'content_ratings',
 };
-const THEMES: Record<string, number> = {
-  'aliens': 268933, 'animals': 268934, 'cooking': 268935, 'crossdressing': 268936, 'delinquents': 268937, 'demons': 268938,
-  'genderswap': 268939, 'ghosts': 268940, 'gyaru': 268941, 'harem': 268942, 'incest': 268943, 'loli': 268944, 'mafia': 268945,
-  'magic': 268946, 'martial arts': 268947, 'military': 268948, 'monster girls': 268949, 'monsters': 268950, 'music': 268951,
-  'ninja': 268952, 'office workers': 268953, 'police': 268954, 'post-apocalyptic': 268955, 'reincarnation': 268956,
-  'reverse harem': 268957, 'samurai': 268958, 'school life': 268959, 'shota': 268960, 'supernatural': 268961,
-  'survival': 268962, 'time travel': 268963, 'traditional games': 268964, 'vampires': 268965, 'video games': 268966,
-  'villainess': 268967, 'virtual reality': 268968, 'zombies': 268969,
+// The site's genres (formats among them: its search takes both as genres), themes and demographics, as its own
+// Browse page finds them (by id), each by the manifest's id for it: its name in lower case, words joined by '-'.
+const GENRES: Record<string, string> = {
+  'action': '1', 'adult': '268929', 'adventure': '78', 'boys-love': '4', 'comedy': '5', 'crime': '268921',
+  'drama': '6', 'ecchi': '7', 'fantasy': '79', 'girls-love': '9', 'hentai': '268930', 'historical': '268922',
+  'horror': '530', 'isekai': '13', 'magical-girls': '268923', 'mature': '268931', 'mecha': '19', 'medical': '268924',
+  'mystery': '22', 'philosophical': '268925', 'psychological': '536', 'romance': '26', 'sci-fi': '28',
+  'slice-of-life': '538', 'smut': '268932', 'sports': '34', 'superhero': '268926', 'thriller': '38',
+  'tragedy': '268927', 'wuxia': '268928',
 };
+const FORMATS: Record<string, string> = {
+  'four-koma': '268970', 'adaptation': '268973', 'anthology': '268971', 'award-winning': '268972',
+  'doujinshi': '268974', 'full-color': '268978', 'long-strip': '268976', 'oneshot': '268975', 'web-comic': '268977',
+};
+const THEMES: Record<string, string> = {
+  'aliens': '268933', 'animals': '268934', 'cooking': '268935', 'crossdressing': '268936', 'delinquents': '268937',
+  'demons': '268938', 'genderswap': '268939', 'ghosts': '268940', 'gyaru': '268941', 'harem': '268942',
+  'incest': '268943', 'loli': '268944', 'mafia': '268945', 'magic': '268946', 'martial-arts': '268947',
+  'military': '268948', 'monster-girls': '268949', 'monsters': '268950', 'music': '268951', 'ninja': '268952',
+  'office-workers': '268953', 'police': '268954', 'post-apocalyptic': '268955', 'reincarnation': '268956',
+  'reverse-harem': '268957', 'samurai': '268958', 'school-life': '268959', 'shota': '268960',
+  'supernatural': '268961', 'survival': '268962', 'time-travel': '268963', 'traditional-games': '268964',
+  'vampires': '268965', 'video-games': '268966', 'villainess': '268967', 'virtual-reality': '268968',
+  'zombies': '268969',
+};
+const DEMOGRAPHICS: Record<string, string> = {
+  'josei': '268919', 'kodomo': '340652', 'seinen': '268920', 'shoujo': '268917', 'shounen': '268918',
+};
+/** A tag's name as the manifest's id for it. */
+const optionId = (name: string) => { const s = name.toLowerCase().replace(/[^a-z0-9]+/g, '-'); return s === '4-koma' ? 'four-koma' : s; };
+const ALL_GENRES: Record<string, string> = { ...GENRES, ...FORMATS };
+// The filters choosing any of their options by the site's id, and the table that says it.
+const BY_ID: Record<string, Record<string, string>> = { genre: ALL_GENRES, 'not-genre': ALL_GENRES, theme: THEMES, demographic: DEMOGRAPHICS };
 
 type Obj = Record<string, unknown>;
-type Params = [string, string | number][];
+type Params = Record<string, string | number | (string | number)[] | Record<string, string>>;
 const isObj = (v: unknown): v is Obj => typeof v === 'object' && v !== null && !Array.isArray(v);
 const asList = (v: unknown): unknown[] => (Array.isArray(v) ? v : []);
 const str = (v: unknown): string | undefined => (typeof v === 'string' && v ? v : typeof v === 'number' && Number.isFinite(v) ? String(v) : undefined);
-const num = (v: unknown): number | undefined => (typeof v === 'number' && Number.isFinite(v) ? v : undefined);
+const num = (v: unknown): number | undefined => {
+  const n = typeof v === 'string' && v.trim() ? Number(v) : v;
+  return typeof n === 'number' && Number.isFinite(n) ? n : undefined;
+};
 const lang = (code: unknown): string | undefined => {
   if (typeof code !== 'string' || !code) return undefined;
   return CODES[code.toLowerCase()] ?? code.toLowerCase();
 };
-/** The first of several names a value has gone by (today's answers, and the site's earlier API's). */
+/** The first of several names a value has gone by (today's answers, and the site's earlier APIs'). */
 const either = (o: Obj, ...names: string[]): unknown => names.map((n) => o[n]).find((v) => v !== undefined && v !== null);
-
-// ── The signature ──
-// Every request to `/api/` carries `vrf`: the path after `/api` and its parameters, sorted by name (a list's names
-// numbered `[0]`, `[1]`, …), put through three rounds of a byte table chained with a key, then written in URL-safe
-// base64. The rounds' tables, keys and first bytes are the site's client's own (NOTES.md says where from).
-const ROUNDS: [table: string, key: string, first: number][] = [
-  ['yINlmUNho8VYJT+ibTIP+9ESiULpVEtMOoD6U6lRE0R/xwXo/Xp9NrUgC4cw/Lmo33vUyjUE40kUoEWIr/fxfNNcq2s79ShQ5NhNrFnJ4hXPwOu/SuXzIbuTQKGFvfm08E9jvCfqAtoDqvQq3dVWPQFmJjgvkISBeXY3BgANR+yVnjGbcxZ47d6kLNfZPIayTq3/YGySb1KuVZodWp/WGNAO5pfMcpaK53Hhs0allBszaMaxuouOwdxbwgxIw6YunSsXjI05Yi0j9j4eHKfSXR8Ifo/Od+8iamRfCXTyvm7NGRGYdcQ0ywcK/u6RXhrbcCm4t2eCtrDgQVecJGkQ+A==',
-    '0Ec58JOY3uBzJK9m3zqIOpdlF7UFiax9DmA=', 0x5a],
-  ['IUFltCxD3Oc2cwCgkJffthaOg9cgPUb0LgW6H/VtfcF0kc5F25t+aWj6JH9VOhOaY0rAFdUxlDnl5BLNvwEJvQtP5qcw7vdb/K+chnbwnspSHT8mz5lqwz41TezG0hkO06FTjJZhsyNuFLDpD2ZZxQj/QIRcF90zpmQ7Byu483WsQqUE0C342HL+JXngRB6fRzxRyVTaKu83h7UYTJ0QMt6ixFh6S3F8gqkKwrGTL3jHNBsD45UnifK8+RGtishQV2K3rujLKEkiZxpr2dYcudFW4oFsDKhad3CLBvuyTqsCo4B7mL5IKQ1vXo/MOOvq1I1d8ar9X6Ttu5KF4fZgiA==',
-    'AAdjb1iPY8CiDmq9H34tKTBF8a3oDQ==', 0x35],
-  ['NQHlu1/wVO5EmkwQymF810qqY2xG1k2obcas4Z9mCsPEIFl9pRIjFxbJ7ybMHbBckT5Ton85E0FOeHezbh/mjlEYpmpnlXOS8dgrqeq2KfxImTh1YK9y0PeMNhzA1OQzSY9brYOJq/l2QnE/hwOeZIhPixVSKIUlDb5vLcH6RWKxkIEMuP0bDwIqQ71AJJaEaMJL7A6YtyIwoRT+L5v4aZzodN/0+3nOGsfblFjgxSfPzVDjNFeNl5P26+kEC/8AHgdrpAbt3hHz3HrRN1Y6e+JHgF7ncFWnoF0y3THL1S71WgWGCa6KtSzTCCG58n68nTyj2T3Sshk7utqCtMi/ZQ==',
-    'DELOJgPsVaCcblDtTGMdHzM=', 0xba],
-];
-const bytesOf = (b64: string) => Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
-
-function signature(said: string): string {
-  let data = new TextEncoder().encode(said);
-  for (const [tableText, keyText, first] of ROUNDS) {
-    const table = bytesOf(tableText), key = bytesOf(keyText);
-    const out = new Uint8Array(data.length);
-    let before = first;
-    for (let i = 0; i < data.length; i++) {
-      before = table[(data[i]! ^ key[i % key.length]! ^ before) & 0xff]!;
-      out[i] = before;
-    }
-    data = out;
-  }
-  let binary = '';
-  for (const byte of data) binary += String.fromCharCode(byte);
-  return btoa(binary).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+/** A list's answer: its entries, and whether the site has more after them. */
+function listed(body: unknown): { list: Obj[]; more: boolean } {
+  const list = isObj(body) ? either(body, 'data', 'items') : undefined;
+  if (!Array.isArray(list)) return fail('changed', 'a list has no entries');
+  const meta = isObj(body) && isObj(body.meta) ? body.meta : {};
+  const last = num(either(meta, 'last_page', 'lastPage')), page = num(meta.page);
+  const more = either(meta, 'has_more', 'hasNext') ?? (last !== undefined && page !== undefined ? page < last : false);
+  return { list: list.filter(isObj), more: more === true && list.length > 0 };
 }
-
-/** The address of an API path with its parameters, sorted by name, and its signature last. */
-function api(path: string, params: Params = []): string {
-  const sorted = params.map(([k, v]): [string, string] => [k, String(v)]).sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
-  let last = '';
-  let n = 0;
-  const said = sorted.map(([key, value]) => {
-    if (!key.endsWith('[]')) return `${key}=${value}`;
-    if (key !== last) n = 0;
-    last = key;
-    return `${key.replace('[]', `[${n++}]`)}=${value}`;
-  });
-  const q = new URLSearchParams(sorted);
-  q.append('vrf', signature(`${path}${said.length ? `?${said.join('&')}` : ''}`));
-  return `${HOME}/api${path}?${q.toString()}`;
-}
+/** A body's one value (`{ data }`), or the body itself. */
+const one = (body: unknown): unknown => (isObj(body) && 'data' in body ? body.data : body);
 
 // ── A title ──
 
-/** The poster at its full size (an item's), or at the size the site's own cards show (`card`: 300px wide). */
+/** The poster at its full size (an item's), or at the size the site's own cards show (`card`). */
 function cover(p: unknown, card = false): string | undefined {
   if (!isObj(p)) return undefined;
   return card ? str(p.medium) ?? str(p.large) ?? str(p.small) : str(p.large) ?? str(p.medium) ?? str(p.small);
 }
 const kindOf = (type: unknown) => category(typeof type === 'string' ? type : undefined, CATEGORIES);
 const statusOf = (s: unknown) => (typeof s === 'string' && Object.hasOwn(STATUSES, s) ? STATUSES[s] : undefined);
-const names = (list: unknown) => asList(list).filter(isObj).map((e) => text(e.title));
-const tagsOf = (list: unknown, kind: 'genre' | 'theme' | 'demographic' | 'format' | 'tag') => asList(list).filter(isObj).map((e) => tag(kind, e.title));
+const names = (list: unknown) => asList(list).filter(isObj).map((e) => text(either(e, 'name', 'title')));
+const tagsOf = (list: unknown, kind: TagKind) => asList(list).filter(isObj).map((e) => tag(kind, either(e, 'name', 'title')));
+const yearOf = (t: Obj) => { const year = num(t.year); return year ? { start: year } : undefined; };
+const ratingOf = (t: Obj) => { const r = str(either(t, 'content_rating', 'contentRating')); return r && RATINGS.includes(r) ? r : undefined; };
 
 /** A card, from what a list gives of a title. */
 function cardOf(t: unknown): Item {
   if (!isObj(t)) return fail('changed', 'a title isn\'t as expected');
-  const ref = str(t.hid);
-  const title = text(t.title);
+  const ref = str(either(t, 'hid', 'id'));
+  const title = text(either(t, 'title', 'name'));
   if (!ref || !title) return fail('changed', 'a title has no id or no name');
-  const year = num(t.year);
   return compact<Item>({
-    ref, title, cover: cover(t.poster, true), category: kindOf(t.type), status: statusOf(t.status),
-    years: year ? { start: year } : undefined,
-    stats: num(t.rank) ? { rank: num(t.rank) } : undefined,
+    ref, title, cover: cover(t.poster, true), category: kindOf(t.type), rating: ratingOf(t), status: statusOf(t.status),
+    years: yearOf(t), stats: compact({ score: num(t.rated_avg) || undefined, rank: num(t.rank) }),
   });
 }
 
-/** The item a title says, as the API gives it today or as a gallery kept it (the earlier API's names too). */
+/** The item a title says, as the API gives it today or as a gallery kept it (earlier names too). */
 function itemOf(t: Obj): Item {
-  const ref = str(t.hid);
+  const ref = str(either(t, 'hid', 'id'));
   const title = text(either(t, 'title', 'name'));
   if (!ref || !title) return fail('changed', 'a title has no id or no name');
-  const altTitles = [...new Set(asList(either(t, 'altTitles', 'alt_titles')).map(text))]
+  const altTitles = [...new Set(asList(either(t, 'alt_titles', 'altTitles')).map(text))]
     .filter((alt): alt is string => !!alt && alt !== title).map((alt) => ({ text: alt }));
-  const links = isObj(t.links) ? Object.entries(t.links).flatMap(([key, url]) => {
-    const site = LINKS[key], address = typeof url === 'string' && url.startsWith('https://') ? url : undefined;
+  // Links: a list of `{ site, url }` today, by the site's key; an object of them by key in the earlier API's.
+  const linked = Array.isArray(t.links) ? t.links.filter(isObj).map((l): [unknown, unknown] => [l.site, l.url])
+    : isObj(t.links) ? Object.entries(t.links) : [];
+  const links = linked.flatMap(([key, url]) => {
+    const site = typeof key === 'string' ? LINKS[key] : undefined, address = typeof url === 'string' && url.startsWith('https://') ? url : undefined;
     return site && address ? [{ site, url: address }] : [];
-  }) : [];
-  const rating = str(either(t, 'contentRating', 'content_rating'));
-  const year = num(t.year);
-  const score = num(t.rating), votes = num(t.ratingCount), favourites = num(t.follows), rank = num(t.rank);
+  });
+  // The score out of 10 and its votes: `rating: { average, count }` today, `rating` and `ratingCount` before.
+  const rated = isObj(t.rating) ? t.rating : {};
+  const score = num(either(rated, 'average')) ?? num(either(t, 'rated_avg', 'rating'));
+  const votes = num(either(rated, 'count')) ?? num(t.ratingCount);
+  const favourites = num(t.follows), rank = num(t.rank);
   return compact<Item>({
     ref,
     title,
     altTitles,
-    description: plain(str(t.synopsisHtml)),
+    description: plain(str(either(t, 'synopsis_html', 'synopsisHtml', 'synopsis', 'description'))),
     cover: cover(t.poster),
     people: mergePeople(people(names(t.authors), ['story']), people(names(t.artists), ['art'])),
     tags: [...tagsOf(t.genres, 'genre'), ...tagsOf(t.themes, 'theme'), ...tagsOf(t.demographics, 'demographic'),
       ...tagsOf(t.formats, 'format'), ...tagsOf(t.tags, 'tag')].filter((x) => x !== undefined),
     category: kindOf(t.type),
-    rating: rating && RATINGS.includes(rating) ? rating : undefined,
+    rating: ratingOf(t),
     status: statusOf(t.status),
-    years: year ? { start: year } : undefined,
+    years: yearOf(t),
     links,
     stats: compact({ score: votes ? score : undefined, votes, favourites, rank }),
   });
 }
 
 /** What an item keeps: today's galleries' own shape, the title as the API gave it. */
-const keptOf = (t: Obj): Json => ({ kind: 'title', titleHid: str(t.hid)!, title: t as Json });
+const keptOf = (t: Obj): Json => ({ kind: 'title', titleHid: str(either(t, 'hid', 'id'))!, title: t as Json });
 const titled = (t: Obj): Item => ({ ...itemOf(t), extra: keptOf(t) });
+/** The site's language codes a title has chapters in, as it or a gallery kept them. */
+const languagesOf = (t: unknown): string[] => (isObj(t) ? asList(t.languages).filter((x): x is string => typeof x === 'string').map((c) => SITE_CODES[c] ?? c.toLowerCase()) : []);
 
 // ── A chapter ──
 
-function chapterOf(hid: string, slug: string | undefined, c: unknown): Chapter {
-  if (!isObj(c) || str(c.id) === undefined) return fail('changed', 'a chapter isn\'t as expected');
-  const id = str(c.id)!;
+const isOfficial = (c: Obj) => String(c.type ?? '').toLowerCase() === 'official';
+const postedOf = (c: Obj) => num(either(c, 'created_at', 'createdAt'));
+
+function chapterOf(hid: string, slug: string | undefined, c: Obj): Chapter {
+  const id = str(c.id);
+  if (!id) return fail('changed', 'a chapter has no id');
   const number = num(c.number);
-  const language = lang(c.language);
   const release = typeof c.type === 'string' ? RELEASES[c.type] : undefined;
   return compact<Chapter>({
     ref: `${hid}~${id}`,
     number,
+    volume: num(c.volume),
     title: text(c.name),
-    posted: seconds(num(c.createdAt)),
+    posted: seconds(postedOf(c)),
     groups: release ? [release] : undefined,
-    language,
+    language: lang(c.language),
     extra: compact({ titleHid: hid, chapterId: id, slug, number, language: str(c.language), type: str(c.type) }) as Json,
   });
 }
 
-function volumeOf(hid: string, slug: string | undefined, v: unknown): Chapter {
-  if (!isObj(v) || str(v.id) === undefined) return fail('changed', 'a volume isn\'t as expected');
+function volumeOf(hid: string, slug: string | undefined, v: Obj): Chapter {
+  if (!str(v.id)) return fail('changed', 'a volume has no id');
   const id = `v-${str(v.id)}`;
   return compact<Chapter>({
     ref: `${hid}~${id}`,
@@ -195,8 +194,25 @@ function volumeOf(hid: string, slug: string | undefined, v: unknown): Chapter {
     number: num(v.number),
     title: text(v.name),
     language: lang(v.language),
+    thumbnail: str(v.poster_url),
     extra: compact({ titleHid: hid, chapterId: id, slug, number: num(v.number), language: str(v.language), kind: 'volume' }) as Json,
   });
+}
+
+/**
+ * One release of each number (the owner's choice, 2026-12-12, as today's galleries were made): the official one
+ * where there is one, else the newest. A chapter with no number is its own. In the order they came.
+ */
+function oneOfEach(list: Obj[]): Obj[] {
+  const picked = new Map<string, Obj>();
+  for (const c of list) {
+    const n = num(c.number);
+    const key = n === undefined ? `id:${String(c.id)}` : `n:${n}`;
+    const was = picked.get(key);
+    if (!was || (isOfficial(c) && !isOfficial(was)) || (isOfficial(c) === isOfficial(was) && (postedOf(c) ?? 0) > (postedOf(was) ?? 0))) picked.set(key, c);
+  }
+  const chosen = new Set(picked.values());
+  return list.filter((c) => chosen.has(c));
 }
 
 // ── Refs and addresses ──
@@ -211,38 +227,33 @@ const slugIn = (kept: Json | undefined): string | undefined => {
   return str(kept.slug) ?? (isObj(kept.title) ? str(kept.title.slug) : undefined);
 };
 
-// A chapter's page is written as the reference writes it, `{id}-chapter-{number}-{language}` (the site's code for
-// the language), where what was kept says its number and language; a volume's is `volume/{id}`. A gallery still
-// kept under the site's own newer id (not yet moved) links to the page the site gives that id.
+// A title's page is `/title/{hid}-{slug}` (the slug where what was kept says it), a chapter's `/chapter/{id}` under
+// it, a volume's `/volume/{id}`, as the site's own pages write them.
 function linkOf(ref: string, kept?: Json): string | null {
   const { hid, id } = partsOf(ref);
   if (!/^[A-Za-z0-9]+$/.test(hid) || (id !== undefined && !/^(?:v-)?[A-Za-z0-9]+$/.test(id))) return null;
   const slug = slugIn(kept);
   const title = `${HOME}/title/${hid}${slug ? `-${slug}` : ''}`;
   if (!id) return title;
-  if (id.startsWith('v-')) return `${title}/volume/${id.slice(2)}`;
-  const k = isObj(kept) ? kept : {};
-  const number = num(k.number), code = str(k.language);
-  return number !== undefined && code && /^\d+$/.test(id) ? `${title}/${id}-chapter-${number}-${code}` : `${title}/chapter/${id}`;
+  return id.startsWith('v-') ? `${title}/volume/${id.slice(2)}` : `${title}/chapter/${id}`;
 }
 
 function readsOf(address: string): Read | null {
   const url = URL.parse(address);
   if (!url || !/^(?:www\.)?mangafire\.to$/i.test(url.hostname)) return null;
   const [first, second, third, fourth] = url.pathname.split('/').filter(Boolean).map(decodeURIComponent);
-  // /title/{hid}-{slug}[/chapter/{id} | /volume/{id} | /{id}-chapter-{n}-{lang}]
+  // /title/{hid}-{slug}[/chapter/{id} | /volume/{id} | /{number id}-chapter-{n}-{lang}]
   if (first === 'title' && second) {
     const hid = /^([A-Za-z0-9]+)(?:-|$)/.exec(second)?.[1];
     if (!hid) return null;
     if (!third) return { ref: hid };
-    // The API's ids are numbers. The site's own pages now name a chapter or a volume by an id of letters and
-    // digits that no answer of the API gives: such an address opens its series.
+    // Today's ids are letters and digits (some digits alone), as the site's own pages write them.
     if ((third === 'chapter' || third === 'volume') && fourth) {
-      if (!/^\d+$/.test(fourth)) return /^[A-Za-z0-9]+$/.test(fourth) ? { ref: hid } : null;
-      return { ref: hid, chapter: `${hid}~${third === 'volume' ? 'v-' : ''}${fourth}` };
+      return /^[A-Za-z0-9]+$/.test(fourth) ? { ref: hid, chapter: `${hid}~${third === 'volume' ? 'v-' : ''}${fourth}` } : null;
     }
-    const older = /^(\d+)-chapter-/.exec(third);
-    return older ? { ref: hid, chapter: `${hid}~${older[1]}` } : null;
+    // A reader's address of the site's earlier ids (`/{id}-chapter-{n}-{lang}`): nothing names its chapter now, so it
+    // opens its series.
+    return /^\d+-chapter-/.test(third) ? { ref: hid } : null;
   }
   // The site's addresses before its rebuild: /manga/{slug}.{hid} and /read/{slug}.{hid}/{lang}/chapter-{n}.
   if ((first === 'manga' || first === 'read') && second) {
@@ -255,10 +266,19 @@ function readsOf(address: string): Read | null {
 // ── The calls ──
 
 export default defineSource((h) => {
-  const json = async (url: string, see?: number[]): Promise<{ status: number; body: Obj }> => {
-    const answer = await h.fetch(url, { as: 'json', headers: { accept: 'application/json' }, ...(see ? { see } : {}) });
-    if (!isObj(answer.json)) return fail('changed', 'the API\'s answer isn\'t an object');
-    return { status: answer.status, body: answer.json };
+  /** One request of the site's API, made by its own client in its page: the decoded body of a 2xx answer. */
+  const api = async (path: string, params: Params = {}): Promise<unknown> => {
+    const answer = await h.page('site', 'get', { path, params } as Json);
+    if (!isObj(answer) || typeof answer.status !== 'number') return fail('changed', 'the site\'s page answered nothing that can be read');
+    const { status, data } = answer;
+    if (status >= 200 && status < 300 && data !== null && data !== undefined) return data;
+    const said = isObj(data) ? String(either(data, 'error', 'message') ?? '') : typeof data === 'string' ? data.slice(0, 200) : '';
+    if (status === 403 && (/captcha|challenge|verif/i.test(said) || /html/i.test(String(answer.type ?? '')))) {
+      return fail('check', 'the site asks for its check to be passed in its page');
+    }
+    if (status === 429) return fail('throttled', 'the site asks for fewer requests');
+    if (status === 404) return fail('not-found', said || 'the site has no such thing');
+    return fail('unavailable', `the site's API answered ${status}`);
   };
   const languages = async (): Promise<string[]> => {
     const chosen = await h.setting('languages');
@@ -266,41 +286,73 @@ export default defineSource((h) => {
   };
   const titles = async (params: Params, next: Json): Promise<Part<Item>> => {
     const page = typeof next === 'number' ? next : 1;
-    const chosen = (await languages()).map((l): [string, string] => ['languages[]', l]);
-    const { body } = await json(api('/titles', [...params, ...chosen, ['page', page], ['limit', LIST_SIZE]]));
-    if (!Array.isArray(body.items)) return fail('changed', 'a list has no items');
-    const more = isObj(body.meta) && body.meta.hasNext === true;
-    return { items: body.items.map(cardOf), next: more ? page + 1 : null };
+    const { list, more } = listed(await api('/titles', { ...params, page, limit: LIST_SIZE }));
+    return { items: list.map(cardOf), next: more ? page + 1 : null };
   };
   const title = async (hid: string): Promise<Obj> => {
-    const { status, body } = await json(api(`/titles/${hid}`), [404]);
-    if (status === 404 || !isObj(body.data)) return fail('not-found', 'no such title');
-    return body.data;
+    const t = one(await api(`/titles/${hid}`));
+    if (!isObj(t)) return fail('not-found', 'no such title');
+    return t;
+  };
+  /** The site's id of a tag or a person by its name, of the kind wanted: from its own lookup, kept a while. */
+  const lookup = async (name: string, kind: 'tag' | 'author' | 'artist'): Promise<string | undefined> => {
+    const key = `${kind}:${name}`;
+    const kept = await h.cache.get(key);
+    if (typeof kept === 'string') return kept || undefined;
+    const rows = asList(one(await api('/tags', kind === 'tag' ? { type: 'tag', keyword: name } : { keyword: name })));
+    const found = rows.filter(isObj).find((r) => r.type === kind && String(r.name ?? '').toLowerCase() === name);
+    const id = found ? str(found.id) : undefined;
+    await h.cache.set(key, id ?? '', 3600);
+    return id;
+  };
+
+  /**
+   * The site's title list as its own Browse page asks it: the words (`keyword`), the filters, tags, people and language
+   * chosen, by the site's ids, and an order (`kind`, a list's own, where none is chosen). A name the site doesn't have
+   * finds nothing.
+   */
+  const browse = async (query: string, how: How | undefined, kind: string | undefined, next: Json): Promise<Part<Item>> => {
+    const params: Params = {};
+    const words = text(query);
+    if (words) params.keyword = words.slice(0, 200);
+    const add = (param: string, id: string) => { const was = (params[param] ?? []) as string[]; if (!was.includes(id)) params[param] = [...was, id]; };
+    for (const [filter, param] of Object.entries(MANY)) {
+      for (const value of asList(how?.filters?.[filter])) {
+        const id = BY_ID[filter] ? BY_ID[filter][String(value)] : String(value);
+        if (id !== undefined) add(param, id);
+      }
+    }
+    const year = num(how?.filters?.year), least = num(how?.filters?.chapters);
+    if (year && Number.isInteger(year)) params.year_from = year;
+    if (least && Number.isInteger(least)) params.min_chap = least;
+    for (const t of how?.tags ?? []) {
+      const name = optionId(t.name);
+      const id = t.kind === 'genre' || t.kind === 'format' ? ALL_GENRES[name] : t.kind === 'theme' ? THEMES[name]
+        : t.kind === 'demographic' ? DEMOGRAPHICS[name] : await lookup(t.name.toLowerCase(), 'tag');
+      if (id === undefined) return { items: [], next: null };
+      add(t.kind === 'theme' ? 'theme_ids' : t.kind === 'demographic' ? 'demographics' : 'genres_in', id);
+    }
+    for (const p of how?.people ?? []) {
+      const id = await lookup(p.name.toLowerCase(), p.role === 'art' ? 'artist' : 'author');
+      if (id === undefined) return { items: [], next: null };
+      add(p.role === 'art' ? 'artists' : 'authors', id);
+    }
+    // As the site's own page asks: every genre chosen, not any.
+    if (asList(params.genres_in).length > 1 || asList(params.genres_ex).length) params.genres_mode = 'and';
+    if (asList(params.theme_ids).length > 1) params.theme_mode = 'and';
+    // (Relevance ranks words: with none, the site's own order is the latest.)
+    const sort = how?.sort && ORDERS[how.sort] ? how.sort : kind ?? (words ? 'relevance' : 'latest');
+    const order = ORDERS[sort === 'relevance' && !words ? 'latest' : sort]!;
+    params.order = { [order[0]]: order[1] };
+    // Titles with chapters in the language asked, else in the person's.
+    const chosen = how?.language ? [SITE_CODES[how.language] ?? how.language.toLowerCase()] : await languages();
+    if (chosen.length) params.languages = chosen;
+    return titles(params, next);
   };
 
   return {
-    list: async (kind, next) => {
-      const order = kind === 'popular' || kind === 'latest' || kind === 'new' ? ORDERS[kind]! : fail('changed', `there is no list "${kind}"`);
-      return titles([[order, 'desc']], next);
-    },
-
-    search: async (query, next, how?: How) => {
-      const params: Params = [];
-      const q = text(query);
-      if (q) params.push(['keyword', q]);
-      for (const value of asList(how?.filters?.type)) params.push(['types[]', String(value)]);
-      for (const value of asList(how?.filters?.status)) params.push(['statuses[]', String(value)]);
-      for (const value of asList(how?.filters?.rating)) params.push(['content_rating[]', String(value)]);
-      for (const t of how?.tags ?? []) {
-        const name = t.name.toLowerCase();
-        const id = t.kind === 'genre' ? GENRES[name] : t.kind === 'theme' ? THEMES[name] : undefined;
-        // A tag the site doesn't have finds nothing.
-        if (id === undefined) return { items: [], next: null };
-        params.push([t.kind === 'genre' ? 'genres_in[]' : 'theme_ids[]', id]);
-      }
-      params.push([ORDERS[how?.sort ?? 'relevance'] ?? ORDERS.relevance!, 'desc']);
-      return titles(params, next);
-    },
+    list: async (kind, next, how?: How) => (LISTS.has(kind) ? browse('', how, kind, next) : fail('changed', `there is no list "${kind}"`)),
+    search: async (query, next, how?: How) => browse(query, how, undefined, next),
 
     item: async (ref, kept) => {
       // A gallery kept under an older ref, or a chapter's, names its title in what it kept.
@@ -310,39 +362,47 @@ export default defineSource((h) => {
       return titled(await title(hid));
     },
 
-    chapters: async (ref, next, kept) => {
+    chapters: async (ref, next, kept): Promise<Part<Chapter>> => {
       const { hid } = partsOf(ref);
       const slug = slugIn(kept);
-      const at = isObj(next) ? next : { l: 0, p: 1 };
+      const at = isObj(next) ? next : {};
       const l = typeof at.l === 'number' ? at.l : 0, p = typeof at.p === 'number' ? at.p : 1;
       // The person's languages that the title has, where what was kept names the title's (a request less for each
       // it lacks); none of them, or none chosen, every language the title has.
-      const had = (isObj(kept) && isObj(kept.title) ? asList(kept.title.languages) : []).filter((x): x is string => typeof x === 'string');
+      const t = isObj(kept) && isObj(kept.title) ? kept.title : {};
+      const had = languagesOf(t);
       let chosen = await languages();
       if (had.length) chosen = chosen.filter((c) => had.includes(c));
-      if (!chosen.length) chosen = had.length ? had : asList((await title(hid)).languages).filter((x): x is string => typeof x === 'string');
+      if (!chosen.length) chosen = had.length ? had : languagesOf(await title(hid));
+      // Volumes the site releases whole, in each chosen language, after every chapter: asked unless what was kept
+      // says the title has none.
+      const volumes = async (l: number, p: number): Promise<Part<Chapter>> => {
+        if (either(t, 'has_volumes', 'hasVolumes') === false || !chosen[l]) return { items: [], next: null };
+        const { list, more } = listed(await api(`/titles/${hid}/volumes`, { language: chosen[l]!, page: p, limit: ROSTER_SIZE }));
+        const items = list.map((v) => volumeOf(hid, slug, v));
+        return { items, next: more ? { v: true, l, p: p + 1 } : l + 1 < chosen.length ? { v: true, l: l + 1, p: 1 } : null };
+      };
+      if (at.v === true) return volumes(l, p);
       const language = chosen[l];
       if (!language) return { items: [], next: null };
-      const { body } = await json(api(`/titles/${hid}/chapters`, [['language', language], ['sort', 'number'], ['order', 'desc'], ['page', p], ['limit', ROSTER_SIZE]]), [404]);
-      if (!Array.isArray(body.items)) return fail('not-found', 'no such title');
-      const items = body.items.map((c) => chapterOf(hid, slug, c));
-      if (isObj(body.meta) && body.meta.hasNext === true) return { items, next: { l, p: p + 1 } };
+      const { list, more } = listed(await api(`/titles/${hid}/chapters`, { language, page: p, limit: ROSTER_SIZE }));
+      // The site lists a title's chapters by number, its releases of one number together. Where a part ends inside a
+      // number, its releases wait for the next part, so one of them is chosen from all.
+      const releases = [...asList(at.held).filter(isObj), ...list];
+      const end = more ? releases.findLastIndex((c) => num(c.number) !== num(releases.at(-1)!.number)) + 1 : releases.length;
+      const items = oneOfEach(releases.slice(0, end)).map((c) => chapterOf(hid, slug, c));
+      if (more) return { items, next: { l, p: p + 1, held: releases.slice(end) as Json } };
       if (l + 1 < chosen.length) return { items, next: { l: l + 1, p: 1 } };
-      // Volumes the site releases whole, in the chosen languages, after every chapter: asked unless what was kept
-      // says the title has none.
-      if (isObj(kept) && isObj(kept.title) && kept.title.hasVolumes === false) return { items, next: null };
-      const { body: volumes } = await json(api(`/titles/${hid}/volumes`));
-      const wanted = new Set(chosen);
-      const whole = asList(volumes.items).filter((v) => isObj(v) && wanted.has(String(v.language))).map((v) => volumeOf(hid, slug, v));
-      return { items: [...items, ...whole], next: null };
+      const whole = await volumes(0, 1);
+      return { items: [...items, ...whole.items], next: whole.next };
     },
 
     pages: async (ref) => {
       const { id } = partsOf(ref);
-      if (!id || !/^(?:v-)?\d+$/.test(id)) return fail('not-found', 'not a chapter\'s ref');
-      const { status, body } = await json(api(id.startsWith('v-') ? `/volumes/${id.slice(2)}` : `/chapters/${id}`), [404]);
-      if (status === 404 || !isObj(body.data)) return fail('not-found', 'no such chapter');
-      const pages = asList(body.data.pages).filter(isObj).map((p) => {
+      if (!id || !/^(?:v-)?[A-Za-z0-9]+$/.test(id)) return fail('not-found', 'not a chapter\'s ref');
+      const got = one(await api(id.startsWith('v-') ? `/volumes/${id.slice(2)}` : `/chapters/${id}`));
+      if (!isObj(got)) return fail('not-found', 'no such chapter');
+      const pages = asList(isObj(got.pages) ? either(got.pages, 'data', 'items') : got.pages).filter(isObj).map((p) => {
         const url = str(p.url);
         if (!url?.startsWith('https://')) return fail('changed', 'a page has no address');
         const width = num(p.width), height = num(p.height);
@@ -354,7 +414,7 @@ export default defineSource((h) => {
 
     derive: (kept) => {
       const t = isObj(kept) && isObj(kept.title) ? kept.title : null;
-      if (!t || !str(t.hid)) return fail('changed', 'nothing kept to read a title from');
+      if (!t || !str(either(t, 'hid', 'id'))) return fail('changed', 'nothing kept to read a title from');
       return titled(t);
     },
 
@@ -366,29 +426,24 @@ export default defineSource((h) => {
 });
 
 // ── Galleries kept under another form of ref ──
-// Today's galleries keep `{ kind: 'chapter', titleHid, chapterId, language, chapter }` (NOTES.md, Continuity), and
-// are under one of two refs this source never gives: a bare number (a chapter's id in the site's earlier form, a
-// volume's past OLD_VOLUME_BASE), or `{hid}~{id}` with an id of letters and digits that the site's own pages use
-// now and its API answers nowhere. Neither turns into the API's id by a rule, so the gallery is found in its
+// Galleries kept since the site's current ids are under this source's own refs (`{hid}~{id}`, `{hid}~v-{id}`):
+// they stay. Older ones are kept under a bare number, a chapter's id of the site's earlier API (a volume's past
+// OLD_VOLUME_BASE), which no answer of today's names and no rule turns into today's id. Their galleries keep
+// `{ kind: 'chapter', titleHid, language, chapter }` (NOTES.md, Continuity), so such a gallery is found in its
 // series' list in its language: by its number and kind, then the time it was posted (which the site kept), then
-// the API's id where the bare number may be it, and whether it is the official release. The source's own
-// chapters keep no `kind: 'chapter'`, and a title's ref is the same in every form.
+// whether it was the official release.
 function movedOf(ref: string, kept: Json): Moved | null {
-  if (!isObj(kept) || kept.kind !== 'chapter') return null;
+  if (!/^\d{1,12}$/.test(ref) || !isObj(kept) || kept.kind !== 'chapter') return null;
   const hid = str(kept.titleHid);
   const c = isObj(kept.chapter) ? kept.chapter : {};
-  const number = typeof c.number === 'string' && c.number.trim() ? Number(c.number) : num(c.number);
-  if (!hid || number === undefined || !Number.isFinite(number)) return null;
-  const old = /^\d{1,12}$/.test(ref) ? Number(ref) : undefined;
-  const id = partsOf(ref).id ?? '';
-  const volume = old !== undefined ? old >= OLD_VOLUME_BASE : id.startsWith('v-') || c.kind === 'volume';
+  const number = num(c.number);
+  if (!hid || number === undefined) return null;
+  const volume = Number(ref) >= OLD_VOLUME_BASE;
   const language = lang(either(kept, 'language') ?? c.language);
-  const extra: Record<string, Json> = {};
-  if (old !== undefined) extra.chapterId = volume ? `v-${old - OLD_VOLUME_BASE}` : String(old);
-  if (!volume && typeof c.type === 'string' && c.type) extra.type = c.type;
   const posted = volume ? undefined : seconds(num(either(c, 'createdAt', 'created_at')));
+  const type = !volume && typeof c.type === 'string' && c.type ? c.type : undefined;
   return {
     series: hid,
-    match: compact({ number, kind: volume ? 'volume' as const : undefined, language, posted, extra: Object.keys(extra).length ? extra : undefined }),
+    match: compact({ number, kind: volume ? 'volume' as const : undefined, language, posted, extra: type ? { type } : undefined }),
   };
 }
