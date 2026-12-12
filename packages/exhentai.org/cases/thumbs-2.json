@@ -7,9 +7,12 @@
       "token": "5a39ee0803"
     }
   ],
-  "asks": [],
+  "asks": [
+    "get-exhentai-org-g-4398330-5a39ee0803-bef86f3e"
+  ],
   "proves": [
     "S3.10"
   ],
-  "signedIn": true
+  "signedIn": true,
+  "gives": "thumbs-2.answer.json"
 }

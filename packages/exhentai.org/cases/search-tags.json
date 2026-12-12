@@ -25,10 +25,14 @@
       }
     }
   ],
-  "asks": [],
+  "asks": [
+    "get-exhentai-org-c1a72eed",
+    "post-exhentai-org-api-php-33345b47"
+  ],
   "proves": [
     "S3.4",
     "S3.5"
   ],
-  "signedIn": true
+  "signedIn": true,
+  "gives": "search-tags.answer.json"
 }

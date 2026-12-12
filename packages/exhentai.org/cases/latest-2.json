@@ -4,9 +4,13 @@
     "latest",
     "4398306"
   ],
-  "asks": [],
+  "asks": [
+    "get-exhentai-org-b1ba55bb",
+    "post-exhentai-org-api-php-5c09632b"
+  ],
   "proves": [
     "S3.1"
   ],
-  "signedIn": true
+  "signedIn": true,
+  "gives": "latest-2.answer.json"
 }

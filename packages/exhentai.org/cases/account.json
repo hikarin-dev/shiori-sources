@@ -1,9 +1,0 @@
-{
-  "call": "account",
-  "args": [],
-  "asks": [],
-  "proves": [
-    "S7.2"
-  ],
-  "signedIn": true
-}

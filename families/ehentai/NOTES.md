@@ -2,8 +2,9 @@
 
 The gallery system E-Hentai (`e-hentai.org`) and ExHentai (`exhentai.org`) share: the same pages, the same API, the
 same ids and tokens, on two hosts. ExHentai answers only a signed-in account with access. Each site is a package of
-its own (`packages/e-hentai.org/`, `packages/exhentai.org/`) naming this family; its `site` values say its home, its
-API's address and, for ExHentai, where its account is shown.
+its own (`packages/e-hentai.org/`, `packages/exhentai.org/`) naming this family; its `site` values say its home and
+its API's address. Neither says whose account is signed in on a page a source can read: the forums name it, behind a
+check (`packages/exhentai.org/NOTES.md`), so the family offers no `account`.
 
 ## References
 
@@ -21,7 +22,8 @@ them (facts only, as the playbook allows).
   Artist CG 8, Game CG 16, Image Set 32, Western 512), 1023 less those chosen; a gallery's page links its pages from
   `#gdt`; a page's picture is the `src` of the viewer's `#img`; a ban is a short answer holding "IP address has been
   temporarily banned"; the account's name is on the forums' front page (`#userlinks a[href*=showuser=]`), a guest's
-  page has `#userlinksguest`; the sign-in cookies are `ipb_member_id` and `ipb_pass_hash`.
+  page has `#userlinksguest` (not read here: the forums are behind a check, `packages/exhentai.org/NOTES.md`); the
+  sign-in cookies are `ipb_member_id` and `ipb_pass_hash`.
 - E-Hentai wiki, API: https://ehwiki.org/wiki/API
   Facts taken: `https://api.e-hentai.org/api.php`, asked by POST with JSON; `gdata` with `gidlist` of `[gid, token]`,
   at most 25 a request, `namespace: 1` to have tags with their namespaces; each answer's fields (`gid`, `token`,

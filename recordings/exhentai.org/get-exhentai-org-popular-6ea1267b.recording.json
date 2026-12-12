@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://exhentai.org/popular",
+    "headers": {
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://exhentai.org/popular",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "41398"
+    },
+    "body": "get-exhentai-org-popular-6ea1267b.html"
+  },
+  "at": "2026-12-12T06:09:40.160Z",
+  "signedIn": true
+}

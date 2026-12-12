@@ -28,9 +28,13 @@
       "id": 4398330
     }
   ],
-  "asks": [],
+  "asks": [
+    "get-exhentai-org-g-4398330-5a39ee0803-7cdf88e3",
+    "get-exhentai-org-g-4398330-5a39ee0803-bef86f3e"
+  ],
   "proves": [
     "S9.5"
   ],
-  "signedIn": true
+  "signedIn": true,
+  "gives": "pages-kept-today.answer.json"
 }

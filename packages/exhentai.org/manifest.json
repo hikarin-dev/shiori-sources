@@ -6,8 +6,7 @@
   "family": "ehentai",
   "site": {
     "home": "https://exhentai.org",
-    "api": "https://exhentai.org/api.php",
-    "forums": "https://forums.e-hentai.org/"
+    "api": "https://exhentai.org/api.php"
   },
   "hosts": [
     { "host": "exhentai.org", "session": true },
@@ -36,8 +35,54 @@
   "auth": {
     "kind": "cookies",
     "unlocks": ["all"],
-    "cookies": ["exhentai.org", "forums.e-hentai.org"],
+    "cookies": ["exhentai.org"],
     "asks": ["ipb_member_id", "ipb_pass_hash", "igneous"]
   },
-  "continuity": { "pageKey": "exhentai://{ref}/{n}.{ext}" }
+  "continuity": { "pageKey": "exhentai://{ref}/{n}.{ext}" },
+  "na": {
+    "S2.7": {
+      "reason": "A source of works: a gallery is one work with its pages, never chapters or volumes.",
+      "evidence": "https://ehwiki.org/wiki/API (a gallery is one gid with its filecount)"
+    },
+    "S2.8": {
+      "reason": "A source of works: no chapters, so none is locked.",
+      "evidence": "https://ehwiki.org/wiki/API (a gallery is one gid with its filecount)"
+    },
+    "S2.9": {
+      "reason": "A source of works: no chapters, so none is listed before it's out.",
+      "evidence": "https://ehwiki.org/wiki/API (a gallery is one gid with its filecount)"
+    },
+    "S3.11": {
+      "reason": "The site's archive of a gallery (archiver.php) is only for a signed-in account, and each one is paid for in the account's GP, by the gallery's size. A download never spends what the person pays with, so a gallery is read page by page (the owner, 2026-12-12: leave it out for now).",
+      "evidence": "https://github.com/Difegue/LANraragi/blob/e1b35132b1c9032de1d39c49c80fee0363dddbfd/lib/LANraragi/Plugin/Download/EHentai.pm (archiver.php: \"This page requires you to log on\", \"This uses GP to call the archiver\", \"Insufficient funds\")"
+    },
+    "S4.6": {
+      "reason": "The source copies no rules a site ships and changes: every value it uses (a gallery's token, its pages' tokens, a picture's server and its reload key) is read from the answer that gives it, each time.",
+      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/4d1e521aef7e4d9f41c65adda5e274509e93807c/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/ExHentaiParser.kt (no script or rules file is read: lists, gallery pages and viewers only)"
+    },
+    "S5.1": {
+      "reason": "No site page: lists, galleries and page viewers are plain pages read as HTML, and the metadata is the site's JSON API.",
+      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/4d1e521aef7e4d9f41c65adda5e274509e93807c/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/ExHentaiParser.kt (plain requests only)"
+    },
+    "S5.3": {
+      "reason": "No site page: lists, galleries and page viewers are plain pages read as HTML, and the metadata is the site's JSON API.",
+      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/4d1e521aef7e4d9f41c65adda5e274509e93807c/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/ExHentaiParser.kt (plain requests only)"
+    },
+    "S5.4": {
+      "reason": "No site page: lists, galleries and page viewers are plain pages read as HTML, and the metadata is the site's JSON API.",
+      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/4d1e521aef7e4d9f41c65adda5e274509e93807c/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/ExHentaiParser.kt (plain requests only)"
+    },
+    "S6.2": {
+      "reason": "Pages are served as plain pictures, not scrambled.",
+      "evidence": "https://github.com/jiangtian616/JHenTai/blob/f6996bb9ef6f18a695c512b58f9d94c757d5ec52/lib/src/utils/eh_spider_parser.dart (imagePage2GalleryImage: the page's #img address is the picture as it is)"
+    },
+    "S7.2": {
+      "reason": "The site names the signed-in account only on its forums (their front page, or the member's profile there), and forums.e-hentai.org answers Shiori Desktop with Cloudflare's managed check (403, \"Just a moment...\", recorded 2026-12-12 signed in), which a source never passes. No page of exhentai.org names the account (its pages carry the member's number for the site's own scripts, never a name), and no reference reads a name there. So the source can't say whose account it is, and offers no account().",
+      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/4d1e521aef7e4d9f41c65adda5e274509e93807c/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/ExHentaiParser.kt#L342-L354 (getUsername: the forums' front page), https://github.com/jiangtian616/JHenTai/blob/f6996bb9ef6f18a695c512b58f9d94c757d5ec52/lib/src/network/eh_request.dart#L320-L328 with https://github.com/jiangtian616/JHenTai/blob/f6996bb9ef6f18a695c512b58f9d94c757d5ec52/lib/src/utils/eh_spider_parser.dart#L505-L516 (the forums' profile, ?showuser=), https://github.com/komikku-app/komikku/blob/d8119342ea88d3f6fc3269d6e90460c4c40f1dfc/app/src/main/java/exh/ui/login/EhLoginActivity.kt#L95-L108 (Cloudflare's block on the forums; Komikku reads no name), and NOTES.md (the forums' answer)"
+    },
+    "S9.3": {
+      "reason": "Today's galleries keep one form of ref only: the gallery's id (gid) as a string. No older form is found.",
+      "evidence": ".work/compatibility.md (Lasting ref: \"No older forms found\")"
+    }
+  }
 }

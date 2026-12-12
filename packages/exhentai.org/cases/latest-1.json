@@ -4,10 +4,14 @@
     "latest",
     null
   ],
-  "asks": [],
+  "asks": [
+    "get-exhentai-org-bce0929b",
+    "post-exhentai-org-api-php-defa02c1"
+  ],
   "proves": [
     "S3.1",
     "S3.6"
   ],
-  "signedIn": true
+  "signedIn": true,
+  "gives": "latest-1.answer.json"
 }

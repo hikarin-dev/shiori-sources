@@ -6,6 +6,9 @@
       "token": "0000000000"
     }
   ],
-  "asks": [],
-  "signedIn": true
+  "asks": [
+    "post-exhentai-org-api-php-84ca60e2"
+  ],
+  "signedIn": true,
+  "throws": "not-found"
 }

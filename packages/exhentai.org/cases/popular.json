@@ -4,9 +4,14 @@
     "popular",
     null
   ],
-  "asks": [],
+  "asks": [
+    "get-exhentai-org-popular-6ea1267b",
+    "post-exhentai-org-api-php-fbe4c770",
+    "post-exhentai-org-api-php-d17fe97a"
+  ],
   "proves": [
     "S3.1"
   ],
-  "signedIn": true
+  "signedIn": true,
+  "gives": "popular.answer.json"
 }
