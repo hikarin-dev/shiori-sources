@@ -220,7 +220,11 @@ runner, started for development.**
   before, as in replay), and a site page stays open across a run's cases, as it stays across a
   source's calls in a host. So a run costs its exchanges' requests and one load of each page.
 - It keeps a data folder of its own between runs, so a site is signed in to once and no library
-  of the owner's is touched.
+  of the owner's is touched. The folder is the user's, outside every checkout and shared by all
+  of them (`shiori-sources/runner/` in the user's local data folder: `%LOCALAPPDATA%` on Windows,
+  `~/.local/share` elsewhere): a sign-in or a key is kept once for every worktree, and never in a
+  repository. One run holds it at a time, from whichever checkout; another is refused, naming
+  the run that holds it.
 - **It's the only way anyone asks a site while writing a source.** No script of one's own, no
   browser tool, no other sender. Each would have a pace and a session of its own, outside the
   budget of live requests ([tester.md](tester.md)).

@@ -13,10 +13,10 @@ import type { Manifest } from '../host.ts';
 import { ownFault, record } from '../record.ts';
 import { ACCOUNT } from '../runner/personal.ts';
 import { inputOf, live } from '../release.ts';
-import { develop, keyKept, signIn, signOut, signedInNow, writeWorking } from '../runner/start.ts';
+import { DATA, develop, holding, keyKept, signIn, signOut, signedInNow, writeWorking } from '../runner/start.ts';
 import { keepSession, sessionKept } from '../runner/session.ts';
 import { recorder } from '../runner/recorder.ts';
-import { keptHeaders, madeUp, nameOf, readAnswer, readCases, spent, writeRecording, type Package } from '../store.ts';
+import { LOCAL, keptHeaders, madeUp, nameOf, readAnswer, readCases, spent, writeRecording, type Package } from '../store.ts';
 import { withBrowser } from '../replay/run.ts';
 import { readInstalled } from '../../../desktop/source-library/packages.ts';
 import { MADE_UP_KEY, PAGED_DIR, PNG, STAND_IN, pagedManifest, standInSite } from './fixtures/paged.ts';
@@ -287,9 +287,9 @@ test('the owner\'s key: entered in its window, kept encrypted, handed only to th
     }
 
     // Signed out, the key is gone, and the case waits again.
-    assert.equal(signOut(pkg, { data }), true);
+    assert.equal(await signOut(pkg, { data }), true);
     assert.equal(keyKept(pkg, { data }), false);
-    assert.equal(signOut(pkg, { data }), false);
+    assert.equal(await signOut(pkg, { data }), false);
     assert.deepEqual((await record(pkg, [], o)).waiting, ['account', 'archive-a1']);
   });
 });
@@ -359,6 +359,35 @@ test('a sign-in in a window is known by the cookies it set, by name alone, still
     keepSession(profile, 'paged', [], []);
     assert.equal(existsSync(join(profile, 'source-sessions', 'paged.json')), false, 'a window closed with nothing set keeps no session');
   } finally { rmSync(profile, { recursive: true, force: true }); }
+});
+
+test('the runner\'s data folder is the user\'s, shared by every checkout, and held by one run at a time', async () => {
+  assert.equal(DATA.startsWith(join(import.meta.dirname, '../..')), false, 'it is outside the checkout');
+  assert.equal(DATA, join(LOCAL, 'runner'));
+  const data = mkdtempSync(join(tmpdir(), 'sources-held-'));
+  const lock = join(data, 'in-use.json');
+  try {
+    const held = await holding({ data }, () => JSON.parse(readFileSync(lock, 'utf8')) as { pid: number; checkout: string });
+    assert.equal(held.pid, process.pid, 'the run that holds it is named');
+    assert.equal(existsSync(lock), false, 'and lets go when it ends');
+    await assert.rejects(holding({ data }, () => { throw new Error('its own failure'); }), /its own failure/);
+    assert.equal(existsSync(lock), false, 'however it ends');
+
+    // Another run, from another checkout, still going: this one is refused, and told which.
+    const other = spawn(process.execPath, ['-e', 'setTimeout(() => {}, 60000)'], { stdio: 'ignore' });
+    try {
+      writeFileSync(lock, JSON.stringify({ pid: other.pid, checkout: 'C:/elsewhere', since: '2026-12-12T00:00:00.000Z' }));
+      let ran = false;
+      await assert.rejects(holding({ data }, () => { ran = true; }), new RegExp(`another run holds the runner's data folder .*process ${other.pid}, from C:/elsewhere`));
+      assert.equal(ran, false);
+      assert.equal((JSON.parse(readFileSync(lock, 'utf8')) as { pid: number }).pid, other.pid, 'its hold stays');
+    } finally { other.kill(); }
+    await new Promise((done) => other.once('exit', done));
+
+    // A hold left by a run whose process is gone is taken over.
+    assert.equal(await holding({ data }, () => 'ran'), 'ran');
+    assert.equal(existsSync(lock), false);
+  } finally { rmSync(data, { recursive: true, force: true }); }
 });
 
 test('a recording never makes the source\'s own fault a case\'s expected failure', () => {

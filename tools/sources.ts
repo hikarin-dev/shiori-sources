@@ -164,7 +164,7 @@ try {
   else if (command === 'live' && id) process.exitCode = await ranLive(id, rest);
   else if (command === 'release') process.exitCode = await released([id, ...rest].filter((one): one is string => !!one));
   else if (command === 'sign-in' && id) process.exitCode = await signedIn(id);
-  else if (command === 'sign-out' && id) console.log(signOut(readPackage(id)) ? 'The key is removed.' : 'No key was kept for it.');
+  else if (command === 'sign-out' && id) console.log(await signOut(readPackage(id)) ? 'The key is removed.' : 'No key was kept for it.');
   else if (command === 'spent' && id) console.log(`${spent(recordingsDir(id))} of ${budget(recordingsDir(id))} live requests used.`);
   else console.log(USAGE);
 } catch (thrown) {

@@ -21,7 +21,11 @@ npm run sources -- <command>
 
 `record` and `live` run the package in Shiori Desktop's own runner, with nothing on the screen:
 its sender, its site pages and its session, which keeps the owner's sign-in between runs. They
-load the app's built `dist/`: if they say it's missing, stop and report it.
+load the app's built `dist/`: if they say it's missing, stop and report it. The runner's data
+folder (its session, the owner's keys) is the user's, shared by every checkout
+(`shiori-sources/runner/` in the user's local data folder): a sign-in or a key entered from one
+worktree serves them all. One run holds it at a time; a run refused because another holds it
+waits for that one to end, it doesn't remove the hold.
 
 ## Rules that hold at every step
 

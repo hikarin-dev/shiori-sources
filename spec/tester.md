@@ -130,6 +130,8 @@ interface Case {
     window closes, the runner names the cookies it set on the domains `auth.cookies` names (those
     that weren't there before it opened; all of them there, where it set none new) in its data
     folder. The source has a session while each is still in the runner's profile and unexpired.
+  - **The runner's profile is the user's, not a checkout's** ([host.md](host.md), Where
+    development runs): the key and the session are kept once for every worktree.
 - A family's cases run for each of its sites, with that site's values put in, each as the site
   recorded it ([package.md](package.md), Families).
 - **A report (`h.tell`) is never sent by the tester,** in any mode. The picture it would report
