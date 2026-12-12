@@ -1,0 +1,19 @@
+{
+  "call": "list",
+  "args": [
+    "popular",
+    null,
+    {
+      "filters": {
+        "status": "completed"
+      }
+    }
+  ],
+  "asks": [
+    "get-api-omegascans-org-query-66f80822"
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "gives": "popular-filtered.answer.json"
+}

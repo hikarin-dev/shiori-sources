@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://api.omegascans.org/query?query_string=&status=All&order=desc&orderBy=latest&series_type=Comic&page=27&perPage=12&tags_ids=%5B%5D&adult=true",
+    "headers": {
+      "referer": "https://omegascans.org/",
+      "origin": "https://omegascans.org"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://api.omegascans.org/query?query_string=&status=All&order=desc&orderBy=latest&series_type=Comic&page=27&perPage=12&tags_ids=%5B%5D&adult=true",
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "content-length": "20414"
+    },
+    "body": "get-api-omegascans-org-query-6b2bdb80.json"
+  },
+  "at": "2026-12-12T07:34:12.158Z"
+}

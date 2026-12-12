@@ -1,0 +1,10 @@
+{
+  "call": "page",
+  "args": [
+    "https://media.omegascans.org/file/zFSsXt/uploads/series/i-possessed-the-body-of-a-delinquent-girl/1795878584084-m6m1ko/01-n1w1mt9gkkd545g24finuhml.jpg"
+  ],
+  "asks": [
+    "get-media-omegascans-org-file-zFSsXt-uploads-series-i-possessed--61ce2de7"
+  ],
+  "gives": "page.answer.json"
+}

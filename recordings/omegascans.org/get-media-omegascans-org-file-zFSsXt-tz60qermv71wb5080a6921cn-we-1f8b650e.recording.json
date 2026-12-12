@@ -1,0 +1,27 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://media.omegascans.org/file/zFSsXt/tz60qermv71wb5080a6921cn.webp",
+    "headers": {
+      "referer": "https://omegascans.org/",
+      "origin": "https://omegascans.org"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://media.omegascans.org/file/zFSsXt/tz60qermv71wb5080a6921cn.webp",
+    "headers": {
+      "content-type": "image/webp",
+      "content-length": "30",
+      "last-modified": "Sat, 12 Dec 2026 07:33:56 GMT"
+    },
+    "picture": {
+      "type": "image/webp",
+      "size": 30,
+      "sha256": "512684ad01e1774bfcf3dbaf14c8ec9156f91b121a761f37816a02b87a882c00",
+      "width": 600,
+      "height": 840
+    }
+  },
+  "at": "2026-12-12T07:34:06.015Z"
+}

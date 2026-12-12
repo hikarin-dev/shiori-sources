@@ -1,0 +1,31 @@
+{
+  "call": "derive",
+  "args": [
+    {
+      "kind": "title",
+      "titleKey": "i-possessed-the-body-of-a-delinquent-girl",
+      "series": {
+        "key": "i-possessed-the-body-of-a-delinquent-girl",
+        "id": 800,
+        "title": "I Possessed the Body of a Delinquent Girl",
+        "alternative": "일진녀 몸속에 빙의합니다",
+        "author": "Gyeong Seola / Feelja",
+        "studio": "TopToon",
+        "tags": [
+          "Drama",
+          "Revenge",
+          "Humiliation",
+          "Possession"
+        ],
+        "thumbnail": "https://media.omegascans.org/file/zFSsXt/tz60qermv71wb5080a6921cn.webp",
+        "status": "Ongoing",
+        "year": 2026
+      }
+    }
+  ],
+  "asks": [],
+  "proves": [
+    "S9.6"
+  ],
+  "gives": "derive-today-title.answer.json"
+}

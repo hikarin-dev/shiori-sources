@@ -1,0 +1,10 @@
+{
+  "call": "item",
+  "args": [
+    "no-such-series-on-this-site"
+  ],
+  "asks": [
+    "get-api-omegascans-org-series-no-such-series-on-this-site-71339b48"
+  ],
+  "throws": "not-found"
+}
