@@ -599,6 +599,40 @@ test('in a live run too, the session\'s own values stand in: in what the source 
   }
 });
 
+test('record stands in for a pass in the path a signed-in request is redirected to: in the redirect, the request that follows it and what that was answered; the site is asked the pass itself, and nothing written holds it', async () => {
+  const dir = mkdtempSync(join(tmpdir(), 'sources-recorder-'));
+  try {
+    const pass = 'Zx9-madeUpPass_0123456789abcdefGHIJ';
+    const out: string[] = [];
+    const real = (channel: string) => async (_event: unknown, ...args: any[]) => {
+      if (channel === 'sources:read') return { bytes: new Uint8Array(Buffer.from(out.length === 1 ? '' : `P (${pass})`)).buffer };
+      const url = (args[1] as { url: string }).url;
+      out.push(url);
+      return url.endsWith('/zip/a1')
+        ? { status: 303, url, headers: { location: `https://dl.example.org/zip/${pass}` } }
+        : { status: 206, url, headers: { 'content-type': 'application/zip' } };
+    };
+    const manifest = pagedManifest({ auth: { kind: 'window', unlocks: ['archive'], page: 'https://www.example.org/sign-in', cookies: ['example.org'] } });
+    const rec = recorder({ mode: 'record', dir, pictures: join(dir, 'pictures'), manifest, real });
+    rec.begin(true);
+    const ask = { method: 'GET', headers: { range: 'bytes=0-0' }, session: true, as: 'browser', cache: false };
+    const moved = await rec.handlers['sources:send']!({} as never, 'paged', { ...ask, url: 'https://www.example.org/zip/a1' }, 1) as { headers: Record<string, string> };
+    await rec.handlers['sources:read']!({} as never, 1, 1 << 20);
+    assert.match(moved.headers.location!, /^https:\/\/dl\.example\.org\/zip\/pass-[0-9a-f]{8}$/, 'handed on as its stand-in');
+    await rec.handlers['sources:send']!({} as never, 'paged', { ...ask, url: moved.headers.location!, session: false }, 2);
+    await rec.handlers['sources:read']!({} as never, 2, 1 << 20);
+    assert.deepEqual(out, ['https://www.example.org/zip/a1', `https://dl.example.org/zip/${pass}`], 'the redirect is followed to the pass itself');
+    const ended = rec.end({ url: `https://dl.example.org/zip/${pass}` });
+    assert.deepEqual(ended.value, { url: moved.headers.location! });
+    assert.equal(ended.asks.length, 2);
+    const written = readdirSync(dir).map((f) => f + readFileSync(join(dir, f), 'utf8')).join('\n');
+    assert.ok(!written.includes(pass), 'no file holds the pass');
+    assert.match(written, /dl\.example\.org\/zip\/pass-[0-9a-f]{8}/);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
 test('a recording keeps the headers its request went out with, and what the host attached as placeholders, never the key itself', async () => {
   const dir = mkdtempSync(join(tmpdir(), 'sources-recorder-'));
   try {
