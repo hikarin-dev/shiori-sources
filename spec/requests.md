@@ -245,7 +245,9 @@ Points:
 
 - **S7.1** `auth.unlocks` names at least one thing, and each is something the source gives.
   `limits` comes with the pace or the buckets kept to while signed in, and only it has them.
-- **S7.2** `account()` answers who is signed in, or `null` for no one, in one request.
+- **S7.2** `account()` answers who is signed in, or `null` for no one, in one request. With a key
+  it answers whose key it is, where the site can say (an address that answers the key's own
+  account); where the site can't, the point is `n/a`, with the evidence.
 - **S7.3** A source never asks for, reads or sends a cookie, a password or a key.
 - **S7.4** What needs a sign-in and hasn't one fails as `sign-in`, never as `changed` or as an
   empty answer.
