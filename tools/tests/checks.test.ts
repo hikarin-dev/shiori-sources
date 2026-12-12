@@ -75,6 +75,34 @@ test('S9 a site people already have galleries from is known by its key or its ho
   assert.deepEqual([verdicts(e)['S9.4']!.is, verdicts(e)['S9.4']!.why], ['untested', '`today.json` has no stored page\'s key for it yet']);
 });
 
+test('S8.2 a request is held to the first bucket its method and path fit', async () => {
+  const e = await evidence();
+  const basis = { from: 'published', url: 'https://example.org/limits' } as const;
+  e.pkg.manifest = { ...manifest, pace: { interval: 0, basis }, buckets: [
+    { match: 'api.example.org/list/', method: 'POST', path: '/list/{kind}/download', perMinute: 2, basis },
+    { match: 'api.example.org/list/', perMinute: 20, basis },
+  ] };
+  const run = e.out.ran.find((r) => r.name === 'list-1')!;
+  const asked = (method: 'GET' | 'POST', path: string, at: number) => ({ ...run.asked[0]!, method, url: `https://api.example.org${path}`, at });
+  run.asked = [asked('GET', '/list/popular', 0), asked('POST', '/list/popular/download', 1000), asked('GET', '/list/popular', 3000)];
+  assert.equal(verdicts(e)['S8.2']!.is, 'pass', verdicts(e)['S8.2']!.why);
+  run.asked = [asked('POST', '/list/popular/download', 0), asked('POST', '/list/popular/download', 3000)];
+  assert.equal(verdicts(e)['S8.2']!.why, 'list-1: two requests to POST api.example.org/list/ (/list/{kind}/download) 3000 ms apart, where its bucket says 30000');
+});
+
+test('S9.4 a key that names what the gallery keeps is made with the value today.json gives for it', async () => {
+  const e = await evidence();
+  e.pkg.manifest = { ...manifest, id: 'example.org', continuity: { pageKey: 'https://img.example.org/g/{extra.media_id}/{n}.{ext}' } };
+  const page = { of: 'item' as const, ref: 'a1', n: 1, ext: 'png', key: 'https://img.example.org/g/987/1.png' };
+  const s94 = () => verdicts(e)['S9.4']!;
+  e.today = { 'example.org': { home: 'example.org', page } };
+  assert.deepEqual([s94().is, s94().why], ['untested', 'the key names what the gallery keeps (extra.media_id), and `today.json`\'s stored page gives no such value yet']);
+  e.today = { 'example.org': { home: 'example.org', page: { ...page, extra: { media_id: '987' } } } };
+  assert.equal(s94().is, 'pass', s94().why);
+  e.today = { 'example.org': { home: 'example.org', page: { ...page, extra: { media_id: '986' } } } };
+  assert.match(s94().why!, /stored today as https:\/\/img\.example\.org\/g\/987\/1\.png, and this package would look for https:\/\/img\.example\.org\/g\/986\/1\.png/);
+});
+
 test('S9.2 every chapter ref an answer gives is of the form today\'s chapters are kept under', async () => {
   const e = await evidence();
   e.today = { example: { home: 'example.org' } };

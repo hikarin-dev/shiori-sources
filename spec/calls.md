@@ -44,7 +44,7 @@ is asynchronous bar the four at the end.
 | `cover(picture)` | `PictureAnswer` | where a cover or thumbnail isn't a plain address |
 | `thumbs(ref, next, kept?)` | `{ items: Thumb[], next }` | where the site serves a work's page thumbnails |
 | `archive(ref, kept?)` | `{ url: Address }` | where the site offers a work as one file |
-| `account()` | `{ name: string }` or `null` | with `auth` of kind `window` or `cookies` |
+| `account()` | `{ name: string }` or `null` | with `auth` of kind `window` or `cookies`, and of kind `key` where the site says whose key it is |
 | `derive(kept)` | `Item` | required |
 | `link(ref, kept?)` | an address or `null` | only where `refs.*.link` can't say it |
 | `reads(address)` | `{ ref, kept?, chapter? }` or `null`: the item's ref, and the chapter's where the address is a chapter's | only where `refs.*.reads` can't say it |
@@ -137,8 +137,9 @@ Points:
 - `thumbs` answers a part of a work's page thumbnails, a part being what one request of the site
   gives. A thumbnail may be a piece of a sheet that holds several, and the library cuts it out.
 - `archive` answers the address of one file holding the whole work. The library fetches it with
-  progress, within a size limit, and reads the pages out of it in the order of their names. The
-  source makes whatever request yields that address itself.
+  progress, within a size limit, and reads its pictures out of it as the pages, in the order of
+  their names; anything else in it is skipped ([host.md](host.md), L5.4). The source makes
+  whatever request yields that address itself.
 
 Points:
 

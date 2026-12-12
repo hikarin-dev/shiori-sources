@@ -8,13 +8,13 @@ import { join } from 'node:path';
 import { ROOT } from './build.ts';
 import { caseFaults, stable } from './cases.ts';
 import {
-  CODES, bucketInterval, declaredHosts, givenBy, givenByChapter, manifestFaults, matchMoved, paceOf, pageKey, pattern, refFault, shortIdFault,
+  CODES, bucketFits, bucketInterval, declaredHosts, givenBy, givenByChapter, manifestFaults, matchMoved, paceOf, pageKey, refFault, shortIdFault,
   type Chapter, type Item, type Json, type Manifest, type Moved,
 } from './host.ts';
 import { DECLARABLE } from '../lib/words.ts';
 import type { Package } from './store.ts';
 import type { Asked, Case, Loaded, Output, PictureSeen, Ran } from './replay/shapes.ts';
-import { requestKey } from './replay/shapes.ts';
+import { declaredHeaders, requestKey } from './replay/shapes.ts';
 
 export interface Point { id: string; of: 'source' | 'library' | 'host'; owed?: 'required' | 'where' | 'series' | 'works' | 'existing' | 'family'; proof: string[]; words: string }
 export interface Verdict { is: 'pass' | 'fail' | 'untested' | 'n/a'; why?: string; evidence?: string }
@@ -41,10 +41,15 @@ export interface Evidence {
 
 /**
  * What people's galleries carry today, by the key they carry (`today.json`): the site's home, one stored page's key
- * with the ref and the page it is of, and the form of a stored chapter's ref (a regular expression a ref fits whole).
- * Read from today's code, never written by a source's author.
+ * with the ref and the page it is of (and the values its gallery keeps that the key holds, by their names in `extra`),
+ * and the form of a stored chapter's ref (a regular expression a ref fits whole). Read from today's code, never
+ * written by a source's author.
  */
-export interface Today { home: string; page?: { of: 'item' | 'chapter'; ref: string; n: number; ext: string; key: string }; chapter?: string }
+export interface Today {
+  home: string;
+  page?: { of: 'item' | 'chapter'; ref: string; n: number; ext: string; key: string; extra?: Record<string, Json> };
+  chapter?: string;
+}
 export const todays = (): Record<string, Today> => (existsSync(join(ROOT, 'today.json')) ? JSON.parse(readFileSync(join(ROOT, 'today.json'), 'utf8')) as Record<string, Today> : {});
 const homeOf = (address: unknown) => (typeof address === 'string' ? URL.parse(address)?.hostname.replace(/^www\./, '') : undefined);
 
@@ -181,8 +186,8 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
     'S4.3': () => {
       const byName = new Map(e.recordings.map((r) => [r.name, r]));
       return each(done.flatMap(({ c, r }) => r.asked.map((a) => ({ a, name: c.name }))).filter(({ a }) => a.recording), 'no case asks anything yet', ({ a, name }) => {
-        const recorded = byName.get(a.recording!)?.request.headers ?? {};
-        const now = { ...a.headers, ...(a.referer ? { referer: a.referer } : {}), ...(a.origin ? { origin: a.origin } : {}) };
+        const recorded = declaredHeaders(byName.get(a.recording!)?.request.headers ?? {}, manifest);
+        const now = declaredHeaders({ ...a.headers, ...(a.referer ? { referer: a.referer } : {}), ...(a.origin ? { origin: a.origin } : {}) }, manifest);
         return stable(recorded) === stable(now) ? null : `${name}: ${new URL(a.url).host} is now sent ${JSON.stringify(now)}, and was recorded with ${JSON.stringify(recorded)}. Record it again`;
       });
     },
@@ -204,13 +209,17 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
     'S6.3': () => each(of('page', 'cover'), 'no case answers a picture yet', ({ c, r }) => ((r.value as unknown as PictureSeen).type === 'image/jxl' ? `${c.name} answers a JXL` : null)),
     'S8.2': () => {
       const pace = paceOf(manifest.pace);
-      const buckets = (manifest.buckets ?? []).map((bucket) => { const cut = bucket.match.indexOf('/'); return { host: pattern(cut < 0 ? bucket.match : bucket.match.slice(0, cut)), path: cut < 0 ? '/' : bucket.match.slice(cut), interval: bucketInterval(bucket), match: bucket.match }; });
+      // A request is held by the first bucket it fits, as the library holds it.
+      const buckets = (manifest.buckets ?? []).map((bucket) => ({
+        fits: bucketFits(bucket), interval: bucketInterval(bucket), name: [bucket.method, bucket.match, bucket.path && `(${bucket.path})`].filter(Boolean).join(' '),
+      }));
+      const bucketOf = (a: Asked) => buckets.findIndex((bucket) => bucket.fits(new URL(a.url), a.method));
       return each(done.filter(({ r }) => r.asked.length), 'no case asks anything yet', ({ c, r }) => {
         const texts = r.asked.filter((a) => !a.picture);
         for (let i = 1; i < texts.length; i++) if (texts[i]!.at - texts[i - 1]!.at < pace.interval) return `${c.name}: two requests ${texts[i]!.at - texts[i - 1]!.at} ms apart, where the pace says ${pace.interval}`;
-        for (const bucket of buckets) {
-          const fits = r.asked.filter((a) => { const url = new URL(a.url); return bucket.host.fits(url.hostname, url.port) && url.pathname.startsWith(bucket.path); });
-          for (let i = 1; i < fits.length; i++) if (fits[i]!.at - fits[i - 1]!.at < bucket.interval) return `${c.name}: two requests to ${bucket.match} ${fits[i]!.at - fits[i - 1]!.at} ms apart, where its bucket says ${bucket.interval}`;
+        for (const [at, bucket] of buckets.entries()) {
+          const fits = r.asked.filter((a) => bucketOf(a) === at);
+          for (let i = 1; i < fits.length; i++) if (fits[i]!.at - fits[i - 1]!.at < bucket.interval) return `${c.name}: two requests to ${bucket.name} ${fits[i]!.at - fits[i - 1]!.at} ms apart, where its bucket says ${bucket.interval}`;
         }
         return null;
       });
@@ -240,7 +249,10 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       if (!page) return none('`today.json` has no stored page\'s key for it yet');
       const rule = page.of === 'chapter' ? manifest.refs.chapter : manifest.refs.item;
       if (!rule) return failed(`today's pages are a ${page.of}'s, and the manifest has no ref rule for one`);
-      const key = pageKey(manifest, rule, page.ref, page.n, page.ext);
+      const named = (manifest.continuity?.pageKey ?? '').match(/\{extra\.[^}:]+/g)?.map((hole) => hole.slice(7)) ?? [];
+      const lacking = named.filter((name) => page.extra?.[name] === undefined);
+      if (lacking.length) return none(`the key names what the gallery keeps (${lacking.map((name) => `extra.${name}`).join(', ')}), and \`today.json\`'s stored page gives no such value yet`);
+      const key = pageKey(manifest, rule, page.ref, page.n, page.ext, page.extra);
       return key === page.key ? pass : failed(`page ${page.n} of "${page.ref}" is stored today as ${page.key}, and this package would look for ${key}`);
     },
     'S8.4': () => {

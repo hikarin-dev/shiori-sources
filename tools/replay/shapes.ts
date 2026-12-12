@@ -28,6 +28,18 @@ export function requestKey(r: { method: string; url: string; body?: string; head
   const range = Object.entries(r.headers ?? {}).find(([name]) => name.toLowerCase() === 'range')?.[1];
   return `${r.method} ${r.url}\n${r.body ?? ''}${range ? `\nrange: ${range}` : ''}`;
 }
+/**
+ * The headers a recording keeps as placeholders for what the host attaches by itself: the app's name (`<client>`, where
+ * a host's rule says `as: client`), the session's cookies (`<session>`) and the person's key (`<key>`). They're shown,
+ * and S4.3 holds the rest to the manifest: replay attaches no key, and a recording made before these were kept has none.
+ */
+export const attachedHeaders = (manifest: Pick<Manifest, 'auth'>): string[] => ['user-agent', 'cookie', ...(manifest.auth?.key?.header ? [manifest.auth.key.header] : [])];
+/** A recording's request headers without those the host attaches by itself (`attachedHeaders`). */
+export const declaredHeaders = (headers: Record<string, string>, manifest: Pick<Manifest, 'auth'>): Record<string, string> => {
+  const attached = attachedHeaders(manifest);
+  return Object.fromEntries(Object.entries(headers).filter(([name]) => !attached.includes(name)));
+};
+
 /** What a run looks an exchange up by: the page, the route and the value, as a request is by what it asks. */
 export const exchangeKey = (e: Exchange['exchange']): string => JSON.stringify([e.page, e.route, e.value ?? null]);
 
