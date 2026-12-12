@@ -1,0 +1,120 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/titles",
+      "params": {
+        "genres_in": [
+          "24465",
+          "268972"
+        ],
+        "demographics": [
+          "268919"
+        ],
+        "genres_mode": "and",
+        "order": {
+          "trending": "desc"
+        },
+        "languages": [
+          "en"
+        ],
+        "page": 1,
+        "limit": 50
+      }
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": [
+          {
+            "chapter_updated_at": 1796177715,
+            "content_rating": "suggestive",
+            "id": "29rn4",
+            "latest_chapter": 79.6,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@100.webp"
+            },
+            "rank": 26,
+            "rated_avg": 9.3,
+            "slug": "firefly-wedding",
+            "status": "finished",
+            "title": "Firefly Wedding",
+            "type": "manga",
+            "url": "/title/29rn4-firefly-wedding",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1796972401,
+            "content_rating": "safe",
+            "id": "l3wj3",
+            "latest_chapter": 78,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/e9/7e90153e76f02698ec3b9ec196c85a3e.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/e9/7e90153e76f02698ec3b9ec196c85a3e@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/e9/7e90153e76f02698ec3b9ec196c85a3e@100.webp"
+            },
+            "rank": 2051,
+            "rated_avg": 9.29,
+            "slug": "hoshi-furu-oukoku-no-nina",
+            "status": "releasing",
+            "title": "Nina the Starry Bride",
+            "type": "manga",
+            "url": "/title/l3wj3-hoshi-furu-oukoku-no-nina",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1710999492,
+            "content_rating": "safe",
+            "id": "1n5q",
+            "latest_chapter": 86,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/41/2416bc3ed7ebdd0e236c9188660ed260.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/41/2416bc3ed7ebdd0e236c9188660ed260@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/41/2416bc3ed7ebdd0e236c9188660ed260@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9,
+            "slug": "a-cruel-god-reigns",
+            "status": "finished",
+            "title": "A Cruel God Reigns",
+            "type": "manga",
+            "url": "/title/1n5q-a-cruel-god-reigns",
+            "year": 1992
+          },
+          {
+            "chapter_updated_at": 1783305182,
+            "content_rating": "safe",
+            "id": "7jon1",
+            "latest_chapter": 55,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/3/d3/3d3d90166421630bb72f03cacf9a621f.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/3/d3/3d3d90166421630bb72f03cacf9a621f@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/3/d3/3d3d90166421630bb72f03cacf9a621f@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 8,
+            "slug": "nigeru-wa-haji-da-ga-yaku-ni-tatsuu",
+            "status": "finished",
+            "title": "The Full-Time Wife Escapist",
+            "type": "manga",
+            "url": "/title/7jon1-nigeru-wa-haji-da-ga-yaku-ni-tatsuu",
+            "year": 2012
+          }
+        ],
+        "meta": {
+          "has_more": false,
+          "limit": 50,
+          "page": 1
+        }
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-12T04:02:51.970Z"
+}

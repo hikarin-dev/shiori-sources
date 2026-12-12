@@ -1,0 +1,30 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "filters": {
+        "genre": [
+          "romance"
+        ],
+        "not-genre": [
+          "hentai"
+        ],
+        "demographic": [
+          "josei"
+        ],
+        "year": "2015",
+        "chapters": "20"
+      },
+      "sort": "followed"
+    }
+  ],
+  "asks": [
+    "page-site-get-d3c144a1"
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "gives": "search-genres.answer.json"
+}

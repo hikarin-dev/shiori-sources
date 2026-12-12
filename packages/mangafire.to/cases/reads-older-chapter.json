@@ -1,0 +1,11 @@
+{
+  "asks": [],
+  "call": "reads",
+  "args": [
+    "https://mangafire.to/title/29rn4-firefly-wedding/7978879-chapter-1-en"
+  ],
+  "proves": [
+    "S1.15"
+  ],
+  "gives": "reads-older-chapter.answer.json"
+}

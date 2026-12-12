@@ -1,0 +1,96 @@
+// tools/runner/personal.ts — what of the owner a run that records signed in meets, and what stands in for it in what is
+// recorded (tester.md, Recordings). As a token is (recorder.ts), it is written and handed on as its stand-in, and put
+// back in what goes out, so the site is asked what it would be and replay asks what was recorded.
+//
+// - Whose account it is: the values an account answer names (its name, login, slug, email; its id), learnt from the
+//   site's JSON answers to a signed-in `account` case and from what the source answered, at the answer's top or in the
+//   one object it wraps them in, never in a list. A text of 3 characters or more stands in as "<account>" (the first, its
+//   name where it gives one), then "<account-2>", …; a number of 3 digits or more as 100000001, 100000002, …. Each is
+//   found wherever it stands on its own (not inside a longer word or number), as written, as JSON writes it and as an
+//   address carries it.
+// - Credentials in addresses: the value of a parameter that signs a link or carries a token (SECRET), in what a
+//   signed-in request was answered, stands in as the parameter's name and a few characters of its hash ("sig-1a2b3c4d").
+import { createHash } from 'node:crypto';
+
+/** What stands for the account's name in a recording. */
+export const ACCOUNT = '<account>';
+/** The parameters whose values are credentials. */
+export const SECRET = ['sig', 'signature', 'token', 'access_token', 'auth', 'hmac', 'session', 'sid'];
+// The keys whose values are the owner's, names first; and those an account answer wraps them in.
+const NAMES = ['name', 'username', 'user_name', 'display_name', 'displayName', 'login', 'handle', 'slug', 'email'];
+const IDS = ['id', 'user_id', 'userId', 'uid', 'member_id', 'memberId'];
+const WRAPS = ['user', 'account', 'me', 'profile', 'member', 'data', 'result', 'attributes'];
+const FIRST_NUMBER = 100000001;
+
+export interface Personal {
+  /** Learns whose account it is from an account answer: JSON as text, or the value itself. */
+  learn(answer: unknown): void;
+  /**
+   * The owner's values and, where `signed`, the credentials in addresses, as their stand-ins. `bytes`: the text is a
+   * body read as single bytes, so a value is looked for as its UTF-8.
+   */
+  scrub(text: string, signed: boolean, bytes?: boolean): string;
+  /** The stand-ins in what goes out, as what they stand for. */
+  unscrub(text: string): string;
+}
+
+const escaped = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const alone = (form: string) => new RegExp(`(?<![\\p{L}\\p{N}_])${escaped(form)}(?![\\p{L}\\p{N}_])`, 'gu');
+const asBytes = (text: string) => Buffer.from(text, 'utf8').toString('latin1');
+const PARAM = new RegExp(`((?:[?&;]|\\\\u0026|&amp;)(?:${SECRET.join('|')})=)([^&#"'\\s<>\\\\]+)`, 'gi');
+
+export function personal(): Personal {
+  // What is the owner's, and what stands in for it.
+  const pairs: { real: string; stand: string }[] = [];
+  const add = (real: string, stand: () => string) => { if (!pairs.some((p) => p.real === real || p.stand === real)) pairs.push({ real, stand: stand() }); };
+  const count = (number: boolean) => pairs.filter((p) => /^\d+$/.test(p.stand) === number).length;
+  const one = (value: unknown) => {
+    if ((typeof value === 'number' && Number.isInteger(value) && value >= 100) || (typeof value === 'string' && /^\d{3,}$/.test(value))) {
+      add(String(value), () => String(FIRST_NUMBER + count(true)));
+    } else if (typeof value === 'string' && value.trim().length >= 3) add(value, () => (count(false) ? `<account-${count(false) + 1}>` : ACCOUNT));
+  };
+  const walk = (value: unknown, wrapped: boolean) => {
+    if (!value || typeof value !== 'object' || Array.isArray(value)) return;
+    const of = value as Record<string, unknown>;
+    for (const key of [...NAMES, ...IDS]) one(of[key]);
+    if (!wrapped) for (const key of WRAPS) walk(of[key], true);
+  };
+  // Each value's forms, with its stand-in's: as written, as JSON writes it, as an address carries it; the longest first,
+  // so a value within another (a login within an email) leaves the other whole.
+  const forms = (bytes: boolean) => pairs.flatMap(({ real, stand }) => {
+    const all: [string, string][] = [[real, stand], [JSON.stringify(real).slice(1, -1), stand], [encodeURIComponent(real), encodeURIComponent(stand)]];
+    const once = new Map<string, string>();
+    for (const [form, standing] of all) if (!once.has(bytes ? asBytes(form) : form)) once.set(bytes ? asBytes(form) : form, standing);
+    return [...once];
+  }).sort(([a], [b]) => b.length - a.length);
+  // The credentials met, by their stand-ins.
+  const secrets = new Map<string, string>();
+
+  return {
+    learn(answer) {
+      let value = answer;
+      if (typeof value === 'string') { try { value = JSON.parse(value) as unknown; } catch { return; } }
+      walk(value, false);
+    },
+    scrub(text, signed, bytes = false) {
+      let out = forms(bytes).reduce((acc, [real, stand]) => acc.replace(alone(real), () => stand), text);
+      if (signed) {
+        out = out.replace(PARAM, (_all, at: string, value: string) => {
+          if (secrets.has(value)) return at + value;
+          const stand = `${at.replace(/^.*?([a-z_]+)=$/i, '$1').toLowerCase()}-${createHash('sha256').update(value).digest('hex').slice(0, 8)}`;
+          secrets.set(stand, value);
+          return at + stand;
+        });
+      }
+      return out;
+    },
+    unscrub(text) {
+      let out = [...secrets].reduce((acc, [stand, real]) => acc.split(stand).join(real), text);
+      for (const { real, stand } of pairs) {
+        out = out.replace(alone(stand), () => real);
+        if (encodeURIComponent(stand) !== stand) out = out.split(encodeURIComponent(stand)).join(encodeURIComponent(real));
+      }
+      return out;
+    },
+  };
+}

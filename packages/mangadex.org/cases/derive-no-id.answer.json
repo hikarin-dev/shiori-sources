@@ -1,0 +1,51 @@
+{
+  "people": [
+    {
+      "name": "Kerria",
+      "roles": [
+        "story"
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "kind": "genre",
+      "name": "romance"
+    },
+    {
+      "kind": "format",
+      "name": "doujinshi"
+    }
+  ],
+  "category": "doujinshi",
+  "rating": "safe",
+  "status": "completed",
+  "original": "ja",
+  "extra": {
+    "kind": "title",
+    "manga": {
+      "originalLanguage": "ja",
+      "contentRating": "safe",
+      "status": "completed",
+      "tags": [
+        {
+          "id": "423e2eae-a7a2-4a8b-ac03-a8351462d71d",
+          "name": "Romance",
+          "group": "genre"
+        },
+        {
+          "id": "b13b2a48-c720-44a9-9c77-39c9979373fb",
+          "name": "Doujinshi",
+          "group": "format"
+        }
+      ],
+      "authors": [
+        {
+          "id": "15ef36ee-121e-474e-9ef5-5863eae6d24e",
+          "name": "Kerria"
+        }
+      ],
+      "cover": "84f0f49d-4c4f-4a75-8c40-ef823c67f366.jpg"
+    }
+  }
+}

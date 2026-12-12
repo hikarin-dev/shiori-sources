@@ -55,7 +55,7 @@
       "ext": "jpg",
       "key": "mangafire://abc12/x9y8z/1.jpg"
     },
-    "chapter": "[A-Za-z0-9]+~(v-)?[A-Za-z0-9]*[A-Za-z][A-Za-z0-9]*"
+    "chapter": "[A-Za-z0-9]+~(v-)?[A-Za-z0-9]+"
   },
   "naver-webtoon": {
     "home": "comic.naver.com"

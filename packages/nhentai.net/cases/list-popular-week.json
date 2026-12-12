@@ -1,0 +1,11 @@
+{
+  "call": "list",
+  "args": [
+    "popular-week",
+    null
+  ],
+  "asks": [
+    "get-nhentai-net-api-v2-search-594ad68b"
+  ],
+  "gives": "list-popular-week.answer.json"
+}

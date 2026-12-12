@@ -216,6 +216,9 @@ runner, started for development.**
   the tester drives it.
 - It asks the site as a person's use will: the real sender, real site pages, real sessions. The
   owner signs in there. An agent never handles a password or a cookie.
+- Each case runs on a fresh source (its own frame, nothing kept in `h.cache` from the case
+  before, as in replay), and a site page stays open across a run's cases, as it stays across a
+  source's calls in a host. So a run costs its exchanges' requests and one load of each page.
 - It keeps a data folder of its own between runs, so a site is signed in to once and no library
   of the owner's is touched.
 - **It's the only way anyone asks a site while writing a source.** No script of one's own, no

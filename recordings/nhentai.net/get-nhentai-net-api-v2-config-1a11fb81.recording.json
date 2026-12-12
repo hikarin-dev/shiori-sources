@@ -1,0 +1,17 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://nhentai.net/api/v2/config",
+    "headers": {}
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://nhentai.net/api/v2/config",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "257"
+    },
+    "body": "get-nhentai-net-api-v2-config-1a11fb81.json"
+  },
+  "at": "2026-12-12T02:06:31.098Z"
+}

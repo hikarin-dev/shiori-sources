@@ -1,0 +1,34 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/tags",
+      "params": {
+        "keyword": "tachibana oreco"
+      }
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": [
+          {
+            "id": 146486,
+            "name": "TACHIBANA Oreco",
+            "type": "author"
+          },
+          {
+            "id": 292507,
+            "name": "Tachibana Oreco",
+            "type": "artist"
+          }
+        ]
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-12T04:02:40.961Z"
+}

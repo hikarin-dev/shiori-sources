@@ -1,0 +1,16 @@
+{
+  "call": "list",
+  "args": [
+    "popular-month",
+    null,
+    {
+      "filters": {
+        "language": "english"
+      }
+    }
+  ],
+  "asks": [
+    "get-nhentai-net-api-v2-search-2aed1308"
+  ],
+  "gives": "list-popular-month.answer.json"
+}

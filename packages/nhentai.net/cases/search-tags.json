@@ -1,0 +1,24 @@
+{
+  "call": "search",
+  "args": [
+    "over rev",
+    null,
+    {
+      "tags": [
+        {
+          "kind": "group",
+          "name": "nahapuro"
+        }
+      ]
+    }
+  ],
+  "asks": [
+    "get-nhentai-net-api-v2-search-2180a41e"
+  ],
+  "proves": [
+    "S3.3",
+    "S3.5",
+    "S3.1"
+  ],
+  "gives": "search-tags.answer.json"
+}

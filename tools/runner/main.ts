@@ -21,7 +21,7 @@ import { pathToFileURL } from 'node:url';
 import { builtSite } from '../../../build/built.mjs';
 import { prepareSession, signInWindows } from '../../../desktop/source-sign-in.js';
 import { KEYS, sourceKeys } from '../../../desktop/source-library/keys.ts';
-import { readInstalled } from '../../../desktop/source-library/packages.ts';
+import { readInstalled, windowSignIn } from '../../../desktop/source-library/packages.ts';
 import { onSession } from '../../../desktop/source-library/sender.ts';
 import { sitePages } from '../../../desktop/source-library/site-pages.ts';
 import { sourceLibrary } from '../../../desktop/source-library/surface.ts';
@@ -30,6 +30,7 @@ import { budget, spend, spent } from '../store.ts';
 import type { Case } from '../replay/shapes.ts';
 import { enterKey } from './key.ts';
 import { recorder, type Handler } from './recorder.ts';
+import { keepSession, ofDomains } from './session.ts';
 import type { Job, Prepare, Ran, Result } from './shapes.ts';
 
 const DESKTOP = resolve(import.meta.dirname, '../../../desktop');
@@ -63,8 +64,13 @@ app.whenReady().then(async () => {
     return;
   }
   if (job.mode === 'sign-in') {
+    // What the window sets on the sign-in's domains is named (never a value) as the source's session.
+    const domains = windowSignIn(job.manifest)?.cookies ?? [];
+    const named = async () => (await sources.cookies.get({})).filter((c) => ofDomains(c.domain ?? '', domains)).map((c) => ({ domain: c.domain ?? '', name: c.name }));
+    const before = await named();
     await signInWindows({ sources: [], installed, session: sources, BrowserWindow: prepared.BrowserWindow ?? BrowserWindow }).signIn(job.id);
     await sources.cookies.flushStore();
+    keepSession(job.profile, job.id, before, await named());
     finish({}, 0);
     return;
   }
@@ -92,6 +98,7 @@ app.whenReady().then(async () => {
   const recording = recorder({ mode: job.mode, dir: job.recordings, pictures: job.pictures, manifest: job.manifest, real: (channel) => own.get(channel)! });
   // The case running: the key goes only to one that runs signed in.
   let current: Case | null = null;
+  let pages = null as ReturnType<typeof sitePages> | null;
   sourceLibrary({
     ipc: { handle: (channel: string, handler: Handler) => {
       own.set(channel, handler);
@@ -107,7 +114,9 @@ app.whenReady().then(async () => {
     boot: () => readFile(join(site, 'source-frame', 'boot.js'), 'utf8'),
     wall: () => wall({ session: session.fromPartition('source-wall'), BrowserWindow, dir: join(site, 'source-frame'), preload: join(DESKTOP, 'source-relay-preload.cjs') }),
     network: () => ({ ...onSession(net as never, sources), ...(prepared.resolve ? { resolve: prepared.resolve } : {}) }),
-    pages: () => sitePages({ session: sources, BrowserWindow }),
+    // A site page stays open across the run's cases, as it stays across a source's calls in the app: each case's source
+    // is fresh (its frame, and what it keeps in h.cache), and closing it doesn't close the page. Closed when the run ends.
+    pages: () => { pages = sitePages({ session: sources, BrowserWindow }); return { ask: pages.ask, close: () => {} }; },
     secret: async (id, setting) => (current?.signedIn && id === job.id ? keys.get(id, setting) : undefined),
   });
   // The preload gives the runner page the sources' surface where the main process answers it its config.
@@ -123,11 +132,13 @@ app.whenReady().then(async () => {
     await contents.executeJavaScript('shioriDevelop.ready()');
     for (const c of job.cases) {
       current = c;
-      recording.begin(!!c.signedIn);
+      // (A signed-in case that says whose account it is teaches the recorder what is the owner's: record.ts runs it first.)
+      recording.begin(!!c.signedIn, job.mode === 'record' && !!c.signedIn && c.call === 'account');
       const out = await contents.executeJavaScript(`shioriDevelop.run(${JSON.stringify(job.id)}, ${JSON.stringify({ call: c.call, args: c.args })})`) as Pick<Ran, 'value' | 'error'>;
-      ran.push({ name: c.name, ...out, ...recording.end() });
+      ran.push({ name: c.name, ...out, ...recording.end(out.value) });
     }
   } finally {
+    pages?.close(job.id);
     server.close();
     await sources.cookies.flushStore();
   }

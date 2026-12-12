@@ -1,0 +1,8 @@
+{
+  "call": "account",
+  "args": [],
+  "asks": [
+    "get-nhentai-net-api-v2-user-e16d8ba3"
+  ],
+  "gives": "account-signed-out.answer.json"
+}

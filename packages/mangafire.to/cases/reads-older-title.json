@@ -1,0 +1,11 @@
+{
+  "asks": [],
+  "call": "reads",
+  "args": [
+    "https://mangafire.to/manga/firefly-wedding.29rn4"
+  ],
+  "proves": [
+    "S1.15"
+  ],
+  "gives": "reads-older-title.answer.json"
+}

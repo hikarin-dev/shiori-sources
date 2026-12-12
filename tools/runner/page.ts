@@ -1,7 +1,8 @@
 // tools/runner/page.ts — the tools' page in the development start's runner. It loads the installed sources' host as the
 // site was built with it (assets/installed-sources.js) and runs a case's call through it: the host's own frame, gate,
 // budget and pace, its requests through the main process's sender and its site pages there. Each case closes the
-// source after its call, so the next opens in a fresh frame as in replay, at the pace the host kept. What reached the
+// source after its call, so the next opens in a fresh frame as in replay, at the pace the host kept; its site pages
+// stay open across the run's cases, as they stay across a source's calls in the app (main.ts). What reached the
 // site is recorded by the main process (recorder.ts); this page hands back the call's answer, or its failure.
 import { asSourceError, type Json, type Source } from '../host.ts';
 import { invoke, seen } from '../replay/calls.ts';

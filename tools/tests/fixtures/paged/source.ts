@@ -5,7 +5,9 @@ import { defineSource, type Item } from '../../../../lib/index.ts';
 
 export default defineSource((h) => ({
   list: async (kind) => {
-    const got = await h.page('reader', 'list', kind) as { items: { ref: string; title: string }[] };
+    // A page that isn't ready yet answers no items: it's asked again, up to three times.
+    let got = { items: [] } as { items: { ref: string; title: string }[] };
+    for (let tries = 0; tries < 3 && !got.items.length; tries++) got = await h.page('reader', 'list', kind) as typeof got;
     return { items: got.items, next: null };
   },
   item: async (ref) => {

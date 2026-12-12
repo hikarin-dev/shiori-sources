@@ -1,0 +1,714 @@
+{
+  "items": [
+    {
+      "ref": "qv6mw",
+      "title": "Honto Hane.",
+      "cover": "https://s.mfcdn.nl/images/poster/1/67/1673862ddfc851a12f21c1b8fbf8bc93@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2011
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "p86lx",
+      "title": "Ijiwaru Denka wa Hanayome wo Nigasanai",
+      "cover": "https://s.mfcdn.nl/images/poster/a/a2/aa23f05c1e429bbf34ebc0a59d75f117@300.webp",
+      "category": "manga",
+      "rating": "pornographic",
+      "status": "completed",
+      "years": {
+        "start": 2022
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "mz617",
+      "title": "Tokyo Toy BoxES",
+      "cover": "https://s.mfcdn.nl/images/poster/1/cd/1cd9b9a94fb88b1615b1ef0db805017d@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2020
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "x8o7v",
+      "title": "It's the Shaman Noona's First Time With an Incubus, Too",
+      "cover": "https://s.mfcdn.nl/images/poster/b/47/b470f1cf1c20870bbc139cefbe9593c6@300.webp",
+      "category": "manhwa",
+      "rating": "erotica",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "z53ml",
+      "title": "A Game of Love and Risk",
+      "cover": "https://s.mfcdn.nl/images/poster/8/8b/88b5d73d8a5eb81f74771cf1d48617f8@300.webp",
+      "category": "manhwa",
+      "rating": "pornographic",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "stats": {
+        "score": 9.4,
+        "rank": 1854
+      }
+    },
+    {
+      "ref": "7x951",
+      "title": "Starting My New Life as a Demon Kid",
+      "cover": "https://s.mfcdn.nl/images/poster/8/23/8231eeefcc331861e864ba2ad92fe22d@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "stats": {
+        "score": 9.23,
+        "rank": 1936
+      }
+    },
+    {
+      "ref": "7xy48",
+      "title": "Taming My Step-Sister",
+      "cover": "https://s.mfcdn.nl/images/poster/d/1c/d1c82d4e4ba0fbd6a7783e02a81d1254@300.webp",
+      "category": "manhwa",
+      "rating": "pornographic",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "stats": {
+        "score": 8.64,
+        "rank": 395
+      }
+    },
+    {
+      "ref": "2xpr5",
+      "title": "POWPOW! Odyssey",
+      "cover": "https://s.mfcdn.nl/images/poster/a/4e/a4e7ece52038a4d2b0c32f6bce4d6daf@300.webp",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "stats": {
+        "score": 10,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "1q50p",
+      "title": "The Knight Only Lives Today",
+      "cover": "https://s.mfcdn.nl/images/poster/a/0e/a0ee1fdf0a89ca63c10c828086ea6d63@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "hiatus",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "score": 9.67,
+        "rank": 99
+      }
+    },
+    {
+      "ref": "nr1xn",
+      "title": "Starting Over as a Tree",
+      "cover": "https://s.mfcdn.nl/images/poster/8/84/8848085feedf2998db25e3bec2efd7a6@300.webp",
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2022
+      },
+      "stats": {
+        "score": 8.86,
+        "rank": 104
+      }
+    },
+    {
+      "ref": "y8mo1",
+      "title": "Catulus Daemonis",
+      "cover": "https://s.mfcdn.nl/images/poster/c/4b/c4bff0e4ea03e73998e3782f1e8b7c35@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "qxm7w",
+      "title": "Myth of Chinese Monsters",
+      "cover": "https://s.mfcdn.nl/images/poster/a/e6/ae69715b6bc75b36b1c780298f217953@300.webp",
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2015
+      },
+      "stats": {
+        "score": 8.75,
+        "rank": 1201
+      }
+    },
+    {
+      "ref": "qqrx5",
+      "title": "Ruri to Ryouri no Ousama to",
+      "cover": "https://s.mfcdn.nl/images/poster/9/92/992c5294d58093ed2ba1f30b26c61786@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2015
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "ov6ky",
+      "title": "Haraguro Ouji no Ryakudatsu Dekiai - Haikaburi Reijou wa Amayakasaretemasu",
+      "cover": "https://s.mfcdn.nl/images/poster/7/a6/7a6a38cbd861166777a255bc21cfa1bf@300.webp",
+      "category": "manga",
+      "rating": "pornographic",
+      "status": "completed",
+      "years": {
+        "start": 2021
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "n46jj",
+      "title": "Ikenai Onmyouji",
+      "cover": "https://s.mfcdn.nl/images/poster/4/65/4658296e5c8d53a0d39bb7806af8f7e7@300.webp",
+      "category": "manga",
+      "rating": "erotica",
+      "status": "completed",
+      "years": {
+        "start": 2009
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "6x397",
+      "title": "Stitch in Time",
+      "cover": "https://s.mfcdn.nl/images/poster/e/c7/ec7af8bd30bbeb29598ab49f867ce03e@300.webp",
+      "rating": "safe",
+      "status": "ongoing",
+      "stats": {
+        "score": 4.5,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "8y7nv",
+      "title": "Red Aura",
+      "cover": "https://s.mfcdn.nl/images/poster/6/b4/6b467c3716c2653cbf99f7170d387884@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "stats": {
+        "score": 1,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "2xq42",
+      "title": "Mu Mu Mu...",
+      "cover": "https://s.mfcdn.nl/images/poster/b/48/b48026b3d37e5863aae45ed7527cad6e@300.webp",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 1979
+      },
+      "stats": {
+        "score": 8,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "qqz9w",
+      "title": "The Worse It Is, the Better It Tastes",
+      "cover": "https://s.mfcdn.nl/images/poster/8/12/81247f82a3afc18893083e02149e1b1d@300.webp",
+      "category": "manhwa",
+      "rating": "erotica",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "oqol5",
+      "title": "unknown title (please report on Discord)",
+      "cover": "https://s.mfcdn.nl/images/poster/5/d0/5d0d9cc2a1eba5b1983893dc1b6ebcb2@300.webp",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "p4rk6",
+      "title": "Don't Enter the House Pool",
+      "cover": "https://s.mfcdn.nl/images/poster/4/24/4240443120030c8f98ccf73852a7a866@300.webp",
+      "rating": "safe",
+      "status": "ongoing",
+      "stats": {
+        "score": 9.14,
+        "rank": 4911
+      }
+    },
+    {
+      "ref": "o4z5j",
+      "title": "Horde: Dark Contract Saga",
+      "cover": "https://s.mfcdn.nl/images/poster/e/ec/eec95d3bae6e678a73af02b5cd41195e@300.webp",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "jwrzy",
+      "title": "Star Catcher",
+      "cover": "https://s.mfcdn.nl/images/poster/f/d3/fd3ed7cb145478727b307922d20fb1b2@300.webp",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "score": 9.25,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "81m7v",
+      "title": "The Emperor's Exclusive Librarian Princess",
+      "cover": "https://s.mfcdn.nl/images/poster/9/97/99752c2e9885134489f35077740755fc@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 7,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "51w8v",
+      "title": "Tomorrow",
+      "cover": "https://s.mfcdn.nl/images/poster/c/e9/ce903d017a331d157d515fe231f09905@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 1997
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "zkokm",
+      "title": "You Just Made My Day",
+      "cover": "https://s.mfcdn.nl/images/poster/0/4a/04afe3e898de893c6d7ae832b4c15059@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "score": 8.94,
+        "rank": 3724
+      }
+    },
+    {
+      "ref": "8x6p3",
+      "title": "Love in Session",
+      "cover": "https://s.mfcdn.nl/images/poster/e/cc/ecc67131636bdc45c1095dd4e1ea0cc6@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "score": 8,
+        "rank": 7080
+      }
+    },
+    {
+      "ref": "oxw0j",
+      "title": "The Academy is Doomed",
+      "cover": "https://s.mfcdn.nl/images/poster/1/91/19196a821fc1301d8363069c26006283@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "score": 8.37,
+        "rank": 1817
+      }
+    },
+    {
+      "ref": "v938v",
+      "title": "Ms. Toki Want to Change Clothes.",
+      "cover": "https://s.mfcdn.nl/images/poster/0/25/025aa14576107566ae964940e092bed4@300.webp",
+      "category": "manga",
+      "rating": "erotica",
+      "status": "ongoing",
+      "years": {
+        "start": 2022
+      },
+      "stats": {
+        "score": 9.75,
+        "rank": 3075
+      }
+    },
+    {
+      "ref": "yv5lz",
+      "title": "A Spell for a Smith",
+      "cover": "https://s.mfcdn.nl/images/poster/f/86/f864b6499dd113ab44c180a384129efe@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "score": 9.83,
+        "rank": 2732
+      }
+    },
+    {
+      "ref": "mv5nv",
+      "title": "The Pure Heart of a Monster",
+      "cover": "https://s.mfcdn.nl/images/poster/c/29/c29ecddb9bf199816ec9efb18af0c909@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 4.1,
+        "rank": 8317
+      }
+    },
+    {
+      "ref": "zx23p",
+      "title": "S.K.T(Swallow Knights Tales)",
+      "cover": "https://s.mfcdn.nl/images/poster/d/28/d288a7436583c4f84b90806ff867c04e@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 9.57,
+        "rank": 6759
+      }
+    },
+    {
+      "ref": "z1zjm",
+      "title": "Weren't You Into Me All Along? It Ain't Easy Taking Revenge on Kairi Kiryu!",
+      "cover": "https://s.mfcdn.nl/images/poster/5/9b/59bcd497b5bb5b660d6172965de52963@300.webp",
+      "category": "manga",
+      "rating": "erotica",
+      "status": "ongoing",
+      "years": {
+        "start": 2021
+      },
+      "stats": {
+        "score": 5.88,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "1ro2w",
+      "title": "Tomorrow",
+      "cover": "https://s.mfcdn.nl/images/poster/5/82/582681240e830889f8a994665987026e@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2017
+      },
+      "stats": {
+        "score": 3.25,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "x8l9w",
+      "title": "Catulus Daemonis",
+      "cover": "https://s.mfcdn.nl/images/poster/9/63/9635f6dd6aa2a2a433df3a4618b63689@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "w8kvl",
+      "title": "The Dream Job Is in the Villain's House",
+      "cover": "https://s.mfcdn.nl/images/poster/a/94/a946135ef19a766aef9458ba4746b287@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "v8jr6",
+      "title": "The Heavenly Demon's Broadcast From the Demon Realm",
+      "cover": "https://s.mfcdn.nl/images/poster/3/4c/34c267dce5873890bd3ef13dc867d161@300.webp",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2025
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "r46np",
+      "title": "The Support Ate It All",
+      "cover": "https://s.mfcdn.nl/images/poster/4/b0/4b0543454b41290487311f7c34e4fa11@300.webp",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2022
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "p2vq",
+      "title": "Yuru Yuri",
+      "cover": "https://s.mfcdn.nl/images/poster/d/a5/da5495159d7bb0480cb8ea382090d621@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2008
+      },
+      "stats": {
+        "score": 10,
+        "rank": 7809
+      }
+    },
+    {
+      "ref": "l860m",
+      "title": "Nanten desu ka?",
+      "cover": "https://s.mfcdn.nl/images/poster/4/b1/4b1e1443c0d5ac727ecc2467c71285ee@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2012
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "npw3n",
+      "title": "A Star Brighter than the Sun",
+      "cover": "https://s.mfcdn.nl/images/poster/7/ac/7acdbe64d2cb3956359e725bb5048b59@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2021
+      },
+      "stats": {
+        "score": 8.67,
+        "rank": 7284
+      }
+    },
+    {
+      "ref": "4x5w7",
+      "title": "Zashiki no Nonono",
+      "cover": "https://s.mfcdn.nl/images/poster/0/eb/0eb869fd6d9a89c970f070051ee56073@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "years": {
+        "start": 2011
+      },
+      "stats": {
+        "rank": 9164
+      }
+    },
+    {
+      "ref": "0q8y3",
+      "title": "Why Don't You Make the Twins Your \"Girlfriend\" Together?",
+      "cover": "https://s.mfcdn.nl/images/poster/e/bb/ebb6bd6abc879829bd8c923f97e52d90@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 8.31,
+        "rank": 1158
+      }
+    },
+    {
+      "ref": "jz1y8",
+      "title": "The Regressed Mercenary's Machinations",
+      "cover": "https://s.mfcdn.nl/images/poster/5/05/5053bbbe691396ad65c4dd6d9db8b4ff@300.webp",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2022
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "7kz91",
+      "title": "Biting, Tearing, and Deceiving",
+      "cover": "https://s.mfcdn.nl/images/poster/9/77/97798cdfefb1243a2418a5abb5a9842f@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "x8orz",
+      "title": "How to Survive as a Class 4 Human in a Doom World",
+      "cover": "https://s.mfcdn.nl/images/poster/0/39/039eb12c1f124b332c72b46786753dd4@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "stats": {
+        "score": 7.75,
+        "rank": 6046
+      }
+    },
+    {
+      "ref": "n9yon",
+      "title": "Red Envelope Fairy Group",
+      "cover": "https://s.mfcdn.nl/images/poster/0/4a/04a02953e593d3096aee9b1a6485867e@300.webp",
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "stats": {
+        "rank": 8148
+      }
+    },
+    {
+      "ref": "3x3o9",
+      "title": "The Princess Goes to the Gym",
+      "cover": "https://s.mfcdn.nl/images/poster/0/79/079e3cc93f546cb612be2fa94fd33cbf@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "stats": {
+        "score": 10,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "qq815",
+      "title": "Goodbye, My Cheating Fiancé. I'll Find Happiness in the Next Game",
+      "cover": "https://s.mfcdn.nl/images/poster/8/34/834b6c1c2d1329a3365c220854f24550@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "stats": {
+        "score": 8.8,
+        "rank": 5415
+      }
+    },
+    {
+      "ref": "9yz28",
+      "title": "A Sibling's POV",
+      "cover": "https://s.mfcdn.nl/images/poster/e/48/e48d206438d4675d2754821853fae9f0@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "stats": {
+        "score": 9.63,
+        "rank": 5185
+      }
+    }
+  ],
+  "next": 2
+}

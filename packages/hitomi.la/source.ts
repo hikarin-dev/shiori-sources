@@ -3,7 +3,7 @@
 // current values (`gg.js`, read as text) that says which server holds a picture.
 import {
   category, compact, defineSource, fail, languageCode, people, seconds, tag, text,
-  type How, type Item, type Json, type Page, type Part, type PictureAnswer, type Read, type Tag,
+  type Derived, type How, type Item, type Json, type Page, type Part, type PictureAnswer, type Read, type Tag,
 } from '../../lib/index.ts';
 
 const LTN = 'https://ltn.gold-usergeneratedcontent.net';
@@ -80,13 +80,12 @@ function keptOf(g: Obj): Obj {
 
 const named = (list: unknown, key: string): unknown[] => objects(list).map((one) => one[key]);
 
-/** The item a kept gallery says, with no request. */
-function itemOf(k: Obj): Item {
+/** What a kept gallery says, with no request. A field it lacks is left out, its number and its title among them. */
+function derivedOf(k: Obj): Derived {
   const title = text(k.title) ?? text(k.japanese_title);
-  if (!title) return fail('changed', 'a gallery has no title');
   const ja = text(k.japanese_title);
   const files = objects(k.files) as File[];
-  const id = String(k.id);
+  const id = /^\d+$/.test(String(k.id)) ? String(k.id) : undefined;
   const sex = (t: Obj): Tag['kind'] => (t.female === '1' || t.female === 1 ? 'tag:female' : t.male === '1' || t.male === 1 ? 'tag:male' : 'tag');
   const tags = [
     ...objects(k.tags).map((t) => tag(sex(t), t.tag)),
@@ -98,7 +97,7 @@ function itemOf(k: Obj): Item {
   const count = files.length || (typeof k.pages === 'number' ? k.pages : 0);
   const others = objects(k.languages).map((l) => String(l.galleryid)).filter((other) => /^\d+$/.test(other) && other !== id);
   const nh = typeof k.nhentaigalleryid === 'number' || typeof k.nhentaigalleryid === 'string' ? String(k.nhentaigalleryid) : undefined;
-  return compact<Item>({
+  return compact<Derived>({
     ref: id,
     title,
     altTitles: ja && ja !== title ? [{ lang: 'ja', text: ja }] : undefined,
@@ -118,6 +117,13 @@ function itemOf(k: Obj): Item {
     pageHints: files.length && files.every((f) => f.width && f.height) ? files.map((f) => ({ width: f.width!, height: f.height! })) : undefined,
     thumbs: files.length && files.every((f) => f.hash) ? true : undefined,
   });
+}
+
+/** The item a gallery's file says. */
+function itemOf(k: Obj): Item {
+  const item = derivedOf(k);
+  if (!item.ref) return fail('changed', 'a gallery has no number');
+  return item.title ? item as Item : fail('changed', 'a gallery has no title');
 }
 
 /** A card: the item as a list shows it, without what only a reader needs. */
@@ -418,10 +424,12 @@ export default defineSource((h) => {
       return { items: files.flatMap((f, i) => (typeof f.hash === 'string' && HASH.test(f.hash) ? [{ page: i + 1, picture: { hash: f.hash, small: true } }] : [])), next: null };
     },
 
+    // What a kept gallery holds; nothing, where it keeps nothing this source can read.
     derive: (had) => {
-      if (!isObj(had) || !/^\d+$/.test(String(had.id))) return fail('changed', 'nothing kept to read a gallery from');
+      if (!isObj(had)) return null;
       const kept = keptOf(had);
-      return { ...itemOf(kept), extra: kept as Json };
+      const derived = derivedOf(kept);
+      return Object.keys(derived).length ? { ...derived, extra: kept as Json } : null;
     },
 
     reads: (address): Read | null => {

@@ -1,0 +1,13 @@
+{
+  "call": "archive",
+  "args": [
+    "705079"
+  ],
+  "asks": [
+    "post-nhentai-net-api-v2-galleries-705079-download-5a3701be"
+  ],
+  "proves": [
+    "S7.4"
+  ],
+  "throws": "sign-in"
+}

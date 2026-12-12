@@ -1,0 +1,17 @@
+{
+  "asks": [
+    "page-site-get-38ca3b52"
+  ],
+  "call": "search",
+  "args": [
+    "firefly wedding",
+    10,
+    {
+      "sort": "new"
+    }
+  ],
+  "proves": [
+    "S3.1"
+  ],
+  "gives": "search-last.answer.json"
+}

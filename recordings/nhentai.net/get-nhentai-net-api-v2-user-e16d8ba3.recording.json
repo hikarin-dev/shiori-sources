@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://nhentai.net/api/v2/user",
+    "headers": {
+      "user-agent": "<client>"
+    }
+  },
+  "answer": {
+    "status": 401,
+    "url": "https://nhentai.net/api/v2/user",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "35"
+    },
+    "body": "get-nhentai-net-api-v2-user-e16d8ba3.json"
+  },
+  "at": "2026-12-12T02:34:58.324Z"
+}

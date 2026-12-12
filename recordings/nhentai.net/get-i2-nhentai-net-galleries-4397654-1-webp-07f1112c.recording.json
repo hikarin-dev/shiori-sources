@@ -1,0 +1,24 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://i2.nhentai.net/galleries/4397654/1.webp",
+    "headers": {}
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://i2.nhentai.net/galleries/4397654/1.webp",
+    "headers": {
+      "content-type": "image/webp",
+      "content-length": "30",
+      "last-modified": "Sat, 12 Dec 2026 01:35:42 GMT"
+    },
+    "picture": {
+      "type": "image/webp",
+      "size": 30,
+      "sha256": "9f412aeeb7ddad9d9a5b0bdddff94f0a4d9716f8cbf69fa6dee76815088c9df9",
+      "width": 669,
+      "height": 948
+    }
+  },
+  "at": "2026-12-12T02:06:44.134Z"
+}
