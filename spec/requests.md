@@ -199,7 +199,7 @@ file) is one of the source's `settings`, with the best as its default.
 ```ts
 interface Auth {
   kind: 'window' | 'cookies' | 'key';
-  unlocks: ('all' | 'adult' | 'bought' | 'original' | 'limits')[];
+  unlocks: ('all' | 'adult' | 'bought' | 'original' | 'archive' | 'limits')[];
   page?: Address;                     // `window`: the site's own sign-in page
   cookies?: string[];                 // `window`, `cookies`: the domains signing out clears
   asks?: string[];                    // `cookies`: the names of the cookies to paste
@@ -222,8 +222,8 @@ interface Auth {
 - A source with no `auth` has no sign-in.
 - **Sign-in is offered only for what it unlocks:** `all` (the site shows nothing signed out),
   `adult` (adult or hidden titles), `bought` (bought, rented or members' chapters), `original`
-  (the original-quality file) or `limits` (higher limits). Never for comments, follows or
-  anything else the app doesn't use.
+  (the original-quality file), `archive` (the whole work as one file, S3.11) or `limits` (higher
+  limits). Never for comments, follows or anything else the app doesn't use.
 - Signing in happens in Shiori Desktop. In the extension a source's requests carry whatever the
   person's browser is signed in to, and there's nothing to do.
 - The library provides the window, the storing, the "signed in as" line and signing out. The
