@@ -14,7 +14,13 @@
       "content-length": "23",
       "last-modified": "Mon, 06 Jul 2026 12:12:19 GMT"
     },
-    "body": "get-l1n-mfcdn2-xyz-mf-12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059-247c7a89.jpg"
+    "picture": {
+      "type": "image/jpeg",
+      "size": 23,
+      "sha256": "42ba221d2e885ea39022da2330858cdb0c3555aac3250ae95c4a2f3457e5c6da",
+      "width": 1400,
+      "height": 2100
+    }
   },
   "at": "2026-12-11T08:18:26.447Z"
 }
