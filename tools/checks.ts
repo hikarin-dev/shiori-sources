@@ -220,11 +220,20 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
         fits: bucketFits(bucket), interval: bucketInterval(bucket), name: [bucket.method, bucket.match, bucket.path && `(${bucket.path})`].filter(Boolean).join(' '),
       }));
       const bucketOf = (a: Asked) => buckets.findIndex((bucket) => bucket.fits(new URL(a.url), a.method));
+      // A step of a redirect is followed at once, within the turn of the request the site led there: a chain is timed
+      // by its first request (traffic.md, L2.2). A step is a request to where the answer just before it led.
+      const byName = new Map(e.recordings.map((one) => [one.name, one]));
+      const led = (before: Asked | undefined, a: Asked) => {
+        const answer = before?.recording ? byName.get(before.recording)?.answer : undefined;
+        const to = answer && answer.status >= 300 && answer.status < 400 && answer.headers.location;
+        return !!to && URL.parse(to, answer.url)?.href === a.url;
+      };
       return each(done.filter(({ r }) => r.asked.length), 'no case asks anything yet', ({ c, r }) => {
-        const texts = r.asked.filter((a) => !a.picture);
+        const asked = r.asked.filter((a, i) => !led(r.asked[i - 1], a));
+        const texts = asked.filter((a) => !a.picture);
         for (let i = 1; i < texts.length; i++) if (texts[i]!.at - texts[i - 1]!.at < pace.interval) return `${c.name}: two requests ${texts[i]!.at - texts[i - 1]!.at} ms apart, where the pace says ${pace.interval}`;
         for (const [at, bucket] of buckets.entries()) {
-          const fits = r.asked.filter((a) => bucketOf(a) === at);
+          const fits = asked.filter((a) => bucketOf(a) === at);
           for (let i = 1; i < fits.length; i++) if (fits[i]!.at - fits[i - 1]!.at < bucket.interval) return `${c.name}: two requests to ${bucket.name} ${fits[i]!.at - fits[i - 1]!.at} ms apart, where its bucket says ${bucket.interval}`;
         }
         return null;

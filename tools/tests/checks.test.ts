@@ -102,6 +102,19 @@ test('S8.2 a request is held to the first bucket its method and path fit', async
   assert.equal(verdicts(e)['S8.2']!.why, 'list-1: two requests to POST api.example.org/list/ (/list/{kind}/download) 3000 ms apart, where its bucket says 30000');
 });
 
+test('S8.2 a redirect\'s steps are one request, timed by its first', async () => {
+  const e = await evidence();
+  const run = e.out.ran.find((r) => r.name === 'item')!;
+  const moved = recorded('https://api.example.org/title/old', {});
+  moved.answer = { ...moved.answer, status: 302, headers: { location: '/title/a1' } };
+  e.recordings = [...e.recordings, moved];
+  const a1 = run.asked[0]!;
+  run.asked = [{ ...a1, url: moved.request.url, recording: moved.name, at: 0 }, { ...a1, at: 0 }];
+  assert.equal(verdicts(e)['S8.2']!.is, 'pass', 'the site led there, and the step is followed at once');
+  run.asked = [{ ...a1, at: 0 }, { ...a1, at: 0 }];
+  assert.equal(verdicts(e)['S8.2']!.why, 'item: two requests 0 ms apart, where the pace says 1000', 'two of the source\'s own are held to the pace');
+});
+
 test('S9.4 a key that names what the gallery keeps is made with the value today.json gives for it', async () => {
   const e = await evidence();
   e.pkg.manifest = { ...manifest, id: 'example.org', continuity: { pageKey: 'https://img.example.org/g/{extra.media_id}/{n}.{ext}' } };
