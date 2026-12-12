@@ -29,7 +29,8 @@
       "n": 1,
       "ext": "png",
       "key": "mangadex://0f1e2d3c-4b5a-6978-8a9b-0c1d2e3f4a5b/1.png"
-    }
+    },
+    "chapter": "[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}"
   },
   "mangafire.to": {
     "home": "mangafire.to",
@@ -39,7 +40,8 @@
       "n": 1,
       "ext": "jpg",
       "key": "mangafire://abc12/x9y8z/1.jpg"
-    }
+    },
+    "chapter": "[A-Za-z0-9]+~(v-)?[A-Za-z0-9]*[A-Za-z][A-Za-z0-9]*"
   },
   "naver-webtoon": {
     "home": "comic.naver.com"
