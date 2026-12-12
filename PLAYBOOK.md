@@ -46,6 +46,10 @@ load the app's built `dist/`: if they say it's missing, stop and report it.
   sign-in <id>`. Once they have, `record` and `live` run signed in.
   - A case that needs a sign-in says `"signedIn": true`. Until the owner has signed in it isn't
     asked, and `check` says it waits for them. For a key, only such a case is handed the key.
+- **No recorded picture goes to GitHub.** `record` keeps a site's pictures outside git, on this
+  computer alone ([spec/tester.md](spec/tester.md), Recordings), and git refuses them under
+  `recordings/`. Never add one by hand. On another computer, a case whose picture isn't there is
+  `untested` until it's recorded again.
 - **A site is named only in its own package:** `packages/<id>/`, `families/<family>/` and
   `recordings/<id>/`. `lib/`, `tools/` and `spec/` name none.
 - **If the spec can't say what the site needs, stop and report it.** Don't work around it in code.
@@ -149,7 +153,7 @@ asks it again by itself.
 ### 8. Hand over
 
 - Commit the package, its recordings and `NOTES.md` together, with a plain sentence saying what
-  the source does. No attribution lines.
+  the source does. No attribution lines. The pictures stay out: they're on this computer only.
 - Report: each point that is `n/a` and why, anything that waits for the owner (a required point
   marked `n/a`, a declaration no case proves, code the lint flagged for a look), the live
   requests used, and anything the spec couldn't say.

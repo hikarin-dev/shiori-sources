@@ -10,7 +10,7 @@ against and (from P2) the tools that test and pack them. Nothing here ships insi
 | `spec/` | The source spec: what a package is, what a source answers, what the library and a host owe it | P1 |
 | `packages/<id>/` | One folder per source | P2 |
 | `families/<id>/` | One folder per family: the code and cases its sites share | P4 |
-| `recordings/<id>/` | What each site answered, kept by request | P2 |
+| `recordings/<id>/` | What each site answered, kept by request. Its pictures aren't here: they're on this computer only (below) | P2 |
 | `lib/` | The helpers packed into every package | P2 |
 | `tools/` | The scaffold, the recorder, the lint, the tester and the release job | P2 |
 | `PLAYBOOK.md` | The fixed steps for adding a source | P2 |
@@ -67,3 +67,9 @@ The spec says what a tool does when it's whole. Until then:
   limits and quirks. Nothing is copied or translated from it line by line.
 - **No one asks a site except through the recorder.** It keeps to the source's pace and to a
   budget of live requests.
+- **No recorded picture of a site goes to GitHub** (the owner's rule, 2026-12-12). This repository
+  is public. The tools keep pictures outside every checkout, on this computer alone, in
+  `shiori-sources/recorded-pictures/` in the user's local data folder (`%LOCALAPPDATA%` on
+  Windows). Git refuses picture files under `recordings/`, and a test fails if it tracks one. On
+  another computer, replay makes a stand-in again from what its recording says; a case whose
+  picture can't be had is `untested` until it's recorded again.

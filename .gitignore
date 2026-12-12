@@ -1,3 +1,19 @@
 node_modules/
 .work/
 .runner/
+# No recorded picture of a site goes to GitHub (the owner's rule, 2026-12-12). The tools keep them outside every
+# checkout, on this computer alone (tools/store.ts, PICTURES); these stop one being added here by mistake.
+recordings/**/*.png
+recordings/**/*.jpg
+recordings/**/*.jpeg
+recordings/**/*.gif
+recordings/**/*.webp
+recordings/**/*.avif
+recordings/**/*.jxl
+recordings/**/*.bmp
+recordings/**/*.tif
+recordings/**/*.tiff
+recordings/**/*.heic
+recordings/**/*.heif
+recordings/**/*.ico
+recordings/**/*.svg

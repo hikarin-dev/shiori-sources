@@ -90,7 +90,7 @@ async function run(pkg: Package, mode: Job['mode'], cases: Case[], o: Start): Pr
   const jobFile = join(data, 'job.json');
   rmSync(result, { force: true });
   const job: Job = {
-    mode, id: pkg.id, manifest: pkg.manifest, working, recordings: pkg.recordings, profile: join(data, 'profile'), runner: await runnerScript(),
+    mode, id: pkg.id, manifest: pkg.manifest, working, recordings: pkg.recordings, pictures: pkg.pictures, profile: join(data, 'profile'), runner: await runnerScript(),
     cases, result, ...(o.prepare ? { prepare: o.prepare } : {}),
   };
   writeFileSync(jobFile, JSON.stringify(job));

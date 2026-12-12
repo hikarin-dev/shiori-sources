@@ -38,7 +38,7 @@ function packageIn(base: string, manifest: Manifest = pagedManifest(), source = 
   writeFileSync(join(dir, 'source.ts'), source);
   writeFileSync(join(dir, 'page.ts'), `export * from ${posix(join(PAGED_DIR, 'page.ts'))};\n`);
   for (const [name, c] of Object.entries(CASES)) writeFileSync(join(dir, 'cases', `${name}.json`), JSON.stringify({ ...c, asks: [] }));
-  return reread({ id: 'paged', dir, manifest, cases: [], recordings: join(base, 'recordings') });
+  return reread({ id: 'paged', dir, manifest, cases: [], recordings: join(base, 'recordings'), pictures: join(base, 'pictures') });
 }
 const reread = (pkg: Package): Package => ({ ...pkg, cases: readCases(join(pkg.dir, 'cases')) });
 
@@ -67,9 +67,13 @@ test('record asks through the host\'s runner: what the sender sent and a site pa
     const files = readdirSync(pkg.recordings).sort();
     assert.deepEqual(files.filter((f) => f.endsWith('.exchange.json')).length, 2, 'the list asked of one site page, the token earned from another');
     assert.deepEqual(files.filter((f) => f.endsWith('.recording.json')).length, 3, 'the item, the page list and the picture');
-    const picture = files.find((f) => f.endsWith('.png'))!;
-    assert.deepEqual(readFileSync(join(pkg.recordings, picture)), Buffer.from(madeUp('image/png', 1, 1)!), 'a placeholder of its size');
-    assert.notDeepEqual(readFileSync(join(pkg.recordings, picture)), PNG);
+    assert.ok(!files.some((f) => f.endsWith('.png')), 'no picture beside the recordings, which go to git');
+    const pictures = readdirSync(pkg.pictures);
+    assert.equal(pictures.length, 1, 'the picture is in the store, outside git');
+    assert.deepEqual(readFileSync(join(pkg.pictures, pictures[0]!)), Buffer.from(madeUp('image/png', 1, 1)!), 'a placeholder of its size');
+    assert.notDeepEqual(readFileSync(join(pkg.pictures, pictures[0]!)), PNG);
+    const named = files.filter((f) => f.endsWith('.recording.json')).map((f) => JSON.parse(readFileSync(join(pkg.recordings, f), 'utf8')) as { answer: { picture?: { type: string; sha256: string; width?: number } } }).find((r) => r.answer.picture);
+    assert.deepEqual([named?.answer.picture?.type, named?.answer.picture?.width, `${named?.answer.picture?.sha256}.png`], ['image/png', 1, pictures[0]], 'its recording names it by its type, size and hash');
     const written = files.map((f) => readFileSync(join(pkg.recordings, f), 'latin1')).join('\n');
     assert.ok(!written.includes('tok-'), 'no token the site gave is written');
     assert.ok(!/visit=|set-cookie/i.test(written), 'no cookie is written');
@@ -303,7 +307,7 @@ test('record keeps a case\'s asks in the order the source asked, where a recorde
     const manifest = pagedManifest();
     const url = (path: string) => `https://api.example.org/${path}`;
     const asked = (path: string) => ({ method: 'GET' as const, url: url(path), headers: {} });
-    writeRecording(dir, asked('kept'), { status: 200, url: url('kept'), headers: { 'content-type': 'application/json' }, bytes: Buffer.from('{}') }, keptHeaders(manifest, url('kept')));
+    writeRecording(dir, join(dir, 'pictures'), asked('kept'), { status: 200, url: url('kept'), headers: { 'content-type': 'application/json' }, bytes: Buffer.from('{}') }, keptHeaders(manifest, url('kept')));
     // The site answers slowly; the second request fails there, and is in no `asks`.
     let release!: () => void;
     const slow = new Promise<void>((done) => { release = done; });
@@ -312,7 +316,7 @@ test('record keeps a case\'s asks in the order the source asked, where a recorde
       if (channel === 'sources:send') { await slow; if (sent.url.endsWith('down')) throw new Error('refused'); return { status: 200, url: sent.url, headers: { 'content-type': 'application/json' } }; }
       return { bytes: new Uint8Array(Buffer.from('{"fresh":true}')).buffer };
     };
-    const rec = recorder({ mode: 'record', dir, manifest, real });
+    const rec = recorder({ mode: 'record', dir, pictures: join(dir, 'pictures'), manifest, real });
     const send = rec.handlers['sources:send']!;
     rec.begin();
     const fresh = send({} as never, 'paged', asked('fresh'), 1);
@@ -335,7 +339,7 @@ test('a recording keeps the headers its request went out with, and what the host
       ? { status: 200, url: (args[1] as { url: string }).url, headers: { 'content-type': 'application/json' } }
       : { bytes: new Uint8Array(Buffer.from('{}')).buffer });
     const sent = (manifest: Manifest, asked: Record<string, unknown>) => {
-      const rec = recorder({ mode: 'record', dir, manifest, real });
+      const rec = recorder({ mode: 'record', dir, pictures: join(dir, 'pictures'), manifest, real });
       rec.begin();
       return (rec.handlers['sources:send']!({} as never, 'paged', { method: 'GET', headers: {}, session: false, as: 'browser', cache: false, ...asked }, 1) as Promise<unknown>).then(() => rec.end().asks[0]!);
     };
