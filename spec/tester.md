@@ -52,7 +52,10 @@ interface Recording {
     or in the one object they wrap them in, never in a list), and the name the source answered.
     Each stands in wherever the run meets it standing on its own (as written, as JSON writes it,
     as an address carries it): a text as `<account>` (the first, its name where it gives one),
-    then `<account-2>`, …; a number of 3 digits or more as `100000001`, `100000002`, ….
+    then `<account-2>`, …; a number of 3 digits or more as `100000001`, `100000002`, …. In a
+    page's markup (an answer typed HTML or XML) it's also found as markup escapes it, and its
+    stand-in is written as markup escapes it (`&lt;account&gt;`), so the page reads as the text
+    `<account>` and not as a tag. The session's values below are written the same way.
   - **The session's own values.** The value of each cookie the source's sign-in kept (those its
     session is known by, below) stands in wherever a run meets it on its own, in every mode: in
     what is recorded, in what the source answered and in what a run reports. A number of 3 digits

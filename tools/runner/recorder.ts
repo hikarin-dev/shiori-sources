@@ -30,7 +30,7 @@ import type { IpcMainInvokeEvent } from 'electron';
 import type { Asked } from '../../../desktop/source-library/sender.ts';
 import type { PageAnswer } from '../../../desktop/source-library/site-pages.ts';
 import type { Manifest } from '../host.ts';
-import { exchangeName, keptHeaders, nameOf, readExchanges, readRecordings, rescrub, standIn, writeExchange, writeRecording } from '../store.ts';
+import { exchangeName, isMarkup, keptHeaders, nameOf, readExchanges, readRecordings, rescrub, standIn, writeExchange, writeRecording } from '../store.ts';
 import { KEY, exchangeKey, signedInBySession, type Exchange, type Loaded, type LoadedExchange } from '../replay/shapes.ts';
 import type { Json } from '../host.ts';
 import { personal } from './personal.ts';
@@ -70,9 +70,9 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: st
   const tokens = new Map<string, string>();
   // What is the owner's: in `record`, and in any run that meets the values of the session's own cookies.
   const mine = record || o.session?.length ? personal(o.session) : null;
-  const scrub = (text: string, bytes = false) => {
+  const scrub = (text: string, bytes = false, html = false) => {
     const out = [...tokens].reduce((acc, [token, stand]) => acc.split(token).join(stand), text);
-    return mine ? mine.scrub(out, signedIn, bytes) : out;
+    return mine ? mine.scrub(out, signedIn, bytes, html) : out;
   };
   const unscrub = (text: string) => (mine ? mine.unscrub(text) : text);
   const json = (value: Json, how: (text: string) => string): Json => JSON.parse(how(JSON.stringify(value))) as Json;
@@ -136,7 +136,7 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: st
     const picture = standIn(real);
     if (learns && !picture) mine?.learn(Buffer.from(real).toString('utf8'));
     // (Read as single bytes, so whatever isn't the key, a token or the owner's comes back byte for byte.)
-    const bytes = picture ?? (tokens.size || mine ? new Uint8Array(Buffer.from(scrub(Buffer.from(real).toString('latin1'), true), 'latin1')) : real);
+    const bytes = picture ?? (tokens.size || mine ? new Uint8Array(Buffer.from(scrub(Buffer.from(real).toString('latin1'), true, isMarkup(head.headers['content-type'])), 'latin1')) : real);
     // The body is as the sender decoded it, so the length an answer says is the decoded one's.
     const answered: Record<string, string> = { ...Object.fromEntries(Object.entries(head.headers).map(([n, v]) => [n, scrub(v)])), 'content-length': String(bytes.length) };
     delete answered['content-encoding'];
