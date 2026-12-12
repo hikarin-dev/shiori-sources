@@ -1,0 +1,17 @@
+{
+  "call": "search",
+  "args": [
+    "spy family",
+    null,
+    {
+      "sort": "relevance"
+    }
+  ],
+  "asks": [
+    "get-api-mangadex-org-manga-356e10ed"
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "gives": "search-relevance.answer.json"
+}
