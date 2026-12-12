@@ -1,0 +1,50 @@
+{
+  "asks": [],
+  "call": "derive",
+  "args": [
+    {
+      "kind": "title",
+      "titleHid": "29rn4",
+      "title": {
+        "hid": "29rn4",
+        "slug": "firefly-wedding",
+        "name": "Firefly Wedding",
+        "type": "manga",
+        "status": "finished",
+        "content_rating": "suggestive",
+        "poster": {
+          "small": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@100.webp",
+          "medium": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@300.webp",
+          "large": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801.webp"
+        },
+        "alt_titles": [
+          "Hotaru no Yomeiri",
+          "ホタルの嫁入り",
+          "Matrimonio de luciérnagas"
+        ],
+        "has_volumes": true,
+        "latest_chapter": 79.6,
+        "genres": [
+          {
+            "id": 6,
+            "title": "Drama"
+          },
+          {
+            "id": 26,
+            "title": "Romance"
+          }
+        ],
+        "authors": [
+          {
+            "id": 146486,
+            "title": "TACHIBANA Oreco"
+          }
+        ]
+      }
+    }
+  ],
+  "proves": [
+    "S9.6"
+  ],
+  "gives": "derive-older.answer.json"
+}

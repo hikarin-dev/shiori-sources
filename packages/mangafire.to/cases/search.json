@@ -1,0 +1,14 @@
+{
+  "asks": [
+    "page-site-get-b7d99ec3"
+  ],
+  "call": "search",
+  "args": [
+    "firefly wedding",
+    null
+  ],
+  "proves": [
+    "S3.3"
+  ],
+  "gives": "search.answer.json"
+}

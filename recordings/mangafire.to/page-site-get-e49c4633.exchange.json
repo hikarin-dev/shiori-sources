@@ -1,0 +1,411 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/chapters/y4n4ykv",
+      "params": {}
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": {
+          "created_at": 1783305580,
+          "id": "y4n4ykv",
+          "language": "en",
+          "name": "Unwanted Repayment",
+          "next": {
+            "id": "pqvoe5",
+            "language": "en",
+            "number": 1.1,
+            "url": "/title/29rn4-firefly-wedding/chapter/pqvoe5"
+          },
+          "number": 1,
+          "pages": {
+            "items": [
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b34b5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b3485a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b3495a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b34e5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b34f5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b34c5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 1440,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b34d5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1920
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b3425a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b3435a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b24a5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b24b5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b2485a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b2495a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b24e5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b24f5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b24c5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b24d5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b2425a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b2435a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b14a5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b14b5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b1485a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b1495a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b14e5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b14f5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b14c5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b14d5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b1425a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b1435a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b04a5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b04b5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b0485a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b0495a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b04e5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b04f5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b04c5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b04d5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b0425a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b0435a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b74a5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b74b5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b7485a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b7495a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 1440,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b74e5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1920
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b74f5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b74c5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b74d5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b7425a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b7435a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b64a5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b64b5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b6485a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b6495a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b64e5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b64f5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b64c5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b64d5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b6425a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b6435a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b54a5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b54b5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b5485a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b5495a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b54e5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b54f5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b54c5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b54d5a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b5425a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              },
+              {
+                "height": 2100,
+                "url": "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b5435a37edf329c58d235ddf1e496423eaff35/h/p.jpg",
+                "width": 1400
+              }
+            ]
+          },
+          "prev": null,
+          "title": {
+            "anilist_id": "159142",
+            "content_rating": "suggestive",
+            "has_volumes": true,
+            "id": "29rn4",
+            "languages": [
+              "en",
+              "es-la",
+              "ja",
+              "pt-br"
+            ],
+            "latest_chapter": 79.6,
+            "latest_volume": 9,
+            "mal_id": "154679",
+            "mangabaka_id": "2143",
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@100.webp"
+            },
+            "slug": "firefly-wedding",
+            "title": "Firefly Wedding",
+            "type": "manga",
+            "url": "/title/29rn4-firefly-wedding"
+          },
+          "type": "official",
+          "updated_at": 1783305580,
+          "volume": 1
+        }
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-12T04:01:00.806Z"
+}

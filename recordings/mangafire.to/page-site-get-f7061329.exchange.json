@@ -1,0 +1,992 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/titles",
+      "params": {
+        "genres_in": [
+          "26"
+        ],
+        "theme_ids": [
+          "268969"
+        ],
+        "order": {
+          "score": "desc"
+        },
+        "languages": [
+          "en"
+        ],
+        "page": 1,
+        "limit": 50
+      }
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": [
+          {
+            "chapter_updated_at": 1763525131,
+            "content_rating": "safe",
+            "id": "167m",
+            "latest_chapter": 259.6,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/3/4a/34ab32ab0bceee40cadfb234ce5bfc4f.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/3/4a/34ab32ab0bceee40cadfb234ce5bfc4f@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/3/4a/34ab32ab0bceee40cadfb234ce5bfc4f@100.webp"
+            },
+            "rank": 1332,
+            "rated_avg": 9.82,
+            "slug": "grandmaster-of-demonic-cultivation-mo-dao-zu-shi",
+            "status": "finished",
+            "title": "Grandmaster of Demonic Cultivation: Mo Dao Zu Shi",
+            "type": "manhua",
+            "url": "/title/167m-grandmaster-of-demonic-cultivation-mo-dao-zu-shi",
+            "year": 2017
+          },
+          {
+            "chapter_updated_at": 1785081602,
+            "content_rating": "erotica",
+            "id": "p8o6",
+            "latest_chapter": 95,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/16/8161c09011f7cd972ec85d29417a7641.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/16/8161c09011f7cd972ec85d29417a7641@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/16/8161c09011f7cd972ec85d29417a7641@100.webp"
+            },
+            "rank": 1166,
+            "rated_avg": 9.67,
+            "slug": "monster-musume-no-iru-nichijou",
+            "status": "releasing",
+            "title": "Monster Musume: Everyday Life with Monster Girls",
+            "type": "manga",
+            "url": "/title/p8o6-monster-musume-no-iru-nichijou",
+            "year": 2012
+          },
+          {
+            "chapter_updated_at": 1769126412,
+            "content_rating": "suggestive",
+            "id": "ymz",
+            "latest_chapter": 67.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/b2/cb292e4e595a90d4f3ca8fe930b75500.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/b2/cb292e4e595a90d4f3ca8fe930b75500@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/b2/cb292e4e595a90d4f3ca8fe930b75500@100.webp"
+            },
+            "rank": 3831,
+            "rated_avg": 9.67,
+            "slug": "rosario-to-vampire-season-ii",
+            "status": "finished",
+            "title": "Rosario+Vampire: Season II",
+            "type": "manga",
+            "url": "/title/ymz-rosario-to-vampire-season-ii",
+            "year": 2007
+          },
+          {
+            "chapter_updated_at": 1783728075,
+            "content_rating": "safe",
+            "id": "1rwmp",
+            "latest_chapter": 95,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/9/0b/90b4c691d751913fdf54681cdef84b3e.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/9/0b/90b4c691d751913fdf54681cdef84b3e@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/9/0b/90b4c691d751913fdf54681cdef84b3e@100.webp"
+            },
+            "rank": 2485,
+            "rated_avg": 9.52,
+            "slug": "traces-of-the-sunn",
+            "status": "finished",
+            "title": "Traces of the Sun",
+            "type": "manhwa",
+            "url": "/title/1rwmp-traces-of-the-sunn",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1690248716,
+            "content_rating": "safe",
+            "id": "ll7xm",
+            "latest_chapter": 0,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/7d/27d8921137019df1b548ae474dbe400a.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/7d/27d8921137019df1b548ae474dbe400a@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/7d/27d8921137019df1b548ae474dbe400a@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9.75,
+            "slug": "livv",
+            "status": "finished",
+            "title": "Liv",
+            "type": "other",
+            "url": "/title/ll7xm-livv",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1784588402,
+            "content_rating": "pornographic",
+            "id": "yk6n1",
+            "latest_chapter": 82,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/87/b87ffa61c2f931a0575c27ebad7b6fd0.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/87/b87ffa61c2f931a0575c27ebad7b6fd0@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/87/b87ffa61c2f931a0575c27ebad7b6fd0@100.webp"
+            },
+            "rank": 7358,
+            "rated_avg": 10,
+            "slug": "radio-stormm",
+            "status": "finished",
+            "title": "Radio Storm",
+            "type": "manhwa",
+            "url": "/title/yk6n1-radio-stormm",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1796177715,
+            "content_rating": "suggestive",
+            "id": "29rn4",
+            "latest_chapter": 79.6,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@100.webp"
+            },
+            "rank": 26,
+            "rated_avg": 9.3,
+            "slug": "firefly-wedding",
+            "status": "finished",
+            "title": "Firefly Wedding",
+            "type": "manga",
+            "url": "/title/29rn4-firefly-wedding",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1791792002,
+            "content_rating": "safe",
+            "id": "7j76j",
+            "latest_chapter": 0,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/96/d968d88c1e4c261576b17f2537eba710.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/96/d968d88c1e4c261576b17f2537eba710@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/96/d968d88c1e4c261576b17f2537eba710@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "yoko-chan-wa-positive",
+            "status": "finished",
+            "title": "Yoko-chan is a Positive Girl",
+            "type": "other",
+            "url": "/title/7j76j-yoko-chan-wa-positive",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1783305107,
+            "content_rating": "pornographic",
+            "id": "zlx3m",
+            "latest_chapter": 67,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/bc/6bcbb3a676a0592d4bfadfbed41f5c2a.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/bc/6bcbb3a676a0592d4bfadfbed41f5c2a@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/bc/6bcbb3a676a0592d4bfadfbed41f5c2a@100.webp"
+            },
+            "rank": 5079,
+            "rated_avg": 9.3,
+            "slug": "dead-mans-switch",
+            "status": "finished",
+            "title": "Dead Man's Switch",
+            "type": "manhwa",
+            "url": "/title/zlx3m-dead-mans-switch",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1757136592,
+            "content_rating": "suggestive",
+            "id": "4vk",
+            "latest_chapter": 45,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/83/d8338e318e1ffa236b86859d67b60356.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/83/d8338e318e1ffa236b86859d67b60356@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/83/d8338e318e1ffa236b86859d67b60356@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "kore-wa-zombie-desu-kaa",
+            "status": "finished",
+            "title": "Is This a Zombie?",
+            "type": "manga",
+            "url": "/title/4vk-kore-wa-zombie-desu-kaa",
+            "year": 2010
+          },
+          {
+            "chapter_updated_at": 1769970054,
+            "content_rating": "pornographic",
+            "id": "zkzn3",
+            "latest_chapter": 10,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/77/677057cf8e2b5b8c8fa4c8a5bb5c509c.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/77/677057cf8e2b5b8c8fa4c8a5bb5c509c@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/77/677057cf8e2b5b8c8fa4c8a5bb5c509c@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "hunger-for-you",
+            "status": "finished",
+            "title": "Hunger for You",
+            "type": "manhwa",
+            "url": "/title/zkzn3-hunger-for-you",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1757503824,
+            "content_rating": "safe",
+            "id": "m20vz",
+            "latest_chapter": 12.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/b1/ab1d1f4d9cef193c71604914eb30be12.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/b1/ab1d1f4d9cef193c71604914eb30be12@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/b1/ab1d1f4d9cef193c71604914eb30be12@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "prison-town-he-youkoso",
+            "status": "finished",
+            "title": "Welcome to the Prison Town!",
+            "type": "manga",
+            "url": "/title/m20vz-prison-town-he-youkoso",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1784804743,
+            "content_rating": "safe",
+            "id": "rormo",
+            "latest_chapter": 6,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/88/c88a6ff77df1981b40017cedf97b5986.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/88/c88a6ff77df1981b40017cedf97b5986@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/88/c88a6ff77df1981b40017cedf97b5986@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9.27,
+            "slug": "die-love",
+            "status": "finished",
+            "title": "DIE LOVE",
+            "type": "manhwa",
+            "url": "/title/rormo-die-love",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1759798044,
+            "content_rating": "suggestive",
+            "id": "rlly",
+            "latest_chapter": 27,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/8b/b8b4f20e57a592c089c97709cefa5241.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/8b/b8b4f20e57a592c089c97709cefa5241@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/8b/b8b4f20e57a592c089c97709cefa5241@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "onihime-vss",
+            "status": "finished",
+            "title": "Demon Princess VS",
+            "type": "manga",
+            "url": "/title/rlly-onihime-vss",
+            "year": 2007
+          },
+          {
+            "chapter_updated_at": 1710769891,
+            "content_rating": "suggestive",
+            "id": "opy",
+            "latest_chapter": 44,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/b0/fb01bb151bdf5ebd61144844e24f0b5a.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/b0/fb01bb151bdf5ebd61144844e24f0b5a@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/b0/fb01bb151bdf5ebd61144844e24f0b5a@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "immortal-regiss",
+            "status": "finished",
+            "title": "Immortal Regis",
+            "type": "manhwa",
+            "url": "/title/opy-immortal-regiss",
+            "year": 2006
+          },
+          {
+            "chapter_updated_at": 1711362089,
+            "content_rating": "safe",
+            "id": "zlr13",
+            "latest_chapter": 12.1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/c1/fc16b859ccf5411ccd2b7199351abda4.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/c1/fc16b859ccf5411ccd2b7199351abda4@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/c1/fc16b859ccf5411ccd2b7199351abda4@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "zonbi-shoujo-no-fujimi-san",
+            "status": "finished",
+            "title": "Zombie Shoujo no Fujimi-san",
+            "type": "manga",
+            "url": "/title/zlr13-zonbi-shoujo-no-fujimi-san",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1700614898,
+            "content_rating": "erotica",
+            "id": "zl6vp",
+            "latest_chapter": 26,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/77/a77c7ba4f742447457d3a607076f07c3.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/77/a77c7ba4f742447457d3a607076f07c3@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/77/a77c7ba4f742447457d3a607076f07c3@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "game-ya-bl",
+            "status": "finished",
+            "title": "Game-ya BL",
+            "type": "manga",
+            "url": "/title/zl6vp-game-ya-bl",
+            "year": 2016
+          },
+          {
+            "chapter_updated_at": 1764147614,
+            "content_rating": "suggestive",
+            "id": "37vk2",
+            "latest_chapter": 35,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/08/c084d25a3a5d96d6106c1a16ca937a74.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/08/c084d25a3a5d96d6106c1a16ca937a74@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/08/c084d25a3a5d96d6106c1a16ca937a74@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "infinite-viral-infectionn",
+            "status": "finished",
+            "title": "Infinite Viral Infection",
+            "type": "manhua",
+            "url": "/title/37vk2-infinite-viral-infectionn",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1796093269,
+            "content_rating": "erotica",
+            "id": "80pxq",
+            "latest_chapter": 89,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/e2/2e2616575f51d068d6a1d9d7b1476592.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/e2/2e2616575f51d068d6a1d9d7b1476592@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/e2/2e2616575f51d068d6a1d9d7b1476592@100.webp"
+            },
+            "rank": 1300,
+            "rated_avg": 9.1,
+            "slug": "kagakuteki-ni-sonzai-shiuru-creature-musume-no-kansatsu-nisshi",
+            "status": "releasing",
+            "title": "Creature Girls: A Hands-On Field Journal in Another World",
+            "type": "manga",
+            "url": "/title/80pxq-kagakuteki-ni-sonzai-shiuru-creature-musume-no-kansatsu-nisshi",
+            "year": 2017
+          },
+          {
+            "chapter_updated_at": 1765159661,
+            "content_rating": "safe",
+            "id": "9ow9x",
+            "latest_chapter": 321,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/b4/bb45718af8379bc326974aa2a36b2ba2.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/b4/bb45718af8379bc326974aa2a36b2ba2@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/b4/bb45718af8379bc326974aa2a36b2ba2@100.webp"
+            },
+            "rank": 3239,
+            "rated_avg": 10,
+            "slug": "chonghui-moshi-dang-dalaoo",
+            "status": "finished",
+            "title": "Endgame Restart",
+            "type": "manhua",
+            "url": "/title/9ow9x-chonghui-moshi-dang-dalaoo",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1758664822,
+            "content_rating": "safe",
+            "id": "0q7o3",
+            "latest_chapter": 9,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/c3/5c3c8a9788e710f0ed1e47edd899a571.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/c3/5c3c8a9788e710f0ed1e47edd899a571@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/c3/5c3c8a9788e710f0ed1e47edd899a571@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "shikabane-shoujo-to-ai-ga-omoi-sei-kishi-no-toubatsu-gakuen-life",
+            "status": "finished",
+            "title": "The Subjugation School Life of the Corpse Girl and the Love-Heavy Knight",
+            "type": "manga",
+            "url": "/title/0q7o3-shikabane-shoujo-to-ai-ga-omoi-sei-kishi-no-toubatsu-gakuen-life",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1796407202,
+            "content_rating": "erotica",
+            "id": "o4q5y",
+            "latest_chapter": 68,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/11/81109b8e2eaeacdd993718b9827b0ebc.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/11/81109b8e2eaeacdd993718b9827b0ebc@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/11/81109b8e2eaeacdd993718b9827b0ebc@100.webp"
+            },
+            "rank": 5948,
+            "rated_avg": 9.29,
+            "slug": "stay-alive",
+            "status": "releasing",
+            "title": "Stay Alive",
+            "type": "manhwa",
+            "url": "/title/o4q5y-stay-alive",
+            "year": 2024
+          },
+          {
+            "chapter_updated_at": 1794952803,
+            "content_rating": "erotica",
+            "id": "rw7vm",
+            "latest_chapter": 40.1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/c3/5c32038261ebe487b863d1462dbe0428.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/c3/5c32038261ebe487b863d1462dbe0428@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/c3/5c32038261ebe487b863d1462dbe0428@100.webp"
+            },
+            "rank": 505,
+            "rated_avg": 9.07,
+            "slug": "zombie-world-de-harem-o-tsukurou",
+            "status": "releasing",
+            "title": "Let's Make a Harem in a Zombie World!",
+            "type": "manga",
+            "url": "/title/rw7vm-zombie-world-de-harem-o-tsukurou",
+            "year": 2024
+          },
+          {
+            "chapter_updated_at": 1797033775,
+            "content_rating": "safe",
+            "id": "41j57",
+            "latest_chapter": 92,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/0a/d0ad0c5f2d7ac28c0ebebfcda661eaab.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/0a/d0ad0c5f2d7ac28c0ebebfcda661eaab@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/0a/d0ad0c5f2d7ac28c0ebebfcda661eaab@100.webp"
+            },
+            "rank": 1897,
+            "rated_avg": 9.02,
+            "slug": "the-apocalypse-is-here",
+            "status": "releasing",
+            "title": "The End Has Come",
+            "type": "manhwa",
+            "url": "/title/41j57-the-apocalypse-is-here",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1763193198,
+            "content_rating": "safe",
+            "id": "oom7j",
+            "latest_chapter": 10,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/0b/40b67dcff633ff785871e79019d03ea3.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/0b/40b67dcff633ff785871e79019d03ea3@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/0b/40b67dcff633ff785871e79019d03ea3@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "the-boys-of-summerr",
+            "status": "finished",
+            "title": "The Boys of Summer",
+            "type": "manhwa",
+            "url": "/title/oom7j-the-boys-of-summerr",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1687455069,
+            "content_rating": "suggestive",
+            "id": "591n9",
+            "latest_chapter": 76,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/be/abe5a954390b3e4243959238865be768.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/be/abe5a954390b3e4243959238865be768@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/be/abe5a954390b3e4243959238865be768@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9.33,
+            "slug": "my-sexy-legion-in-the-apocalypse",
+            "status": "finished",
+            "title": "My Sexy Legion in the Apocalypse",
+            "type": "manhua",
+            "url": "/title/591n9-my-sexy-legion-in-the-apocalypse",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1783486863,
+            "content_rating": "erotica",
+            "id": "606kp",
+            "latest_chapter": 78,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/85/4857466f414040578a9bc96ab6922a13.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/85/4857466f414040578a9bc96ab6922a13@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/85/4857466f414040578a9bc96ab6922a13@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "over-the-paradise",
+            "status": "finished",
+            "title": "Over The Paradise",
+            "type": "manhwa",
+            "url": "/title/606kp-over-the-paradise",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1695170807,
+            "content_rating": "suggestive",
+            "id": "1qyox",
+            "latest_chapter": 0,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/8a/08a4b02cbe4122c4fea913dfb14cab11.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/8a/08a4b02cbe4122c4fea913dfb14cab11@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/8a/08a4b02cbe4122c4fea913dfb14cab11@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "kyonshii-keikakuu",
+            "status": "finished",
+            "title": "Jiangshi Project",
+            "type": "other",
+            "url": "/title/1qyox-kyonshii-keikakuu",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1711742613,
+            "content_rating": "safe",
+            "id": "2om84",
+            "latest_chapter": 101,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/a8/4a89a19bd007b43bd4aefe2c608bfcce.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/a8/4a89a19bd007b43bd4aefe2c608bfcce@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/a8/4a89a19bd007b43bd4aefe2c608bfcce@100.webp"
+            },
+            "rank": 8848,
+            "rated_avg": 10,
+            "slug": "convenience-store-of-the-dead-the-convenience-store-clerk-will-get-rescued-in-100-days",
+            "status": "finished",
+            "title": "Convenience Store of the Dead: The Convenience Store Clerk Will Get Rescued in 100 Days",
+            "type": "manga",
+            "url": "/title/2om84-convenience-store-of-the-dead-the-convenience-store-clerk-will-get-rescued-in-100-days",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1783487587,
+            "content_rating": "safe",
+            "id": "m3nqp",
+            "latest_chapter": 60,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/52/452d59156512e640f79c1d4cbe6e89c3.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/52/452d59156512e640f79c1d4cbe6e89c3@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/52/452d59156512e640f79c1d4cbe6e89c3@100.webp"
+            },
+            "rank": 7095,
+            "rated_avg": 10,
+            "slug": "creatures-in-the-mist",
+            "status": "finished",
+            "title": "Creatures in the Mist",
+            "type": "manhwa",
+            "url": "/title/m3nqp-creatures-in-the-mist",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1700059297,
+            "content_rating": "suggestive",
+            "id": "j742",
+            "latest_chapter": 19,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/77/f77b69a812aa58571a81d09163322a6b.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/77/f77b69a812aa58571a81d09163322a6b@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/77/f77b69a812aa58571a81d09163322a6b@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "maou-na-ore-to-fushihime-no-yubiwaa",
+            "status": "finished",
+            "title": "Maou na Ore to Ghoul no Yubiwa",
+            "type": "manga",
+            "url": "/title/j742-maou-na-ore-to-fushihime-no-yubiwaa",
+            "year": 2012
+          },
+          {
+            "chapter_updated_at": 1757517658,
+            "content_rating": "suggestive",
+            "id": "worm6",
+            "latest_chapter": 11.6,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/5f/85f77658f50ef87ac099644e8a2ff414.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/5f/85f77658f50ef87ac099644e8a2ff414@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/5f/85f77658f50ef87ac099644e8a2ff414@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "sleeping-deadd",
+            "status": "finished",
+            "title": "Sleeping Dead",
+            "type": "manga",
+            "url": "/title/worm6-sleeping-deadd",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1783487605,
+            "content_rating": "safe",
+            "id": "x245q",
+            "latest_chapter": 261,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/45/64577ae947aaedfc58c1855b30d276e4.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/45/64577ae947aaedfc58c1855b30d276e4@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/45/64577ae947aaedfc58c1855b30d276e4@100.webp"
+            },
+            "rank": 6987,
+            "rated_avg": 9,
+            "slug": "code-romantic-in-the-apocalypse",
+            "status": "finished",
+            "title": "Last Love Once More",
+            "type": "manhua",
+            "url": "/title/x245q-code-romantic-in-the-apocalypse",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1705285547,
+            "content_rating": "safe",
+            "id": "pjvwx",
+            "latest_chapter": 7.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/56/a561f0e94a1c974fa5b2dfb5e2c917d7.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/56/a561f0e94a1c974fa5b2dfb5e2c917d7@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/56/a561f0e94a1c974fa5b2dfb5e2c917d7@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9,
+            "slug": "satou-kun-ga-shinde-kara",
+            "status": "finished",
+            "title": "When Sato-kun Died...",
+            "type": "manga",
+            "url": "/title/pjvwx-satou-kun-ga-shinde-kara",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1677061949,
+            "content_rating": "suggestive",
+            "id": "3706",
+            "latest_chapter": 30,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/a1/fa17a8fc75884d3c26fa70803adb917c.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/a1/fa17a8fc75884d3c26fa70803adb917c@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/a1/fa17a8fc75884d3c26fa70803adb917c@100.webp"
+            },
+            "rank": 7212,
+            "rated_avg": 9,
+            "slug": "academy-apocalypse-highschool-of-the-dead",
+            "status": "discontinued",
+            "title": "Highschool of the Dead",
+            "type": "manga",
+            "url": "/title/3706-academy-apocalypse-highschool-of-the-dead",
+            "year": 2006
+          },
+          {
+            "chapter_updated_at": 1712801519,
+            "content_rating": "erotica",
+            "id": "2p280",
+            "latest_chapter": 41,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/a2/aa2bdcf7a429a61ea7c9802107a02492.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/a2/aa2bdcf7a429a61ea7c9802107a02492@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/a2/aa2bdcf7a429a61ea7c9802107a02492@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9,
+            "slug": "believe-my-signn",
+            "status": "finished",
+            "title": "Believe My Sign",
+            "type": "manhwa",
+            "url": "/title/2p280-believe-my-signn",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1784682002,
+            "content_rating": "safe",
+            "id": "llrzq",
+            "latest_chapter": 33.4,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/9/fb/9fbe22ec56bab568b0c578cfb370d368.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/9/fb/9fbe22ec56bab568b0c578cfb370d368@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/9/fb/9fbe22ec56bab568b0c578cfb370d368@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 8.75,
+            "slug": "shinigami-to-gin-no-kishii",
+            "status": "finished",
+            "title": "The Grim Reaper and an Argent Cavalier",
+            "type": "manga",
+            "url": "/title/llrzq-shinigami-to-gin-no-kishii",
+            "year": 2014
+          },
+          {
+            "chapter_updated_at": 1783868402,
+            "content_rating": "suggestive",
+            "id": "0xk",
+            "latest_chapter": 58,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/b3/6b3130e33302b402257a01babf23e136.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/b3/6b3130e33302b402257a01babf23e136@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/b3/6b3130e33302b402257a01babf23e136@100.webp"
+            },
+            "rank": 5186,
+            "rated_avg": 8.89,
+            "slug": "sankarea-undying-love",
+            "status": "finished",
+            "title": "Sankarea: Undying Love",
+            "type": "manga",
+            "url": "/title/0xk-sankarea-undying-love",
+            "year": 2009
+          },
+          {
+            "chapter_updated_at": 1711539403,
+            "content_rating": "suggestive",
+            "id": "1noox",
+            "latest_chapter": 167.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/bb/8bb6e1aca809afa22026caa80010f46b.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/bb/8bb6e1aca809afa22026caa80010f46b@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/bb/8bb6e1aca809afa22026caa80010f46b@100.webp"
+            },
+            "rank": 5005,
+            "rated_avg": 8.92,
+            "slug": "hatsukoi-zombiee",
+            "status": "finished",
+            "title": "First Love Zombie",
+            "type": "manga",
+            "url": "/title/1noox-hatsukoi-zombiee",
+            "year": 2015
+          },
+          {
+            "chapter_updated_at": 1783810802,
+            "content_rating": "safe",
+            "id": "l3njm",
+            "latest_chapter": 79.1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/7a/47a9fd28c03fb5684d7f45d7aa81f8e6.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/7a/47a9fd28c03fb5684d7f45d7aa81f8e6@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/7a/47a9fd28c03fb5684d7f45d7aa81f8e6@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9,
+            "slug": "no-outtakes",
+            "status": "finished",
+            "title": "No Outtakes",
+            "type": "manhwa",
+            "url": "/title/l3njm-no-outtakes",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1783486911,
+            "content_rating": "safe",
+            "id": "lxqjn",
+            "latest_chapter": 4.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/30/c306a030db8d14d14656cf5003d7f445.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/30/c306a030db8d14d14656cf5003d7f445@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/30/c306a030db8d14d14656cf5003d7f445@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 8,
+            "slug": "kimi-wo-tsumugu",
+            "status": "finished",
+            "title": "Let Me Fix You",
+            "type": "manga",
+            "url": "/title/lxqjn-kimi-wo-tsumugu",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1793368802,
+            "content_rating": "pornographic",
+            "id": "qznq3",
+            "latest_chapter": 45.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/5d/55d5c06bf28a4fd150a0aa28be568c56.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/5d/55d5c06bf28a4fd150a0aa28be568c56@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/5d/55d5c06bf28a4fd150a0aa28be568c56@100.webp"
+            },
+            "rank": 6791,
+            "rated_avg": 8.82,
+            "slug": "the-hounds-of-sisyphus",
+            "status": "on_hiatus",
+            "title": "The Hounds of Sisyphus",
+            "type": "manhwa",
+            "url": "/title/qznq3-the-hounds-of-sisyphus",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1735438720,
+            "content_rating": "pornographic",
+            "id": "2prz0",
+            "latest_chapter": 42,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/b5/2b55086a9309d83d155dce40f670f64a.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/b5/2b55086a9309d83d155dce40f670f64a@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/b5/2b55086a9309d83d155dce40f670f64a@100.webp"
+            },
+            "rank": 4671,
+            "rated_avg": 8.82,
+            "slug": "zombie-girlfriend",
+            "status": "finished",
+            "title": "Zombie Girlfriend!",
+            "type": "manhwa",
+            "url": "/title/2prz0-zombie-girlfriend",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1757137237,
+            "content_rating": "suggestive",
+            "id": "qkm4j",
+            "latest_chapter": 43,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/b1/2b1b60ad701b4a205ac369a39dcd9979.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/b1/2b1b60ad701b4a205ac369a39dcd9979@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/b1/2b1b60ad701b4a205ac369a39dcd9979@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 8.5,
+            "slug": "necromancee",
+            "status": "finished",
+            "title": "Necromance",
+            "type": "manga",
+            "url": "/title/qkm4j-necromancee",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1757163458,
+            "content_rating": "safe",
+            "id": "4qkrk",
+            "latest_chapter": 28,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/5c/65c643bb7c88de80355847ea4f550540.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/5c/65c643bb7c88de80355847ea4f550540@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/5c/65c643bb7c88de80355847ea4f550540@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 8.5,
+            "slug": "shiryou-jutsushi-no-otetsudai",
+            "status": "finished",
+            "title": "The Necromancer Maid",
+            "type": "manga",
+            "url": "/title/4qkrk-shiryou-jutsushi-no-otetsudai",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1779956241,
+            "content_rating": "suggestive",
+            "id": "k319",
+            "latest_chapter": 111,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/7f/c7fc45b162ee2ef6658654c7062683ac.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/7f/c7fc45b162ee2ef6658654c7062683ac@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/7f/c7fc45b162ee2ef6658654c7062683ac@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 7,
+            "slug": "shikabane-himee",
+            "status": "finished",
+            "title": "Corpse Princess",
+            "type": "manga",
+            "url": "/title/k319-shikabane-himee",
+            "year": 2005
+          },
+          {
+            "chapter_updated_at": 1783305264,
+            "content_rating": "safe",
+            "id": "prx69",
+            "latest_chapter": 171,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/48/d48725bea1b88c2f9784fafeb0895310.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/48/d48725bea1b88c2f9784fafeb0895310@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/48/d48725bea1b88c2f9784fafeb0895310@100.webp"
+            },
+            "rank": 9716,
+            "rated_avg": 7,
+            "slug": "the-ladys-zombie-bodyguard",
+            "status": "finished",
+            "title": "A Pretty's Super Zombie",
+            "type": "manhua",
+            "url": "/title/prx69-the-ladys-zombie-bodyguard",
+            "year": 2017
+          },
+          {
+            "chapter_updated_at": 1763530676,
+            "content_rating": "safe",
+            "id": "qwnj",
+            "latest_chapter": 46,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/e/d2/ed201a55e9631f234e9434013af726bb.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/e/d2/ed201a55e9631f234e9434013af726bb@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/e/d2/ed201a55e9631f234e9434013af726bb@100.webp"
+            },
+            "rank": 9149,
+            "rated_avg": 8.33,
+            "slug": "regina-rena-to-the-unforgiven",
+            "status": "on_hiatus",
+            "title": "Regina Rena: To the Unforgiven",
+            "type": "manhwa",
+            "url": "/title/qwnj-regina-rena-to-the-unforgiven",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1796944212,
+            "content_rating": "safe",
+            "id": "wq3zk",
+            "latest_chapter": 16.2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/b7/8b734ec91ade5097711c9926f3c5caf5.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/b7/8b734ec91ade5097711c9926f3c5caf5@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/b7/8b734ec91ade5097711c9926f3c5caf5@100.webp"
+            },
+            "rank": 1748,
+            "rated_avg": 8.65,
+            "slug": "ms-undeads-clumsy-youth",
+            "status": "releasing",
+            "title": "Ms. Undead's Awkward Age",
+            "type": "manga",
+            "url": "/title/wq3zk-ms-undeads-clumsy-youth",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1784804638,
+            "content_rating": "suggestive",
+            "id": "npnr8",
+            "latest_chapter": 25.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/e2/4e2155eefea85e6a58bbb11e813c3255.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/e2/4e2155eefea85e6a58bbb11e813c3255@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/e2/4e2155eefea85e6a58bbb11e813c3255@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 8.4,
+            "slug": "chimidori-ice-creamm",
+            "status": "finished",
+            "title": "Chimidoro Ice Cream",
+            "type": "manga",
+            "url": "/title/npnr8-chimidori-ice-creamm",
+            "year": 2023
+          }
+        ],
+        "meta": {
+          "has_more": true,
+          "limit": 50,
+          "page": 1
+        }
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-12T04:02:55.572Z"
+}

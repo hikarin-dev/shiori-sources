@@ -1,0 +1,37 @@
+{
+  "asks": [],
+  "call": "moved",
+  "args": [
+    "900000296076",
+    {
+      "kind": "chapter",
+      "seriesSourceId": "29rn4",
+      "titleHid": "29rn4",
+      "chapterId": "900000296076",
+      "language": "en",
+      "title": {
+        "hid": "29rn4",
+        "slug": "firefly-wedding",
+        "title": "Firefly Wedding",
+        "type": "manga",
+        "languages": [
+          "en",
+          "es-la",
+          "ja",
+          "pt-br"
+        ],
+        "hasVolumes": true
+      },
+      "chapter": {
+        "id": "900000296076",
+        "number": 1,
+        "language": "en",
+        "pages": []
+      }
+    }
+  ],
+  "proves": [
+    "S9.3"
+  ],
+  "gives": "moved-volume.answer.json"
+}

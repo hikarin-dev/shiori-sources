@@ -1,0 +1,18 @@
+{
+  "call": "chapters",
+  "args": [
+    "29rn4",
+    null
+  ],
+  "asks": [
+    "page-site-get-e02de73a",
+    "page-site-get-d93e24d5"
+  ],
+  "proves": [
+    "S2.5",
+    "S2.6",
+    "S2.7",
+    "S9.2"
+  ],
+  "gives": "chapters.answer.json"
+}

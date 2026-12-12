@@ -1,0 +1,10 @@
+{
+  "call": "cover",
+  "args": [
+    "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801.webp"
+  ],
+  "asks": [
+    "get-s-mfcdn-nl-images-poster-d-f9-df985b38bfd75c0aef58d7f0a40258-a7abc344"
+  ],
+  "gives": "cover.answer.json"
+}

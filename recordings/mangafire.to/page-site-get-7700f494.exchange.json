@@ -1,0 +1,21 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/titles/zzzzzzzz",
+      "params": {}
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "message": "No query results for model [App\\Models\\Title] zzzzzzzz"
+      },
+      "status": 404,
+      "type": "application/json"
+    }
+  },
+  "at": "2026-12-12T04:01:15.994Z"
+}

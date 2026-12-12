@@ -1,0 +1,45 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/tags",
+      "params": {
+        "type": "tag",
+        "keyword": "marriage"
+      }
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": [
+          {
+            "id": 24465,
+            "name": "marriage",
+            "type": "tag"
+          },
+          {
+            "id": 86371,
+            "name": "marriage proposal",
+            "type": "tag"
+          },
+          {
+            "id": 172184,
+            "name": "marriage of convenience",
+            "type": "tag"
+          },
+          {
+            "id": 164804,
+            "name": "marriage contracted childhood sweetheart is too",
+            "type": "tag"
+          }
+        ]
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-12T04:02:51.574Z"
+}

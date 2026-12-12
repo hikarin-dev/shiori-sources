@@ -1,0 +1,24 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "people": [
+        {
+          "name": "Tachibana Oreco",
+          "role": "story"
+        }
+      ],
+      "sort": "popular-all"
+    }
+  ],
+  "asks": [
+    "page-site-get-3bd36bd5",
+    "page-site-get-705413f2"
+  ],
+  "proves": [
+    "S3.5"
+  ],
+  "gives": "search-author.answer.json"
+}
