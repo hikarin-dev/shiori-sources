@@ -112,8 +112,9 @@ A source answers `pages` and pictures. Everything around them is here.
   the host keeps secrets, and no source can read them: a key is entered in the source's
   settings, kept encrypted by the system's own store, handed to the gate alone, and removed by
   signing out. The host tells the library whether the
-  person is signed in to each source (a key entered, a session signed in), for the limits that
-  raises (L2.2).
+  person is signed in to each source (a key entered, cookies pasted, or the session its window
+  set: the cookies the window set, noted by name, still there), for the limits that raises
+  (L2.2), and to show them signed in whether or not the source's `account()` names them.
 - **H3 Site pages.** The host opens a declared page on the sources' session, runs the named
   function of `page.ts` in the page's own world at the moment the manifest says, and hands it a
   channel only the two share. On `check` it shows the person the page that earns the pass, or
