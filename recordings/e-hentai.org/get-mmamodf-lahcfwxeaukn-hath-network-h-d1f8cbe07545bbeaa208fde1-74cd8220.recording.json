@@ -11,7 +11,13 @@
       "content-type": "image/webp",
       "content-length": "30"
     },
-    "body": "get-mmamodf-lahcfwxeaukn-hath-network-h-d1f8cbe07545bbeaa208fde1-74cd8220.webp"
+    "picture": {
+      "type": "image/webp",
+      "size": 30,
+      "sha256": "daaf838fd17fd8d3fc8ec614ac573766560e83215fdefa513a8424117c8b175e",
+      "width": 1280,
+      "height": 1871
+    }
   },
   "at": "2026-12-12T03:22:29.330Z"
 }
