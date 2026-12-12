@@ -22,6 +22,10 @@ const WAITS = ['setTimeout', 'setInterval', 'clearTimeout', 'clearInterval', 'se
   'cancelAnimationFrame', 'requestIdleCallback', 'cancelIdleCallback', 'scheduler'];
 const KEEPS = ['localStorage', 'sessionStorage', 'indexedDB', 'caches', 'cookieStore', 'showOpenFilePicker', 'showSaveFilePicker',
   'showDirectoryPicker'];
+// The site's own storage, which `page.ts` may read in the site's page (a token the site's check left there) and never
+// write: `getItem(…)`, `key(…)` and `length` alone.
+const SITE_STORAGE = ['localStorage', 'sessionStorage'];
+const STORAGE_READS = ['getItem', 'key', 'length'];
 // A host's own: an extension's, a desktop app's, Node's, or the browser's beyond what the frame offers.
 const HOSTED = ['chrome', 'browser', 'process', 'require', 'module', 'exports', '__dirname', '__filename', 'Deno', 'Bun', 'Worker',
   'SharedWorker', 'BroadcastChannel', 'MessageChannel', 'OffscreenCanvas', 'createImageBitmap', 'Notification', 'alert', 'confirm',
@@ -47,6 +51,7 @@ const says = {
   sends: (name: string) => `"${name}" sends something out: every request goes through h.fetch, h.picture, h.page or h.tell`,
   waits: (name: string) => `"${name}" waits: a source never waits, the library schedules everything`,
   keeps: (name: string) => `"${name}" keeps something: a source keeps nothing, bar h.cache`,
+  storage: (name: string) => `uses "${name}" other than to read it: page.ts reads the site's own storage (getItem, key, length) and never writes it`,
   hosted: (name: string) => `"${name}" is a host's: a source reaches nothing but its handles and the helpers`,
   global: (name: string) => `"${name}" reaches past the frame: a source has its handles and nothing else`,
   evals: (name: string) => `"${name}" runs text as code: a source reads the values it needs out of a script as text`,
@@ -184,9 +189,20 @@ function lintCode(text: string, c: CodeContext, push: Push): void {
   }
   const frame = c.where === 'frame';
 
-  // Names used and never declared: the globals the file reaches for.
-  const reach = (name: string, line?: number) => {
-    if (SENDS.includes(name)) push(['S4.1', 'S1.3'], says.sends(name), line);
+  // `node` (the name, or the global object's member that names it), at `path`, read and nothing more: `.getItem(…)`,
+  // `.key(…)`, `.length` not assigned to.
+  const onlyRead = (node: N, path: N[]) => {
+    const member = path.at(-1), use = path.at(-2);
+    if (member?.type !== 'MemberExpression' || member.object !== node) return false;
+    const name = memberName(member);
+    if (!name || !STORAGE_READS.includes(name)) return false;
+    if (name === 'length') return !(use?.type === 'AssignmentExpression' && use.left === member) && use?.type !== 'UpdateExpression';
+    return use?.type === 'CallExpression' && use.callee === member;
+  };
+  // Names used and never declared: the globals the file reaches for. `at`: where the name is used, for what page.ts may read.
+  const reach = (name: string, line?: number, at?: At) => {
+    if (!frame && SITE_STORAGE.includes(name)) { if (!at || !onlyRead(at.node, at.path)) push('S1.3', says.storage(name), line); }
+    else if (SENDS.includes(name)) push(['S4.1', 'S1.3'], says.sends(name), line);
     else if (WAITS.includes(name)) push('S1.3', says.waits(name), line);
     else if (KEEPS.includes(name)) push(name === 'cookieStore' ? ['S1.3', 'S7.3'] : 'S1.3', says.keeps(name), line);
     else if (EVALS.includes(name)) push(['S4.5', 'S1.3'], says.evals(name), line);
@@ -195,7 +211,7 @@ function lintCode(text: string, c: CodeContext, push: Push): void {
     else if (frame && GLOBAL.includes(name)) push(['S4.1', 'S1.3'], says.global(name), line);
   };
   const free = new Set(code.free.map((at) => at.node));
-  for (const { node } of code.free) reach(node.name, lineOf(node));
+  for (const at of code.free) reach(at.node.name, lineOf(at.node), at);
 
   const bits = new Map<N, number>();
   for (const { node, path } of code.nodes) {
@@ -222,7 +238,7 @@ function lintCode(text: string, c: CodeContext, push: Push): void {
         // In the page, the global object's own members are the same globals by another name.
         if (!frame && node.object.type === 'Identifier' && free.has(node.object) && GLOBAL.includes(node.object.name)) {
           if (name === 'onmessage' || name === 'postMessage') push('S5.1', says.messages(name), line);
-          else if (name !== 'addEventListener' && name !== 'removeEventListener') reach(name, line);
+          else if (name !== 'addEventListener' && name !== 'removeEventListener') reach(name, line, { node, path });
         }
         if ((name === 'addEventListener' || name === 'removeEventListener') && parent?.type === 'CallExpression' && parent.callee === node) {
           const event = nameOf(parent.arguments[0]);

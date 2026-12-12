@@ -40,7 +40,11 @@ address to fetch it from and nothing to import.
   default export is `open` ([calls.md](calls.md)), and every code file passes the type check.
 - **S1.3** `source.ts`, `site.ts` and `page.ts` pass the lint: no `fetch` or other way to send a
   request, no timers, no storage, no API of a host, no dynamic `import`, and no evaluating of text
-  (`eval`, `new Function`).
+  (`eval`, `new Function`). One reading is `page.ts`'s alone: in the site's page it may read the
+  site's own `localStorage` and `sessionStorage` (`getItem`, `key`, `length`), to hand back a value
+  the site keeps there, such as a token its check left. It never writes them, and the source
+  itself reads no storage at all: reading what the site keeps is the site's state, not the
+  source keeping anything.
 - **S1.4** A source keeps nothing between calls. Each call gives the same answer in a fresh frame
   as in a used one.
 - **S1.5** `NOTES.md` names each reference the source was researched from, with its address.

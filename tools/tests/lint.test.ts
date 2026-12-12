@@ -184,6 +184,16 @@ test('S1.3 S4.1 page.ts may use the site\'s page and client, and still never a r
   assert.equal(of(lintSource('document.title;'), 'S4.1').length, 1);
 });
 
+test('S1.3 page.ts may read the site\'s own storage, and never write it; a source reads none', () => {
+  const reads = "localStorage.getItem('clearance'); window.sessionStorage.getItem('a'); localStorage.key(0); window['localStorage'].length;\n";
+  assert.deepEqual(page(`${PAGE}${reads}`), [], 'getItem, key and length, by its name or the window\'s');
+  const writes = "localStorage.setItem('a', 'b'); window.localStorage.removeItem('a'); sessionStorage.clear(); localStorage.a = 'b'; const s = localStorage; indexedDB.open('x');\n";
+  const found = of(page(`${PAGE}${writes}`), 'S1.3');
+  assert.equal(found.length, 6);
+  assert.equal(found.filter((f) => /never writes it/.test(f.says)).length, 5, 'indexedDB is the page\'s own keeping, as before');
+  assert.equal(of(lintSource("localStorage.getItem('a');"), 'S1.3').length, 1, 'the source itself keeps S1.3 whole');
+});
+
 test('S5.2 crypto.subtle, a long table of numbers, text like a key and dense bit work are flagged for review', () => {
   const table = `const TABLE = [${Array.from({ length: 40 }, (_, i) => (i * 7919) % 256).join(', ')}];`;
   const bits = `const mix = (a: number, b: number) => ${Array.from({ length: 13 }, () => '((a << 3) ^ b)').join(' | ')};`;

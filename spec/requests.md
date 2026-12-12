@@ -176,6 +176,9 @@ What holds for all three:
   ([host.md](host.md), H3).
 - **`page.ts` is handed a channel when the host puts it in the page,** and answers only what
   comes over it. It never decides whom to trust by looking at an origin.
+- **`page.ts` may read what the site keeps in its page,** its own `localStorage` and
+  `sessionStorage` (`getItem`, `key`, `length`), and hand a value back; it never writes them
+  (S1.3).
 - **`at` says when the function is put in the page,** before the page's own scripts or once it
   has loaded. An exchange is answered only once the page has loaded, either way.
 - **A page that loads is read as an answer is,** by the manifest's `signs` first and outside 2xx
