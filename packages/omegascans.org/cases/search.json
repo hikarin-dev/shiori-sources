@@ -1,0 +1,14 @@
+{
+  "call": "search",
+  "args": [
+    "possessed",
+    null
+  ],
+  "asks": [
+    "get-api-omegascans-org-query-392bc1eb"
+  ],
+  "proves": [
+    "S3.3"
+  ],
+  "gives": "search.answer.json"
+}

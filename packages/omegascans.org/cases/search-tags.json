@@ -1,0 +1,23 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "drama"
+        }
+      ],
+      "sort": "latest"
+    }
+  ],
+  "asks": [
+    "get-api-omegascans-org-query-7bc1817b"
+  ],
+  "proves": [
+    "S3.5"
+  ],
+  "gives": "search-tags.answer.json"
+}
