@@ -88,7 +88,8 @@ list's own answer carries. It needs `ref` and `title`.
   show and makes its own short title.
 - **`people` carry roles.** `story`, `art`, `author` (made it, with no more said), `original`
   (made the work this one is drawn from) and `translator`. A person the site gives no role has
-  none.
+  none. A search may find by a person in a role, and by a language
+  ([calls.md](calls.md), Lists and search).
 - **`tags` have kinds.** A source that knows a tag's kind says it. The app parses nothing out of
   a name.
 - **`category` says what kind of work it is or where it comes from.** There's no "webtoon"

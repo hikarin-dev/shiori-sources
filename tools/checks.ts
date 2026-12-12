@@ -9,7 +9,7 @@ import { ROOT } from './build.ts';
 import { caseFaults, stable } from './cases.ts';
 import {
   CODES, bucketFits, bucketInterval, declaredHosts, givenBy, givenByChapter, manifestFaults, matchMoved, paceOf, pageKey, refFault, shortIdFault,
-  type Chapter, type Item, type Json, type Manifest, type Moved,
+  type Chapter, type How, type Item, type Json, type Manifest, type Moved,
 } from './host.ts';
 import { DECLARABLE } from '../lib/words.ts';
 import type { Package } from './store.ts';
@@ -327,6 +327,10 @@ export function waiting(e: Evidence, all: Record<string, Verdict>): string[] {
       const how = args(c, 2) as { filters?: Record<string, unknown> } | undefined;
       return (c.call === 'list' || c.call === 'search') && how?.filters?.[f.id] !== undefined;
     })).map((f): [string, string] => [`filter:${f.id}`, `the filter "${f.id}" is declared and no case chooses it`]),
+    ...(manifest.search?.people ?? []).filter((role) => !proved.some((c) => c.call === 'search' && (args(c, 2) as How | undefined)?.people?.some((p) => p.role === role)))
+      .map((role): [string, string] => [`person:${role}`, `a search by a person in the role "${role}" is declared and no case asks it`]),
+    ...(manifest.search?.languages?.length && !proved.some((c) => c.call === 'search' && (args(c, 2) as How | undefined)?.language !== undefined)
+      ? [['language', 'a search by a language is declared and no case asks it'] as [string, string]] : []),
     ...(manifest.search?.sorts ?? []).slice(1).map((sort) => (typeof sort === 'string' ? sort : (sort as { id: string }).id))
       .filter((id) => !proved.some((c) => (c.call === 'search' || c.call === 'list') && (args(c, 2) as { sort?: unknown } | undefined)?.sort === id))
       .map((id): [string, string] => [`sort:${id}`, `the order "${id}" is declared and no case asks it`]),

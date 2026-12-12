@@ -166,6 +166,16 @@ test('a source that keeps something between calls, a case that proves a point, a
   assert.deepEqual(waiting(e, all), []);
 });
 
+test('a search by a person in a role, or by a language, declared and asked by no case waits for the owner', async () => {
+  const e = await evidence();
+  const all = verdicts(e);
+  e.pkg.manifest = { ...manifest, search: { people: ['art', 'story'], languages: ['en'] } };
+  e.pkg.cases = [...e.pkg.cases, { name: 'by-artist', call: 'search', args: ['', null, { people: [{ name: 'someone', role: 'art' }] }], asks: [] }];
+  assert.deepEqual(waiting(e, all), ['a search by a person in the role "story" is declared and no case asks it', 'a search by a language is declared and no case asks it']);
+  e.accepted = ['person:story', 'language'];
+  assert.deepEqual(waiting(e, all), []);
+});
+
 test('a case that runs signed in and was never recorded waits for the owner: the points it proves are untested, and say so', async () => {
   const e = await evidence();
   const waits: Case = { name: 'account', call: 'account', args: [], asks: [], proves: ['S7.2'], signedIn: true };

@@ -150,7 +150,8 @@ Each point of a source is one of:
   (S5.2) is reported and waits for no one. The release job stops on each until the owner has recorded their acceptance in
   `accepted.json`, the one file only they edit.
   - A declaration with no case is named there by what it is: `list:popular`, `search`,
-    `filter:period`, `sort:popular` (every order but the site's own first one). `check` lists each one until a case asks it or the owner accepts it.
+    `filter:period`, `sort:popular` (every order but the site's own first one), `person:art`
+    (a role `search.people` names), `language` (`search.languages`). `check` lists each one until a case asks it or the owner accepts it.
   - A `where` point the site lacks is `n/a` with its evidence, listed, and the release goes on.
   - A release lists every `n/a` that's new since the last, so the owner can send any back.
 
