@@ -4,7 +4,7 @@ import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { bootScript, sourceScript } from '../build.ts';
-import { verdicts, waiting, type Evidence } from '../checks.ts';
+import { owedLive, verdicts, waiting, type Evidence, type LiveRecord } from '../checks.ts';
 import type { Json, Manifest } from '../host.ts';
 import { reportOf } from '../release.ts';
 import { nameOf, siteValues } from '../store.ts';
@@ -247,4 +247,29 @@ test('S10.1 S10.2 a site of a family: its family\'s cases recorded for it as the
 test('a family\'s cases are each site\'s with its values put in: {home} and {site.<name>}, a lone hole taking the value as it is', () => {
   const m = { home: 'https://example.org/', site: { path: '/list', page: 2 } };
   assert.deepEqual(siteValues(['{home}/g/1', '{site.path}?p={site.page}', '{site.page}', { at: '{home}' }, 3, '{site.none}'], m), ['https://example.org/g/1', '/list?p=2', 2, { at: 'https://example.org' }, 3, '{site.none}']);
+});
+
+test('S3.15 every case that asks the site needs a verdict against it of its own, given since it was recorded', async () => {
+  const e = await evidence();
+  // The recordings are of 2026-03-04T05:06:07Z; `gone` asks nothing, so no run is owed for it.
+  const record = (cases: Record<string, string>, more: Partial<LiveRecord> = {}): LiveRecord => ({ at: '2026-03-05T00:00:00.000Z', sourceHash: 'x', points: { 'S3.15': 'pass' }, hosts: [], requests: 1, cases, ...more });
+  const s315 = (live: LiveRecord) => { e.live = live; return [verdicts(e)['S3.15'], owedLive(e)] as const; };
+  const all = { 'list-1': 'same', 'list-2': 'same', item: 'same' };
+  assert.deepEqual(s315(record(all)), [{ is: 'pass' }, []]);
+  assert.deepEqual(s315(record({ ...all, gone: 'same' })), [{ is: 'pass' }, []]);
+
+  // Not asked in the run: one added after it, or one that runs signed in left out while the owner wasn't.
+  assert.deepEqual(s315(record({ 'list-1': 'same', 'list-2': 'same' })), [{ is: 'untested', why: 'item asks the site and has no verdict against it since recorded' }, ['item']]);
+  // Recorded again after its verdict: by the time each verdict was given, or, in a record made before that was kept, its `at`.
+  assert.deepEqual(s315(record(all, { asked: { 'list-1': '2026-03-05T00:00:00.000Z', 'list-2': '2026-03-05T00:00:00.000Z', item: '2026-03-01T00:00:00.000Z' } }))[1], ['item']);
+  assert.deepEqual(s315(record(all, { at: '2026-03-01T00:00:00.000Z' }))[1], ['list-1', 'list-2', 'item']);
+  assert.equal(s315(record(all, { at: '2026-03-01T00:00:00.000Z', points: { 'S3.15': 'pass' } }))[0].is, 'untested', 'the record\'s own word for the whole run isn\'t enough');
+
+  // A case that failed against the site fails it, unless it was recorded again since: then it is only owed.
+  assert.deepEqual(s315(record({ ...all, item: 'the site\'s answer now lacks .description' }))[0], { is: 'fail', why: 'item: the site\'s answer now lacks .description' });
+  assert.equal(s315(record({ ...all, item: 'failed as "check"' }, { asked: { 'list-1': '2026-03-05T00:00:00.000Z', 'list-2': '2026-03-05T00:00:00.000Z', item: '2026-03-01T00:00:00.000Z' } }))[0].is, 'untested');
+  // An exchange with a site page counts as a recording does.
+  e.pkg.cases = e.pkg.cases.map((c) => (c.name === 'item' ? { ...c, asks: [...c.asks, 'page-reader-x'] } : c));
+  e.exchanges = [{ name: 'page-reader-x', at: '2026-03-06T00:00:00.000Z' }];
+  assert.deepEqual(s315(record(all))[1], ['item']);
 });

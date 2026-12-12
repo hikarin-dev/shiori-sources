@@ -148,6 +148,7 @@ test('live asks everything afresh: the same shape passes, a changed one fails, a
     assert.equal(same.record.requests, same.live);
     assert.equal(spent(pkg.recordings), recorded + same.live);
     assert.equal(same.record.points['S5.4'], 'pass');
+    assert.deepEqual(same.record.asked, Object.fromEntries(Object.keys(same.record.cases).map((name) => [name, same.record.at])), 'each verdict is kept with when it was given');
 
     site.state.changed = true;
     const changed = await live(pkg, [], { data, prepare: STAND_IN, timeout: 120_000 });

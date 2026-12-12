@@ -21,8 +21,15 @@ export interface Point { id: string; of: 'source' | 'library' | 'host'; owed?: '
 export interface Verdict { is: 'pass' | 'fail' | 'untested' | 'n/a'; why?: string; evidence?: string }
 /** What a lint finding is, as far as a verdict needs it. */
 export interface Linted { point: string; file: string; line?: number; says: string; review?: true }
-/** The record of the last run against the real site, where it was made against this code. */
-export interface LiveRecord { at: string; sourceHash: string; points: Record<string, 'pass' | 'fail'>; hosts: string[]; requests: number }
+/**
+ * The record of the last run against the real site, where it was made against this code: each case's verdict
+ * (`cases`: 'same', or what differs), and when it was given (`asked`; a record made before that was kept gives each
+ * its `at`).
+ */
+export interface LiveRecord {
+  at: string; sourceHash: string; points: Record<string, 'pass' | 'fail'>; hosts: string[]; requests: number;
+  cases?: Record<string, string>; asked?: Record<string, string>;
+}
 
 export interface Evidence {
   pkg: Package;
@@ -30,6 +37,8 @@ export interface Evidence {
   /** Each case's accepted answer, by the case's name. */
   answers: Map<string, Json>;
   recordings: Loaded[];
+  /** The exchanges with site pages recorded, by name and when (`at`). */
+  exchanges?: { name: string; at: string }[];
   lint: Linted[];
   /** The other packages' manifests, for what sources share. */
   others: Manifest[];
@@ -331,7 +340,8 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       const broken = offered.find(({ faults }) => faults.length);
       return broken ? failed(`${broken.c.name}: ${broken.faults[0]}`) : pass;
     },
-    live: (id) => (!e.live ? none('no run against the site yet') : e.live.points[id] === 'pass' ? pass : e.live.points[id] === 'fail' ? failed('it failed against the site') : none('the run against the site didn\'t reach it')),
+    live: (id) => (!e.live ? none('no run against the site yet') : id === 'S3.15' ? worksLive(e)
+      : e.live.points[id] === 'pass' ? pass : e.live.points[id] === 'fail' ? failed('it failed against the site') : none('the run against the site didn\'t reach it')),
     review: (id) => (e.accepted.includes(id) ? pass : none('it waits for the owner\'s look')),
   };
 
@@ -351,6 +361,30 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
     all[point.id] = broken ? { is: 'fail', why: broken.why } : lacking ? { is: 'untested', why: lacking.none } : { is: 'pass' };
   }
   return all;
+}
+
+/**
+ * The cases that ask the site and have no verdict against it of their own since they were recorded: not asked in the
+ * live run (a case added after it, or one that runs signed in left out while the owner wasn't), or recorded again after
+ * their verdict. A case asks the site where it lists what it asks (`asks`); one that asks nothing (derive) needs no run.
+ */
+export function owedLive(e: Pick<Evidence, 'pkg' | 'recordings' | 'exchanges' | 'live'>): string[] {
+  const when = new Map<string, number>([...e.recordings, ...e.exchanges ?? []].map((r) => [r.name, Date.parse(r.at)]));
+  const verdicts = e.live?.cases ?? {};
+  return e.pkg.cases.filter((c) => c.asks.length).filter((c) => {
+    if (verdicts[c.name] === undefined) return true;
+    const recorded = Math.max(...c.asks.map((name) => when.get(name) ?? 0));
+    return recorded > Date.parse(e.live?.asked?.[c.name] ?? e.live!.at);
+  }).map((c) => c.name);
+}
+// S3.15: every case that asks the site answers there as its recordings showed, each by a verdict of its own. A failing
+// verdict stands until the case is asked again; one given before the case was recorded again proves nothing.
+function worksLive(e: Evidence): Part {
+  const owed = owedLive(e);
+  const failing = Object.entries(e.live?.cases ?? {}).filter(([name, verdict]) => verdict !== 'same' && !owed.includes(name) && e.pkg.cases.some((c) => c.name === name));
+  if (failing.length) return failed(failing.slice(0, 3).map(([name, verdict]) => `${name}: ${verdict}`).join('; '));
+  if (owed.length) return none(`${owed.join(', ')} ${owed.length === 1 ? 'asks the site and has' : 'ask the site and have'} no verdict against it since recorded`);
+  return pass;
 }
 
 /** What a case that runs signed in waits for: the owner's key, or their sign-in in the site's window. */

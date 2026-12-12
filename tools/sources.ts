@@ -111,6 +111,7 @@ async function check(id: string): Promise<number> {
   }
   for (const wait of x.waits) console.log(`waits for the owner: ${wait}`);
   if (x.away.length) console.log(`untested: ${awaySaid(x)}`);
+  if (x.owedLive.length) console.log(`needs live: ${x.owedLive.join(', ')} ${x.owedLive.length === 1 ? 'asks the site and has' : 'ask the site and have'} no verdict against it since recorded (npm run sources -- live ${id} ${x.owedLive.join(' ')})`);
   if (x.signedOut.length) console.log(`${signInWait(x.pkg.manifest)}: ${x.signedOut.join(', ')} ${x.signedOut.length === 1 ? 'runs' : 'run'} signed in, and ${x.signedOut.length === 1 ? 'is' : 'are'} recorded once they have (npm run sources -- sign-in ${id}, then record ${x.signedOut.join(' ')})`);
   for (const f of x.evidence.lint.filter((l) => l.review)) console.log(`carries   ${f.point}  ${f.file}${f.line ? `:${f.line}` : ''}  ${f.says}`);
   for (const line of x.evidence.out.said) console.log(`the page said: ${line}`);

@@ -217,6 +217,12 @@ Each point of a source is one of:
     is the item's own, and isn't part of the shape.
   - A case can be asked again alone. Its verdict replaces the old one in the record, which stays
     a record of the same code.
+  - **Every case that asks the site needs a verdict of its own** (S3.15), kept with when it was
+    given. A case not asked in the run (added after it, or one that runs signed in left out
+    while the owner wasn't signed in), or recorded again after its verdict (a recording or
+    exchange it asks is newer), has none: S3.15 is `untested` and names it, and `check` lists it
+    under "needs live" with the command that asks it alone. A case that asks nothing (`asks`
+    empty, as `derive`'s) needs none. A failing verdict stands until the case is asked again.
 - **`bench`** is a short timing run at the declared pace, by hand: one list's part, one item,
   one chapter or about 30 pages. It never pushes a site, and it never fails a source. Its numbers
   stay in this repository (`bench.json`, beside the package) and are never packed.
@@ -272,8 +278,8 @@ interface Report {
   writes the report into the package. A report an author made is for the author, and nothing
   trusts it.
 - **The live record is the author's:** `live.json`, committed with the package, since a live run
-  is made by hand. It carries its date, the hash of the files it ran against, its verdicts and
-  the hosts its requests reached. The job copies its date into the report and says whether the code
+  is made by hand. It carries its date, the hash of the files it ran against, its verdicts (each
+  case's, and when each was given) and the hosts its requests reached. The job copies its date into the report and says whether the code
   has changed since.
 - The app shows the report in the source's own settings, by point, in plain words, with "checked
   against the site on …". Replay proves the parser, not the site, so nothing there reads as

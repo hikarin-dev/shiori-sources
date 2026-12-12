@@ -153,7 +153,9 @@ Go round steps 5 and 6 until no point is `fail` or `untested`.
 
 `live <id>`, once. It asks the site for every case afresh, so mind the budget. Commit the
 `live.json` it writes. Where one case fails and is fixed in its case alone, `live <id> <case>`
-asks it again by itself.
+asks it again by itself. Every case that asks the site needs a verdict of its own: one recorded
+after the run, or left out of it (a signed-in case while the owner wasn't signed in), keeps the
+source from being ready, and `check` names it under "needs live" with the command that asks it.
 
 ### 8. Hand over
 
