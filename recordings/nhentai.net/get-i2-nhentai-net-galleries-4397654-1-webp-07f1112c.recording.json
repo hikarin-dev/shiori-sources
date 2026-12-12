@@ -12,7 +12,13 @@
       "content-length": "30",
       "last-modified": "Sat, 12 Dec 2026 01:35:42 GMT"
     },
-    "body": "get-i2-nhentai-net-galleries-4397654-1-webp-07f1112c.webp"
+    "picture": {
+      "type": "image/webp",
+      "size": 30,
+      "sha256": "9f412aeeb7ddad9d9a5b0bdddff94f0a4d9716f8cbf69fa6dee76815088c9df9",
+      "width": 669,
+      "height": 948
+    }
   },
   "at": "2026-12-12T02:06:44.134Z"
 }
