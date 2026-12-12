@@ -178,7 +178,7 @@ function waitingFor(pkg: Package, names: string[] | undefined): void {
 function elsewhereFor(pkg: Package, names: string[] | undefined): void {
   if (!names?.length) return;
   const needs = [...new Set(pkg.cases.filter((c) => names.includes(c.name)).flatMap((c) => neededElsewhere(c, GIVES)))];
-  console.log(`NOT ASKED  ${names.join(', ')}: ${names.length === 1 ? 'it' : 'they'} ${hostWait(needs)}, and ${names.length === 1 ? 'is' : 'are'} recorded and asked in that host's runner.`);
+  console.log(`NOT ASKED  ${names.join(', ')}: ${names.length === 1 ? `it ${hostWait(needs)}` : `they ${hostWait(needs).replace(/^waits/, 'wait')}`}, and ${names.length === 1 ? 'is' : 'are'} recorded and asked in that host's runner.`);
 }
 
 async function signedIn(id: string): Promise<number> {
