@@ -3,9 +3,12 @@
   "args": [
     "705079"
   ],
-  "asks": [],
+  "asks": [
+    "post-nhentai-net-api-v2-galleries-705079-download-0429b98a"
+  ],
   "proves": [
     "S3.11"
   ],
-  "signedIn": true
+  "signedIn": true,
+  "gives": "archive.answer.json"
 }

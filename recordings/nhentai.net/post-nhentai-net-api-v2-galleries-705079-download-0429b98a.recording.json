@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://nhentai.net/api/v2/galleries/705079/download?format=zip",
+    "headers": {
+      "authorization": "Key <key>",
+      "user-agent": "<client>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://nhentai.net/api/v2/galleries/705079/download?format=zip",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "860"
+    },
+    "body": "post-nhentai-net-api-v2-galleries-705079-download-0429b98a.json"
+  },
+  "at": "2026-12-12T04:10:07.055Z",
+  "signedIn": true
+}

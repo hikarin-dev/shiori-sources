@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-12T03:06:26.518Z",
+  "at": "2026-12-12T04:10:36.953Z",
   "sourceHash": "d706a7963fcf793f59f14b97e92657e61eded225d324b869e23752e20bc56680",
-  "requests": 29,
+  "requests": 31,
   "hosts": [
     "i2.nhentai.net",
     "nhentai.net",
@@ -39,7 +39,9 @@
     "search-tags": "same",
     "search-week": "same",
     "thumb": "same",
-    "thumbs": "same"
+    "thumbs": "same",
+    "account": "same",
+    "archive": "same"
   },
   "points": {
     "S3.15": "pass",
