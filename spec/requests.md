@@ -120,6 +120,7 @@ interface SitePage {
   at?: 'start' | 'ready';             // before the page's own scripts, or once it has loaded
   routes?: string[];                  // what `h.page(name, route)` may ask of it
   earns?: 'session' | Token;
+  hosts?: HostPattern[];              // more hosts the page itself may load from
 }
 
 interface Token {
@@ -148,6 +149,13 @@ What holds for all three:
 
 - **A request through a page is a request.** The source takes its turn at the gate before the
   page sends it, so it counts against the same budget.
+- **A page loads only from the hosts the manifest declares,** and those its `hosts` adds, over
+  https; everything else it asks for (a counter, an analytics script, a font, an advert) is
+  refused before it leaves, in the app and in the tester alike. `hosts` is for what the page
+  can't work without: a script or a style on another host, a check's frame. The source itself
+  never asks those hosts (`h.fetch` keeps to the declared ones), and a page's top-level
+  navigation keeps to the declared hosts alone. Fewer requests, nothing of the person's reading
+  told to a third party, and the count is the site's own.
 - **A check that needs a person** is the `check` error. The host shows the page to the person
   (this page, or the `check` sign's `page`) and resumes what waited once it passes
   ([host.md](host.md), H3).
