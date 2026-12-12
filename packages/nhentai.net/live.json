@@ -1,0 +1,40 @@
+{
+  "at": "2026-12-12T02:10:11.762Z",
+  "sourceHash": "f608f24e069e0e1c87bd75065317c269cf8050f92a9e24a03a93bc0b376c6616",
+  "requests": 21,
+  "hosts": [
+    "i2.nhentai.net",
+    "nhentai.net",
+    "t3.nhentai.net",
+    "t4.nhentai.net"
+  ],
+  "cases": {
+    "archive-signed-out": "same",
+    "cover": "same",
+    "derive-today": "same",
+    "item-full": "same",
+    "item": "same",
+    "latest-1": "same",
+    "latest-2": "same",
+    "latest-japanese": "same",
+    "not-found": "same",
+    "page": "same",
+    "pages-kept-today": "same",
+    "pages": "same",
+    "popular": "same",
+    "reads-page": "same",
+    "reads-www": "same",
+    "search-all": "same",
+    "search-month": "same",
+    "search-popular": "same",
+    "search-tags": "same",
+    "search-week": "same",
+    "thumb": "same",
+    "thumbs": "same"
+  },
+  "points": {
+    "S3.15": "pass",
+    "S1.10": "pass",
+    "S4.3": "pass"
+  }
+}
