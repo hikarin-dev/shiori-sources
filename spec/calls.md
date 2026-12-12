@@ -95,10 +95,10 @@ manifest says how they're come by:
 |---|---|
 | left out | The list's answer carries none |
 | `inline` | The list's own answer carries them. Never a request more for them |
-| `apart` | They cost a request a card. The library shows the cards first, then asks `detailsOf` and fills them in, behind everything else on the source ([traffic.md](traffic.md)) |
+| `apart` | They cost requests of their own: a request a card, or a few for the part's cards together (names the list gives by id, looked up at once). The library shows the cards first, then asks `detailsOf` with the part's cards and fills them in, behind everything else on the source ([traffic.md](traffic.md)) |
 
 - **S3.6** Details on cards, where the list's answer carries them (`inline`) or the site serves
-  them at a request a card (`apart`).
+  them at requests of their own (`apart`).
 
 ### Items
 
