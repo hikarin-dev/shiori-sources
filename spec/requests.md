@@ -84,7 +84,7 @@ interface Sign {
   empty?: true;                       // the answer has no body
   redirect?: string;                  // it redirects to an address this pattern fits
   wait?: number | { header: string }; // for `throttled`: seconds to hold, or the header that says
-  page?: Address;                     // for `check`: the site's page a person passes it on
+  page?: Address | '{url}';           // for `check`: the site's page a person passes it on
 }
 ```
 
@@ -96,12 +96,15 @@ A site that asks a person to pass a check (a captcha, a challenge page) is answe
 `check` code, by a sign. The person passes it in Shiori Desktop's window, on the sources' session,
 on a page of the site: the page that earns a pass (Site pages, below) where the source declares
 one, and else the page the sign names in `page`, where the site shows its check (its front page,
-where nothing more is known). The pass the site gives is a cookie of that session, so the
+where nothing more is known). Where the site shows its check in place of the page asked for (a
+warning before one item), `page` is `{url}`: the address of the answer that met the sign, so the
+person passes it on that page itself. The pass the site gives is a cookie of that session, so the
 source's next requests carry it.
 
 - **S4.7** What a throttle, a ban, a used-up quota and a browser check look like on this site is
   declared in `signs`, wherever a reference or the site's own answers show it. A `check` sign
-  names its `page`, unless a site page earns the pass.
+  names its `page` (an address on a declared host, or `{url}`), unless a site page earns the
+  pass.
 
 ## Site pages
 
