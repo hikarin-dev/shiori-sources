@@ -259,6 +259,7 @@ interface Auth {
   page?: Address;                     // `window`: the site's own sign-in page
   cookies?: string[];                 // `window`, `cookies`: the domains signing out clears
   asks?: string[];                    // `cookies`: the names of the cookies to paste, each a cookie's name
+  holds?: string[];                   // `window`: the names of the cookies that carry the sign-in
   key?: {                             // `key`: how the key is sent
     setting: string;                  // the `secret` setting that holds it
     header?: string;                  // as this header…
@@ -305,10 +306,28 @@ interface Auth {
 - The library provides the window, the storing, the "signed in as" line and signing out. The
   source writes `account()` and nothing else.
 - **A sign-in the host keeps is a sign-in:** a key entered, cookies pasted, or the session its
-  window set (the cookies the window set, noted by name when it closes, while they're still
-  there). The person is shown as signed in, with the name `account()` gives, or with none where
-  it gives none or the source has no `account()` because the site names no account (or names it
-  only behind a check the host's pages don't pass).
+  window set, while every cookie that carries it is still there and unexpired. The person is
+  shown as signed in, with the name `account()` gives, or with none where it gives none or the
+  source has no `account()` because the site names no account (or names it only behind a check
+  the host's pages don't pass).
+- **A window's session is known by the cookies that carry it,** noted by name when the window
+  closes, never by value. They're among those on the domains `cookies` names that the window set
+  or changed: a site may give every visitor its session cookie and only change its value as they
+  sign in, so a cookie there before the window opened counts once its value has changed (told by
+  a digest the host holds only while the window is open, and never writes). Of those:
+  - **The ones `holds` names, where it's given.** A window's sign-in names them where its site's
+    cookie is known (seen as the owner signs in, by name and expiry alone, or from a published
+    reference); it needs them where the site's sign-in cookie lasts under a day, or the window
+    sets or changes other lasting cookies beside it. They're noted however long they last.
+  - **Else those meant to outlast the visit:** with no expiry, or ending more than a day after the
+    window closes. What a window sets beside a sign-in is mostly short-lived (an advert's counter,
+    a check's pass, a visit's analytics), and it ends long before the sign-in, so counting it
+    would read a working sign-in as ended; the long-lived ones (an analytics id) mostly outlast
+    the sign-in, so its own cookie ends it.
+  - Where none of them changed (the window was opened and closed with no sign-in, or the person
+    was signed in already), what was noted stands. Where nothing is left on the domains, it's
+    forgotten, as it is on signing out. A person whose kept sign-in reads as ended while the
+    site still shows them signed in signs out of the site in the window and in again.
 - The domains `cookies` names lie within the hosts the manifest declares. A sign-in that names
   another site's isn't offered, and the source runs signed out: signing out must never clear
   another site's cookies.

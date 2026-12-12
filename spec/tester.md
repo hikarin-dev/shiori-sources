@@ -169,10 +169,13 @@ interface Case {
   `check` says so and prints the command. In replay it's handed `<key>`, as its recordings have
   it.
   - **A window's session is known by its cookies' names, never their values.** When the sign-in
-    window closes, the runner names the cookies it set on the domains `auth.cookies` names (those
-    that weren't there before it opened; all of them there, where it set none new) in its data
-    folder. The source has a session while each is still in the runner's profile and unexpired.
-    Like pasted cookies, they go only with the cases that run signed in: for a case that doesn't
+    window closes, the runner names the cookies that carry it in its data folder, as Shiori
+    Desktop does ([requests.md](requests.md), Accounts): those the window set or changed on the
+    domains `auth.cookies` names, of them the ones `auth.holds` names, or else those that outlast
+    the window by more than a day; where none did, what was noted stands. The source has a
+    session while each is still in the runner's profile and unexpired. Where it reads as ended
+    while the site still shows the owner signed in, the owner signs out of the site in the
+    window and in again. Like pasted cookies, they go only with the cases that run signed in: for a case that doesn't
     they're taken off the session (with whatever the site set under their names), and they're
     put back as they were for a case that does and when the run ends. While they're off they're
     held encrypted in the runner's profile, so a run killed outright leaves them to be put back

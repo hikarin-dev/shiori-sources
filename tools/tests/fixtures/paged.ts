@@ -46,7 +46,7 @@ export interface Seen { host: string; path: string; cookie: string | null; token
 export async function standInSite() {
   const seen: Seen[] = [];
   const tokens = new Set<string>();
-  const state = { changed: false };
+  const state = { changed: false, member: '' };
   const page = `<!doctype html><meta charset="utf-8"><title>Reader</title><script>
     window.siteClient = {
       asked: {},
@@ -58,8 +58,12 @@ export async function standInSite() {
     seen.push({ host, path, cookie: req.headers.cookie ?? null, token: (req.headers['x-token'] as string | undefined) ?? null, key: req.headers.authorization ?? null });
     const json = (value: unknown) => res.writeHead(200, { 'content-type': 'application/json' }).end(JSON.stringify(value));
     if (host === 'www.example.org' && path === '/reader') res.writeHead(200, { 'content-type': 'text/html' }).end(page);
-    else if (host === 'www.example.org' && path === '/sign-in') {
-      res.writeHead(200, { 'content-type': 'text/html', 'set-cookie': `signed=${randomUUID()}; Path=/; Secure; Max-Age=86400` }).end('<!doctype html><title>Sign in</title><p>Signed in.');
+    else if (host === 'www.example.org' && (path === '/sign-in' || path === '/sign-in?visit')) {
+      // Signing in sets a member's cookie for 30 days, or, asked with ?visit, gives the visitor's own a member's value (kept
+      // as `state.member`), as a site that gives every visitor its session cookie does; and an advert's counter for ten
+      // minutes.
+      const member = path.endsWith('?visit') ? `visit=${state.member = randomUUID()}` : `signed=${randomUUID()}`;
+      res.writeHead(200, { 'content-type': 'text/html', 'set-cookie': [`${member}; Path=/; Secure; Max-Age=2592000`, `counter=${randomUUID()}; Path=/; Secure; Max-Age=600`] }).end('<!doctype html><title>Sign in</title><p>Signed in.');
     }
     else if (host === 'www.example.org' && path === '/whoami') {
       // Who is signed in, by the member's cookies, as a site that says its member's number and more on its pages.

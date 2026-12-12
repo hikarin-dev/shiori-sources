@@ -1,5 +1,5 @@
 // tools/runner/withheld.ts — a sign-in in a window, kept off the cases that run signed out (tester.md, Cases), as pasted
-// cookies are (main.ts). Its session is the cookies its window set, noted by name (session.ts); for a case that runs
+// cookies are (main.ts). Its session is the cookies that carry it, noted by name (session.ts); for a case that runs
 // signed out they're taken off the runner's session, with whatever the site set under their names meanwhile, and they're
 // put back, as they were, for a case that runs signed in and when the run ends. While they're off they're held encrypted
 // in the profile (the system's own store, as a key is), so a run killed outright leaves them for the next start to put

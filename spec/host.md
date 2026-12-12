@@ -113,7 +113,7 @@ A source answers `pages` and pictures. Everything around them is here.
   settings, kept encrypted by the system's own store, handed to the gate alone, and removed by
   signing out. The host tells the library whether the
   person is signed in to each source (a key entered, cookies pasted, or the session its window
-  set: the cookies the window set, noted by name, still there), for the limits that raises
+  set: the cookies that carry it, noted by name as the window closes, still there), for the limits that raises
   (L2.2), and to show them signed in whether or not the source's `account()` names them.
 - **H3 Site pages.** The host opens a declared page on the sources' session, runs the named
   function of `page.ts` in the page's own world at the moment the manifest says, and hands it a
