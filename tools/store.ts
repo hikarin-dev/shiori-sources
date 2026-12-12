@@ -1,21 +1,32 @@
 // tools/store.ts — what's on disk: a package's manifest and cases, and the recordings kept by request (and by
-// exchange with a site page), apart from the code that asked (tester.md). A picture is never kept: its stand-in
-// is, of the same type and size.
+// exchange with a site page), apart from the code that asked (tester.md). A picture is kept only on this computer,
+// outside git (PICTURES), and as its stand-in, of the same type and size, wherever one can be made.
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { homedir } from 'node:os';
 import { join } from 'node:path';
 import { ROOT } from './build.ts';
 import { headerSize } from '../../app/js/page-size.js';
 import { EXT, declaredHosts, pictureType, withFamily, type Json, type Manifest, type PictureType } from './host.ts';
-import { exchangeKey, requestKey, type Case, type Exchange, type Loaded, type LoadedExchange, type Recording } from './replay/shapes.ts';
+import { exchangeKey, requestKey, type Case, type Exchange, type Loaded, type LoadedExchange, type RecordedPicture, type Recording } from './replay/shapes.ts';
 
-/** A package as its author wrote it, and the folder its recordings are kept in. */
-export interface Package { id: string; dir: string; manifest: Manifest; family?: string; cases: Case[]; recordings: string }
+/** A package as its author wrote it, the folder its recordings are kept in, and the one its recorded pictures are. */
+export interface Package { id: string; dir: string; manifest: Manifest; family?: string; cases: Case[]; recordings: string; pictures: string }
 
 const json = (file: string): unknown => JSON.parse(readFileSync(file, 'utf8'));
 const write = (file: string, value: unknown) => writeFileSync(file, `${JSON.stringify(value, null, 2)}\n`);
+const sha256 = (bytes: Uint8Array) => createHash('sha256').update(bytes).digest('hex');
 export const packageDir = (id: string) => join(ROOT, 'packages', id);
 export const recordingsDir = (id: string) => join(ROOT, 'recordings', id);
+/**
+ * Where recorded pictures are kept: on this computer alone, in the user's own data folder, outside every checkout and
+ * shared by them all. No recorded picture of a site goes to GitHub (the owner's rule, 2026-12-12). One folder a site,
+ * each picture named by its hash.
+ */
+export const PICTURES = join(process.env.LOCALAPPDATA ?? join(homedir(), '.local', 'share'), 'shiori-sources', 'recorded-pictures');
+export const picturesDir = (id: string) => join(PICTURES, id);
+/** A recorded picture's file in the store. */
+export const pictureFile = (p: RecordedPicture): string => `${p.sha256}.${EXT[p.type as PictureType] ?? 'bin'}`;
 
 /** Live requests for a build of a source (tester.md, The budget of live requests). The number is this repository's, and only the owner changes it. */
 export const LIVE_REQUESTS = 60;
@@ -51,7 +62,7 @@ export function readPackage(id: string): Package {
   const own = json(join(dir, 'manifest.json')) as Record<string, Json>;
   const family = typeof own.family === 'string' ? own.family : undefined;
   const manifest = (family ? withFamily(own, json(join(ROOT, 'families', family, 'family.json')) as Record<string, Json>) : own) as unknown as Manifest;
-  return { id, dir, manifest, ...(family ? { family } : {}), cases: readCases(join(dir, 'cases')), recordings: recordingsDir(id) };
+  return { id, dir, manifest, ...(family ? { family } : {}), cases: readCases(join(dir, 'cases')), recordings: recordingsDir(id), pictures: picturesDir(id) };
 }
 /** A case's own file is `<name>.json`; the answer it must give is beside it, named by its `gives`. */
 export function readCases(dir: string): Case[] {
@@ -66,13 +77,27 @@ export function writeCase(dir: string, c: Case): void {
 export const readAnswer = (dir: string, file: string): Json => json(join(dir, file)) as Json;
 export const writeAnswer = (dir: string, file: string, value: Json): void => write(join(dir, file), value);
 
-/** The recordings of requests in `dir` (a package's `recordings`). */
-export function readRecordings(dir: string): Loaded[] {
+/** The recordings of requests in `dir` (a package's `recordings`), their pictures read from `pictures` (its `pictures`). */
+export function readRecordings(dir: string, pictures: string): Loaded[] {
   if (!existsSync(dir)) return [];
   return readdirSync(dir).filter((file) => file.endsWith('.recording.json')).sort().map((file) => {
     const recording = json(join(dir, file)) as Recording;
-    return { ...recording, name: file.slice(0, -'.recording.json'.length), bytes: readFileSync(join(dir, recording.answer.body)).toString('base64') };
+    const name = file.slice(0, -'.recording.json'.length);
+    const { picture } = recording.answer;
+    const bytes = picture ? pictureBytes(pictures, picture) : readFileSync(join(dir, recording.answer.body!));
+    return bytes ? { ...recording, name, bytes: Buffer.from(bytes).toString('base64') } : { ...recording, name, bytes: '', missing: true };
   });
+}
+/**
+ * A recorded picture's bytes: from the store, or, where it isn't there (another computer), its stand-in made again from
+ * its type and size, as long as that is the file recorded (its hash). A stand-in holds nothing of the picture. Null where
+ * neither has it.
+ */
+function pictureBytes(pictures: string, p: RecordedPicture): Uint8Array | null {
+  const file = join(pictures, pictureFile(p));
+  if (existsSync(file)) return readFileSync(file);
+  const made = p.width && p.height ? madeUp(p.type as PictureType, p.width, p.height) : null;
+  return made && sha256(made) === p.sha256 ? made : null;
 }
 /** The recorded exchanges with site pages in `dir`: each one file, `<name>.exchange.json`. */
 export function readExchanges(dir: string): LoadedExchange[] {
@@ -93,21 +118,36 @@ export const exchangeName = (e: Exchange['exchange']): string => `page-${words(`
 
 const TEXT_EXT: [RegExp, string][] = [[/json/, 'json'], [/html/, 'html'], [/xml/, 'xml'], [/javascript/, 'js'], [/^text\//, 'txt']];
 /**
- * Writes one recording. A picture's bytes are dropped here and its stand-in kept. Of the answer's headers
- * only `keep` are kept: the ones the library or the source reads. Cookies and the rest never reach the disk.
- * `signedIn`: it was asked for a case that runs signed in.
+ * Writes one recording into `dir`. A picture (by its bytes, or by the type the answer says) is written to `pictures`,
+ * outside git, and the recording names it by its type, length, hash and size. Of the answer's headers only `keep` are
+ * kept: the ones the library or the source reads. Cookies and the rest never reach the disk. `signedIn`: it was asked
+ * for a case that runs signed in.
  */
-export function writeRecording(dir: string, request: Recording['request'], answer: { status: number; url: string; headers: Record<string, string>; bytes: Uint8Array }, keep: string[], signedIn = false): Loaded {
+export function writeRecording(dir: string, pictures: string, request: Recording['request'], answer: { status: number; url: string; headers: Record<string, string>; bytes: Uint8Array }, keep: string[], signedIn = false): Loaded {
   mkdirSync(dir, { recursive: true });
   const name = nameOf(request);
-  const picture = pictureType(answer.bytes);
   const type = answer.headers['content-type'] ?? '';
-  const ext = picture ? EXT[picture] : TEXT_EXT.find(([match]) => match.test(type))?.[1] ?? 'bin';
   const headers = Object.fromEntries(keep.filter((h) => answer.headers[h] !== undefined).map((h) => [h, answer.headers[h]!]));
-  const recording: Recording = { request, answer: { status: answer.status, url: answer.url, headers, body: `${name}.${ext}` }, at: new Date().toISOString(), ...(signedIn ? { signedIn: true as const } : {}) };
-  writeFileSync(join(dir, recording.answer.body), answer.bytes);
+  const picture = recordedPicture(answer.bytes, type);
+  let body: Pick<Recording['answer'], 'body' | 'picture'>;
+  if (picture) {
+    mkdirSync(pictures, { recursive: true });
+    writeFileSync(join(pictures, pictureFile(picture)), answer.bytes);
+    body = { picture };
+  } else {
+    body = { body: `${name}.${TEXT_EXT.find(([match]) => match.test(type))?.[1] ?? 'bin'}` };
+    writeFileSync(join(dir, body.body!), answer.bytes);
+  }
+  const recording: Recording = { request, answer: { status: answer.status, url: answer.url, headers, ...body }, at: new Date().toISOString(), ...(signedIn ? { signedIn: true as const } : {}) };
   write(join(dir, `${name}.recording.json`), recording);
   return { ...recording, name, bytes: Buffer.from(answer.bytes).toString('base64') };
+}
+/** What a recording says of a picture: null where the bytes are none, by what they are and by the type the answer says. */
+export function recordedPicture(bytes: Uint8Array, contentType: string): RecordedPicture | null {
+  const type = pictureType(bytes) ?? (/^image\//i.test(contentType) ? contentType.split(';')[0]!.trim().toLowerCase() : null);
+  if (!type) return null;
+  const size = headerSize(bytes) as { w: number; h: number } | null | undefined;
+  return { type, size: bytes.length, sha256: sha256(bytes), ...(size ? { width: size.w, height: size.h } : {}) };
 }
 /** Writes one exchange with a site page, into `dir`. */
 export function writeExchange(dir: string, exchange: Exchange['exchange'], answer: Exchange['answer']): LoadedExchange {

@@ -3,11 +3,14 @@ import assert from 'node:assert/strict';
 import { caseFaults, stable } from '../cases.ts';
 import { lacks } from '../release.ts';
 import { readPicture } from '../host.ts';
-import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { spawnSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
+import { mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { LIVE_REQUESTS, budget, exchangeName, madeUp, nameOf, spend, spent, standIn } from '../store.ts';
-import type { Asked, Case, Exchanged, Ran } from '../replay/shapes.ts';
+import { ROOT } from '../build.ts';
+import { LIVE_REQUESTS, budget, exchangeName, madeUp, nameOf, pictureFile, readRecordings, recordedPicture, spend, spent, standIn, writeRecording } from '../store.ts';
+import { picturesAway, type Asked, type Case, type Exchanged, type Ran, type Recording } from '../replay/shapes.ts';
 
 test('a picture\'s stand-in is a made-up file the library reads as the same type and size, and whole', () => {
   for (const type of ['image/png', 'image/jpeg', 'image/gif', 'image/webp', 'image/avif'] as const) {
@@ -87,4 +90,45 @@ test('two ranged reads of one file are two recordings, and a read with no range 
   const later = nameOf({ method: 'GET', url, headers: { Range: 'bytes=16-31' } });
   assert.notEqual(first, later);
   assert.equal(nameOf({ method: 'GET', url, headers: { accept: 'application/json' } }), nameOf({ method: 'GET', url }));
+});
+
+test('a recorded picture is kept outside git, in the store, and named by its recording; a stand-in is made again where the store hasn\'t it', () => {
+  const base = mkdtempSync(join(tmpdir(), 'sources-pictures-'));
+  try {
+    const [dir, pictures] = [join(base, 'recordings'), join(base, 'pictures')];
+    const asked = (path: string) => ({ method: 'GET' as const, url: `https://img.example.org/${path}`, headers: {} });
+    const answer = (bytes: Uint8Array, type = 'image/png') => ({ status: 200, url: 'https://img.example.org/', headers: { 'content-type': type }, bytes });
+    const stand = madeUp('image/png', 1280, 1811)!;
+    const real = new Uint8Array([...stand.slice(0, -12), 1, 2, 3, ...stand.slice(-12)]);
+    const svg = new TextEncoder().encode('<svg xmlns="http://www.w3.org/2000/svg"/>');
+    writeRecording(dir, pictures, asked('stand.png'), answer(stand), []);
+    writeRecording(dir, pictures, asked('real.png'), answer(real), []);
+    writeRecording(dir, pictures, asked('drawn.svg'), answer(svg, 'image/svg+xml'), []);
+    writeRecording(dir, pictures, asked('text'), answer(new TextEncoder().encode('{}'), 'application/json'), []);
+    assert.deepEqual(readdirSync(dir).filter((f) => !f.endsWith('.recording.json')), [`${nameOf(asked('text'))}.json`], 'only the text is beside its recording');
+    assert.equal(readdirSync(pictures).length, 3);
+    const kept = JSON.parse(readFileSync(join(dir, `${nameOf(asked('stand.png'))}.recording.json`), 'utf8')) as Recording;
+    assert.deepEqual(kept.answer.picture, { type: 'image/png', size: stand.length, sha256: createHash('sha256').update(stand).digest('hex'), width: 1280, height: 1811 });
+    assert.equal(kept.answer.body, undefined);
+    assert.equal(pictureFile(kept.answer.picture!), `${kept.answer.picture!.sha256}.png`);
+
+    const read = () => new Map(readRecordings(dir, pictures).map((r) => [r.name, r]));
+    assert.deepEqual(Buffer.from(read().get(nameOf(asked('real.png')))!.bytes, 'base64'), Buffer.from(real), 'read back from the store');
+    rmSync(pictures, { recursive: true });
+    const elsewhere = read();
+    assert.deepEqual(Buffer.from(elsewhere.get(nameOf(asked('stand.png')))!.bytes, 'base64'), Buffer.from(stand), 'a stand-in holds nothing of the picture, and is made again');
+    assert.deepEqual([elsewhere.get(nameOf(asked('real.png')))!.missing, elsewhere.get(nameOf(asked('drawn.svg')))!.missing, elsewhere.get(nameOf(asked('text')))!.missing], [true, true, undefined]);
+    const cases = [{ name: 'page', asks: [nameOf(asked('real.png'))] }, { name: 'cover', asks: [nameOf(asked('stand.png'))] }];
+    assert.deepEqual(picturesAway(cases, [...elsewhere.values()]), ['page'], 'a case that asks for a picture not on this computer is left out');
+  } finally {
+    rmSync(base, { recursive: true, force: true });
+  }
+});
+
+test('no picture is tracked under recordings/: the owner\'s rule, whatever a file is named', (t) => {
+  const listed = spawnSync('git', ['ls-files', '-z', '--', 'recordings'], { cwd: ROOT, encoding: 'utf8' });
+  if (listed.status !== 0) { t.skip('not a git checkout'); return; }
+  const tracked = listed.stdout.split('\0').filter(Boolean);
+  const pictures = tracked.filter((file) => /\.(png|jpe?g|gif|webp|avif|jxl|bmp|tiff?|heic|heif|ico|svg)$/i.test(file) || recordedPicture(readFileSync(join(ROOT, file)), '') !== null);
+  assert.deepEqual(pictures, []);
 });

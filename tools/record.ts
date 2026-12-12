@@ -53,8 +53,10 @@ export function anonymous(dir: string, ran: Ran): void {
   const scrub = (text: string) => forms.reduce((out, form) => out.split(form).join(ACCOUNT), text);
   for (const asked of ran.asks) {
     const file = join(dir, `${asked}.recording.json`);
-    let recording: { answer: { body: string; headers: Record<string, string> } };
+    let recording: { answer: { body?: string; headers: Record<string, string> } };
     try { recording = JSON.parse(readFileSync(file, 'utf8')) as typeof recording; } catch { continue; }
+    // (A picture holds no text.)
+    if (!recording.answer.body) continue;
     const body = join(dir, recording.answer.body);
     const bytes = Buffer.from(scrub(readFileSync(body).toString('latin1')), 'latin1');
     if (recording.answer.headers['content-length'] !== undefined) recording.answer.headers['content-length'] = String(bytes.length);
