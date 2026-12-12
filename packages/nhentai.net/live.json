@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-12T02:10:11.762Z",
-  "sourceHash": "f608f24e069e0e1c87bd75065317c269cf8050f92a9e24a03a93bc0b376c6616",
-  "requests": 21,
+  "at": "2026-12-12T02:40:54.558Z",
+  "sourceHash": "cbefbcd69aab8136ee307a365a5109403c91d4bf361a4912608bf13f61213e68",
+  "requests": 27,
   "hosts": [
     "i2.nhentai.net",
     "nhentai.net",
@@ -9,14 +9,19 @@
     "t4.nhentai.net"
   ],
   "cases": {
+    "account-signed-out": "same",
     "archive-signed-out": "same",
     "cover": "same",
     "derive-today": "same",
+    "details": "same",
     "item-full": "same",
     "item": "same",
     "latest-1": "same",
     "latest-2": "same",
     "latest-japanese": "same",
+    "list-popular-all": "same",
+    "list-popular-month": "same",
+    "list-popular-week": "same",
     "not-found": "same",
     "page": "same",
     "pages-kept-today": "same",
@@ -25,6 +30,7 @@
     "reads-page": "same",
     "reads-www": "same",
     "search-all": "same",
+    "search-filters": "same",
     "search-month": "same",
     "search-popular": "same",
     "search-tags": "same",
