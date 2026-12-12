@@ -135,6 +135,7 @@ interface Case {
   proves?: string[];           // the points it's offered as proof of
   settings?: Record<string, Json>;   // what the person chose, for this case: a setting it doesn't name has its default
   signedIn?: true;             // it needs the person signed in
+  needs?: Need[];              // what it needs of its host beyond requests: 'check'
 }
 ```
 
@@ -174,6 +175,16 @@ interface Case {
     a session while they're kept.
   - **The runner's profile is the user's, not a checkout's** ([host.md](host.md), Where
     development runs): the key and the session are kept once for every worktree.
+- **A case that needs what a host's runner can't give says `needs`:** `["check"]` where it asks
+  a site page behind a check (one that says `check`, or earns a pass) that the host's pages don't
+  pass. The source's manifest must need it too; a case that names a need its manifest doesn't
+  have holds the release up. That runner leaves such a case out of `record` and `live` ("NOT
+  ASKED", saying which host it waits for) and runs the rest; it's recorded and asked live in the
+  runner of a host whose pages pass the check. Until it's recorded each point it `proves` is
+  `untested`, waiting for that host, and `check` names the host it waits for and why; once it's
+  recorded it's replayed as any case, and still owes a verdict against the site from that host's
+  runner. A source that needs `check` is listed as unavailable by every host that can't give it,
+  and never run there in part (H6): `check` says so of each such host.
 - A family's cases run for each of its sites, with that site's values put in, each as the site
   recorded it ([package.md](package.md), Families).
 - **A report (`h.tell`) is never sent by the tester,** in any mode. The picture it would report
@@ -232,8 +243,8 @@ Each point of a source is one of:
 
 - **The list of points is the spec's, never the manifest's.** A thing a source leaves out isn't
   skipped: its points show as `untested` until they pass or are marked `n/a` with a reason.
-- **A source is done** when no point it owes is `fail` or `untested`, and nothing waits for the
-  owner.
+- **A source is done** when no point it owes is `fail` or `untested`, nothing waits for the
+  owner, and no case waits for a host (Cases, `needs`).
 - **Only two things wait for the owner:** a `required` point marked `n/a`, and anything the
   manifest declares that no case proves. What the lint lists as carried from a site's client
   (S5.2) is reported and waits for no one. The release job stops on each until the owner has recorded their acceptance in

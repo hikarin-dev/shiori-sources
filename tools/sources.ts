@@ -8,14 +8,15 @@ import { caseFaults } from './cases.ts';
 import { points, signInWait } from './checks.ts';
 import { manifestFaults, type Json } from './host.ts';
 import { lintPackage, lintSite } from './lint.ts';
-import { awaySaid, examine, live, release, reportOf, stops } from './release.ts';
+import { awaySaid, elsewhereSaid, examine, inDesktop, live, release, reportOf, stops } from './release.ts';
 import { record } from './record.ts';
 import { markReviewed } from './review.ts';
 import { scaffold } from './scaffold.ts';
 import { LIVE_REQUESTS, budget, packageDir, pruneRecordings, readAnswer, readExchanges, readPackage, readRecordings, recordingsDir, spent, type Package } from './store.ts';
 import { notSignedIn, signIn, signOut } from './runner/start.ts';
 import { withBrowser } from './replay/run.ts';
-import { PICTURE_AWAY, picturesAway, type Case, type Input, type Ran } from './replay/shapes.ts';
+import { GIVES } from '../../desktop/source-library/packages.ts';
+import { PICTURE_AWAY, hostWait, neededElsewhere, picturesAway, type Case, type Input, type Ran } from './replay/shapes.ts';
 
 const USAGE = `npm run sources -- <command>
 
@@ -71,6 +72,7 @@ async function recorded(id: string, names: string[]): Promise<number> {
   }
   for (const { name, why } of out.unwritten) console.log(`NOT WRITTEN  ${name}: ${why}. Fix the source and record it again.`);
   waitingFor(pkg, out.waiting);
+  elsewhereFor(pkg, out.elsewhere);
   for (const line of out.said) console.log(`      the page said: ${line}`);
   console.log(`${out.live} asked of the site now; ${spent(pkg.recordings)} of ${budget(pkg.recordings)} live requests used.`);
   return out.unwritten.length ? 1 : 0;
@@ -119,6 +121,8 @@ async function check(id: string): Promise<number> {
   }
   for (const wait of x.waits) console.log(`waits for the owner: ${wait}`);
   if (x.away.length) console.log(`untested: ${awaySaid(x)}`);
+  if (x.elsewhere.length) console.log(`waits for a host: ${elsewhereSaid(x)}`);
+  for (const line of x.needless) console.log(`FAIL      ${line}`);
   if (x.owedLive.length) console.log(`needs live: ${x.owedLive.join(', ')} ${x.owedLive.length === 1 ? 'asks the site and has' : 'ask the site and have'} no verdict against it since recorded (npm run sources -- live ${id} ${x.owedLive.join(' ')})`);
   if (x.signedOut.length) console.log(`${signInWait(x.pkg.manifest)}: ${x.signedOut.join(', ')} ${x.signedOut.length === 1 ? 'runs' : 'run'} signed in, and ${x.signedOut.length === 1 ? 'is' : 'are'} recorded once they have (npm run sources -- sign-in ${id}, then record ${x.signedOut.join(' ')})`);
   for (const name of x.unused) console.log(`unused    ${name}`);
@@ -130,6 +134,8 @@ async function check(id: string): Promise<number> {
   mkdirSync(join(ROOT, '.work', id), { recursive: true });
   writeFileSync(join(ROOT, '.work', id, 'report.json'), `${JSON.stringify(reportOf(x, 0), null, 2)}\n`);
   const why = stops(x);
+  const desktop = inDesktop(x.pkg.manifest);
+  if (desktop) console.log(`In Shiori Desktop: ${desktop}.`);
   console.log(`${by('pass').length} pass, ${by('fail').length} fail, ${by('untested').length} untested, ${by('n/a').length} not applicable.${x.liveIsCurrent ? '' : ' No run against the site for this code yet.'}`);
   console.log(why.length ? `Not ready for release: ${why.length} thing(s) in the way.` : 'Ready for release.');
   return why.length ? 1 : 0;
@@ -150,9 +156,10 @@ function pruned(id: string): number {
 
 async function ranLive(id: string, names: string[]): Promise<number> {
   const pkg = readPackage(id);
-  const { record, said, live: asked, waiting } = await live(pkg, names);
+  const { record, said, live: asked, waiting, elsewhere } = await live(pkg, names);
   for (const [name, verdict] of Object.entries(record.cases)) console.log(`${verdict === 'same' ? 'same' : 'FAIL'}  ${name}${verdict === 'same' ? '' : `  ${verdict}`}`);
   waitingFor(pkg, waiting);
+  elsewhereFor(pkg, elsewhere);
   for (const line of said) console.log(`      the page said: ${line}`);
   console.log(`Hosts its requests reached: ${record.hosts.join(', ') || 'none'}`);
   console.log(`${asked} asked of the site now; ${spent(pkg.recordings)} of ${budget(pkg.recordings)} live requests used. Wrote live.json.`);
@@ -162,6 +169,13 @@ async function ranLive(id: string, names: string[]): Promise<number> {
 // The cases a run left out, since they run signed in and the owner hasn't signed in: no key entered, or no session.
 function waitingFor(pkg: Package, names: string[] | undefined): void {
   if (names?.length) console.log(`NOT ASKED  ${names.join(', ')}: ${names.length === 1 ? 'it runs' : 'they run'} signed in, and ${notSignedIn(pkg.manifest)} (npm run sources -- sign-in ${pkg.id}).`);
+}
+
+// The cases a run left out, since they need what Shiori Desktop's runner can't give (`needs`).
+function elsewhereFor(pkg: Package, names: string[] | undefined): void {
+  if (!names?.length) return;
+  const needs = [...new Set(pkg.cases.filter((c) => names.includes(c.name)).flatMap((c) => neededElsewhere(c, GIVES)))];
+  console.log(`NOT ASKED  ${names.join(', ')}: ${names.length === 1 ? 'it' : 'they'} ${hostWait(needs)}, and ${names.length === 1 ? 'is' : 'are'} recorded and asked in the runner of a host whose do.`);
 }
 
 async function signedIn(id: string): Promise<number> {

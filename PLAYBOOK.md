@@ -56,6 +56,12 @@ waits for that one to end, it doesn't remove the hold.
     Desktop's window (its check loops or refuses there). Only then is it `cookies`, naming the
     cookies to paste from published references, with what was seen in the package's notes
     ([spec/requests.md](spec/requests.md), Accounts).
+- **A site behind a check Shiori Desktop's window doesn't pass** (it never clears there, the owner
+  has seen it) is read through a host whose pages do. Declare the page that sits behind it with
+  `"check": true`, and give each case that needs that page `"needs": ["check"]`. `record` and
+  `live` leave those cases out and run the rest; `check` says they wait for that host, and the
+  source isn't ready until they're recorded and asked there. Once released, Shiori Desktop lists
+  it as unavailable and never runs it in part: say so in the report.
 - **No recorded picture goes to GitHub.** `record` keeps a site's pictures outside git, on this
   computer alone ([spec/tester.md](spec/tester.md), Recordings), and git refuses them under
   `recordings/`. Never add one by hand. On another computer, a case whose picture isn't there is

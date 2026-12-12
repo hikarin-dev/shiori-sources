@@ -213,6 +213,23 @@ test('the sign-in opens the source\'s own page on the runner\'s session and ends
   });
 });
 
+test('a case that needs a host whose site pages pass the site\'s check is left out of the runner\'s run, and the rest run', SLOW, async () => {
+  await withStandIn(async (site, base) => {
+    const data = join(base, 'data');
+    const m = pagedManifest();
+    let pkg = packageIn(base, { ...m, pages: m.pages!.map((p) => (p.name === 'gate' ? { ...p, check: true as const } : p)) });
+    writeFileSync(join(pkg.dir, 'cases', 'item-a1.json'), JSON.stringify({ ...CASES['item-a1'], asks: [], needs: ['check'] }));
+    pkg = reread(pkg);
+    const o = { data, prepare: STAND_IN, timeout: 120_000 };
+    await assert.rejects(record(pkg, ['item-a1'], o), /item-a1 waits for a host whose site pages pass the site's check \(Shiori Desktop's don't\): it isn't asked in this runner/);
+    assert.equal(site.seen.length, 0, 'nothing started');
+    const out = await record(pkg, ['item-a1', 'list-popular'], o);
+    assert.deepEqual([out.elsewhere, out.ran.map((r) => r.name)], [['item-a1'], ['list-popular']]);
+    assert.ok(!site.seen.some((s) => s.path === '/token' || s.host === 'api.example.org'), 'the page behind the check never earned a token');
+    assert.deepEqual(reread(pkg).cases.find((c) => c.name === 'item-a1')!.asks, [], 'left as it was');
+  });
+});
+
 // The made-up source with its sign-in by a key: whose key it is, from the site's profile; a work's signed link, by the
 // account's id.
 const KEYED_SOURCE = `import paged from ${posix(join(PAGED_DIR, 'source.ts'))};

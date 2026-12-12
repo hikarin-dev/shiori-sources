@@ -124,6 +124,7 @@ interface SitePage {
   routes?: string[];                  // what `h.page(name, route)` may ask of it
   earns?: 'session' | Token;
   hosts?: HostPattern[];              // more hosts the page itself may load from
+  check?: true;                       // it works only once a check the site shows in it is passed
 }
 
 interface Token {
@@ -159,6 +160,13 @@ There are three uses, and a page may have more than one:
 - **A page that earns a pass** (`earns: 'session'`). Where a request meets a `check` sign, the
   library opens the page on the same session, waits for it to load clear of the check, and tries
   the request once more. Still checked, it's the `check` error.
+
+**A page behind a check** says `check: true`: the site shows a check in it (a challenge before its
+own scripts give what it's asked for), and the page does its work only once that's passed, which
+not every host's pages do. Its source then `needs` `check`, as one with a page that earns a pass
+does: a host whose pages don't pass such checks lists it as unavailable, and never runs it in
+part ([host.md](host.md), H6). Its cases that need the page say so (`needs`, [tester.md](tester.md),
+Cases), and are recorded in the runner of a host whose pages do.
 
 What holds for all three:
 
