@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-12T03:26:57.439Z",
+  "sourceHash": "75d0557ec3c37b3a834dcc251712fcdcad3b97a7ea8c0a305282e7c5c881e32a",
+  "requests": 25,
+  "hosts": [
+    "api.e-hentai.org",
+    "e-hentai.org",
+    "mmamodf.lahcfwxeaukn.hath.network"
+  ],
+  "cases": {
+    "derive-today": "same",
+    "item-by-page": "same",
+    "item-lasting": "same",
+    "item": "same",
+    "latest-1": "same",
+    "latest-2": "same",
+    "link": "same",
+    "not-found": "same",
+    "page": "same",
+    "pages-kept-today": "same",
+    "pages": "same",
+    "popular": "same",
+    "reads-elsewhere": "same",
+    "reads-gallery": "same",
+    "reads-page": "same",
+    "search-tags": "same",
+    "search": "same",
+    "thumbs-2": "same",
+    "thumbs": "same"
+  },
+  "points": {
+    "S3.15": "pass",
+    "S1.10": "pass",
+    "S4.3": "pass"
+  }
+}
