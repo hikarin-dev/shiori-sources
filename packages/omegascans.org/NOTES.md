@@ -84,8 +84,9 @@ Read from this source's recordings (`recordings/omegascans.org`).
   Feelja"): each is a person with the role `author`. `studio` is the publisher the scans are of (TopToon),
   a `publisher` tag.
 - **The work's first language** is told only by its other names: one written in Korean letters makes the work
-  Korean (`original: ko`, a `manhwa`, read top to bottom), one in kana Japanese (`manga`). Otherwise neither
-  is given.
+  Korean (`original: ko`, a `manhwa`, read top to bottom), one in kana Japanese (`manga`). Otherwise the work
+  is a `manhwa` read top to bottom, as today's galleries keep every one of this site's works (the owner's
+  review, 2026-12-12); its first language is then not given.
 - **What a list's entry carries** (`details: inline`): its title, other names, description, cover, status,
   schedule, chapter count (`meta.chapters_count`), views and score. Tags and people only come with the series.
 - **A chapter's own answer names who bought it** (`who_bought`: other readers' account ids and roles). The
