@@ -61,3 +61,16 @@ test('the session\'s own values stand in from the first, a number as an account\
   assert.equal(mine.scrub('4821 Made Up Person 99912', false), `100000001 ${ACCOUNT} 100000002`, 'what the account answer names again keeps its stand-in');
   assert.equal(mine.scrub('made-up-pass-0123abcd', false, true), SESSION, 'and in a body read as single bytes');
 });
+
+test('a pass in the path a signed-in request was redirected to stands in as pass and its hash wherever it\'s met, and goes out as itself; a short or plain segment stays', () => {
+  const mine = personal();
+  const pass = 'Zx9-madeUpPass_0123456789abcdefGHIJ';
+  mine.redirected(`https://dl.example.org/zip/${pass}?n=1`);
+  mine.redirected('https://dl.example.org/zip/a1/abcdefghijklmnopqrstuvwxyz/2024');
+  const out = mine.scrub(`location: https://dl.example.org/zip/${pass} and ${pass}; /zip/a1/abcdefghijklmnopqrstuvwxyz/2024`, false);
+  assert.match(out, /^location: https:\/\/dl\.example\.org\/zip\/(pass-[0-9a-f]{8}) and \1; \/zip\/a1\/abcdefghijklmnopqrstuvwxyz\/2024$/, 'letters alone, or a short segment, are no pass');
+  assert.equal(mine.scrub(out, true), out, 'a stand-in stands');
+  const stand = /(pass-[0-9a-f]{8})/.exec(out)![1]!;
+  assert.equal(mine.unscrub(`https://dl.example.org/zip/${stand}`), `https://dl.example.org/zip/${pass}`);
+  assert.equal(personal().scrub(pass, true), pass, 'never learnt, it is not looked for');
+});
