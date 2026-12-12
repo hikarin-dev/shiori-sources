@@ -10,15 +10,17 @@ import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { caseFaults } from '../cases.ts';
 import type { Manifest } from '../host.ts';
-import { ownFault, record } from '../record.ts';
+import { ACCOUNT, ownFault, record } from '../record.ts';
 import { inputOf, live } from '../release.ts';
-import { develop, signIn, writeWorking } from '../runner/start.ts';
-import { madeUp, readAnswer, readCases, spent, type Package } from '../store.ts';
+import { develop, keyKept, signIn, signOut, writeWorking } from '../runner/start.ts';
+import { recorder } from '../runner/recorder.ts';
+import { keptHeaders, madeUp, nameOf, readAnswer, readCases, spent, writeRecording, type Package } from '../store.ts';
 import { withBrowser } from '../replay/run.ts';
 import { readInstalled } from '../../../desktop/source-library/packages.ts';
-import { PAGED_DIR, PNG, STAND_IN, pagedManifest, standInSite } from './fixtures/paged.ts';
+import { MADE_UP_KEY, PAGED_DIR, PNG, STAND_IN, pagedManifest, standInSite } from './fixtures/paged.ts';
 
 const HIDDEN = join(import.meta.dirname, 'fixtures/stand-in-hidden.ts');
+const KEYED = join(import.meta.dirname, 'fixtures/key-hidden.ts');
 const SLOW = { timeout: 240_000 };
 const posix = (path: string) => JSON.stringify(path.replace(/\\/g, '/'));
 const CASES = {
@@ -29,13 +31,14 @@ const CASES = {
 };
 
 // A package in a folder of its own (the made-up one, fixtures/paged/), with its cases written and no recording yet.
-function packageIn(base: string, manifest: Manifest = pagedManifest()): Package {
+// `source`: its source.ts, where it isn't the made-up one as it is.
+function packageIn(base: string, manifest: Manifest = pagedManifest(), source = `export { default } from ${posix(join(PAGED_DIR, 'source.ts'))};\n`): Package {
   const dir = join(base, 'paged');
   mkdirSync(join(dir, 'cases'), { recursive: true });
-  writeFileSync(join(dir, 'source.ts'), `export { default } from ${posix(join(PAGED_DIR, 'source.ts'))};\n`);
+  writeFileSync(join(dir, 'source.ts'), source);
   writeFileSync(join(dir, 'page.ts'), `export * from ${posix(join(PAGED_DIR, 'page.ts'))};\n`);
   for (const [name, c] of Object.entries(CASES)) writeFileSync(join(dir, 'cases', `${name}.json`), JSON.stringify({ ...c, asks: [] }));
-  return reread({ id: 'paged', dir, manifest, cases: [], recordings: join(base, 'recordings') });
+  return reread({ id: 'paged', dir, manifest, cases: [], recordings: join(base, 'recordings'), pictures: join(base, 'pictures') });
 }
 const reread = (pkg: Package): Package => ({ ...pkg, cases: readCases(join(pkg.dir, 'cases')) });
 
@@ -64,9 +67,13 @@ test('record asks through the host\'s runner: what the sender sent and a site pa
     const files = readdirSync(pkg.recordings).sort();
     assert.deepEqual(files.filter((f) => f.endsWith('.exchange.json')).length, 2, 'the list asked of one site page, the token earned from another');
     assert.deepEqual(files.filter((f) => f.endsWith('.recording.json')).length, 3, 'the item, the page list and the picture');
-    const picture = files.find((f) => f.endsWith('.png'))!;
-    assert.deepEqual(readFileSync(join(pkg.recordings, picture)), Buffer.from(madeUp('image/png', 1, 1)!), 'a placeholder of its size');
-    assert.notDeepEqual(readFileSync(join(pkg.recordings, picture)), PNG);
+    assert.ok(!files.some((f) => f.endsWith('.png')), 'no picture beside the recordings, which go to git');
+    const pictures = readdirSync(pkg.pictures);
+    assert.equal(pictures.length, 1, 'the picture is in the store, outside git');
+    assert.deepEqual(readFileSync(join(pkg.pictures, pictures[0]!)), Buffer.from(madeUp('image/png', 1, 1)!), 'a placeholder of its size');
+    assert.notDeepEqual(readFileSync(join(pkg.pictures, pictures[0]!)), PNG);
+    const named = files.filter((f) => f.endsWith('.recording.json')).map((f) => JSON.parse(readFileSync(join(pkg.recordings, f), 'utf8')) as { answer: { picture?: { type: string; sha256: string; width?: number } } }).find((r) => r.answer.picture);
+    assert.deepEqual([named?.answer.picture?.type, named?.answer.picture?.width, `${named?.answer.picture?.sha256}.png`], ['image/png', 1, pictures[0]], 'its recording names it by its type, size and hash');
     const written = files.map((f) => readFileSync(join(pkg.recordings, f), 'latin1')).join('\n');
     assert.ok(!written.includes('tok-'), 'no token the site gave is written');
     assert.ok(!/visit=|set-cookie/i.test(written), 'no cookie is written');
@@ -156,7 +163,7 @@ test('the data folder is kept: a cookie the site set in one run is sent in the n
 test('the sign-in opens the source\'s own page on the runner\'s session and ends when its window closes (kept hidden here)', SLOW, async () => {
   await withStandIn(async (site, base) => {
     const data = join(base, 'data');
-    const pkg = packageIn(base, pagedManifest({ auth: { kind: 'window', unlocks: ['limits'], page: 'https://www.example.org/sign-in', cookies: ['example.org'] } }));
+    const pkg = packageIn(base, pagedManifest({ auth: { kind: 'window', unlocks: ['adult'], page: 'https://www.example.org/sign-in', cookies: ['example.org'] } }));
     await signIn(pkg, { data, prepare: HIDDEN, timeout: 120_000 });
     assert.deepEqual(site.seen.map((s) => s.path), ['/sign-in']);
     assert.equal(spent(pkg.recordings), 0, 'signing in spends nothing of the budget');
@@ -165,6 +172,82 @@ test('the sign-in opens the source\'s own page on the runner\'s session and ends
     assert.match(site.seen.find((s) => s.path === '/pages/a1')!.cookie ?? '', /signed=/);
 
     await assert.rejects(signIn(packageIn(join(base, 'none')), { data, prepare: HIDDEN, timeout: 60_000 }), /no sign-in in a window/);
+  });
+});
+
+// The made-up source with its sign-in by a key: whose key it is, from the site's profile.
+const KEYED_SOURCE = `import paged from ${posix(join(PAGED_DIR, 'source.ts'))};
+import { defineSource } from ${posix(join(import.meta.dirname, '../../lib/index.ts'))};
+export default defineSource((h, site) => ({ ...paged(h, site), account: async () => {
+  const got = await h.fetch('https://api.example.org/me', { as: 'json', see: [401] });
+  return got.status === 401 ? null : { name: got.json.username };
+} }));
+`;
+const keyedManifest = () => pagedManifest({ settings: [{ id: 'key', name: 'API key', kind: 'secret' }],
+  auth: { kind: 'key', unlocks: ['archive'], key: { setting: 'key', header: 'authorization', format: 'Key {key}', on: ['api.example.org'] } } });
+
+test('the owner\'s key: entered in its window, kept encrypted, handed only to the cases that run signed in, and written nowhere, nor the account\'s name', SLOW, async () => {
+  await withStandIn(async (site, base) => {
+    const data = join(base, 'data');
+    const o = { data, prepare: STAND_IN, timeout: 120_000 };
+    let pkg = packageIn(base, keyedManifest(), KEYED_SOURCE);
+    writeFileSync(join(pkg.dir, 'cases', 'account-signed-out.json'), JSON.stringify({ call: 'account', args: [], asks: [] }));
+    writeFileSync(join(pkg.dir, 'cases', 'account.json'), JSON.stringify({ call: 'account', args: [], asks: [], signedIn: true }));
+    pkg = reread(pkg);
+
+    // With no key, the case that runs signed in waits, and the rest run.
+    const before = await record(pkg, [], o);
+    assert.deepEqual(before.waiting, ['account']);
+    assert.ok(before.ran.every((r) => !r.error));
+    assert.ok(!before.ran.some((r) => r.name === 'account'));
+    await assert.rejects(record(pkg, ['account'], o), /account runs signed in, and the owner hasn't entered the key yet/);
+    assert.equal(keyKept(pkg, { data }), false);
+
+    // The owner enters it (here a hidden window types a made-up one and presses Keep). It's kept, never in plain text.
+    assert.deepEqual(await signIn(pkg, { ...o, prepare: KEYED }), { kept: true });
+    assert.equal(keyKept(pkg, { data }), true);
+    const profile = (dir: string): string[] => readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? profile(join(dir, e.name)) : [join(dir, e.name)]));
+    assert.ok(profile(join(data, 'profile', 'source-keys')).length === 1);
+    assert.ok(profile(join(data, 'profile', 'source-keys')).every((file) => !readFileSync(file, 'latin1').includes(MADE_UP_KEY)));
+
+    // Recorded: the profile asked with the key is another request than the one without, and its answer names no one.
+    const seenBefore = site.seen.length;
+    const signed = await record(reread(pkg), ['account'], o);
+    pkg = reread(pkg);
+    assert.equal(signed.waiting, undefined);
+    assert.deepEqual(site.seen.slice(seenBefore).filter((s) => s.path === '/me').map((s) => s.key), [`Key ${MADE_UP_KEY}`]);
+    assert.deepEqual(readAnswer(join(pkg.dir, 'cases'), pkg.cases.find((c) => c.name === 'account')!.gives!), { name: ACCOUNT });
+    assert.deepEqual(readAnswer(join(pkg.dir, 'cases'), pkg.cases.find((c) => c.name === 'account-signed-out')!.gives!), null);
+    const files = readdirSync(pkg.recordings);
+    const kept = files.filter((f) => f.endsWith('.recording.json')).map((f) => JSON.parse(readFileSync(join(pkg.recordings, f), 'utf8')) as { request: { url: string; headers: Record<string, string> }; signedIn?: true });
+    const me = kept.filter((r) => r.request.url.endsWith('/me'));
+    assert.deepEqual(me.map((r) => [r.request.headers.authorization ?? null, r.signedIn ?? null]).sort(), [[null, null], ['Key <key>', true]]);
+    const written = [...files.map((f) => join(pkg.recordings, f)), ...readdirSync(join(pkg.dir, 'cases')).map((f) => join(pkg.dir, 'cases', f))].map((f) => readFileSync(f, 'latin1')).join('\n');
+    assert.ok(!written.includes(MADE_UP_KEY), 'the key is written nowhere');
+    assert.ok(!written.includes('Made Up Person'), 'nor the account\'s name');
+    assert.ok(written.includes(`"${ACCOUNT} reads here."`), 'which stands in where the site said it');
+
+    // Live: the key goes with the case that runs signed in, and with no other.
+    const asked = site.seen.length;
+    const ran = await live(pkg, [], o);
+    assert.deepEqual(ran.waiting, []);
+    assert.deepEqual(ran.record.cases.account, 'same');
+    const sent = site.seen.slice(asked).filter((s) => s.host === 'api.example.org');
+    assert.deepEqual(sent.filter((s) => s.path === '/me').map((s) => s.key).sort(), [`Key ${MADE_UP_KEY}`, null]);
+    assert.ok(sent.filter((s) => s.path !== '/me').every((s) => s.key === null), 'the item asked with no key');
+
+    // Replay: offline, the signed-in case is handed the key as its recordings have it, and finds its own.
+    const replayed = await withBrowser(async (run) => run(await inputOf(pkg)));
+    for (const one of replayed.ran) {
+      const c = pkg.cases.find((x) => x.name === one.name)!;
+      assert.deepEqual(caseFaults(c, one, readAnswer(join(pkg.dir, 'cases'), c.gives!)), [], one.name);
+    }
+
+    // Signed out, the key is gone, and the case waits again.
+    assert.equal(signOut(pkg, { data }), true);
+    assert.equal(keyKept(pkg, { data }), false);
+    assert.equal(signOut(pkg, { data }), false);
+    assert.deepEqual((await record(pkg, [], o)).waiting, ['account']);
   });
 });
 
@@ -216,6 +299,65 @@ test('a recording never makes the source\'s own fault a case\'s expected failure
   assert.equal(ownFault({ code: 'changed', message: 'the answer is not JSON', status: 200 }), false, 'a site\'s answer it can\'t read is written');
   assert.equal(ownFault({ code: 'not-found', message: 'the site says it was removed' }), false, 'a code it gave itself, from what the site said, is written');
   assert.equal(ownFault({ code: 'check', message: 'the site answered 403', status: 403 }), false);
+});
+
+test('record keeps a case\'s asks in the order the source asked, where a recorded answer comes back before one still out to the site', async () => {
+  const dir = mkdtempSync(join(tmpdir(), 'sources-recorder-'));
+  try {
+    const manifest = pagedManifest();
+    const url = (path: string) => `https://api.example.org/${path}`;
+    const asked = (path: string) => ({ method: 'GET' as const, url: url(path), headers: {} });
+    writeRecording(dir, join(dir, 'pictures'), asked('kept'), { status: 200, url: url('kept'), headers: { 'content-type': 'application/json' }, bytes: Buffer.from('{}') }, keptHeaders(manifest, url('kept')));
+    // The site answers slowly; the second request fails there, and is in no `asks`.
+    let release!: () => void;
+    const slow = new Promise<void>((done) => { release = done; });
+    const real = (channel: string) => async (_event: unknown, ...args: any[]) => {
+      const sent = args[1] as { url: string };
+      if (channel === 'sources:send') { await slow; if (sent.url.endsWith('down')) throw new Error('refused'); return { status: 200, url: sent.url, headers: { 'content-type': 'application/json' } }; }
+      return { bytes: new Uint8Array(Buffer.from('{"fresh":true}')).buffer };
+    };
+    const rec = recorder({ mode: 'record', dir, pictures: join(dir, 'pictures'), manifest, real });
+    const send = rec.handlers['sources:send']!;
+    rec.begin();
+    const fresh = send({} as never, 'paged', asked('fresh'), 1);
+    const down = (send({} as never, 'paged', asked('down'), 2) as Promise<unknown>).catch(() => 'failed');
+    const kept = await send({} as never, 'paged', asked('kept'), 3) as { status: number };
+    release();
+    await Promise.all([fresh, down]);
+    assert.equal(kept.status, 200);
+    assert.deepEqual(rec.end().asks, [nameOf(asked('fresh')), nameOf(asked('kept'))], 'the order asked, not the order answered');
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test('a recording keeps the headers its request went out with, and what the host attached as placeholders, never the key itself', async () => {
+  const dir = mkdtempSync(join(tmpdir(), 'sources-recorder-'));
+  try {
+    const settings = [{ id: 'key', name: 'Key', kind: 'secret' as const }];
+    const real = (channel: string) => async (_event: unknown, ...args: any[]) => (channel === 'sources:send'
+      ? { status: 200, url: (args[1] as { url: string }).url, headers: { 'content-type': 'application/json' } }
+      : { bytes: new Uint8Array(Buffer.from('{}')).buffer });
+    const sent = (manifest: Manifest, asked: Record<string, unknown>) => {
+      const rec = recorder({ mode: 'record', dir, pictures: join(dir, 'pictures'), manifest, real });
+      rec.begin();
+      return (rec.handlers['sources:send']!({} as never, 'paged', { method: 'GET', headers: {}, session: false, as: 'browser', cache: false, ...asked }, 1) as Promise<unknown>).then(() => rec.end().asks[0]!);
+    };
+    const written = (name: string) => JSON.parse(readFileSync(join(dir, `${name}.recording.json`), 'utf8')) as { request: { url: string; headers: Record<string, string> } };
+
+    const byHeader = pagedManifest({ settings, auth: { kind: 'key', unlocks: ['limits'], key: { setting: 'key', header: 'authorization', format: 'Key {key}', on: ['api.example.org'] }, pace: { interval: 100, basis: { from: 'published', url: 'https://www.example.org/limits' } } } });
+    const api = await sent(byHeader, { url: 'https://api.example.org/me', headers: { accept: 'application/json', authorization: 'Key s3cret-key' }, as: 'client' });
+    assert.deepEqual(written(api).request.headers, { accept: 'application/json', authorization: 'Key <key>', 'user-agent': '<client>' });
+    const www = await sent(byHeader, { url: 'https://www.example.org/title/a1', session: true, referer: 'https://www.example.org/' });
+    assert.deepEqual(written(www).request.headers, { referer: 'https://www.example.org/', cookie: '<session>' });
+
+    const byParam = pagedManifest({ settings, auth: { kind: 'key', unlocks: ['archive'], key: { setting: 'key', param: 'api_key', on: ['api.example.org'] } } });
+    const param = await sent(byParam, { url: 'https://api.example.org/list?page=2&api_key=s3cret-key', as: 'client' });
+    assert.equal(written(param).request.url, 'https://api.example.org/list?page=2&api_key=<key>');
+    assert.ok(readdirSync(dir).every((file) => !readFileSync(join(dir, file), 'utf8').includes('s3cret')), 'the key is written nowhere');
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
 });
 
 test('the working folder the tools write is read by the desktop host: manifest, source.js and page.js', async () => {

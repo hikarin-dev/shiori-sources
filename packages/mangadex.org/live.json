@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-11T04:07:25.098Z",
-  "sourceHash": "c09372eb17af34c71bc2b2d73eeb76aace1abc8750719fab4516abc0142488d0",
-  "requests": 20,
+  "at": "2026-12-12T01:54:11.278Z",
+  "sourceHash": "8aba783200b036ee0242bb3a2f5d73ffc4a82f6c95457e933434f340a4ca28a1",
+  "requests": 25,
   "hosts": [
     "api.mangadex.org",
     "cmdxd98sb0x3yprd.mangadex.network",
@@ -9,6 +9,7 @@
   ],
   "cases": {
     "chapters-readable": "same",
+    "chapters-volume": "same",
     "chapters": "same",
     "cover": "same",
     "derive-today-chapter": "same",
@@ -27,7 +28,11 @@
     "reads-title": "same",
     "search-ends": "same",
     "search-filtered": "same",
-    "search-tags": "same"
+    "search-new": "same",
+    "search-relevance": "same",
+    "search-tags": "same",
+    "search-title": "same",
+    "search-year": "same"
   },
   "points": {
     "S3.15": "pass",

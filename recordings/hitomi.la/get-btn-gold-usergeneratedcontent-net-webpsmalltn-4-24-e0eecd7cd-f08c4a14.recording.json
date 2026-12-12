@@ -1,0 +1,26 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://btn.gold-usergeneratedcontent.net/webpsmalltn/4/24/e0eecd7cd096ccec8a97cdc1f5f0fd90adc6d3543fb6caf907ae382cf7eb6244.webp",
+    "headers": {
+      "referer": "https://hitomi.la/"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://btn.gold-usergeneratedcontent.net/webpsmalltn/4/24/e0eecd7cd096ccec8a97cdc1f5f0fd90adc6d3543fb6caf907ae382cf7eb6244.webp",
+    "headers": {
+      "content-type": "image/webp",
+      "content-length": "30",
+      "last-modified": "Fri, 11 Dec 2026 06:26:03 GMT"
+    },
+    "picture": {
+      "type": "image/webp",
+      "size": 30,
+      "sha256": "e71fc2f93ae61a9e78ab515edc23959ea5f7a90a6913fe06f60b5286fb8aa524",
+      "width": 213,
+      "height": 300
+    }
+  },
+  "at": "2026-12-12T01:35:46.967Z"
+}

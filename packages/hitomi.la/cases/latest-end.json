@@ -1,0 +1,21 @@
+{
+  "call": "list",
+  "args": [
+    "latest",
+    578809,
+    {
+      "filters": {
+        "language": "japanese"
+      }
+    }
+  ],
+  "asks": [
+    "get-ltn-gold-usergeneratedcontent-net-index-japanese-nozomi-c17b34b8",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-52-js-529e02a7",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-9-js-c5b7aa4c"
+  ],
+  "proves": [
+    "S3.1"
+  ],
+  "gives": "latest-end.answer.json"
+}

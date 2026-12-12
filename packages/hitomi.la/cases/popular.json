@@ -1,0 +1,48 @@
+{
+  "call": "list",
+  "args": [
+    "popular",
+    null,
+    {
+      "filters": {
+        "period": "week",
+        "language": "english",
+        "category": "doujinshi"
+      }
+    }
+  ],
+  "asks": [
+    "get-ltn-gold-usergeneratedcontent-net-type-popular-week-doujinsh-c4a54c12",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4384964-js-6a7a0b18",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4381850-js-df2ce2af",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4378493-js-f61fe95c",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4370617-js-a7d2a292",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4381210-js-a536ab44",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4381084-js-9d913a99",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4381955-js-979c2e44",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4384785-js-952e526a",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4378401-js-1018a037",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4388760-js-a0f4416a",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4385089-js-7b945c18",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4395637-js-f607dc65",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4391327-js-1789f040",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4380246-js-7d5d0623",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4390767-js-44343498",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4389439-js-72291210",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4382179-js-f94be7d3",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4387670-js-077f38b8",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4385325-js-88177c42",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4375546-js-fbe33bb1",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4382628-js-14524a94",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4388991-js-fbd39824",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4381358-js-3c60ebea",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4392364-js-046537b7",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4387846-js-cc07dc74"
+  ],
+  "proves": [
+    "S3.1",
+    "S3.4",
+    "S3.6"
+  ],
+  "gives": "popular.answer.json"
+}

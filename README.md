@@ -1,6 +1,6 @@
 # Shiori sources
 
-Private. Every source Shiori reads from lives here as a package, with the spec they're written
+Every source Shiori reads from lives here as a package, with the spec they're written
 against and (from P2) the tools that test and pack them. Nothing here ships inside the public app.
 
 ## What's here
@@ -10,12 +10,12 @@ against and (from P2) the tools that test and pack them. Nothing here ships insi
 | `spec/` | The source spec: what a package is, what a source answers, what the library and a host owe it | P1 |
 | `packages/<id>/` | One folder per source | P2 |
 | `families/<id>/` | One folder per family: the code and cases its sites share | P4 |
-| `recordings/<id>/` | What each site answered, kept by request | P2 |
+| `recordings/<id>/` | What each site answered, kept by request. Its pictures aren't here: they're on this computer only (below) | P2 |
 | `lib/` | The helpers packed into every package | P2 |
 | `tools/` | The scaffold, the recorder, the lint, the tester and the release job | P2 |
 | `PLAYBOOK.md` | The fixed steps for adding a source | P2 |
 | `accepted.json` | The points the owner has accepted as "not applicable". Only the owner edits it | P2 |
-| `today.json` | What people's galleries carry today, for the sites they already have galleries from: the key, the site's home, one stored page's key. Read from today's code. A source's author never edits it | P2 |
+| `today.json` | What people's galleries carry today, for the sites they already have galleries from: the key, the site's home, one stored page's key, the form of a stored chapter's ref. Read from today's code. A source's author never edits it | P2 |
 
 The plan this follows is `plans/source-spec.md` in the app's checkout. The phases (P1, P2, …) are
 that plan's.
@@ -54,8 +54,8 @@ The spec says what a tool does when it's whole. Until then:
 - **A stand-in can't be drawn,** so a source that puts a scrambled page back can't be replayed.
 - **`arrange`, thumbnail sheets, archives and families** have no check: their points read "this
   tester doesn't check … yet".
-- **`today.json` has a stored page's key for the sites rebuilt so far.** One is added, from the
-  site's continuity sheet, before its source is rebuilt.
+- **`today.json` has a stored page's key, and a stored chapter ref's form, for the sites rebuilt
+  so far.** Each is added, from the site's continuity sheet, before its source is rebuilt.
 - **There's no `bench`.**
 
 ## Rules of this repository
@@ -67,3 +67,9 @@ The spec says what a tool does when it's whole. Until then:
   limits and quirks. Nothing is copied or translated from it line by line.
 - **No one asks a site except through the recorder.** It keeps to the source's pace and to a
   budget of live requests.
+- **No recorded picture of a site goes to GitHub** (the owner's rule, 2026-12-12). This repository
+  is public. The tools keep pictures outside every checkout, on this computer alone, in
+  `shiori-sources/recorded-pictures/` in the user's local data folder (`%LOCALAPPDATA%` on
+  Windows). Git refuses picture files under `recordings/`, and a test fails if it tracks one. On
+  another computer, replay makes a stand-in again from what its recording says; a case whose
+  picture can't be had is `untested` until it's recorded again.

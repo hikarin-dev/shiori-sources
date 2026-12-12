@@ -114,6 +114,8 @@ type List = string | (Named & { id: string });
 
 interface Search {
   tags?: TagKind[];                // kinds of tag its search finds by, in the same one request
+  people?: Role[];                 // the roles a person is found by, the same way
+  languages?: Lang[];              // the languages a work is found in, the same way
   sorts?: List[];                  // its orders, the first the one the site uses by itself
 }
 
@@ -326,8 +328,14 @@ interface Continuity {
   slash between them. An existing
   source declares the template its galleries already use. A key always ends `/{n}.{ext}`: the
   page's number in its work or chapter, and the picture's real type.
+  - Where today's key holds something that isn't the ref (a number the site gives the gallery's
+    files, say), the template names it as a value the gallery keeps: `{extra.name}`, the value
+    under `name` at the top of the `extra` the library stores with the gallery (a chapter's own,
+    for a chapter's pages), text or a number. Only the page key may name one. A gallery that keeps
+    no such value has no key, and its pages aren't stored.
 - **`moved(ref, kept)`** answers where a gallery kept under an older form lives now, or `null`.
   It's a plain function with no request. The library runs it once over that source's galleries.
+  - `null` says the gallery is where it lives: its ref is today's. An older form always moves.
   - Where a rule turns the older ref into today's, it answers today's ref.
   - Where only the site's list can say (the site gave its chapters new ids, and the old one is
     in none of today's answers), it answers the series and what finds the chapter in it:
@@ -335,6 +343,13 @@ interface Continuity {
     series' chapters. Of those of its number and kind (and language, where `match` says one), it
     takes the one posted at `posted`, else the one whose `extra` holds every value `match.extra`
     names, else the first. The gallery takes that chapter's ref and keeps its pages.
+  - A match in a language the person didn't choose is in none of their lists. For it the library
+    lists that series once, for the move alone, with `languages` set to that one language (S2.5),
+    and keeps nothing of that list but the ref the match finds. A language `languages` doesn't
+    offer can't be listed, and its gallery stays.
+  - A gallery waiting on a match is settled before anything asks for its pages, since its older
+    ref may no longer answer. Where it's opened or downloaded before its series is next listed,
+    the library lists that series and matches first, then asks `pages` by the ref it then has.
   - A gallery that nothing matches stays as it is, and so does one whose match already has a
     gallery, its own or one moved before it. Nothing is ever made a second time.
 
@@ -342,13 +357,14 @@ Points:
 
 - **S9.1** `id` is today's source key, as it is. A package whose `home` is a site in `today.json`
   under another key fails.
-- **S9.2** Refs are the refs today's galleries are kept under, character for character.
+- **S9.2** Refs are the refs today's galleries are kept under, character for character. Every
+  chapter ref an answer gives fits the form `today.json` gives for the site's stored chapters.
 - **S9.3** Where an older form of ref exists, `moved` gives today's for it, or what finds it in
   its series' list. A case proves each form, and a match is held to that series' chapter list as
-  a case recorded it.
+  a case recorded it. A case answering `null` asks by a ref a case's answer gives.
 - **S9.4** Stored pages are found: `continuity.pageKey` makes the keys today's galleries have.
-  The key made for the stored page `today.json` gives for the site is that page's, character for
-  character.
+  The key made for the stored page `today.json` gives for the site, with the values it gives for
+  what that gallery keeps, is that page's, character for character.
 - **S9.5** What a later call needs and a gallery keeps today (a token, a key in its address) is
   read from where it's kept today.
 - **S9.6** `derive` reads each shape today's galleries keep, as its site's continuity sheet lists
@@ -357,6 +373,10 @@ Points:
 These hold from the first gallery a rebuilt source stores.
 
 **`today.json`**, at the repository's root, says which sources people already have: for each
-key galleries carry today, the site's home, and one stored page's key with the ref and the page
-it's of. It's read from today's code. A source's author never writes it. A source is one people
-already have when the file names its id or its home, and these points are owed by it alone.
+key galleries carry today, the site's home, one stored page's key with the ref and the page
+it's of (`page`: `of`, `ref`, `n`, `ext`, `key`, and `extra`, the values that gallery keeps where
+its key holds one, by the names the template gives them), and, for a site of series, `chapter`:
+the form of a stored chapter's ref, a regular expression a ref fits whole (a shape, never a real
+gallery's ref). It's read from today's code.
+A source's author never writes it. A source is one people already have when the file names its
+id or its home, and these points are owed by it alone.

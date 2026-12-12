@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://ltn.gold-usergeneratedcontent.net/popular/week-english.nozomi",
+    "headers": {
+      "range": "bytes=0-15",
+      "referer": "https://hitomi.la/"
+    }
+  },
+  "answer": {
+    "status": 206,
+    "url": "https://ltn.gold-usergeneratedcontent.net/popular/week-english.nozomi",
+    "headers": {
+      "content-type": "application/x-nozomi",
+      "content-length": "16",
+      "content-range": "bytes 0-15/590896"
+    },
+    "body": "get-ltn-gold-usergeneratedcontent-net-popular-week-english-nozom-582d7923.bin"
+  },
+  "at": "2026-12-11T06:55:32.413Z"
+}

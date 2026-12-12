@@ -17,29 +17,58 @@ interface Recording {
     method: 'GET' | 'POST';
     url: Address;
     body?: Json | string;
-    headers: Record<string, string>;   // what the source set, and what the manifest declared
+    headers: Record<string, string>;   // what it went out with (below)
   };
   answer: {
     status: number;
     url: Address;                      // the final address
     headers: Record<string, string>;   // the ones a source may read
-    body: string;                      // the name of the file beside it
+    body?: string;                     // text: the name of the file beside it
+    picture?: {                        // a picture: kept on this computer alone (below)
+      type: string;
+      size: number;                    // its length in bytes
+      sha256: string;                  // its name in the store
+      width?: number;
+      height?: number;
+    };
   };
   at: string;                          // when it was recorded
-  signedIn?: true;                     // recorded on a signed-in session
+  signedIn?: true;                     // asked for a case that runs signed in
 }
 ```
 
 - **Each is two files:** `<name>.recording.json`, and beside it the answer's body as it came
   (`answer.body` names it). A name is the request's method, host and path, and a few characters
-  of the hash of the whole request.
+  of the hash of the whole request. A picture is the one body not kept beside it (below).
 - **They're kept by request, apart from the code that asked:** `recordings/<id>/`, one per
   request. Every build of a source reads the same store, and a rebuild asks the site only for
   what was never recorded.
 - **Text is real, and nothing personal stays.** Cookies, tokens, keys and account names are
-  scrubbed as a recording is written.
+  scrubbed as a recording is written: the key wherever it went, an answer's text included, and
+  the name a signed-in `account` case answered, as `<account>` in its answers' bodies and its
+  own.
+- **A request's headers are those it went out with:** what the source set, the `referer` and
+  `origin` its host's rule declares, and what the host attached by itself, each as a placeholder:
+  `user-agent: <client>` where the rule says `as: 'client'`, `cookie: <session>` where it carries
+  the session, and `<key>` wherever the key went (`authorization: Key <key>`, `?api_key=<key>`).
+  S4.3 holds the source's and the declared ones to the manifest. A request that carried the key
+  in a header is another request than the same one without it.
 - **Pictures are stand-ins:** made-up pictures of the same type and size, so no page of a work
   is kept here. A scrambled page's stand-in is scrambled the same way.
+- **No recorded picture goes to GitHub** (the owner's rule, 2026-12-12). This repository is
+  public, so a picture is kept outside every checkout, on this computer alone:
+  `shiori-sources/recorded-pictures/<id>/<sha256>.<ext>` in the user's local data folder
+  (`%LOCALAPPDATA%` on Windows, `~/.local/share` elsewhere). Every checkout on the computer
+  shares it.
+  - The recording names the picture by its type, its length, its hash and its size
+    (`answer.picture`), so replay finds it and the tester can say what it was.
+  - Where the store hasn't it (another computer), replay makes a stand-in again from its type
+    and size, as long as that is the file recorded. A stand-in holds nothing of the picture.
+  - A picture that can't be made again leaves out the cases that ask for it. Their points are
+    `untested` ("the recorded picture isn't on this computer"), `check` names them, and `record`
+    asks for it again (counted).
+  - Git refuses picture files under `recordings/`, and a test fails if git tracks one, by its
+    bytes, whatever its name.
 - **An exchange with a site page** is recorded the same way: the route, what was sent and what
   came back.
 - **A recording is what a host's sender sent and got.** So each step of a redirect is a
@@ -59,6 +88,7 @@ interface Case {
   throws?: string;             // …or the code it must fail with
   proves?: string[];           // the points it's offered as proof of
   settings?: Record<string, Json>;   // what the person chose, for this case: a setting it doesn't name has its default
+  signedIn?: true;             // it needs the person signed in
 }
 ```
 
@@ -66,13 +96,17 @@ interface Case {
   fewer.
 - The answer is compared whole. The author reads it once and accepts it. After that any change
   is a failure until it's accepted again.
-  - Recording a case writes its `asks` and the answer it gave, `cases/<name>.answer.json`, which
-    `gives` then names. Committing that file is the acceptance.
+  - Recording a case writes its `asks`, in the order the source asked whatever order the answers
+    came in, and the answer it gave, `cases/<name>.answer.json`, which `gives` then names. Committing that file is the acceptance.
   - A call that fails writes the code it failed with as `throws`, but never the source's own
     fault: a `changed` with no site's answer behind it (its code threw, or its answer didn't fit
     the model) leaves the case as it was, and the recorder says so. Where a site's answer truly
     is what the source can't read, its author writes `throws` by hand.
   - A picture in an answer is compared by its type, its size and the hash of its bytes.
+- **A case that needs the person signed in says `signedIn`.** It's recorded and asked live only
+  once the owner has signed in: for a key, the runner hands the key to such a case and to no
+  other. Until it's recorded, `record` and `live` leave it out, and each point it `proves` is
+  `untested`, waiting for the owner. In replay it's handed `<key>`, as its recordings have it.
 - A family's cases run for each of its sites, with that site's values put in.
 - **A report (`h.tell`) is never sent by the tester,** in any mode. The picture it would report
   is a stand-in, so what it says would be false. It's shown with the case's run, counts as no
@@ -110,8 +144,8 @@ of the points beside it.
 | An unscrambled picture is its stand-in's original, pixel for pixel | S6.2 |
 | The requests' times, on the tester's clock, keep to the pace and the buckets | S8.2 |
 | Two packages whose hosts overlap name the same `shares` | S8.4 |
-| Its id is the key today's galleries carry, and the key it makes for a stored page is that page's (`today.json`) | S9.1, S9.4 |
-| A match `moved` answers finds a chapter in its series' chapter list, as the cases recorded it | S9.3 |
+| Its id is the key today's galleries carry, its chapter refs are of the form today's are kept under, and the key it makes for a stored page is that page's (`today.json`) | S9.1, S9.2, S9.4 |
+| A match `moved` answers finds a chapter in its series' chapter list, as the cases recorded it, and `moved` answers `null` only for a ref an answer gives | S9.3 |
 | A family's cases pass with the site's values, and the calls its `site.ts` replaces are counted | S10.1, S10.2 |
 
 The rest are proved by a case (`where` points: the case shows the thing working), by `live`, or
@@ -137,7 +171,8 @@ Each point of a source is one of:
   (S5.2) is reported and waits for no one. The release job stops on each until the owner has recorded their acceptance in
   `accepted.json`, the one file only they edit.
   - A declaration with no case is named there by what it is: `list:popular`, `search`,
-    `filter:period`, `sort:popular` (every order but the site's own first one). `check` lists each one until a case asks it or the owner accepts it.
+    `filter:period`, `sort:popular` (every order but the site's own first one), `person:art`
+    (a role `search.people` names), `language` (`search.languages`). `check` lists each one until a case asks it or the owner accepts it.
   - A `where` point the site lacks is `n/a` with its evidence, listed, and the release goes on.
   - A release lists every `n/a` that's new since the last, so the owner can send any back.
 

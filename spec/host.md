@@ -69,7 +69,9 @@ A source answers `pages` and pictures. Everything around them is here.
   by `pages`, nearest the chapter being read first, a failing chapter skipped. It stops if the
   series is deleted.
 - **L5.4 An archive** is fetched with progress and unpacked here. Its pages are its pictures in
-  the natural order of their names, and their number must be the work's page count.
+  the natural order of their names, numbered from 1 in that order, and their number must be the
+  work's page count. An entry is a picture by its bytes (L4.1). Anything else in it (a
+  `meta.json` beside `1.webp`, a text file, a folder) is skipped, and takes no number.
 - **L5.5 A locked chapter is never asked for.**
 - **L5.6 Details that cost a request a card** are asked after the cards are shown, and filled in
   where the cards are.
@@ -91,7 +93,8 @@ A source answers `pages` and pictures. Everything around them is here.
 - **L6.2** A gallery stores its item's `extra`, with the version of the source and of the model
   that last read it.
 - **L6.3** A stored page's key comes from the source's template ([package.md](package.md),
-  Continuity) and ends with the page's number and the picture's real type.
+  Continuity), filled from the ref and what the gallery keeps, and ends with the page's number
+  and the picture's real type.
 - **L6.4** When the source's or the model's version moves on, `derive` is run over what's
   stored, with no request, and the new fields are written.
 - **L6.5** `stats` are never stored as fields.
@@ -104,7 +107,11 @@ A source answers `pages` and pictures. Everything around them is here.
   status, the final address and the headers.
 - **H2 Sessions.** One session for sources, apart from the app's own. A sign-in window opens on
   it. Signing out clears the cookies of the domains the manifest names. Secrets are kept where
-  the host keeps secrets, and no source can read them.
+  the host keeps secrets, and no source can read them: a key is entered in the source's
+  settings, kept encrypted by the system's own store, handed to the gate alone, and removed by
+  signing out. The host tells the library whether the
+  person is signed in to each source (a key entered, a session signed in), for the limits that
+  raises (L2.2).
 - **H3 Site pages.** The host opens a declared page on the sources' session, runs the named
   function of `page.ts` in the page's own world at the moment the manifest says, and hands it a
   channel only the two share. On `check` it shows the person the page that earns the pass, or
@@ -215,7 +222,10 @@ runner, started for development.**
   browser tool, no other sender. Each would have a pace and a session of its own, outside the
   budget of live requests ([tester.md](tester.md)).
 - A source only one kind of host can run is developed in that host's runner.
-- It shows nothing on the screen but the sign-in window, which only the owner opens.
+- It shows nothing on the screen but the sign-in window, which only the owner opens: the site's
+  sign-in page, or, for a key, a small window the key is typed or pasted into. The key is kept
+  encrypted in the runner's data folder, handed only to the cases that run signed in, and never
+  shown, printed or written as itself. Signing out removes it.
 - It refuses to start for a build whose budget of live requests is spent, or beside an app that
   isn't built.
 - It chooses no settings yet. A case that names settings is asked there once a host lets a

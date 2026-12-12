@@ -8,13 +8,13 @@ import { join } from 'node:path';
 import { ROOT } from './build.ts';
 import { caseFaults, stable } from './cases.ts';
 import {
-  CODES, bucketInterval, declaredHosts, givenBy, givenByChapter, manifestFaults, matchMoved, paceOf, pageKey, pattern, refFault, shortIdFault,
-  type Chapter, type Item, type Json, type Manifest, type Moved,
+  CODES, bucketFits, bucketInterval, declaredHosts, givenBy, givenByChapter, manifestFaults, matchMoved, paceOf, pageKey, refFault, shortIdFault,
+  type Chapter, type How, type Item, type Json, type Manifest, type Moved,
 } from './host.ts';
 import { DECLARABLE } from '../lib/words.ts';
 import type { Package } from './store.ts';
 import type { Asked, Case, Loaded, Output, PictureSeen, Ran } from './replay/shapes.ts';
-import { requestKey } from './replay/shapes.ts';
+import { PICTURE_AWAY, declaredHeaders, picturesAway, requestKey, waitsForOwner } from './replay/shapes.ts';
 
 export interface Point { id: string; of: 'source' | 'library' | 'host'; owed?: 'required' | 'where' | 'series' | 'works' | 'existing' | 'family'; proof: string[]; words: string }
 export interface Verdict { is: 'pass' | 'fail' | 'untested' | 'n/a'; why?: string; evidence?: string }
@@ -40,10 +40,16 @@ export interface Evidence {
 }
 
 /**
- * What people's galleries carry today, by the key they carry (`today.json`): the site's home, and one stored
- * page's key with the ref and the page it is of. Read from today's code, never written by a source's author.
+ * What people's galleries carry today, by the key they carry (`today.json`): the site's home, one stored page's key
+ * with the ref and the page it is of (and the values its gallery keeps that the key holds, by their names in `extra`),
+ * and the form of a stored chapter's ref (a regular expression a ref fits whole). Read from today's code, never
+ * written by a source's author.
  */
-export interface Today { home: string; page?: { of: 'item' | 'chapter'; ref: string; n: number; ext: string; key: string } }
+export interface Today {
+  home: string;
+  page?: { of: 'item' | 'chapter'; ref: string; n: number; ext: string; key: string; extra?: Record<string, Json> };
+  chapter?: string;
+}
 export const todays = (): Record<string, Today> => (existsSync(join(ROOT, 'today.json')) ? JSON.parse(readFileSync(join(ROOT, 'today.json'), 'utf8')) as Record<string, Today> : {});
 const homeOf = (address: unknown) => (typeof address === 'string' ? URL.parse(address)?.hostname.replace(/^www\./, '') : undefined);
 
@@ -59,7 +65,11 @@ const sameRequest = (a: Asked) => requestKey(a);
 export function verdicts(e: Evidence): Record<string, Verdict> {
   const { pkg: { manifest, cases, family }, out } = e;
   const ran = new Map(out.ran.map((r) => [r.name, r]));
-  const done = cases.flatMap((c) => { const r = ran.get(c.name); return r ? [{ c, r, faults: caseFaults(c, r, e.answers.get(c.name)) }] : []; });
+  // (A case that waits for the owner to sign in was never recorded, and proves nothing yet. One that asks for a recorded
+  // picture that isn't on this computer proves nothing here until it's recorded again.)
+  const away = picturesAway(cases, e.recordings);
+  const awayOf = (ids: string[]) => (ids.length ? `${PICTURE_AWAY}: ${ids.join(', ')} ${ids.length === 1 ? 'asks' : 'ask'} for it, and ${ids.length === 1 ? 'runs' : 'run'} once recorded again` : null);
+  const done = cases.filter((c) => !waitsForOwner(c) && !away.includes(c.name)).flatMap((c) => { const r = ran.get(c.name); return r ? [{ c, r, faults: caseFaults(c, r, e.answers.get(c.name)) }] : []; });
   const answered = done.filter(({ r }) => !r.error);
   const of = (...calls: string[]) => answered.filter(({ c }) => calls.includes(c.call));
   // Every item and card an answer held, and every chapter.
@@ -82,6 +92,7 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
     return faults.length ? failed(faults.slice(0, 3).join('; ')) : pass;
   };
   // A site people already have galleries from: by its key, or by its home, so a new id for it is caught (S9.1).
+  const noPicture = awayOf(cases.filter((c) => away.includes(c.name) && (c.call === 'page' || c.call === 'cover')).map((c) => c.name)) ?? 'no case answers a picture yet';
   const was = Object.entries(e.today).find(([key, today]) => key === manifest.id || today.home === homeOf(manifest.home));
   const existing = was !== undefined;
 
@@ -180,8 +191,8 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
     'S4.3': () => {
       const byName = new Map(e.recordings.map((r) => [r.name, r]));
       return each(done.flatMap(({ c, r }) => r.asked.map((a) => ({ a, name: c.name }))).filter(({ a }) => a.recording), 'no case asks anything yet', ({ a, name }) => {
-        const recorded = byName.get(a.recording!)?.request.headers ?? {};
-        const now = { ...a.headers, ...(a.referer ? { referer: a.referer } : {}), ...(a.origin ? { origin: a.origin } : {}) };
+        const recorded = declaredHeaders(byName.get(a.recording!)?.request.headers ?? {}, manifest);
+        const now = declaredHeaders({ ...a.headers, ...(a.referer ? { referer: a.referer } : {}), ...(a.origin ? { origin: a.origin } : {}) }, manifest);
         return stable(recorded) === stable(now) ? null : `${name}: ${new URL(a.url).host} is now sent ${JSON.stringify(now)}, and was recorded with ${JSON.stringify(recorded)}. Record it again`;
       });
     },
@@ -194,31 +205,45 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
     }),
     'S6.1': () => {
       const byName = new Map(e.recordings.map((r) => [r.name, r]));
-      return each(of('page', 'cover'), 'no case answers a picture yet', ({ c, r }) => {
+      return each(of('page', 'cover'), noPicture, ({ c, r }) => {
         const picture = r.value as unknown as PictureSeen;
         const from = [...r.asked].reverse().find((a) => a.picture && a.recording);
         return !from ? `${c.name} answered a picture it never fetched` : picture.sha256 !== sha256(byName.get(from.recording!)!.bytes) ? `${c.name}: the picture isn't the one served, byte for byte` : null;
       });
     },
-    'S6.3': () => each(of('page', 'cover'), 'no case answers a picture yet', ({ c, r }) => ((r.value as unknown as PictureSeen).type === 'image/jxl' ? `${c.name} answers a JXL` : null)),
+    'S6.3': () => each(of('page', 'cover'), noPicture, ({ c, r }) => ((r.value as unknown as PictureSeen).type === 'image/jxl' ? `${c.name} answers a JXL` : null)),
     'S8.2': () => {
       const pace = paceOf(manifest.pace);
-      const buckets = (manifest.buckets ?? []).map((bucket) => { const cut = bucket.match.indexOf('/'); return { host: pattern(cut < 0 ? bucket.match : bucket.match.slice(0, cut)), path: cut < 0 ? '/' : bucket.match.slice(cut), interval: bucketInterval(bucket), match: bucket.match }; });
+      // A request is held by the first bucket it fits, as the library holds it.
+      const buckets = (manifest.buckets ?? []).map((bucket) => ({
+        fits: bucketFits(bucket), interval: bucketInterval(bucket), name: [bucket.method, bucket.match, bucket.path && `(${bucket.path})`].filter(Boolean).join(' '),
+      }));
+      const bucketOf = (a: Asked) => buckets.findIndex((bucket) => bucket.fits(new URL(a.url), a.method));
       return each(done.filter(({ r }) => r.asked.length), 'no case asks anything yet', ({ c, r }) => {
         const texts = r.asked.filter((a) => !a.picture);
         for (let i = 1; i < texts.length; i++) if (texts[i]!.at - texts[i - 1]!.at < pace.interval) return `${c.name}: two requests ${texts[i]!.at - texts[i - 1]!.at} ms apart, where the pace says ${pace.interval}`;
-        for (const bucket of buckets) {
-          const fits = r.asked.filter((a) => { const url = new URL(a.url); return bucket.host.fits(url.hostname, url.port) && url.pathname.startsWith(bucket.path); });
-          for (let i = 1; i < fits.length; i++) if (fits[i]!.at - fits[i - 1]!.at < bucket.interval) return `${c.name}: two requests to ${bucket.match} ${fits[i]!.at - fits[i - 1]!.at} ms apart, where its bucket says ${bucket.interval}`;
+        for (const [at, bucket] of buckets.entries()) {
+          const fits = r.asked.filter((a) => bucketOf(a) === at);
+          for (let i = 1; i < fits.length; i++) if (fits[i]!.at - fits[i - 1]!.at < bucket.interval) return `${c.name}: two requests to ${bucket.name} ${fits[i]!.at - fits[i - 1]!.at} ms apart, where its bucket says ${bucket.interval}`;
         }
         return null;
       });
     },
     'S9.1': () => (was![0] === manifest.id ? pass : failed(`people's galleries from ${was![1].home} carry the key "${was![0]}", and this package's id is "${manifest.id}"`)),
+    // Every chapter ref an answer gives is of the form today's chapters are kept under (`today.json`).
+    'S9.2': () => {
+      if (!chapters.length) return manifest.kind === 'works' ? pass : none('no case answers a chapter yet');
+      const form = was![1].chapter;
+      if (!form) return none('`today.json` has no form of a stored chapter\'s ref for it yet');
+      const fits = new RegExp(`^(?:${form})$`);
+      return each(chapters, '', (ch) => (fits.test(ch.ref) ? null : `the chapter ref "${ch.ref}" isn't of the form today's chapters are kept under (${form})`));
+    },
     // A match moved answers is found in its series' chapter list, as the cases that list that series recorded it.
+    // `null` is for a ref that is today's already: one the cases' answers give. An older form always moves.
     'S9.3': () => each(of('moved'), 'no case asks moved yet', ({ c, r }) => {
       const to = r.value as Moved | null;
-      if (to === null || typeof to === 'string') return null;
+      if (to === null) return items.some((i) => i.ref === c.args[0]) || chapters.some((ch) => ch.ref === c.args[0]) ? null : `${c.name} answers \`null\` for "${String(c.args[0])}", a ref no case's answer gives`;
+      if (typeof to === 'string') return null;
       const listed = answered.flatMap(({ c: other, r: got }): Chapter[] => (other.call === 'chapters' && other.args[0] === to.series ? (got.value as unknown as { items: Chapter[] }).items
         : other.call === 'item' && (got.value as unknown as Item).ref === to.series ? (got.value as unknown as Item).chapters ?? [] : []));
       if (!listed.length) return `${c.name} answers a match in "${to.series}", and no case lists that series' chapters`;
@@ -229,7 +254,10 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       if (!page) return none('`today.json` has no stored page\'s key for it yet');
       const rule = page.of === 'chapter' ? manifest.refs.chapter : manifest.refs.item;
       if (!rule) return failed(`today's pages are a ${page.of}'s, and the manifest has no ref rule for one`);
-      const key = pageKey(manifest, rule, page.ref, page.n, page.ext);
+      const named = (manifest.continuity?.pageKey ?? '').match(/\{extra\.[^}:]+/g)?.map((hole) => hole.slice(7)) ?? [];
+      const lacking = named.filter((name) => page.extra?.[name] === undefined);
+      if (lacking.length) return none(`the key names what the gallery keeps (${lacking.map((name) => `extra.${name}`).join(', ')}), and \`today.json\`'s stored page gives no such value yet`);
+      const key = pageKey(manifest, rule, page.ref, page.n, page.ext, page.extra);
       return key === page.key ? pass : failed(`page ${page.n} of "${page.ref}" is stored today as ${page.key}, and this package would look for ${key}`);
     },
     'S8.4': () => {
@@ -256,6 +284,10 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
     tester: (id) => { try { return tester[id]?.() ?? none('the tester has no check for it'); } catch (thrown) { return none(`it couldn't be checked: ${thrown instanceof Error ? thrown.message : String(thrown)}`); } },
     case: (id) => {
       const offered = done.filter(({ c }) => c.proves?.includes(id));
+      const waits = cases.filter((c) => waitsForOwner(c) && c.proves?.includes(id)).map((c) => c.name);
+      if (!offered.length && waits.length) return none(`${signInWait(manifest)}: ${waits.join(', ')} ${waits.length === 1 ? 'runs' : 'run'} signed in, and ${waits.length === 1 ? 'is' : 'are'} recorded once they have`);
+      const lost = awayOf(cases.filter((c) => away.includes(c.name) && c.proves?.includes(id)).map((c) => c.name));
+      if (!offered.length && lost) return none(lost);
       if (!offered.length) return none('no case is offered as its proof (`proves`)');
       const broken = offered.find(({ faults }) => faults.length);
       return broken ? failed(`${broken.c.name}: ${broken.faults[0]}`) : pass;
@@ -282,6 +314,9 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
   return all;
 }
 
+/** What a case that runs signed in waits for: the owner's key, or their sign-in in the site's window. */
+export const signInWait = (m: Pick<Manifest, 'auth'>): string => (m.auth?.kind === 'key' ? 'waits for the owner\'s key' : 'waits for the owner to sign in');
+
 /** What waits for the owner before a release (tester.md, Verdicts): each needs their word in `accepted.json`. What looks carried from a site's client is listed by `check`, and waits for no one (S5.2). */
 export function waiting(e: Evidence, all: Record<string, Verdict>): string[] {
   const list = points();
@@ -298,6 +333,10 @@ export function waiting(e: Evidence, all: Record<string, Verdict>): string[] {
       const how = args(c, 2) as { filters?: Record<string, unknown> } | undefined;
       return (c.call === 'list' || c.call === 'search') && how?.filters?.[f.id] !== undefined;
     })).map((f): [string, string] => [`filter:${f.id}`, `the filter "${f.id}" is declared and no case chooses it`]),
+    ...(manifest.search?.people ?? []).filter((role) => !proved.some((c) => c.call === 'search' && (args(c, 2) as How | undefined)?.people?.some((p) => p.role === role)))
+      .map((role): [string, string] => [`person:${role}`, `a search by a person in the role "${role}" is declared and no case asks it`]),
+    ...(manifest.search?.languages?.length && !proved.some((c) => c.call === 'search' && (args(c, 2) as How | undefined)?.language !== undefined)
+      ? [['language', 'a search by a language is declared and no case asks it'] as [string, string]] : []),
     ...(manifest.search?.sorts ?? []).slice(1).map((sort) => (typeof sort === 'string' ? sort : (sort as { id: string }).id))
       .filter((id) => !proved.some((c) => (c.call === 'search' || c.call === 'list') && (args(c, 2) as { sort?: unknown } | undefined)?.sort === id))
       .map((id): [string, string] => [`sort:${id}`, `the order "${id}" is declared and no case asks it`]),

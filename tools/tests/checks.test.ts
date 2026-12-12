@@ -43,7 +43,7 @@ async function evidence(more: Case[] = [], m: Manifest = manifest): Promise<Evid
   const [boot, source] = await Promise.all([bootScript(), sourceScript(dir)]);
   const all = [...cases, ...more];
   const out = await withBrowser((run) => run({ mode: 'replay', boot, source, manifest: m, recordings, exchanges: [], cases: all }));
-  return { pkg: { id: 'example', dir, manifest: m, cases: all, recordings: '' }, out, answers, recordings, lint: [], others: [], accepted: [], today: {} };
+  return { pkg: { id: 'example', dir, manifest: m, cases: all, recordings: '', pictures: '' }, out, answers, recordings, lint: [], others: [], accepted: [], today: {} };
 }
 
 test('one verdict per point of the spec: what the cases prove passes, what nothing proves is untested', async () => {
@@ -58,6 +58,15 @@ test('one verdict per point of the spec: what the cases prove passes, what nothi
   assert.deepEqual([is('S9.1'), is('S10.1'), all['S9.1']!.why], ['n/a', 'n/a', 'no one has galleries from it yet']);
   assert.equal(Object.keys(all).length, 74, 'every point a source owes has a verdict');
   assert.deepEqual(waiting(e, all), []);
+});
+
+test('a case that asks for a recorded picture not on this computer proves nothing, and its points say why', async () => {
+  const e = await evidence();
+  const request = { method: 'GET' as const, url: 'https://a.cdn.example.net/a1/cover.png', headers: {} };
+  e.recordings = [...e.recordings, { request, answer: { status: 200, url: request.url, headers: {}, picture: { type: 'image/png', size: 900, sha256: '0'.repeat(64) } }, at: '2026-03-04T05:06:07.000Z', name: nameOf(request), bytes: '', missing: true }];
+  e.pkg.cases = [...e.pkg.cases, { name: 'cover-a1', call: 'cover', args: ['a1'], asks: [nameOf(request)], gives: 'x', proves: ['S2.6'] }];
+  const all = verdicts(e);
+  for (const id of ['S2.6', 'S6.1']) assert.deepEqual([all[id]!.is, all[id]!.why], ['untested', 'the recorded picture isn\'t on this computer: cover-a1 asks for it, and runs once recorded again'], id);
 });
 
 test('S9 a site people already have galleries from is known by its key or its home, and held to both', async () => {
@@ -75,7 +84,53 @@ test('S9 a site people already have galleries from is known by its key or its ho
   assert.deepEqual([verdicts(e)['S9.4']!.is, verdicts(e)['S9.4']!.why], ['untested', '`today.json` has no stored page\'s key for it yet']);
 });
 
-test('S9.3 a match moved answers is held to its series\' chapter list, as the cases recorded it', async () => {
+test('S8.2 a request is held to the first bucket its method and path fit', async () => {
+  const e = await evidence();
+  const basis = { from: 'published', url: 'https://example.org/limits' } as const;
+  e.pkg.manifest = { ...manifest, pace: { interval: 0, basis }, buckets: [
+    { match: 'api.example.org/list/', method: 'POST', path: '/list/{kind}/download', perMinute: 2, basis },
+    { match: 'api.example.org/list/', perMinute: 20, basis },
+  ] };
+  const run = e.out.ran.find((r) => r.name === 'list-1')!;
+  const asked = (method: 'GET' | 'POST', path: string, at: number) => ({ ...run.asked[0]!, method, url: `https://api.example.org${path}`, at });
+  run.asked = [asked('GET', '/list/popular', 0), asked('POST', '/list/popular/download', 1000), asked('GET', '/list/popular', 3000)];
+  assert.equal(verdicts(e)['S8.2']!.is, 'pass', verdicts(e)['S8.2']!.why);
+  run.asked = [asked('POST', '/list/popular/download', 0), asked('POST', '/list/popular/download', 3000)];
+  assert.equal(verdicts(e)['S8.2']!.why, 'list-1: two requests to POST api.example.org/list/ (/list/{kind}/download) 3000 ms apart, where its bucket says 30000');
+});
+
+test('S9.4 a key that names what the gallery keeps is made with the value today.json gives for it', async () => {
+  const e = await evidence();
+  e.pkg.manifest = { ...manifest, id: 'example.org', continuity: { pageKey: 'https://img.example.org/g/{extra.media_id}/{n}.{ext}' } };
+  const page = { of: 'item' as const, ref: 'a1', n: 1, ext: 'png', key: 'https://img.example.org/g/987/1.png' };
+  const s94 = () => verdicts(e)['S9.4']!;
+  e.today = { 'example.org': { home: 'example.org', page } };
+  assert.deepEqual([s94().is, s94().why], ['untested', 'the key names what the gallery keeps (extra.media_id), and `today.json`\'s stored page gives no such value yet']);
+  e.today = { 'example.org': { home: 'example.org', page: { ...page, extra: { media_id: '987' } } } };
+  assert.equal(s94().is, 'pass', s94().why);
+  e.today = { 'example.org': { home: 'example.org', page: { ...page, extra: { media_id: '986' } } } };
+  assert.match(s94().why!, /stored today as https:\/\/img\.example\.org\/g\/987\/1\.png, and this package would look for https:\/\/img\.example\.org\/g\/986\/1\.png/);
+});
+
+test('S9.2 every chapter ref an answer gives is of the form today\'s chapters are kept under', async () => {
+  const e = await evidence();
+  e.today = { example: { home: 'example.org' } };
+  e.pkg.cases = e.pkg.cases.map((c) => (c.name === 'item' ? { ...c, proves: ['S9.2'] } : c));
+  const s92 = () => verdicts(e)['S9.2']!;
+  assert.deepEqual([s92().is, s92().why], ['untested', 'no case answers a chapter yet']);
+  const value = { items: [{ ref: 's1~a7', number: 1 }, { ref: 's1~12', number: 2 }], next: null };
+  const outcome = { value, asked: [], exchanged: [], told: [] };
+  e.pkg.cases = [...e.pkg.cases, { name: 'chapters-s1', call: 'chapters', args: ['s1', null], asks: [], gives: 'x' }];
+  e.answers.set('chapters-s1', value);
+  e.out.ran = [...e.out.ran, { name: 'chapters-s1', ...outcome, again: outcome, findings: [], refs: [], traffic: [] }];
+  assert.deepEqual([s92().is, s92().why], ['untested', '`today.json` has no form of a stored chapter\'s ref for it yet'], 'the case alone proves no chapter ref');
+  e.today.example!.chapter = '[a-z0-9]+~[a-z0-9]*[a-z][a-z0-9]*';
+  assert.deepEqual([s92().is, s92().why], ['fail', 'the chapter ref "s1~12" isn\'t of the form today\'s chapters are kept under ([a-z0-9]+~[a-z0-9]*[a-z][a-z0-9]*)'], 'a ref is held to the form whole');
+  e.today.example!.chapter = '[a-z0-9]+~[a-z0-9]+';
+  assert.equal(s92().is, 'pass', s92().why);
+});
+
+test('S9.3 a match moved answers is held to its series\' chapter list, as the cases recorded it, and `null` is for today\'s refs alone', async () => {
   const e = await evidence();
   e.today = { example: { home: 'example.org' } };
   const ran = (name: string, value: Json): Ran => {
@@ -92,6 +147,11 @@ test('S9.3 a match moved answers is held to its series\' chapter list, as the ca
   assert.deepEqual([s93().is, s93().why], ['fail', 'moved-old answers a match in "s1", and no case lists that series\' chapters']);
   add('chapters-s1', 'chapters', ['s1', null], { items: [{ ref: 's1~a', number: 1, language: 'en' }, { ref: 's1~b', number: 2, language: 'en' }], next: null });
   assert.equal(s93().is, 'pass', s93().why);
+  add('moved-own', 'moved', ['s1~b', { titleHid: 's1' }], null, ['S9.3']);
+  assert.equal(s93().is, 'pass', `a ref an answer gives is today's, and stays: ${s93().why}`);
+  add('moved-lost', 'moved', ['4569', { titleHid: 's1' }], null);
+  assert.deepEqual([s93().is, s93().why], ['fail', 'moved-lost answers `null` for "4569", a ref no case\'s answer gives'], 'an older form always moves');
+  e.pkg.cases = e.pkg.cases.filter((c) => c.name !== 'moved-lost');
   add('moved-none', 'moved', ['4568', { titleHid: 's1' }], { series: 's1', match: { number: 2, language: 'fr' } });
   assert.deepEqual([s93().is, s93().why], ['fail', 'moved-none\'s match finds no chapter in "s1" as its cases recorded it']);
 });
@@ -113,4 +173,26 @@ test('a source that keeps something between calls, a case that proves a point, a
   assert.deepEqual(waiting(e, all), ['the list "never-asked" is declared and no case asks it'], 'a declaration no case proves waits for the owner');
   e.accepted = ['S3.9', 'list:never-asked'];
   assert.deepEqual(waiting(e, all), []);
+});
+
+test('a search by a person in a role, or by a language, declared and asked by no case waits for the owner', async () => {
+  const e = await evidence();
+  const all = verdicts(e);
+  e.pkg.manifest = { ...manifest, search: { people: ['art', 'story'], languages: ['en'] } };
+  e.pkg.cases = [...e.pkg.cases, { name: 'by-artist', call: 'search', args: ['', null, { people: [{ name: 'someone', role: 'art' }] }], asks: [] }];
+  assert.deepEqual(waiting(e, all), ['a search by a person in the role "story" is declared and no case asks it', 'a search by a language is declared and no case asks it']);
+  e.accepted = ['person:story', 'language'];
+  assert.deepEqual(waiting(e, all), []);
+});
+
+test('a case that runs signed in and was never recorded waits for the owner: the points it proves are untested, and say so', async () => {
+  const e = await evidence();
+  const waits: Case = { name: 'account', call: 'account', args: [], asks: [], proves: ['S7.2'], signedIn: true };
+  e.pkg.cases = [...e.pkg.cases, waits];
+  e.pkg.manifest = { ...manifest, settings: [{ id: 'key', name: 'API key', kind: 'secret' }], auth: { kind: 'key', unlocks: ['archive'], key: { setting: 'key', header: 'authorization', on: ['api.example.org'] } } };
+  assert.deepEqual(verdicts(e)['S7.2'], { is: 'untested', why: 'waits for the owner\'s key: account runs signed in, and is recorded once they have' });
+  e.pkg.manifest = { ...e.pkg.manifest, auth: { kind: 'window', unlocks: ['adult'], page: 'https://example.org/login', cookies: ['example.org'] } };
+  assert.match(verdicts(e)['S7.2']!.why!, /^waits for the owner to sign in: account/);
+  e.pkg.cases = [...e.pkg.cases.filter((c) => c !== waits), { ...waits, asks: [], throws: 'sign-in' }];
+  assert.equal(verdicts(e)['S7.2']!.why, 'no case is offered as its proof (`proves`)', 'once recorded it runs as any case (here it never ran)');
 });

@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://ltn.gold-usergeneratedcontent.net/group/popular/today/tatsuwa%20no%20sato-all.nozomi",
+    "headers": {
+      "range": "bytes=0-99",
+      "referer": "https://hitomi.la/"
+    }
+  },
+  "answer": {
+    "status": 206,
+    "url": "https://ltn.gold-usergeneratedcontent.net/group/popular/today/tatsuwa%20no%20sato-all.nozomi",
+    "headers": {
+      "content-type": "application/x-nozomi",
+      "content-length": "100",
+      "content-range": "bytes 0-99/124"
+    },
+    "body": "get-ltn-gold-usergeneratedcontent-net-group-popular-today-tatsuw-1bb3c739.bin"
+  },
+  "at": "2026-12-12T01:37:26.882Z"
+}

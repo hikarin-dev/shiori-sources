@@ -2,15 +2,27 @@
 // page in the browser, the checks in Node) read these, and nothing else crosses between them.
 import type { Finding, Json, Manifest, TrafficEntry } from '../host.ts';
 
-/** A fact about a site: a request, and what the site answered (tester.md, Recordings). */
+/**
+ * A fact about a site: a request, and what the site answered (tester.md, Recordings). A text body is the file beside it
+ * (`body`); a picture is kept outside git, in the pictures' store on this computer, and named by what it was (`picture`).
+ */
 export interface Recording {
   request: { method: 'GET' | 'POST'; url: string; body?: string; headers: Record<string, string> };
-  answer: { status: number; url: string; headers: Record<string, string>; body: string };
+  answer: { status: number; url: string; headers: Record<string, string>; body?: string; picture?: RecordedPicture };
   at: string;
   signedIn?: true;
 }
-/** A recording as a run carries it: its name in the store, and its body's bytes in base64. */
-export interface Loaded extends Recording { name: string; bytes: string }
+/** A picture an answer carried: its type, its length in bytes, its hash (its name in the store), and its size where it says one. */
+export interface RecordedPicture { type: string; size: number; sha256: string; width?: number; height?: number }
+/** A recording as a run carries it: its name in the store, and its body's bytes in base64. `missing`: its picture isn't on this computer. */
+export interface Loaded extends Recording { name: string; bytes: string; missing?: true }
+/** Why a case that asks for a picture not on this computer is left out of a run. */
+export const PICTURE_AWAY = 'the recorded picture isn\'t on this computer';
+/** The cases that ask for a recorded picture that isn't on this computer: none runs until it's recorded again. */
+export function picturesAway(cases: Pick<Case, 'name' | 'asks'>[], recordings: Loaded[]): string[] {
+  const away = new Set(recordings.filter((r) => r.missing).map((r) => r.name));
+  return cases.filter((c) => c.asks.some((name) => away.has(name))).map((c) => c.name);
+}
 
 /** An exchange with a site page, recorded the same way (tester.md, Recordings): what was sent, and what came back. */
 export interface Exchange {
@@ -20,14 +32,31 @@ export interface Exchange {
 }
 /** An exchange as a run carries it: its name in the store. */
 export interface LoadedExchange extends Exchange { name: string }
+/** What stands for the person's key wherever a recording's request carried it (and what replay hands a signed-in case). */
+export const KEY = '<key>';
 /**
- * What a recording is found by: the method, the address, the body, and the part of the file a ranged read asks
- * for (`range`, the one header a source sets that changes the answer). Without a range, as it always was.
+ * What a recording is found by: the method, the address, the body, the part of the file a ranged read asks for
+ * (`range`, the one header a source sets that changes the answer), and whether a header carried the key: asked with
+ * the key, a request is another than without (a key sent as a parameter is in the address already). Without a range
+ * or a key, as it always was.
  */
 export function requestKey(r: { method: string; url: string; body?: string; headers?: Record<string, string> }): string {
   const range = Object.entries(r.headers ?? {}).find(([name]) => name.toLowerCase() === 'range')?.[1];
-  return `${r.method} ${r.url}\n${r.body ?? ''}${range ? `\nrange: ${range}` : ''}`;
+  const keyed = Object.values(r.headers ?? {}).some((value) => value.includes(KEY));
+  return `${r.method} ${r.url}\n${r.body ?? ''}${range ? `\nrange: ${range}` : ''}${keyed ? '\nwith the key' : ''}`;
 }
+/**
+ * The headers a recording keeps as placeholders for what the host attaches by itself: the app's name (`<client>`, where
+ * a host's rule says `as: client`), the session's cookies (`<session>`) and the person's key (`<key>`). They're shown,
+ * and S4.3 holds the rest to the manifest: replay attaches no key, and a recording made before these were kept has none.
+ */
+export const attachedHeaders = (manifest: Pick<Manifest, 'auth'>): string[] => ['user-agent', 'cookie', ...(manifest.auth?.key?.header ? [manifest.auth.key.header] : [])];
+/** A recording's request headers without those the host attaches by itself (`attachedHeaders`). */
+export const declaredHeaders = (headers: Record<string, string>, manifest: Pick<Manifest, 'auth'>): Record<string, string> => {
+  const attached = attachedHeaders(manifest);
+  return Object.fromEntries(Object.entries(headers).filter(([name]) => !attached.includes(name)));
+};
+
 /** What a run looks an exchange up by: the page, the route and the value, as a request is by what it asks. */
 export const exchangeKey = (e: Exchange['exchange']): string => JSON.stringify([e.page, e.route, e.value ?? null]);
 
@@ -36,7 +65,14 @@ export interface Case {
   name: string; call: string; args: Json[]; asks: string[]; gives?: string; throws?: string; proves?: string[];
   /** What the person chose, by setting, for this case. A setting it doesn't name has its default. */
   settings?: Record<string, Json>;
+  /**
+   * It needs the person signed in: it's recorded and asked of the site only once the owner has signed in, and it alone
+   * is handed the key. Until it's recorded (no `gives`, no `throws`), it waits for the owner (waitsForOwner).
+   */
+  signedIn?: true;
 }
+/** A case that needs the owner signed in and was never recorded: nothing proves it until they have. */
+export const waitsForOwner = (c: Pick<Case, 'signedIn' | 'gives' | 'throws'>): boolean => !!c.signedIn && !c.gives && !c.throws;
 
 export interface Input {
   /** Answered from the recordings on a clock of the tester's own. */

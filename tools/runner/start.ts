@@ -2,12 +2,15 @@
 // (main.ts) run by the app's own Electron for one job, and stopped. It builds the package's working folder (as the
 // desktop host reads one), writes the job, starts Electron, waits for its result, and ends it with everything it
 // started, whether the job is done, fails, runs past its time or the tools are interrupted. A build whose budget of
-// live requests is spent, or an app that isn't built, is refused here, before anything starts.
+// live requests is spent, or an app that isn't built, is refused here, before anything starts. A case that runs
+// signed in, of a source whose sign-in is a key, waits until the owner has entered the key (`sign-in`): it is left out
+// of the run, and said to wait.
 import { spawn, spawnSync, type ChildProcess } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { join } from 'node:path';
 import { builtSite } from '../../../build/built.mjs';
+import { KEYS, forgetKeys, hasKey } from '../../../desktop/source-library/keys.ts';
 import { windowSignIn } from '../../../desktop/source-library/packages.ts';
 import { ROOT, pageScriptOf, runnerScript, sourceScript } from '../build.ts';
 import { budget, spent, type Package } from '../store.ts';
@@ -43,16 +46,39 @@ export async function develop(pkg: Package, mode: 'record' | 'live', cases: Case
   if (spent(pkg.recordings) >= budget(pkg.recordings)) throw new Error(`the budget of ${budget(pkg.recordings)} live requests is spent: only the owner raises it`);
   const chosen = cases.filter((c) => c.settings && Object.keys(c.settings).length);
   if (chosen.length) throw new Error(`the host's runner chooses no setting, so a case that names settings can't run in it yet: ${chosen.map((c) => c.name).join(', ')}`);
-  const result = await run(pkg, mode, cases, { timeout: LONGEST, ...o });
+  const waiting = cases.filter((c) => c.signedIn && pkg.manifest.auth?.kind === 'key' && !keyKept(pkg, o)).map((c) => c.name);
+  const running = cases.filter((c) => !waiting.includes(c.name));
+  if (!running.length) throw new Error(`${waiting.join(', ')} ${waiting.length === 1 ? 'runs' : 'run'} signed in, and the owner hasn't entered the key yet (npm run sources -- sign-in ${pkg.id})`);
+  const result = await run(pkg, mode, running, { timeout: LONGEST, ...o });
   if (result.failed) throw new Error(result.failed);
-  return result;
+  return { ...result, ...(waiting.length ? { waiting } : {}) };
 }
 
-/** Opens the package's sign-in window, for the owner to sign in there; resolves once it is closed. */
-export async function signIn(pkg: Package, o: Start = {}): Promise<void> {
-  if (!windowSignIn(pkg.manifest)) throw new Error('the package has no sign-in in a window (`auth` of the kind "window", its cookies within its hosts)');
+/** Where the runner keeps the keys the owner entered. */
+const keysIn = (o: Start) => join(o.data ?? DATA, 'profile', KEYS);
+/** Whether the owner has entered the key of `pkg`'s sign-in by a key. */
+export const keyKept = (pkg: Package, o: Start = {}): boolean => {
+  const setting = pkg.manifest.auth?.kind === 'key' ? pkg.manifest.auth.key?.setting : undefined;
+  return setting !== undefined && hasKey(keysIn(o), pkg.id, setting);
+};
+
+/**
+ * The owner signs in: the package's sign-in window, on the runner's own session, for a sign-in in a window; for one by a
+ * key, the window the key is entered in, which keeps it encrypted in the runner's profile. Resolves once the window is
+ * closed: `kept` where a key was entered and kept.
+ */
+export async function signIn(pkg: Package, o: Start = {}): Promise<{ kept?: boolean }> {
+  const auth = pkg.manifest.auth;
+  if (auth?.kind === 'key' ? !auth.key : !windowSignIn(pkg.manifest)) throw new Error('the package has no sign-in in a window (`auth` of the kind "window", its cookies within its hosts) or by a key (`auth.key`)');
   const result = await run(pkg, 'sign-in', [], o);
   if (result.failed) throw new Error(result.failed);
+  return auth?.kind === 'key' ? { kept: !!result.kept } : {};
+}
+
+/** Removes the key the owner entered for `pkg`, with no window. Whether there was one. */
+export function signOut(pkg: Package, o: Start = {}): boolean {
+  if (pkg.manifest.auth?.kind !== 'key') throw new Error('the package has no sign-in by a key: a sign-in in a window is the session\'s, and stays until the site ends it');
+  return forgetKeys(keysIn(o), pkg.id);
 }
 
 async function run(pkg: Package, mode: Job['mode'], cases: Case[], o: Start): Promise<Result> {
@@ -64,7 +90,7 @@ async function run(pkg: Package, mode: Job['mode'], cases: Case[], o: Start): Pr
   const jobFile = join(data, 'job.json');
   rmSync(result, { force: true });
   const job: Job = {
-    mode, id: pkg.id, manifest: pkg.manifest, working, recordings: pkg.recordings, profile: join(data, 'profile'), runner: await runnerScript(),
+    mode, id: pkg.id, manifest: pkg.manifest, working, recordings: pkg.recordings, pictures: pkg.pictures, profile: join(data, 'profile'), runner: await runnerScript(),
     cases, result, ...(o.prepare ? { prepare: o.prepare } : {}),
   };
   writeFileSync(jobFile, JSON.stringify(job));

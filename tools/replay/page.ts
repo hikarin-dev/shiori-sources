@@ -7,7 +7,7 @@ import {
   type Finding, type Incoming, type Item, type Json, type Outgoing, type Sender, type SourceHost, type TrafficEntry,
 } from '../host.ts';
 import { invoke, seen } from './calls.ts';
-import { exchangeKey, requestKey, type Asked, type Exchanged, type Input, type Loaded, type LoadedExchange, type Outcome, type Output, type Ran, type RefSeen } from './shapes.ts';
+import { KEY, exchangeKey, requestKey, type Asked, type Exchanged, type Input, type Loaded, type LoadedExchange, type Outcome, type Output, type Ran, type RefSeen } from './shapes.ts';
 
 type Port = Parameters<typeof Source.open>[1];
 const REFS = 12;   // refs of one answer the plain calls are tried on
@@ -55,7 +55,9 @@ async function run(input: Input): Promise<Output> {
     };
     const host: SourceHost = {
       sender, clock,
-      secret: async () => undefined,
+      // A case that runs signed in is handed the key as its recordings have it, "<key>", so a key sent as a parameter
+      // finds its recording; any other, none.
+      secret: async () => (c.signedIn ? KEY : undefined),
       arrange: async () => { throw new Error('this tester doesn\'t arrange pictures yet'); },
       // A site page's exchange is answered from its recording: no page exists here (requests.md, Site pages).
       async page(_id, name, route, value) {

@@ -54,7 +54,10 @@ source key `mangadex.org`, which is this package's id (S9.1).
 - **Descriptions are Markdown.** Links, emphasis, rules and headings are read into plain text.
 - **External chapters** (an `externalUrl` and no pages of its own) are listed with the lock `external`.
 - **Volumes.** A release with a volume number and no chapter number is a whole volume (`kind: 'volume'`),
-  as today's galleries treat it; it's listed after the chapters.
+  as today's galleries treat it; it's listed after the chapters. The site has no other mark of a volume
+  release. The one example found (case `chapters-volume`, Isekai Ojisan) is a collab special filed under
+  volume 0 with no chapter number: the feed gives it first (it's ordered by volume) and the source lists it
+  last, as "volume 0". No whole-volume release in English was found to record.
 - **The feed's `includeEmptyPages` and `includeExternalUrl` are three-way.** Left out, the feed gives every
   chapter; `1` gives the empty or external ones alone (seen in this build's first recordings, which listed
   nothing but external chapters), `0` leaves them out. The source leaves both out.

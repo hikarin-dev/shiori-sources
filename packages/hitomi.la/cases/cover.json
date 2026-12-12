@@ -1,0 +1,13 @@
+{
+  "call": "cover",
+  "args": [
+    {
+      "hash": "e0eecd7cd096ccec8a97cdc1f5f0fd90adc6d3543fb6caf907ae382cf7eb6244"
+    }
+  ],
+  "asks": [
+    "get-ltn-gold-usergeneratedcontent-net-gg-js-c7e976e1",
+    "get-btn-gold-usergeneratedcontent-net-webpbigtn-4-24-e0eecd7cd09-c3e503b7"
+  ],
+  "gives": "cover.answer.json"
+}

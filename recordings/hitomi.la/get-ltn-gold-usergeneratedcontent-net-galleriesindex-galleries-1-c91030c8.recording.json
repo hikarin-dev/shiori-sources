@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://ltn.gold-usergeneratedcontent.net/galleriesindex/galleries.1796971938.data",
+    "headers": {
+      "range": "bytes=806002544-806003303",
+      "referer": "https://hitomi.la/"
+    }
+  },
+  "answer": {
+    "status": 206,
+    "url": "https://ltn.gold-usergeneratedcontent.net/galleriesindex/galleries.1796971938.data",
+    "headers": {
+      "content-type": "application/octet-stream",
+      "content-length": "760",
+      "content-range": "bytes 806002544-806003303/2690793472"
+    },
+    "body": "get-ltn-gold-usergeneratedcontent-net-galleriesindex-galleries-1-c91030c8.bin"
+  },
+  "at": "2026-12-11T07:42:33.918Z"
+}

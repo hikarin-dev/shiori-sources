@@ -88,7 +88,8 @@ list's own answer carries. It needs `ref` and `title`.
   show and makes its own short title.
 - **`people` carry roles.** `story`, `art`, `author` (made it, with no more said), `original`
   (made the work this one is drawn from) and `translator`. A person the site gives no role has
-  none.
+  none. A search may find by a person in a role, and by a language
+  ([calls.md](calls.md), Lists and search).
 - **`tags` have kinds.** A source that knows a tag's kind says it. The app parses nothing out of
   a name.
 - **`category` says what kind of work it is or where it comes from.** There's no "webtoon"
@@ -153,7 +154,8 @@ once a source that offers them is installed: the source declares the word in its
 
 - **S2.5** A series lists every chapter the site lists, each with a ref of its own, no ref twice.
   Where a site keeps one series in many languages, the list is the chapters in the languages the
-  person chose (a setting of the source's), and all of them where they chose none.
+  person chose, and all of them where they chose none. The choice is the source's setting
+  `languages`, of the kind `many`, its options the languages' codes.
 - **S2.6** `number` is the site's own chapter number as a number, decimals kept. Where the site
   gives none and the name plainly holds one, the helper reads it from the name. Else it's left
   out.

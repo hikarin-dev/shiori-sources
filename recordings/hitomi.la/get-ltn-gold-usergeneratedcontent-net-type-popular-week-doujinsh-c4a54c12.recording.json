@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://ltn.gold-usergeneratedcontent.net/type/popular/week/doujinshi-english.nozomi",
+    "headers": {
+      "range": "bytes=0-99",
+      "referer": "https://hitomi.la/"
+    }
+  },
+  "answer": {
+    "status": 206,
+    "url": "https://ltn.gold-usergeneratedcontent.net/type/popular/week/doujinshi-english.nozomi",
+    "headers": {
+      "content-type": "application/x-nozomi",
+      "content-length": "100",
+      "content-range": "bytes 0-99/387552"
+    },
+    "body": "get-ltn-gold-usergeneratedcontent-net-type-popular-week-doujinsh-c4a54c12.bin"
+  },
+  "at": "2026-12-12T01:36:36.723Z"
+}

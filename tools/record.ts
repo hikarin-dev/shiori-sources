@@ -6,6 +6,11 @@
 // no site's answer behind it (its code threw, or what it answered didn't fit the model) isn't written: the case is
 // left as it was, and the run says so. Where a site's answer truly is what the source can't read, its author
 // writes `throws` by hand.
+//
+// A case that runs signed in (`signedIn`) is recorded only once the owner has signed in, and its recordings say so.
+// Where it asks whose account it is, the name the site gave is written as "<account>" in its recordings and its answer,
+// as a token is: no one's name stays here.
+import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { manifestFaults } from './host.ts';
 import { develop, type Start } from './runner/start.ts';
@@ -25,7 +30,9 @@ export async function record(pkg: Package, names: string[], o: Start = {}): Prom
   const dir = join(pkg.dir, 'cases');
   const unwritten: { name: string; why: string }[] = [];
   for (const ran of result.ran) {
-    const { gives: _gives, throws: _throws, ...kept } = cases.find((c) => c.name === ran.name)!;
+    const c = cases.find((one) => one.name === ran.name)!;
+    const { gives: _gives, throws: _throws, ...kept } = c;
+    if (c.signedIn && c.call === 'account') anonymous(pkg.recordings, ran);
     if (ran.error && ownFault(ran.error)) unwritten.push({ name: ran.name, why: `the source failed in its own code, not on a site's answer: ${ran.error.message}` });
     else if (ran.error) writeCase(dir, { ...kept, asks: ran.asks, throws: ran.error.code });
     else {
@@ -35,3 +42,28 @@ export async function record(pkg: Package, names: string[], o: Start = {}): Prom
   }
   return { ...result, unwritten };
 }
+
+/** The account name a signed-in `account` case answered, written as "<account>" in the bodies of the recordings it asked, and in its answer. */
+export function anonymous(dir: string, ran: Ran): void {
+  const name = (ran.value as { name?: unknown } | null | undefined)?.name;
+  if (typeof name !== 'string' || !name || name === ACCOUNT) return;
+  // A body is read as single bytes, so what isn't the name stays byte for byte; the name is looked for as its UTF-8,
+  // as written and as JSON writes it.
+  const forms = [...new Set([name, JSON.stringify(name).slice(1, -1)])].map((form) => Buffer.from(form, 'utf8').toString('latin1'));
+  const scrub = (text: string) => forms.reduce((out, form) => out.split(form).join(ACCOUNT), text);
+  for (const asked of ran.asks) {
+    const file = join(dir, `${asked}.recording.json`);
+    let recording: { answer: { body?: string; headers: Record<string, string> } };
+    try { recording = JSON.parse(readFileSync(file, 'utf8')) as typeof recording; } catch { continue; }
+    // (A picture holds no text.)
+    if (!recording.answer.body) continue;
+    const body = join(dir, recording.answer.body);
+    const bytes = Buffer.from(scrub(readFileSync(body).toString('latin1')), 'latin1');
+    if (recording.answer.headers['content-length'] !== undefined) recording.answer.headers['content-length'] = String(bytes.length);
+    writeFileSync(body, bytes);
+    writeFileSync(file, `${JSON.stringify(recording, null, 2)}\n`);
+  }
+  ran.value = { ...(ran.value as object), name: ACCOUNT };
+}
+/** What stands for an account's name in a recording. */
+export const ACCOUNT = '<account>';

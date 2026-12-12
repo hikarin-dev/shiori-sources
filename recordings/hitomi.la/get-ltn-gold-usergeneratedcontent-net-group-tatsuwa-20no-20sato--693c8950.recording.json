@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://ltn.gold-usergeneratedcontent.net/group/tatsuwa%20no%20sato-all.nozomi",
+    "headers": {
+      "referer": "https://hitomi.la/"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://ltn.gold-usergeneratedcontent.net/group/tatsuwa%20no%20sato-all.nozomi",
+    "headers": {
+      "content-type": "application/x-nozomi",
+      "content-length": "124"
+    },
+    "body": "get-ltn-gold-usergeneratedcontent-net-group-tatsuwa-20no-20sato--693c8950.bin"
+  },
+  "at": "2026-12-11T06:57:31.394Z"
+}

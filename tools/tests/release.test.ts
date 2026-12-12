@@ -34,8 +34,8 @@ test('the release job\'s packing: a package under its version with the index bes
     const [boot, source] = await Promise.all([bootScript(), sourceScript(dir)]);
     const examined = async (m: Manifest): Promise<Examined> => {
       const out = await withBrowser((run) => run({ mode: 'replay', boot, source, manifest: m, recordings, exchanges: [], cases }));
-      const evidence: Evidence = { pkg: { id: 'example', dir, manifest: m, cases, recordings: '' }, out, answers: new Map(), recordings, lint: [], others: [], accepted: [], today: {} };
-      return { pkg: evidence.pkg, evidence, all: verdicts(evidence), waits: [], hash: 'the-hash', liveIsCurrent: false };
+      const evidence: Evidence = { pkg: { id: 'example', dir, manifest: m, cases, recordings: '', pictures: '' }, out, answers: new Map(), recordings, lint: [], others: [], accepted: [], today: {} };
+      return { pkg: evidence.pkg, evidence, all: verdicts(evidence), waits: [], signedOut: [], away: [], hash: 'the-hash', liveIsCurrent: false };
     };
     const index: Index = { format: 1, spec: '1', made: '', packages: [] };
 
@@ -68,10 +68,10 @@ test('a package whose site pages run a function carries page.js: in the index by
   const dist = mkdtempSync(join(tmpdir(), 'sources-dist-'));
   try {
     const m = pagedManifest();
-    const evidence: Evidence = { pkg: { id: m.id, dir: PAGED_DIR, manifest: m, cases: [], recordings: '' }, out: { calls: ['derive', 'item', 'list', 'pages'], ran: [], said: [] },
+    const evidence: Evidence = { pkg: { id: m.id, dir: PAGED_DIR, manifest: m, cases: [], recordings: '', pictures: '' }, out: { calls: ['derive', 'item', 'list', 'pages'], ran: [], said: [] },
       answers: new Map(), recordings: [], lint: [], others: [], accepted: [], today: {} };
     const index: Index = { format: 1, spec: '1', made: '', packages: [] };
-    const x: Examined = { pkg: evidence.pkg, evidence, all: verdicts(evidence), waits: [], hash: sha('the authored files'), liveIsCurrent: false };
+    const x: Examined = { pkg: evidence.pkg, evidence, all: verdicts(evidence), waits: [], signedOut: [], away: [], hash: sha('the authored files'), liveIsCurrent: false };
     assert.deepEqual(await pack(x, index, dist), { said: 'paged 1', news: [] });
     writeFileSync(join(dist, 'index.json'), JSON.stringify(index));
     const page = readFileSync(join(dist, 'packages/paged/1/page.js'), 'utf8');

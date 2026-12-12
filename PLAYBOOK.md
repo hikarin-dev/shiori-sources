@@ -15,7 +15,8 @@ npm run sources -- <command>
 | `check <id>` | The lint, the type check, replay, and every check the tester owns: one verdict per point |
 | `live <id> [case…]` | Asks the real site for every case afresh, in Shiori Desktop's runner, and writes `live.json`. With cases named, asks those alone again |
 | `spent <id>` | How many of the build's live requests are used |
-| `sign-in <id>` | The owner's alone: opens the source's sign-in window and ends when it is closed. Never run it |
+| `sign-in <id>` | The owner's alone: opens the source's sign-in window (for a key, the window it's entered in) and ends when it is closed. Never run it |
+| `sign-out <id>` | Removes the key the owner entered |
 | `release` | The release job. It runs on the owner's word, not as a step here |
 
 `record` and `live` run the package in Shiori Desktop's own runner, with nothing on the screen:
@@ -40,9 +41,15 @@ load the app's built `dist/`: if they say it's missing, stop and report it.
   you can't find that way is reported, never hunted for.
 - **Never raise a pace to see what a site bears.** A limit comes from what the site publishes,
   from what a reference keeps to, or it's the library's default.
-- **Signing in is the owner's.** You never handle a password, a cookie or a token. Do every
-  signed-out call first, then stop once and ask the owner to run `npm run sources -- sign-in
-  <id>`. Once they have, `record` and `live` run signed in.
+- **Signing in is the owner's.** You never handle a password, a cookie, a key or a token. Do
+  every signed-out call first, then stop once and ask the owner to run `npm run sources --
+  sign-in <id>`. Once they have, `record` and `live` run signed in.
+  - A case that needs a sign-in says `"signedIn": true`. Until the owner has signed in it isn't
+    asked, and `check` says it waits for them. For a key, only such a case is handed the key.
+- **No recorded picture goes to GitHub.** `record` keeps a site's pictures outside git, on this
+  computer alone ([spec/tester.md](spec/tester.md), Recordings), and git refuses them under
+  `recordings/`. Never add one by hand. On another computer, a case whose picture isn't there is
+  `untested` until it's recorded again.
 - **A site is named only in its own package:** `packages/<id>/`, `families/<family>/` and
   `recordings/<id>/`. `lib/`, `tools/` and `spec/` name none.
 - **If the spec can't say what the site needs, stop and report it.** Don't work around it in code.
@@ -146,7 +153,7 @@ asks it again by itself.
 ### 8. Hand over
 
 - Commit the package, its recordings and `NOTES.md` together, with a plain sentence saying what
-  the source does. No attribution lines.
+  the source does. No attribution lines. The pictures stay out: they're on this computer only.
 - Report: each point that is `n/a` and why, anything that waits for the owner (a required point
   marked `n/a`, a declaration no case proves, code the lint flagged for a look), the live
   requests used, and anything the spec couldn't say.

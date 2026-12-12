@@ -1,0 +1,44 @@
+{
+  "call": "list",
+  "args": [
+    "published",
+    578809,
+    {
+      "filters": {
+        "language": "japanese"
+      }
+    }
+  ],
+  "asks": [
+    "get-ltn-gold-usergeneratedcontent-net-date-published-japanese-no-789408b7",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-210567-js-86accfaf",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-171572-js-7b000b61",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-16432-js-ec2aa6bf",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-1002419-js-2ef36164",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-44178-js-d404ed85",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-68726-js-5328b033",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-998415-js-f313d977",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-759891-js-06a8365a",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-707165-js-7e5c7495",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-1337884-js-2bcf3953",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-374307-js-43b39075",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-702437-js-30d2cf02",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-237940-js-c6ae5ab7",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-402759-js-8bb7a624",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-1637060-js-384751b5",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-745556-js-2e6a16be",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-1322597-js-51a2d501",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-834088-js-f9b7c7b5",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-1786170-js-20f0553f",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-790877-js-d373e8d6",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-139261-js-2476a533",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-135368-js-783f7559",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-1629484-js-ea44f868",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-278475-js-ed2d53fe",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-713008-js-1579600d"
+  ],
+  "proves": [
+    "S3.1"
+  ],
+  "gives": "published.answer.json"
+}
