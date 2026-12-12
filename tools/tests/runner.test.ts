@@ -13,7 +13,8 @@ import type { Manifest } from '../host.ts';
 import { ownFault, record } from '../record.ts';
 import { inputOf, live } from '../release.ts';
 import { develop, signIn, writeWorking } from '../runner/start.ts';
-import { madeUp, readAnswer, readCases, spent, type Package } from '../store.ts';
+import { recorder } from '../runner/recorder.ts';
+import { keptHeaders, madeUp, nameOf, readAnswer, readCases, spent, writeRecording, type Package } from '../store.ts';
 import { withBrowser } from '../replay/run.ts';
 import { readInstalled } from '../../../desktop/source-library/packages.ts';
 import { PAGED_DIR, PNG, STAND_IN, pagedManifest, standInSite } from './fixtures/paged.ts';
@@ -216,6 +217,36 @@ test('a recording never makes the source\'s own fault a case\'s expected failure
   assert.equal(ownFault({ code: 'changed', message: 'the answer is not JSON', status: 200 }), false, 'a site\'s answer it can\'t read is written');
   assert.equal(ownFault({ code: 'not-found', message: 'the site says it was removed' }), false, 'a code it gave itself, from what the site said, is written');
   assert.equal(ownFault({ code: 'check', message: 'the site answered 403', status: 403 }), false);
+});
+
+test('record keeps a case\'s asks in the order the source asked, where a recorded answer comes back before one still out to the site', async () => {
+  const dir = mkdtempSync(join(tmpdir(), 'sources-recorder-'));
+  try {
+    const manifest = pagedManifest();
+    const url = (path: string) => `https://api.example.org/${path}`;
+    const asked = (path: string) => ({ method: 'GET' as const, url: url(path), headers: {} });
+    writeRecording(dir, asked('kept'), { status: 200, url: url('kept'), headers: { 'content-type': 'application/json' }, bytes: Buffer.from('{}') }, keptHeaders(manifest, url('kept')));
+    // The site answers slowly; the second request fails there, and is in no `asks`.
+    let release!: () => void;
+    const slow = new Promise<void>((done) => { release = done; });
+    const real = (channel: string) => async (_event: unknown, ...args: any[]) => {
+      const sent = args[1] as { url: string };
+      if (channel === 'sources:send') { await slow; if (sent.url.endsWith('down')) throw new Error('refused'); return { status: 200, url: sent.url, headers: { 'content-type': 'application/json' } }; }
+      return { bytes: new Uint8Array(Buffer.from('{"fresh":true}')).buffer };
+    };
+    const rec = recorder({ mode: 'record', dir, manifest, real });
+    const send = rec.handlers['sources:send']!;
+    rec.begin();
+    const fresh = send({} as never, 'paged', asked('fresh'), 1);
+    const down = (send({} as never, 'paged', asked('down'), 2) as Promise<unknown>).catch(() => 'failed');
+    const kept = await send({} as never, 'paged', asked('kept'), 3) as { status: number };
+    release();
+    await Promise.all([fresh, down]);
+    assert.equal(kept.status, 200);
+    assert.deepEqual(rec.end().asks, [nameOf(asked('fresh')), nameOf(asked('kept'))], 'the order asked, not the order answered');
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
 });
 
 test('the working folder the tools write is read by the desktop host: manifest, source.js and page.js', async () => {

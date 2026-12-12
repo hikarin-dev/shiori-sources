@@ -45,9 +45,13 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; manifest: Ma
   const scrub = (text: string) => [...tokens].reduce((out, [token, stand]) => out.split(token).join(stand), text);
   // The body of each answer this side has read, by the runner page's number for its request, until the page reads it.
   const held = new Map<number, Read>();
-  let asks: string[] = [];
+  let asks: (string | null)[] = [];
   let pages = 0;
   let told: { url: string; body?: string }[] = [];
+  // A request or an exchange takes its place among what the case asked as it's asked, so `asks` is in the order
+  // the source asked, whatever order the answers come in. Where the site gave nothing to keep (the request
+  // failed, or its body couldn't be read), its place is emptied.
+  const place = (name: string) => { const list = asks, at = list.push(name) - 1; return () => { list[at] = null; }; };
 
   const send: Handler = async (event, id, asked: Asked, ask: number): Promise<Head> => {
     if (asked.tell) {
@@ -61,22 +65,24 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; manifest: Ma
       headers: Object.fromEntries(Object.entries(headers).map(([name, value]) => [name, scrub(value)])),
     };
     const name = nameOf(request);
+    const unplace = place(name);
     const kept = have.get(name);
     if (kept) {
-      asks.push(name);
       held.set(ask, { bytes: buffer(Buffer.from(kept.bytes, 'base64')) });
       return { status: kept.answer.status, url: kept.answer.url, headers: kept.answer.headers };
     }
-    const head = await o.real('sources:send')(event, id, asked, ask) as Head;
-    const read = await o.real('sources:read')(event, ask, WHOLE) as Read;
-    if (!('bytes' in read)) { held.set(ask, read); return head; }
+    let head: Head, read: Read;
+    try {
+      head = await o.real('sources:send')(event, id, asked, ask) as Head;
+      read = await o.real('sources:read')(event, ask, WHOLE) as Read;
+    } catch (thrown) { unplace(); throw thrown; }
+    if (!('bytes' in read)) { unplace(); held.set(ask, read); return head; }
     const real = new Uint8Array(read.bytes);
     const bytes = standIn(real) ?? real;
     // The body is as the sender decoded it, so the length an answer says is the decoded one's.
     const answered: Record<string, string> = { ...head.headers, 'content-length': String(bytes.length) };
     delete answered['content-encoding'];
     held.set(ask, { bytes: buffer(bytes) });
-    asks.push(name);
     if (!record) return { ...head, headers: answered };
     const written = writeRecording(o.dir, request, { status: head.status, url: scrub(head.url), headers: answered, bytes }, keptHeaders(o.manifest, asked.url));
     have.set(name, written);
@@ -97,14 +103,15 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; manifest: Ma
     const earns = earning.has(`${sent.page}\n${sent.route}`);
     const kept = exchanged.get(named);
     pages++;
-    if (kept && !earns) { asks.push(named); return kept.answer as PageAnswer; }
-    const answer = await o.real('sources:page')(event, id, name, route, value) as PageAnswer;
+    const unplace = place(named);
+    if (kept && !earns) return kept.answer as PageAnswer;
+    let answer: PageAnswer;
+    try { answer = await o.real('sources:page')(event, id, name, route, value) as PageAnswer; } catch (thrown) { unplace(); throw thrown; }
     let recorded: Exchange['answer'] = answer;
     if (earns && answer.ok && typeof answer.value === 'string' && answer.value) {
       if (!tokens.has(answer.value)) tokens.set(answer.value, `token-${tokens.size + 1}`);
       recorded = { ok: true, value: tokens.get(answer.value)! };
     }
-    asks.push(named);
     if (record) exchanged.set(named, writeExchange(o.dir, sent, recorded));
     return answer;
   };
@@ -112,6 +119,6 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; manifest: Ma
   return {
     handlers: { 'sources:send': send, 'sources:read': read, 'sources:stop': stop, 'sources:page': page },
     begin() { asks = []; pages = 0; told = []; },
-    end: () => ({ asks, pages, told }),
+    end: () => ({ asks: asks.filter((name): name is string => name !== null), pages, told }),
   };
 }

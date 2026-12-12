@@ -66,8 +66,8 @@ interface Case {
   fewer.
 - The answer is compared whole. The author reads it once and accepts it. After that any change
   is a failure until it's accepted again.
-  - Recording a case writes its `asks` and the answer it gave, `cases/<name>.answer.json`, which
-    `gives` then names. Committing that file is the acceptance.
+  - Recording a case writes its `asks`, in the order the source asked whatever order the answers
+    came in, and the answer it gave, `cases/<name>.answer.json`, which `gives` then names. Committing that file is the acceptance.
   - A call that fails writes the code it failed with as `throws`, but never the source's own
     fault: a `changed` with no site's answer behind it (its code threw, or its answer didn't fit
     the model) leaves the case as it was, and the recorder says so. Where a site's answer truly
