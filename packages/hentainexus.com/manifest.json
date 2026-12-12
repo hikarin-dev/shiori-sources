@@ -12,10 +12,17 @@
     {
       "host": "hentainexus.com",
       "referer": "https://hentainexus.com/",
-      "session": true
+      "session": true,
+      "sees": [
+        "location"
+      ]
     },
     {
       "host": "images.hentainexus.com",
+      "referer": "https://hentainexus.com/"
+    },
+    {
+      "host": "downloads.hentainexus.com",
       "referer": "https://hentainexus.com/"
     }
   ],

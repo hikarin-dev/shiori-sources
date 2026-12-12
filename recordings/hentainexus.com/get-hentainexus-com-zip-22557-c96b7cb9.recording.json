@@ -1,0 +1,23 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://hentainexus.com/zip/22557",
+    "headers": {
+      "range": "bytes=0-0",
+      "referer": "https://hentainexus.com/",
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 303,
+    "url": "https://hentainexus.com/zip/22557",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "0",
+      "location": "https://downloads.hentainexus.com/zip/pass-4afd5eab"
+    },
+    "body": "get-hentainexus-com-zip-22557-c96b7cb9.html"
+  },
+  "at": "2026-12-12T09:29:53.240Z",
+  "signedIn": true
+}

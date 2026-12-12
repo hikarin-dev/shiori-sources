@@ -8,6 +8,7 @@ import {
 
 const HOME = 'https://hentainexus.com';
 const HOST = 'hentainexus.com';
+const DOWNLOADS = 'downloads.hentainexus.com';
 
 type Obj = Record<string, unknown>;
 const isObj = (v: unknown): v is Obj => typeof v === 'object' && v !== null && !Array.isArray(v);
@@ -220,12 +221,20 @@ export default defineSource((h) => {
       return { items: thumbs.map((picture, i) => ({ page: i + 1, picture })), next: null };
     },
 
-    // The gallery as one file, for an account (the site's "Download"). Asked for its first byte alone, to learn the
-    // file's address; signed out the site sends the person to its sign-in page (a sign in the manifest).
+    // The gallery as one file, for an account (the site's "Download"). `/zip/{id}` redirects to the file on the
+    // downloads host under a pass of the account's own; signed out it sends the person to the sign-in page (a sign in
+    // the manifest). The redirect is seen and not followed, so nothing of the file is asked here (and were the file
+    // served at once, only its first byte); the answer is `/zip/{id}` itself, so the library's fetch, whenever it
+    // comes, follows a pass of its own.
     archive: async (ref) => {
-      const answer = await h.fetch(`${HOME}/zip/${refOf(ref)}`, { headers: { range: 'bytes=0-0' }, as: 'bytes' });
+      const zip = `${HOME}/zip/${refOf(ref)}`;
+      const answer = await h.fetch(zip, { see: [302, 303], headers: { range: 'bytes=0-0' }, as: 'bytes' });
+      if (answer.status === 302 || answer.status === 303) {
+        const to = URL.parse(answer.headers.location ?? '', zip);
+        return to?.hostname === DOWNLOADS ? { url: zip } : fail('changed', 'the download leads somewhere unknown');
+      }
       if (/^text\/html/i.test(answer.headers['content-type'] ?? '')) return fail('changed', 'the download answered a page, not a file');
-      return { url: answer.url };
+      return { url: zip };
     },
 
     // Who is signed in: the name the site's menu shows in place of its "Login" link.

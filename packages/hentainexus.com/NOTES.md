@@ -103,10 +103,25 @@ original (`.jpg` or `.png`), as today.
   of the kind `other`, `Tags` plain tags; a count after each name is dropped. `Original Work` is the site's word
   for a parody of nothing, kept as it is.
 - **The description** is as the site writes it, words run together included (`Editionis`).
-- **Accounts.** The site has accounts (`/login`, `/register` in its menu). An account is given each page's
-  original (`image_source`); signed out only the WebP (`image_fallback`) is given (recorded). The site's
-  "Download" (`/zip/{id}`) needs one: signed out it answers `303` to `/login?n=/zip/{id}` (recorded), read as
-  `sign-in` by a sign. Favourites and the search's `favorited:` are an account's too, and nothing the model has.
+- **Accounts.** The site has accounts (`/login`, `/register` in its menu). Signed out only the WebP
+  (`image_fallback`) is given (recorded). Favourites and the search's `favorited:` are an account's too, and
+  nothing the model has.
+- **Originals.** Keiyoushi's extension says "Original quality requires a user account" and, where it isn't given,
+  "Selected quality … is not available. Login or select another quality"; the other references read `image_source`
+  where it's there and say nothing of who gets it. The owner's account, signed in (2026-12-12), was given the same
+  full-size WebP as signed out, with no `image_source`, and the pictures' signed part marks them as not originals
+  (`p: false`). So being an account no longer brings originals by itself: some accounts must get them (the
+  references don't say which kind). The source still takes `image_source` wherever it's given; `pages-signed-in`
+  shows the signed-in reader read, and the WebP taken where no original is given.
+- **The download.** The site's "Download" (`/zip/{id}`) needs an account: signed out it answers `303` to
+  `/login?n=/zip/{id}` (recorded), read as `sign-in` by a sign. Signed in it answers `303` to
+  `https://downloads.hentainexus.com/zip/{pass}`, the pass a long signed token of the account's own (recorded as a
+  stand-in). `archive` asks `/zip/{id}` seeing the `303` itself (`see`, with `location` in the host's `sees`), so
+  the redirect isn't followed and nothing of the file is fetched: a pass may be short-lived or good once, and a
+  download waits its turn. It checks the redirect leads to the downloads host and answers `/zip/{id}` itself; the
+  library's fetch of that follows the redirect to `downloads.hentainexus.com` (declared for it) with a pass of its
+  own. Followed once from a record run, the downloads host didn't answer within a request's time, so whether it
+  honours a range wasn't learnt; the file itself is proved only by the library's download.
 
 ## What the site has that this source doesn't use
 
@@ -120,9 +135,8 @@ original (`.jpg` or `.png`), as today.
 ## What waits for the owner
 
 - **A sign-in** (`auth` of the kind `window`, on `https://hentainexus.com/login`): it unlocks each page's original
-  (`original`) and the gallery as one file (`archive`). Three cases run signed in and wait for it: `account` (who
-  is signed in: read from the site's menu, where the "Login" link stands signed out), `archive` (the file's address,
-  from the first byte of `/zip/{id}`) and `pages-signed-in` (the originals). They're written from what the site
-  shows signed out; how the menu names an account and what `/zip/{id}` answers signed in weren't seen. Once the owner
-  has run `npm run sources -- sign-in hentainexus.com`, `record hentainexus.com account archive pages-signed-in`
-  records them; if `/zip/{id}` leads to another host, that host is declared then.
+  (`original`, for an account the site gives them to) and the gallery as one file (`archive`). `archive` is
+  recorded signed in. `account` (who is signed in: the name the site's menu shows where "Login" stands signed out)
+  and `pages-signed-in` were answered signed in once, and wait to be recorded again and asked live
+  (`record hentainexus.com account archive pages-signed-in`, then `live hentainexus.com account archive
+  pages-signed-in`) once the runner counts the owner signed in again.

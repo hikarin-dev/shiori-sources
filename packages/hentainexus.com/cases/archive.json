@@ -3,9 +3,12 @@
   "args": [
     "22557"
   ],
-  "asks": [],
+  "asks": [
+    "get-hentainexus-com-zip-22557-c96b7cb9"
+  ],
   "signedIn": true,
   "proves": [
     "S3.11"
-  ]
+  ],
+  "gives": "archive.answer.json"
 }
