@@ -1,0 +1,38 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "tags": [
+        {
+          "kind": "parody",
+          "name": "pokemon"
+        }
+      ],
+      "people": [
+        {
+          "name": "shamashiel",
+          "role": "art"
+        }
+      ],
+      "language": "en",
+      "filters": {
+        "category": [
+          "western"
+        ],
+        "rating": "two"
+      }
+    }
+  ],
+  "asks": [
+    "get-exhentai-org-c1a72eed",
+    "post-exhentai-org-api-php-33345b47"
+  ],
+  "proves": [
+    "S3.4",
+    "S3.5"
+  ],
+  "signedIn": true,
+  "gives": "search-tags.answer.json"
+}

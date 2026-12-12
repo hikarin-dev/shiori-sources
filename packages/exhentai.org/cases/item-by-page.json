@@ -1,0 +1,20 @@
+{
+  "call": "item",
+  "args": [
+    "4398330",
+    {
+      "ptoken": "51bb233991",
+      "page": 1
+    }
+  ],
+  "asks": [
+    "post-exhentai-org-api-php-045fcac8",
+    "post-exhentai-org-api-php-8111d329"
+  ],
+  "proves": [
+    "S3.7",
+    "S9.5"
+  ],
+  "signedIn": true,
+  "gives": "item-by-page.answer.json"
+}

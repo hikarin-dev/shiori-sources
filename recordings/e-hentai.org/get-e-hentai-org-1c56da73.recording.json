@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://e-hentai.org/?f_search=pokemon&f_cats=1021",
+    "headers": {
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://e-hentai.org/?f_search=pokemon&f_cats=1021",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "70907"
+    },
+    "body": "get-e-hentai-org-1c56da73.html"
+  },
+  "at": "2026-12-12T03:22:31.781Z"
+}

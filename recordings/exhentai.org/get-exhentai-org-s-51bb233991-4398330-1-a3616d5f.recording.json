@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://exhentai.org/s/51bb233991/4398330-1",
+    "headers": {
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://exhentai.org/s/51bb233991/4398330-1",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "4563"
+    },
+    "body": "get-exhentai-org-s-51bb233991-4398330-1-a3616d5f.html"
+  },
+  "at": "2026-12-12T06:09:33.682Z",
+  "signedIn": true
+}

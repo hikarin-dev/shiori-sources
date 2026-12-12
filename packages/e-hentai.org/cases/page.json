@@ -1,0 +1,15 @@
+{
+  "call": "page",
+  "args": [
+    {
+      "g": "4398330",
+      "s": "51bb233991",
+      "n": 1
+    }
+  ],
+  "asks": [
+    "get-e-hentai-org-s-51bb233991-4398330-1-28fa3ec7",
+    "get-mmamodf-lahcfwxeaukn-hath-network-h-d1f8cbe07545bbeaa208fde1-74cd8220"
+  ],
+  "gives": "page.answer.json"
+}

@@ -1,0 +1,17 @@
+{
+  "call": "item",
+  "args": [
+    "4398330",
+    {
+      "token": "5a39ee0803"
+    }
+  ],
+  "asks": [
+    "post-exhentai-org-api-php-8111d329"
+  ],
+  "proves": [
+    "S3.7"
+  ],
+  "signedIn": true,
+  "gives": "item-lasting.answer.json"
+}
