@@ -35,7 +35,7 @@ test('the release job\'s packing: a package under its version with the index bes
     const examined = async (m: Manifest): Promise<Examined> => {
       const out = await withBrowser((run) => run({ mode: 'replay', boot, source, manifest: m, recordings, exchanges: [], cases }));
       const evidence: Evidence = { pkg: { id: 'example', dir, manifest: m, cases, recordings: '', pictures: '' }, out, answers: new Map(), recordings, lint: [], others: [], accepted: [], today: {} };
-      return { pkg: evidence.pkg, evidence, all: verdicts(evidence), waits: [], signedOut: [], away: [], owedLive: [], hash: 'the-hash', liveIsCurrent: false };
+      return { pkg: evidence.pkg, evidence, all: verdicts(evidence), waits: [], signedOut: [], away: [], owedLive: [], unused: [], hash: 'the-hash', liveIsCurrent: false };
     };
     const index: Index = { format: 1, spec: '1', made: '', packages: [] };
 
@@ -71,7 +71,7 @@ test('a package whose site pages run a function carries page.js: in the index by
     const evidence: Evidence = { pkg: { id: m.id, dir: PAGED_DIR, manifest: m, cases: [], recordings: '', pictures: '' }, out: { calls: ['derive', 'item', 'list', 'pages'], ran: [], said: [] },
       answers: new Map(), recordings: [], lint: [], others: [], accepted: [], today: {} };
     const index: Index = { format: 1, spec: '1', made: '', packages: [] };
-    const x: Examined = { pkg: evidence.pkg, evidence, all: verdicts(evidence), waits: [], signedOut: [], away: [], owedLive: [], hash: sha('the authored files'), liveIsCurrent: false };
+    const x: Examined = { pkg: evidence.pkg, evidence, all: verdicts(evidence), waits: [], signedOut: [], away: [], owedLive: [], unused: [], hash: sha('the authored files'), liveIsCurrent: false };
     assert.deepEqual(await pack(x, index, dist), { said: 'paged 1', news: [] });
     writeFileSync(join(dist, 'index.json'), JSON.stringify(index));
     const page = readFileSync(join(dist, 'packages/paged/1/page.js'), 'utf8');

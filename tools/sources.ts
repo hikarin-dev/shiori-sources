@@ -11,7 +11,7 @@ import { lintPackage, lintSite } from './lint.ts';
 import { awaySaid, examine, live, release, reportOf, stops } from './release.ts';
 import { record } from './record.ts';
 import { scaffold } from './scaffold.ts';
-import { LIVE_REQUESTS, budget, packageDir, readAnswer, readExchanges, readPackage, readRecordings, recordingsDir, spent, type Package } from './store.ts';
+import { LIVE_REQUESTS, budget, packageDir, pruneRecordings, readAnswer, readExchanges, readPackage, readRecordings, recordingsDir, spent, type Package } from './store.ts';
 import { notSignedIn, signIn, signOut } from './runner/start.ts';
 import { withBrowser } from './replay/run.ts';
 import { PICTURE_AWAY, picturesAway, type Case, type Input, type Ran } from './replay/shapes.ts';
@@ -26,7 +26,10 @@ const USAGE = `npm run sources -- <command>
   replay <id>           run every case from the recordings, offline, and say what fails.
   lint <id|family>      read the package's files (a site's family's too) and say what breaks a rule; by a family's
                         name, its folder's alone.
-  check <id>            the type check, the lint, replay and the tester's own checks: one verdict per point.
+  check <id>            the type check, the lint, replay and the tester's own checks: one verdict per point. Lists
+                        the recordings no case asks.
+  prune <id>            remove the recordings and exchanges no case asks (a recorded picture stays in the local
+                        store, which every checkout shares).
   live <id> [case…]     ask the real site for every case afresh, in the host's runner (counted), and write
                         live.json. With cases named, ask those alone again and put their verdicts into the
                         record of this code.
@@ -115,6 +118,8 @@ async function check(id: string): Promise<number> {
   if (x.away.length) console.log(`untested: ${awaySaid(x)}`);
   if (x.owedLive.length) console.log(`needs live: ${x.owedLive.join(', ')} ${x.owedLive.length === 1 ? 'asks the site and has' : 'ask the site and have'} no verdict against it since recorded (npm run sources -- live ${id} ${x.owedLive.join(' ')})`);
   if (x.signedOut.length) console.log(`${signInWait(x.pkg.manifest)}: ${x.signedOut.join(', ')} ${x.signedOut.length === 1 ? 'runs' : 'run'} signed in, and ${x.signedOut.length === 1 ? 'is' : 'are'} recorded once they have (npm run sources -- sign-in ${id}, then record ${x.signedOut.join(' ')})`);
+  for (const name of x.unused) console.log(`unused    ${name}`);
+  if (x.unused.length) console.log(`${x.unused.length} recording(s) no case asks: npm run sources -- prune ${id} removes them.`);
   for (const f of x.evidence.lint.filter((l) => l.review)) console.log(`carries   ${f.point}  ${f.file}${f.line ? `:${f.line}` : ''}  ${f.says}`);
   for (const line of x.evidence.out.said) console.log(`the page said: ${line}`);
   mkdirSync(join(ROOT, '.work', id), { recursive: true });
@@ -123,6 +128,13 @@ async function check(id: string): Promise<number> {
   console.log(`${by('pass').length} pass, ${by('fail').length} fail, ${by('untested').length} untested, ${by('n/a').length} not applicable.${x.liveIsCurrent ? '' : ' No run against the site for this code yet.'}`);
   console.log(why.length ? `Not ready for release: ${why.length} thing(s) in the way.` : 'Ready for release.');
   return why.length ? 1 : 0;
+}
+
+function pruned(id: string): number {
+  const removed = pruneRecordings(readPackage(id));
+  for (const name of removed) console.log(`removed   ${name}`);
+  console.log(removed.length ? `${removed.length} recording(s) no case asks are removed.` : 'Every recording is asked by a case.');
+  return 0;
 }
 
 async function ranLive(id: string, names: string[]): Promise<number> {
@@ -173,6 +185,7 @@ try {
   else if (command === 'new' && id) process.exitCode = made(id, rest);
   else if (command === 'lint' && id) process.exitCode = linted(id);
   else if (command === 'check' && id) process.exitCode = await check(id);
+  else if (command === 'prune' && id) process.exitCode = pruned(id);
   else if (command === 'live' && id) process.exitCode = await ranLive(id, rest);
   else if (command === 'release') process.exitCode = await released([id, ...rest].filter((one): one is string => !!one));
   else if (command === 'sign-in' && id) process.exitCode = await signedIn(id);

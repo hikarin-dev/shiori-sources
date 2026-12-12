@@ -98,6 +98,11 @@ interface Recording {
     recorded, so a source may poll a page. A request asked again is answered by its one recording.
 - **A recording is what a host's sender sent and got.** So each step of a redirect is a
   recording of its own.
+- **Every recording is one a case asks** (a case's `asks` names it). `check` lists any no case
+  asks, as `unused`: a case recorded again, renamed or removed leaves its old ones behind.
+  `prune` removes them and their bodies; a recorded picture stays in the local store, which every
+  checkout on the computer shares. An unused recording holds up no release, and is pruned before
+  a commit.
 - The recorder trims a recording to what the cases read.
 
 ## Cases

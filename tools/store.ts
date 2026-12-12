@@ -2,7 +2,7 @@
 // exchange with a site page), apart from the code that asked (tester.md). A picture is kept only on this computer,
 // outside git (PICTURES), and as its stand-in, of the same type and size, wherever one can be made.
 import { createHash } from 'node:crypto';
-import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join } from 'node:path';
 import { ROOT } from './build.ts';
@@ -146,6 +146,30 @@ export function readExchanges(dir: string): LoadedExchange[] {
   if (!existsSync(dir)) return [];
   return readdirSync(dir).filter((file) => file.endsWith('.exchange.json')).sort()
     .map((file) => ({ ...(json(join(dir, file)) as Exchange), name: file.slice(0, -'.exchange.json'.length) }));
+}
+
+/**
+ * The recordings and exchanges in `dir` (a package's `recordings`) that no case of `cases` asks: each by its name, with
+ * its files there (a recording's body beside it). A case's `asks` names every one its run reads.
+ */
+export function unusedRecordings(dir: string, cases: Pick<Case, 'asks'>[]): { name: string; files: string[] }[] {
+  if (!existsSync(dir)) return [];
+  const used = new Set(cases.flatMap((c) => c.asks ?? []));
+  return readdirSync(dir).sort().flatMap((file) => {
+    const found = /^(.+)\.(recording|exchange)\.json$/.exec(file);
+    if (!found || used.has(found[1]!)) return [];
+    const body = found[2] === 'recording' ? (json(join(dir, file)) as Recording).answer.body : undefined;
+    return [{ name: found[1]!, files: body ? [file, body] : [file] }];
+  });
+}
+/**
+ * Removes what no case of `pkg` asks (unusedRecordings), and gives their names. A recorded picture stays in the local
+ * store, which every checkout on this computer shares.
+ */
+export function pruneRecordings(pkg: Pick<Package, 'recordings' | 'cases'>): string[] {
+  const unused = unusedRecordings(pkg.recordings, pkg.cases);
+  for (const { files } of unused) for (const file of files) rmSync(join(pkg.recordings, file), { force: true });
+  return unused.map((one) => one.name);
 }
 
 const words = (text: string) => text.replace(/[^A-Za-z0-9]+/g, '-').replace(/^-|-$/g, '');
