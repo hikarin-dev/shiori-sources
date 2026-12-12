@@ -74,3 +74,11 @@ test('a pass in the path a signed-in request was redirected to stands in as pass
   assert.equal(mine.unscrub(`https://dl.example.org/zip/${stand}`), `https://dl.example.org/zip/${pass}`);
   assert.equal(personal().scrub(pass, true), pass, 'never learnt, it is not looked for');
 });
+
+test('in a page\'s markup a value is found as markup escapes it too, and its stand-in is written escaped, so the page reads it as the text it is', () => {
+  const mine = personal();
+  mine.learn({ name: 'Made & Up' });
+  const page = '<span>Made & Up</span><a title="Made &amp; Up" href="/u/Made%20%26%20Up">';
+  assert.equal(mine.scrub(page, true, false, true), '<span>&lt;account&gt;</span><a title="&lt;account&gt;" href="/u/%3Caccount%3E">');
+  assert.equal(mine.scrub('{"name":"Made & Up"}', true), `{"name":"${ACCOUNT}"}`, 'JSON as before');
+});
