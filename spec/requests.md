@@ -176,6 +176,12 @@ What holds for all three:
   ([host.md](host.md), H3).
 - **`page.ts` is handed a channel when the host puts it in the page,** and answers only what
   comes over it. It never decides whom to trust by looking at an origin.
+- **`page.ts` may wait for the page, and only by the host's `wait`.** Its function is handed
+  `(route, value, page)`; `page.wait(read, within?)` asks `read` until it gives a value (not
+  `undefined` or `null`) and gives it, or gives `undefined` once `within` milliseconds have passed
+  with none: 10 seconds at the most, and by default. It is for what the site's page sets in its
+  own time, such as a token its check leaves in its storage once the check is done. `page.ts` has
+  no timers of its own (S1.3), and the exchange's own limit (20 seconds) still holds.
 - **`page.ts` may read what the site keeps in its page,** its own `localStorage` and
   `sessionStorage` (`getItem`, `key`, `length`), and hand a value back; it never writes them
   (S1.3).
