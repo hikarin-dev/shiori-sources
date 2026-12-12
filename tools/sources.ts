@@ -33,9 +33,9 @@ const USAGE = `npm run sources -- <command>
   sign-in <id>          the owner's alone: open the source's sign-in window, on the runner's own session, and
                         end when it is closed. For a sign-in by pasting, Shiori Desktop's window the site's
                         cookies are pasted into: they're kept encrypted in the runner's profile, and set on its
-                        session for each run. For a sign-in by a key, the window the key is typed or pasted
-                        into: it's kept encrypted in the runner's profile, and handed only to the cases that run
-                        signed in (\`signedIn\`). Nothing else ever shows a window.
+                        session for the cases that run signed in. For a sign-in by a key, the window the key is
+                        typed or pasted into: it's kept encrypted in the runner's profile, and handed only to the
+                        cases that run signed in (\`signedIn\`). Nothing else ever shows a window.
   sign-out <id>         remove the key entered for the source, or the cookies pasted for it.
   spent <id>            how many live requests the build has used.
   release [id…]         the release job: pack every package that passes, and write the index.`;
