@@ -84,7 +84,15 @@
     "home": "niyaniya.moe"
   },
   "omegascans.org": {
-    "home": "omegascans.org"
+    "home": "omegascans.org",
+    "page": {
+      "of": "chapter",
+      "ref": "some-series~chapter-12",
+      "n": 1,
+      "ext": "jpg",
+      "key": "omegascans://some-series/chapter-12/1.jpg"
+    },
+    "chapter": "[a-z0-9][a-z0-9-]*~[a-z0-9][a-z0-9-]*"
   },
   "toongod.org": {
     "home": "toongod.org"
