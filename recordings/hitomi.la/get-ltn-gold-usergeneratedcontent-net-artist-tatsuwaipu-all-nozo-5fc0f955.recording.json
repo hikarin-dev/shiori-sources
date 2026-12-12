@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://ltn.gold-usergeneratedcontent.net/artist/tatsuwaipu-all.nozomi",
+    "headers": {
+      "referer": "https://hitomi.la/"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://ltn.gold-usergeneratedcontent.net/artist/tatsuwaipu-all.nozomi",
+    "headers": {
+      "content-type": "application/x-nozomi",
+      "content-length": "120"
+    },
+    "body": "get-ltn-gold-usergeneratedcontent-net-artist-tatsuwaipu-all-nozo-5fc0f955.bin"
+  },
+  "at": "2026-12-11T06:57:30.811Z"
+}

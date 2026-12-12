@@ -1,0 +1,10 @@
+{
+  "call": "pages",
+  "args": [
+    "4381850"
+  ],
+  "asks": [
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4381850-js-df2ce2af"
+  ],
+  "gives": "pages.answer.json"
+}

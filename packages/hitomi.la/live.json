@@ -1,0 +1,41 @@
+{
+  "at": "2026-12-12T01:38:29.853Z",
+  "sourceHash": "fe25e1c531a0b3d1441a12185860038a962342b5bb84b91b0134013f002393cf",
+  "requests": 248,
+  "hosts": [
+    "btn.gold-usergeneratedcontent.net",
+    "ltn.gold-usergeneratedcontent.net",
+    "w2.gold-usergeneratedcontent.net"
+  ],
+  "cases": {
+    "cover": "same",
+    "derive-today": "same",
+    "item-long": "same",
+    "item": "same",
+    "latest-1": "same",
+    "latest-end": "same",
+    "not-found": "same",
+    "page": "same",
+    "pages-kept-today": "same",
+    "pages": "same",
+    "popular": "same",
+    "published": "same",
+    "reads-galleries": "same",
+    "reads-reader": "same",
+    "reads-typed": "same",
+    "search-exclude": "same",
+    "search-tag-popular-month": "same",
+    "search-tag-popular-week": "same",
+    "search-tag-popular-year": "same",
+    "search-tag-popular": "same",
+    "search-tag-sorted": "same",
+    "search": "same",
+    "thumb": "same",
+    "thumbs": "same"
+  },
+  "points": {
+    "S3.15": "pass",
+    "S1.10": "pass",
+    "S4.3": "pass"
+  }
+}

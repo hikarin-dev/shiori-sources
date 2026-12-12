@@ -1,0 +1,10 @@
+{
+  "call": "item",
+  "args": [
+    "9999999999"
+  ],
+  "asks": [
+    "get-ltn-gold-usergeneratedcontent-net-galleries-9999999999-js-48d2d703"
+  ],
+  "throws": "not-found"
+}

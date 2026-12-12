@@ -1,0 +1,30 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    25,
+    {
+      "tags": [
+        {
+          "kind": "group",
+          "name": "tatsuwa no sato"
+        }
+      ],
+      "sort": "published"
+    }
+  ],
+  "asks": [
+    "get-ltn-gold-usergeneratedcontent-net-group-date-published-tatsu-50f5abff",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3432138-js-1f93f2eb",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3616715-js-a6660df7",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3616754-js-72703e70",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4173789-js-f5fe4756",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4198366-js-e21825fc",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3838751-js-b3c6db6c"
+  ],
+  "proves": [
+    "S3.4",
+    "S3.5"
+  ],
+  "gives": "search-tag-sorted.answer.json"
+}
