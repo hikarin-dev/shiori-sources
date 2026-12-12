@@ -77,7 +77,8 @@ Points:
 
 - **S8.1** `pace` has a basis with its evidence: the address of the published limit or of the
   reference's setting, or the date of the measurement.
-- **S8.2** The requests of every case keep to the declared pace and buckets.
+- **S8.2** The requests of every case keep to the declared pace and buckets. A redirect's steps
+  are its request's (L2.2): the tester times a chain by its first request.
 - **S8.3** An address with a limit of its own has a bucket.
 - **S8.4** A source whose requests reach servers another source's also reach names the same
   `shares`.
@@ -91,6 +92,11 @@ Points:
   once. The library never goes faster than declared, whatever the site would bear. While the
   person is signed in, `auth.pace` and `auth.buckets` stand for `pace` and `buckets`, each where
   declared, and a budget several sources share keeps to the slowest of them as each stands.
+  - **A redirect is part of the request it answers.** Its steps (five at most) are followed at
+    once, within that request's turn, and take no turn of their own. The site led there itself,
+    as it would lead any browser at once; and a pace read from a reference is a pace of calls
+    whose redirects its client follows inside the one call. Pacing each step would hold a
+    person's page for no limit anyone has shown.
 - **L2.3 A bucket holds its own.** A request that fits one waits for the bucket and for the
   pace. Where the bucket names headers, a count of none left holds its requests until the time
   the answer names.

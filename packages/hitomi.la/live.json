@@ -1,14 +1,15 @@
 {
-  "at": "2026-12-12T02:44:29.612Z",
-  "sourceHash": "a8591f43e7fd7068d9e0e56de337441874791e421319e38777189b576bdfe1bc",
+  "at": "2026-12-12T04:51:49.046Z",
+  "sourceHash": "c0bcb6e7aa5eb96901e5ee286fdd70ec6dee7aa9f4b150f53898a189fa2b3d9f",
   "requests": 248,
   "hosts": [
-    "atn.gold-usergeneratedcontent.net",
+    "btn.gold-usergeneratedcontent.net",
     "ltn.gold-usergeneratedcontent.net",
-    "w1.gold-usergeneratedcontent.net"
+    "w2.gold-usergeneratedcontent.net"
   ],
   "cases": {
     "cover": "same",
+    "derive-no-id": "same",
     "derive-today": "same",
     "item-long": "same",
     "item": "same",

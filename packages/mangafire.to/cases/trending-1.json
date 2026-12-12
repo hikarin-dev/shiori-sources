@@ -1,0 +1,11 @@
+{
+  "call": "list",
+  "args": [
+    "trending",
+    null
+  ],
+  "asks": [
+    "page-site-get-320e44cd"
+  ],
+  "gives": "trending-1.answer.json"
+}

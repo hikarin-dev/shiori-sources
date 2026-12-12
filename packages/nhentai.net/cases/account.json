@@ -1,0 +1,12 @@
+{
+  "call": "account",
+  "args": [],
+  "asks": [
+    "get-nhentai-net-api-v2-user-1e7de7c6"
+  ],
+  "proves": [
+    "S7.2"
+  ],
+  "signedIn": true,
+  "gives": "account.answer.json"
+}

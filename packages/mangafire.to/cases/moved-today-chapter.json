@@ -1,0 +1,40 @@
+{
+  "asks": [],
+  "call": "moved",
+  "args": [
+    "29rn4~y4n4ykv",
+    {
+      "kind": "chapter",
+      "seriesSourceId": "29rn4",
+      "titleHid": "29rn4",
+      "chapterId": "y4n4ykv",
+      "language": "en",
+      "title": {
+        "hid": "29rn4",
+        "slug": "firefly-wedding",
+        "title": "Firefly Wedding",
+        "type": "manga",
+        "languages": [
+          "en",
+          "es-la",
+          "ja",
+          "pt-br"
+        ],
+        "hasVolumes": true
+      },
+      "chapter": {
+        "id": "y4n4ykv",
+        "language": "en",
+        "number": 68,
+        "name": "NECESSITY",
+        "type": "official",
+        "created_at": 1783305580,
+        "pages": []
+      }
+    }
+  ],
+  "proves": [
+    "S9.3"
+  ],
+  "gives": "moved-today-chapter.answer.json"
+}

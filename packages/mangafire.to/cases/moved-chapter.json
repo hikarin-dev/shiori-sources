@@ -1,0 +1,46 @@
+{
+  "asks": [],
+  "call": "moved",
+  "args": [
+    "4422148",
+    {
+      "kind": "chapter",
+      "seriesSourceId": "29rn4",
+      "titleHid": "29rn4",
+      "chapterId": "4422148",
+      "language": "en",
+      "title": {
+        "hid": "29rn4",
+        "slug": "firefly-wedding",
+        "title": "Firefly Wedding",
+        "type": "manga",
+        "languages": [
+          "en",
+          "es-la",
+          "ja",
+          "pt-br"
+        ],
+        "hasVolumes": true
+      },
+      "chapter": {
+        "id": "4422148",
+        "language": "en",
+        "number": "69",
+        "name": "For Eternity, No Matter What",
+        "type": "unofficial",
+        "createdAt": 1757144633,
+        "pages": [
+          {
+            "url": "https://l1n.mfcdn1.xyz/mf/old/p.jpg",
+            "width": 1400,
+            "height": 2100
+          }
+        ]
+      }
+    }
+  ],
+  "proves": [
+    "S9.3"
+  ],
+  "gives": "moved-chapter.answer.json"
+}

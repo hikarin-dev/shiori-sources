@@ -1,0 +1,19 @@
+{
+  "asks": [],
+  "call": "link",
+  "args": [
+    "29rn4~y4n4ykv",
+    {
+      "titleHid": "29rn4",
+      "chapterId": "y4n4ykv",
+      "slug": "firefly-wedding",
+      "number": 1,
+      "language": "en",
+      "type": "official"
+    }
+  ],
+  "proves": [
+    "S1.15"
+  ],
+  "gives": "link-chapter.answer.json"
+}

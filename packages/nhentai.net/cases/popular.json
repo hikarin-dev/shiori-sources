@@ -1,0 +1,11 @@
+{
+  "call": "list",
+  "args": [
+    "popular",
+    null
+  ],
+  "asks": [
+    "get-nhentai-net-api-v2-search-a26cc33a"
+  ],
+  "gives": "popular.answer.json"
+}

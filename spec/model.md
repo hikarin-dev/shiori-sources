@@ -178,9 +178,23 @@ A chapter's gallery keeps the chapter's own `extra`, which is what a call on the
 handed back, and its series' beside it, since the chapter's title, tags and people are the
 series'. A package in a working folder has no version: the gallery records none for it.
 
+**What `derive` may assume of a kept record:** that it is JSON, and nothing more. It's what this
+source's `item` kept in some version of it, or, for a source people already have galleries from,
+a shape today's code kept (its continuity sheet lists them). Either may lack any field: an
+older version kept less, and today's code kept what it needed then. Derive is handed the record
+alone, never the gallery's other fields (its address, its title, its ref).
+
+- **It answers what the record holds.** A field the record lacks is left out of the answer,
+  `ref` and `title` among them, and the gallery keeps its own value for each field left out. It
+  never guesses one, and never asks for one (S3.12).
+- **A record that holds nothing it can read** (none of the shapes it knows) answers `null`:
+  nothing is gained, and the gallery stays as it is.
+- **It never fails.** `changed` says the source needs a fix, and a record kept long ago isn't the
+  source's fault; so no case expects derive to fail.
+
 - **S2.10** `extra` holds what `derive` needs to answer the item again, within its size.
 - **S2.11** `derive(extra)` of an item answers that same item, field for field, and makes no
-  request.
+  request. Of any kept record it answers what the record holds, or `null`, and never fails.
 
 ## A list of words can grow
 

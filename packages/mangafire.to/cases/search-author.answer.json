@@ -1,0 +1,106 @@
+{
+  "items": [
+    {
+      "ref": "29rn4",
+      "title": "Firefly Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 9.3,
+        "rank": 26
+      }
+    },
+    {
+      "ref": "zlyrm",
+      "title": "Promise Cinderella",
+      "cover": "https://s.mfcdn.nl/images/poster/f/5e/f5e7fbcdcc547bb6c6e5caf5cce2a1ea@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2017
+      },
+      "stats": {
+        "score": 8.56,
+        "rank": 3575
+      }
+    },
+    {
+      "ref": "qk51v",
+      "title": "Just a Few Words",
+      "cover": "https://s.mfcdn.nl/images/poster/6/c5/6c5329e234a42ff22b5b41ee34c6d0d1@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2022
+      },
+      "stats": {
+        "score": 9.42,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "ooorz",
+      "title": "Promise Cinderella # Strike One",
+      "cover": "https://s.mfcdn.nl/images/poster/7/61/761862dca0f48fa9dc9eb70c523310c1@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "stats": {
+        "score": 4,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "mq5k8",
+      "title": "Tsundere Orihime",
+      "cover": "https://s.mfcdn.nl/images/poster/4/f5/4f506779636eb01cd8cccc7b19b1d3c1@300.webp",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "stats": {
+        "score": 10,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "xvrwz",
+      "title": "Good Couple Day",
+      "cover": "https://s.mfcdn.nl/images/poster/6/2c/62c02d154d3e0215cdbec525fcb7f792@300.webp",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "ox9x8",
+      "title": "Unrivaled Chocolate",
+      "cover": "https://s.mfcdn.nl/images/poster/7/56/756c6e3ed8d30cff9ba445b822f8d574@300.webp",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "stats": {
+        "score": 9,
+        "rank": 0
+      }
+    }
+  ],
+  "next": null
+}

@@ -1,0 +1,153 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/titles",
+      "params": {
+        "artists": [
+          "292507"
+        ],
+        "order": {
+          "views_7d": "desc"
+        },
+        "languages": [
+          "en"
+        ],
+        "page": 1,
+        "limit": 50
+      }
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": [
+          {
+            "chapter_updated_at": 1796177715,
+            "content_rating": "suggestive",
+            "id": "29rn4",
+            "latest_chapter": 79.6,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@100.webp"
+            },
+            "rank": 26,
+            "rated_avg": 9.3,
+            "slug": "firefly-wedding",
+            "status": "finished",
+            "title": "Firefly Wedding",
+            "type": "manga",
+            "url": "/title/29rn4-firefly-wedding",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1783305236,
+            "content_rating": "safe",
+            "id": "zlyrm",
+            "latest_chapter": 120,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/5e/f5e7fbcdcc547bb6c6e5caf5cce2a1ea.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/5e/f5e7fbcdcc547bb6c6e5caf5cce2a1ea@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/5e/f5e7fbcdcc547bb6c6e5caf5cce2a1ea@100.webp"
+            },
+            "rank": 3575,
+            "rated_avg": 8.56,
+            "slug": "puromisu-shinderera",
+            "status": "finished",
+            "title": "Promise Cinderella",
+            "type": "manga",
+            "url": "/title/zlyrm-puromisu-shinderera",
+            "year": 2017
+          },
+          {
+            "chapter_updated_at": 1711262992,
+            "content_rating": "safe",
+            "id": "ooorz",
+            "latest_chapter": 3,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/61/761862dca0f48fa9dc9eb70c523310c1.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/61/761862dca0f48fa9dc9eb70c523310c1@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/61/761862dca0f48fa9dc9eb70c523310c1@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 4,
+            "slug": "batsu-ichi-arasaa-joshi-to-danshi-kokosei",
+            "status": "finished",
+            "title": "Promise Cinderella # Strike One",
+            "type": "manga",
+            "url": "/title/ooorz-batsu-ichi-arasaa-joshi-to-danshi-kokosei",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1681995865,
+            "content_rating": "safe",
+            "id": "xvrwz",
+            "latest_chapter": 0,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/2c/62c02d154d3e0215cdbec525fcb7f792.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/2c/62c02d154d3e0215cdbec525fcb7f792@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/2c/62c02d154d3e0215cdbec525fcb7f792@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "good-couple-dayy",
+            "status": "finished",
+            "title": "Good Couple Day",
+            "type": "other",
+            "url": "/title/xvrwz-good-couple-dayy",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1711452601,
+            "content_rating": "safe",
+            "id": "mq5k8",
+            "latest_chapter": 0,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/f5/4f506779636eb01cd8cccc7b19b1d3c1.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/f5/4f506779636eb01cd8cccc7b19b1d3c1@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/f5/4f506779636eb01cd8cccc7b19b1d3c1@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "tsundere-orihimee",
+            "status": "finished",
+            "title": "Tsundere Orihime",
+            "type": "other",
+            "url": "/title/mq5k8-tsundere-orihimee",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1679320333,
+            "content_rating": "safe",
+            "id": "ox9x8",
+            "latest_chapter": 0,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/56/756c6e3ed8d30cff9ba445b822f8d574.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/56/756c6e3ed8d30cff9ba445b822f8d574@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/56/756c6e3ed8d30cff9ba445b822f8d574@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9,
+            "slug": "unrivaled-chocolatee",
+            "status": "finished",
+            "title": "Unrivaled Chocolate",
+            "type": "other",
+            "url": "/title/ox9x8-unrivaled-chocolatee",
+            "year": 2019
+          }
+        ],
+        "meta": {
+          "has_more": false,
+          "limit": 50,
+          "page": 1
+        }
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-12T04:02:41.348Z"
+}

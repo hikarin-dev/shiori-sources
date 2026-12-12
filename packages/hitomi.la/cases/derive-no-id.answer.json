@@ -1,0 +1,118 @@
+{
+  "cover": {
+    "hash": "7da4809e3debacdfda6cd73cfb9f7b7e667f813f052766fb0edb471ec44df32d"
+  },
+  "people": [
+    {
+      "name": "tatsuwaipu",
+      "roles": [
+        "art"
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "kind": "tag:female",
+      "name": "ahegao"
+    },
+    {
+      "kind": "tag:female",
+      "name": "anal"
+    },
+    {
+      "kind": "tag:female",
+      "name": "anal intercourse"
+    },
+    {
+      "kind": "parody",
+      "name": "original"
+    },
+    {
+      "kind": "group",
+      "name": "tatsuwa no sato"
+    }
+  ],
+  "category": "doujinshi",
+  "language": "en",
+  "counts": {
+    "pages": 3
+  },
+  "pageHints": [
+    {
+      "width": 1280,
+      "height": 920
+    },
+    {
+      "width": 1280,
+      "height": 1780
+    },
+    {
+      "width": 1280,
+      "height": 1780
+    }
+  ],
+  "thumbs": true,
+  "extra": {
+    "language": "english",
+    "language_localname": "English",
+    "type": "doujinshi",
+    "artists": [
+      {
+        "artist": "tatsuwaipu",
+        "url": "/artist/tatsuwaipu-all.html"
+      }
+    ],
+    "groups": [
+      {
+        "group": "tatsuwa no sato",
+        "url": "/group/tatsuwa%20no%20sato-all.html"
+      }
+    ],
+    "parodies": [
+      {
+        "parody": "original",
+        "url": "/series/original-all.html"
+      }
+    ],
+    "tags": [
+      {
+        "male": "",
+        "female": "1",
+        "tag": "ahegao",
+        "url": "/tag/female%3Aahegao-all.html"
+      },
+      {
+        "url": "/tag/female%3Aanal-all.html",
+        "tag": "anal",
+        "female": "1",
+        "male": ""
+      },
+      {
+        "tag": "anal intercourse",
+        "female": "1",
+        "male": "",
+        "url": "/tag/female%3Aanal%20intercourse-all.html"
+      }
+    ],
+    "files": [
+      {
+        "hash": "7da4809e3debacdfda6cd73cfb9f7b7e667f813f052766fb0edb471ec44df32d",
+        "name": "01.jpg",
+        "width": 1280,
+        "height": 920
+      },
+      {
+        "hash": "878764cd098ef4d3a42c325553dd3b4b10384135bd088c5dbb95ec920fe0721a",
+        "name": "02.jpg",
+        "width": 1280,
+        "height": 1780
+      },
+      {
+        "hash": "dceede5bc8ca4a97ebf38f398f1d3db89236d83ac8211c12e4184dfe12872d3a",
+        "name": "03.jpg",
+        "width": 1280,
+        "height": 1780
+      }
+    ]
+  }
+}

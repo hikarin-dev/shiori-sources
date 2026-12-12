@@ -1,0 +1,32 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "tags": [
+        {
+          "kind": "tag",
+          "name": "marriage"
+        },
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "sort": "trending"
+    }
+  ],
+  "asks": [
+    "page-site-get-940de57e",
+    "page-site-get-d3cca740"
+  ],
+  "proves": [
+    "S3.5"
+  ],
+  "gives": "search-own-tag.answer.json"
+}

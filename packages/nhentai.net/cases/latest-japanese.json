@@ -1,0 +1,19 @@
+{
+  "call": "list",
+  "args": [
+    "latest",
+    null,
+    {
+      "filters": {
+        "language": "japanese"
+      }
+    }
+  ],
+  "asks": [
+    "get-nhentai-net-api-v2-search-4f69fda2"
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "gives": "latest-japanese.answer.json"
+}

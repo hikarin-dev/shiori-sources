@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-12T01:54:11.278Z",
-  "sourceHash": "8aba783200b036ee0242bb3a2f5d73ffc4a82f6c95457e933434f340a4ca28a1",
+  "at": "2026-12-12T04:50:31.825Z",
+  "sourceHash": "798e4c0cf43134f1419d6529a64a9586c851a2c2f0efedc397657bc5b6e59338",
   "requests": 25,
   "hosts": [
     "api.mangadex.org",
@@ -12,6 +12,7 @@
     "chapters-volume": "same",
     "chapters": "same",
     "cover": "same",
+    "derive-no-id": "same",
     "derive-today-chapter": "same",
     "derive-today-title": "same",
     "item-by-chapter-link": "same",

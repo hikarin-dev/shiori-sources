@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://nhentai.net/api/v2/user",
+    "headers": {
+      "authorization": "Key <key>",
+      "user-agent": "<client>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://nhentai.net/api/v2/user",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "221"
+    },
+    "body": "get-nhentai-net-api-v2-user-1e7de7c6.json"
+  },
+  "at": "2026-12-12T04:10:06.281Z",
+  "signedIn": true
+}

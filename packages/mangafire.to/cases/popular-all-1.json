@@ -1,0 +1,11 @@
+{
+  "call": "list",
+  "args": [
+    "popular-all",
+    null
+  ],
+  "asks": [
+    "page-site-get-2c545d36"
+  ],
+  "gives": "popular-all-1.answer.json"
+}

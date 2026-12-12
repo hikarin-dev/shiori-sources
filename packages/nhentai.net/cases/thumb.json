@@ -1,0 +1,16 @@
+{
+  "call": "cover",
+  "args": [
+    {
+      "path": "galleries/4397654/2t.webp.webp"
+    }
+  ],
+  "asks": [
+    "get-nhentai-net-api-v2-config-1a11fb81",
+    "get-t3-nhentai-net-galleries-4397654-2t-webp-webp-f04b46bd"
+  ],
+  "proves": [
+    "S3.10"
+  ],
+  "gives": "thumb.answer.json"
+}
