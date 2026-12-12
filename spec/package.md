@@ -303,14 +303,28 @@ share.
   It's held to the same lint and the same tester.
 - **The family's code is each site's own:** the lint of a site (and its `check`) reads its
   family's folder too, and `lint <family>` reads that folder alone.
-- **Cases:** the family's cases run for each site with that site's values put in. A site adds
-  recordings of its own only where its answers differ in shape.
+- **Cases:** the family's cases (`families/<family>/cases/`) run for each of its sites, with that
+  site's values put in.
+  - A family's case says its call and its arguments (and `proves`, `signedIn`, `settings`). In
+    any text of its arguments `{home}` is the site's home, with no slash at its end, and
+    `{site.<name>}` a value of its `site`; a text that is one such hole alone takes the value as
+    it is. So a link, a pasted address or a kept record is written once for every site.
+  - What a case asks and gives is each site's, since a site's recordings and answers are its
+    own. `record <site>` writes the site's record of a family's case into the site's `cases/`,
+    under the same name, and replay runs that. A site's record may add `signedIn`, where the
+    site needs a sign-in the family doesn't.
+  - A family's case not yet recorded for a site is left out of its replay and its `live`, and
+    waits to be recorded.
+  - A site has cases of its own besides, for what only it has (its own galleries, its account).
 
 Points:
 
 - **S10.1** A site of a family is a manifest, plus a `site.ts` only for calls its values can't
-  express. The report counts the calls a site replaces.
-- **S10.2** The family's cases pass for the site with its own values.
+  express: never a `source.ts` of its own, and never a `site.ts` that replaces every call. The
+  report counts the calls a site replaces (`replaces`), read from `site.ts` as written: the keys
+  of the object its function answers.
+- **S10.2** The family's cases pass for the site with its own values: each is recorded for the
+  site, asks what the family's asks with the site's values put in, and passes.
 - **S10.3** The site passes `live` by itself: its own run against its own site, whose live record
   carries the point. A family's pass proves nothing about a site.
 

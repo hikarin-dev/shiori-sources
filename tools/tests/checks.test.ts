@@ -1,10 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { bootScript, sourceScript } from '../build.ts';
 import { verdicts, waiting, type Evidence } from '../checks.ts';
 import type { Json, Manifest } from '../host.ts';
-import { nameOf } from '../store.ts';
+import { reportOf } from '../release.ts';
+import { nameOf, siteValues } from '../store.ts';
 import { withBrowser } from '../replay/run.ts';
 import type { Case, Loaded, Ran } from '../replay/shapes.ts';
 
@@ -195,4 +198,33 @@ test('a case that runs signed in and was never recorded waits for the owner: the
   assert.match(verdicts(e)['S7.2']!.why!, /^waits for the owner to sign in: account/);
   e.pkg.cases = [...e.pkg.cases.filter((c) => c !== waits), { ...waits, asks: [], throws: 'sign-in' }];
   assert.equal(verdicts(e)['S7.2']!.why, 'no case is offered as its proof (`proves`)', 'once recorded it runs as any case (here it never ran)');
+});
+
+test('S10.1 S10.2 a site of a family: its family\'s cases recorded for it as the family asks them, and a site.ts only for some calls', async () => {
+  const dir = mkdtempSync(join(tmpdir(), 'sources-site-'));
+  try {
+    const e = await evidence();
+    const site = (more: Partial<Evidence['pkg']>): Evidence => ({ ...e, pkg: { ...e.pkg, dir, family: 'kin', familyCases: [{ name: 'item', call: 'item', args: ['a1'], asks: [] }], unrecorded: [], ...more } });
+    const of = (more: Partial<Evidence['pkg']> = {}) => { const all = verdicts(site(more)); return [all['S10.1'], all['S10.2']]; };
+    assert.deepEqual(of(), [{ is: 'pass' }, { is: 'pass' }], 'no site.ts, and the family\'s case passes as the site recorded it');
+    assert.match(of({ familyCases: [{ name: 'item', call: 'item', args: ['b2'], asks: [] }] })[1]!.why!, /^item: the site's record asks otherwise than its family's case/);
+    const unrecorded = { familyCases: [...site({}).pkg.familyCases!, { name: 'list-3', call: 'list', args: ['popular', 3], asks: [] }], unrecorded: ['list-3'] };
+    assert.deepEqual(of(unrecorded)[1], { is: 'untested', why: 'list-3 is a case of its family not yet recorded for this site (npm run sources -- record example list-3)' });
+    assert.deepEqual(of({ familyCases: [] })[1], { is: 'untested', why: 'its family has no cases yet (families/kin/cases/)' });
+
+    writeFileSync(join(dir, 'site.ts'), "import { defineSite } from '../../lib/index.ts';\nexport default defineSite((h, site, family) => ({ item: family.item }));\n");
+    assert.deepEqual(of()[0], { is: 'pass' }, 'it replaces one call');
+    assert.deepEqual(reportOf({ pkg: site({}).pkg, all: {}, liveIsCurrent: false } as never, 1).replaces, ['item'], 'the report counts it');
+    writeFileSync(join(dir, 'site.ts'), `export default defineSite(() => ({ ${e.out.calls.map((call) => `${call}: () => null`).join(', ')} }));\n`);
+    assert.match(of()[0]!.why!, /replaces every call the source has/);
+    writeFileSync(join(dir, 'site.ts'), 'export default defineSite((h, site, family) => ({ ...family }));\n');
+    assert.equal(of()[0]!.is, 'untested', 'a spread can\'t be read as the calls it replaces');
+    writeFileSync(join(dir, 'source.ts'), 'export default null;\n');
+    assert.match(of()[0]!.why!, /has a source\.ts of its own/);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('a family\'s cases are each site\'s with its values put in: {home} and {site.<name>}, a lone hole taking the value as it is', () => {
+  const m = { home: 'https://example.org/', site: { path: '/list', page: 2 } };
+  assert.deepEqual(siteValues(['{home}/g/1', '{site.path}?p={site.page}', '{site.page}', { at: '{home}' }, 3, '{site.none}'], m), ['https://example.org/g/1', '/list?p=2', 2, { at: 'https://example.org' }, 3, '{site.none}']);
 });

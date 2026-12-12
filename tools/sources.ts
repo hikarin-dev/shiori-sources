@@ -72,10 +72,11 @@ async function replay(id: string): Promise<number> {
   const pkg = readPackage(id);
   if (!pkg.cases.length) throw new Error('the package has no case yet');
   const away = picturesAway(pkg.cases, readRecordings(pkg.recordings, pkg.pictures));
-  const out = await withBrowser(async (run) => run(await input(pkg, pkg.cases.filter((c) => !away.includes(c.name)))));
+  const out = await withBrowser(async (run) => run(await input(pkg, pkg.cases.filter((c) => !away.includes(c.name) && !pkg.unrecorded?.includes(c.name)))));
   if (out.failed) throw new Error(out.failed);
   const passed = out.ran.map((ran) => tell(pkg, pkg.cases.find((c) => c.name === ran.name)!, ran));
   for (const name of away) console.log(`untested  ${name}: ${PICTURE_AWAY}. Record it again to have it (npm run sources -- record ${id} ${name})`);
+  for (const name of pkg.unrecorded ?? []) console.log(`untested  ${name}: its family's case, not yet recorded for this site (npm run sources -- record ${id} ${name})`);
   for (const line of out.said) console.log(`      the page said: ${line}`);
   console.log(`${passed.filter(Boolean).length} of ${passed.length} cases pass.${away.length ? ` ${away.length} untested: ${PICTURE_AWAY}.` : ''}`);
   return passed.every(Boolean) ? 0 : 1;

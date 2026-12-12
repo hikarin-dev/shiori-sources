@@ -10,8 +10,12 @@ import { headerSize } from '../../app/js/page-size.js';
 import { EXT, declaredHosts, pictureType, withFamily, type Json, type Manifest, type PictureType } from './host.ts';
 import { exchangeKey, requestKey, type Case, type Exchange, type Loaded, type LoadedExchange, type RecordedPicture, type Recording } from './replay/shapes.ts';
 
-/** A package as its author wrote it, the folder its recordings are kept in, and the one its recorded pictures are. */
-export interface Package { id: string; dir: string; manifest: Manifest; family?: string; cases: Case[]; recordings: string; pictures: string }
+/**
+ * A package as its author wrote it, the folder its recordings are kept in, and the one its recorded pictures are. A site
+ * of a family: its family's cases as they are for it (`familyCases`), among its `cases`, and those never recorded for it
+ * yet (`unrecorded`), which no run but `record` asks.
+ */
+export interface Package { id: string; dir: string; manifest: Manifest; family?: string; familyCases?: Case[]; unrecorded?: string[]; cases: Case[]; recordings: string; pictures: string }
 
 const json = (file: string): unknown => JSON.parse(readFileSync(file, 'utf8'));
 const write = (file: string, value: unknown) => writeFileSync(file, `${JSON.stringify(value, null, 2)}\n`);
@@ -62,7 +66,39 @@ export function readPackage(id: string): Package {
   const own = json(join(dir, 'manifest.json')) as Record<string, Json>;
   const family = typeof own.family === 'string' ? own.family : undefined;
   const manifest = (family ? withFamily(own, json(join(ROOT, 'families', family, 'family.json')) as Record<string, Json>) : own) as unknown as Manifest;
-  return { id, dir, manifest, ...(family ? { family } : {}), cases: readCases(join(dir, 'cases')), recordings: recordingsDir(id), pictures: picturesDir(id) };
+  const cases = readCases(join(dir, 'cases'));
+  if (!family) return { id, dir, manifest, cases, recordings: recordingsDir(id), pictures: picturesDir(id) };
+  // A family's case the site hasn't recorded runs as the family wrote it, with the site's values; the site's record of
+  // one, in its own cases, under the same name, stands for it.
+  const shared = familyCases(join(ROOT, 'families', family, 'cases'), manifest);
+  const unrecorded = shared.filter((c) => !cases.some((one) => one.name === c.name));
+  return {
+    id, dir, manifest, family, familyCases: shared, unrecorded: unrecorded.map((c) => c.name),
+    cases: [...cases, ...unrecorded].sort((a, b) => (a.name < b.name ? -1 : 1)), recordings: recordingsDir(id), pictures: picturesDir(id),
+  };
+}
+/**
+ * A family's cases (`dir`, its `cases/`) as they are for one of its sites: each its call and arguments, with the site's
+ * values put in (siteValues). What a case asks and gives is each site's, never the family's.
+ */
+export function familyCases(dir: string, m: Pick<Manifest, 'home' | 'site'>): Case[] {
+  return readCases(dir).map(({ asks: _asks, gives: _gives, throws: _throws, ...c }) => ({ ...c, args: siteValues(c.args ?? [], m) as Json[], asks: [] }));
+}
+/**
+ * A family case's arguments with a site's values put in: `{home}` (its home, with no slash at its end) and
+ * `{site.<name>}` (a value of its `site`) in any text. A text that is one such hole alone takes the value as it is.
+ */
+export function siteValues(value: Json, m: Pick<Manifest, 'home' | 'site'>): Json {
+  const valueOf = (name: string): Json | undefined => (name === 'home' ? m.home.replace(/\/+$/, '') : m.site?.[name.slice('site.'.length)]);
+  const HOLE = /\{(home|site\.[A-Za-z0-9_-]+)\}/g;
+  if (typeof value === 'string') {
+    const whole = /^\{(home|site\.[A-Za-z0-9_-]+)\}$/.exec(value);
+    if (whole) return valueOf(whole[1]!) ?? value;
+    return value.replace(HOLE, (hole, name: string) => { const v = valueOf(name); return v === undefined ? hole : typeof v === 'string' ? v : JSON.stringify(v); });
+  }
+  if (Array.isArray(value)) return value.map((v) => siteValues(v, m));
+  if (value && typeof value === 'object') return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, siteValues(v, m)]));
+  return value;
 }
 /** A case's own file is `<name>.json`; the answer it must give is beside it, named by its `gives`. */
 export function readCases(dir: string): Case[] {
@@ -70,12 +106,14 @@ export function readCases(dir: string): Case[] {
   return readdirSync(dir).filter((file) => file.endsWith('.json') && !file.endsWith('.answer.json')).sort()
     .map((file) => ({ ...(json(join(dir, file)) as Omit<Case, 'name'>), name: file.slice(0, -5) }));
 }
+// (A site of a family may have no cases/ of its own until its first record of one.)
 export function writeCase(dir: string, c: Case): void {
   const { name, ...rest } = c;
+  mkdirSync(dir, { recursive: true });
   write(join(dir, `${name}.json`), rest);
 }
 export const readAnswer = (dir: string, file: string): Json => json(join(dir, file)) as Json;
-export const writeAnswer = (dir: string, file: string, value: Json): void => write(join(dir, file), value);
+export const writeAnswer = (dir: string, file: string, value: Json): void => { mkdirSync(dir, { recursive: true }); write(join(dir, file), value); };
 
 /** The recordings of requests in `dir` (a package's `recordings`), their pictures read from `pictures` (its `pictures`). */
 export function readRecordings(dir: string, pictures: string): Loaded[] {

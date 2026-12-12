@@ -107,7 +107,8 @@ interface Case {
   once the owner has signed in: for a key, the runner hands the key to such a case and to no
   other. Until it's recorded, `record` and `live` leave it out, and each point it `proves` is
   `untested`, waiting for the owner. In replay it's handed `<key>`, as its recordings have it.
-- A family's cases run for each of its sites, with that site's values put in.
+- A family's cases run for each of its sites, with that site's values put in, each as the site
+  recorded it ([package.md](package.md), Families).
 - **A report (`h.tell`) is never sent by the tester,** in any mode. The picture it would report
   is a stand-in, so what it says would be false. It's shown with the case's run, counts as no
   request, and isn't in `asks`. A site first sees a source's reports from a host.
@@ -146,7 +147,7 @@ of the points beside it.
 | Two packages whose hosts overlap name the same `shares` | S8.4 |
 | Its id is the key today's galleries carry, its chapter refs are of the form today's are kept under, and the key it makes for a stored page is that page's (`today.json`) | S9.1, S9.2, S9.4 |
 | A match `moved` answers finds a chapter in its series' chapter list, as the cases recorded it, and `moved` answers `null` only for a ref an answer gives | S9.3 |
-| A family's cases pass with the site's values, and the calls its `site.ts` replaces are counted | S10.1, S10.2 |
+| A family's cases are recorded for the site as the family asks them, with the site's values, and pass; a site has no `source.ts`, and the calls its `site.ts` replaces are counted, never all of them | S10.1, S10.2 |
 
 The rest are proved by a case (`where` points: the case shows the thing working), by `live`, or
 by the owner's look ([points.json](points.json) says which).
