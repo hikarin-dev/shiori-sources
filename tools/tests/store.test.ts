@@ -9,7 +9,7 @@ import { mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'n
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { ROOT } from '../build.ts';
-import { LIVE_REQUESTS, budget, exchangeName, madeUp, nameOf, pictureFile, readRecordings, recordedPicture, spend, spent, standIn, writeRecording } from '../store.ts';
+import { LIVE_REQUESTS, budget, exchangeName, madeUp, nameOf, pictureFile, pruneRecordings, readRecordings, recordedPicture, spend, spent, standIn, unusedRecordings, writeExchange, writeRecording } from '../store.ts';
 import { picturesAway, type Asked, type Case, type Exchanged, type Ran, type Recording } from '../replay/shapes.ts';
 
 test('a picture\'s stand-in is a made-up file the library reads as the same type and size, and whole', () => {
@@ -131,4 +131,31 @@ test('no picture is tracked under recordings/: the owner\'s rule, whatever a fil
   const tracked = listed.stdout.split('\0').filter(Boolean);
   const pictures = tracked.filter((file) => /\.(png|jpe?g|gif|webp|avif|jxl|bmp|tiff?|heic|heif|ico|svg)$/i.test(file) || recordedPicture(readFileSync(join(ROOT, file)), '') !== null);
   assert.deepEqual(pictures, []);
+});
+
+test('recordings and exchanges no case asks are listed with their files, and pruned; what a case asks, the budget and the pictures stay', () => {
+  const base = mkdtempSync(join(tmpdir(), 'sources-unused-'));
+  try {
+    const [dir, pictures] = [join(base, 'recordings'), join(base, 'pictures')];
+    const asked = (path: string) => ({ method: 'GET' as const, url: `https://api.example.org/${path}`, headers: {} });
+    const answer = (bytes: Uint8Array, type = 'application/json') => ({ status: 200, url: 'https://api.example.org/', headers: { 'content-type': type }, bytes });
+    const text = new TextEncoder().encode('{}');
+    for (const path of ['used', 'old']) writeRecording(dir, pictures, asked(path), answer(text), []);
+    writeRecording(dir, pictures, asked('old.png'), answer(madeUp('image/png', 10, 10)!, 'image/png'), []);
+    const used = writeExchange(dir, { page: 'p', route: 'r', value: 1 }, { ok: true, value: 'x' });
+    const stale = writeExchange(dir, { page: 'p', route: 'r', value: 2 }, { ok: true, value: 'y' });
+    spend(dir);
+    const cases = [{ asks: [nameOf(asked('used')), used.name] }, { asks: [] }];
+    assert.deepEqual(unusedRecordings(dir, cases), [
+      { name: nameOf(asked('old')), files: [`${nameOf(asked('old'))}.recording.json`, `${nameOf(asked('old'))}.json`] },
+      { name: nameOf(asked('old.png')), files: [`${nameOf(asked('old.png'))}.recording.json`] },
+      { name: stale.name, files: [`${stale.name}.exchange.json`] },
+    ].sort((a, b) => (a.files[0]! < b.files[0]! ? -1 : 1)));
+    assert.deepEqual(pruneRecordings({ recordings: dir, cases: cases as Case[] }).sort(), [nameOf(asked('old')), nameOf(asked('old.png')), stale.name].sort());
+    assert.deepEqual(readdirSync(dir).sort(), [`${nameOf(asked('used'))}.json`, `${nameOf(asked('used'))}.recording.json`, `${used.name}.exchange.json`, 'spent.json'].sort());
+    assert.equal(readdirSync(pictures).length, 1, 'the local store, which other checkouts share, is left as it is');
+    assert.deepEqual(unusedRecordings(dir, cases), []);
+  } finally {
+    rmSync(base, { recursive: true, force: true });
+  }
 });
