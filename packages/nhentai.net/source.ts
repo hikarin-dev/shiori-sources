@@ -245,6 +245,15 @@ export default defineSource((h) => {
       return { url: url.href };
     },
 
+    // Whose key it is: the site's own profile for the key (`/user`, `UserMeResponse`). With no key the site
+    // answers 401, which is no one.
+    account: async () => {
+      const got = await h.fetch(`${API}/user`, { as: 'json', see: [401] });
+      if (got.status === 401) return null;
+      const name = isObj(got.json) ? text(got.json.username) : undefined;
+      return name ? { name } : fail('changed', 'the site\'s profile names no one');
+    },
+
     derive: (had) => {
       if (!isObj(had) || !idOf(had.id)) return fail('changed', 'nothing kept to read a gallery from');
       const kept = keptOf(had);

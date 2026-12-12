@@ -39,7 +39,7 @@ were read from a public transcription and from clients that use it, as the playb
   https://github.com/yuzono/cursed-manga-extensions/blob/21c69787b53f9922fd449fcc531cdef9229dd852/src/all/nhentai/src/eu/kanade/tachiyomi/extension/all/nhentai/NHentai.kt
   with `Dto.kt`, `Filters.kt` and `Utils.kt` beside it. Facts taken: its pace, one request a second to the site
   without a key and four with one (the basis of `pace`:
-  https://github.com/yuzono/cursed-manga-extensions/blob/21c69787b53f9922fd449fcc531cdef9229dd852/src/all/nhentai/src/eu/kanade/tachiyomi/extension/all/nhentai/NHentai.kt#L76-L81); the newest list from `/galleries`, and in one
+  https://github.com/yuzono/cursed-manga-extensions/blob/21c69787b53f9922fd449fcc531cdef9229dd852/src/all/nhentai/src/eu/kanade/tachiyomi/extension/all/nhentai/NHentai.kt#L81-L83, and of `auth.pace`); the newest list from `/galleries`, and in one
   language from the search (`language:{english|japanese|chinese}`); the popular list as a search ordered `popular`;
   pictures and thumbnails at `{server}/{path}` on a server `/config` names; the key sent only to the API's addresses;
   a 401 with a key meaning the key is wrong; `/g/{id}/` as a gallery's page; the search's sorts as it names them.
@@ -56,6 +56,13 @@ were read from a public transcription and from clients that use it, as the playb
 - Kotatsu's NHentaiParser (GPL-3.0), read and not followed (it reads the HTML pages):
   https://github.com/KotatsuApp/kotatsu-parsers/blob/master/src/main/kotlin/org/koitharu/kotatsu/parsers/site/galleryadults/all/NHentaiParser.kt
   Facts taken: 25 galleries a page, the sorts `popular`, `popular-today`, `popular-week`.
+- The site's own `openapi.json` (version `2.0.0+566db38`), as a public client keeps a copy of it:
+  https://github.com/Miuzarte/NHentai-go/blob/5522e64480494961913af46602f64dd280f5cb6a/api/openapi.json
+  Facts taken: each address's published limits, signed out and with a key (`GET /galleries/{id}` 20 and 45 a minute,
+  `GET /galleries` 15 and 30, `GET /search` 10 and 20, `GET /tags/ids` 15 and 15, `GET /user` 45 a key owner,
+  `POST /galleries/{id}/download` as zip or cbz 10 in five minutes an IP and 10 in five minutes a key owner);
+  `GET /user` answering the key's own profile (`UserMeResponse`: `id`, `username`, `slug`, …; the one first-party
+  address the site lets third-party clients use) and 401 with no key; `/tags/ids` taking at most 100 ids.
 - Cloudflare's documentation of how a challenge page is told apart (`cf-mitigated: challenge`):
   https://developers.cloudflare.com/cloudflare-challenges/challenge-types/challenge-pages/detect-response/
   The site is behind Cloudflare (the transcription names its 521, 522 and 524); the `check` sign is that header.
@@ -68,15 +75,22 @@ Today's refs, page keys and kept shapes are those of the compatibility sheet (`.
 (`extra`), so `derive` reads both, and `pages` reads the pages from what was kept with no request.
 
 Stored pages are keyed `https://i.nhentai.net/galleries/{media_id}/{n}.{ext}`: the picture's own address, with the
-gallery's `media_id`, which isn't its number. See "What waits" below.
+gallery's `media_id`, which isn't its number. The template names it as the value the gallery keeps,
+`{extra.media_id}`: an item's `extra` and today's `sourceMetadata` both hold `media_id` at their top (a string from
+the API, a number in some of today's galleries; the key reads the same).
 
 ## Pace
 
 One request a second to the site (`reference`: Mihon's extension, without a key), within the site's own published
-limits, which are per address: the search 10 a minute, and `/galleries…` 15 a minute (the newest list's limit; a
-gallery's own is 20, and the download's 10 in five minutes, under the same path's start, so the strictest list
-limit stands for all of them). Pictures keep the library's three at once; the site asks only that clients don't go
-far faster than a reader.
+limits, which are per address, each a bucket of its own, in this order (the first that fits holds a request): the
+download (`POST /galleries/{id}/download`, 10 in five minutes, so 2 a minute), a gallery (`GET /galleries/{id}`, 20),
+the newest list (`GET /galleries`, 15), the search (10), the tags' names (`/tags/ids`, 15) and the key's profile
+(`/user`, 45). Pictures keep the library's three at once; the site asks only that clients don't go far faster than a
+reader.
+
+With a key (`auth.pace`, `auth.buckets`): four requests a second (Mihon's, with a key), and the site's published
+limits for a key: a gallery 45, the newest list 30, the search 20, the download still 10 in five minutes (a key
+owner's), the tags' names 15, the profile 45.
 
 ## What's odd
 
@@ -120,13 +134,8 @@ far faster than a reader.
 
 ## What waits
 
-- **The stored page key needs `media_id`.** Today's galleries key their pages by the picture's address,
-  `https://i.nhentai.net/galleries/{media_id}/{n}.{ext}`, and `media_id` is the gallery's own value, not its number
-  (`today.json`: ref `123456`, key `…/galleries/987654/1.jpg`). The spec's page key template is filled from the ref,
-  the page's number and its type alone (`continuity.pageKey`; the tester's S9.4 check makes the key from
-  `(ref, n, ext)`), so no template can make today's key. The manifest writes the template with a hole of the source's
-  own (`{media}`: the `media_id` `extra` holds), as `refs` allow for a link, and S9.4 fails until the spec says how a page
-  key reads `kept`.
 - **The API key.** Declared (`auth` of the kind `key`, the setting `key`, sent as `Authorization: Key …` to
-  `nhentai.net` only). It unlocks higher limits and the whole-gallery file (`archive`). No key was had, so the archive
-  is proved only signed out (it fails as `sign-in`); a case that downloads one waits for the owner's key.
+  `nhentai.net` only). It unlocks the whole-gallery file (`archive`) and higher limits (`limits`). No key was had, so
+  the archive is proved only signed out (it fails as `sign-in`), and `account()` only as no one (`/user` answers 401:
+  `null`). A case that downloads a gallery's file (S3.11) and one that names the key's owner (S7.2) wait for the
+  owner's key.
