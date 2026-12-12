@@ -17,6 +17,10 @@
 // - Credentials in a page's script: the value a signed-in page's script gives a name that carries a key or a token
 //   (SCRIPTED: `var apikey = "…"`, `"csrf_token": "…"`, `token: '…'`), 8 characters or more, stands in the same way
 //   ("apikey-1a2b3c4d").
+// - Credentials in a redirect's path: a long opaque segment (PASS: 24 characters or more of letters, digits, `-` and
+//   `_`, with a letter and a digit) of the address a signed-in request was redirected to (a download's signed pass),
+//   learnt from the redirect's `location` (`redirected`), stands in as "pass-1a2b3c4d" wherever it's met from then on:
+//   in that header, in the request that follows it, and in what that request was answered with.
 import { createHash } from 'node:crypto';
 
 /** What stands for the account's name in a recording. */
@@ -33,10 +37,14 @@ const FIRST_NUMBER = 100000001;
 /** The names a page's script keeps a credential under. */
 export const SCRIPTED = ['api_key', 'apikey', 'api-key', 'access_token', 'auth_token', 'authtoken', 'csrf', 'csrf_token', 'csrftoken',
   'xsrf', 'xsrf_token', 'secret', 'session_id', 'sessionid', 'sid', 'token'];
+/** A path segment that is a pass, in the address a signed-in request was redirected to. */
+export const PASS = /^(?=[A-Za-z0-9_-]*[A-Za-z])(?=[A-Za-z0-9_-]*\d)[A-Za-z0-9_-]{24,}$/;
 
 export interface Personal {
   /** Learns whose account it is from an account answer: JSON as text, or the value itself. */
   learn(answer: unknown): void;
+  /** Learns the passes in the path of `location`, where a signed-in request was redirected to. */
+  redirected(location: string): void;
   /**
    * The owner's values and, where `signed`, the credentials in addresses, as their stand-ins. `bytes`: the text is a
    * body read as single bytes, so a value is looked for as its UTF-8.
@@ -83,6 +91,9 @@ export function personal(session: string[] = []): Personal {
   }).sort(([a], [b]) => b.length - a.length);
   // The credentials met, by their stand-ins.
   const secrets = new Map<string, string>();
+  const hashed = (name: string, value: string) => `${name.toLowerCase()}-${createHash('sha256').update(value).digest('hex').slice(0, 8)}`;
+  // The passes learnt from redirects, and their stand-ins: found wherever they're met.
+  const passes = new Map<string, string>();
 
   return {
     learn(answer) {
@@ -90,12 +101,22 @@ export function personal(session: string[] = []): Personal {
       if (typeof value === 'string') { try { value = JSON.parse(value) as unknown; } catch { return; } }
       walk(value, false);
     },
+    redirected(location) {
+      const path = URL.parse(location, 'https://example.invalid/')?.pathname ?? '';
+      for (const segment of path.split('/')) {
+        if (!PASS.test(segment) || passes.has(segment) || secrets.has(segment)) continue;
+        const stand = hashed('pass', segment);
+        passes.set(segment, stand);
+        secrets.set(stand, segment);
+      }
+    },
     scrub(text, signed, bytes = false) {
-      let out = forms(bytes).reduce((acc, [real, stand]) => acc.replace(alone(real), () => stand), text);
+      let out = [...passes].reduce((acc, [real, stand]) => acc.split(real).join(stand), text);
+      out = forms(bytes).reduce((acc, [real, stand]) => acc.replace(alone(real), () => stand), out);
       if (signed) {
         const standIn = (name: string, value: string) => {
           if (secrets.has(value)) return value;
-          const stand = `${name.toLowerCase()}-${createHash('sha256').update(value).digest('hex').slice(0, 8)}`;
+          const stand = hashed(name, value);
           secrets.set(stand, value);
           return stand;
         };

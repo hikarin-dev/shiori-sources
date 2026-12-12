@@ -21,8 +21,8 @@
 //   the key is: each is recorded apart, and a signed-in case is never answered from a signed-out recording.
 // - In `record`, what is the owner's stands in too (personal.ts): whose account it is, learnt by the signed-in `account`
 //   case (asked afresh, never answered from the recordings, and run first: record.ts), wherever the run meets it; and
-//   the credentials in the addresses a signed-in request was answered with. The stand-ins are handed on, and put back in
-//   what goes out to the site.
+//   the credentials in the addresses a signed-in request was answered with, and the passes in the path it was redirected
+//   to. The stand-ins are handed on, and put back in what goes out to the site.
 // - In every mode, the values of the cookies the source's sign-in kept (`session`, read from the runner's session by
 //   main.ts) stand in the same way, from the first: in what is recorded and handed on, and in what a case answered, the
 //   words it failed with and the reports it made, so none reaches a recording, an answer or a report.
@@ -129,6 +129,8 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: st
       head = await o.real('sources:send')(event, id, out, ask) as Head;
       read = await o.real('sources:read')(event, ask, WHOLE) as Read;
     } catch (thrown) { unplace(); throw thrown; }
+    // A pass in the path a signed-in request is redirected to stands in from here, in the request that follows it too.
+    if (mine && signedIn && head.status >= 300 && head.status < 400 && head.headers.location) mine.redirected(head.headers.location);
     if (!('bytes' in read)) { unplace(); held.set(ask, read); return head; }
     const real = new Uint8Array(read.bytes);
     const picture = standIn(real);

@@ -67,6 +67,11 @@ interface Recording {
     `token: '…'`; the names are `api_key`, `apikey`, `access_token`, `auth_token`, `csrf`,
     `csrf_token`, `xsrf`, `xsrf_token`, `secret`, `session_id`, `sid`, `token` and their like), 8
     characters or more, stands in the same way (`apikey-1a2b3c4d`).
+  - **A pass in a redirect's path.** Where a signed-in request is redirected, a segment of the
+    path its `location` leads to that is 24 characters or more of letters, digits, `-` and `_`,
+    with a letter and a digit (a download's signed pass), stands in as `pass-1a2b3c4d` wherever
+    the run meets it from then on: in that header, in the request that follows it, in what that
+    was answered with and in what the case answers.
   - The stand-ins are what the source is handed and what its answers hold, and each goes out to
     the site as what it stands for, as a token does. So a request the source builds from them is
     recorded as it asked it (`/users/100000001/…`), and replay asks the same.
