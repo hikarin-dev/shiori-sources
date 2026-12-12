@@ -130,18 +130,30 @@ interface Token {
   from: string;                       // the route of `page.ts` that answers the token
   param?: string;                     // sent as this parameter…
   header?: string;                    // …or as this header
-  on: HostPattern[];                  // on requests to these hosts
+  on: (string | Scope)[];             // on the requests these name
   refused: number[];                  // the statuses that say the token is no longer good
 }
+
+interface Scope {                     // requests named as a bucket names them (traffic.md)
+  match: string;                      // a host pattern, and a path's start
+  method?: 'GET' | 'POST';
+  path?: string;                      // a path's pattern, from its first /
+}
 ```
+
+A token's `on` names the requests it goes on, each as a bucket names the requests it holds: a
+host pattern (`api.example.org`), one with a path's start (`api.example.org/books/data/`), or a
+`Scope` that adds a method and a path's pattern. Where a site's API answers most of its paths
+without the token, `on` names only the paths that want it, so the rest are never held for a page
+to earn it.
 
 There are three uses, and a page may have more than one:
 
 - **A page that asks for the source** (`run`, `routes`). `h.page(name, route, value)` sends plain
   values to the function `run` names and gets plain values back. The function runs in the site's
   page, in the page's own world, and uses the site's own client to ask.
-- **A page that earns a token** (`earns` as a `Token`). The library asks the page for the token,
-  sends it on every request to the hosts named, and when one is refused drops it, earns it once
+- **A page that earns a token** (`earns` as a `Token`). The library asks the page for the token
+  before the first request `on` names, sends it on every such request and on no other, and when one is refused drops it, earns it once
   more and tries once more. A second refusal is the `check` error. The source never sees the
   token.
 - **A page that earns a pass** (`earns: 'session'`). Where a request meets a `check` sign, the
