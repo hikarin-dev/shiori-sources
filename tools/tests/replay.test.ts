@@ -63,6 +63,19 @@ test('S1.4 the call is run again in the used frame; S2.11 an item\'s `extra` der
   assert.deepEqual(list!.refs, [{ ref: 'a1', of: 'item', link: 'https://example.org/title/a1', reads: { ref: 'a1' }, short: 'a1' }, { ref: 'b2', of: 'item', link: 'https://example.org/title/b2', reads: { ref: 'b2' }, short: 'b2' }]);
 });
 
+test('a link or short id case names a chapter\'s ref by "chapter", and is read by the chapter\'s rule; else by the item\'s', async () => {
+  const chaptered: Manifest = { ...manifest, refs: {
+    item: { link: '{home}/series/{ref}', reads: ['{home}/series/{ref}'] },
+    chapter: { shape: '{title}~{chapter}', of: '{title}', link: '{home}/series/{title}/{chapter}', reads: ['{home}/series/{title}/{chapter}'], short: '{chapter}' },
+  } };
+  const out = await run({ ...input([
+    { ...one('link', ['s1~c2', null, 'chapter']), name: 'link-chapter' }, { ...one('link', ['s1']), name: 'link-item' },
+    { ...one('shortId', ['s1~c2', 'chapter']), name: 'short-chapter' },
+  ]), manifest: chaptered });
+  assert.deepEqual(out.ran.map((r) => [r.name, r.value ?? r.error]), [
+    ['link-chapter', 'https://example.org/series/s1/c2'], ['link-item', 'https://example.org/series/s1'], ['short-chapter', 'c2']]);
+});
+
 test('S4.1 the frame offers what the spec lists and nothing else; a source that reaches for more fails', async () => {
   const out = await run(input([one('item', ['offers']), one('item', ['reaches']), one('item', ['gone']), one('item', ['clock']), one('item', ['never-recorded'])]));
   const [offers, reaches, gone, clock, never] = out.ran;
