@@ -80,7 +80,7 @@ interface Sign {
   status?: number | number[];
   header?: string;                    // the answer has this header…
   value?: string;                     // …holding this text
-  text?: string;                      // the answer's text holds this
+  text?: string;                      // the answer's text holds this, whatever the case
   empty?: true;                       // the answer has no body
   redirect?: string;                  // it redirects to an address this pattern fits
   wait?: number | { header: string }; // for `throttled`: seconds to hold, or the header that says
@@ -89,7 +89,10 @@ interface Sign {
 ```
 
 Every condition a sign gives must hold. Signs are tried in order, before the library's own
-reading. A sign with `redirect` is how a redirect can be a signal: the request is answered as the
+reading. A sign's `text` is found whatever the case of either (`captcha` holds for "Captcha" and
+"CAPTCHA"): a site styles the words it shows people as it likes and changes that without changing
+what they mean, and a sign that missed a check for its case would pass the check's page on as an
+answer. A sign with `redirect` is how a redirect can be a signal: the request is answered as the
 sign says, and the redirect is never followed.
 
 A site that asks a person to pass a check (a captcha, a challenge page) is answered with the
