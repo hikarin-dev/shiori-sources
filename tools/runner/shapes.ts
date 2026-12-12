@@ -18,6 +18,8 @@ export interface Job {
   working: string;
   /** Where the package's recordings are kept, and the count of its live requests. */
   recordings: string;
+  /** Where its recorded pictures are kept: on this computer, outside git. */
+  pictures: string;
   /** The data folder the host keeps between runs: its sessions, the site's cookies among them. */
   profile: string;
   /** The tools' runner page's script. */

@@ -8,13 +8,13 @@ import { caseFaults } from './cases.ts';
 import { points, signInWait } from './checks.ts';
 import { manifestFaults, type Json } from './host.ts';
 import { lintPackage } from './lint.ts';
-import { examine, live, release, reportOf, stops } from './release.ts';
+import { awaySaid, examine, live, release, reportOf, stops } from './release.ts';
 import { record } from './record.ts';
 import { scaffold } from './scaffold.ts';
 import { LIVE_REQUESTS, budget, readAnswer, readExchanges, readPackage, readRecordings, recordingsDir, spent, type Package } from './store.ts';
 import { signIn, signOut } from './runner/start.ts';
 import { withBrowser } from './replay/run.ts';
-import type { Case, Input, Ran } from './replay/shapes.ts';
+import { PICTURE_AWAY, picturesAway, type Case, type Input, type Ran } from './replay/shapes.ts';
 
 const USAGE = `npm run sources -- <command>
 
@@ -41,7 +41,7 @@ async function input(pkg: Package, cases: Case[]): Promise<Input> {
   const faults = manifestFaults(pkg.manifest);
   if (faults.length) throw new Error(`the manifest doesn't fit:\n${faults.map((f) => `  ${f.point} ${f.at} ${f.says}`).join('\n')}`);
   const [boot, source] = await Promise.all([bootScript(), sourceScript(pkg.dir, pkg.family)]);
-  return { mode: 'replay', boot, source, manifest: pkg.manifest, recordings: readRecordings(pkg.recordings), exchanges: readExchanges(pkg.recordings), cases };
+  return { mode: 'replay', boot, source, manifest: pkg.manifest, recordings: readRecordings(pkg.recordings, pkg.pictures), exchanges: readExchanges(pkg.recordings), cases };
 }
 const answerOf = (pkg: Package, c: Case): Json | undefined => (c.gives ? readAnswer(join(pkg.dir, 'cases'), c.gives) : undefined);
 function tell(pkg: Package, c: Case, ran: Ran): boolean {
@@ -70,11 +70,13 @@ async function recorded(id: string, names: string[]): Promise<number> {
 async function replay(id: string): Promise<number> {
   const pkg = readPackage(id);
   if (!pkg.cases.length) throw new Error('the package has no case yet');
-  const out = await withBrowser(async (run) => run(await input(pkg, pkg.cases)));
+  const away = picturesAway(pkg.cases, readRecordings(pkg.recordings, pkg.pictures));
+  const out = await withBrowser(async (run) => run(await input(pkg, pkg.cases.filter((c) => !away.includes(c.name)))));
   if (out.failed) throw new Error(out.failed);
   const passed = out.ran.map((ran) => tell(pkg, pkg.cases.find((c) => c.name === ran.name)!, ran));
+  for (const name of away) console.log(`untested  ${name}: ${PICTURE_AWAY}. Record it again to have it (npm run sources -- record ${id} ${name})`);
   for (const line of out.said) console.log(`      the page said: ${line}`);
-  console.log(`${passed.filter(Boolean).length} of ${passed.length} cases pass.`);
+  console.log(`${passed.filter(Boolean).length} of ${passed.length} cases pass.${away.length ? ` ${away.length} untested: ${PICTURE_AWAY}.` : ''}`);
   return passed.every(Boolean) ? 0 : 1;
 }
 
@@ -102,6 +104,7 @@ async function check(id: string): Promise<number> {
     for (const [point, verdict] of by(is)) console.log(`${is.padEnd(8)}  ${point.padEnd(6)}  ${words.get(point)}${verdict.why ? `: ${verdict.why}` : ''}`);
   }
   for (const wait of x.waits) console.log(`waits for the owner: ${wait}`);
+  if (x.away.length) console.log(`untested: ${awaySaid(x)}`);
   if (x.signedOut.length) console.log(`${signInWait(x.pkg.manifest)}: ${x.signedOut.join(', ')} ${x.signedOut.length === 1 ? 'runs' : 'run'} signed in, and ${x.signedOut.length === 1 ? 'is' : 'are'} recorded once they have (npm run sources -- sign-in ${id}, then record ${x.signedOut.join(' ')})`);
   for (const f of x.evidence.lint.filter((l) => l.review)) console.log(`carries   ${f.point}  ${f.file}${f.line ? `:${f.line}` : ''}  ${f.says}`);
   for (const line of x.evidence.out.said) console.log(`the page said: ${line}`);

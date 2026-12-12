@@ -2,15 +2,27 @@
 // page in the browser, the checks in Node) read these, and nothing else crosses between them.
 import type { Finding, Json, Manifest, TrafficEntry } from '../host.ts';
 
-/** A fact about a site: a request, and what the site answered (tester.md, Recordings). */
+/**
+ * A fact about a site: a request, and what the site answered (tester.md, Recordings). A text body is the file beside it
+ * (`body`); a picture is kept outside git, in the pictures' store on this computer, and named by what it was (`picture`).
+ */
 export interface Recording {
   request: { method: 'GET' | 'POST'; url: string; body?: string; headers: Record<string, string> };
-  answer: { status: number; url: string; headers: Record<string, string>; body: string };
+  answer: { status: number; url: string; headers: Record<string, string>; body?: string; picture?: RecordedPicture };
   at: string;
   signedIn?: true;
 }
-/** A recording as a run carries it: its name in the store, and its body's bytes in base64. */
-export interface Loaded extends Recording { name: string; bytes: string }
+/** A picture an answer carried: its type, its length in bytes, its hash (its name in the store), and its size where it says one. */
+export interface RecordedPicture { type: string; size: number; sha256: string; width?: number; height?: number }
+/** A recording as a run carries it: its name in the store, and its body's bytes in base64. `missing`: its picture isn't on this computer. */
+export interface Loaded extends Recording { name: string; bytes: string; missing?: true }
+/** Why a case that asks for a picture not on this computer is left out of a run. */
+export const PICTURE_AWAY = 'the recorded picture isn\'t on this computer';
+/** The cases that ask for a recorded picture that isn't on this computer: none runs until it's recorded again. */
+export function picturesAway(cases: Pick<Case, 'name' | 'asks'>[], recordings: Loaded[]): string[] {
+  const away = new Set(recordings.filter((r) => r.missing).map((r) => r.name));
+  return cases.filter((c) => c.asks.some((name) => away.has(name))).map((c) => c.name);
+}
 
 /** An exchange with a site page, recorded the same way (tester.md, Recordings): what was sent, and what came back. */
 export interface Exchange {

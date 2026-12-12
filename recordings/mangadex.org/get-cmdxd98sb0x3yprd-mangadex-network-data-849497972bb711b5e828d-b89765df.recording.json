@@ -15,7 +15,13 @@
       "content-length": "58",
       "last-modified": "Sat, 18 Oct 2025 06:48:51 GMT"
     },
-    "body": "get-cmdxd98sb0x3yprd-mangadex-network-data-849497972bb711b5e828d-b89765df.png"
+    "picture": {
+      "type": "image/png",
+      "size": 58,
+      "sha256": "0c06ffa99a485c66c900cb87c6d3894e2af467699b154a4eb282077ce32ad3be",
+      "width": 1038,
+      "height": 200
+    }
   },
   "at": "2026-12-10T11:57:27.839Z"
 }
