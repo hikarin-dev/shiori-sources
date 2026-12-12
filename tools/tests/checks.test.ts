@@ -165,3 +165,15 @@ test('a source that keeps something between calls, a case that proves a point, a
   e.accepted = ['S3.9', 'list:never-asked'];
   assert.deepEqual(waiting(e, all), []);
 });
+
+test('a case that runs signed in and was never recorded waits for the owner: the points it proves are untested, and say so', async () => {
+  const e = await evidence();
+  const waits: Case = { name: 'account', call: 'account', args: [], asks: [], proves: ['S7.2'], signedIn: true };
+  e.pkg.cases = [...e.pkg.cases, waits];
+  e.pkg.manifest = { ...manifest, settings: [{ id: 'key', name: 'API key', kind: 'secret' }], auth: { kind: 'key', unlocks: ['archive'], key: { setting: 'key', header: 'authorization', on: ['api.example.org'] } } };
+  assert.deepEqual(verdicts(e)['S7.2'], { is: 'untested', why: 'waits for the owner\'s key: account runs signed in, and is recorded once they have' });
+  e.pkg.manifest = { ...e.pkg.manifest, auth: { kind: 'window', unlocks: ['adult'], page: 'https://example.org/login', cookies: ['example.org'] } };
+  assert.match(verdicts(e)['S7.2']!.why!, /^waits for the owner to sign in: account/);
+  e.pkg.cases = [...e.pkg.cases.filter((c) => c !== waits), { ...waits, asks: [], throws: 'sign-in' }];
+  assert.equal(verdicts(e)['S7.2']!.why, 'no case is offered as its proof (`proves`)', 'once recorded it runs as any case (here it never ran)');
+});

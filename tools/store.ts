@@ -95,15 +95,16 @@ const TEXT_EXT: [RegExp, string][] = [[/json/, 'json'], [/html/, 'html'], [/xml/
 /**
  * Writes one recording. A picture's bytes are dropped here and its stand-in kept. Of the answer's headers
  * only `keep` are kept: the ones the library or the source reads. Cookies and the rest never reach the disk.
+ * `signedIn`: it was asked for a case that runs signed in.
  */
-export function writeRecording(dir: string, request: Recording['request'], answer: { status: number; url: string; headers: Record<string, string>; bytes: Uint8Array }, keep: string[]): Loaded {
+export function writeRecording(dir: string, request: Recording['request'], answer: { status: number; url: string; headers: Record<string, string>; bytes: Uint8Array }, keep: string[], signedIn = false): Loaded {
   mkdirSync(dir, { recursive: true });
   const name = nameOf(request);
   const picture = pictureType(answer.bytes);
   const type = answer.headers['content-type'] ?? '';
   const ext = picture ? EXT[picture] : TEXT_EXT.find(([match]) => match.test(type))?.[1] ?? 'bin';
   const headers = Object.fromEntries(keep.filter((h) => answer.headers[h] !== undefined).map((h) => [h, answer.headers[h]!]));
-  const recording: Recording = { request, answer: { status: answer.status, url: answer.url, headers, body: `${name}.${ext}` }, at: new Date().toISOString() };
+  const recording: Recording = { request, answer: { status: answer.status, url: answer.url, headers, body: `${name}.${ext}` }, at: new Date().toISOString(), ...(signedIn ? { signedIn: true as const } : {}) };
   writeFileSync(join(dir, recording.answer.body), answer.bytes);
   write(join(dir, `${name}.recording.json`), recording);
   return { ...recording, name, bytes: Buffer.from(answer.bytes).toString('base64') };

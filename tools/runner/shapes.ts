@@ -8,7 +8,7 @@ export interface Job {
   /**
    * `record`: what is recorded already is answered from the recordings; the rest is asked of the site and recorded.
    * `live`: every request is asked of the site afresh, and nothing is written. `sign-in`: the source's sign-in
-   * window alone, until it is closed.
+   * window alone, until it is closed: the site's own page, or, for a sign-in by a key, the window it is entered in.
    */
   mode: 'record' | 'live' | 'sign-in';
   id: string;
@@ -52,6 +52,10 @@ export interface Result {
   said: string[];
   /** Why the run didn't go through its cases. */
   failed?: string;
+  /** A sign-in by a key: whether a key was entered and kept. */
+  kept?: boolean;
+  /** The cases left out because they run signed in and the owner hasn't entered the key (start.ts). */
+  waiting?: string[];
 }
 
 /**

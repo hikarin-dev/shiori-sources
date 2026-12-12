@@ -26,16 +26,19 @@ export const pagedManifest = (more: Partial<Manifest> = {}): Manifest => ({
   ...more,
 });
 
+/** The made-up key the tests' owner enters (key-hidden.ts). */
+export const MADE_UP_KEY = 'made-up-key-0123456789';
+
 /** A whole picture, as the site serves one. */
 export const PNG = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==', 'base64');
 
 /** One request as the stand-in site saw it. */
-export interface Seen { host: string; path: string; cookie: string | null; token: string | null }
+export interface Seen { host: string; path: string; cookie: string | null; token: string | null; key: string | null }
 
 /**
  * The stand-in site. Its page holds the site's own client: a list read by the page itself, and a token it asks the
- * site for. Its API answers only a token it gave; its page lists set a cookie on a first visit; its pictures are
- * whole; the pages of `never` are never answered. Changed (`changed`), its items lose their summary. `seen` is the
+ * site for. Its API answers only a token it gave, and its profile (`/me`) only a key; its page lists set a cookie on a
+ * first visit; its pictures are whole; the pages of `never` are never answered. Changed (`changed`), its items lose their summary. `seen` is the
  * truth of what reached it.
  */
 export async function standInSite() {
@@ -49,7 +52,7 @@ export async function standInSite() {
     };</script>`;
   const site = await mockSite((req, res) => {
     const host = String(req.headers.host).replace(/:\d+$/, ''), path = req.url ?? '/';
-    seen.push({ host, path, cookie: req.headers.cookie ?? null, token: (req.headers['x-token'] as string | undefined) ?? null });
+    seen.push({ host, path, cookie: req.headers.cookie ?? null, token: (req.headers['x-token'] as string | undefined) ?? null, key: req.headers.authorization ?? null });
     const json = (value: unknown) => res.writeHead(200, { 'content-type': 'application/json' }).end(JSON.stringify(value));
     if (host === 'www.example.org' && path === '/reader') res.writeHead(200, { 'content-type': 'text/html' }).end(page);
     else if (host === 'www.example.org' && path === '/sign-in') {
@@ -63,6 +66,9 @@ export async function standInSite() {
     } else if (host === 'api.example.org' && path.startsWith('/item/')) {
       if (!tokens.has(String(req.headers['x-token']))) { res.writeHead(403).end(); return; }
       json({ title: `Item ${path.slice(6)}`, ...(state.changed ? {} : { summary: 'About it.' }) });
+    } else if (host === 'api.example.org' && path === '/me') {
+      if (!req.headers.authorization?.startsWith('Key ')) { res.writeHead(401, { 'content-type': 'application/json' }).end('{"detail":"no key"}'); return; }
+      json({ username: 'Made Up Person', about: 'Made Up Person reads here.' });
     } else if (host === 'img.example.org' && path.endsWith('.png')) res.writeHead(200, { 'content-type': 'image/png', 'content-length': String(PNG.length) }).end(PNG);
     else res.writeHead(404).end();
   });

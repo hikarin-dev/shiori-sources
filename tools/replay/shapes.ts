@@ -20,13 +20,18 @@ export interface Exchange {
 }
 /** An exchange as a run carries it: its name in the store. */
 export interface LoadedExchange extends Exchange { name: string }
+/** What stands for the person's key wherever a recording's request carried it (and what replay hands a signed-in case). */
+export const KEY = '<key>';
 /**
- * What a recording is found by: the method, the address, the body, and the part of the file a ranged read asks
- * for (`range`, the one header a source sets that changes the answer). Without a range, as it always was.
+ * What a recording is found by: the method, the address, the body, the part of the file a ranged read asks for
+ * (`range`, the one header a source sets that changes the answer), and whether a header carried the key: asked with
+ * the key, a request is another than without (a key sent as a parameter is in the address already). Without a range
+ * or a key, as it always was.
  */
 export function requestKey(r: { method: string; url: string; body?: string; headers?: Record<string, string> }): string {
   const range = Object.entries(r.headers ?? {}).find(([name]) => name.toLowerCase() === 'range')?.[1];
-  return `${r.method} ${r.url}\n${r.body ?? ''}${range ? `\nrange: ${range}` : ''}`;
+  const keyed = Object.values(r.headers ?? {}).some((value) => value.includes(KEY));
+  return `${r.method} ${r.url}\n${r.body ?? ''}${range ? `\nrange: ${range}` : ''}${keyed ? '\nwith the key' : ''}`;
 }
 /**
  * The headers a recording keeps as placeholders for what the host attaches by itself: the app's name (`<client>`, where
@@ -48,7 +53,14 @@ export interface Case {
   name: string; call: string; args: Json[]; asks: string[]; gives?: string; throws?: string; proves?: string[];
   /** What the person chose, by setting, for this case. A setting it doesn't name has its default. */
   settings?: Record<string, Json>;
+  /**
+   * It needs the person signed in: it's recorded and asked of the site only once the owner has signed in, and it alone
+   * is handed the key. Until it's recorded (no `gives`, no `throws`), it waits for the owner (waitsForOwner).
+   */
+  signedIn?: true;
 }
+/** A case that needs the owner signed in and was never recorded: nothing proves it until they have. */
+export const waitsForOwner = (c: Pick<Case, 'signedIn' | 'gives' | 'throws'>): boolean => !!c.signedIn && !c.gives && !c.throws;
 
 export interface Input {
   /** Answered from the recordings on a clock of the tester's own. */

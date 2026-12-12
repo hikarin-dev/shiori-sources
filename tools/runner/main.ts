@@ -7,9 +7,11 @@
 // site is recorded on its way (recorder.ts) and counted against the budget of live requests where it leaves.
 //
 // The data folder is its own and is kept between runs, so a site signed in to stays signed in and no library is
-// touched. Nothing is shown: every window is hidden, but the sign-in window a job of `sign-in` opens for the owner.
+// touched; a key the owner entered is kept there too, encrypted (key.ts), and handed to the cases that run signed in
+// and to no other. Nothing is shown: every window is hidden, but the sign-in window a job of `sign-in` opens for the
+// owner (the site's page, or the window a key is entered in).
 // It ends once its job is done, or as soon as the process that started it is gone.
-import { app, BrowserWindow, ipcMain, net, protocol, session, type IpcMainInvokeEvent } from 'electron';
+import { app, BrowserWindow, ipcMain, net, protocol, safeStorage, session, type IpcMainInvokeEvent } from 'electron';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
 import { createServer } from 'node:http';
@@ -18,12 +20,15 @@ import { extname, join, resolve, sep } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { builtSite } from '../../../build/built.mjs';
 import { prepareSession, signInWindows } from '../../../desktop/source-sign-in.js';
+import { KEYS, sourceKeys } from '../../../desktop/source-library/keys.ts';
 import { readInstalled } from '../../../desktop/source-library/packages.ts';
 import { onSession } from '../../../desktop/source-library/sender.ts';
 import { sitePages } from '../../../desktop/source-library/site-pages.ts';
 import { sourceLibrary } from '../../../desktop/source-library/surface.ts';
 import { NO_HINTS, WALL, wall } from '../../../desktop/source-library/wall.ts';
 import { budget, spend, spent } from '../store.ts';
+import type { Case } from '../replay/shapes.ts';
+import { enterKey } from './key.ts';
 import { recorder, type Handler } from './recorder.ts';
 import type { Job, Prepare, Ran, Result } from './shapes.ts';
 
@@ -51,6 +56,12 @@ app.whenReady().then(async () => {
   prepareSession(sources);
   prepared.session?.(sources);
   const installed = () => readInstalled({ working: job.working });
+  const keys = sourceKeys(join(job.profile, KEYS), safeStorage);
+  if (job.mode === 'sign-in' && job.manifest.auth?.kind === 'key') {
+    const entered = await enterKey({ BrowserWindow: prepared.BrowserWindow ?? BrowserWindow, keys, manifest: job.manifest });
+    finish(entered, 0);
+    return;
+  }
   if (job.mode === 'sign-in') {
     await signInWindows({ sources: [], installed, session: sources, BrowserWindow: prepared.BrowserWindow ?? BrowserWindow }).signIn(job.id);
     await sources.cookies.flushStore();
@@ -79,6 +90,8 @@ app.whenReady().then(async () => {
   // The main process's own handlers, with the recorder in front of those that reach a site.
   const own = new Map<string, Handler>();
   const recording = recorder({ mode: job.mode, dir: job.recordings, manifest: job.manifest, real: (channel) => own.get(channel)! });
+  // The case running: the key goes only to one that runs signed in.
+  let current: Case | null = null;
   sourceLibrary({
     ipc: { handle: (channel: string, handler: Handler) => {
       own.set(channel, handler);
@@ -95,6 +108,7 @@ app.whenReady().then(async () => {
     wall: () => wall({ session: session.fromPartition('source-wall'), BrowserWindow, dir: join(site, 'source-frame'), preload: join(DESKTOP, 'source-relay-preload.cjs') }),
     network: () => ({ ...onSession(net as never, sources), ...(prepared.resolve ? { resolve: prepared.resolve } : {}) }),
     pages: () => sitePages({ session: sources, BrowserWindow }),
+    secret: async (id, setting) => (current?.signedIn && id === job.id ? keys.get(id, setting) : undefined),
   });
   // The preload gives the runner page the sources' surface where the main process answers it its config.
   ipcMain.on('shiori:config', (event) => { event.returnValue = event.sender === runner?.webContents ? { url: server.url, token: '' } : null; });
@@ -108,7 +122,8 @@ app.whenReady().then(async () => {
     const contents = runner.webContents;
     await contents.executeJavaScript('shioriDevelop.ready()');
     for (const c of job.cases) {
-      recording.begin();
+      current = c;
+      recording.begin(!!c.signedIn);
       const out = await contents.executeJavaScript(`shioriDevelop.run(${JSON.stringify(job.id)}, ${JSON.stringify({ call: c.call, args: c.args })})`) as Pick<Ran, 'value' | 'error'>;
       ran.push({ name: c.name, ...out, ...recording.end() });
     }

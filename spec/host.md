@@ -107,7 +107,9 @@ A source answers `pages` and pictures. Everything around them is here.
   status, the final address and the headers.
 - **H2 Sessions.** One session for sources, apart from the app's own. A sign-in window opens on
   it. Signing out clears the cookies of the domains the manifest names. Secrets are kept where
-  the host keeps secrets, and no source can read them. The host tells the library whether the
+  the host keeps secrets, and no source can read them: a key is entered in the source's
+  settings, kept encrypted by the system's own store, handed to the gate alone, and removed by
+  signing out. The host tells the library whether the
   person is signed in to each source (a key entered, a session signed in), for the limits that
   raises (L2.2).
 - **H3 Site pages.** The host opens a declared page on the sources' session, runs the named
@@ -220,7 +222,10 @@ runner, started for development.**
   browser tool, no other sender. Each would have a pace and a session of its own, outside the
   budget of live requests ([tester.md](tester.md)).
 - A source only one kind of host can run is developed in that host's runner.
-- It shows nothing on the screen but the sign-in window, which only the owner opens.
+- It shows nothing on the screen but the sign-in window, which only the owner opens: the site's
+  sign-in page, or, for a key, a small window the key is typed or pasted into. The key is kept
+  encrypted in the runner's data folder, handed only to the cases that run signed in, and never
+  shown, printed or written as itself. Signing out removes it.
 - It refuses to start for a build whose budget of live requests is spent, or beside an app that
   isn't built.
 - It chooses no settings yet. A case that names settings is asked there once a host lets a

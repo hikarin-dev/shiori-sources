@@ -13,13 +13,15 @@
 //   replay sends what was recorded. A route that earns a token is always asked of the page: a stand-in earns nothing.
 // - A request's headers are kept as it went out: what the source set, the referer and origin its host's rule declares,
 //   and what the host attached by itself, as placeholders: the app's name as "<client>", the session's cookies as
-//   "<session>", and the person's key as "<key>", wherever the request carried it (a header, or a parameter).
+//   "<session>", and the person's key as "<key>", wherever the request carried it (a header, or a parameter). Where an
+//   answer's text holds the key or a token, it is written, and handed on, with the placeholder in its place.
+// - A request asked for a case that runs signed in is recorded as such (`signedIn`).
 import type { IpcMainInvokeEvent } from 'electron';
 import type { Asked } from '../../../desktop/source-library/sender.ts';
 import type { PageAnswer } from '../../../desktop/source-library/site-pages.ts';
 import type { Manifest } from '../host.ts';
 import { exchangeName, keptHeaders, nameOf, readExchanges, readRecordings, standIn, writeExchange, writeRecording } from '../store.ts';
-import type { Exchange, Loaded, LoadedExchange } from '../replay/shapes.ts';
+import { KEY, type Exchange, type Loaded, type LoadedExchange } from '../replay/shapes.ts';
 
 export type Handler = (event: IpcMainInvokeEvent, ...args: any[]) => unknown;
 type Head = { status: number; url: string; headers: Record<string, string> };
@@ -32,8 +34,8 @@ const buffer = (bytes: Uint8Array) => bytes.buffer.slice(bytes.byteOffset, bytes
 export interface Recorder {
   /** The handlers that stand in front of the main process's own, by channel. */
   handlers: Record<string, Handler>;
-  /** A case begins: what it asks is noted from here. */
-  begin(): void;
+  /** A case begins: what it asks is noted from here. `signedIn`: the case runs signed in. */
+  begin(signedIn?: boolean): void;
   /** The case has ended: the recordings it asked for in order, how many of them were exchanges, and the reports it made. */
   end(): { asks: string[]; pages: number; told: { url: string; body?: string }[] };
 }
@@ -60,6 +62,7 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; manifest: Ma
   let asks: (string | null)[] = [];
   let pages = 0;
   let told: { url: string; body?: string }[] = [];
+  let signedIn = false;
   // A request or an exchange takes its place among what the case asked as it's asked, so `asks` is in the order
   // the source asked, whatever order the answers come in. Where the site gave nothing to keep (the request
   // failed, or its body couldn't be read), its place is emptied.
@@ -72,7 +75,7 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; manifest: Ma
       return { status: 204, url: asked.url, headers: {} };
     }
     const secret = keyOf(asked);
-    if (secret) tokens.set(secret, '<key>');
+    if (secret) tokens.set(secret, KEY);
     const headers = {
       ...asked.headers, ...(asked.referer ? { referer: asked.referer } : {}), ...(asked.origin ? { origin: asked.origin } : {}),
       ...(asked.as === 'client' ? { 'user-agent': '<client>' } : {}), ...(asked.session ? { cookie: '<session>' } : {}),
@@ -95,13 +98,14 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; manifest: Ma
     } catch (thrown) { unplace(); throw thrown; }
     if (!('bytes' in read)) { unplace(); held.set(ask, read); return head; }
     const real = new Uint8Array(read.bytes);
-    const bytes = standIn(real) ?? real;
+    // (Read as single bytes, so whatever isn't the key or a token comes back byte for byte.)
+    const bytes = standIn(real) ?? (tokens.size ? new Uint8Array(Buffer.from(scrub(Buffer.from(real).toString('latin1')), 'latin1')) : real);
     // The body is as the sender decoded it, so the length an answer says is the decoded one's.
     const answered: Record<string, string> = { ...head.headers, 'content-length': String(bytes.length) };
     delete answered['content-encoding'];
     held.set(ask, { bytes: buffer(bytes) });
     if (!record) return { ...head, headers: answered };
-    const written = writeRecording(o.dir, request, { status: head.status, url: scrub(head.url), headers: answered, bytes }, keptHeaders(o.manifest, asked.url));
+    const written = writeRecording(o.dir, request, { status: head.status, url: scrub(head.url), headers: answered, bytes }, keptHeaders(o.manifest, asked.url), signedIn);
     have.set(name, written);
     return { status: head.status, url: head.url, headers: written.answer.headers };
   };
@@ -135,7 +139,7 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; manifest: Ma
 
   return {
     handlers: { 'sources:send': send, 'sources:read': read, 'sources:stop': stop, 'sources:page': page },
-    begin() { asks = []; pages = 0; told = []; },
+    begin(signed = false) { asks = []; pages = 0; told = []; signedIn = signed; },
     end: () => ({ asks: asks.filter((name): name is string => name !== null), pages, told }),
   };
 }
