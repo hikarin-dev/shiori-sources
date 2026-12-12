@@ -93,7 +93,9 @@ function derivedOf(s: Series, key = str(s.key)): Derived {
     .filter((alt): alt is string => !!alt && alt !== title);
   // The work's first language, where one of its names is written in that language's letters.
   const original = alternatives.map(scriptOf).find(Boolean);
-  const category = original === 'ko' ? 'manhwa' : original === 'ja' ? 'manga' : undefined;
+  // The site publishes Korean webtoons: a work is a manhwa unless a name in kana says it's Japanese, as today's
+  // galleries are kept (every one a manhwa).
+  const category = original === 'ja' ? 'manga' : 'manhwa';
   const state = statusOf(s.status);
   const schedule = asList(s.schedule).filter((d): d is Weekday => WEEKDAYS.includes(d as Weekday));
   const link = str(s.link);

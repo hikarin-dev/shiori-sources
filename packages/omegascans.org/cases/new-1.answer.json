@@ -15,18 +15,19 @@
       "status": "completed",
       "original": "ja",
       "stats": {
-        "score": 5,
-        "views": 0
+        "score": 5
       }
     },
     {
       "ref": "hot-serve",
       "title": "Hot Serve",
       "cover": "https://media.omegascans.org/file/zFSsXt/k9fpoxol0ki7yte7jw4vdwd5.webp",
+      "category": "manhwa",
       "status": "ongoing",
       "counts": {
         "chapters": 4
       },
+      "direction": "vertical",
       "stats": {
         "score": 3,
         "views": 5424
@@ -36,10 +37,12 @@
       "ref": "redheads-first-ride",
       "title": "Redhead's First Ride",
       "cover": "https://media.omegascans.org/file/zFSsXt/tns6tgdl2jl7vhrk2iso9hja.webp",
+      "category": "manhwa",
       "status": "ongoing",
       "counts": {
         "chapters": 4
       },
+      "direction": "vertical",
       "stats": {
         "score": 3,
         "views": 10983
@@ -49,10 +52,12 @@
       "ref": "teach-me-first",
       "title": "Teach Me First!",
       "cover": "https://media.omegascans.org/file/zFSsXt/i8h3taq5ng5phl9d6410m7jj.webp",
+      "category": "manhwa",
       "status": "ongoing",
       "counts": {
         "chapters": 4
       },
+      "direction": "vertical",
       "stats": {
         "views": 21462
       }
@@ -61,10 +66,12 @@
       "ref": "blackwood-resort",
       "title": "Blackwood Resort",
       "cover": "https://media.omegascans.org/file/zFSsXt/l4lcirdcgd4n9euleczpt0ez.webp",
+      "category": "manhwa",
       "status": "ongoing",
       "counts": {
         "chapters": 4
       },
+      "direction": "vertical",
       "stats": {
         "views": 25642
       }
@@ -73,10 +80,12 @@
       "ref": "backseat-trip-with-my-stepmother",
       "title": "Backseat Trip with my Stepmother",
       "cover": "https://media.omegascans.org/file/zFSsXt/i1bkredayj25eanljnobdwpk.webp",
+      "category": "manhwa",
       "status": "ongoing",
       "counts": {
         "chapters": 4
       },
+      "direction": "vertical",
       "schedule": [
         "sun"
       ],
@@ -88,10 +97,12 @@
       "ref": "honeymoon-with-my-mother-in-law",
       "title": "Honeymoon With My Mother-In-Law",
       "cover": "https://media.omegascans.org/file/zFSsXt/idifmjlfdamaidzi82kv3bmh.webp",
+      "category": "manhwa",
       "status": "ongoing",
       "counts": {
         "chapters": 4
       },
+      "direction": "vertical",
       "schedule": [
         "sun"
       ],
@@ -103,10 +114,12 @@
       "ref": "hole-2-my-goal",
       "title": "Hole 2 My Goal",
       "cover": "https://media.omegascans.org/file/zFSsXt/fpphl5kt2s8545ywkaarumu1.webp",
+      "category": "manhwa",
       "status": "ongoing",
       "counts": {
         "chapters": 3
       },
+      "direction": "vertical",
       "schedule": [
         "sun"
       ],
@@ -118,10 +131,12 @@
       "ref": "may-i-watch-at-least",
       "title": "May I Watch At Least?",
       "cover": "https://media.omegascans.org/file/zFSsXt/ttwi8joxwwn5wm0zqv44vftl.webp",
+      "category": "manhwa",
       "status": "ongoing",
       "counts": {
         "chapters": 4
       },
+      "direction": "vertical",
       "schedule": [
         "sun"
       ],
@@ -158,10 +173,12 @@
       "ref": "spring-break-with-stepsister",
       "title": "Spring Break With Stepsister",
       "cover": "https://media.omegascans.org/file/zFSsXt/k9wnfidopuuf1dzp51gtgjtp.webp",
+      "category": "manhwa",
       "status": "ongoing",
       "counts": {
         "chapters": 4
       },
+      "direction": "vertical",
       "schedule": [
         "sun"
       ],
@@ -175,10 +192,12 @@
       "title": "Secret Siblings",
       "description": "aaa",
       "cover": "https://media.omegascans.org/file/zFSsXt/j69uqjx8j7smf33dxm9w51jz.png",
+      "category": "manhwa",
       "status": "ongoing",
       "counts": {
         "chapters": 2
       },
+      "direction": "vertical",
       "schedule": [
         "sun"
       ],

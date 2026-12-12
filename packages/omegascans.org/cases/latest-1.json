@@ -7,9 +7,9 @@
   "asks": [
     "get-api-omegascans-org-query-0eb858b8"
   ],
-  "gives": "latest-1.answer.json",
   "proves": [
     "S3.1",
     "S3.6"
-  ]
+  ],
+  "gives": "latest-1.answer.json"
 }
