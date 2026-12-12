@@ -150,10 +150,13 @@ export function readExchanges(dir: string): LoadedExchange[] {
 
 const words = (text: string) => text.replace(/[^A-Za-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const hash8 = (text: string) => createHash('sha256').update(text).digest('hex').slice(0, 8);
-/** A recording's name: what it asked, readable, and a few characters of its request's hash. */
-export function nameOf(request: { method: string; url: string; body?: string; headers?: Record<string, string> }): string {
+/**
+ * A recording's name: what it asked, readable, and a few characters of its request's hash (requestKey; `signedIn`: it
+ * went signed in by the session, signedInBySession).
+ */
+export function nameOf(request: { method: string; url: string; body?: string; headers?: Record<string, string> }, signedIn = false): string {
   const url = new URL(request.url);
-  return `${request.method.toLowerCase()}-${words(`${url.hostname}${url.pathname}`).slice(0, 60)}-${hash8(requestKey(request))}`;
+  return `${request.method.toLowerCase()}-${words(`${url.hostname}${url.pathname}`).slice(0, 60)}-${hash8(requestKey(request, signedIn))}`;
 }
 /** An exchange's name, the same way: the page and the route, a few characters of the hash of what was sent, and which time it was asked in its case from the second on. */
 export const exchangeName = (e: Exchange['exchange'], nth = 1): string => `page-${words(`${e.page}-${e.route}`).slice(0, 60)}-${hash8(exchangeKey(e))}${nth > 1 ? `-${nth}` : ''}`;
@@ -163,11 +166,12 @@ const TEXT_EXT: [RegExp, string][] = [[/json/, 'json'], [/html/, 'html'], [/xml/
  * Writes one recording into `dir`. A picture (by its bytes, or by the type the answer says) is written to `pictures`,
  * outside git, and the recording names it by its type, length, hash and size. Of the answer's headers only `keep` are
  * kept: the ones the library or the source reads. Cookies and the rest never reach the disk. `signedIn`: it was asked
- * for a case that runs signed in.
+ * for a case that runs signed in; `bySession`: and went signed in by the session, so it's kept apart from the same
+ * request signed out (signedInBySession).
  */
-export function writeRecording(dir: string, pictures: string, request: Recording['request'], answer: { status: number; url: string; headers: Record<string, string>; bytes: Uint8Array }, keep: string[], signedIn = false): Loaded {
+export function writeRecording(dir: string, pictures: string, request: Recording['request'], answer: { status: number; url: string; headers: Record<string, string>; bytes: Uint8Array }, keep: string[], signedIn = false, bySession = false): Loaded {
   mkdirSync(dir, { recursive: true });
-  const name = nameOf(request);
+  const name = nameOf(request, signedIn && bySession);
   const type = answer.headers['content-type'] ?? '';
   const headers = Object.fromEntries(keep.filter((h) => answer.headers[h] !== undefined).map((h) => [h, answer.headers[h]!]));
   const picture = recordedPicture(answer.bytes, type);

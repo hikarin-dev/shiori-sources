@@ -70,7 +70,11 @@ interface Recording {
   `user-agent: <client>` where the rule says `as: 'client'`, `cookie: <session>` where it carries
   the session, and `<key>` wherever the key went (`authorization: Key <key>`, `?api_key=<key>`).
   S4.3 holds the source's and the declared ones to the manifest. A request that carried the key
-  in a header is another request than the same one without it.
+  in a header is another request than the same one without it. So is one that went signed in by
+  the session (a sign-in in a window or by pasting cookies: asked for a case that runs signed in,
+  carrying the session): the site answers it as the person's, so it's recorded apart from the
+  same request signed out, and each case is answered from its own (a sign-in by a key changes
+  only the requests the key goes with).
 - **Pictures are stand-ins:** made-up pictures of the same type and size, so no page of a work
   is kept here. A scrambled page's stand-in is scrambled the same way.
 - **No recorded picture goes to GitHub** (the owner's rule, 2026-12-12). This repository is

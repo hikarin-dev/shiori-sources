@@ -313,11 +313,15 @@ test('the owner\'s pasted cookies: kept encrypted, set on the runner\'s session 
     const { member, pass } = MADE_UP_COOKIES;
     let pkg = packageIn(base, pagedManifest({ auth: { kind: 'cookies', unlocks: ['adult'], cookies: ['www.example.org'], asks: ['member', 'pass'] } }), PASTED_SOURCE);
     writeFileSync(join(pkg.dir, 'cases', 'account.json'), JSON.stringify({ call: 'account', args: [], asks: [], signedIn: true }));
+    writeFileSync(join(pkg.dir, 'cases', 'account-signed-out.json'), JSON.stringify({ call: 'account', args: [], asks: [] }));
     pkg = reread(pkg);
 
-    // Not yet pasted: the case that runs signed in waits.
+    // Not yet pasted: the case that runs signed in waits; the one that runs signed out is recorded so.
     await assert.rejects(record(pkg, ['account'], o), /account runs signed in, and the owner hasn't signed in yet/);
     assert.equal(signedInNow(pkg, { data }), false);
+    await record(pkg, ['account-signed-out'], o);
+    pkg = reread(pkg);
+    assert.equal(readAnswer(join(pkg.dir, 'cases'), pkg.cases.find((c) => c.name === 'account-signed-out')!.gives!), null);
 
     // The owner pastes them (here a hidden window types made-up ones and presses Keep). They're kept encrypted, as a
     // key is; nothing in the profile holds a value as itself, the session's cookie store included.
@@ -341,6 +345,11 @@ test('the owner\'s pasted cookies: kept encrypted, set on the runner\'s session 
     for (const value of [member, pass]) assert.ok(!written.includes(value), `${value} is written nowhere`);
     assert.ok(written.includes(`"said":"member 100000001, pass ${SESSION}"`), 'its stand-ins where the site said them');
     assert.deepEqual(readAnswer(join(pkg.dir, 'cases'), pkg.cases.find((c) => c.name === 'account')!.gives!), { name: ACCOUNT });
+    // The same request asked signed in is another than signed out: both are kept, and the signed-out case keeps its own.
+    const [whoOut, whoIn] = ['account-signed-out', 'account'].map((name) => pkg.cases.find((c) => c.name === name)!.asks);
+    assert.equal(whoOut!.length, 1);
+    assert.notDeepEqual(whoIn, whoOut);
+    assert.equal(readAnswer(join(pkg.dir, 'cases'), pkg.cases.find((c) => c.name === 'account-signed-out')!.gives!), null);
 
     // Live, the same; what it writes holds neither. Replay finds its own.
     const ran = await live(pkg, [], o);
@@ -493,6 +502,42 @@ test('record keeps a case\'s asks in the order the source asked, where a recorde
     await Promise.all([fresh, down]);
     assert.equal(kept.status, 200);
     assert.deepEqual(rec.end().asks, [nameOf(asked('fresh')), nameOf(asked('kept'))], 'the order asked, not the order answered');
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test('record keeps a request made signed in by the session apart from the same one signed out: a signed-in case is never answered from a signed-out recording, nor a signed-out one from its', async () => {
+  const dir = mkdtempSync(join(tmpdir(), 'sources-recorder-'));
+  try {
+    const url = 'https://www.example.org/whoami';
+    let sent = 0;
+    const real = (channel: string) => async (_event: unknown, ...args: any[]) => {
+      if (channel === 'sources:send') { sent++; return { status: 200, url: (args[1] as { url: string }).url, headers: { 'content-type': 'application/json' } }; }
+      return { bytes: new Uint8Array(Buffer.from(`{"asked":${sent}}`)).buffer };
+    };
+    const ask = { method: 'GET', url, headers: {}, session: true, as: 'browser', cache: false };
+    const recordAs = async (manifest: Manifest, signedIn: boolean) => {
+      const rec = recorder({ mode: 'record', dir, pictures: join(dir, 'pictures'), manifest, real });
+      rec.begin(signedIn);
+      await rec.handlers['sources:send']!({} as never, 'paged', ask, 1);
+      await rec.handlers['sources:read']!({} as never, 1, 1 << 20);
+      return rec.end().asks;
+    };
+    const pasted = pagedManifest({ auth: { kind: 'cookies', unlocks: ['adult'], cookies: ['www.example.org'], asks: ['member'] } });
+    const out = await recordAs(pasted, false);
+    const signed = await recordAs(pasted, true);
+    assert.equal(sent, 2, 'signed in, it was asked of the site, though recorded signed out');
+    assert.notDeepEqual(signed, out);
+    assert.deepEqual([await recordAs(pasted, false), await recordAs(pasted, true), sent], [out, signed, 2], 'each then answered from its own');
+    const kept = (name: string) => JSON.parse(readFileSync(join(dir, `${name}.recording.json`), 'utf8')) as { signedIn?: true; request: { headers: Record<string, string> } };
+    assert.deepEqual([kept(out[0]!).signedIn, kept(signed[0]!).signedIn, kept(signed[0]!).request.headers.cookie], [undefined, true, '<session>']);
+    assert.equal(readFileSync(join(dir, `${out[0]}.json`), 'utf8'), '{"asked":1}', 'the signed-out answer stays as it was');
+    // In a window, the same; by a key, a request the key doesn't go with is the same signed in or out.
+    const windowed = pagedManifest({ auth: { kind: 'window', unlocks: ['adult'], page: 'https://www.example.org/sign-in', cookies: ['example.org'] } });
+    assert.deepEqual([await recordAs(windowed, false), await recordAs(windowed, true), sent], [out, signed, 2]);
+    const keyed = pagedManifest({ settings: [{ id: 'key', name: 'API key', kind: 'secret' }], auth: { kind: 'key', unlocks: ['archive'], key: { setting: 'key', header: 'authorization', format: 'Key {key}', on: ['api.example.org'] } } });
+    assert.deepEqual([await recordAs(keyed, true), sent], [out, 2]);
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }

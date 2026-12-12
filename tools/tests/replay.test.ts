@@ -83,6 +83,22 @@ test('a report is noted and never sent, and counts as no request; a case answers
   assert.deepEqual([(byDefault!.value as { title: string }).title, (chosen!.value as { title: string }).title], ['new', 'old']);
 });
 
+test('a signed-in case of a source signed in by its session finds the request recorded signed in, and a signed-out case the one recorded signed out', async () => {
+  const signedIn: Manifest = { ...manifest, hosts: ['example.org', { host: 'api.example.org', session: true }, '*.cdn.example.net'], auth: { kind: 'cookies', unlocks: ['adult'], cookies: ['api.example.org'], asks: ['member'] } };
+  const request = { method: 'GET' as const, url: 'https://api.example.org/title/a1', headers: { cookie: '<session>' } };
+  const as = (summary: string, signed: boolean): Loaded => ({
+    request, answer: { status: 200, url: request.url, headers: { 'content-type': 'application/json' }, body: 'in memory' }, at: '2026-03-04T05:06:07.000Z',
+    ...(signed ? { signedIn: true as const } : {}), name: nameOf(request, signed), bytes: Buffer.from(JSON.stringify({ id: 'a1', name: 'First', summary })).toString('base64'),
+  });
+  const [out, signed] = [as('Signed out.', false), as('Signed in.', true)];
+  const out1 = await run({ ...input([one('item', ['a1']), { ...one('item', ['a1']), name: 'item-signed', signedIn: true }]), manifest: signedIn, recordings: [out, signed] });
+  assert.deepEqual(out1.ran.map((r) => [(r.value as { description: string }).description, r.asked[0]!.recording]), [['Signed out.', out.name], ['Signed in.', signed.name]]);
+  assert.notEqual(out.name, signed.name);
+  // Recorded signed out alone, a signed-in case finds nothing.
+  const lone = await run({ ...input([{ ...one('item', ['a1']), signedIn: true }]), manifest: signedIn, recordings: [out] });
+  assert.deepEqual([lone.ran[0]!.error?.code, lone.ran[0]!.asked[0]!.recording], ['unavailable', null]);
+});
+
 test('S8.2 requests keep to the pace on the run\'s own clock, with no waiting', async () => {
   const started = Date.now();
   const cases = [{ name: 'two-parts', call: 'list', args: ['popular'], asks: [] }];
