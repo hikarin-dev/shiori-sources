@@ -1,0 +1,25 @@
+{
+  "call": "chapters",
+  "args": [
+    "i-possessed-the-body-of-a-delinquent-girl",
+    null,
+    {
+      "kind": "title",
+      "titleKey": "i-possessed-the-body-of-a-delinquent-girl",
+      "series": {
+        "key": "i-possessed-the-body-of-a-delinquent-girl",
+        "id": 800
+      }
+    }
+  ],
+  "asks": [
+    "get-api-omegascans-org-chapter-query-ee7329c2"
+  ],
+  "proves": [
+    "S2.5",
+    "S2.6",
+    "S2.8",
+    "S3.8"
+  ],
+  "gives": "chapters.answer.json"
+}

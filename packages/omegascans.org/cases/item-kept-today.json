@@ -1,0 +1,47 @@
+{
+  "call": "item",
+  "args": [
+    "i-possessed-the-body-of-a-delinquent-girl~chapter-17",
+    {
+      "kind": "chapter",
+      "titleKey": "i-possessed-the-body-of-a-delinquent-girl",
+      "chapter": {
+        "ref": "i-possessed-the-body-of-a-delinquent-girl~chapter-17",
+        "id": 15236,
+        "slug": "chapter-17",
+        "name": "Chapter 17",
+        "subtitle": "",
+        "number": 17,
+        "date": "2026-12-03T04:00:00.047Z"
+      },
+      "pages": [
+        "https://media.omegascans.org/file/zFSsXt/uploads/series/i-possessed-the-body-of-a-delinquent-girl/1795878584084-m6m1ko/01-n1w1mt9gkkd545g24finuhml.jpg"
+      ],
+      "series": {
+        "key": "i-possessed-the-body-of-a-delinquent-girl",
+        "id": 800,
+        "title": "I Possessed the Body of a Delinquent Girl",
+        "alternative": "일진녀 몸속에 빙의합니다",
+        "author": "Gyeong Seola / Feelja",
+        "studio": "TopToon",
+        "tags": [
+          "Drama",
+          "Revenge",
+          "Humiliation",
+          "Possession"
+        ],
+        "thumbnail": "https://media.omegascans.org/file/zFSsXt/tz60qermv71wb5080a6921cn.webp",
+        "status": "Ongoing",
+        "year": 2026
+      }
+    }
+  ],
+  "asks": [
+    "get-api-omegascans-org-series-i-possessed-the-body-of-a-delinque-58d0b80f"
+  ],
+  "proves": [
+    "S9.2",
+    "S9.5"
+  ],
+  "gives": "item-kept-today.answer.json"
+}

@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://api.omegascans.org/chapter/i-possessed-the-body-of-a-delinquent-girl/chapter-17",
+    "headers": {
+      "referer": "https://omegascans.org/",
+      "origin": "https://omegascans.org"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://api.omegascans.org/chapter/i-possessed-the-body-of-a-delinquent-girl/chapter-17",
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "content-length": "3183"
+    },
+    "body": "get-api-omegascans-org-chapter-i-possessed-the-body-of-a-delinqu-6e849e12.json"
+  },
+  "at": "2026-12-12T07:28:51.142Z"
+}

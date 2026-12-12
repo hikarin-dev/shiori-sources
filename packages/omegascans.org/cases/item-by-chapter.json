@@ -1,0 +1,13 @@
+{
+  "call": "item",
+  "args": [
+    "i-possessed-the-body-of-a-delinquent-girl~chapter-17"
+  ],
+  "asks": [
+    "get-api-omegascans-org-series-i-possessed-the-body-of-a-delinque-58d0b80f"
+  ],
+  "proves": [
+    "S3.7"
+  ],
+  "gives": "item-by-chapter.answer.json"
+}

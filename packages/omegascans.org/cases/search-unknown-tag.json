@@ -1,0 +1,20 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "revenge"
+        }
+      ]
+    }
+  ],
+  "asks": [],
+  "proves": [
+    "S3.5"
+  ],
+  "gives": "search-unknown-tag.answer.json"
+}

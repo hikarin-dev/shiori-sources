@@ -1,0 +1,14 @@
+{
+  "call": "derive",
+  "args": [
+    {
+      "kind": "chapter",
+      "pages": []
+    }
+  ],
+  "asks": [],
+  "proves": [
+    "S2.11"
+  ],
+  "gives": "derive-nothing.answer.json"
+}

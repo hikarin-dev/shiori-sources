@@ -1,0 +1,11 @@
+{
+  "call": "list",
+  "args": [
+    "popular",
+    null
+  ],
+  "asks": [
+    "get-api-omegascans-org-query-0c129e01"
+  ],
+  "gives": "popular-1.answer.json"
+}
