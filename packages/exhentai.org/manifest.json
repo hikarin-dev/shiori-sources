@@ -1,0 +1,43 @@
+{
+  "spec": "1.0",
+  "id": "exhentai.org",
+  "name": "ExHentai",
+  "home": "https://exhentai.org",
+  "family": "ehentai",
+  "site": {
+    "home": "https://exhentai.org",
+    "api": "https://exhentai.org/api.php",
+    "forums": "https://forums.e-hentai.org/"
+  },
+  "hosts": [
+    { "host": "exhentai.org", "session": true },
+    { "host": "s.exhentai.org", "session": true },
+    { "host": "forums.e-hentai.org", "session": true },
+    "ehgt.org",
+    "*.hath.network:*"
+  ],
+  "buckets": [
+    {
+      "match": "exhentai.org/api.php",
+      "method": "POST",
+      "interval": 1250,
+      "basis": { "from": "published", "url": "https://ehwiki.org/wiki/API" }
+    }
+  ],
+  "signs": [
+    { "is": "sign-in", "on": ["forums.e-hentai.org"], "redirect": "https://exhentai.org/?poni=no" },
+    { "is": "sign-in", "on": ["exhentai.org"], "empty": true },
+    { "is": "banned", "text": "IP address has been temporarily banned" },
+    { "is": "quota", "text": "You have exceeded your image" },
+    { "is": "throttled", "on": ["exhentai.org"], "text": "You are opening", "wait": 60 },
+    { "is": "check", "on": ["exhentai.org"], "text": "Never Warn Me Again", "page": "https://exhentai.org/" },
+    { "is": "not-found", "text": "Key missing, or incorrect key provided" }
+  ],
+  "auth": {
+    "kind": "window",
+    "unlocks": ["all"],
+    "page": "https://forums.e-hentai.org/index.php?act=Login&CODE=00",
+    "cookies": ["exhentai.org", "forums.e-hentai.org"]
+  },
+  "continuity": { "pageKey": "exhentai://{ref}/{n}.{ext}" }
+}

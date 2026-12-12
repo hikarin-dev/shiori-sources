@@ -1,0 +1,17 @@
+{
+  "call": "thumbs",
+  "args": [
+    "4398330",
+    null,
+    {
+      "token": "5a39ee0803"
+    }
+  ],
+  "asks": [
+    "get-e-hentai-org-g-4398330-5a39ee0803-ceb7b83c"
+  ],
+  "proves": [
+    "S3.10"
+  ],
+  "gives": "thumbs.answer.json"
+}

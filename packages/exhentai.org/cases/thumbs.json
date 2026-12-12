@@ -1,0 +1,15 @@
+{
+  "call": "thumbs",
+  "args": [
+    "4398330",
+    null,
+    {
+      "token": "5a39ee0803"
+    }
+  ],
+  "asks": [],
+  "proves": [
+    "S3.10"
+  ],
+  "signedIn": true
+}

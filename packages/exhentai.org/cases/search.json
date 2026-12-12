@@ -1,0 +1,20 @@
+{
+  "call": "search",
+  "args": [
+    "pokemon",
+    null,
+    {
+      "filters": {
+        "category": [
+          "doujinshi"
+        ]
+      }
+    }
+  ],
+  "asks": [],
+  "proves": [
+    "S3.3",
+    "S3.4"
+  ],
+  "signedIn": true
+}

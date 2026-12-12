@@ -1,0 +1,17 @@
+{
+  "call": "list",
+  "args": [
+    "popular",
+    null
+  ],
+  "asks": [
+    "get-e-hentai-org-popular-33577f83",
+    "post-api-e-hentai-org-api-php-1ddabb93",
+    "post-api-e-hentai-org-api-php-0447579e",
+    "post-api-e-hentai-org-api-php-fd7a6162"
+  ],
+  "proves": [
+    "S3.1"
+  ],
+  "gives": "popular.answer.json"
+}

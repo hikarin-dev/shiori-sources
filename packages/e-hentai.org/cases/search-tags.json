@@ -1,0 +1,37 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "tags": [
+        {
+          "kind": "parody",
+          "name": "pokemon"
+        }
+      ],
+      "people": [
+        {
+          "name": "shamashiel",
+          "role": "art"
+        }
+      ],
+      "language": "en",
+      "filters": {
+        "category": [
+          "western"
+        ],
+        "rating": "two"
+      }
+    }
+  ],
+  "asks": [
+    "get-e-hentai-org-23c97637",
+    "post-api-e-hentai-org-api-php-851646c7"
+  ],
+  "proves": [
+    "S3.4",
+    "S3.5"
+  ],
+  "gives": "search-tags.answer.json"
+}

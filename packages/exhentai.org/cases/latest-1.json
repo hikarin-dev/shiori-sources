@@ -1,0 +1,13 @@
+{
+  "call": "list",
+  "args": [
+    "latest",
+    null
+  ],
+  "asks": [],
+  "proves": [
+    "S3.1",
+    "S3.6"
+  ],
+  "signedIn": true
+}

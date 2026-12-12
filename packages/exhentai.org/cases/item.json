@@ -1,0 +1,16 @@
+{
+  "call": "item",
+  "args": [
+    "4398317",
+    {
+      "token": "6ee72704b5"
+    }
+  ],
+  "asks": [],
+  "proves": [
+    "S3.7",
+    "S9.2",
+    "S9.5"
+  ],
+  "signedIn": true
+}

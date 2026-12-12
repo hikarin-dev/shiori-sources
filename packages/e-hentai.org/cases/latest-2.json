@@ -1,0 +1,15 @@
+{
+  "call": "list",
+  "args": [
+    "latest",
+    "4398306"
+  ],
+  "asks": [
+    "get-e-hentai-org-646e0f96",
+    "post-api-e-hentai-org-api-php-e4919d15"
+  ],
+  "proves": [
+    "S3.1"
+  ],
+  "gives": "latest-2.answer.json"
+}

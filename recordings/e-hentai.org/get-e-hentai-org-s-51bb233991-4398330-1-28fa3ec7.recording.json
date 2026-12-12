@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://e-hentai.org/s/51bb233991/4398330-1",
+    "headers": {
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://e-hentai.org/s/51bb233991/4398330-1",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "5080"
+    },
+    "body": "get-e-hentai-org-s-51bb233991-4398330-1-28fa3ec7.html"
+  },
+  "at": "2026-12-12T03:22:28.420Z"
+}
