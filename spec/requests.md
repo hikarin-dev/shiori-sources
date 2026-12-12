@@ -155,6 +155,14 @@ What holds for all three:
   comes over it. It never decides whom to trust by looking at an origin.
 - **`at` says when the function is put in the page,** before the page's own scripts or once it
   has loaded. An exchange is answered only once the page has loaded, either way.
+- **A page's answer may be the site's own:** `{ status, type?, data? }`, what the site's client
+  got (its status, its content type, its body). The library reads one of that shape with the
+  manifest's `signs`, as it reads a request's answer: on the page's address, `type` as its
+  `content-type`, `data` as its text (JSON written out where it isn't text). A sign that holds
+  fails the exchange with its code, a throttle holding the source as a request's does and a
+  `check` naming its `page` (`{url}`: the page's address). Where no sign holds the answer is
+  handed on as it is, and the source reads its status itself: the library's own reading of a
+  status is not applied to it.
 - **An exchange is held to a text request's limits:** its time, and its answer's size. One that
   runs past its time fails as `unavailable` and the page is closed. It is never tried again by
   the host.
