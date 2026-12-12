@@ -1,9 +1,23 @@
 {
   "e-hentai.org": {
-    "home": "e-hentai.org"
+    "home": "e-hentai.org",
+    "page": {
+      "of": "item",
+      "ref": "2345678",
+      "n": 1,
+      "ext": "jpg",
+      "key": "ehentai://2345678/1.jpg"
+    }
   },
   "exhentai.org": {
-    "home": "exhentai.org"
+    "home": "exhentai.org",
+    "page": {
+      "of": "item",
+      "ref": "2345678",
+      "n": 1,
+      "ext": "jpg",
+      "key": "exhentai://2345678/1.jpg"
+    }
   },
   "hdoujin.org": {
     "home": "hdoujin.org"
