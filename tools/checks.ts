@@ -40,10 +40,11 @@ export interface Evidence {
 }
 
 /**
- * What people's galleries carry today, by the key they carry (`today.json`): the site's home, and one stored
- * page's key with the ref and the page it is of. Read from today's code, never written by a source's author.
+ * What people's galleries carry today, by the key they carry (`today.json`): the site's home, one stored page's key
+ * with the ref and the page it is of, and the form of a stored chapter's ref (a regular expression a ref fits whole).
+ * Read from today's code, never written by a source's author.
  */
-export interface Today { home: string; page?: { of: 'item' | 'chapter'; ref: string; n: number; ext: string; key: string } }
+export interface Today { home: string; page?: { of: 'item' | 'chapter'; ref: string; n: number; ext: string; key: string }; chapter?: string }
 export const todays = (): Record<string, Today> => (existsSync(join(ROOT, 'today.json')) ? JSON.parse(readFileSync(join(ROOT, 'today.json'), 'utf8')) as Record<string, Today> : {});
 const homeOf = (address: unknown) => (typeof address === 'string' ? URL.parse(address)?.hostname.replace(/^www\./, '') : undefined);
 
@@ -215,6 +216,14 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       });
     },
     'S9.1': () => (was![0] === manifest.id ? pass : failed(`people's galleries from ${was![1].home} carry the key "${was![0]}", and this package's id is "${manifest.id}"`)),
+    // Every chapter ref an answer gives is of the form today's chapters are kept under (`today.json`).
+    'S9.2': () => {
+      if (!chapters.length) return manifest.kind === 'works' ? pass : none('no case answers a chapter yet');
+      const form = was![1].chapter;
+      if (!form) return none('`today.json` has no form of a stored chapter\'s ref for it yet');
+      const fits = new RegExp(`^(?:${form})$`);
+      return each(chapters, '', (ch) => (fits.test(ch.ref) ? null : `the chapter ref "${ch.ref}" isn't of the form today's chapters are kept under (${form})`));
+    },
     // A match moved answers is found in its series' chapter list, as the cases that list that series recorded it.
     'S9.3': () => each(of('moved'), 'no case asks moved yet', ({ c, r }) => {
       const to = r.value as Moved | null;

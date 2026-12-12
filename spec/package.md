@@ -342,7 +342,8 @@ Points:
 
 - **S9.1** `id` is today's source key, as it is. A package whose `home` is a site in `today.json`
   under another key fails.
-- **S9.2** Refs are the refs today's galleries are kept under, character for character.
+- **S9.2** Refs are the refs today's galleries are kept under, character for character. Every
+  chapter ref an answer gives fits the form `today.json` gives for the site's stored chapters.
 - **S9.3** Where an older form of ref exists, `moved` gives today's for it, or what finds it in
   its series' list. A case proves each form, and a match is held to that series' chapter list as
   a case recorded it.
@@ -357,6 +358,8 @@ Points:
 These hold from the first gallery a rebuilt source stores.
 
 **`today.json`**, at the repository's root, says which sources people already have: for each
-key galleries carry today, the site's home, and one stored page's key with the ref and the page
-it's of. It's read from today's code. A source's author never writes it. A source is one people
-already have when the file names its id or its home, and these points are owed by it alone.
+key galleries carry today, the site's home, one stored page's key with the ref and the page
+it's of, and, for a site of series, `chapter`: the form of a stored chapter's ref, a regular
+expression a ref fits whole (a shape, never a real gallery's ref). It's read from today's code.
+A source's author never writes it. A source is one people already have when the file names its
+id or its home, and these points are owed by it alone.

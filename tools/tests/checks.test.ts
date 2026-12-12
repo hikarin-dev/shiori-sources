@@ -75,6 +75,24 @@ test('S9 a site people already have galleries from is known by its key or its ho
   assert.deepEqual([verdicts(e)['S9.4']!.is, verdicts(e)['S9.4']!.why], ['untested', '`today.json` has no stored page\'s key for it yet']);
 });
 
+test('S9.2 every chapter ref an answer gives is of the form today\'s chapters are kept under', async () => {
+  const e = await evidence();
+  e.today = { example: { home: 'example.org' } };
+  e.pkg.cases = e.pkg.cases.map((c) => (c.name === 'item' ? { ...c, proves: ['S9.2'] } : c));
+  const s92 = () => verdicts(e)['S9.2']!;
+  assert.deepEqual([s92().is, s92().why], ['untested', 'no case answers a chapter yet']);
+  const value = { items: [{ ref: 's1~a7', number: 1 }, { ref: 's1~12', number: 2 }], next: null };
+  const outcome = { value, asked: [], exchanged: [], told: [] };
+  e.pkg.cases = [...e.pkg.cases, { name: 'chapters-s1', call: 'chapters', args: ['s1', null], asks: [], gives: 'x' }];
+  e.answers.set('chapters-s1', value);
+  e.out.ran = [...e.out.ran, { name: 'chapters-s1', ...outcome, again: outcome, findings: [], refs: [], traffic: [] }];
+  assert.deepEqual([s92().is, s92().why], ['untested', '`today.json` has no form of a stored chapter\'s ref for it yet'], 'the case alone proves no chapter ref');
+  e.today.example!.chapter = '[a-z0-9]+~[a-z0-9]*[a-z][a-z0-9]*';
+  assert.deepEqual([s92().is, s92().why], ['fail', 'the chapter ref "s1~12" isn\'t of the form today\'s chapters are kept under ([a-z0-9]+~[a-z0-9]*[a-z][a-z0-9]*)'], 'a ref is held to the form whole');
+  e.today.example!.chapter = '[a-z0-9]+~[a-z0-9]+';
+  assert.equal(s92().is, 'pass', s92().why);
+});
+
 test('S9.3 a match moved answers is held to its series\' chapter list, as the cases recorded it', async () => {
   const e = await evidence();
   e.today = { example: { home: 'example.org' } };
