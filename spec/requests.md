@@ -80,7 +80,7 @@ interface Sign {
   status?: number | number[];
   header?: string;                    // the answer has this header…
   value?: string;                     // …holding this text
-  text?: string;                      // the answer's text holds this
+  text?: string;                      // the answer's text holds this, whatever the case
   empty?: true;                       // the answer has no body
   redirect?: string;                  // it redirects to an address this pattern fits
   wait?: number | { header: string }; // for `throttled`: seconds to hold, or the header that says
@@ -89,7 +89,10 @@ interface Sign {
 ```
 
 Every condition a sign gives must hold. Signs are tried in order, before the library's own
-reading. A sign with `redirect` is how a redirect can be a signal: the request is answered as the
+reading. A sign's `text` is found whatever the case of either (`captcha` holds for "Captcha" and
+"CAPTCHA"): a site styles the words it shows people as it likes and changes that without changing
+what they mean, and a sign that missed a check for its case would pass the check's page on as an
+answer. A sign with `redirect` is how a redirect can be a signal: the request is answered as the
 sign says, and the redirect is never followed.
 
 A site that asks a person to pass a check (a captcha, a challenge page) is answered with the
@@ -226,7 +229,7 @@ interface Auth {
   unlocks: ('all' | 'adult' | 'bought' | 'original' | 'archive' | 'limits')[];
   page?: Address;                     // `window`: the site's own sign-in page
   cookies?: string[];                 // `window`, `cookies`: the domains signing out clears
-  asks?: string[];                    // `cookies`: the names of the cookies to paste
+  asks?: string[];                    // `cookies`: the names of the cookies to paste, each a cookie's name
   key?: {                             // `key`: how the key is sent
     setting: string;                  // the `secret` setting that holds it
     header?: string;                  // as this header…
@@ -242,10 +245,24 @@ interface Auth {
 | `kind` | How the person signs in |
 |---|---|
 | `window` | On the site's own sign-in page, in a window of Shiori Desktop. Its cookies are kept on the sources' session |
-| `cookies` | By pasting the named cookies, for a site whose sign-in page can't be used in such a window |
+| `cookies` | By pasting the named cookies, copied from the site in their own browser, into a window of Shiori Desktop, for a site whose sign-in page can't be passed in such a window |
 | `key` | By entering an API key the site gave them |
 
 - A source with no `auth` has no sign-in.
+- **Pasting is for a site whose own sign-in can't be passed in the window** (the owner, 2026-12-12):
+  its check loops or refuses there. The package's notes say what was seen. A sign-in is one kind:
+  where the window works, it's `window`, with no pasting beside it or after it, and a source goes
+  back to `window` once the site's page can be passed there again.
+  - The window has a password field for each name in `asks`. The values are kept as a key is:
+    encrypted by the system's own store, and not at all where the system can't encrypt, until
+    the person signs out. While the host runs, each is set on the sources' session for every
+    domain `cookies` names (and its subdomains), as the site sets its own (https only, unseen by
+    the site's scripts) and ending with the session, so the session's own cookie store never
+    holds them.
+  - Once they're kept the window says so, and nothing more: it doesn't try them or say whose they
+    are. `account()` says that, as for any sign-in.
+  - Only what the person pastes. Nothing reads any browser's cookie store, nothing pretends to be
+    a browser or a device it isn't, and nothing passes a site's check on the person's behalf.
 - **Sign-in is offered only for what it unlocks:** `all` (the site shows nothing signed out),
   `adult` (adult or hidden titles), `bought` (bought, rented or members' chapters), `original`
   (the original-quality file), `archive` (the whole work as one file, S3.11) or `limits` (higher

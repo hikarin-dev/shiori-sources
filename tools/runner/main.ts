@@ -9,7 +9,9 @@
 // The data folder is its own and is kept between runs, so a site signed in to stays signed in and no library is
 // touched; a key the owner entered is kept there too, encrypted (key.ts), and handed to the cases that run signed in
 // and to no other. Nothing is shown: every window is hidden, but the sign-in window a job of `sign-in` opens for the
-// owner (the site's page, or the window a key is entered in).
+// owner (the site's page, the app's window its cookies are pasted in, or the window a key is entered in). Cookies
+// pasted there are kept encrypted in the data folder as the app keeps them, and set on the session for each run. The
+// values of the cookies a sign-in kept are read for the recorder alone, which stands in for them.
 // It ends once its job is done, or as soon as the process that started it is gone.
 import { app, BrowserWindow, ipcMain, net, protocol, safeStorage, session, type IpcMainInvokeEvent } from 'electron';
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -19,9 +21,9 @@ import type { AddressInfo } from 'node:net';
 import { extname, join, resolve, sep } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { builtSite } from '../../../build/built.mjs';
-import { prepareSession, signInWindows } from '../../../desktop/source-sign-in.js';
-import { KEYS, sourceKeys } from '../../../desktop/source-library/keys.ts';
-import { readInstalled, windowSignIn } from '../../../desktop/source-library/packages.ts';
+import { pastedRestorer, prepareSession, signInWindows } from '../../../desktop/source-sign-in.js';
+import { KEYS, PASTED, hasPasted, pastedCookies, sourceKeys } from '../../../desktop/source-library/keys.ts';
+import { readInstalled, windowSignIn, type Installed } from '../../../desktop/source-library/packages.ts';
 import { onSession } from '../../../desktop/source-library/sender.ts';
 import { sitePages } from '../../../desktop/source-library/site-pages.ts';
 import { sourceLibrary } from '../../../desktop/source-library/surface.ts';
@@ -30,7 +32,7 @@ import { budget, spend, spent } from '../store.ts';
 import type { Case } from '../replay/shapes.ts';
 import { enterKey } from './key.ts';
 import { recorder, type Handler } from './recorder.ts';
-import { keepSession, ofDomains } from './session.ts';
+import { keepSession, ofDomains, sessionNames } from './session.ts';
 import type { Job, Prepare, Ran, Result } from './shapes.ts';
 
 const DESKTOP = resolve(import.meta.dirname, '../../../desktop');
@@ -56,22 +58,26 @@ app.whenReady().then(async () => {
   const sources = session.fromPartition('persist:sources');
   prepareSession(sources);
   prepared.session?.(sources);
-  const installed = () => readInstalled({ working: job.working });
   const keys = sourceKeys(join(job.profile, KEYS), safeStorage);
+  // The cookies pasted for a sign-in by pasting, kept encrypted as the app keeps them, and put back on the session as
+  // the package is read, before it runs.
+  const pasted = pastedCookies(join(job.profile, PASTED), safeStorage);
+  const restore = pastedRestorer({ session: sources, store: pasted });
+  const installed = (): Promise<Installed[]> => readInstalled({ working: job.working }).then(restore);
   if (job.mode === 'sign-in' && job.manifest.auth?.kind === 'key') {
     const entered = await enterKey({ BrowserWindow: prepared.BrowserWindow ?? BrowserWindow, keys, manifest: job.manifest });
     finish(entered, 0);
     return;
   }
   if (job.mode === 'sign-in') {
-    // What the window sets on the sign-in's domains is named (never a value) as the source's session.
+    // In a window, what it sets on the sign-in's domains is named (never a value) as the source's session.
     const domains = windowSignIn(job.manifest)?.cookies ?? [];
     const named = async () => (await sources.cookies.get({})).filter((c) => ofDomains(c.domain ?? '', domains)).map((c) => ({ domain: c.domain ?? '', name: c.name }));
     const before = await named();
-    await signInWindows({ sources: [], installed, session: sources, BrowserWindow: prepared.BrowserWindow ?? BrowserWindow }).signIn(job.id);
+    await signInWindows({ sources: [], installed, session: sources, BrowserWindow: prepared.BrowserWindow ?? BrowserWindow, pasted }).signIn(job.id);
     await sources.cookies.flushStore();
-    keepSession(job.profile, job.id, before, await named());
-    finish({}, 0);
+    if (domains.length) keepSession(job.profile, job.id, before, await named());
+    finish(job.manifest.auth?.kind === 'cookies' ? { kept: hasPasted(join(job.profile, PASTED), job.id) } : {}, 0);
     return;
   }
   const listed = (await installed()).find((p) => p.id === job.id);
@@ -95,7 +101,12 @@ app.whenReady().then(async () => {
   let runner: BrowserWindow | null = null;
   // The main process's own handlers, with the recorder in front of those that reach a site.
   const own = new Map<string, Handler>();
-  const recording = recorder({ mode: job.mode, dir: job.recordings, pictures: job.pictures, manifest: job.manifest, real: (channel) => own.get(channel)! });
+  // The values of the cookies the source's sign-in kept (pasted, or set in its window), read here alone, for the
+  // recorder to stand in for wherever the run meets them.
+  const noted = sessionNames(job.profile, job.id);
+  const values = [...Object.values(await pasted.get(job.id) ?? {}),
+    ...(noted.length ? (await sources.cookies.get({})).filter((c) => noted.some((n) => n.domain === c.domain && n.name === c.name)).map((c) => c.value) : [])];
+  const recording = recorder({ mode: job.mode, dir: job.recordings, pictures: job.pictures, manifest: job.manifest, real: (channel) => own.get(channel)!, session: values });
   // The case running: the key goes only to one that runs signed in.
   let current: Case | null = null;
   let pages = null as ReturnType<typeof sitePages> | null;
@@ -135,14 +146,14 @@ app.whenReady().then(async () => {
       // (A signed-in case that says whose account it is teaches the recorder what is the owner's: record.ts runs it first.)
       recording.begin(!!c.signedIn, job.mode === 'record' && !!c.signedIn && c.call === 'account');
       const out = await contents.executeJavaScript(`shioriDevelop.run(${JSON.stringify(job.id)}, ${JSON.stringify({ call: c.call, args: c.args })})`) as Pick<Ran, 'value' | 'error'>;
-      ran.push({ name: c.name, ...out, ...recording.end(out.value) });
+      ran.push({ name: c.name, ...out, ...recording.end(out.value, out.error) });
     }
   } finally {
     pages?.close(job.id);
     server.close();
     await sources.cookies.flushStore();
   }
-  finish({ ran, live, hosts: [...hosts].sort(), said }, 0);
+  finish({ ran, live, hosts: [...hosts].sort(), said: said.map(recording.scrubbed) }, 0);
 }).catch((e: Error) => finish({ failed: String(e?.stack ?? e) }, 1));
 
 // The runner page, and the built site its module and that module's own imports come from, on this machine alone.

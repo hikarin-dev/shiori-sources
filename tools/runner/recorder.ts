@@ -21,6 +21,9 @@
 //   case (asked afresh, never answered from the recordings, and run first: record.ts), wherever the run meets it; and
 //   the credentials in the addresses a signed-in request was answered with. The stand-ins are handed on, and put back in
 //   what goes out to the site.
+// - In every mode, the values of the cookies the source's sign-in kept (`session`, read from the runner's session by
+//   main.ts) stand in the same way, from the first: in what is recorded and handed on, and in what a case answered, the
+//   words it failed with and the reports it made, so none reaches a recording, an answer or a report.
 import type { IpcMainInvokeEvent } from 'electron';
 import type { Asked } from '../../../desktop/source-library/sender.ts';
 import type { PageAnswer } from '../../../desktop/source-library/site-pages.ts';
@@ -29,6 +32,7 @@ import { exchangeName, keptHeaders, nameOf, readExchanges, readRecordings, rescr
 import { KEY, exchangeKey, type Exchange, type Loaded, type LoadedExchange } from '../replay/shapes.ts';
 import type { Json } from '../host.ts';
 import { personal } from './personal.ts';
+import type { Ran } from './shapes.ts';
 
 export type Handler = (event: IpcMainInvokeEvent, ...args: any[]) => unknown;
 type Head = { status: number; url: string; headers: Record<string, string> };
@@ -47,21 +51,23 @@ export interface Recorder {
    */
   begin(signedIn?: boolean, learns?: boolean): void;
   /**
-   * The case has ended with `value`: the recordings it asked for in order, how many of them were exchanges, the reports
-   * it made, and its value with what is the owner's standing in.
+   * The case has ended with `value`, or failed with `error`: the recordings it asked for in order, how many of them were
+   * exchanges, the reports it made, and its value or its failure, with what is the owner's standing in.
    */
-  end(value?: Json): { asks: string[]; pages: number; told: { url: string; body?: string }[]; value?: Json };
+  end(value?: Json, error?: Ran['error']): { asks: string[]; pages: number; told: { url: string; body?: string }[]; value?: Json; error?: Ran['error'] };
+  /** `text` (what the runner page said) with what is the owner's standing in. */
+  scrubbed(text: string): string;
 }
 
-export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: string; manifest: Manifest; real(channel: string): Handler }): Recorder {
+export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: string; manifest: Manifest; real(channel: string): Handler; session?: string[] }): Recorder {
   const record = o.mode === 'record';
   const have = new Map<string, Loaded>(record ? readRecordings(o.dir, o.pictures).filter((r) => !r.missing).map((r) => [r.name, r]) : []);
   const exchanged = new Map<string, LoadedExchange>(record ? readExchanges(o.dir).map((e) => [e.name, e]) : []);
   const earning = new Set((o.manifest.pages ?? []).flatMap((p) => (typeof p.earns === 'object' ? [`${p.name}\n${p.earns.from}`] : [])));
   // Each token a page earned in this run, and its stand-in.
   const tokens = new Map<string, string>();
-  // What is the owner's, in `record`.
-  const mine = record ? personal() : null;
+  // What is the owner's: in `record`, and in any run that meets the values of the session's own cookies.
+  const mine = record || o.session?.length ? personal(o.session) : null;
   const scrub = (text: string, bytes = false) => {
     const out = [...tokens].reduce((acc, [token, stand]) => acc.split(token).join(stand), text);
     return mine ? mine.scrub(out, signedIn, bytes) : out;
@@ -172,7 +178,7 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: st
   return {
     handlers: { 'sources:send': send, 'sources:read': read, 'sources:stop': stop, 'sources:page': page },
     begin(signed = false, learning = false) { asks = []; pages = 0; told = []; signedIn = signed; learns = learning; times = new Map(); },
-    end(value) {
+    end(value, error) {
       const asked = asks.filter((name): name is string => name !== null);
       // What the source said is the account's name, where the site's answers didn't: it stands in from now on, and in
       // the bodies this case recorded.
@@ -180,7 +186,11 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: st
         mine.learn(value);
         if (record) for (const name of asked) rescrub(o.dir, name, scrub);
       }
-      return { asks: asked, pages, told, ...(value !== undefined ? { value: json(value, scrub) } : {}) };
+      return {
+        asks: asked, pages, told: told.map((t) => ({ url: scrub(t.url), ...(t.body !== undefined ? { body: scrub(t.body) } : {}) })),
+        ...(value !== undefined ? { value: json(value, scrub) } : {}), ...(error ? { error: { ...error, message: scrub(error.message) } } : {}),
+      };
     },
+    scrubbed: (text) => scrub(text),
   };
 }

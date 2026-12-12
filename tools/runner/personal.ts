@@ -8,12 +8,18 @@
 //   name where it gives one), then "<account-2>", …; a number of 3 digits or more as 100000001, 100000002, …. Each is
 //   found wherever it stands on its own (not inside a longer word or number), as written, as JSON writes it and as an
 //   address carries it.
+// - The session's own values: the value of each cookie the source's sign-in kept (pasted, or set in its window), handed
+//   in by the development start, which reads them from the runner's session and nowhere else. A number of 3 digits or
+//   more stands in as an account's id does; any other value of 3 characters or more as "<session>", then "<session-2>",
+//   …. They are found as the account's values are, and stand in before anything is learnt.
 // - Credentials in addresses: the value of a parameter that signs a link or carries a token (SECRET), in what a
 //   signed-in request was answered, stands in as the parameter's name and a few characters of its hash ("sig-1a2b3c4d").
 import { createHash } from 'node:crypto';
 
 /** What stands for the account's name in a recording. */
 export const ACCOUNT = '<account>';
+/** What stands for a value of the session's own (a cookie its sign-in kept). */
+export const SESSION = '<session>';
 /** The parameters whose values are credentials. */
 export const SECRET = ['sig', 'signature', 'token', 'access_token', 'auth', 'hmac', 'session', 'sid'];
 // The keys whose values are the owner's, names first; and those an account answer wraps them in.
@@ -39,16 +45,19 @@ const alone = (form: string) => new RegExp(`(?<![\\p{L}\\p{N}_])${escaped(form)}
 const asBytes = (text: string) => Buffer.from(text, 'utf8').toString('latin1');
 const PARAM = new RegExp(`((?:[?&;]|\\\\u0026|&amp;)(?:${SECRET.join('|')})=)([^&#"'\\s<>\\\\]+)`, 'gi');
 
-export function personal(): Personal {
+export function personal(session: string[] = []): Personal {
   // What is the owner's, and what stands in for it.
   const pairs: { real: string; stand: string }[] = [];
   const add = (real: string, stand: () => string) => { if (!pairs.some((p) => p.real === real || p.stand === real)) pairs.push({ real, stand: stand() }); };
-  const count = (number: boolean) => pairs.filter((p) => /^\d+$/.test(p.stand) === number).length;
-  const one = (value: unknown) => {
+  // How many stand in already: as numbers, or as texts starting `<name`.
+  const count = (kind: 'number' | string) => pairs.filter((p) => (kind === 'number' ? /^\d+$/.test(p.stand) : p.stand.startsWith(`<${kind}`))).length;
+  const nth = (name: string) => (count(name) ? `<${name}-${count(name) + 1}>` : `<${name}>`);
+  const one = (value: unknown, name = 'account') => {
     if ((typeof value === 'number' && Number.isInteger(value) && value >= 100) || (typeof value === 'string' && /^\d{3,}$/.test(value))) {
-      add(String(value), () => String(FIRST_NUMBER + count(true)));
-    } else if (typeof value === 'string' && value.trim().length >= 3) add(value, () => (count(false) ? `<account-${count(false) + 1}>` : ACCOUNT));
+      add(String(value), () => String(FIRST_NUMBER + count('number')));
+    } else if (typeof value === 'string' && value.trim().length >= 3) add(value, () => nth(name));
   };
+  for (const value of session) one(value, 'session');
   const walk = (value: unknown, wrapped: boolean) => {
     if (!value || typeof value !== 'object' || Array.isArray(value)) return;
     const of = value as Record<string, unknown>;

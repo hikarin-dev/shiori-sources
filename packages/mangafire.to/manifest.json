@@ -34,8 +34,43 @@
         "mangafire.to"
       ],
       "status": 403,
-      "text": "captcha_required",
+      "text": "captcha",
       "page": "https://mangafire.to/"
+    },
+    {
+      "is": "check",
+      "on": [
+        "mangafire.to"
+      ],
+      "status": 403,
+      "text": "challenge",
+      "page": "https://mangafire.to/"
+    },
+    {
+      "is": "check",
+      "on": [
+        "mangafire.to"
+      ],
+      "status": 403,
+      "text": "verif",
+      "page": "https://mangafire.to/"
+    },
+    {
+      "is": "check",
+      "on": [
+        "mangafire.to"
+      ],
+      "status": 403,
+      "header": "content-type",
+      "value": "html",
+      "page": "https://mangafire.to/"
+    },
+    {
+      "is": "throttled",
+      "on": [
+        "mangafire.to"
+      ],
+      "status": 429
     }
   ],
   "pages": [
