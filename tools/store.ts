@@ -180,6 +180,31 @@ export function writeRecording(dir: string, pictures: string, request: Recording
   write(join(dir, `${name}.recording.json`), recording);
   return { ...recording, name, bytes: Buffer.from(answer.bytes).toString('base64') };
 }
+/**
+ * Writes again what recording or exchange `name` in `dir` was answered, through `how`: its body (read as single bytes:
+ * `bytes`), the address and headers it was answered with, an exchange's value. What it asked, and so its name, stays.
+ */
+export function rescrub(dir: string, name: string, how: (text: string, bytes?: boolean) => string): void {
+  const exchange = join(dir, `${name}.exchange.json`);
+  if (existsSync(exchange)) {
+    const recorded = JSON.parse(readFileSync(exchange, 'utf8')) as Exchange;
+    write(exchange, { ...recorded, answer: JSON.parse(how(JSON.stringify(recorded.answer))) as Exchange['answer'] });
+    return;
+  }
+  const file = join(dir, `${name}.recording.json`);
+  if (!existsSync(file)) return;
+  const recording = JSON.parse(readFileSync(file, 'utf8')) as Recording;
+  const { answer } = recording;
+  answer.url = how(answer.url);
+  answer.headers = Object.fromEntries(Object.entries(answer.headers).map(([n, v]) => [n, how(v)]));
+  // (A picture holds no text.)
+  if (answer.body) {
+    const bytes = Buffer.from(how(readFileSync(join(dir, answer.body)).toString('latin1'), true), 'latin1');
+    if (answer.headers['content-length'] !== undefined) answer.headers['content-length'] = String(bytes.length);
+    writeFileSync(join(dir, answer.body), bytes);
+  }
+  write(file, recording);
+}
 /** What a recording says of a picture: null where the bytes are none, by what they are and by the type the answer says. */
 export function recordedPicture(bytes: Uint8Array, contentType: string): RecordedPicture | null {
   const type = pictureType(bytes) ?? (/^image\//i.test(contentType) ? contentType.split(';')[0]!.trim().toLowerCase() : null);

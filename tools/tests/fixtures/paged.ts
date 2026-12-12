@@ -37,7 +37,7 @@ export interface Seen { host: string; path: string; cookie: string | null; token
 
 /**
  * The stand-in site. Its page holds the site's own client: a list read by the page itself (its latest not ready on
- * the first ask), and a token it asks the site for. Its API answers only a token it gave, and its profile (`/me`) only a key; its page lists set a cookie on a
+ * the first ask), and a token it asks the site for. Its API answers only a token it gave, and its profile (`/me`) and its signed links to a work (`/users/<id>/archive/`) only a key; its page lists set a cookie on a
  * first visit; its pictures are whole; the pages of `never` are never answered. Changed (`changed`), its items lose their summary. `seen` is the
  * truth of what reached it.
  */
@@ -69,7 +69,11 @@ export async function standInSite() {
       json({ title: `Item ${path.slice(6)}`, ...(state.changed ? {} : { summary: 'About it.' }) });
     } else if (host === 'api.example.org' && path === '/me') {
       if (!req.headers.authorization?.startsWith('Key ')) { res.writeHead(401, { 'content-type': 'application/json' }).end('{"detail":"no key"}'); return; }
-      json({ username: 'Made Up Person', about: 'Made Up Person reads here.' });
+      json({ username: 'Made Up Person', about: 'Made Up Person reads here.', id: 48213, slug: 'made-up-person' });
+    } else if (host === 'api.example.org' && path.startsWith('/users/48213/archive/')) {
+      // A signed link to the whole work: whose it is, and a signature.
+      if (!req.headers.authorization?.startsWith('Key ')) { res.writeHead(401).end(); return; }
+      json({ url: `https://img.example.org/archive/${path.slice(21)}.zip?u=48213&sig=5f3a9c1e7b2d0a4c&expires=1893456000`, by: 'made-up-person' });
     } else if (host === 'img.example.org' && path.endsWith('.png')) res.writeHead(200, { 'content-type': 'image/png', 'content-length': String(PNG.length) }).end(PNG);
     else res.writeHead(404).end();
   });

@@ -43,10 +43,23 @@ interface Recording {
 - **They're kept by request, apart from the code that asked:** `recordings/<id>/`, one per
   request. Every build of a source reads the same store, and a rebuild asks the site only for
   what was never recorded.
-- **Text is real, and nothing personal stays.** Cookies, tokens, keys and account names are
-  scrubbed as a recording is written: the key wherever it went, an answer's text included, and
-  the name a signed-in `account` case answered, as `<account>` in its answers' bodies and its
-  own.
+- **Text is real, and nothing personal stays.** Cookies, tokens, keys and what is the account's
+  are scrubbed as a recording is written: the key wherever it went, an answer's text included,
+  and:
+  - **Whose account it is.** A `record` run with a signed-in case first runs the package's
+    signed-in `account` case, asked afresh (a request or two each such run), and learns from it
+    what is the owner's: the name, login, slug, email and id its JSON answers give (at their top,
+    or in the one object they wrap them in, never in a list), and the name the source answered.
+    Each stands in wherever the run meets it standing on its own (as written, as JSON writes it,
+    as an address carries it): a text as `<account>` (the first, its name where it gives one),
+    then `<account-2>`, …; a number of 3 digits or more as `100000001`, `100000002`, ….
+  - **Credentials in addresses.** In what a signed-in request was answered with (its body, its
+    headers, its address), the value of a parameter that signs a link or carries a token
+    (`sig`, `signature`, `token`, `access_token`, `auth`, `hmac`, `session`, `sid`) stands in as
+    the parameter's name and a few characters of its hash (`sig=sig-1a2b3c4d`).
+  - The stand-ins are what the source is handed and what its answers hold, and each goes out to
+    the site as what it stands for, as a token does. So a request the source builds from them is
+    recorded as it asked it (`/users/100000001/…`), and replay asks the same.
 - **A request's headers are those it went out with:** what the source set, the `referer` and
   `origin` its host's rule declares, and what the host attached by itself, each as a placeholder:
   `user-agent: <client>` where the rule says `as: 'client'`, `cookie: <session>` where it carries

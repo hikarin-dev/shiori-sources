@@ -132,9 +132,10 @@ app.whenReady().then(async () => {
     await contents.executeJavaScript('shioriDevelop.ready()');
     for (const c of job.cases) {
       current = c;
-      recording.begin(!!c.signedIn);
+      // (A signed-in case that says whose account it is teaches the recorder what is the owner's: record.ts runs it first.)
+      recording.begin(!!c.signedIn, job.mode === 'record' && !!c.signedIn && c.call === 'account');
       const out = await contents.executeJavaScript(`shioriDevelop.run(${JSON.stringify(job.id)}, ${JSON.stringify({ call: c.call, args: c.args })})`) as Pick<Ran, 'value' | 'error'>;
-      ran.push({ name: c.name, ...out, ...recording.end() });
+      ran.push({ name: c.name, ...out, ...recording.end(out.value) });
     }
   } finally {
     pages?.close(job.id);

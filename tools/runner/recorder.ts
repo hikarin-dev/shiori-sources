@@ -17,12 +17,18 @@
 //   "<session>", and the person's key as "<key>", wherever the request carried it (a header, or a parameter). Where an
 //   answer's text holds the key or a token, it is written, and handed on, with the placeholder in its place.
 // - A request asked for a case that runs signed in is recorded as such (`signedIn`).
+// - In `record`, what is the owner's stands in too (personal.ts): whose account it is, learnt by the signed-in `account`
+//   case (asked afresh, never answered from the recordings, and run first: record.ts), wherever the run meets it; and
+//   the credentials in the addresses a signed-in request was answered with. The stand-ins are handed on, and put back in
+//   what goes out to the site.
 import type { IpcMainInvokeEvent } from 'electron';
 import type { Asked } from '../../../desktop/source-library/sender.ts';
 import type { PageAnswer } from '../../../desktop/source-library/site-pages.ts';
 import type { Manifest } from '../host.ts';
-import { exchangeName, keptHeaders, nameOf, readExchanges, readRecordings, standIn, writeExchange, writeRecording } from '../store.ts';
+import { exchangeName, keptHeaders, nameOf, readExchanges, readRecordings, rescrub, standIn, writeExchange, writeRecording } from '../store.ts';
 import { KEY, exchangeKey, type Exchange, type Loaded, type LoadedExchange } from '../replay/shapes.ts';
+import type { Json } from '../host.ts';
+import { personal } from './personal.ts';
 
 export type Handler = (event: IpcMainInvokeEvent, ...args: any[]) => unknown;
 type Head = { status: number; url: string; headers: Record<string, string> };
@@ -35,10 +41,16 @@ const buffer = (bytes: Uint8Array) => bytes.buffer.slice(bytes.byteOffset, bytes
 export interface Recorder {
   /** The handlers that stand in front of the main process's own, by channel. */
   handlers: Record<string, Handler>;
-  /** A case begins: what it asks is noted from here. `signedIn`: the case runs signed in. */
-  begin(signedIn?: boolean): void;
-  /** The case has ended: the recordings it asked for in order, how many of them were exchanges, and the reports it made. */
-  end(): { asks: string[]; pages: number; told: { url: string; body?: string }[] };
+  /**
+   * A case begins: what it asks is noted from here. `signedIn`: the case runs signed in. `learns`: it says whose account
+   * it is, and is asked afresh.
+   */
+  begin(signedIn?: boolean, learns?: boolean): void;
+  /**
+   * The case has ended with `value`: the recordings it asked for in order, how many of them were exchanges, the reports
+   * it made, and its value with what is the owner's standing in.
+   */
+  end(value?: Json): { asks: string[]; pages: number; told: { url: string; body?: string }[]; value?: Json };
 }
 
 export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: string; manifest: Manifest; real(channel: string): Handler }): Recorder {
@@ -48,7 +60,14 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: st
   const earning = new Set((o.manifest.pages ?? []).flatMap((p) => (typeof p.earns === 'object' ? [`${p.name}\n${p.earns.from}`] : [])));
   // Each token a page earned in this run, and its stand-in.
   const tokens = new Map<string, string>();
-  const scrub = (text: string) => [...tokens].reduce((out, [token, stand]) => out.split(token).join(stand), text);
+  // What is the owner's, in `record`.
+  const mine = record ? personal() : null;
+  const scrub = (text: string, bytes = false) => {
+    const out = [...tokens].reduce((acc, [token, stand]) => acc.split(token).join(stand), text);
+    return mine ? mine.scrub(out, signedIn, bytes) : out;
+  };
+  const unscrub = (text: string) => (mine ? mine.unscrub(text) : text);
+  const json = (value: Json, how: (text: string) => string): Json => JSON.parse(how(JSON.stringify(value))) as Json;
   // The key the gate attached to a request, taken out of the header or the parameter it went in, to be scrubbed as "<key>".
   const key = o.manifest.auth?.key;
   const [before = '', after = ''] = (key?.format ?? '{key}').split('{key}');
@@ -63,7 +82,7 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: st
   let asks: (string | null)[] = [];
   let pages = 0;
   let told: { url: string; body?: string }[] = [];
-  let signedIn = false;
+  let signedIn = false, learns = false;
   // How often the case has asked each exchange.
   let times = new Map<string, number>();
   // A request or an exchange takes its place among what the case asked as it's asked, so `asks` is in the order
@@ -89,22 +108,25 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: st
     };
     const name = nameOf(request);
     const unplace = place(name);
-    const kept = have.get(name);
+    const kept = learns ? undefined : have.get(name);
     if (kept) {
       held.set(ask, { bytes: buffer(Buffer.from(kept.bytes, 'base64')) });
       return { status: kept.answer.status, url: kept.answer.url, headers: kept.answer.headers };
     }
     let head: Head, read: Read;
     try {
-      head = await o.real('sources:send')(event, id, asked, ask) as Head;
+      const out = mine ? { ...asked, url: unscrub(asked.url), ...(asked.body !== undefined ? { body: unscrub(asked.body) } : {}), headers: Object.fromEntries(Object.entries(asked.headers).map(([n, v]) => [n, unscrub(v)])) } : asked;
+      head = await o.real('sources:send')(event, id, out, ask) as Head;
       read = await o.real('sources:read')(event, ask, WHOLE) as Read;
     } catch (thrown) { unplace(); throw thrown; }
     if (!('bytes' in read)) { unplace(); held.set(ask, read); return head; }
     const real = new Uint8Array(read.bytes);
-    // (Read as single bytes, so whatever isn't the key or a token comes back byte for byte.)
-    const bytes = standIn(real) ?? (tokens.size ? new Uint8Array(Buffer.from(scrub(Buffer.from(real).toString('latin1')), 'latin1')) : real);
+    const picture = standIn(real);
+    if (learns && !picture) mine?.learn(Buffer.from(real).toString('utf8'));
+    // (Read as single bytes, so whatever isn't the key, a token or the owner's comes back byte for byte.)
+    const bytes = picture ?? (tokens.size || mine ? new Uint8Array(Buffer.from(scrub(Buffer.from(real).toString('latin1'), true), 'latin1')) : real);
     // The body is as the sender decoded it, so the length an answer says is the decoded one's.
-    const answered: Record<string, string> = { ...head.headers, 'content-length': String(bytes.length) };
+    const answered: Record<string, string> = { ...Object.fromEntries(Object.entries(head.headers).map(([n, v]) => [n, scrub(v)])), 'content-length': String(bytes.length) };
     delete answered['content-encoding'];
     held.set(ask, { bytes: buffer(bytes) });
     if (!record) return { ...head, headers: answered };
@@ -131,9 +153,13 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: st
     const kept = exchanged.get(named);
     pages++;
     const unplace = place(named);
-    if (kept && !earns) return kept.answer as PageAnswer;
+    if (kept && !earns && !learns) return kept.answer as PageAnswer;
     let answer: PageAnswer;
-    try { answer = await o.real('sources:page')(event, id, name, route, value) as PageAnswer; } catch (thrown) { unplace(); throw thrown; }
+    try { answer = await o.real('sources:page')(event, id, name, route, value === undefined ? value : json(value as Json, unscrub)) as PageAnswer; } catch (thrown) { unplace(); throw thrown; }
+    if (mine && answer.ok && !earns) {
+      if (learns) mine.learn(answer.value);
+      answer = { ok: true, value: json(answer.value, scrub) };
+    }
     let recorded: Exchange['answer'] = answer;
     if (earns && answer.ok && typeof answer.value === 'string' && answer.value) {
       if (!tokens.has(answer.value)) tokens.set(answer.value, `token-${tokens.size + 1}`);
@@ -145,7 +171,16 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: st
 
   return {
     handlers: { 'sources:send': send, 'sources:read': read, 'sources:stop': stop, 'sources:page': page },
-    begin(signed = false) { asks = []; pages = 0; told = []; signedIn = signed; times = new Map(); },
-    end: () => ({ asks: asks.filter((name): name is string => name !== null), pages, told }),
+    begin(signed = false, learning = false) { asks = []; pages = 0; told = []; signedIn = signed; learns = learning; times = new Map(); },
+    end(value) {
+      const asked = asks.filter((name): name is string => name !== null);
+      // What the source said is the account's name, where the site's answers didn't: it stands in from now on, and in
+      // the bodies this case recorded.
+      if (learns && mine && value !== undefined) {
+        mine.learn(value);
+        if (record) for (const name of asked) rescrub(o.dir, name, scrub);
+      }
+      return { asks: asked, pages, told, ...(value !== undefined ? { value: json(value, scrub) } : {}) };
+    },
   };
 }
