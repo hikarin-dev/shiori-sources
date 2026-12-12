@@ -230,7 +230,9 @@ runner, started for development.**
 - **It's the only way anyone asks a site while writing a source.** No script of one's own, no
   browser tool, no other sender. Each would have a pace and a session of its own, outside the
   budget of live requests ([tester.md](tester.md)).
-- A source only one kind of host can run is developed in that host's runner.
+- A source only one kind of host can run is developed in that host's runner. Of a source that
+  needs what a host can't give (`needs`), that host's runner runs the cases that don't need it,
+  and leaves out those that do for a host that can ([tester.md](tester.md), Cases).
 - It shows nothing on the screen but the sign-in window, which only the owner opens: the site's
   sign-in page; for a sign-in by pasting, Shiori Desktop's own window the cookies are pasted
   into; or, for a key, a small window the key is typed or pasted into. The key is kept

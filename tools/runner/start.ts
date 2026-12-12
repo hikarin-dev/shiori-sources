@@ -14,10 +14,10 @@ import { createRequire } from 'node:module';
 import { join } from 'node:path';
 import { builtSite } from '../../../build/built.mjs';
 import { KEYS, PASTED, forgetKeys, forgetPasted, hasKey, hasPasted } from '../../../desktop/source-library/keys.ts';
-import { pastedSignIn, windowSignIn } from '../../../desktop/source-library/packages.ts';
+import { GIVES, pastedSignIn, windowSignIn } from '../../../desktop/source-library/packages.ts';
 import { ROOT, pageScriptOf, runnerScript, sourceScript } from '../build.ts';
 import { LOCAL, budget, spent, type Package } from '../store.ts';
-import type { Case } from '../replay/shapes.ts';
+import { hostWait, neededElsewhere, type Case } from '../replay/shapes.ts';
 import { sessionKept } from './session.ts';
 import type { Job, Result } from './shapes.ts';
 
@@ -59,13 +59,16 @@ export async function develop(pkg: Package, mode: 'record' | 'live', cases: Case
   return holding(o, () => developing(pkg, mode, cases, o));
 }
 async function developing(pkg: Package, mode: 'record' | 'live', cases: Case[], o: Start): Promise<Result> {
+  // (A case that needs what this runner's host can't give is asked in another host's runner.)
+  const elsewhere = cases.filter((c) => neededElsewhere(c, GIVES).length).map((c) => c.name);
   const signedIn = cases.some((c) => c.signedIn) && signedInNow(pkg, o);
-  const waiting = cases.filter((c) => c.signedIn && !signedIn).map((c) => c.name);
-  const running = cases.filter((c) => !waiting.includes(c.name));
+  const waiting = cases.filter((c) => c.signedIn && !signedIn && !elsewhere.includes(c.name)).map((c) => c.name);
+  const running = cases.filter((c) => !waiting.includes(c.name) && !elsewhere.includes(c.name));
+  if (!running.length && !waiting.length) throw new Error(`${elsewhere.join(', ')} ${hostWait(cases.flatMap((c) => neededElsewhere(c, GIVES)))}: ${elsewhere.length === 1 ? 'it isn\'t' : 'they aren\'t'} asked in this runner`);
   if (!running.length) throw new Error(`${waiting.join(', ')} ${waiting.length === 1 ? 'runs' : 'run'} signed in, and ${notSignedIn(pkg.manifest)} (npm run sources -- sign-in ${pkg.id})`);
   const result = await run(pkg, mode, running, { timeout: LONGEST, ...o });
   if (result.failed) throw new Error(result.failed);
-  return { ...result, ...(waiting.length ? { waiting } : {}) };
+  return { ...result, ...(waiting.length ? { waiting } : {}), ...(elsewhere.length ? { elsewhere } : {}) };
 }
 
 /**

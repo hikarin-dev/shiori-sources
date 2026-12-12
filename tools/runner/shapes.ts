@@ -59,6 +59,8 @@ export interface Result {
   kept?: boolean;
   /** The cases left out because they run signed in and the owner hasn't signed in: no key entered, no session (start.ts). */
   waiting?: string[];
+  /** The cases left out because they need what Shiori Desktop's runner can't give (`needs`, start.ts). */
+  elsewhere?: string[];
 }
 
 /**

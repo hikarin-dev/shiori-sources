@@ -68,7 +68,9 @@ app.whenReady().then(async () => {
   // the package is read, before it runs.
   const pasted = pastedCookies(join(job.profile, PASTED), safeStorage);
   const restore = pastedRestorer({ session: sources, store: pasted });
-  const installed = (): Promise<Installed[]> => readInstalled({ working: job.working }).then(restore);
+  // (A package that needs a host whose site pages pass its site's check runs here for the cases that don't need it: those
+  // that do are left out before the run, start.ts.)
+  const installed = (): Promise<Installed[]> => readInstalled({ working: job.working, gives: ['check'] }).then(restore);
   if (job.mode === 'sign-in' && job.manifest.auth?.kind === 'key') {
     const entered = await enterKey({ BrowserWindow: prepared.BrowserWindow ?? BrowserWindow, keys, manifest: job.manifest });
     finish(entered, 0);
