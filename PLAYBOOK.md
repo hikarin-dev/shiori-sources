@@ -15,8 +15,8 @@ npm run sources -- <command>
 | `check <id>` | The lint, the type check, replay, and every check the tester owns: one verdict per point |
 | `live <id> [case…]` | Asks the real site for every case afresh, in Shiori Desktop's runner, and writes `live.json`. With cases named, asks those alone again |
 | `spent <id>` | How many of the build's live requests are used |
-| `sign-in <id>` | The owner's alone: opens the source's sign-in window (for a key, the window it's entered in) and ends when it is closed. Never run it |
-| `sign-out <id>` | Removes the key the owner entered |
+| `sign-in <id>` | The owner's alone: opens the source's sign-in window (for a sign-in by pasting, the window the site's cookies are pasted in; for a key, the window it's entered in) and ends when it is closed. Never run it |
+| `sign-out <id>` | Removes the key the owner entered, or the cookies they pasted |
 | `release` | The release job. It runs on the owner's word, not as a step here |
 
 `record` and `live` run the package in Shiori Desktop's own runner, with nothing on the screen:
@@ -50,6 +50,10 @@ waits for that one to end, it doesn't remove the hold.
   sign-in <id>`. Once they have, `record` and `live` run signed in.
   - A case that needs a sign-in says `"signedIn": true`. Until the owner has signed in it isn't
     asked, and `check` says it waits for them. For a key, only such a case is handed the key.
+  - A sign-in is `window` unless the owner has seen the site's own sign-in page fail in Shiori
+    Desktop's window (its check loops or refuses there). Only then is it `cookies`, naming the
+    cookies to paste from published references, with what was seen in the package's notes
+    ([spec/requests.md](spec/requests.md), Accounts).
 - **No recorded picture goes to GitHub.** `record` keeps a site's pictures outside git, on this
   computer alone ([spec/tester.md](spec/tester.md), Recordings), and git refuses them under
   `recordings/`. Never add one by hand. On another computer, a case whose picture isn't there is

@@ -28,6 +28,8 @@ export const pagedManifest = (more: Partial<Manifest> = {}): Manifest => ({
 
 /** The made-up key the tests' owner enters (key-hidden.ts). */
 export const MADE_UP_KEY = 'made-up-key-0123456789';
+/** The made-up cookies the tests' owner pastes (paste-hidden.ts), by name. */
+export const MADE_UP_COOKIES = { member: '73519', pass: 'made-up-pass-0123abcd' };
 
 /** A whole picture, as the site serves one. */
 export const PNG = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==', 'base64');
@@ -58,6 +60,11 @@ export async function standInSite() {
     if (host === 'www.example.org' && path === '/reader') res.writeHead(200, { 'content-type': 'text/html' }).end(page);
     else if (host === 'www.example.org' && path === '/sign-in') {
       res.writeHead(200, { 'content-type': 'text/html', 'set-cookie': `signed=${randomUUID()}; Path=/; Secure; Max-Age=86400` }).end('<!doctype html><title>Sign in</title><p>Signed in.');
+    }
+    else if (host === 'www.example.org' && path === '/whoami') {
+      // Who is signed in, by the member's cookies, as a site that says its member's number and more on its pages.
+      const cookie = (name: string) => new RegExp(`(?:^|; )${name}=([^;]*)`).exec(req.headers.cookie ?? '')?.[1];
+      json(cookie('member') && cookie('pass') ? { name: 'Made Up Member', member: cookie('member'), said: `member ${cookie('member')}, pass ${cookie('pass')}` } : {});
     }
     else if (host === 'www.example.org' && path === '/token') { const token = `tok-${randomUUID()}`; tokens.add(token); res.writeHead(200, { 'content-type': 'text/plain' }).end(token); }
     else if (host === 'www.example.org' && path === '/pages/never') { /* never answered */ }

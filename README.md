@@ -44,7 +44,9 @@ with the package loaded as its working folder. Nothing is shown on the screen. `
   holds no one's library. One run holds it at a time: a run from another checkout while one is
   going is refused, naming it. Delete the folder to start signed out.
 - **`sign-in <id>` is the owner's alone.** It opens the source's sign-in window (an `auth` of the
-  kind `window`) on that session and ends when the window is closed. An agent never runs it.
+  kind `window`) on that session, Shiori Desktop's window the site's cookies are pasted into (of
+  the kind `cookies`), or the window a key is entered in, and ends when the window is closed.
+  Pasted cookies and keys are kept encrypted in the data folder. An agent never runs it.
 - **Every request that reaches the site counts**, a site page's own included, against 60 live
   requests for a build. A build whose budget is spent is refused before anything starts.
 

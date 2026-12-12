@@ -13,8 +13,8 @@ import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node
 import { createRequire } from 'node:module';
 import { join } from 'node:path';
 import { builtSite } from '../../../build/built.mjs';
-import { KEYS, forgetKeys, hasKey } from '../../../desktop/source-library/keys.ts';
-import { windowSignIn } from '../../../desktop/source-library/packages.ts';
+import { KEYS, PASTED, forgetKeys, forgetPasted, hasKey, hasPasted } from '../../../desktop/source-library/keys.ts';
+import { pastedSignIn, windowSignIn } from '../../../desktop/source-library/packages.ts';
 import { ROOT, pageScriptOf, runnerScript, sourceScript } from '../build.ts';
 import { LOCAL, budget, spent, type Package } from '../store.ts';
 import type { Case } from '../replay/shapes.ts';
@@ -74,13 +74,14 @@ async function developing(pkg: Package, mode: 'record' | 'live', cases: Case[], 
  */
 export function signedInNow(pkg: Package, o: Start = {}): boolean {
   const kind = pkg.manifest.auth?.kind;
-  return kind === 'key' ? keyKept(pkg, o) : kind === 'window' ? sessionKept(join(o.data ?? DATA, 'profile'), pkg.id) : true;
+  return kind === 'key' ? keyKept(pkg, o) : kind === 'cookies' ? hasPasted(pastedIn(o), pkg.id) : kind === 'window' ? sessionKept(join(o.data ?? DATA, 'profile'), pkg.id) : true;
 }
 /** What a case that runs signed in waits for, said: the owner's key, or their sign-in. */
 export const notSignedIn = (m: Pick<Package['manifest'], 'auth'>): string => (m.auth?.kind === 'key' ? 'the owner hasn\'t entered the key yet' : 'the owner hasn\'t signed in yet');
 
-/** Where the runner keeps the keys the owner entered. */
+/** Where the runner keeps the keys the owner entered, and the cookies they pasted. */
 const keysIn = (o: Start) => join(o.data ?? DATA, 'profile', KEYS);
+const pastedIn = (o: Start) => join(o.data ?? DATA, 'profile', PASTED);
 /** Whether the owner has entered the key of `pkg`'s sign-in by a key. */
 export const keyKept = (pkg: Package, o: Start = {}): boolean => {
   const setting = pkg.manifest.auth?.kind === 'key' ? pkg.manifest.auth.key?.setting : undefined;
@@ -88,22 +89,30 @@ export const keyKept = (pkg: Package, o: Start = {}): boolean => {
 };
 
 /**
- * The owner signs in: the package's sign-in window, on the runner's own session, for a sign-in in a window; for one by a
- * key, the window the key is entered in, which keeps it encrypted in the runner's profile. Resolves once the window is
- * closed: `kept` where a key was entered and kept.
+ * The owner signs in: the package's sign-in window, on the runner's own session, for a sign-in in a window; for one by
+ * pasting, Shiori Desktop's window its site's cookies are pasted in, and for one by a key, the window the key is
+ * entered in, each kept encrypted in the runner's profile. Resolves once the window is closed: `kept` where the key, or
+ * the cookies, are kept.
  */
 export async function signIn(pkg: Package, o: Start = {}): Promise<{ kept?: boolean }> {
   const auth = pkg.manifest.auth;
-  if (auth?.kind === 'key' ? !auth.key : !windowSignIn(pkg.manifest)) throw new Error('the package has no sign-in in a window (`auth` of the kind "window", its cookies within its hosts) or by a key (`auth.key`)');
+  if (auth?.kind === 'key' ? !auth.key : !windowSignIn(pkg.manifest) && !pastedSignIn(pkg.manifest)) {
+    throw new Error('the package has no sign-in in a window (`auth` of the kind "window", its cookies within its hosts), by pasting its site\'s cookies (of the kind "cookies", the same) or by a key (`auth.key`)');
+  }
   const result = await holding(o, () => run(pkg, 'sign-in', [], o));
   if (result.failed) throw new Error(result.failed);
-  return auth?.kind === 'key' ? { kept: !!result.kept } : {};
+  return auth?.kind === 'key' || auth?.kind === 'cookies' ? { kept: !!result.kept } : {};
 }
 
-/** Removes the key the owner entered for `pkg`, with no window. Whether there was one. */
+/**
+ * Removes the key the owner entered for `pkg`, or the cookies they pasted for it, with no window (pasted cookies are
+ * set on the session only while a run goes on). Whether there was anything to remove.
+ */
 export function signOut(pkg: Package, o: Start = {}): Promise<boolean> {
-  if (pkg.manifest.auth?.kind !== 'key') throw new Error('the package has no sign-in by a key: a sign-in in a window is the session\'s, and stays until the site ends it');
-  return holding(o, () => forgetKeys(keysIn(o), pkg.id));
+  const kind = pkg.manifest.auth?.kind;
+  if (kind === 'key') return holding(o, () => forgetKeys(keysIn(o), pkg.id));
+  if (kind === 'cookies') return holding(o, () => forgetPasted(pastedIn(o), pkg.id));
+  throw new Error('the package has no sign-in by a key or by pasting: a sign-in in a window is the session\'s, and stays until the site ends it');
 }
 
 /**

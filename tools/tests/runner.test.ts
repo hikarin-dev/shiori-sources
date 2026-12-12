@@ -11,7 +11,7 @@ import { pathToFileURL } from 'node:url';
 import { caseFaults } from '../cases.ts';
 import type { Manifest } from '../host.ts';
 import { ownFault, record } from '../record.ts';
-import { ACCOUNT } from '../runner/personal.ts';
+import { ACCOUNT, SESSION } from '../runner/personal.ts';
 import { inputOf, live } from '../release.ts';
 import { DATA, develop, holding, keyKept, signIn, signOut, signedInNow, writeWorking } from '../runner/start.ts';
 import { keepSession, sessionKept } from '../runner/session.ts';
@@ -19,10 +19,11 @@ import { recorder } from '../runner/recorder.ts';
 import { LOCAL, keptHeaders, madeUp, nameOf, readAnswer, readCases, spent, writeRecording, type Package } from '../store.ts';
 import { withBrowser } from '../replay/run.ts';
 import { readInstalled } from '../../../desktop/source-library/packages.ts';
-import { MADE_UP_KEY, PAGED_DIR, PNG, STAND_IN, pagedManifest, standInSite } from './fixtures/paged.ts';
+import { MADE_UP_COOKIES, MADE_UP_KEY, PAGED_DIR, PNG, STAND_IN, pagedManifest, standInSite } from './fixtures/paged.ts';
 
 const HIDDEN = join(import.meta.dirname, 'fixtures/stand-in-hidden.ts');
 const KEYED = join(import.meta.dirname, 'fixtures/key-hidden.ts');
+const PASTE = join(import.meta.dirname, 'fixtures/paste-hidden.ts');
 const SLOW = { timeout: 240_000 };
 const posix = (path: string) => JSON.stringify(path.replace(/\\/g, '/'));
 const CASES = {
@@ -295,6 +296,74 @@ test('the owner\'s key: entered in its window, kept encrypted, handed only to th
   });
 });
 
+// The made-up source with its sign-in by pasting its site's cookies: whose they are, from a page of the site that says
+// its member's number and more.
+const PASTED_SOURCE = `import paged from ${posix(join(PAGED_DIR, 'source.ts'))};
+import { defineSource } from ${posix(join(import.meta.dirname, '../../lib/index.ts'))};
+export default defineSource((h, site) => ({ ...paged(h, site), account: async () => {
+  const got = await h.fetch('https://www.example.org/whoami', { as: 'json' });
+  return got.json.member ? { name: got.json.name } : null;
+} }));
+`;
+
+test('the owner\'s pasted cookies: kept encrypted, set on the runner\'s session for each run and carried by every request on it, written nowhere as themselves, standing in wherever a run meets them, and removed by signing out', SLOW, async () => {
+  await withStandIn(async (site, base) => {
+    const data = join(base, 'data');
+    const o = { data, prepare: STAND_IN, timeout: 120_000 };
+    const { member, pass } = MADE_UP_COOKIES;
+    let pkg = packageIn(base, pagedManifest({ auth: { kind: 'cookies', unlocks: ['adult'], cookies: ['www.example.org'], asks: ['member', 'pass'] } }), PASTED_SOURCE);
+    writeFileSync(join(pkg.dir, 'cases', 'account.json'), JSON.stringify({ call: 'account', args: [], asks: [], signedIn: true }));
+    pkg = reread(pkg);
+
+    // Not yet pasted: the case that runs signed in waits.
+    await assert.rejects(record(pkg, ['account'], o), /account runs signed in, and the owner hasn't signed in yet/);
+    assert.equal(signedInNow(pkg, { data }), false);
+
+    // The owner pastes them (here a hidden window types made-up ones and presses Keep). They're kept encrypted, as a
+    // key is; nothing in the profile holds a value as itself, the session's cookie store included.
+    const used = spent(pkg.recordings);
+    assert.deepEqual(await signIn(pkg, { ...o, prepare: PASTE }), { kept: true });
+    assert.equal(spent(pkg.recordings), used, 'pasting asks nothing of the site');
+    assert.deepEqual(readdirSync(join(data, 'profile', 'source-cookies')), ['paged.cookies']);
+    assert.equal(existsSync(join(data, 'profile', 'source-sessions', 'paged.json')), false);
+    assert.equal(signedInNow(pkg, { data }), true);
+    const everything = (dir: string): string[] => readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? everything(join(dir, e.name)) : [join(dir, e.name)]));
+    const holdingThem = () => everything(join(data, 'profile')).filter((file) => [member, pass].some((value) => readFileSync(file, 'latin1').includes(value)));
+    assert.deepEqual(holdingThem(), [], 'the profile holds them encrypted');
+
+    // Recorded: the request carried them; the site's answer, and the case's, hold only their stand-ins.
+    const seen = site.seen.length;
+    assert.equal((await record(pkg, [], o)).waiting, undefined);
+    pkg = reread(pkg);
+    const asked = site.seen.slice(seen).filter((s) => s.path === '/whoami');
+    assert.ok(asked.length && asked.every((s) => s.cookie?.includes(`member=${member}`) && s.cookie.includes(`pass=${pass}`)), 'sent as the site\'s own cookies');
+    const written = [...everything(pkg.recordings), ...everything(join(pkg.dir, 'cases'))].map((f) => readFileSync(f, 'latin1')).join('\n');
+    for (const value of [member, pass]) assert.ok(!written.includes(value), `${value} is written nowhere`);
+    assert.ok(written.includes(`"said":"member 100000001, pass ${SESSION}"`), 'its stand-ins where the site said them');
+    assert.deepEqual(readAnswer(join(pkg.dir, 'cases'), pkg.cases.find((c) => c.name === 'account')!.gives!), { name: ACCOUNT });
+
+    // Live, the same; what it writes holds neither. Replay finds its own.
+    const ran = await live(pkg, [], o);
+    assert.equal(ran.record.cases.account, 'same');
+    assert.ok(!readFileSync(join(pkg.dir, 'live.json'), 'latin1').includes(pass));
+    assert.deepEqual(holdingThem(), [], 'nor after its runs');
+    const replayed = await withBrowser(async (run) => run(await inputOf(pkg)));
+    for (const one of replayed.ran) {
+      const c = pkg.cases.find((x) => x.name === one.name)!;
+      assert.deepEqual(caseFaults(c, one, readAnswer(join(pkg.dir, 'cases'), c.gives!)), [], one.name);
+    }
+
+    // Signed out: what was pasted is removed, the case waits again, and the site's pages are asked without them.
+    assert.equal(await signOut(pkg, { data }), true);
+    assert.deepEqual(readdirSync(join(data, 'profile', 'source-cookies')), []);
+    assert.equal(signedInNow(pkg, { data }), false);
+    assert.equal(await signOut(pkg, { data }), false);
+    const after = site.seen.length;
+    await develop({ ...pkg, recordings: join(base, 'again') }, 'record', pkg.cases.filter((c) => c.name === 'pages-a1'), o);
+    assert.ok(site.seen.slice(after).every((s) => !s.cookie?.includes('member=')));
+  });
+});
+
 test('a run that goes past its time is stopped with every process it started', SLOW, async () => {
   await withStandIn(async (site, base) => {
     const data = join(base, 'data');
@@ -424,6 +493,31 @@ test('record keeps a case\'s asks in the order the source asked, where a recorde
     await Promise.all([fresh, down]);
     assert.equal(kept.status, 200);
     assert.deepEqual(rec.end().asks, [nameOf(asked('fresh')), nameOf(asked('kept'))], 'the order asked, not the order answered');
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test('in a live run too, the session\'s own values stand in: in what the source is handed, its answer, the words it failed with, its reports and what the page said; and go out as themselves', async () => {
+  const dir = mkdtempSync(join(tmpdir(), 'sources-recorder-'));
+  try {
+    const out: string[] = [];
+    const real = (channel: string) => async (_event: unknown, ...args: any[]) => {
+      if (channel === 'sources:send') { out.push((args[1] as { url: string }).url); return { status: 200, url: (args[1] as { url: string }).url, headers: { 'content-type': 'application/json' } }; }
+      return { bytes: new Uint8Array(Buffer.from('{"member":"73519","said":"pass made-up-pass-0123abcd"}')).buffer };
+    };
+    const rec = recorder({ mode: 'live', dir, pictures: join(dir, 'pictures'), manifest: pagedManifest(), real, session: ['73519', 'made-up-pass-0123abcd'] });
+    rec.begin(true);
+    const ask = { method: 'GET', headers: {}, session: true, as: 'browser', cache: false };
+    await rec.handlers['sources:send']!({} as never, 'paged', { ...ask, url: 'https://www.example.org/whoami' }, 1);
+    const body = await rec.handlers['sources:read']!({} as never, 1, 1 << 20) as { bytes: ArrayBuffer };
+    assert.equal(Buffer.from(body.bytes).toString(), `{"member":"100000001","said":"pass ${SESSION}"}`, 'handed on as its stand-ins');
+    await rec.handlers['sources:send']!({} as never, 'paged', { ...ask, url: 'https://www.example.org/u/100000001' }, 2);
+    assert.deepEqual(out, ['https://www.example.org/whoami', 'https://www.example.org/u/73519'], 'and goes out as itself');
+    const ended = rec.end({ name: 'made-up-pass-0123abcd' }, { code: 'changed', message: 'no 73519 here' });
+    assert.deepEqual([ended.value, ended.error], [{ name: SESSION }, { code: 'changed', message: 'no 100000001 here' }]);
+    assert.equal(rec.scrubbed('said made-up-pass-0123abcd'), `said ${SESSION}`);
+    assert.deepEqual(readdirSync(dir), [], 'a live run writes nothing');
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }

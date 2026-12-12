@@ -31,10 +31,12 @@ const USAGE = `npm run sources -- <command>
                         live.json. With cases named, ask those alone again and put their verdicts into the
                         record of this code.
   sign-in <id>          the owner's alone: open the source's sign-in window, on the runner's own session, and
-                        end when it is closed. For a sign-in by a key, the window the key is typed or pasted
+                        end when it is closed. For a sign-in by pasting, Shiori Desktop's window the site's
+                        cookies are pasted into: they're kept encrypted in the runner's profile, and set on its
+                        session for each run. For a sign-in by a key, the window the key is typed or pasted
                         into: it's kept encrypted in the runner's profile, and handed only to the cases that run
                         signed in (\`signedIn\`). Nothing else ever shows a window.
-  sign-out <id>         remove the key entered for the source.
+  sign-out <id>         remove the key entered for the source, or the cookies pasted for it.
   spent <id>            how many live requests the build has used.
   release [id…]         the release job: pack every package that passes, and write the index.`;
 
@@ -142,8 +144,17 @@ function waitingFor(pkg: Package, names: string[] | undefined): void {
 async function signedIn(id: string): Promise<number> {
   const pkg = readPackage(id);
   const { kept } = await signIn(pkg);
+  const what = pkg.manifest.auth?.kind === 'key' ? 'key' : 'cookies';
   if (kept === undefined) console.log('The sign-in window was closed.');
-  else console.log(kept ? 'The key is kept, encrypted, for the cases that run signed in.' : 'The window was closed, and no key was kept.');
+  else console.log(kept ? `The ${what === 'key' ? 'key is' : 'cookies are'} kept, encrypted, for the cases that run signed in.` : `The window was closed, and no ${what} ${what === 'key' ? 'was' : 'were'} kept.`);
+  return 0;
+}
+
+async function signedOut(id: string): Promise<number> {
+  const pkg = readPackage(id);
+  const had = await signOut(pkg);
+  if (pkg.manifest.auth?.kind === 'key') console.log(had ? 'The key is removed.' : 'No key was kept for it.');
+  else console.log(had ? 'The pasted cookies are removed.' : 'No cookies were kept for it.');
   return 0;
 }
 
@@ -165,7 +176,7 @@ try {
   else if (command === 'live' && id) process.exitCode = await ranLive(id, rest);
   else if (command === 'release') process.exitCode = await released([id, ...rest].filter((one): one is string => !!one));
   else if (command === 'sign-in' && id) process.exitCode = await signedIn(id);
-  else if (command === 'sign-out' && id) console.log(await signOut(readPackage(id)) ? 'The key is removed.' : 'No key was kept for it.');
+  else if (command === 'sign-out' && id) process.exitCode = await signedOut(id);
   else if (command === 'spent' && id) console.log(`${spent(recordingsDir(id))} of ${budget(recordingsDir(id))} live requests used.`);
   else console.log(USAGE);
 } catch (thrown) {
