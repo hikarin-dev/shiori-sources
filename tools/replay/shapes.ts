@@ -40,15 +40,27 @@ export interface LoadedExchange extends Exchange { name: string }
 export const KEY = '<key>';
 /**
  * What a recording is found by: the method, the address, the body, the part of the file a ranged read asks for
- * (`range`, the one header a source sets that changes the answer), and whether a header carried the key: asked with
- * the key, a request is another than without (a key sent as a parameter is in the address already). Without a range
- * or a key, as it always was.
+ * (`range`, the one header a source sets that changes the answer), whether a header carried the key, and whether it
+ * went signed in by the session (`signedIn`, signedInBySession): asked with the key, or signed in, a request is another
+ * than without (a key sent as a parameter is in the address already). Without a range, a key or a sign-in, as it
+ * always was.
  */
-export function requestKey(r: { method: string; url: string; body?: string; headers?: Record<string, string> }): string {
+export function requestKey(r: { method: string; url: string; body?: string; headers?: Record<string, string> }, signedIn = false): string {
   const range = Object.entries(r.headers ?? {}).find(([name]) => name.toLowerCase() === 'range')?.[1];
   const keyed = Object.values(r.headers ?? {}).some((value) => value.includes(KEY));
-  return `${r.method} ${r.url}\n${r.body ?? ''}${range ? `\nrange: ${range}` : ''}${keyed ? '\nwith the key' : ''}`;
+  return `${r.method} ${r.url}\n${r.body ?? ''}${range ? `\nrange: ${range}` : ''}${keyed ? '\nwith the key' : ''}${signedIn ? '\nsigned in' : ''}`;
 }
+/**
+ * Whether a request went signed in by the session: asked for a case that runs signed in (`signedIn`), carrying the
+ * session's cookies (`session`), of a source whose sign-in is the session's (in a window, or by pasting its site's
+ * cookies). The site answers it as the person's, so it's another request than the same one signed out, as one with the
+ * key is (requestKey). A sign-in by a key changes only the requests the key goes with.
+ */
+export const signedInBySession = (manifest: Pick<Manifest, 'auth'>, signedIn: boolean | undefined, session: boolean): boolean =>
+  !!signedIn && session && (manifest.auth?.kind === 'window' || manifest.auth?.kind === 'cookies');
+/** What a recording is found by (requestKey): signed in by the session where it was asked so (its `cookie: <session>`). */
+export const recordingKey = (r: Pick<Recording, 'request' | 'signedIn'>, manifest: Pick<Manifest, 'auth'>): string =>
+  requestKey(r.request, signedInBySession(manifest, r.signedIn, r.request.headers.cookie !== undefined));
 /**
  * The headers a recording keeps as placeholders for what the host attaches by itself: the app's name (`<client>`, where
  * a host's rule says `as: client`), the session's cookies (`<session>`) and the person's key (`<key>`). They're shown,
