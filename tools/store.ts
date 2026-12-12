@@ -151,8 +151,8 @@ export function nameOf(request: { method: string; url: string; body?: string; he
   const url = new URL(request.url);
   return `${request.method.toLowerCase()}-${words(`${url.hostname}${url.pathname}`).slice(0, 60)}-${hash8(requestKey(request))}`;
 }
-/** An exchange's name, the same way: the page and the route, and a few characters of the hash of what was sent. */
-export const exchangeName = (e: Exchange['exchange']): string => `page-${words(`${e.page}-${e.route}`).slice(0, 60)}-${hash8(exchangeKey(e))}`;
+/** An exchange's name, the same way: the page and the route, a few characters of the hash of what was sent, and which time it was asked in its case from the second on. */
+export const exchangeName = (e: Exchange['exchange'], nth = 1): string => `page-${words(`${e.page}-${e.route}`).slice(0, 60)}-${hash8(exchangeKey(e))}${nth > 1 ? `-${nth}` : ''}`;
 
 const TEXT_EXT: [RegExp, string][] = [[/json/, 'json'], [/html/, 'html'], [/xml/, 'xml'], [/javascript/, 'js'], [/^text\//, 'txt']];
 /**
@@ -187,11 +187,11 @@ export function recordedPicture(bytes: Uint8Array, contentType: string): Recorde
   const size = headerSize(bytes) as { w: number; h: number } | null | undefined;
   return { type, size: bytes.length, sha256: sha256(bytes), ...(size ? { width: size.w, height: size.h } : {}) };
 }
-/** Writes one exchange with a site page, into `dir`. */
-export function writeExchange(dir: string, exchange: Exchange['exchange'], answer: Exchange['answer']): LoadedExchange {
+/** Writes one exchange with a site page, into `dir`: the `nth` time its case asked the same. */
+export function writeExchange(dir: string, exchange: Exchange['exchange'], answer: Exchange['answer'], nth = 1): LoadedExchange {
   mkdirSync(dir, { recursive: true });
-  const recorded: Exchange = { exchange, answer, at: new Date().toISOString() };
-  const name = exchangeName(exchange);
+  const recorded: Exchange = { exchange, answer, at: new Date().toISOString(), ...(nth > 1 ? { nth } : {}) };
+  const name = exchangeName(exchange, nth);
   write(join(dir, `${name}.exchange.json`), recorded);
   return { ...recorded, name };
 }

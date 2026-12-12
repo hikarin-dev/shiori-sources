@@ -7,7 +7,7 @@ import {
   type Finding, type Incoming, type Item, type Json, type Outgoing, type Sender, type SourceHost, type TrafficEntry,
 } from '../host.ts';
 import { invoke, seen } from './calls.ts';
-import { KEY, exchangeKey, requestKey, type Asked, type Exchanged, type Input, type Loaded, type LoadedExchange, type Outcome, type Output, type Ran, type RefSeen } from './shapes.ts';
+import { KEY, exchangeKey, exchangeTurn, requestKey, type Asked, type Exchanged, type Input, type Loaded, type LoadedExchange, type Outcome, type Output, type Ran, type RefSeen } from './shapes.ts';
 
 type Port = Parameters<typeof Source.open>[1];
 const REFS = 12;   // refs of one answer the plain calls are tried on
@@ -17,7 +17,7 @@ const fromBase64 = (text: string) => Uint8Array.from(atob(text), (c) => c.charCo
 async function run(input: Input): Promise<Output> {
   const { manifest } = input;
   const byKey = new Map<string, Loaded>(input.recordings.map((r) => [requestKey(r.request), r]));
-  const byExchange = new Map<string, LoadedExchange>(input.exchanges.map((e) => [exchangeKey(e.exchange), e]));
+  const byExchange = new Map<string, LoadedExchange>(input.exchanges.map((e) => [exchangeTurn(e.exchange, e.nth), e]));
   const ran: Ran[] = [];
   let calls: string[] = [];
 
@@ -62,8 +62,10 @@ async function run(input: Input): Promise<Output> {
       // A site page's exchange is answered from its recording: no page exists here (requests.md, Site pages).
       async page(_id, name, route, value) {
         const entry: Exchanged = { page: name, route, ...(value !== undefined ? { value } : {}), at: clock.now(), recording: null, seq: turn() };
+        // The nth ask of the same in this call is answered by the nth answer recorded.
+        const nth = exchanged.filter((e) => exchangeKey(e) === exchangeKey(entry)).length + 1;
         exchanged.push(entry);
-        const recorded = byExchange.get(exchangeKey(entry));
+        const recorded = byExchange.get(exchangeTurn(entry, nth));
         if (!recorded) throw new SourceError('unavailable', 'an exchange with a site page that was never recorded');
         entry.recording = recorded.name;
         const { answer } = recorded;

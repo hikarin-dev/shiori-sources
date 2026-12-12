@@ -71,6 +71,9 @@ interface Recording {
     bytes, whatever its name.
 - **An exchange with a site page** is recorded the same way: the route, what was sent and what
   came back.
+  - The same asked again in one call (a page asked until it's ready) is a recording of its own
+    each time, numbered from the second (`nth`). Replay answers the nth ask with the nth answer
+    recorded, so a source may poll a page. A request asked again is answered by its one recording.
 - **A recording is what a host's sender sent and got.** So each step of a redirect is a
   recording of its own.
 - The recorder trims a recording to what the cases read.

@@ -24,11 +24,15 @@ export function picturesAway(cases: Pick<Case, 'name' | 'asks'>[], recordings: L
   return cases.filter((c) => c.asks.some((name) => away.has(name))).map((c) => c.name);
 }
 
-/** An exchange with a site page, recorded the same way (tester.md, Recordings): what was sent, and what came back. */
+/**
+ * An exchange with a site page, recorded the same way (tester.md, Recordings): what was sent, and what came back. `nth`:
+ * the same asked again in one case (a page asked until it's ready), from the second time on.
+ */
 export interface Exchange {
   exchange: { page: string; route: string; value?: Json };
   answer: { ok: true; value: Json } | { ok: false; code: string; message: string; status?: number };
   at: string;
+  nth?: number;
 }
 /** An exchange as a run carries it: its name in the store. */
 export interface LoadedExchange extends Exchange { name: string }
@@ -59,6 +63,8 @@ export const declaredHeaders = (headers: Record<string, string>, manifest: Pick<
 
 /** What a run looks an exchange up by: the page, the route and the value, as a request is by what it asks. */
 export const exchangeKey = (e: Exchange['exchange']): string => JSON.stringify([e.page, e.route, e.value ?? null]);
+/** …and which time in its case it is asked: the nth ask of the same is answered by the nth answer recorded. */
+export const exchangeTurn = (e: Exchange['exchange'], nth = 1): string => `${exchangeKey(e)}\n${nth}`;
 
 /** One call with what it needs and what it must give (tester.md, Cases). `name` is its file's. */
 export interface Case {

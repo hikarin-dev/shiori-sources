@@ -128,14 +128,18 @@ test('live asks everything afresh: the same shape passes, a changed one fails, a
     const data = join(base, 'data');
     let pkg = packageIn(base);
     writeFileSync(join(pkg.dir, 'cases', 'list-again.json'), JSON.stringify({ call: 'list', args: ['popular'], asks: [] }));
+    writeFileSync(join(pkg.dir, 'cases', 'list-latest.json'), JSON.stringify({ call: 'list', args: ['latest'], asks: [] }));
     pkg = reread(pkg);
     await record(pkg, [], { data, prepare: STAND_IN, timeout: 120_000 });
     pkg = reread(pkg);
+    // A page asked again until it's ready: each ask is recorded in order, the second as one of its own.
+    const polled = pkg.cases.find((c) => c.name === 'list-latest')!.asks;
+    assert.deepEqual([polled.length, polled[1], (JSON.parse(readFileSync(join(pkg.recordings, `${polled[1]}.exchange.json`), 'utf8')) as { nth: number }).nth], [2, `${polled[0]}-2`, 2]);
     const recorded = spent(pkg.recordings);
 
     const before = site.seen.length;
     const same = await live(pkg, [], { data, prepare: STAND_IN, timeout: 120_000 });
-    assert.deepEqual(same.record.cases, { 'item-a1': 'same', 'list-again': 'same', 'list-popular': 'same', 'page-a1': 'same', 'pages-a1': 'same' });
+    assert.deepEqual(same.record.cases, { 'item-a1': 'same', 'list-again': 'same', 'list-latest': 'same', 'list-popular': 'same', 'page-a1': 'same', 'pages-a1': 'same' });
     // A site page stays open across the run's cases: each page (the reader, and the one that earns the token) loads once.
     assert.equal(site.seen.slice(before).filter((s) => s.path === '/reader').length, 2);
     assert.deepEqual(same.record.hosts, ['api.example.org', 'img.example.org', 'www.example.org']);

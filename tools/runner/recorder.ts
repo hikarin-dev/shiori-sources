@@ -22,7 +22,7 @@ import type { Asked } from '../../../desktop/source-library/sender.ts';
 import type { PageAnswer } from '../../../desktop/source-library/site-pages.ts';
 import type { Manifest } from '../host.ts';
 import { exchangeName, keptHeaders, nameOf, readExchanges, readRecordings, standIn, writeExchange, writeRecording } from '../store.ts';
-import { KEY, type Exchange, type Loaded, type LoadedExchange } from '../replay/shapes.ts';
+import { KEY, exchangeKey, type Exchange, type Loaded, type LoadedExchange } from '../replay/shapes.ts';
 
 export type Handler = (event: IpcMainInvokeEvent, ...args: any[]) => unknown;
 type Head = { status: number; url: string; headers: Record<string, string> };
@@ -64,6 +64,8 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: st
   let pages = 0;
   let told: { url: string; body?: string }[] = [];
   let signedIn = false;
+  // How often the case has asked each exchange.
+  let times = new Map<string, number>();
   // A request or an exchange takes its place among what the case asked as it's asked, so `asks` is in the order
   // the source asked, whatever order the answers come in. Where the site gave nothing to keep (the request
   // failed, or its body couldn't be read), its place is emptied.
@@ -121,7 +123,10 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: st
 
   const page: Handler = async (event, id, name: string, route: string, value: unknown): Promise<PageAnswer> => {
     const sent: Exchange['exchange'] = { page: String(name), route: String(route), ...(value !== undefined ? { value: value as Exchange['exchange']['value'] } : {}) };
-    const named = exchangeName(sent);
+    // The same asked again in this case (a page asked until it's ready) is another exchange: the nth ask, the nth answer.
+    const nth = (times.get(exchangeKey(sent)) ?? 0) + 1;
+    times.set(exchangeKey(sent), nth);
+    const named = exchangeName(sent, nth);
     const earns = earning.has(`${sent.page}\n${sent.route}`);
     const kept = exchanged.get(named);
     pages++;
@@ -134,13 +139,13 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: st
       if (!tokens.has(answer.value)) tokens.set(answer.value, `token-${tokens.size + 1}`);
       recorded = { ok: true, value: tokens.get(answer.value)! };
     }
-    if (record) exchanged.set(named, writeExchange(o.dir, sent, recorded));
+    if (record) exchanged.set(named, writeExchange(o.dir, sent, recorded, nth));
     return answer;
   };
 
   return {
     handlers: { 'sources:send': send, 'sources:read': read, 'sources:stop': stop, 'sources:page': page },
-    begin(signed = false) { asks = []; pages = 0; told = []; signedIn = signed; },
+    begin(signed = false) { asks = []; pages = 0; told = []; signedIn = signed; times = new Map(); },
     end: () => ({ asks: asks.filter((name): name is string => name !== null), pages, told }),
   };
 }

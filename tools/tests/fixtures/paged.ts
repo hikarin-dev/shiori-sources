@@ -36,8 +36,8 @@ export const PNG = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAA
 export interface Seen { host: string; path: string; cookie: string | null; token: string | null; key: string | null }
 
 /**
- * The stand-in site. Its page holds the site's own client: a list read by the page itself, and a token it asks the
- * site for. Its API answers only a token it gave, and its profile (`/me`) only a key; its page lists set a cookie on a
+ * The stand-in site. Its page holds the site's own client: a list read by the page itself (its latest not ready on
+ * the first ask), and a token it asks the site for. Its API answers only a token it gave, and its profile (`/me`) only a key; its page lists set a cookie on a
  * first visit; its pictures are whole; the pages of `never` are never answered. Changed (`changed`), its items lose their summary. `seen` is the
  * truth of what reached it.
  */
@@ -47,7 +47,8 @@ export async function standInSite() {
   const state = { changed: false };
   const page = `<!doctype html><meta charset="utf-8"><title>Reader</title><script>
     window.siteClient = {
-      async list(kind) { return { items: [{ ref: 'a1', title: 'Listed ' + kind }] }; },
+      asked: {},
+      async list(kind) { if (kind === 'latest' && (this.asked[kind] = (this.asked[kind] || 0) + 1) === 1) return { items: [] }; return { items: [{ ref: 'a1', title: 'Listed ' + kind }] }; },
       async token() { return (await fetch('/token')).text(); },
     };</script>`;
   const site = await mockSite((req, res) => {
