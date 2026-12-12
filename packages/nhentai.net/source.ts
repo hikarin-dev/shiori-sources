@@ -3,7 +3,7 @@
 // a gallery as one file.
 import {
   category, compact, CATEGORIES, defineSource, fail, languageCode, mergePeople, people, seconds, tag, text,
-  type How, type Item, type Json, type Page, type Part, type PictureAnswer, type Read, type Tag,
+  type Derived, type How, type Item, type Json, type Page, type Part, type PictureAnswer, type Read, type Tag,
 } from '../../lib/index.ts';
 
 const API = 'https://nhentai.net/api/v2';
@@ -93,24 +93,25 @@ function describe(tags: Obj[], scanlator?: unknown): Pick<Item, 'people' | 'tags
   };
 }
 
-/** The item a kept gallery says, with no request. */
-function itemOf(k: Obj): Item {
+/** What a kept gallery says, with no request. A field it lacks is left out, its number and its title among them, and
+ *  its rating where it keeps no tags to read it from. */
+function derivedOf(k: Obj): Derived {
   const ref = idOf(k.id);
-  if (!ref) return fail('changed', 'a gallery has no number');
   const titles = isObj(k.title) ? k.title : {};
   const title = text(titles.english) ?? text(titles.japanese) ?? text(titles.pretty);
-  if (!title) return fail('changed', 'a gallery has no title');
+  const said = describe(objects(k.tags), k.scanlator);
   const ja = text(titles.japanese);
   const pages = objects(k.pages);
   const cover = pathOf(isObj(k.cover) ? k.cover.path : undefined) ?? pathOf(isObj(k.thumbnail) ? k.thumbnail.path : undefined);
   const favourites = positive(k.num_favorites);
   const count = positive(k.num_pages) ?? (pages.length || undefined);
-  return compact<Item>({
+  return compact<Derived>({
     ref,
     title,
     altTitles: ja && ja !== title ? [{ lang: 'ja', text: ja }] : undefined,
     cover: cover ? { path: cover } : undefined,
-    ...describe(objects(k.tags), k.scanlator),
+    ...said,
+    rating: Array.isArray(k.tags) ? said.rating : undefined,
     posted: seconds(k.upload_date),
     counts: count ? { pages: count } : undefined,
     related: objects(k.related).flatMap((r) => {
@@ -123,6 +124,13 @@ function itemOf(k: Obj): Item {
     thumbs: pages.length && pages.every((p) => pathOf(p.thumbnail)) ? true : undefined,
     stats: favourites ? { favourites } : undefined,
   });
+}
+
+/** The item a gallery the API gave says. */
+function itemOf(k: Obj): Item {
+  const item = derivedOf(k);
+  if (!item.ref) return fail('changed', 'a gallery has no number');
+  return item.title ? item as Item : fail('changed', 'a gallery has no title');
 }
 
 const tagIds = (v: unknown): number[] => (Array.isArray(v) ? v.filter((id): id is number => Number.isInteger(id)) : []);
@@ -334,10 +342,12 @@ export default defineSource((h) => {
       return name ? { name } : fail('changed', 'the site\'s profile names no one');
     },
 
+    // What a kept gallery holds; nothing, where it keeps nothing this source can read.
     derive: (had) => {
-      if (!isObj(had) || !idOf(had.id)) return fail('changed', 'nothing kept to read a gallery from');
+      if (!isObj(had)) return null;
       const kept = keptOf(had);
-      return { ...itemOf(kept), extra: kept as Json };
+      const derived = derivedOf(kept);
+      return Object.keys(derived).length ? { ...derived, extra: kept as Json } : null;
     },
 
     reads: (address): Read | null => {
