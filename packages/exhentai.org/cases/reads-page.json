@@ -1,0 +1,11 @@
+{
+  "call": "reads",
+  "args": [
+    "https://exhentai.org/s/51bb233991/4398330-1"
+  ],
+  "asks": [],
+  "proves": [
+    "S1.15"
+  ],
+  "gives": "reads-page.answer.json"
+}

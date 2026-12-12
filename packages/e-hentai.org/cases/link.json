@@ -1,0 +1,14 @@
+{
+  "call": "link",
+  "args": [
+    "4398317",
+    {
+      "token": "6ee72704b5"
+    }
+  ],
+  "asks": [],
+  "proves": [
+    "S1.15"
+  ],
+  "gives": "link.answer.json"
+}

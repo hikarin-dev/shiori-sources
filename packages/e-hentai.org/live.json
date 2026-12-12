@@ -1,0 +1,62 @@
+{
+  "at": "2026-12-12T06:26:16.563Z",
+  "sourceHash": "db2526b14827240a06558dc44fcc2daa39399728a1647858e0b5f1d6554c3077",
+  "requests": 25,
+  "hosts": [
+    "api.e-hentai.org",
+    "e-hentai.org",
+    "mmamodf.lahcfwxeaukn.hath.network"
+  ],
+  "cases": {
+    "derive-no-id": "same",
+    "derive-today": "same",
+    "derive-today-page": "same",
+    "item": "same",
+    "item-by-page": "same",
+    "item-lasting": "same",
+    "latest-1": "same",
+    "latest-2": "same",
+    "link": "same",
+    "not-found": "same",
+    "page": "same",
+    "pages": "same",
+    "pages-kept-today": "same",
+    "popular": "same",
+    "reads-elsewhere": "same",
+    "reads-gallery": "same",
+    "reads-page": "same",
+    "search": "same",
+    "search-tags": "same",
+    "thumbs": "same",
+    "thumbs-2": "same"
+  },
+  "asked": {
+    "derive-no-id": "2026-12-12T06:26:16.563Z",
+    "derive-today": "2026-12-12T06:26:16.563Z",
+    "derive-today-page": "2026-12-12T06:26:16.563Z",
+    "item": "2026-12-12T06:26:16.563Z",
+    "item-by-page": "2026-12-12T06:26:16.563Z",
+    "item-lasting": "2026-12-12T06:26:16.563Z",
+    "latest-1": "2026-12-12T06:26:16.563Z",
+    "latest-2": "2026-12-12T06:26:16.563Z",
+    "link": "2026-12-12T06:26:16.563Z",
+    "not-found": "2026-12-12T06:26:16.563Z",
+    "page": "2026-12-12T06:26:16.563Z",
+    "pages": "2026-12-12T06:26:16.563Z",
+    "pages-kept-today": "2026-12-12T06:26:16.563Z",
+    "popular": "2026-12-12T06:26:16.563Z",
+    "reads-elsewhere": "2026-12-12T06:26:16.563Z",
+    "reads-gallery": "2026-12-12T06:26:16.563Z",
+    "reads-page": "2026-12-12T06:26:16.563Z",
+    "search": "2026-12-12T06:26:16.563Z",
+    "search-tags": "2026-12-12T06:26:16.563Z",
+    "thumbs": "2026-12-12T06:26:16.563Z",
+    "thumbs-2": "2026-12-12T06:26:16.563Z"
+  },
+  "points": {
+    "S3.15": "pass",
+    "S1.10": "pass",
+    "S4.3": "pass",
+    "S10.3": "pass"
+  }
+}

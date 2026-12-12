@@ -1,0 +1,15 @@
+{
+  "call": "pages",
+  "args": [
+    "4398330",
+    {
+      "token": "5a39ee0803"
+    }
+  ],
+  "asks": [
+    "get-exhentai-org-g-4398330-5a39ee0803-7cdf88e3",
+    "get-exhentai-org-g-4398330-5a39ee0803-bef86f3e"
+  ],
+  "signedIn": true,
+  "gives": "pages.answer.json"
+}

@@ -1,0 +1,22 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://exhentai.org/api.php",
+    "body": "{\"method\":\"gtoken\",\"pagelist\":[[4398330,\"51bb233991\",1]]}",
+    "headers": {
+      "content-type": "application/json",
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://exhentai.org/api.php",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "52"
+    },
+    "body": "post-exhentai-org-api-php-045fcac8.html"
+  },
+  "at": "2026-12-12T06:09:26.668Z",
+  "signedIn": true
+}

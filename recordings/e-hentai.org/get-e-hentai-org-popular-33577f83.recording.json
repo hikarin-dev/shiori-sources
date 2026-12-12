@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://e-hentai.org/popular",
+    "headers": {
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://e-hentai.org/popular",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "176810"
+    },
+    "body": "get-e-hentai-org-popular-33577f83.html"
+  },
+  "at": "2026-12-12T03:21:49.651Z"
+}

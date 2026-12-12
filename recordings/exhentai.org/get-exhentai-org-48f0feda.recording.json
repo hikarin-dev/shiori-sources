@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://exhentai.org/",
+    "headers": {
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 302,
+    "url": "https://exhentai.org/",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "0",
+      "location": "https://forums.e-hentai.org/remoteapi.php?ex=MTc5NzA0NTgzMS1jYmIyYjM5ZWQ5"
+    },
+    "body": "get-exhentai-org-48f0feda.html"
+  },
+  "at": "2026-12-12T03:24:01.416Z"
+}

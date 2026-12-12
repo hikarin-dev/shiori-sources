@@ -1,0 +1,15 @@
+{
+  "call": "list",
+  "args": [
+    "latest",
+    null
+  ],
+  "asks": [
+    "get-exhentai-org-48f0feda",
+    "get-forums-e-hentai-org-remoteapi-php-fc364b25"
+  ],
+  "proves": [
+    "S7.4"
+  ],
+  "throws": "sign-in"
+}

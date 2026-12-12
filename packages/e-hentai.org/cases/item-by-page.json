@@ -1,0 +1,19 @@
+{
+  "call": "item",
+  "args": [
+    "4398330",
+    {
+      "ptoken": "51bb233991",
+      "page": 1
+    }
+  ],
+  "asks": [
+    "post-api-e-hentai-org-api-php-b1ee3d73",
+    "post-api-e-hentai-org-api-php-059e7746"
+  ],
+  "proves": [
+    "S3.7",
+    "S9.5"
+  ],
+  "gives": "item-by-page.answer.json"
+}
