@@ -1,0 +1,11 @@
+{
+  "call": "reads",
+  "args": [
+    "https://omegascans.org/series/i-possessed-the-body-of-a-delinquent-girl"
+  ],
+  "asks": [],
+  "proves": [
+    "S1.15"
+  ],
+  "gives": "reads-title.answer.json"
+}

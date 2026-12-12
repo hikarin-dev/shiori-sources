@@ -1,0 +1,14 @@
+{
+  "call": "list",
+  "args": [
+    "latest",
+    27
+  ],
+  "asks": [
+    "get-api-omegascans-org-query-6b2bdb80"
+  ],
+  "proves": [
+    "S3.1"
+  ],
+  "gives": "latest-last.answer.json"
+}

@@ -1,0 +1,27 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://media.omegascans.org/file/zFSsXt/uploads/series/i-possessed-the-body-of-a-delinquent-girl/1795878584084-m6m1ko/01-n1w1mt9gkkd545g24finuhml.jpg",
+    "headers": {
+      "referer": "https://omegascans.org/",
+      "origin": "https://omegascans.org"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://media.omegascans.org/file/zFSsXt/uploads/series/i-possessed-the-body-of-a-delinquent-girl/1795878584084-m6m1ko/01-n1w1mt9gkkd545g24finuhml.jpg",
+    "headers": {
+      "content-type": "image/jpeg",
+      "content-length": "23",
+      "last-modified": "Sat, 12 Dec 2026 07:34:04 GMT"
+    },
+    "picture": {
+      "type": "image/jpeg",
+      "size": 23,
+      "sha256": "902e05143e9ea85830e1f55916fc0457de4b2b16c12886cbe906b4c100277a52",
+      "width": 720,
+      "height": 14059
+    }
+  },
+  "at": "2026-12-12T07:34:15.544Z"
+}

@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://api.omegascans.org/tags",
+    "headers": {
+      "referer": "https://omegascans.org/",
+      "origin": "https://omegascans.org"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://api.omegascans.org/tags",
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "content-length": "750"
+    },
+    "body": "get-api-omegascans-org-tags-74ef1ae9.json"
+  },
+  "at": "2026-12-12T07:28:52.175Z"
+}
