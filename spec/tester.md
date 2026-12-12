@@ -62,6 +62,11 @@ interface Recording {
     headers, its address), the value of a parameter that signs a link or carries a token
     (`sig`, `signature`, `token`, `access_token`, `auth`, `hmac`, `session`, `sid`) stands in as
     the parameter's name and a few characters of its hash (`sig=sig-1a2b3c4d`).
+  - **Credentials in a page's script.** In what a signed-in request was answered with, the value
+    a script gives a name that carries a key or a token (`var apikey = "…"`, `"csrf_token": "…"`,
+    `token: '…'`; the names are `api_key`, `apikey`, `access_token`, `auth_token`, `csrf`,
+    `csrf_token`, `xsrf`, `xsrf_token`, `secret`, `session_id`, `sid`, `token` and their like), 8
+    characters or more, stands in the same way (`apikey-1a2b3c4d`).
   - The stand-ins are what the source is handed and what its answers hold, and each goes out to
     the site as what it stands for, as a token does. So a request the source builds from them is
     recorded as it asked it (`/users/100000001/…`), and replay asks the same.
@@ -103,7 +108,18 @@ interface Recording {
   `prune` removes them and their bodies; a recorded picture stays in the local store, which every
   checkout on the computer shares. An unused recording holds up no release, and is pruned before
   a commit.
-- The recorder trims a recording to what the cases read.
+- **A recording keeps the site's answer whole,** bar what is scrubbed above. It isn't trimmed
+  to what the cases read: a source reads pages, scripts and text by its own code, which no tool
+  can follow field by field, and an answer cut to what today's code reads would have to be asked
+  of the site again (counted) the day the source reads one field more.
+- **So what an answer says of other people is read before a commit.** `check` lists each
+  recording that says something of people other than the owner, as `people`: a field of JSON (an
+  answer, or JSON in a page) whose name says it names or identifies someone (who bought, a buyer,
+  a commenter, comments, a user, a user's id or name, an uploader, an account, a member, an owner,
+  a login, an email, an address, followers, readers) and holds something, and each email address.
+  The author reads each, clears by hand what no case reads (a list emptied, a text made empty),
+  and marks the rest reviewed (`reviewed`), as the recording is then: it's listed again only once
+  it changes. A listed recording holds up no release.
 
 ## Cases
 

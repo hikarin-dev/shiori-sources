@@ -14,6 +14,7 @@ npm run sources -- <command>
 | `replay <id>` | Runs every case from the recordings, offline, and says what fails |
 | `check <id>` | The lint, the type check, replay, and every check the tester owns: one verdict per point. Lists the recordings no case asks |
 | `prune <id>` | Removes the recordings and exchanges no case asks |
+| `reviewed <id>` | Marks the recordings `check` lists as saying something of people reviewed, as they are now |
 | `live <id> [case…]` | Asks the real site for every case afresh, in Shiori Desktop's runner, and writes `live.json`. With cases named, asks those alone again |
 | `spent <id>` | How many of the build's live requests are used |
 | `sign-in <id>` | The owner's alone: opens the source's sign-in window (for a sign-in by pasting, the window the site's cookies are pasted in; for a key, the window it's entered in) and ends when it is closed. Never run it |
@@ -168,6 +169,10 @@ source from being ready, and `check` names it under "needs live" with the comman
 
 - Before committing, `prune <id>` when `check` lists recordings no case asks (`unused`): a case
   recorded again or renamed leaves its old ones behind, and they'd be committed for nothing.
+- Read each recording `check` lists under `people` (other readers, buyers, commenters, uploaders,
+  emails): the answer is kept whole, so they're there as the site gave them. Clear by hand what no
+  case reads (empty the list or the text, as it was given), say so in `NOTES.md`, then
+  `reviewed <id>`. What a case does read stays, and is said in `NOTES.md`.
 - Commit the package, its recordings and `NOTES.md` together, with a plain sentence saying what
   the source does. No attribution lines. The pictures stay out: they're on this computer only.
 - Report: each point that is `n/a` and why, anything that waits for the owner (a required point

@@ -11,6 +11,7 @@ import { stable } from './cases.ts';
 import { owedLive, points, todays, verdicts, waiting, type Evidence, type LiveRecord, type Linted, type Verdict } from './checks.ts';
 import { SPEC, manifestFaults, needsOf, type CallName, type Index, type IndexEntry, type Json, type Manifest, type Published } from './host.ts';
 import { lintSite, siteReplaces } from './lint.ts';
+import { toReview } from './review.ts';
 import { readAnswer, readExchanges, readPackage, readRecordings, unusedRecordings, type Package } from './store.ts';
 import { develop, type Start } from './runner/start.ts';
 import { withBrowser } from './replay/run.ts';
@@ -67,8 +68,13 @@ const accepted = (id: string): string[] => (existsSync(join(ROOT, 'accepted.json
  * left out, as they ask for a recorded picture that isn't on this computer. `owedLive`: the cases that ask the site and
  * have no verdict against it since they were recorded, where the live record is of this code (checks.ts owedLive).
  * `unused`: the recordings and exchanges no case asks, listed for the author to prune (they hold up no release).
+ * `people`: those that say something of people other than the owner and aren't reviewed as they are (review.ts), listed
+ * for the author to read before a commit (they hold up no release).
  */
-export interface Examined { pkg: Package; evidence: Evidence; all: Record<string, Verdict>; waits: string[]; signedOut: string[]; away: string[]; owedLive: string[]; unused: string[]; hash: string; liveIsCurrent: boolean }
+export interface Examined {
+  pkg: Package; evidence: Evidence; all: Record<string, Verdict>; waits: string[]; signedOut: string[]; away: string[]; owedLive: string[];
+  unused: string[]; people: { name: string; found: Record<string, number> }[]; hash: string; liveIsCurrent: boolean;
+}
 
 /** Everything that proves a package, run now. */
 export async function examine(id: string): Promise<Examined> {
@@ -91,7 +97,8 @@ export async function examine(id: string): Promise<Examined> {
   const all = verdicts(evidence);
   return {
     pkg, evidence, all, waits: waiting(evidence, all), signedOut: pkg.cases.filter(waitsForOwner).map((c) => c.name), away,
-    owedLive: evidence.live ? owedLive(evidence) : [], unused: unusedRecordings(pkg.recordings, pkg.cases).map((one) => one.name), hash, liveIsCurrent,
+    owedLive: evidence.live ? owedLive(evidence) : [], unused: unusedRecordings(pkg.recordings, pkg.cases).map((one) => one.name),
+    people: toReview(pkg.recordings), hash, liveIsCurrent,
   };
 }
 
