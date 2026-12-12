@@ -70,7 +70,7 @@ async function run(input: Input): Promise<Output> {
         entry.recording = recorded.name;
         const { answer } = recorded;
         if (answer.ok) return answer.value;
-        throw new SourceError(isCode(answer.code) ? answer.code : 'changed', answer.message, answer.status !== undefined ? { status: answer.status } : {});
+        throw new SourceError(isCode(answer.code) ? answer.code : 'changed', answer.message, { ...(answer.status !== undefined ? { status: answer.status } : {}), ...(answer.page !== undefined ? { page: answer.page } : {}) });
       },
       setting: async (_source, id) => c.settings?.[id],
       hold: () => clock.hold(),

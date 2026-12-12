@@ -30,7 +30,7 @@ export function picturesAway(cases: Pick<Case, 'name' | 'asks'>[], recordings: L
  */
 export interface Exchange {
   exchange: { page: string; route: string; value?: Json };
-  answer: { ok: true; value: Json } | { ok: false; code: string; message: string; status?: number };
+  answer: { ok: true; value: Json } | { ok: false; code: string; message: string; status?: number; page?: string };
   at: string;
   nth?: number;
 }

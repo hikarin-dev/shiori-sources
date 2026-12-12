@@ -155,6 +155,11 @@ What holds for all three:
   comes over it. It never decides whom to trust by looking at an origin.
 - **`at` says when the function is put in the page,** before the page's own scripts or once it
   has loaded. An exchange is answered only once the page has loaded, either way.
+- **A page that loads is read as an answer is,** by the manifest's `signs` first and outside 2xx
+  by the library's own reading. A sign's `text` reads the page's words: its title and the text it
+  shows, the first 64 KiB. A page a sign or its status fails is closed with that code (a `check`
+  naming its `page`, `{url}` being the page's address), and the exchange that waited for it fails
+  with it.
 - **A page's answer may be the site's own:** `{ status, type?, data? }`, what the site's client
   got (its status, its content type, its body). The library reads one of that shape with the
   manifest's `signs`, as it reads a request's answer: on the page's address, `type` as its
