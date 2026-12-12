@@ -119,6 +119,9 @@ interface Case {
 
 - A case asks for exactly the recordings it lists. One more request fails it, and so does one
   fewer.
+- **A `link` or `shortId` case asks the library's,** which reads a ref by its rule in `refs`. Its
+  ref is an item's unless the case says `"chapter"` after the ref and what it kept: `link`'s
+  arguments are `[ref, kept, "chapter"]` (`kept` `null` for none), `shortId`'s `[ref, "chapter"]`.
 - The answer is compared whole. The author reads it once and accepts it. After that any change
   is a failure until it's accepted again.
   - Recording a case writes its `asks`, in the order the source asked whatever order the answers

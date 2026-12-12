@@ -126,6 +126,8 @@ For one call at a time ([spec/calls.md](spec/calls.md)):
 
 - A case may name `settings`, to run with something other than a setting's default. Such a case
   runs only in replay for now: `record` and `live` refuse it.
+- A `link` or `shortId` case of a chapter's ref says so: `"args": [ref, kept, "chapter"]` (`kept`
+  `null` for none), or `[ref, "chapter"]` for `shortId`. Without it the ref is read as an item's.
 - A report (`h.tell`) is never sent from here. The run shows what it would have said: read it.
 
 The cases a source needs, at the least:
