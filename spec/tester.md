@@ -53,6 +53,11 @@ interface Recording {
     Each stands in wherever the run meets it standing on its own (as written, as JSON writes it,
     as an address carries it): a text as `<account>` (the first, its name where it gives one),
     then `<account-2>`, …; a number of 3 digits or more as `100000001`, `100000002`, ….
+  - **The session's own values.** The value of each cookie the source's sign-in kept (those its
+    session is known by, below) stands in wherever a run meets it on its own, in every mode: in
+    what is recorded, in what the source answered and in what a run reports. A number of 3 digits
+    or more stands in as an account's id does; any other value as `<session>`, then
+    `<session-2>`, ….
   - **Credentials in addresses.** In what a signed-in request was answered with (its body, its
     headers, its address), the value of a parameter that signs a link or carries a token
     (`sig`, `signature`, `token`, `access_token`, `auth`, `hmac`, `session`, `sid`) stands in as
@@ -130,6 +135,10 @@ interface Case {
     window closes, the runner names the cookies it set on the domains `auth.cookies` names (those
     that weren't there before it opened; all of them there, where it set none new) in its data
     folder. The source has a session while each is still in the runner's profile and unexpired.
+  - **Pasted cookies are kept as a key is,** encrypted in the runner's profile, and set on its
+    session for each run. The source has a session while they're kept.
+  - **The runner's profile is the user's, not a checkout's** ([host.md](host.md), Where
+    development runs): the key and the session are kept once for every worktree.
 - A family's cases run for each of its sites, with that site's values put in, each as the site
   recorded it ([package.md](package.md), Families).
 - **A report (`h.tell`) is never sent by the tester,** in any mode. The picture it would report
@@ -215,6 +224,12 @@ Each point of a source is one of:
     is the item's own, and isn't part of the shape.
   - A case can be asked again alone. Its verdict replaces the old one in the record, which stays
     a record of the same code.
+  - **Every case that asks the site needs a verdict of its own** (S3.15), kept with when it was
+    given. A case not asked in the run (added after it, or one that runs signed in left out
+    while the owner wasn't signed in), or recorded again after its verdict (a recording or
+    exchange it asks is newer), has none: S3.15 is `untested` and names it, and `check` lists it
+    under "needs live" with the command that asks it alone. A case that asks nothing (`asks`
+    empty, as `derive`'s) needs none. A failing verdict stands until the case is asked again.
 - **`bench`** is a short timing run at the declared pace, by hand: one list's part, one item,
   one chapter or about 30 pages. It never pushes a site, and it never fails a source. Its numbers
   stay in this repository (`bench.json`, beside the package) and are never packed.
@@ -270,8 +285,8 @@ interface Report {
   writes the report into the package. A report an author made is for the author, and nothing
   trusts it.
 - **The live record is the author's:** `live.json`, committed with the package, since a live run
-  is made by hand. It carries its date, the hash of the files it ran against, its verdicts and
-  the hosts its requests reached. The job copies its date into the report and says whether the code
+  is made by hand. It carries its date, the hash of the files it ran against, its verdicts (each
+  case's, and when each was given) and the hosts its requests reached. The job copies its date into the report and says whether the code
   has changed since.
 - The app shows the report in the source's own settings, by point, in plain words, with "checked
   against the site on …". Replay proves the parser, not the site, so nothing there reads as

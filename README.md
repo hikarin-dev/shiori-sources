@@ -37,10 +37,16 @@ with the package loaded as its working folder. Nothing is shown on the screen. `
 
 - **Build the app first.** In the app's folder: `npm install` there and in `desktop/`, then
   `npm run build`. The runner loads the built `dist/`.
-- **Its data folder is `.runner/`** (ignored by git), kept between runs: the session's cookies,
-  so a site is signed in to once. It holds no one's library. Delete it to start signed out.
+- **Its data folder is `shiori-sources/runner/` in the user's local data folder**
+  (`%LOCALAPPDATA%` on Windows, `~/.local/share` elsewhere), outside every checkout and shared by
+  them all, kept between runs: the session's cookies, the keys the owner entered (encrypted) and
+  the sessions noted, so a site is signed in to and a key entered once, for every worktree. It
+  holds no one's library. One run holds it at a time: a run from another checkout while one is
+  going is refused, naming it. Delete the folder to start signed out.
 - **`sign-in <id>` is the owner's alone.** It opens the source's sign-in window (an `auth` of the
-  kind `window`) on that session and ends when the window is closed. An agent never runs it.
+  kind `window`) on that session, Shiori Desktop's window the site's cookies are pasted into (of
+  the kind `cookies`), or the window a key is entered in, and ends when the window is closed.
+  Pasted cookies and keys are kept encrypted in the data folder. An agent never runs it.
 - **Every request that reaches the site counts**, a site page's own included, against 60 live
   requests for a build. A build whose budget is spent is refused before anything starts.
 

@@ -22,10 +22,143 @@
       "data": {
         "data": [
           {
+            "chapter_updated_at": 1797050725,
+            "content_rating": "safe",
+            "id": "y2j31",
+            "latest_chapter": 48,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/e/a8/ea8846b9713dd279275c6044b891f26d.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/e/a8/ea8846b9713dd279275c6044b891f26d@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/e/a8/ea8846b9713dd279275c6044b891f26d@100.webp"
+            },
+            "rank": 2160,
+            "rated_avg": 9.37,
+            "slug": "please-dont-die",
+            "status": "releasing",
+            "title": "Please Don't Die!",
+            "type": "manhwa",
+            "url": "/title/y2j31-please-dont-die",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1797050427,
+            "content_rating": "safe",
+            "id": "z54w2",
+            "latest_chapter": 23,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/13/f1314a41140de7f3b4d6eb5853d43777.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/13/f1314a41140de7f3b4d6eb5853d43777@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/13/f1314a41140de7f3b4d6eb5853d43777@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "monster-road",
+            "status": "",
+            "title": "Monster Road",
+            "type": "manhua",
+            "url": "/title/z54w2-monster-road",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1797049818,
+            "content_rating": "safe",
+            "id": "qkpk5",
+            "latest_chapter": 20.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/84/d848d8b1903510ccace6ebbb2cd23ed0.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/84/d848d8b1903510ccace6ebbb2cd23ed0@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/84/d848d8b1903510ccace6ebbb2cd23ed0@100.webp"
+            },
+            "rank": 5535,
+            "rated_avg": 9.56,
+            "slug": "hai-basu-ni-sumu",
+            "status": "releasing",
+            "title": "Lives in Abandoned Bus",
+            "type": "manga",
+            "url": "/title/qkpk5-hai-basu-ni-sumu",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1797049816,
+            "content_rating": "suggestive",
+            "id": "w6v66",
+            "latest_chapter": 5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/e/a0/ea06067af6442975dbdd701f59c7b8fd.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/e/a0/ea06067af6442975dbdd701f59c7b8fd@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/e/a0/ea06067af6442975dbdd701f59c7b8fd@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "my-doom",
+            "status": "releasing",
+            "title": "My Doom",
+            "type": "other",
+            "url": "/title/w6v66-my-doom",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1797049814,
+            "content_rating": "safe",
+            "id": "2ok90",
+            "latest_chapter": 449,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/ec/cec5aa6942045135622d80eee211dda1.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/ec/cec5aa6942045135622d80eee211dda1@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/ec/cec5aa6942045135622d80eee211dda1@100.webp"
+            },
+            "rank": 1651,
+            "rated_avg": 7.86,
+            "slug": "vampires-and-knight",
+            "status": "releasing",
+            "title": "Vampire Princess X Knight",
+            "type": "manhua",
+            "url": "/title/2ok90-vampires-and-knight",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1797049811,
+            "content_rating": "suggestive",
+            "id": "qzvo5",
+            "latest_chapter": 15,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/c1/5c129c1ebe5a04c31801dc677bd54e10.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/c1/5c129c1ebe5a04c31801dc677bd54e10@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/c1/5c129c1ebe5a04c31801dc677bd54e10@100.webp"
+            },
+            "rank": 2165,
+            "rated_avg": 9.11,
+            "slug": "olympia-of-infidelity",
+            "status": "releasing",
+            "title": "Olympia of Infidelity",
+            "type": "manga",
+            "url": "/title/qzvo5-olympia-of-infidelity",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797049810,
+            "content_rating": "safe",
+            "id": "qxm7w",
+            "latest_chapter": 670,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/e6/ae69715b6bc75b36b1c780298f217953.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/e6/ae69715b6bc75b36b1c780298f217953@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/e6/ae69715b6bc75b36b1c780298f217953@100.webp"
+            },
+            "rank": 1201,
+            "rated_avg": 8.75,
+            "slug": "non-human",
+            "status": "releasing",
+            "title": "Myth of Chinese Monsters",
+            "type": "manhua",
+            "url": "/title/qxm7w-non-human",
+            "year": 2015
+          },
+          {
             "chapter_updated_at": 1797048002,
             "content_rating": "safe",
             "id": "qv6mw",
-            "latest_chapter": 8,
+            "latest_chapter": 9,
             "poster": {
               "large": "https://s.mfcdn.nl/images/poster/1/67/1673862ddfc851a12f21c1b8fbf8bc93.webp",
               "medium": "https://s.mfcdn.nl/images/poster/1/67/1673862ddfc851a12f21c1b8fbf8bc93@300.webp",
@@ -35,14 +168,14 @@
             "rated_avg": null,
             "slug": "honto-hane",
             "status": "finished",
-            "title": "Honto Hane.",
+            "title": "The Truth Is...",
             "type": "manga",
             "url": "/title/qv6mw-honto-hane",
             "year": 2011
           },
           {
             "chapter_updated_at": 1797048002,
-            "content_rating": "pornographic",
+            "content_rating": "erotica",
             "id": "p86lx",
             "latest_chapter": 6,
             "poster": {
@@ -54,7 +187,7 @@
             "rated_avg": null,
             "slug": "ijiwaru-denka-wa-hanayome-wo-nigasanai",
             "status": "finished",
-            "title": "Ijiwaru Denka wa Hanayome wo Nigasanai",
+            "title": "The Tsundere Prince's Bride Can't Escape His Sweet Trap",
             "type": "manga",
             "url": "/title/p86lx-ijiwaru-denka-wa-hanayome-wo-nigasanai",
             "year": 2022
@@ -184,7 +317,7 @@
               "small": "https://s.mfcdn.nl/images/poster/a/0e/a0ee1fdf0a89ca63c10c828086ea6d63@100.webp"
             },
             "rank": 99,
-            "rated_avg": 9.67,
+            "rated_avg": 9.68,
             "slug": "eternally-regressing-knightt",
             "status": "on_hiatus",
             "title": "The Knight Only Lives Today",
@@ -231,25 +364,6 @@
             "year": 2026
           },
           {
-            "chapter_updated_at": 1797047110,
-            "content_rating": "safe",
-            "id": "qxm7w",
-            "latest_chapter": 669,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/a/e6/ae69715b6bc75b36b1c780298f217953.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/a/e6/ae69715b6bc75b36b1c780298f217953@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/a/e6/ae69715b6bc75b36b1c780298f217953@100.webp"
-            },
-            "rank": 1201,
-            "rated_avg": 8.75,
-            "slug": "non-human",
-            "status": "releasing",
-            "title": "Myth of Chinese Monsters",
-            "type": "manhua",
-            "url": "/title/qxm7w-non-human",
-            "year": 2015
-          },
-          {
             "chapter_updated_at": 1797046062,
             "content_rating": "safe",
             "id": "qqrx5",
@@ -270,7 +384,7 @@
           },
           {
             "chapter_updated_at": 1797044401,
-            "content_rating": "pornographic",
+            "content_rating": "erotica",
             "id": "ov6ky",
             "latest_chapter": 6,
             "poster": {
@@ -282,7 +396,7 @@
             "rated_avg": null,
             "slug": "haraguro-ouji-no-ryakudatsu-dekiai-haikaburi-reijou-wa-amayakasaretemasu",
             "status": "finished",
-            "title": "Haraguro Ouji no Ryakudatsu Dekiai - Haikaburi Reijou wa Amayakasaretemasu",
+            "title": "The Two-Faced Prince and His Cinderella",
             "type": "manga",
             "url": "/title/ov6ky-haraguro-ouji-no-ryakudatsu-dekiai-haikaburi-reijou-wa-amayakasaretemasu",
             "year": 2021
@@ -301,7 +415,7 @@
             "rated_avg": null,
             "slug": "ikenai-onmyouji",
             "status": "finished",
-            "title": "Ikenai Onmyouji",
+            "title": "This Onmyoji is Bad News",
             "type": "manga",
             "url": "/title/n46jj-ikenai-onmyouji",
             "year": 2009
@@ -776,7 +890,7 @@
             "rated_avg": null,
             "slug": "nanten-desu-ka",
             "status": "finished",
-            "title": "Nanten desu ka?",
+            "title": "What's My Score?",
             "type": "manga",
             "url": "/title/l860m-nanten-desu-ka",
             "year": 2012
@@ -856,120 +970,6 @@
             "type": "other",
             "url": "/title/jz1y8-the-regressed-mercenarys-machinations",
             "year": 2022
-          },
-          {
-            "chapter_updated_at": 1797040802,
-            "content_rating": "safe",
-            "id": "7kz91",
-            "latest_chapter": 19,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/9/77/97798cdfefb1243a2418a5abb5a9842f.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/9/77/97798cdfefb1243a2418a5abb5a9842f@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/9/77/97798cdfefb1243a2418a5abb5a9842f@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": null,
-            "slug": "biting-tearing-and-deceiving",
-            "status": "releasing",
-            "title": "Biting, Tearing, and Deceiving",
-            "type": "manhwa",
-            "url": "/title/7kz91-biting-tearing-and-deceiving",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1797040801,
-            "content_rating": "safe",
-            "id": "x8orz",
-            "latest_chapter": 22,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/0/39/039eb12c1f124b332c72b46786753dd4.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/0/39/039eb12c1f124b332c72b46786753dd4@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/0/39/039eb12c1f124b332c72b46786753dd4@100.webp"
-            },
-            "rank": 6046,
-            "rated_avg": 7.75,
-            "slug": "how-to-survive-as-a-class-4-human-in-a-doom-world",
-            "status": "releasing",
-            "title": "How to Survive as a Class 4 Human in a Doom World",
-            "type": "manhwa",
-            "url": "/title/x8orz-how-to-survive-as-a-class-4-human-in-a-doom-world",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1797040801,
-            "content_rating": "safe",
-            "id": "n9yon",
-            "latest_chapter": 20,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/0/4a/04a02953e593d3096aee9b1a6485867e.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/0/4a/04a02953e593d3096aee9b1a6485867e@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/0/4a/04a02953e593d3096aee9b1a6485867e@100.webp"
-            },
-            "rank": 8148,
-            "rated_avg": null,
-            "slug": "red-envelope-fairy-group",
-            "status": "releasing",
-            "title": "Red Envelope Fairy Group",
-            "type": "manhua",
-            "url": "/title/n9yon-red-envelope-fairy-group",
-            "year": null
-          },
-          {
-            "chapter_updated_at": 1797040801,
-            "content_rating": "safe",
-            "id": "3x3o9",
-            "latest_chapter": 26,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/0/79/079e3cc93f546cb612be2fa94fd33cbf.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/0/79/079e3cc93f546cb612be2fa94fd33cbf@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/0/79/079e3cc93f546cb612be2fa94fd33cbf@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 10,
-            "slug": "the-princess-goes-to-the-gym",
-            "status": "releasing",
-            "title": "The Princess Goes to the Gym",
-            "type": "manhwa",
-            "url": "/title/3x3o9-the-princess-goes-to-the-gym",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1797040801,
-            "content_rating": "safe",
-            "id": "qq815",
-            "latest_chapter": 44,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/8/34/834b6c1c2d1329a3365c220854f24550.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/8/34/834b6c1c2d1329a3365c220854f24550@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/8/34/834b6c1c2d1329a3365c220854f24550@100.webp"
-            },
-            "rank": 5415,
-            "rated_avg": 8.8,
-            "slug": "sayonara-uwaki-na-fiance-sama-ji-no-game-de-shiawase-ni-narimasu",
-            "status": "releasing",
-            "title": "Goodbye, My Cheating Fiancé. I'll Find Happiness in the Next Game",
-            "type": "manga",
-            "url": "/title/qq815-sayonara-uwaki-na-fiance-sama-ji-no-game-de-shiawase-ni-narimasu",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1797040801,
-            "content_rating": "safe",
-            "id": "9yz28",
-            "latest_chapter": 34,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/e/48/e48d206438d4675d2754821853fae9f0.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/e/48/e48d206438d4675d2754821853fae9f0@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/e/48/e48d206438d4675d2754821853fae9f0@100.webp"
-            },
-            "rank": 5185,
-            "rated_avg": 9.63,
-            "slug": "first-person-blood-relative-perspective",
-            "status": "releasing",
-            "title": "A Sibling's POV",
-            "type": "manhwa",
-            "url": "/title/9yz28-first-person-blood-relative-perspective",
-            "year": 2026
           }
         ],
         "meta": {
@@ -982,5 +982,5 @@
       "type": "application/octet-stream"
     }
   },
-  "at": "2026-12-12T04:02:34.149Z"
+  "at": "2026-12-12T04:55:51.281Z"
 }

@@ -5,21 +5,30 @@
 // live requests is spent, or an app that isn't built, is refused here, before anything starts. A case that runs
 // signed in waits until the owner has signed in (`sign-in`): entered the key, or signed in in the site's window, whose
 // session is then in the runner's profile. Until then it is left out of the run, and said to wait.
+//
+// The runner's data folder (DATA) is the user's, outside every checkout and shared by them all, so the owner signs in or
+// enters a key once for every worktree. One run at a time holds it (holding): another, from any checkout, is refused.
 import { spawn, spawnSync, type ChildProcess } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { join } from 'node:path';
 import { builtSite } from '../../../build/built.mjs';
-import { KEYS, forgetKeys, hasKey } from '../../../desktop/source-library/keys.ts';
-import { windowSignIn } from '../../../desktop/source-library/packages.ts';
+import { KEYS, PASTED, forgetKeys, forgetPasted, hasKey, hasPasted } from '../../../desktop/source-library/keys.ts';
+import { pastedSignIn, windowSignIn } from '../../../desktop/source-library/packages.ts';
 import { ROOT, pageScriptOf, runnerScript, sourceScript } from '../build.ts';
-import { budget, spent, type Package } from '../store.ts';
+import { LOCAL, budget, spent, type Package } from '../store.ts';
 import type { Case } from '../replay/shapes.ts';
 import { sessionKept } from './session.ts';
 import type { Job, Result } from './shapes.ts';
 
-/** The data folder the host keeps between runs: inside this repository, and ignored by its git. */
-export const DATA = join(ROOT, '.runner');
+/**
+ * The data folder the host keeps between runs: its profile (the session's cookies, the keys the owner entered, the
+ * sessions noted) and the working folder of the run. On this computer alone, outside every checkout (LOCAL), and
+ * shared by every checkout, so a sign-in or a key is kept once for them all.
+ */
+export const DATA = join(LOCAL, 'runner');
+/** The file in a data folder that says which run holds it. */
+const LOCK = 'in-use.json';
 /** How long a run of cases may take before it is stopped. */
 const LONGEST = 30 * 60_000;
 
@@ -47,6 +56,9 @@ export async function develop(pkg: Package, mode: 'record' | 'live', cases: Case
   if (spent(pkg.recordings) >= budget(pkg.recordings)) throw new Error(`the budget of ${budget(pkg.recordings)} live requests is spent: only the owner raises it`);
   const chosen = cases.filter((c) => c.settings && Object.keys(c.settings).length);
   if (chosen.length) throw new Error(`the host's runner chooses no setting, so a case that names settings can't run in it yet: ${chosen.map((c) => c.name).join(', ')}`);
+  return holding(o, () => developing(pkg, mode, cases, o));
+}
+async function developing(pkg: Package, mode: 'record' | 'live', cases: Case[], o: Start): Promise<Result> {
   const signedIn = cases.some((c) => c.signedIn) && signedInNow(pkg, o);
   const waiting = cases.filter((c) => c.signedIn && !signedIn).map((c) => c.name);
   const running = cases.filter((c) => !waiting.includes(c.name));
@@ -62,13 +74,14 @@ export async function develop(pkg: Package, mode: 'record' | 'live', cases: Case
  */
 export function signedInNow(pkg: Package, o: Start = {}): boolean {
   const kind = pkg.manifest.auth?.kind;
-  return kind === 'key' ? keyKept(pkg, o) : kind === 'window' ? sessionKept(join(o.data ?? DATA, 'profile'), pkg.id) : true;
+  return kind === 'key' ? keyKept(pkg, o) : kind === 'cookies' ? hasPasted(pastedIn(o), pkg.id) : kind === 'window' ? sessionKept(join(o.data ?? DATA, 'profile'), pkg.id) : true;
 }
 /** What a case that runs signed in waits for, said: the owner's key, or their sign-in. */
 export const notSignedIn = (m: Pick<Package['manifest'], 'auth'>): string => (m.auth?.kind === 'key' ? 'the owner hasn\'t entered the key yet' : 'the owner hasn\'t signed in yet');
 
-/** Where the runner keeps the keys the owner entered. */
+/** Where the runner keeps the keys the owner entered, and the cookies they pasted. */
 const keysIn = (o: Start) => join(o.data ?? DATA, 'profile', KEYS);
+const pastedIn = (o: Start) => join(o.data ?? DATA, 'profile', PASTED);
 /** Whether the owner has entered the key of `pkg`'s sign-in by a key. */
 export const keyKept = (pkg: Package, o: Start = {}): boolean => {
   const setting = pkg.manifest.auth?.kind === 'key' ? pkg.manifest.auth.key?.setting : undefined;
@@ -76,22 +89,59 @@ export const keyKept = (pkg: Package, o: Start = {}): boolean => {
 };
 
 /**
- * The owner signs in: the package's sign-in window, on the runner's own session, for a sign-in in a window; for one by a
- * key, the window the key is entered in, which keeps it encrypted in the runner's profile. Resolves once the window is
- * closed: `kept` where a key was entered and kept.
+ * The owner signs in: the package's sign-in window, on the runner's own session, for a sign-in in a window; for one by
+ * pasting, Shiori Desktop's window its site's cookies are pasted in, and for one by a key, the window the key is
+ * entered in, each kept encrypted in the runner's profile. Resolves once the window is closed: `kept` where the key, or
+ * the cookies, are kept.
  */
 export async function signIn(pkg: Package, o: Start = {}): Promise<{ kept?: boolean }> {
   const auth = pkg.manifest.auth;
-  if (auth?.kind === 'key' ? !auth.key : !windowSignIn(pkg.manifest)) throw new Error('the package has no sign-in in a window (`auth` of the kind "window", its cookies within its hosts) or by a key (`auth.key`)');
-  const result = await run(pkg, 'sign-in', [], o);
+  if (auth?.kind === 'key' ? !auth.key : !windowSignIn(pkg.manifest) && !pastedSignIn(pkg.manifest)) {
+    throw new Error('the package has no sign-in in a window (`auth` of the kind "window", its cookies within its hosts), by pasting its site\'s cookies (of the kind "cookies", the same) or by a key (`auth.key`)');
+  }
+  const result = await holding(o, () => run(pkg, 'sign-in', [], o));
   if (result.failed) throw new Error(result.failed);
-  return auth?.kind === 'key' ? { kept: !!result.kept } : {};
+  return auth?.kind === 'key' || auth?.kind === 'cookies' ? { kept: !!result.kept } : {};
 }
 
-/** Removes the key the owner entered for `pkg`, with no window. Whether there was one. */
-export function signOut(pkg: Package, o: Start = {}): boolean {
-  if (pkg.manifest.auth?.kind !== 'key') throw new Error('the package has no sign-in by a key: a sign-in in a window is the session\'s, and stays until the site ends it');
-  return forgetKeys(keysIn(o), pkg.id);
+/**
+ * Removes the key the owner entered for `pkg`, or the cookies they pasted for it, with no window (pasted cookies are
+ * set on the session only while a run goes on). Whether there was anything to remove.
+ */
+export function signOut(pkg: Package, o: Start = {}): Promise<boolean> {
+  const kind = pkg.manifest.auth?.kind;
+  if (kind === 'key') return holding(o, () => forgetKeys(keysIn(o), pkg.id));
+  if (kind === 'cookies') return holding(o, () => forgetPasted(pastedIn(o), pkg.id));
+  throw new Error('the package has no sign-in by a key or by pasting: a sign-in in a window is the session\'s, and stays until the site ends it');
+}
+
+/**
+ * Runs `work` holding the data folder: every checkout shares it, and two Electrons on one profile would spoil its
+ * cookie store, so one run at a time. Another run that holds it, from any checkout, refuses this one, saying which; a
+ * hold left by a run that ended without letting go (its process is gone) is taken over.
+ */
+export async function holding<T>(o: Start, work: () => T | Promise<T>): Promise<T> {
+  const data = o.data ?? DATA;
+  const file = join(data, LOCK);
+  mkdirSync(data, { recursive: true });
+  const mine = { pid: process.pid, checkout: ROOT, since: new Date().toISOString() };
+  for (;;) {
+    try { writeFileSync(file, JSON.stringify(mine), { flag: 'wx' }); break; } catch (thrown) {
+      if ((thrown as NodeJS.ErrnoException).code !== 'EEXIST') throw thrown;
+    }
+    let held: typeof mine | undefined;
+    try { held = JSON.parse(readFileSync(file, 'utf8')) as typeof mine; } catch { held = undefined; }
+    if (held && alive(held.pid)) throw new Error(`another run holds the runner's data folder (${data}): process ${held.pid}, from ${held.checkout}, since ${held.since}. Every checkout shares it, so one run at a time: wait for that one to end`);
+    rmSync(file, { force: true });
+  }
+  try { return await work(); } finally {
+    // (Only its own: a hold another run took over after this one was thought gone stays.)
+    try { if ((JSON.parse(readFileSync(file, 'utf8')) as typeof mine).pid === process.pid) rmSync(file, { force: true }); } catch { /* gone already */ }
+  }
+}
+/** Whether process `pid` is still running. */
+function alive(pid: number): boolean {
+  try { process.kill(pid, 0); return true; } catch (thrown) { return (thrown as NodeJS.ErrnoException).code === 'EPERM'; }
 }
 
 async function run(pkg: Package, mode: Job['mode'], cases: Case[], o: Start): Promise<Result> {

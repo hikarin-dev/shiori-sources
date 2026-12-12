@@ -49,12 +49,13 @@ asks the site's own client, in a hidden page of the site (`pages`: `site`, the f
   it fails, saying how many clients it saw and what the page is titled, so a page showing the site's check in
   place of itself is told apart from a client made another way.
 - **What a request costs.** Each exchange is one request at the gate, at the source's pace. The page itself is
-  loaded once a session (about 30 requests on the sources' session: its document, scripts, styles and fonts, the
-  pictures and API calls of the front page, and the counters and analytics it loads from other hosts:
-  `fonts.googleapis.com`, `fonts.gstatic.com`, `static.cloudflareinsights.com`, `count-server.sharethis.com`,
-  `whos.amung.us` in the live run of 2026-12-12), and closed when the source closes. The development runner closes
-  the source after every case, so `record` and `live` load it once a case that asks it (the live run: 633 requests
-  for 43 cases).
+  loaded once a session and closed when the source closes. It loads only from the declared hosts: its document,
+  scripts, styles and API calls from `mangafire.to`, the front page's posters from `s.mfcdn.nl`; the fonts,
+  analytics and counters it asks of other hosts are refused before they leave. A load costs about 28 requests on a
+  cold cache and about 11 with its scripts and styles cached (the live runs of 2026-12-12), where it cost about 30
+  before, five other hosts among them. The development runner keeps the page open across a run's cases, as the app
+  keeps it across a source's calls, so a run costs its exchanges and one load: the whole live run was 59 requests
+  for 44 cases (633 for 43 when every case loaded the page again).
 - **Why a page and not a carried signer (S5.2).** The earlier build carried the `/api/` signer's tables; `/api/`'s
   chapter ids are numbers, and people's galleries are kept under `/api/v2`'s. `/api/v2`'s signer runs inside an
   obfuscated machine that changes with the site's builds, and its answers are encoded: carrying both would be a copy
@@ -127,5 +128,8 @@ source gives the same refs, character for character.
   source.
 - **Not found** is a 404 with `{"message": "No query results for model [App\\Models\\Title] …"}`.
 - **The check.** The site may answer 403 `{"error":"captcha_required"}` (a shape-picking test) and set a
-  `waf_pass` cookie once a person passes it in a browser. An answer like that (or a 403 with a page of HTML) is the
-  `check` error; the sign names the site's front page, where the person passes it. A 429 is `throttled`.
+  `waf_pass` cookie once a person passes it in a browser. The manifest's signs read the page's answers
+  (`{ status, type, data }`) as the library reads a request's: a 403 whose text says captcha, challenge or verif(y),
+  or a 403 with a page of HTML, is the `check` error, naming the site's front page, where the person passes it; a
+  429 is `throttled`. The source reads the rest itself: a 404 is `not-found`, anything else outside 2xx
+  `unavailable`.

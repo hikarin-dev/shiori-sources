@@ -23,11 +23,15 @@ const sha256 = (bytes: Uint8Array) => createHash('sha256').update(bytes).digest(
 export const packageDir = (id: string) => join(ROOT, 'packages', id);
 export const recordingsDir = (id: string) => join(ROOT, 'recordings', id);
 /**
- * Where recorded pictures are kept: on this computer alone, in the user's own data folder, outside every checkout and
- * shared by them all. No recorded picture of a site goes to GitHub (the owner's rule, 2026-12-12). One folder a site,
- * each picture named by its hash.
+ * What the tools keep on this computer alone, in the user's own data folder (`%LOCALAPPDATA%` on Windows,
+ * `~/.local/share` elsewhere): outside every checkout, and shared by them all.
  */
-export const PICTURES = join(process.env.LOCALAPPDATA ?? join(homedir(), '.local', 'share'), 'shiori-sources', 'recorded-pictures');
+export const LOCAL = join(process.env.LOCALAPPDATA ?? join(homedir(), '.local', 'share'), 'shiori-sources');
+/**
+ * Where recorded pictures are kept (LOCAL). No recorded picture of a site goes to GitHub (the owner's rule, 2026-12-12).
+ * One folder a site, each picture named by its hash.
+ */
+export const PICTURES = join(LOCAL, 'recorded-pictures');
 export const picturesDir = (id: string) => join(PICTURES, id);
 /** A recorded picture's file in the store. */
 export const pictureFile = (p: RecordedPicture): string => `${p.sha256}.${EXT[p.type as PictureType] ?? 'bin'}`;

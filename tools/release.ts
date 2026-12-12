@@ -8,7 +8,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 
 import { join, relative } from 'node:path';
 import { ROOT, bootScript, pageScriptOf, sourceScript } from './build.ts';
 import { stable } from './cases.ts';
-import { points, todays, verdicts, waiting, type Evidence, type LiveRecord, type Linted, type Verdict } from './checks.ts';
+import { owedLive, points, todays, verdicts, waiting, type Evidence, type LiveRecord, type Linted, type Verdict } from './checks.ts';
 import { SPEC, manifestFaults, needsOf, type CallName, type Index, type IndexEntry, type Json, type Manifest, type Published } from './host.ts';
 import { lintSite, siteReplaces } from './lint.ts';
 import { readAnswer, readExchanges, readPackage, readRecordings, type Package } from './store.ts';
@@ -64,9 +64,10 @@ const accepted = (id: string): string[] => (existsSync(join(ROOT, 'accepted.json
 
 /**
  * `signedOut`: the cases that run signed in and wait for the owner to sign in before they are recorded. `away`: the cases
- * left out, as they ask for a recorded picture that isn't on this computer.
+ * left out, as they ask for a recorded picture that isn't on this computer. `owedLive`: the cases that ask the site and
+ * have no verdict against it since they were recorded, where the live record is of this code (checks.ts owedLive).
  */
-export interface Examined { pkg: Package; evidence: Evidence; all: Record<string, Verdict>; waits: string[]; signedOut: string[]; away: string[]; hash: string; liveIsCurrent: boolean }
+export interface Examined { pkg: Package; evidence: Evidence; all: Record<string, Verdict>; waits: string[]; signedOut: string[]; away: string[]; owedLive: string[]; hash: string; liveIsCurrent: boolean }
 
 /** Everything that proves a package, run now. */
 export async function examine(id: string): Promise<Examined> {
@@ -82,12 +83,15 @@ export async function examine(id: string): Promise<Examined> {
   const record = existsSync(liveFile(pkg)) ? json(liveFile(pkg)) as LiveRecord : undefined;
   const liveIsCurrent = record?.sourceHash === hash;
   const evidence: Evidence = {
-    pkg, out, answers, recordings, lint, accepted: accepted(id), today: todays(),
+    pkg, out, answers, recordings, exchanges: readExchanges(pkg.recordings), lint, accepted: accepted(id), today: todays(),
     others: packageIds().filter((other) => other !== id).map((other) => readPackage(other).manifest),
     ...(record && liveIsCurrent ? { live: record } : {}),
   };
   const all = verdicts(evidence);
-  return { pkg, evidence, all, waits: waiting(evidence, all), signedOut: pkg.cases.filter(waitsForOwner).map((c) => c.name), away, hash, liveIsCurrent };
+  return {
+    pkg, evidence, all, waits: waiting(evidence, all), signedOut: pkg.cases.filter(waitsForOwner).map((c) => c.name), away,
+    owedLive: evidence.live ? owedLive(evidence) : [], hash, liveIsCurrent,
+  };
 }
 
 /** The tester's verdict on a source as it stands (tester.md, The report). */
@@ -123,9 +127,10 @@ export const lacks = (accepted: unknown, now: unknown): string[] => lacking(shap
  * The run against the real site, in the host's runner: every case asked afresh, at the source's pace, counted, its
  * site pages and its session the host's own. Each call must still answer what its recordings showed, by shape (the
  * site's content moves on; its fields mustn't go missing). With cases named, those alone are asked again and their
- * verdicts replace the old ones, in a record of this same code.
+ * verdicts replace the old ones, in a record of this same code. Each verdict is kept with when it was given (`asked`),
+ * so a case recorded again after it is known to need asking again.
  */
-export async function live(pkg: Package, names: string[] = [], o: Start = {}): Promise<{ record: LiveRecord & { cases: Record<string, string> }; live: number; said: string[]; waiting: string[] }> {
+export async function live(pkg: Package, names: string[] = [], o: Start = {}): Promise<{ record: LiveRecord & { cases: Record<string, string>; asked: Record<string, string> }; live: number; said: string[]; waiting: string[] }> {
   const before = names.length ? (existsSync(liveFile(pkg)) ? json(liveFile(pkg)) as LiveRecord & { cases: Record<string, string> } : undefined) : undefined;
   if (names.length && before?.sourceHash !== sourceHash(pkg)) throw new Error('there is no record of a whole run against this code to put a case\'s verdict into: run every case');
   const unknown = names.filter((name) => !pkg.cases.some((c) => c.name === name));
@@ -136,6 +141,9 @@ export async function live(pkg: Package, names: string[] = [], o: Start = {}): P
   const asked = (names.length ? pkg.cases.filter((c) => names.includes(c.name)) : pkg.cases).filter((c) => !pkg.unrecorded?.includes(c.name));
   const out = await develop(pkg, 'live', asked, o);
   const cases: Record<string, string> = { ...before?.cases };
+  // (A record made before verdicts were kept with their time gives each its own.)
+  const when: Record<string, string> = { ...Object.fromEntries(Object.keys(cases).map((name) => [name, before!.at])), ...before?.asked };
+  const at = new Date().toISOString();
   const hosts = new Set<string>([...before?.hosts ?? [], ...out.hosts]);
   for (const ran of out.ran) {
     const c = asked.find((one) => one.name === ran.name)!;
@@ -145,13 +153,14 @@ export async function live(pkg: Package, names: string[] = [], o: Start = {}): P
       const lost = c.gives ? lacks(readAnswer(join(pkg.dir, 'cases'), c.gives), ran.value) : ['no accepted answer to compare with'];
       cases[c.name] = lost.length ? `the site's answer now lacks ${lost.slice(0, 5).join(', ')}` : 'same';
     }
+    when[c.name] = at;
   }
   const verdict = Object.values(cases).every((one) => one === 'same') ? 'pass' as const : 'fail' as const;
   const reached = hosts.size > 0;
   // A site page's script is proved against the site only by a run whose cases asked one (S5.1, S5.4).
   const paged = out.ran.some((ran) => ran.pages > 0) || before?.points['S5.4'] !== undefined;
   const record = {
-    at: new Date().toISOString(), sourceHash: sourceHash(pkg), requests: (before?.requests ?? 0) + out.live, hosts: [...hosts].sort(), cases,
+    at, sourceHash: sourceHash(pkg), requests: (before?.requests ?? 0) + out.live, hosts: [...hosts].sort(), cases, asked: when,
     // A site of a family passes against its own site by this run alone (S10.3).
     points: {
       'S3.15': verdict, ...(reached ? { 'S1.10': verdict, 'S4.3': verdict } : {}), ...(paged ? { 'S5.1': verdict, 'S5.4': verdict } : {}),

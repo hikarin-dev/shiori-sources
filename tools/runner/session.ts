@@ -1,6 +1,7 @@
 // tools/runner/session.ts — whether the owner is signed in to a source whose sign-in is a window (tester.md, Cases):
 // the cookies its sign-in window set on the domains its sign-in names (`auth.cookies`), named when the window closes,
 // still in the runner's profile and unexpired. Only names and domains are ever read or written here, never a value.
+// (Cookies pasted for a sign-in by pasting are kept as a key is, and never in the profile's cookie store: start.ts.)
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { join } from 'node:path';
@@ -34,13 +35,17 @@ export function keepSession(profile: string, id: string, before: Named[], after:
   writeFileSync(fileOf(profile, id), `${JSON.stringify({ cookies: kept.map(({ domain, name }) => ({ domain, name })) }, null, 2)}\n`);
 }
 
+/** The cookies source `id`'s sign-in kept, as `keepSession` named them; none where it has no session noted. */
+export const sessionNames = (profile: string, id: string): Named[] => (existsSync(fileOf(profile, id))
+  ? (JSON.parse(readFileSync(fileOf(profile, id), 'utf8')) as { cookies: Named[] }).cookies : []);
+
 /**
  * Whether source `id` has a session in the runner's `profile`: every cookie its sign-in set is still in the store and
  * unexpired. Read while no runner holds the profile; a store that can't be read then is said, not guessed.
  */
 export function sessionKept(profile: string, id: string, now = Date.now()): boolean {
-  if (!existsSync(fileOf(profile, id))) return false;
-  const wanted = (JSON.parse(readFileSync(fileOf(profile, id), 'utf8')) as { cookies: Named[] }).cookies;
+  const wanted = sessionNames(profile, id);
+  if (!wanted.length) return false;
   const store = join(profile, ...STORE);
   if (!existsSync(store)) return false;
   let db: DatabaseSync;

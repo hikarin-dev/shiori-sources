@@ -15,13 +15,17 @@ npm run sources -- <command>
 | `check <id>` | The lint, the type check, replay, and every check the tester owns: one verdict per point |
 | `live <id> [case…]` | Asks the real site for every case afresh, in Shiori Desktop's runner, and writes `live.json`. With cases named, asks those alone again |
 | `spent <id>` | How many of the build's live requests are used |
-| `sign-in <id>` | The owner's alone: opens the source's sign-in window (for a key, the window it's entered in) and ends when it is closed. Never run it |
-| `sign-out <id>` | Removes the key the owner entered |
+| `sign-in <id>` | The owner's alone: opens the source's sign-in window (for a sign-in by pasting, the window the site's cookies are pasted in; for a key, the window it's entered in) and ends when it is closed. Never run it |
+| `sign-out <id>` | Removes the key the owner entered, or the cookies they pasted |
 | `release` | The release job. It runs on the owner's word, not as a step here |
 
 `record` and `live` run the package in Shiori Desktop's own runner, with nothing on the screen:
 its sender, its site pages and its session, which keeps the owner's sign-in between runs. They
-load the app's built `dist/`: if they say it's missing, stop and report it.
+load the app's built `dist/`: if they say it's missing, stop and report it. The runner's data
+folder (its session, the owner's keys) is the user's, shared by every checkout
+(`shiori-sources/runner/` in the user's local data folder): a sign-in or a key entered from one
+worktree serves them all. One run holds it at a time; a run refused because another holds it
+waits for that one to end, it doesn't remove the hold.
 
 ## Rules that hold at every step
 
@@ -46,6 +50,10 @@ load the app's built `dist/`: if they say it's missing, stop and report it.
   sign-in <id>`. Once they have, `record` and `live` run signed in.
   - A case that needs a sign-in says `"signedIn": true`. Until the owner has signed in it isn't
     asked, and `check` says it waits for them. For a key, only such a case is handed the key.
+  - A sign-in is `window` unless the owner has seen the site's own sign-in page fail in Shiori
+    Desktop's window (its check loops or refuses there). Only then is it `cookies`, naming the
+    cookies to paste from published references, with what was seen in the package's notes
+    ([spec/requests.md](spec/requests.md), Accounts).
 - **No recorded picture goes to GitHub.** `record` keeps a site's pictures outside git, on this
   computer alone ([spec/tester.md](spec/tester.md), Recordings), and git refuses them under
   `recordings/`. Never add one by hand. On another computer, a case whose picture isn't there is
@@ -149,7 +157,9 @@ Go round steps 5 and 6 until no point is `fail` or `untested`.
 
 `live <id>`, once. It asks the site for every case afresh, so mind the budget. Commit the
 `live.json` it writes. Where one case fails and is fixed in its case alone, `live <id> <case>`
-asks it again by itself.
+asks it again by itself. Every case that asks the site needs a verdict of its own: one recorded
+after the run, or left out of it (a signed-in case while the owner wasn't signed in), keeps the
+source from being ready, and `check` names it under "needs live" with the command that asks it.
 
 ### 8. Hand over
 

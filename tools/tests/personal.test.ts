@@ -2,7 +2,7 @@
 // as itself (runner/personal.ts). Every value here is made up.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { ACCOUNT, personal } from '../runner/personal.ts';
+import { ACCOUNT, SESSION, personal } from '../runner/personal.ts';
 
 const ME = JSON.stringify({ data: { id: 48213, username: 'Made Up Person', slug: 'made-up-person', email: 'made.up@example.org', favourites: [{ name: 'Not Mine', id: 777 }] }, status: 'ok' });
 
@@ -35,4 +35,14 @@ test('a credential in an address a signed-in request was answered with stands in
   const sig = /sig=(sig-[0-9a-f]{8})/.exec(out)![1]!;
   assert.equal(mine.scrub(out, true), out, 'a stand-in stands');
   assert.equal(mine.unscrub(`https://dl.example.org/a1.zip?sig=${sig}`), 'https://dl.example.org/a1.zip?sig=5f3a9c1e7b2d0a4c');
+});
+
+test('the session\'s own values stand in from the first, a number as an account\'s id does, any other as <session>, and go out as themselves', () => {
+  const mine = personal(['4821', 'made-up-pass-0123abcd', 'made-up-igneous', 'ab']);
+  const body = 'member=4821; pass "made-up-pass-0123abcd" at /u/4821/x?i=made-up-igneous, 148213, ab';
+  assert.equal(mine.scrub(body, false), `member=100000001; pass "${SESSION}" at /u/100000001/x?i=<session-2>, 148213, ab`, 'a value of 2 characters is too short to stand in');
+  assert.equal(mine.unscrub(`/u/100000001?p=${SESSION}&i=<session-2>`), '/u/4821?p=made-up-pass-0123abcd&i=made-up-igneous');
+  mine.learn({ id: 4821, name: 'Made Up Person', uid: 99912 });
+  assert.equal(mine.scrub('4821 Made Up Person 99912', false), `100000001 ${ACCOUNT} 100000002`, 'what the account answer names again keeps its stand-in');
+  assert.equal(mine.scrub('made-up-pass-0123abcd', false, true), SESSION, 'and in a body read as single bytes');
 });
