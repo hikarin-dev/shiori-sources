@@ -47,7 +47,14 @@
     "home": "comic.naver.com"
   },
   "nhentai.net": {
-    "home": "nhentai.net"
+    "home": "nhentai.net",
+    "page": {
+      "of": "item",
+      "ref": "123456",
+      "n": 1,
+      "ext": "jpg",
+      "key": "https://i.nhentai.net/galleries/987654/1.jpg"
+    }
   },
   "niyaniya.moe": {
     "home": "niyaniya.moe"
