@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://hentainexus.com/?q=imaizumi",
+    "headers": {
+      "referer": "https://hentainexus.com/",
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://hentainexus.com/?q=imaizumi",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "20086"
+    },
+    "body": "get-hentainexus-com-f4edb0e8.html"
+  },
+  "at": "2026-12-12T07:17:08.589Z"
+}

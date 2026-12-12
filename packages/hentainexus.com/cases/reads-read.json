@@ -1,0 +1,11 @@
+{
+  "call": "reads",
+  "args": [
+    "https://www.hentainexus.com/read/22557"
+  ],
+  "asks": [],
+  "proves": [
+    "S1.15"
+  ],
+  "gives": "reads-read.answer.json"
+}

@@ -1,0 +1,10 @@
+{
+  "call": "item",
+  "args": [
+    "999999999"
+  ],
+  "asks": [
+    "get-hentainexus-com-view-999999999-86aa48b4"
+  ],
+  "throws": "not-found"
+}

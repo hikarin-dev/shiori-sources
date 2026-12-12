@@ -1,0 +1,13 @@
+{
+  "call": "archive",
+  "args": [
+    "22557"
+  ],
+  "asks": [
+    "get-hentainexus-com-zip-22557-37694c9e"
+  ],
+  "throws": "sign-in",
+  "proves": [
+    "S7.4"
+  ]
+}

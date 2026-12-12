@@ -1,0 +1,14 @@
+{
+  "call": "list",
+  "args": [
+    "favourites",
+    null
+  ],
+  "asks": [
+    "get-hentainexus-com-58f3a0f7"
+  ],
+  "gives": "favourites-1.answer.json",
+  "proves": [
+    "S3.1"
+  ]
+}

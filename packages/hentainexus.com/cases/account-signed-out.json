@@ -1,0 +1,8 @@
+{
+  "call": "account",
+  "args": [],
+  "asks": [
+    "get-hentainexus-com-7f08e5ae"
+  ],
+  "gives": "account-signed-out.answer.json"
+}

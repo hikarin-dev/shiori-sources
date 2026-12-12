@@ -1,0 +1,8 @@
+{
+  "call": "reads",
+  "args": [
+    "https://hentainexus.com/explore/hot"
+  ],
+  "asks": [],
+  "gives": "reads-other.answer.json"
+}

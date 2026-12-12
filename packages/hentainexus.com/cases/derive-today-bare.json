@@ -1,0 +1,15 @@
+{
+  "call": "derive",
+  "args": [
+    {
+      "id": "1000",
+      "thumbnail": "",
+      "description": ""
+    }
+  ],
+  "asks": [],
+  "proves": [
+    "S9.6"
+  ],
+  "gives": "derive-today-bare.answer.json"
+}

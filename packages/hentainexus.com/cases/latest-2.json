@@ -1,0 +1,11 @@
+{
+  "call": "list",
+  "args": [
+    "latest",
+    2
+  ],
+  "asks": [
+    "get-hentainexus-com-page-2-93ec1841"
+  ],
+  "gives": "latest-2.answer.json"
+}

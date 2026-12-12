@@ -1,0 +1,14 @@
+{
+  "call": "search",
+  "args": [
+    "imaizumi",
+    null
+  ],
+  "asks": [
+    "get-hentainexus-com-f4edb0e8"
+  ],
+  "gives": "search.answer.json",
+  "proves": [
+    "S3.3"
+  ]
+}

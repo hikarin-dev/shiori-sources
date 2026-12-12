@@ -1,0 +1,22 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://hentainexus.com/zip/22557",
+    "headers": {
+      "range": "bytes=0-0",
+      "referer": "https://hentainexus.com/",
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 303,
+    "url": "https://hentainexus.com/zip/22557",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "0",
+      "location": "/login?n=/zip/22557"
+    },
+    "body": "get-hentainexus-com-zip-22557-37694c9e.html"
+  },
+  "at": "2026-12-12T07:18:34.958Z"
+}

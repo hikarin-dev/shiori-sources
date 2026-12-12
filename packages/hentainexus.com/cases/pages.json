@@ -1,0 +1,10 @@
+{
+  "call": "pages",
+  "args": [
+    "22557"
+  ],
+  "asks": [
+    "get-hentainexus-com-read-22557-507ec680"
+  ],
+  "gives": "pages.answer.json"
+}

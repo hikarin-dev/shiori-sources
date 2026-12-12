@@ -1,0 +1,10 @@
+{
+  "call": "derive",
+  "args": [
+    {
+      "something": "else"
+    }
+  ],
+  "asks": [],
+  "gives": "derive-nothing.answer.json"
+}

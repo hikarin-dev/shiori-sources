@@ -1,0 +1,14 @@
+{
+  "call": "list",
+  "args": [
+    "popular",
+    null
+  ],
+  "asks": [
+    "get-hentainexus-com-explore-hot-a835fe07"
+  ],
+  "gives": "popular.answer.json",
+  "proves": [
+    "S3.1"
+  ]
+}

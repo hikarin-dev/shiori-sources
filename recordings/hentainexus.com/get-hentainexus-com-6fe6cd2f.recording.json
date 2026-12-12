@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://hentainexus.com/?q=tag%3Agyaru+publisher%3A%22Irodori+Comics%22+sort%3Apopular",
+    "headers": {
+      "referer": "https://hentainexus.com/",
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://hentainexus.com/?q=tag%3Agyaru+publisher%3A%22Irodori+Comics%22+sort%3Apopular",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "44438"
+    },
+    "body": "get-hentainexus-com-6fe6cd2f.html"
+  },
+  "at": "2026-12-12T07:17:07.778Z"
+}

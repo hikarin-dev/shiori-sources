@@ -1,0 +1,20 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "filters": {
+        "pages": "min-200",
+        "not": "vanilla, big dick"
+      }
+    }
+  ],
+  "asks": [
+    "get-hentainexus-com-25844bd3"
+  ],
+  "gives": "search-filters.answer.json",
+  "proves": [
+    "S3.4"
+  ]
+}

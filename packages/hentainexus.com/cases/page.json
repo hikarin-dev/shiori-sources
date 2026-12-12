@@ -1,0 +1,10 @@
+{
+  "call": "page",
+  "args": [
+    "https://images.hentainexus.com/v2/78da1dce3b6a43311005d0bda83661347f792dafd18c469513022e5218ef3dc2ed81fb79b567bbb7e958a08b4d0357d64c9d364a7c75efbaa5e3da1ecada67a1ecdc8397476d706442a5b9b6392283ccf2906149104a1c862e460ae45c630906867a589dca13e8e83489097abbb5756ebcaeb6af76bf5a96183b0a84e340c88d148371249fe5c8049a49cc531cbc54159799431a0e86e092abddaef6f3a902e85f7f15bf1ffa3ed46d283821c081c3f73d1fcf7ab7f73f1106468a/001.webp"
+  ],
+  "asks": [
+    "get-images-hentainexus-com-v2-78da1dce3b6a43311005d0bda83661347f-4f4e687b"
+  ],
+  "gives": "page.answer.json"
+}

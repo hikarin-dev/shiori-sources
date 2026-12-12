@@ -1,0 +1,10 @@
+{
+  "call": "item",
+  "args": [
+    "1000"
+  ],
+  "asks": [
+    "get-hentainexus-com-view-1000-02e814ea"
+  ],
+  "gives": "item-old.answer.json"
+}

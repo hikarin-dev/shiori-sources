@@ -1,0 +1,28 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "tags": [
+        {
+          "kind": "tag",
+          "name": "gyaru"
+        },
+        {
+          "kind": "publisher",
+          "name": "Irodori Comics"
+        }
+      ],
+      "sort": "popular"
+    }
+  ],
+  "asks": [
+    "get-hentainexus-com-6fe6cd2f"
+  ],
+  "gives": "search-tags.answer.json",
+  "proves": [
+    "S3.4",
+    "S3.5"
+  ]
+}

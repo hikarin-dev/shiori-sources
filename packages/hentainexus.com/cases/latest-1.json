@@ -1,0 +1,14 @@
+{
+  "call": "list",
+  "args": [
+    "latest",
+    null
+  ],
+  "asks": [
+    "get-hentainexus-com-7f08e5ae"
+  ],
+  "gives": "latest-1.answer.json",
+  "proves": [
+    "S3.1"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "call": "list",
+  "args": [
+    "latest",
+    616
+  ],
+  "asks": [
+    "get-hentainexus-com-page-616-4890d6ae"
+  ],
+  "gives": "latest-end.answer.json",
+  "proves": [
+    "S3.1"
+  ]
+}

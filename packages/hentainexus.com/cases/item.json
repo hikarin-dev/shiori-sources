@@ -1,0 +1,14 @@
+{
+  "call": "item",
+  "args": [
+    "22557"
+  ],
+  "asks": [
+    "get-hentainexus-com-view-22557-574c554f"
+  ],
+  "gives": "item.answer.json",
+  "proves": [
+    "S3.7",
+    "S9.2"
+  ]
+}
