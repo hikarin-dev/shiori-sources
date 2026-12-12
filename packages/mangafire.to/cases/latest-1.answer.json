@@ -1,8 +1,110 @@
 {
   "items": [
     {
+      "ref": "y2j31",
+      "title": "Please Don't Die!",
+      "cover": "https://s.mfcdn.nl/images/poster/e/a8/ea8846b9713dd279275c6044b891f26d@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "stats": {
+        "score": 9.37,
+        "rank": 2160
+      }
+    },
+    {
+      "ref": "z54w2",
+      "title": "Monster Road",
+      "cover": "https://s.mfcdn.nl/images/poster/f/13/f1314a41140de7f3b4d6eb5853d43777@300.webp",
+      "category": "manhua",
+      "rating": "safe",
+      "years": {
+        "start": 2021
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "qkpk5",
+      "title": "Lives in Abandoned Bus",
+      "cover": "https://s.mfcdn.nl/images/poster/d/84/d848d8b1903510ccace6ebbb2cd23ed0@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2021
+      },
+      "stats": {
+        "score": 9.56,
+        "rank": 5535
+      }
+    },
+    {
+      "ref": "w6v66",
+      "title": "My Doom",
+      "cover": "https://s.mfcdn.nl/images/poster/e/a0/ea06067af6442975dbdd701f59c7b8fd@300.webp",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "stats": {
+        "score": 10,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "2ok90",
+      "title": "Vampire Princess X Knight",
+      "cover": "https://s.mfcdn.nl/images/poster/c/ec/cec5aa6942045135622d80eee211dda1@300.webp",
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2020
+      },
+      "stats": {
+        "score": 7.86,
+        "rank": 1651
+      }
+    },
+    {
+      "ref": "qzvo5",
+      "title": "Olympia of Infidelity",
+      "cover": "https://s.mfcdn.nl/images/poster/5/c1/5c129c1ebe5a04c31801dc677bd54e10@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "stats": {
+        "score": 9.11,
+        "rank": 2165
+      }
+    },
+    {
+      "ref": "qxm7w",
+      "title": "Myth of Chinese Monsters",
+      "cover": "https://s.mfcdn.nl/images/poster/a/e6/ae69715b6bc75b36b1c780298f217953@300.webp",
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2015
+      },
+      "stats": {
+        "score": 8.75,
+        "rank": 1201
+      }
+    },
+    {
       "ref": "qv6mw",
-      "title": "Honto Hane.",
+      "title": "The Truth Is...",
       "cover": "https://s.mfcdn.nl/images/poster/1/67/1673862ddfc851a12f21c1b8fbf8bc93@300.webp",
       "category": "manga",
       "rating": "safe",
@@ -16,10 +118,10 @@
     },
     {
       "ref": "p86lx",
-      "title": "Ijiwaru Denka wa Hanayome wo Nigasanai",
+      "title": "The Tsundere Prince's Bride Can't Escape His Sweet Trap",
       "cover": "https://s.mfcdn.nl/images/poster/a/a2/aa23f05c1e429bbf34ebc0a59d75f117@300.webp",
       "category": "manga",
-      "rating": "pornographic",
+      "rating": "erotica",
       "status": "completed",
       "years": {
         "start": 2022
@@ -126,7 +228,7 @@
         "start": 2024
       },
       "stats": {
-        "score": 9.67,
+        "score": 9.68,
         "rank": 99
       }
     },
@@ -160,21 +262,6 @@
       }
     },
     {
-      "ref": "qxm7w",
-      "title": "Myth of Chinese Monsters",
-      "cover": "https://s.mfcdn.nl/images/poster/a/e6/ae69715b6bc75b36b1c780298f217953@300.webp",
-      "category": "manhua",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2015
-      },
-      "stats": {
-        "score": 8.75,
-        "rank": 1201
-      }
-    },
-    {
       "ref": "qqrx5",
       "title": "Ruri to Ryouri no Ousama to",
       "cover": "https://s.mfcdn.nl/images/poster/9/92/992c5294d58093ed2ba1f30b26c61786@300.webp",
@@ -190,10 +277,10 @@
     },
     {
       "ref": "ov6ky",
-      "title": "Haraguro Ouji no Ryakudatsu Dekiai - Haikaburi Reijou wa Amayakasaretemasu",
+      "title": "The Two-Faced Prince and His Cinderella",
       "cover": "https://s.mfcdn.nl/images/poster/7/a6/7a6a38cbd861166777a255bc21cfa1bf@300.webp",
       "category": "manga",
-      "rating": "pornographic",
+      "rating": "erotica",
       "status": "completed",
       "years": {
         "start": 2021
@@ -204,7 +291,7 @@
     },
     {
       "ref": "n46jj",
-      "title": "Ikenai Onmyouji",
+      "title": "This Onmyoji is Bad News",
       "cover": "https://s.mfcdn.nl/images/poster/4/65/4658296e5c8d53a0d39bb7806af8f7e7@300.webp",
       "category": "manga",
       "rating": "erotica",
@@ -556,7 +643,7 @@
     },
     {
       "ref": "l860m",
-      "title": "Nanten desu ka?",
+      "title": "What's My Score?",
       "cover": "https://s.mfcdn.nl/images/poster/4/b1/4b1e1443c0d5ac727ecc2467c71285ee@300.webp",
       "category": "manga",
       "rating": "safe",
@@ -622,91 +709,6 @@
       },
       "stats": {
         "rank": 0
-      }
-    },
-    {
-      "ref": "7kz91",
-      "title": "Biting, Tearing, and Deceiving",
-      "cover": "https://s.mfcdn.nl/images/poster/9/77/97798cdfefb1243a2418a5abb5a9842f@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2026
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "x8orz",
-      "title": "How to Survive as a Class 4 Human in a Doom World",
-      "cover": "https://s.mfcdn.nl/images/poster/0/39/039eb12c1f124b332c72b46786753dd4@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2026
-      },
-      "stats": {
-        "score": 7.75,
-        "rank": 6046
-      }
-    },
-    {
-      "ref": "n9yon",
-      "title": "Red Envelope Fairy Group",
-      "cover": "https://s.mfcdn.nl/images/poster/0/4a/04a02953e593d3096aee9b1a6485867e@300.webp",
-      "category": "manhua",
-      "rating": "safe",
-      "status": "ongoing",
-      "stats": {
-        "rank": 8148
-      }
-    },
-    {
-      "ref": "3x3o9",
-      "title": "The Princess Goes to the Gym",
-      "cover": "https://s.mfcdn.nl/images/poster/0/79/079e3cc93f546cb612be2fa94fd33cbf@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2026
-      },
-      "stats": {
-        "score": 10,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "qq815",
-      "title": "Goodbye, My Cheating Fiancé. I'll Find Happiness in the Next Game",
-      "cover": "https://s.mfcdn.nl/images/poster/8/34/834b6c1c2d1329a3365c220854f24550@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2026
-      },
-      "stats": {
-        "score": 8.8,
-        "rank": 5415
-      }
-    },
-    {
-      "ref": "9yz28",
-      "title": "A Sibling's POV",
-      "cover": "https://s.mfcdn.nl/images/poster/e/48/e48d206438d4675d2754821853fae9f0@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2026
-      },
-      "stats": {
-        "score": 9.63,
-        "rank": 5185
       }
     }
   ],

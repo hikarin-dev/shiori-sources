@@ -3,7 +3,7 @@
 // the client signs each request and decodes each answer itself, so nothing of either is carried here.
 import {
   CATEGORIES, category, compact, defineSource, fail, mergePeople, people, plain, seconds, tag, text,
-  type Chapter, type How, type Item, type Json, type Moved, type Part, type Read, type Status, type TagKind,
+  type Chapter, type Derived, type How, type Item, type Json, type Moved, type Part, type Read, type Status, type TagKind,
 } from '../../lib/index.ts';
 
 const HOME = 'https://mangafire.to';
@@ -120,11 +120,11 @@ function cardOf(t: unknown): Item {
   });
 }
 
-/** The item a title says, as the API gives it today or as a gallery kept it (earlier names too). */
-function itemOf(t: Obj): Item {
-  const ref = str(either(t, 'hid', 'id'));
+/** What a title says, as the API gives it today or as a gallery kept it (earlier names too), by its id (`hid`). A
+ *  field it lacks is left out, its id and its name among them. */
+function derivedOf(t: Obj, hid = str(either(t, 'hid', 'id'))): Derived {
+  const ref = hid;
   const title = text(either(t, 'title', 'name'));
-  if (!ref || !title) return fail('changed', 'a title has no id or no name');
   const altTitles = [...new Set(asList(either(t, 'alt_titles', 'altTitles')).map(text))]
     .filter((alt): alt is string => !!alt && alt !== title).map((alt) => ({ text: alt }));
   // Links: a list of `{ site, url }` today, by the site's key; an object of them by key in the earlier API's.
@@ -139,7 +139,7 @@ function itemOf(t: Obj): Item {
   const score = num(either(rated, 'average')) ?? num(either(t, 'rated_avg', 'rating'));
   const votes = num(either(rated, 'count')) ?? num(t.ratingCount);
   const favourites = num(t.follows), rank = num(t.rank);
-  return compact<Item>({
+  return compact<Derived>({
     ref,
     title,
     altTitles,
@@ -157,8 +157,14 @@ function itemOf(t: Obj): Item {
   });
 }
 
+/** The item a title the API gave says. */
+function itemOf(t: Obj): Item {
+  const item = derivedOf(t);
+  return item.ref && item.title ? item as Item : fail('changed', 'a title has no id or no name');
+}
+
 /** What an item keeps: today's galleries' own shape, the title as the API gave it. */
-const keptOf = (t: Obj): Json => ({ kind: 'title', titleHid: str(either(t, 'hid', 'id'))!, title: t as Json });
+const keptOf = (t: Obj, hid = str(either(t, 'hid', 'id'))): Json => compact({ kind: 'title', titleHid: hid, title: t as Json }) as Json;
 const titled = (t: Obj): Item => ({ ...itemOf(t), extra: keptOf(t) });
 /** The site's language codes a title has chapters in, as it or a gallery kept them. */
 const languagesOf = (t: unknown): string[] => (isObj(t) ? asList(t.languages).filter((x): x is string => typeof x === 'string').map((c) => SITE_CODES[c] ?? c.toLowerCase()) : []);
@@ -266,17 +272,14 @@ function readsOf(address: string): Read | null {
 // ── The calls ──
 
 export default defineSource((h) => {
-  /** One request of the site's API, made by its own client in its page: the decoded body of a 2xx answer. */
+  /** One request of the site's API, made by its own client in its page: the decoded body of a 2xx answer. The site's
+   *  check and its throttle are the manifest's signs, which the library reads before the answer comes here. */
   const api = async (path: string, params: Params = {}): Promise<unknown> => {
     const answer = await h.page('site', 'get', { path, params } as Json);
     if (!isObj(answer) || typeof answer.status !== 'number') return fail('changed', 'the site\'s page answered nothing that can be read');
     const { status, data } = answer;
     if (status >= 200 && status < 300 && data !== null && data !== undefined) return data;
     const said = isObj(data) ? String(either(data, 'error', 'message') ?? '') : typeof data === 'string' ? data.slice(0, 200) : '';
-    if (status === 403 && (/captcha|challenge|verif/i.test(said) || /html/i.test(String(answer.type ?? '')))) {
-      return fail('check', 'the site asks for its check to be passed in its page');
-    }
-    if (status === 429) return fail('throttled', 'the site asks for fewer requests');
     if (status === 404) return fail('not-found', said || 'the site has no such thing');
     return fail('unavailable', `the site's API answered ${status}`);
   };
@@ -412,10 +415,13 @@ export default defineSource((h) => {
       return pages;
     },
 
+    // What a kept title holds (its id where the title or the record keeps it); nothing, where it keeps no title.
     derive: (kept) => {
       const t = isObj(kept) && isObj(kept.title) ? kept.title : null;
-      if (!t || !str(either(t, 'hid', 'id'))) return fail('changed', 'nothing kept to read a title from');
-      return titled(t);
+      if (!t) return null;
+      const hid = str(either(t, 'hid', 'id')) ?? str((kept as Obj).titleHid);
+      const derived = derivedOf(t, hid);
+      return Object.keys(derived).length ? { ...derived, extra: keptOf(t, hid) } : null;
     },
 
     link: linkOf,

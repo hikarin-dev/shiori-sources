@@ -1,20 +1,16 @@
 {
-  "at": "2026-12-12T04:07:11.146Z",
-  "sourceHash": "0abbb81144c616619c9bb947045e5d32889a4e97d6329f60e893170a91098d6c",
-  "requests": 633,
+  "at": "2026-12-12T04:56:04.039Z",
+  "sourceHash": "8b1acbf40e71c1dba897aee4cd37a7e973faa25039b12e1d4a88caeb1d9de821",
+  "requests": 72,
   "hosts": [
-    "count-server.sharethis.com",
-    "fonts.googleapis.com",
-    "fonts.gstatic.com",
     "l1n.mfcdn2.xyz",
     "mangafire.to",
-    "s.mfcdn.nl",
-    "static.cloudflareinsights.com",
-    "whos.amung.us"
+    "s.mfcdn.nl"
   ],
   "cases": {
     "chapters": "same",
     "cover": "same",
+    "derive-no-id": "same",
     "derive-older": "same",
     "derive-today-chapter": "same",
     "derive-today-title": "same",

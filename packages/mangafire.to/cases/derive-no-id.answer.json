@@ -1,0 +1,43 @@
+{
+  "cover": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801.webp",
+  "tags": [
+    {
+      "kind": "genre",
+      "name": "drama"
+    },
+    {
+      "kind": "genre",
+      "name": "romance"
+    }
+  ],
+  "category": "manga",
+  "rating": "suggestive",
+  "status": "completed",
+  "years": {
+    "start": 2023
+  },
+  "extra": {
+    "kind": "title",
+    "title": {
+      "type": "manga",
+      "status": "finished",
+      "contentRating": "suggestive",
+      "poster": {
+        "small": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@100.webp",
+        "medium": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@300.webp",
+        "large": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801.webp"
+      },
+      "year": 2023,
+      "genres": [
+        {
+          "id": 6,
+          "title": "Drama"
+        },
+        {
+          "id": 26,
+          "title": "Romance"
+        }
+      ]
+    }
+  }
+}
