@@ -23,7 +23,14 @@
     "home": "hdoujin.org"
   },
   "hentainexus.com": {
-    "home": "hentainexus.com"
+    "home": "hentainexus.com",
+    "page": {
+      "of": "item",
+      "ref": "12345",
+      "n": 1,
+      "ext": "webp",
+      "key": "hentainexus://12345/1.webp"
+    }
   },
   "hitomi.la": {
     "home": "hitomi.la",
