@@ -11,10 +11,14 @@
       }
     }
   ],
-  "asks": [],
+  "asks": [
+    "get-exhentai-org-50885b6d",
+    "post-exhentai-org-api-php-bd55e8a7"
+  ],
   "proves": [
     "S3.3",
     "S3.4"
   ],
-  "signedIn": true
+  "signedIn": true,
+  "gives": "search.answer.json"
 }

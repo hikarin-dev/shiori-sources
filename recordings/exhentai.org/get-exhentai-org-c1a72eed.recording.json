@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://exhentai.org/?f_search=parody%3A%22pokemon%24%22+artist%3A%22shamashiel%24%22+language%3A%22english%24%22&f_cats=511&f_srdd=2&f_sr=on",
+    "headers": {
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://exhentai.org/?f_search=parody%3A%22pokemon%24%22+artist%3A%22shamashiel%24%22+language%3A%22english%24%22&f_cats=511&f_srdd=2&f_sr=on",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "7244"
+    },
+    "body": "get-exhentai-org-c1a72eed.html"
+  },
+  "at": "2026-12-12T06:09:48.581Z",
+  "signedIn": true
+}

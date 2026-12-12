@@ -2,7 +2,7 @@
 // own page of results read for its galleries' ids and tokens, and their details come from the site's JSON API
 // (`gdata`, 25 galleries a request); a gallery's pages are the links its own pages list (`/s/{page token}/{gid}-{n}`),
 // and a page's picture is the address its viewer page shows. A site's own values (`site`): `home`, its front page;
-// `api`, its API's address; `forums`, where its account is shown (a site with a sign-in only).
+// `api`, its API's address. Neither site says whose account is signed in on a page a source can read (NOTES.md).
 import {
   absolute, all, attr, category, compact, defineSource, fail, first, languageCode, namespaced, parse, people, plain, text,
   type Derived, type How, type Item, type Json, type Page, type Part, type PictureAnswer, type Read, type Tag,
@@ -135,7 +135,6 @@ function viewerOf(html: string | undefined): { src: string; reload?: string } {
 export default defineSource((h, site) => {
   const home = typeof site?.home === 'string' ? site.home : fail('changed', 'the site\'s home isn\'t given');
   const api = typeof site?.api === 'string' ? site.api : fail('changed', 'the site\'s API isn\'t given');
-  const forums = typeof site?.forums === 'string' ? site.forums : undefined;
   const host = new URL(home).hostname;
 
   const ask = async (body: Json): Promise<Obj> => {
@@ -300,16 +299,5 @@ export default defineSource((h, site) => {
       const s = VIEWER.exec(url.pathname);
       return s ? { ref: s[2]!, kept: { ptoken: s[1]!, page: Number(s[3]) } } : null;
     },
-
-    // Who is signed in, by the account's name on the forums' front page; a guest's page names no one.
-    ...(forums ? {
-      account: async () => {
-        const doc = parse((await h.fetch(forums)).text ?? '');
-        const name = text(first(doc, '#userlinks a[href*="showuser="]')?.textContent);
-        if (name) return { name };
-        if (first(doc, '#userlinksguest')) return null;
-        return fail('changed', 'the forums\' page names neither an account nor a guest');
-      },
-    } : {}),
   };
 });

@@ -18,8 +18,20 @@ The family's, listed in full in `families/ehentai/NOTES.md`:
 ## This site
 
 - **Signed in only.** ExHentai answers an empty page to anyone it doesn't let in (JHenTai's "sad panda"): the
-  `sign-in` sign. The account must have access to ExHentai. `account` reads the name from the forums' front page, as
-  Kotatsu does.
+  `sign-in` sign. The account must have access to ExHentai.
+- **No `account`: the site names the account only on its forums, behind a check** (S7.2 `n/a`). Kotatsu reads the
+  name from the forums' front page
+  (https://github.com/KotatsuApp/kotatsu-parsers/blob/4d1e521aef7e4d9f41c65adda5e274509e93807c/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/ExHentaiParser.kt#L342-L354),
+  JHenTai from the member's profile there, `forums.e-hentai.org/index.php?showuser=<member>`
+  (https://github.com/jiangtian616/JHenTai/blob/f6996bb9ef6f18a695c512b58f9d94c757d5ec52/lib/src/network/eh_request.dart#L320-L328,
+  https://github.com/jiangtian616/JHenTai/blob/f6996bb9ef6f18a695c512b58f9d94c757d5ec52/lib/src/utils/eh_spider_parser.dart#L505-L516);
+  Komikku and LANraragi read no name, and Komikku's sign-in watches for Cloudflare's block on the forums
+  (https://github.com/komikku-app/komikku/blob/d8119342ea88d3f6fc3269d6e90460c4c40f1dfc/app/src/main/java/exh/ui/login/EhLoginActivity.kt#L95-L108).
+  Recorded signed in (2026-12-12), the forums' front page answered Shiori Desktop 403, Cloudflare's managed check
+  ("Just a moment..."), which a source never passes. No page of `exhentai.org` names the account: its menu is the
+  site's pages and the account's settings, and a gallery's page carries the member's number for its own scripts
+  (`apiuid`), never a name. So the source can't say whose account is signed in, and offers no `account()`; a signed-in
+  case reads the site as the account sees it all the same.
 - **Signed in by pasting the site's cookies** (auth kind `cookies`, `spec/requests.md` Accounts). The forums' sign-in
   page (`https://forums.e-hentai.org/index.php?act=Login&CODE=00`, JHenTai's `ELogin`) can't be passed in Shiori
   Desktop's window (the owner, 2026-12-12): its Cloudflare check never ends there. The Turnstile widget times out,
@@ -39,8 +51,8 @@ The family's, listed in full in `families/ehentai/NOTES.md`:
   are the first two
   (https://github.com/KotatsuApp/kotatsu-parsers/blob/4d1e521aef7e4d9f41c65adda5e274509e93807c/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/ExHentaiParser.kt#L54).
 
-  They're set for `exhentai.org`, for the site's pages and API, and for `forums.e-hentai.org`, for `account`. They
-  aren't set for all of `e-hentai.org`: that would sign in the `e-hentai.org` package, which is recorded signed out.
+  They're set for `exhentai.org` alone, for the site's pages and API: nothing signed in reads the forums. They aren't
+  set for `e-hentai.org`: that would sign in the `e-hentai.org` package, which is recorded signed out.
   The site's own sign-in page goes back in the moment it can be passed in the window (kind `window`, its `page`
   above); a sign-in is one kind.
 - **Its API** is `https://exhentai.org/api.php` (JHenTai's `EXApi`), sent the session like every request to the site.
@@ -58,9 +70,6 @@ The family's, listed in full in `families/ehentai/NOTES.md`:
 
 ## Open
 
-- **Is the forums' front page challenged too?** The owner saw the check on the sign-in page. If the front page
-  `account` reads is checked as well, then `account` fails as `changed` with the session pasted. The recording of
-  `account` will show whether that happens. If it does, `account` should read the name from a page of `exhentai.org`.
 - **The account's own display settings** (the site's `uconfig`, kept with the account) may shape what a signed-in
   page shows: the list's look, thumbnails' size, the tags' language. The signed-in recordings show the owner's.
   The source must read a gallery list whatever look the account chose, or the notes must say which it needs.

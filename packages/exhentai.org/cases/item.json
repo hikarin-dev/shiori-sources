@@ -6,11 +6,14 @@
       "token": "6ee72704b5"
     }
   ],
-  "asks": [],
+  "asks": [
+    "post-exhentai-org-api-php-33345b47"
+  ],
   "proves": [
     "S3.7",
     "S9.2",
     "S9.5"
   ],
-  "signedIn": true
+  "signedIn": true,
+  "gives": "item.answer.json"
 }
