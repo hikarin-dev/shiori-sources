@@ -14,7 +14,7 @@ import { ownFault, record } from '../record.ts';
 import { ACCOUNT, SESSION } from '../runner/personal.ts';
 import { inputOf, live } from '../release.ts';
 import { DATA, develop, holding, keyKept, signIn, signOut, signedInNow, writeWorking } from '../runner/start.ts';
-import { keepSession, sessionKept } from '../runner/session.ts';
+import { keepSession, sessionKept, sessionNames } from '../runner/session.ts';
 import { recorder } from '../runner/recorder.ts';
 import { LOCAL, keptHeaders, madeUp, nameOf, readAnswer, readCases, spent, writeRecording, type Package } from '../store.ts';
 import { withBrowser } from '../replay/run.ts';
@@ -189,7 +189,8 @@ test('the sign-in opens the source\'s own page on the runner\'s session and ends
     await signIn(pkg, { data, prepare: HIDDEN, timeout: 120_000 });
     assert.deepEqual(site.seen.slice(seen).map((s) => s.path), ['/sign-in']);
     assert.equal(spent(pkg.recordings), used, 'signing in spends nothing of the budget');
-    // Its session is what the window set, by name alone: the visitor's cookie set before isn't it, and no value is written.
+    // Its session is what the window set, by name alone: the visitor's cookie set before isn't it, nor the advert's
+    // counter gone within the day, and no value is written.
     const session = readFileSync(join(data, 'profile', 'source-sessions', 'paged.json'), 'utf8');
     assert.deepEqual(JSON.parse(session), { cookies: [{ domain: 'www.example.org', name: 'signed' }] });
     assert.equal(signedInNow(pkg, { data }), true);
@@ -210,6 +211,32 @@ test('the sign-in opens the source\'s own page on the runner\'s session and ends
     assert.match(site.seen.slice(again).find((s) => s.path === '/reader')!.cookie ?? '', /signed=/, 'put back for the next run');
 
     await assert.rejects(signIn(packageIn(join(base, 'none')), { data, prepare: HIDDEN, timeout: 60_000 }), /no sign-in in a window/);
+  });
+});
+
+test('a window\'s sign-in carried by a cookie every visitor has, which the manifest names (holds): noted as its value changes, and withheld from the cases that run signed out', SLOW, async () => {
+  await withStandIn(async (site, base) => {
+    const data = join(base, 'data');
+    let pkg = packageIn(base, pagedManifest({ auth: { kind: 'window', unlocks: ['adult'], page: 'https://www.example.org/sign-in?visit', cookies: ['example.org'], holds: ['visit'] } }));
+    writeFileSync(join(pkg.dir, 'cases', 'item-signed.json'), JSON.stringify({ call: 'item', args: ['a1'], asks: [], signedIn: true }));
+    pkg = reread(pkg);
+    const o = { data, prepare: STAND_IN, timeout: 120_000 };
+    // A visitor's cookie first; signing in changes its value, and sets the advert's counter.
+    await develop(pkg, 'record', pkg.cases.filter((c) => c.name === 'pages-a1'), o);
+    await signIn(pkg, { data, prepare: HIDDEN, timeout: 120_000 });
+    assert.match(site.seen.find((s) => s.path === '/sign-in?visit')!.cookie ?? '', /visit=/, 'the window opened with the visitor\'s cookie');
+    assert.deepEqual(JSON.parse(readFileSync(join(data, 'profile', 'source-sessions', 'paged.json'), 'utf8')), { cookies: [{ domain: 'www.example.org', name: 'visit' }] });
+    assert.equal(signedInNow(pkg, { data }), true);
+    const now = site.seen.length;
+    await develop({ ...pkg, recordings: join(base, 'again') }, 'record', pkg.cases.filter((c) => c.name === 'pages-a1' || c.name === 'item-signed'), o);
+    const run = site.seen.slice(now);
+    assert.ok(run.find((s) => s.path === '/reader')!.cookie?.includes(`visit=${site.state.member}`), 'the signed-in case\'s page carried the member\'s value');
+    assert.ok(!run.find((s) => s.path === '/pages/a1')!.cookie?.includes(site.state.member), 'the signed-out case\'s request did not');
+    assert.match(run.find((s) => s.path === '/pages/a1')!.cookie ?? '', /counter=/, 'what doesn\'t carry the sign-in still goes');
+    assert.equal(existsSync(join(data, 'profile', 'source-sessions', 'paged.held')), false, 'nothing left held');
+    const again = site.seen.length;
+    await develop({ ...pkg, recordings: join(base, 'third') }, 'record', pkg.cases.filter((c) => c.name === 'item-signed'), o);
+    assert.ok(site.seen.slice(again).find((s) => s.path === '/reader')!.cookie?.includes(`visit=${site.state.member}`), 'put back for the next run');
   });
 });
 
@@ -461,10 +488,16 @@ test('a sign-in in a window is known by the cookies it set, by name alone, still
     put.run('.example.org', 'pass', 'made-up-3', 1, at(now - 1000));
     db.close();
     assert.equal(sessionKept(profile, 'paged', now), false, 'no sign-in yet');
-    keepSession(profile, 'paged', [{ domain: 'www.example.org', name: 'visit' }], [{ domain: 'www.example.org', name: 'visit' }, { domain: '.example.org', name: 'member' }]);
+    // As the window saw them: a digest of each value, and its expiry (seconds).
+    const cookie = (domain: string, name: string, digest: string, expires = now / 1000 + 30 * 86_400) => ({ domain, name, digest, expires });
+    const visit = cookie('www.example.org', 'visit', 'v1');
+    keepSession(profile, 'paged', [visit], [visit, cookie('.example.org', 'member', 'm1'), cookie('.example.org', 'counter', 'c1', now / 1000 + 600)], { now: now / 1000 });
+    assert.deepEqual(sessionNames(profile, 'paged'), [{ domain: '.example.org', name: 'member' }], 'what the window set to last: not the visitor\'s cookie before it, nor one gone within the day');
     assert.equal(readFileSync(join(profile, 'source-sessions', 'paged.json'), 'utf8').includes('made-up'), false, 'no value is written');
-    assert.equal(sessionKept(profile, 'paged', now), true, 'what the window set is there, and the visitor\'s cookie before it isn\'t the session');
-    keepSession(profile, 'paged', [], [{ domain: '.example.org', name: 'member' }, { domain: '.example.org', name: 'pass' }]);
+    assert.equal(sessionKept(profile, 'paged', now), true, 'what the window set is there');
+    keepSession(profile, 'paged', [visit], [{ ...visit, digest: 'v2' }], { holds: ['visit'], now: now / 1000 });
+    assert.deepEqual(sessionNames(profile, 'paged'), [{ domain: 'www.example.org', name: 'visit' }], 'the cookie the manifest names, there before and changed');
+    keepSession(profile, 'paged', [], [cookie('.example.org', 'member', 'm1'), cookie('.example.org', 'pass', 'p1')], { now: now / 1000 });
     assert.equal(sessionKept(profile, 'paged', now), false, 'one of them has expired');
     keepSession(profile, 'paged', [], []);
     assert.equal(existsSync(join(profile, 'source-sessions', 'paged.json')), false, 'a window closed with nothing set keeps no session');
