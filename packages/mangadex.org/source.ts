@@ -2,7 +2,7 @@
 // the site's public JSON API; pages come from the MangaDex@Home node the API names for each chapter.
 import {
   chapterNumber, compact, defineSource, fail, languageCode, lines, mergePeople, people, plain, seconds, status, tag, text,
-  type Chapter, type How, type Item, type Json, type Part, type PictureAnswer, type Read,
+  type Chapter, type Derived, type How, type Item, type Json, type Part, type PictureAnswer, type Read,
 } from '../../lib/index.ts';
 
 const API = 'https://api.mangadex.org';
@@ -126,8 +126,9 @@ function mangaOf(entity: unknown): Manga {
   });
 }
 
-/** The item a kept title says, with no request: an item's own `extra.manga` and today's galleries' alike. */
-function itemOf(m: Manga): Item {
+/** What a kept title says, with no request: an item's own `extra.manga` and today's galleries' alike. A field it
+ *  lacks is left out, its id and its name among them. */
+function derivedOf(m: Manga): Derived {
   const title: Record<string, string> = {};
   let bare: string | undefined;
   for (const [code, value] of Object.entries(isObj(m.title) ? m.title : {})) {
@@ -159,14 +160,12 @@ function itemOf(m: Manga): Item {
   const has = (name: string) => tags.some((t) => t.name === name);
   const category = has('doujinshi') ? 'doujinshi'
     : m.originalLanguage === 'ja' ? 'manga' : m.originalLanguage === 'ko' ? 'manhwa' : m.originalLanguage === 'zh' || m.originalLanguage === 'zh-hk' ? 'manhua' : undefined;
-  const titled = Object.keys(title).length ? title : bare;
-  if (!titled) return fail('changed', 'a title has no name');
-  return compact<Item>({
+  return compact<Derived>({
     ref: m.id,
-    title: titled,
+    title: Object.keys(title).length ? title : bare,
     altTitles,
     description: Object.keys(description).length ? description : undefined,
-    cover: m.cover ? `${UPLOADS}/covers/${m.id}/${m.cover}` : undefined,
+    cover: m.cover && m.id ? `${UPLOADS}/covers/${m.id}/${m.cover}` : undefined,
     people: mergePeople(people(names(m.authors), ['story']), people(names(m.artists), ['art'])),
     tags,
     category,
@@ -179,7 +178,13 @@ function itemOf(m: Manga): Item {
   });
 }
 
-const kept = (m: Manga): Json => ({ kind: 'title', mangaId: m.id, manga: m as unknown as Json });
+/** The item a title read from the API says. */
+function itemOf(m: Manga): Item {
+  const item = derivedOf(m);
+  return item.title ? item as Item : fail('changed', 'a title has no name');
+}
+
+const kept = (m: Manga): Json => compact({ kind: 'title', mangaId: m.id, manga: m as unknown as Json });
 
 // ── A chapter ──
 
@@ -386,11 +391,14 @@ export default defineSource((h) => {
       }
     },
 
+    // What a kept title holds; nothing, where it keeps no title this source can read.
     derive: (had) => {
       const m = isObj(had) && isObj(had.manga) ? had.manga : null;
-      if (!m || typeof m.id !== 'string') return fail('changed', 'nothing kept to read a title from');
-      const manga = { ...m, id: m.id.toLowerCase() } as unknown as Manga;
-      return { ...itemOf(manga), extra: kept(manga) };
+      if (!m) return null;
+      const { id, ...rest } = m;
+      const manga = (str(id) ? { ...m, id: String(id).toLowerCase() } : rest) as unknown as Manga;
+      const derived = derivedOf(manga);
+      return Object.keys(derived).length ? { ...derived, extra: kept(manga) } : null;
     },
 
     reads: (link): Read | null => {
