@@ -1,0 +1,11 @@
+{
+  "call": "reads",
+  "args": [
+    "https://www.nhentai.net/g/705079"
+  ],
+  "asks": [],
+  "proves": [
+    "S1.15"
+  ],
+  "gives": "reads-www.answer.json"
+}

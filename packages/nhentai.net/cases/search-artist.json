@@ -1,0 +1,22 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "people": [
+        {
+          "name": "araburu kumaneko",
+          "role": "art"
+        }
+      ]
+    }
+  ],
+  "asks": [
+    "get-nhentai-net-api-v2-search-62cacd06"
+  ],
+  "proves": [
+    "S3.5"
+  ],
+  "gives": "search-artist.answer.json"
+}

@@ -1,0 +1,14 @@
+{
+  "call": "thumbs",
+  "args": [
+    "705079",
+    null
+  ],
+  "asks": [
+    "get-nhentai-net-api-v2-galleries-705079-75038f47"
+  ],
+  "proves": [
+    "S3.10"
+  ],
+  "gives": "thumbs.answer.json"
+}

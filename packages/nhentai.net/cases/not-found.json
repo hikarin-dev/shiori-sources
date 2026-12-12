@@ -1,0 +1,10 @@
+{
+  "call": "item",
+  "args": [
+    "999999999"
+  ],
+  "asks": [
+    "get-nhentai-net-api-v2-galleries-999999999-91eaccf9"
+  ],
+  "throws": "not-found"
+}

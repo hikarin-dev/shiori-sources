@@ -1,0 +1,17 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "language": "ja"
+    }
+  ],
+  "asks": [
+    "get-nhentai-net-api-v2-search-4f69fda2"
+  ],
+  "proves": [
+    "S3.5"
+  ],
+  "gives": "search-language.answer.json"
+}
