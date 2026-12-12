@@ -3628,7 +3628,7 @@
       "counts": {
         "pages": 1277
       },
-      "uploader": "178020116027@163.com",
+      "uploader": "uploader@example.invalid",
       "extra": {
         "token": "7adc05380a"
       }
@@ -4977,7 +4977,7 @@
       "counts": {
         "pages": 1853
       },
-      "uploader": "178020116027@163.com",
+      "uploader": "uploader@example.invalid",
       "extra": {
         "token": "7e32db9d32"
       }
@@ -6050,7 +6050,7 @@
       "counts": {
         "pages": 1183
       },
-      "uploader": "178020116027@163.com",
+      "uploader": "uploader@example.invalid",
       "extra": {
         "token": "08fff8c6a3"
       }
