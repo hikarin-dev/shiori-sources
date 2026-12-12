@@ -137,8 +137,9 @@ Points:
 - `thumbs` answers a part of a work's page thumbnails, a part being what one request of the site
   gives. A thumbnail may be a piece of a sheet that holds several, and the library cuts it out.
 - `archive` answers the address of one file holding the whole work. The library fetches it with
-  progress, within a size limit, and reads the pages out of it in the order of their names. The
-  source makes whatever request yields that address itself.
+  progress, within a size limit, and reads its pictures out of it as the pages, in the order of
+  their names; anything else in it is skipped ([host.md](host.md), L5.4). The source makes
+  whatever request yields that address itself.
 
 Points:
 

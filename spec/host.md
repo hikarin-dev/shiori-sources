@@ -69,7 +69,9 @@ A source answers `pages` and pictures. Everything around them is here.
   by `pages`, nearest the chapter being read first, a failing chapter skipped. It stops if the
   series is deleted.
 - **L5.4 An archive** is fetched with progress and unpacked here. Its pages are its pictures in
-  the natural order of their names, and their number must be the work's page count.
+  the natural order of their names, numbered from 1 in that order, and their number must be the
+  work's page count. An entry is a picture by its bytes (L4.1). Anything else in it (a
+  `meta.json` beside `1.webp`, a text file, a folder) is skipped, and takes no number.
 - **L5.5 A locked chapter is never asked for.**
 - **L5.6 Details that cost a request a card** are asked after the cards are shown, and filled in
   where the cards are.
