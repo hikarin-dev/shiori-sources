@@ -339,6 +339,9 @@ interface Continuity {
     lists that series once, for the move alone, with `languages` set to that one language (S2.5),
     and keeps nothing of that list but the ref the match finds. A language `languages` doesn't
     offer can't be listed, and its gallery stays.
+  - A gallery waiting on a match is settled before anything asks for its pages, since its older
+    ref may no longer answer. Where it's opened or downloaded before its series is next listed,
+    the library lists that series and matches first, then asks `pages` by the ref it then has.
   - A gallery that nothing matches stays as it is, and so does one whose match already has a
     gallery, its own or one moved before it. Nothing is ever made a second time.
 
