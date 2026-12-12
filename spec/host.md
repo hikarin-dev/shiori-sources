@@ -236,8 +236,8 @@ runner, started for development.**
   into; or, for a key, a small window the key is typed or pasted into. The key is kept
   encrypted in the runner's data folder, handed only to the cases that run signed in, and never
   shown, printed or written as itself; pasted cookies are kept as the app keeps them (encrypted,
-  set on the runner's session for each run), and never shown, printed or written as themselves
-  either. Signing out removes them.
+  set on the runner's session while a case that runs signed in runs, as the key is handed only
+  to those), and never shown, printed or written as themselves either. Signing out removes them.
 - It refuses to start for a build whose budget of live requests is spent, or beside an app that
   isn't built.
 - It chooses no settings yet. A case that names settings is asked there once a host lets a

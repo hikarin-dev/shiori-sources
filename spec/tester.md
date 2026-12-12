@@ -140,7 +140,9 @@ interface Case {
     that weren't there before it opened; all of them there, where it set none new) in its data
     folder. The source has a session while each is still in the runner's profile and unexpired.
   - **Pasted cookies are kept as a key is,** encrypted in the runner's profile, and set on its
-    session for each run. The source has a session while they're kept.
+    session while a case that runs signed in runs: a case that doesn't runs without them (and
+    without whatever the site set under their names), as it runs without the key. The source has
+    a session while they're kept.
   - **The runner's profile is the user's, not a checkout's** ([host.md](host.md), Where
     development runs): the key and the session are kept once for every worktree.
 - A family's cases run for each of its sites, with that site's values put in, each as the site

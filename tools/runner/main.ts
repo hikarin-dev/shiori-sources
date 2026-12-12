@@ -10,8 +10,9 @@
 // touched; a key the owner entered is kept there too, encrypted (key.ts), and handed to the cases that run signed in
 // and to no other. Nothing is shown: every window is hidden, but the sign-in window a job of `sign-in` opens for the
 // owner (the site's page, the app's window its cookies are pasted in, or the window a key is entered in). Cookies
-// pasted there are kept encrypted in the data folder as the app keeps them, and set on the session for each run. The
-// values of the cookies a sign-in kept are read for the recorder alone, which stands in for them.
+// pasted there are kept encrypted in the data folder as the app keeps them, and set on the session for each run while
+// a case that runs signed in runs: a case that doesn't runs without them, as it runs without the key. The values of
+// the cookies a sign-in kept are read for the recorder alone, which stands in for them.
 // It ends once its job is done, or as soon as the process that started it is gone.
 import { app, BrowserWindow, ipcMain, net, protocol, safeStorage, session, type IpcMainInvokeEvent } from 'electron';
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -23,7 +24,7 @@ import { pathToFileURL } from 'node:url';
 import { builtSite } from '../../../build/built.mjs';
 import { pastedRestorer, prepareSession, signInWindows } from '../../../desktop/source-sign-in.js';
 import { KEYS, PASTED, hasPasted, pastedCookies, sourceKeys } from '../../../desktop/source-library/keys.ts';
-import { readInstalled, windowSignIn, type Installed } from '../../../desktop/source-library/packages.ts';
+import { pastedSignIn, readInstalled, windowSignIn, type Installed } from '../../../desktop/source-library/packages.ts';
 import { onSession } from '../../../desktop/source-library/sender.ts';
 import { sitePages } from '../../../desktop/source-library/site-pages.ts';
 import { sourceLibrary } from '../../../desktop/source-library/surface.ts';
@@ -104,11 +105,25 @@ app.whenReady().then(async () => {
   // The values of the cookies the source's sign-in kept (pasted, or set in its window), read here alone, for the
   // recorder to stand in for wherever the run meets them.
   const noted = sessionNames(job.profile, job.id);
-  const values = [...Object.values(await pasted.get(job.id) ?? {}),
+  const kept = await pasted.get(job.id);
+  const values = [...Object.values(kept ?? {}),
     ...(noted.length ? (await sources.cookies.get({})).filter((c) => noted.some((n) => n.domain === c.domain && n.name === c.name)).map((c) => c.value) : [])];
   const recording = recorder({ mode: job.mode, dir: job.recordings, pictures: job.pictures, manifest: job.manifest, real: (channel) => own.get(channel)!, session: values });
   // The case running: the key goes only to one that runs signed in.
   let current: Case | null = null;
+  // So do the pasted cookies: set on the session as the package was read, they're taken off it for a case that runs
+  // signed out (and whatever the site set under their names with them), and put back, as the app sets them, for one
+  // that runs signed in.
+  const pastes = pastedSignIn(job.manifest);
+  const pastedFor = async (c: Case) => {
+    if (!pastes || !kept) return;
+    for (const domain of pastes.cookies) {
+      for (const name of pastes.asks) {
+        for (const cookie of await sources.cookies.get({ url: `https://${domain}/`, name })) await sources.cookies.remove(`https://${(cookie.domain ?? domain).replace(/^\./, '')}${cookie.path ?? '/'}`, name);
+        if (c.signedIn) await sources.cookies.set({ url: `https://${domain}/`, domain, path: '/', name, value: kept[name]!, secure: true, httpOnly: true });
+      }
+    }
+  };
   let pages = null as ReturnType<typeof sitePages> | null;
   sourceLibrary({
     ipc: { handle: (channel: string, handler: Handler) => {
@@ -143,6 +158,7 @@ app.whenReady().then(async () => {
     await contents.executeJavaScript('shioriDevelop.ready()');
     for (const c of job.cases) {
       current = c;
+      await pastedFor(c);
       // (A signed-in case that says whose account it is teaches the recorder what is the owner's: record.ts runs it first.)
       recording.begin(!!c.signedIn, job.mode === 'record' && !!c.signedIn && c.call === 'account');
       const out = await contents.executeJavaScript(`shioriDevelop.run(${JSON.stringify(job.id)}, ${JSON.stringify({ call: c.call, args: c.args })})`) as Pick<Ran, 'value' | 'error'>;

@@ -306,7 +306,7 @@ export default defineSource((h, site) => ({ ...paged(h, site), account: async ()
 } }));
 `;
 
-test('the owner\'s pasted cookies: kept encrypted, set on the runner\'s session for each run and carried by every request on it, written nowhere as themselves, standing in wherever a run meets them, and removed by signing out', SLOW, async () => {
+test('the owner\'s pasted cookies: kept encrypted, set on the runner\'s session for the cases that run signed in and carried by their requests (and by no other case\'s), written nowhere as themselves, standing in wherever a run meets them, and removed by signing out', SLOW, async () => {
   await withStandIn(async (site, base) => {
     const data = join(base, 'data');
     const o = { data, prepare: STAND_IN, timeout: 120_000 };
@@ -351,9 +351,13 @@ test('the owner\'s pasted cookies: kept encrypted, set on the runner\'s session 
     assert.notDeepEqual(whoIn, whoOut);
     assert.equal(readAnswer(join(pkg.dir, 'cases'), pkg.cases.find((c) => c.name === 'account-signed-out')!.gives!), null);
 
-    // Live, the same; what it writes holds neither. Replay finds its own.
+    // Live, the same; what it writes holds neither. Replay finds its own. The case that runs signed out runs without
+    // them, as it would without a key, so it's the same as recorded before pasting.
+    const live0 = site.seen.length;
     const ran = await live(pkg, [], o);
     assert.equal(ran.record.cases.account, 'same');
+    assert.equal(ran.record.cases['account-signed-out'], 'same');
+    assert.deepEqual(site.seen.slice(live0).filter((s) => s.path === '/whoami').map((s) => !!s.cookie?.includes(`member=${member}`)).sort(), [false, true]);
     assert.ok(!readFileSync(join(pkg.dir, 'live.json'), 'latin1').includes(pass));
     assert.deepEqual(holdingThem(), [], 'nor after its runs');
     const replayed = await withBrowser(async (run) => run(await inputOf(pkg)));
