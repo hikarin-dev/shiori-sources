@@ -20,7 +20,14 @@
     }
   },
   "hdoujin.org": {
-    "home": "hdoujin.org"
+    "home": "hdoujin.org",
+    "page": {
+      "of": "item",
+      "ref": "34567",
+      "n": 1,
+      "ext": "webp",
+      "key": "hdoujin://34567/1.webp"
+    }
   },
   "hentainexus.com": {
     "home": "hentainexus.com",
@@ -81,7 +88,14 @@
     }
   },
   "niyaniya.moe": {
-    "home": "niyaniya.moe"
+    "home": "niyaniya.moe",
+    "page": {
+      "of": "item",
+      "ref": "34567",
+      "n": 1,
+      "ext": "webp",
+      "key": "niyaniya://34567/1.webp"
+    }
   },
   "omegascans.org": {
     "home": "omegascans.org",
