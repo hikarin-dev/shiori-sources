@@ -2,17 +2,17 @@
 // package goes through here, so there is one way to ask a site (the host's runner, started for development:
 // counted, at the source's pace) and one way a case is run.
 import { join } from 'node:path';
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { ROOT, bootScript, sourceScript } from './build.ts';
 import { caseFaults } from './cases.ts';
 import { points, signInWait } from './checks.ts';
 import { manifestFaults, type Json } from './host.ts';
-import { lintPackage } from './lint.ts';
+import { lintPackage, lintSite } from './lint.ts';
 import { awaySaid, examine, live, release, reportOf, stops } from './release.ts';
 import { record } from './record.ts';
 import { scaffold } from './scaffold.ts';
-import { LIVE_REQUESTS, budget, readAnswer, readExchanges, readPackage, readRecordings, recordingsDir, spent, type Package } from './store.ts';
-import { signIn, signOut } from './runner/start.ts';
+import { LIVE_REQUESTS, budget, packageDir, readAnswer, readExchanges, readPackage, readRecordings, recordingsDir, spent, type Package } from './store.ts';
+import { notSignedIn, signIn, signOut } from './runner/start.ts';
 import { withBrowser } from './replay/run.ts';
 import { PICTURE_AWAY, picturesAway, type Case, type Input, type Ran } from './replay/shapes.ts';
 
@@ -24,7 +24,8 @@ const USAGE = `npm run sources -- <command>
                         rest is asked once, recorded and counted (${LIVE_REQUESTS} live requests for a build). Writes
                         each case's \`asks\` and the answer it gave, for the author to read and accept.
   replay <id>           run every case from the recordings, offline, and say what fails.
-  lint <id>             read the package's files and say what breaks a rule.
+  lint <id|family>      read the package's files (a site's family's too) and say what breaks a rule; by a family's
+                        name, its folder's alone.
   check <id>            the type check, the lint, replay and the tester's own checks: one verdict per point.
   live <id> [case…]     ask the real site for every case afresh, in the host's runner (counted), and write
                         live.json. With cases named, ask those alone again and put their verdicts into the
@@ -71,10 +72,11 @@ async function replay(id: string): Promise<number> {
   const pkg = readPackage(id);
   if (!pkg.cases.length) throw new Error('the package has no case yet');
   const away = picturesAway(pkg.cases, readRecordings(pkg.recordings, pkg.pictures));
-  const out = await withBrowser(async (run) => run(await input(pkg, pkg.cases.filter((c) => !away.includes(c.name)))));
+  const out = await withBrowser(async (run) => run(await input(pkg, pkg.cases.filter((c) => !away.includes(c.name) && !pkg.unrecorded?.includes(c.name)))));
   if (out.failed) throw new Error(out.failed);
   const passed = out.ran.map((ran) => tell(pkg, pkg.cases.find((c) => c.name === ran.name)!, ran));
   for (const name of away) console.log(`untested  ${name}: ${PICTURE_AWAY}. Record it again to have it (npm run sources -- record ${id} ${name})`);
+  for (const name of pkg.unrecorded ?? []) console.log(`untested  ${name}: its family's case, not yet recorded for this site (npm run sources -- record ${id} ${name})`);
   for (const line of out.said) console.log(`      the page said: ${line}`);
   console.log(`${passed.filter(Boolean).length} of ${passed.length} cases pass.${away.length ? ` ${away.length} untested: ${PICTURE_AWAY}.` : ''}`);
   return passed.every(Boolean) ? 0 : 1;
@@ -89,8 +91,12 @@ function made(id: string, flags: string[]): number {
   return 0;
 }
 
+// A package's lint, its family's folder's with it; or, by a family's name, that folder's alone.
 function linted(id: string): number {
-  const found = lintPackage(readPackage(id).dir);
+  const family = join(ROOT, 'families', id);
+  const found = !existsSync(join(packageDir(id), 'manifest.json')) && existsSync(join(family, 'family.json'))
+    ? lintPackage(family).map((f) => ({ ...f, file: `families/${id}/${f.file}` }))
+    : lintSite(readPackage(id).dir);
   for (const f of found) console.log(`${f.review ? 'carries' : 'FAIL'}  ${f.point}  ${f.file}${f.line ? `:${f.line}` : ''}  ${f.says}`);
   console.log(found.length ? `${found.filter((f) => !f.review).length} to fix, ${found.filter((f) => f.review).length} carried from the site, listed.` : 'The lint finds nothing.');
   return found.some((f) => !f.review) ? 1 : 0;
@@ -127,9 +133,9 @@ async function ranLive(id: string, names: string[]): Promise<number> {
   return Object.values(record.cases).every((verdict) => verdict === 'same') ? 0 : 1;
 }
 
-// The cases a run left out, since they run signed in and the owner hasn't entered the key.
+// The cases a run left out, since they run signed in and the owner hasn't signed in: no key entered, or no session.
 function waitingFor(pkg: Package, names: string[] | undefined): void {
-  if (names?.length) console.log(`NOT ASKED  ${names.join(', ')}: ${names.length === 1 ? 'it runs' : 'they run'} signed in, and the owner hasn't entered the key yet (npm run sources -- sign-in ${pkg.id}).`);
+  if (names?.length) console.log(`NOT ASKED  ${names.join(', ')}: ${names.length === 1 ? 'it runs' : 'they run'} signed in, and ${notSignedIn(pkg.manifest)} (npm run sources -- sign-in ${pkg.id}).`);
 }
 
 async function signedIn(id: string): Promise<number> {

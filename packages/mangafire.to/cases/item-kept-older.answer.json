@@ -1,0 +1,607 @@
+{
+  "ref": "29rn4",
+  "title": "Firefly Wedding",
+  "altTitles": [
+    {
+      "text": "Hotaru no Yomeiri"
+    },
+    {
+      "text": "ホタルの嫁入り"
+    },
+    {
+      "text": "Matrimonio de luciérnagas"
+    },
+    {
+      "text": "Весілля світлячків"
+    },
+    {
+      "text": "Đám cưới đom đóm"
+    },
+    {
+      "text": "जुनकिरी को विवाह"
+    },
+    {
+      "text": "萤火虫之婚"
+    },
+    {
+      "text": "螢火蟲之婚"
+    },
+    {
+      "text": "วิวาห์แห่งหิ่งห้อย"
+    },
+    {
+      "text": "반딧불이의 혼례"
+    },
+    {
+      "text": "Zaślubiny świetlików"
+    },
+    {
+      "text": "Casamento dos Vaga-lumes"
+    },
+    {
+      "text": "Đám cưới của đom đóm"
+    },
+    {
+      "text": "La boda de las luciérnagas"
+    },
+    {
+      "text": "Les noces des lucioles"
+    },
+    {
+      "text": "Свадьба светлячков"
+    },
+    {
+      "text": "螢火蟲的出嫁"
+    }
+  ],
+  "description": "A romance story set in the Meiji era. Born into a prestigious family and blessed with good looks, Satoko is said to have a short life expectancy. But suddenly, her life is targeted by a mysterious killer...?! In order to survive on the spot, Satoko makes a \"proposal\" for the killer...?!\n\n---\nOn the surface, Satoko has it all she’s beautiful, the daughter of a nobleman, and at a prime age for marriage. Unfortunately, she is also quite ill and only has a short time left to live. Before she can secure a marriage that will redeem her worth in her family’s eyes, she finds herself the target of the mysterious assassin Shinpei, and her plans are put in jeopardy. In order to save herself, she makes a desperate proposal of marriage! When it comes to love, however, Shinpei takes “until death do we part” seriously.\n\n---\nAlt. Official English: Viz",
+  "cover": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801.webp",
+  "people": [
+    {
+      "name": "TACHIBANA Oreco",
+      "roles": [
+        "story",
+        "art"
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "kind": "genre",
+      "name": "drama"
+    },
+    {
+      "kind": "genre",
+      "name": "romance"
+    },
+    {
+      "kind": "genre",
+      "name": "psychological"
+    },
+    {
+      "kind": "genre",
+      "name": "historical"
+    },
+    {
+      "kind": "genre",
+      "name": "tragedy"
+    },
+    {
+      "kind": "genre",
+      "name": "mature"
+    },
+    {
+      "kind": "theme",
+      "name": "survival"
+    },
+    {
+      "kind": "theme",
+      "name": "zombies"
+    },
+    {
+      "kind": "demographic",
+      "name": "shoujo"
+    },
+    {
+      "kind": "demographic",
+      "name": "josei"
+    },
+    {
+      "kind": "format",
+      "name": "award winning"
+    },
+    {
+      "kind": "tag",
+      "name": "marriage"
+    },
+    {
+      "kind": "tag",
+      "name": "separation"
+    },
+    {
+      "kind": "tag",
+      "name": "yandere"
+    },
+    {
+      "kind": "tag",
+      "name": "love triangle"
+    },
+    {
+      "kind": "tag",
+      "name": "violence"
+    },
+    {
+      "kind": "tag",
+      "name": "stepmother"
+    },
+    {
+      "kind": "tag",
+      "name": "beautiful female lead"
+    },
+    {
+      "kind": "tag",
+      "name": "male lead falls in love first"
+    },
+    {
+      "kind": "tag",
+      "name": "noble female lead"
+    },
+    {
+      "kind": "tag",
+      "name": "yandere male lead"
+    },
+    {
+      "kind": "tag",
+      "name": "protagonist strong from the start"
+    },
+    {
+      "kind": "tag",
+      "name": "older male younger female"
+    },
+    {
+      "kind": "tag",
+      "name": "female protagonist"
+    },
+    {
+      "kind": "tag",
+      "name": "obsessive male lead"
+    },
+    {
+      "kind": "tag",
+      "name": "strong male lead"
+    },
+    {
+      "kind": "tag",
+      "name": "nudity"
+    },
+    {
+      "kind": "tag",
+      "name": "attempted rape"
+    },
+    {
+      "kind": "tag",
+      "name": "scary male lead"
+    },
+    {
+      "kind": "tag",
+      "name": "protective male lead"
+    },
+    {
+      "kind": "tag",
+      "name": "crazy male lead"
+    },
+    {
+      "kind": "tag",
+      "name": "assassins"
+    },
+    {
+      "kind": "tag",
+      "name": "nobility"
+    },
+    {
+      "kind": "tag",
+      "name": "murder"
+    },
+    {
+      "kind": "tag",
+      "name": "young female lead"
+    },
+    {
+      "kind": "tag",
+      "name": "emotionally strong female lead"
+    },
+    {
+      "kind": "tag",
+      "name": "kidnapping"
+    },
+    {
+      "kind": "tag",
+      "name": "sickly character"
+    },
+    {
+      "kind": "tag",
+      "name": "disability"
+    },
+    {
+      "kind": "tag",
+      "name": "attempted suicide"
+    },
+    {
+      "kind": "tag",
+      "name": "19th century"
+    },
+    {
+      "kind": "tag",
+      "name": "ojou-sama"
+    },
+    {
+      "kind": "tag",
+      "name": "rich female lead"
+    },
+    {
+      "kind": "tag",
+      "name": "social gap"
+    },
+    {
+      "kind": "tag",
+      "name": "meiji era"
+    },
+    {
+      "kind": "tag",
+      "name": "red-light district"
+    },
+    {
+      "kind": "tag",
+      "name": "noble-commoner relationship"
+    },
+    {
+      "kind": "tag",
+      "name": "sickly female lead"
+    },
+    {
+      "kind": "tag",
+      "name": "sick protagonist"
+    }
+  ],
+  "category": "manga",
+  "rating": "suggestive",
+  "status": "completed",
+  "years": {
+    "start": 2023
+  },
+  "links": [
+    {
+      "site": "MyAnimeList",
+      "url": "https://myanimelist.net/manga/154679"
+    },
+    {
+      "site": "AniList",
+      "url": "https://anilist.co/manga/159142"
+    },
+    {
+      "site": "MangaUpdates",
+      "url": "https://mangaupdates.com/series/a6lgb40"
+    },
+    {
+      "site": "MangaDex",
+      "url": "https://mangadex.org/title/c6dc99d1-4b39-4a7e-bfda-ad66fdff235f"
+    },
+    {
+      "site": "MangaBaka",
+      "url": "https://mangabaka.org/2143"
+    }
+  ],
+  "stats": {
+    "score": 9.3,
+    "votes": 454,
+    "favourites": 11992,
+    "rank": 26
+  },
+  "extra": {
+    "kind": "title",
+    "titleHid": "29rn4",
+    "title": {
+      "alt_titles": [
+        "Hotaru no Yomeiri",
+        "ホタルの嫁入り",
+        "Matrimonio de luciérnagas",
+        "Весілля світлячків",
+        "Đám cưới đom đóm",
+        "जुनकिरी को विवाह",
+        "萤火虫之婚",
+        "螢火蟲之婚",
+        "วิวาห์แห่งหิ่งห้อย",
+        "반딧불이의 혼례",
+        "Zaślubiny świetlików",
+        "Casamento dos Vaga-lumes",
+        "Đám cưới của đom đóm",
+        "La boda de las luciérnagas",
+        "Les noces des lucioles",
+        "Свадьба светлячков",
+        "螢火蟲的出嫁"
+      ],
+      "anilist_id": "159142",
+      "artists": [
+        {
+          "id": 292507,
+          "name": "Tachibana Oreco"
+        }
+      ],
+      "authors": [
+        {
+          "id": 146486,
+          "name": "TACHIBANA Oreco"
+        }
+      ],
+      "chapter_updated_at": 1796177715,
+      "content_rating": "suggestive",
+      "demographics": [
+        {
+          "id": 268917,
+          "name": "Shoujo"
+        },
+        {
+          "id": 268919,
+          "name": "Josei"
+        }
+      ],
+      "follows": 11992,
+      "formats": [
+        {
+          "id": 268972,
+          "name": "Award Winning"
+        }
+      ],
+      "genres": [
+        {
+          "id": 6,
+          "name": "Drama"
+        },
+        {
+          "id": 26,
+          "name": "Romance"
+        },
+        {
+          "id": 536,
+          "name": "Psychological"
+        },
+        {
+          "id": 268922,
+          "name": "Historical"
+        },
+        {
+          "id": 268927,
+          "name": "Tragedy"
+        },
+        {
+          "id": 268931,
+          "name": "Mature"
+        }
+      ],
+      "has_volumes": true,
+      "id": "29rn4",
+      "languages": [
+        "en",
+        "es-la",
+        "ja",
+        "pt-br"
+      ],
+      "latest_chapter": 79.6,
+      "links": [
+        {
+          "host": "myanimelist.net",
+          "name": "MyAnimeList",
+          "site": "mal",
+          "url": "https://myanimelist.net/manga/154679"
+        },
+        {
+          "host": "anilist.co",
+          "name": "AniList",
+          "site": "al",
+          "url": "https://anilist.co/manga/159142"
+        },
+        {
+          "host": "mangaupdates.com",
+          "name": "MangaUpdates",
+          "site": "mu",
+          "url": "https://mangaupdates.com/series/a6lgb40"
+        },
+        {
+          "host": "mangadex.org",
+          "name": "MangaDex",
+          "site": "md",
+          "url": "https://mangadex.org/title/c6dc99d1-4b39-4a7e-bfda-ad66fdff235f"
+        },
+        {
+          "host": "mangabaka.org",
+          "name": "MangaBaka",
+          "site": "mb",
+          "url": "https://mangabaka.org/2143"
+        }
+      ],
+      "mal_id": "154679",
+      "poster": {
+        "large": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801.webp",
+        "medium": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@300.webp",
+        "small": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@100.webp"
+      },
+      "rank": 26,
+      "rated_avg": 9.3,
+      "rating": {
+        "average": 9.3,
+        "count": 454
+      },
+      "slug": "firefly-wedding",
+      "status": "finished",
+      "synopsis_html": "A romance story set in the Meiji era. Born into a prestigious family and blessed with good looks, Satoko is said to have a short life expectancy. But suddenly, her life is targeted by a mysterious killer...?! In order to survive on the spot, Satoko makes a &quot;proposal&quot; for the killer...?!<br>\n<br>\n---<br>\nOn the surface, Satoko has it all she’s beautiful, the daughter of a nobleman, and at a prime age for marriage. Unfortunately, she is also quite ill and only has a short time left to live. Before she can secure a marriage that will redeem her worth in her family’s eyes, she finds herself the target of the mysterious assassin Shinpei, and her plans are put in jeopardy. In order to save herself, she makes a desperate proposal of marriage! When it comes to love, however, Shinpei takes “until death do we part” seriously.<br>\n<br>\n---<br>\nAlt. Official English: <a href=\"https://www.viz.com/firefly-wedding\" target=\"_blank\" rel=\"noopener noreferrer\">Viz</a>",
+      "tags": [
+        {
+          "id": 24465,
+          "name": "marriage"
+        },
+        {
+          "id": 64495,
+          "name": "separation"
+        },
+        {
+          "id": 84476,
+          "name": "yandere"
+        },
+        {
+          "id": 96911,
+          "name": "love triangle"
+        },
+        {
+          "id": 106723,
+          "name": "violence"
+        },
+        {
+          "id": 235409,
+          "name": "stepmother"
+        },
+        {
+          "id": 331231,
+          "name": "Beautiful Female Lead"
+        },
+        {
+          "id": 331391,
+          "name": "Male Lead Falls in Love First"
+        },
+        {
+          "id": 331392,
+          "name": "Noble Female Lead"
+        },
+        {
+          "id": 331521,
+          "name": "Yandere Male Lead"
+        },
+        {
+          "id": 331821,
+          "name": "Protagonist Strong from the Start"
+        },
+        {
+          "id": 331977,
+          "name": "Older Male Younger Female"
+        },
+        {
+          "id": 332091,
+          "name": "Female Protagonist"
+        },
+        {
+          "id": 332122,
+          "name": "Obsessive Male Lead"
+        },
+        {
+          "id": 332467,
+          "name": "Strong Male Lead"
+        },
+        {
+          "id": 333072,
+          "name": "Nudity"
+        },
+        {
+          "id": 333294,
+          "name": "Attempted Rape"
+        },
+        {
+          "id": 333757,
+          "name": "Scary Male Lead"
+        },
+        {
+          "id": 334218,
+          "name": "Protective Male Lead"
+        },
+        {
+          "id": 334373,
+          "name": "Crazy Male Lead"
+        },
+        {
+          "id": 336538,
+          "name": "Assassins"
+        },
+        {
+          "id": 336570,
+          "name": "Nobility"
+        },
+        {
+          "id": 336576,
+          "name": "Murder"
+        },
+        {
+          "id": 336654,
+          "name": "Young Female Lead"
+        },
+        {
+          "id": 336655,
+          "name": "Emotionally Strong Female Lead"
+        },
+        {
+          "id": 336761,
+          "name": "Kidnapping"
+        },
+        {
+          "id": 336814,
+          "name": "Sickly Character"
+        },
+        {
+          "id": 336829,
+          "name": "Disability"
+        },
+        {
+          "id": 336870,
+          "name": "Attempted Suicide"
+        },
+        {
+          "id": 336942,
+          "name": "19th Century"
+        },
+        {
+          "id": 337102,
+          "name": "Ojou-sama"
+        },
+        {
+          "id": 337105,
+          "name": "Rich Female Lead"
+        },
+        {
+          "id": 337411,
+          "name": "Social Gap"
+        },
+        {
+          "id": 337818,
+          "name": "Meiji Era"
+        },
+        {
+          "id": 337882,
+          "name": "Red-Light District"
+        },
+        {
+          "id": 338951,
+          "name": "Noble-Commoner Relationship"
+        },
+        {
+          "id": 338973,
+          "name": "Sickly Female Lead"
+        },
+        {
+          "id": 339673,
+          "name": "Sick Protagonist"
+        }
+      ],
+      "themes": [
+        {
+          "id": 268962,
+          "name": "Survival"
+        },
+        {
+          "id": 268969,
+          "name": "Zombies"
+        }
+      ],
+      "title": "Firefly Wedding",
+      "type": "manga",
+      "url": "/title/29rn4-firefly-wedding",
+      "year": 2023
+    }
+  }
+}

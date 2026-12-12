@@ -1,0 +1,65 @@
+{
+  "items": [
+    {
+      "ref": "29rn4",
+      "title": "Firefly Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 9.3,
+        "rank": 26
+      }
+    },
+    {
+      "ref": "l3wj3",
+      "title": "Nina the Starry Bride",
+      "cover": "https://s.mfcdn.nl/images/poster/7/e9/7e90153e76f02698ec3b9ec196c85a3e@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2019
+      },
+      "stats": {
+        "score": 9.29,
+        "rank": 2051
+      }
+    },
+    {
+      "ref": "1n5q",
+      "title": "A Cruel God Reigns",
+      "cover": "https://s.mfcdn.nl/images/poster/2/41/2416bc3ed7ebdd0e236c9188660ed260@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 1992
+      },
+      "stats": {
+        "score": 9,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "7jon1",
+      "title": "The Full-Time Wife Escapist",
+      "cover": "https://s.mfcdn.nl/images/poster/3/d3/3d3d90166421630bb72f03cacf9a621f@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2012
+      },
+      "stats": {
+        "score": 8,
+        "rank": 0
+      }
+    }
+  ],
+  "next": null
+}

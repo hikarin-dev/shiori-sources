@@ -1,0 +1,10 @@
+{
+  "asks": [
+    "page-site-get-7700f494"
+  ],
+  "call": "item",
+  "args": [
+    "zzzzzzzz"
+  ],
+  "throws": "not-found"
+}

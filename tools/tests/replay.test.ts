@@ -115,3 +115,13 @@ test('S5.3 a site page\'s exchanges are answered from their recordings, the toke
   const never = (await run({ mode: 'replay', boot, source, manifest: pagedManifest(), recordings: [], exchanges: [], cases: [one('list', ['popular'])] })).ran[0]!;
   assert.deepEqual([never.error?.code, never.exchanged.map((e) => e.recording)], ['unavailable', [null]], 'an exchange never recorded isn\'t answered');
 });
+
+test('S5.3 the same asked of a page again in one call is answered in order: the nth ask, the nth answer recorded', async () => {
+  const sent = { page: 'reader', route: 'list', value: 'popular' };
+  const answers = [{ items: [] }, { items: [{ ref: 'a1', title: 'First' }] }];
+  const exchanges: LoadedExchange[] = answers.map((value, i) => ({ exchange: sent, answer: { ok: true, value }, at: '2026-03-04T05:06:07.000Z', ...(i ? { nth: i + 1 } : {}), name: exchangeName(sent, i + 1) }));
+  const [boot, source] = await Promise.all([bootScript(), sourceScript(PAGED_DIR)]);
+  const [list] = (await run({ mode: 'replay', boot, source, manifest: pagedManifest(), recordings: [], exchanges, cases: [one('list', ['popular'])] })).ran;
+  assert.deepEqual([list!.value, recordingsOf(list!)], [{ items: [{ ref: 'a1', title: 'First' }], next: null }, exchanges.map((e) => e.name)]);
+  assert.deepEqual(list!.again.value, list!.value, 'the call run again is answered in the same order');
+});

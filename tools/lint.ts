@@ -464,3 +464,35 @@ export function lintPackage(dir: string): LintFinding[] {
   }
   return found;
 }
+
+/**
+ * The calls a site's `site.ts` replaces (S10.1), read from it as written: the keys of the object its `defineSite`
+ * function answers, as an expression or the last `return` of its body. Empty where it has no `site.ts`; null where the
+ * calls can't be read that way (a spread, a computed key, an answer that isn't an object written out).
+ */
+export function siteReplaces(dir: string): string[] | null {
+  const file = join(dir, 'site.ts');
+  if (!existsSync(file)) return [];
+  let program: N;
+  try { program = readCode(readFileSync(file, 'utf8')).program; } catch { return null; }
+  const exported = program.body.find((node: N) => node.type === 'ExportDefaultDeclaration')?.declaration as N | undefined;
+  const open = exported?.type === 'CallExpression' && nameOf(exported.callee) === 'defineSite' ? exported.arguments[0] as N | undefined : undefined;
+  if (!open || (open.type !== 'ArrowFunctionExpression' && open.type !== 'FunctionExpression')) return null;
+  const answer = open.body.type === 'BlockStatement' ? (open.body.body as N[]).findLast((node) => node.type === 'ReturnStatement')?.argument as N | undefined : open.body;
+  if (answer?.type !== 'ObjectExpression') return null;
+  const keys = (answer.properties as N[]).map((p) => (p.type === 'Property' ? keyOf(p) : undefined));
+  return keys.every((key): key is string => key !== undefined) ? keys : null;
+}
+
+/**
+ * A package's findings and, for a site of a family, its family's folder's too, named from the package's folder: the
+ * family's code is the site's own as much as anything in its package.
+ */
+export function lintSite(dir: string): LintFinding[] {
+  dir = resolve(dir);
+  let family: unknown;
+  try { family = (JSON.parse(readFileSync(join(dir, 'manifest.json'), 'utf8')) as Loose).family; } catch { family = undefined; }
+  const familyDir = typeof family === 'string' ? resolve(dir, '..', '..', 'families', family) : undefined;
+  if (!familyDir || !existsSync(join(familyDir, 'family.json'))) return lintPackage(dir);
+  return [...lintPackage(dir), ...lintPackage(familyDir).map((f) => ({ ...f, file: `../../families/${String(family)}/${f.file}` }))];
+}

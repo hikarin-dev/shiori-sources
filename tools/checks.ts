@@ -12,6 +12,7 @@ import {
   type Chapter, type How, type Item, type Json, type Manifest, type Moved,
 } from './host.ts';
 import { DECLARABLE } from '../lib/words.ts';
+import { siteReplaces } from './lint.ts';
 import type { Package } from './store.ts';
 import type { Asked, Case, Loaded, Output, PictureSeen, Ran } from './replay/shapes.ts';
 import { PICTURE_AWAY, declaredHeaders, picturesAway, requestKey, waitsForOwner } from './replay/shapes.ts';
@@ -146,13 +147,19 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       return list.slice(first).every((ch) => ch.kind === 'volume') ? null : `${name} lists a chapter after a volume`;
     }),
     'S2.10': () => each(of('item'), 'no case answers an item yet', ({ c, r }) => (r.findings.some((f) => f.point === 'L3.4' && f.at.endsWith('extra')) ? `${c.name}: \`extra\` is over its size` : null)),
-    'S2.11': () => each(of('item'), 'no case answers an item yet', ({ c, r }) => {
-      const { stats: _stats, ...item } = r.value as unknown as Item;
-      if (!r.derived) return `${c.name} answers no \`extra\`, so nothing can be derived`;
-      if (r.derived.error) return `${c.name}: derive failed as "${r.derived.error.code}": ${r.derived.error.message}`;
-      const { stats: _derived, ...again } = r.derived.value as unknown as Item;
-      return stable(again) === stable(item) ? null : `${c.name}: derive(extra) isn't the item, field for field`;
-    }),
+    'S2.11': () => {
+      // derive answers what a kept record holds, or null: it never fails, whatever a record people keep lacks (model.md).
+      const refused = cases.find((c) => c.call === 'derive' && c.throws);
+      if (refused) return failed(`${refused.name} expects derive to fail as "${refused.throws}": derive answers what a kept record holds, or null, and never fails`);
+      return each(of('item'), 'no case answers an item yet', ({ c, r }) => {
+        const { stats: _stats, ...item } = r.value as unknown as Item;
+        if (!r.derived) return `${c.name} answers no \`extra\`, so nothing can be derived`;
+        if (r.derived.error) return `${c.name}: derive failed as "${r.derived.error.code}": ${r.derived.error.message}`;
+        if (r.derived.value === null) return `${c.name}: derive(extra) answers null, and \`extra\` is the item's own`;
+        const { stats: _derived, ...again } = r.derived.value as unknown as Item;
+        return stable(again) === stable(item) ? null : `${c.name}: derive(extra) isn't the item, field for field`;
+      });
+    },
     'S3.1': () => {
       const parts = of('list', 'search');
       const lists = new Map<string, typeof parts>();
@@ -219,11 +226,20 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
         fits: bucketFits(bucket), interval: bucketInterval(bucket), name: [bucket.method, bucket.match, bucket.path && `(${bucket.path})`].filter(Boolean).join(' '),
       }));
       const bucketOf = (a: Asked) => buckets.findIndex((bucket) => bucket.fits(new URL(a.url), a.method));
+      // A step of a redirect is followed at once, within the turn of the request the site led there: a chain is timed
+      // by its first request (traffic.md, L2.2). A step is a request to where the answer just before it led.
+      const byName = new Map(e.recordings.map((one) => [one.name, one]));
+      const led = (before: Asked | undefined, a: Asked) => {
+        const answer = before?.recording ? byName.get(before.recording)?.answer : undefined;
+        const to = answer && answer.status >= 300 && answer.status < 400 && answer.headers.location;
+        return !!to && URL.parse(to, answer.url)?.href === a.url;
+      };
       return each(done.filter(({ r }) => r.asked.length), 'no case asks anything yet', ({ c, r }) => {
-        const texts = r.asked.filter((a) => !a.picture);
+        const asked = r.asked.filter((a, i) => !led(r.asked[i - 1], a));
+        const texts = asked.filter((a) => !a.picture);
         for (let i = 1; i < texts.length; i++) if (texts[i]!.at - texts[i - 1]!.at < pace.interval) return `${c.name}: two requests ${texts[i]!.at - texts[i - 1]!.at} ms apart, where the pace says ${pace.interval}`;
         for (const [at, bucket] of buckets.entries()) {
-          const fits = r.asked.filter((a) => bucketOf(a) === at);
+          const fits = asked.filter((a) => bucketOf(a) === at);
           for (let i = 1; i < fits.length; i++) if (fits[i]!.at - fits[i - 1]!.at < bucket.interval) return `${c.name}: two requests to ${bucket.name} ${fits[i]!.at - fits[i - 1]!.at} ms apart, where its bucket says ${bucket.interval}`;
         }
         return null;
@@ -272,8 +288,29 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
     return fault ? `${c.name}: ${fault}` : null;
   });
   tester['S6.2'] = notBuilt('arranged pictures');
-  tester['S10.1'] = notBuilt('families');
-  tester['S10.2'] = notBuilt('families');
+  // A site of a family is its manifest, and a site.ts only for the calls its values can't say: a site that replaces every
+  // call is a source of its own. The report counts the calls it replaces (`replaces`).
+  tester['S10.1'] = () => {
+    if (existsSync(join(e.pkg.dir, 'source.ts'))) return failed('it has a source.ts of its own: a site of a family is its manifest, with a site.ts for what its values can\'t say');
+    const replaced = siteReplaces(e.pkg.dir);
+    if (replaced === null) return none('the calls its site.ts replaces can\'t be read from it: its defineSite function answers an object written out, key by key');
+    return replaced.length && out.calls.length && out.calls.every((call) => replaced.includes(call)) ? failed(`its site.ts replaces every call the source has (${replaced.join(', ')}): it is a source of its own, not a site of its family`) : pass;
+  };
+  // Every case of the family is recorded for the site, asks what the family's asks with the site's values, and passes.
+  tester['S10.2'] = () => {
+    const shared = e.pkg.familyCases ?? [];
+    if (!shared.length) return none(`its family has no cases yet (families/${family}/cases/)`);
+    const unrecorded = e.pkg.unrecorded ?? [];
+    const otherwise = shared.filter((f) => { const c = cases.find((one) => one.name === f.name); return c && !unrecorded.includes(f.name) && (c.call !== f.call || stable(c.args) !== stable(f.args)); }).map((f) => f.name);
+    if (otherwise.length) return failed(`${otherwise.join(', ')}: the site's record asks otherwise than its family's case, with the site's values put in. Record ${otherwise.length === 1 ? 'it' : 'them'} again`);
+    const broken = done.find(({ c, faults }) => shared.some((f) => f.name === c.name) && faults.length);
+    if (broken) return failed(`${broken.c.name}: ${broken.faults[0]}`);
+    if (unrecorded.length) return none(`${unrecorded.join(', ')} ${unrecorded.length === 1 ? 'is a case' : 'are cases'} of its family not yet recorded for this site (npm run sources -- record ${e.pkg.id} ${unrecorded.join(' ')})`);
+    const waits = shared.filter((f) => waitsForOwner(cases.find((c) => c.name === f.name)!)).map((f) => f.name);
+    if (waits.length) return none(`${signInWait(manifest)}: ${waits.join(', ')} ${waits.length === 1 ? 'runs' : 'run'} signed in, and ${waits.length === 1 ? 'is' : 'are'} recorded once they have`);
+    const lost = awayOf(shared.filter((f) => away.includes(f.name)).map((f) => f.name));
+    return lost ? none(lost) : pass;
+  };
 
   // ── Each kind of proof, then each point ──
   const schema = manifestFaults(manifest);
@@ -288,6 +325,8 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       if (!offered.length && waits.length) return none(`${signInWait(manifest)}: ${waits.join(', ')} ${waits.length === 1 ? 'runs' : 'run'} signed in, and ${waits.length === 1 ? 'is' : 'are'} recorded once they have`);
       const lost = awayOf(cases.filter((c) => away.includes(c.name) && c.proves?.includes(id)).map((c) => c.name));
       if (!offered.length && lost) return none(lost);
+      const unrecorded = cases.filter((c) => e.pkg.unrecorded?.includes(c.name) && c.proves?.includes(id)).map((c) => c.name);
+      if (!offered.length && unrecorded.length) return none(`${unrecorded.join(', ')}, of its family, ${unrecorded.length === 1 ? 'is' : 'are'} not yet recorded for this site`);
       if (!offered.length) return none('no case is offered as its proof (`proves`)');
       const broken = offered.find(({ faults }) => faults.length);
       return broken ? failed(`${broken.c.name}: ${broken.faults[0]}`) : pass;

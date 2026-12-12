@@ -1,0 +1,24 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "people": [
+        {
+          "name": "Tachibana Oreco",
+          "role": "art"
+        }
+      ],
+      "sort": "popular-week"
+    }
+  ],
+  "asks": [
+    "page-site-get-3bd36bd5",
+    "page-site-get-51503ae0"
+  ],
+  "proves": [
+    "S3.5"
+  ],
+  "gives": "search-artist.answer.json"
+}

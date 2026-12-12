@@ -3,8 +3,8 @@
 // desktop host reads one), writes the job, starts Electron, waits for its result, and ends it with everything it
 // started, whether the job is done, fails, runs past its time or the tools are interrupted. A build whose budget of
 // live requests is spent, or an app that isn't built, is refused here, before anything starts. A case that runs
-// signed in, of a source whose sign-in is a key, waits until the owner has entered the key (`sign-in`): it is left out
-// of the run, and said to wait.
+// signed in waits until the owner has signed in (`sign-in`): entered the key, or signed in in the site's window, whose
+// session is then in the runner's profile. Until then it is left out of the run, and said to wait.
 import { spawn, spawnSync, type ChildProcess } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
@@ -15,6 +15,7 @@ import { windowSignIn } from '../../../desktop/source-library/packages.ts';
 import { ROOT, pageScriptOf, runnerScript, sourceScript } from '../build.ts';
 import { budget, spent, type Package } from '../store.ts';
 import type { Case } from '../replay/shapes.ts';
+import { sessionKept } from './session.ts';
 import type { Job, Result } from './shapes.ts';
 
 /** The data folder the host keeps between runs: inside this repository, and ignored by its git. */
@@ -46,13 +47,25 @@ export async function develop(pkg: Package, mode: 'record' | 'live', cases: Case
   if (spent(pkg.recordings) >= budget(pkg.recordings)) throw new Error(`the budget of ${budget(pkg.recordings)} live requests is spent: only the owner raises it`);
   const chosen = cases.filter((c) => c.settings && Object.keys(c.settings).length);
   if (chosen.length) throw new Error(`the host's runner chooses no setting, so a case that names settings can't run in it yet: ${chosen.map((c) => c.name).join(', ')}`);
-  const waiting = cases.filter((c) => c.signedIn && pkg.manifest.auth?.kind === 'key' && !keyKept(pkg, o)).map((c) => c.name);
+  const signedIn = cases.some((c) => c.signedIn) && signedInNow(pkg, o);
+  const waiting = cases.filter((c) => c.signedIn && !signedIn).map((c) => c.name);
   const running = cases.filter((c) => !waiting.includes(c.name));
-  if (!running.length) throw new Error(`${waiting.join(', ')} ${waiting.length === 1 ? 'runs' : 'run'} signed in, and the owner hasn't entered the key yet (npm run sources -- sign-in ${pkg.id})`);
+  if (!running.length) throw new Error(`${waiting.join(', ')} ${waiting.length === 1 ? 'runs' : 'run'} signed in, and ${notSignedIn(pkg.manifest)} (npm run sources -- sign-in ${pkg.id})`);
   const result = await run(pkg, mode, running, { timeout: LONGEST, ...o });
   if (result.failed) throw new Error(result.failed);
   return { ...result, ...(waiting.length ? { waiting } : {}) };
 }
+
+/**
+ * Whether the owner is signed in to `pkg` in the runner: its key kept, for a sign-in by a key; for one in a window, the
+ * session its sign-in window set still in the runner's profile (session.ts). A source with neither runs as it stands.
+ */
+export function signedInNow(pkg: Package, o: Start = {}): boolean {
+  const kind = pkg.manifest.auth?.kind;
+  return kind === 'key' ? keyKept(pkg, o) : kind === 'window' ? sessionKept(join(o.data ?? DATA, 'profile'), pkg.id) : true;
+}
+/** What a case that runs signed in waits for, said: the owner's key, or their sign-in. */
+export const notSignedIn = (m: Pick<Package['manifest'], 'auth'>): string => (m.auth?.kind === 'key' ? 'the owner hasn\'t entered the key yet' : 'the owner hasn\'t signed in yet');
 
 /** Where the runner keeps the keys the owner entered. */
 const keysIn = (o: Start) => join(o.data ?? DATA, 'profile', KEYS);

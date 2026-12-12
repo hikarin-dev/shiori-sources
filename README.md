@@ -52,8 +52,8 @@ The spec says what a tool does when it's whole. Until then:
   default, so `record` and `live` refuse such a case.
 - **Recordings are kept whole.** Nothing trims one to what the cases read.
 - **A stand-in can't be drawn,** so a source that puts a scrambled page back can't be replayed.
-- **`arrange`, thumbnail sheets, archives and families** have no check: their points read "this
-  tester doesn't check … yet".
+- **`arrange`, thumbnail sheets and archives** have no check: their points read "this tester
+  doesn't check … yet".
 - **`today.json` has a stored page's key, and a stored chapter ref's form, for the sites rebuilt
   so far.** Each is added, from the site's continuity sheet, before its source is rebuilt.
 - **There's no `bench`.**

@@ -43,10 +43,23 @@ interface Recording {
 - **They're kept by request, apart from the code that asked:** `recordings/<id>/`, one per
   request. Every build of a source reads the same store, and a rebuild asks the site only for
   what was never recorded.
-- **Text is real, and nothing personal stays.** Cookies, tokens, keys and account names are
-  scrubbed as a recording is written: the key wherever it went, an answer's text included, and
-  the name a signed-in `account` case answered, as `<account>` in its answers' bodies and its
-  own.
+- **Text is real, and nothing personal stays.** Cookies, tokens, keys and what is the account's
+  are scrubbed as a recording is written: the key wherever it went, an answer's text included,
+  and:
+  - **Whose account it is.** A `record` run with a signed-in case first runs the package's
+    signed-in `account` case, asked afresh (a request or two each such run), and learns from it
+    what is the owner's: the name, login, slug, email and id its JSON answers give (at their top,
+    or in the one object they wrap them in, never in a list), and the name the source answered.
+    Each stands in wherever the run meets it standing on its own (as written, as JSON writes it,
+    as an address carries it): a text as `<account>` (the first, its name where it gives one),
+    then `<account-2>`, …; a number of 3 digits or more as `100000001`, `100000002`, ….
+  - **Credentials in addresses.** In what a signed-in request was answered with (its body, its
+    headers, its address), the value of a parameter that signs a link or carries a token
+    (`sig`, `signature`, `token`, `access_token`, `auth`, `hmac`, `session`, `sid`) stands in as
+    the parameter's name and a few characters of its hash (`sig=sig-1a2b3c4d`).
+  - The stand-ins are what the source is handed and what its answers hold, and each goes out to
+    the site as what it stands for, as a token does. So a request the source builds from them is
+    recorded as it asked it (`/users/100000001/…`), and replay asks the same.
 - **A request's headers are those it went out with:** what the source set, the `referer` and
   `origin` its host's rule declares, and what the host attached by itself, each as a placeholder:
   `user-agent: <client>` where the rule says `as: 'client'`, `cookie: <session>` where it carries
@@ -71,6 +84,9 @@ interface Recording {
     bytes, whatever its name.
 - **An exchange with a site page** is recorded the same way: the route, what was sent and what
   came back.
+  - The same asked again in one call (a page asked until it's ready) is a recording of its own
+    each time, numbered from the second (`nth`). Replay answers the nth ask with the nth answer
+    recorded, so a source may poll a page. A request asked again is answered by its one recording.
 - **A recording is what a host's sender sent and got.** So each step of a redirect is a
   recording of its own.
 - The recorder trims a recording to what the cases read.
@@ -105,9 +121,17 @@ interface Case {
   - A picture in an answer is compared by its type, its size and the hash of its bytes.
 - **A case that needs the person signed in says `signedIn`.** It's recorded and asked live only
   once the owner has signed in: for a key, the runner hands the key to such a case and to no
-  other. Until it's recorded, `record` and `live` leave it out, and each point it `proves` is
-  `untested`, waiting for the owner. In replay it's handed `<key>`, as its recordings have it.
-- A family's cases run for each of its sites, with that site's values put in.
+  other; for a sign-in in a window, the runner's session holds what the window set. With no key
+  kept, or no session, `record` and `live` leave it out ("NOT ASKED": the owner hasn't signed in
+  yet), and until it's recorded each point it `proves` is `untested`, waiting for the owner;
+  `check` says so and prints the command. In replay it's handed `<key>`, as its recordings have
+  it.
+  - **A window's session is known by its cookies' names, never their values.** When the sign-in
+    window closes, the runner names the cookies it set on the domains `auth.cookies` names (those
+    that weren't there before it opened; all of them there, where it set none new) in its data
+    folder. The source has a session while each is still in the runner's profile and unexpired.
+- A family's cases run for each of its sites, with that site's values put in, each as the site
+  recorded it ([package.md](package.md), Families).
 - **A report (`h.tell`) is never sent by the tester,** in any mode. The picture it would report
   is a stand-in, so what it says would be false. It's shown with the case's run, counts as no
   request, and isn't in `asks`. A site first sees a source's reports from a host.
@@ -130,7 +154,7 @@ of the points beside it.
 | `reads(link(ref))` is `ref`, for every ref in every answer | S1.15 |
 | Every answer fits the model, with no empty value, no markup and no word outside its list | S2.1–S2.4 |
 | Chapter refs are unique, and volumes come after chapters | S2.5, S2.7 |
-| `extra` is within its size, and `derive(extra)` of each item answers that item with no request | S2.10, S2.11, S3.12 |
+| `extra` is within its size, `derive(extra)` of each item answers that item with no request, and no case expects derive to fail | S2.10, S2.11, S3.12 |
 | A list's parts move on: no item twice, and the last `next` is `null` | S3.1 |
 | A ref a list gave opens as an item, wherever a case has both | S3.2 |
 | A series' roster took no request a chapter | S3.8 |
@@ -146,7 +170,7 @@ of the points beside it.
 | Two packages whose hosts overlap name the same `shares` | S8.4 |
 | Its id is the key today's galleries carry, its chapter refs are of the form today's are kept under, and the key it makes for a stored page is that page's (`today.json`) | S9.1, S9.2, S9.4 |
 | A match `moved` answers finds a chapter in its series' chapter list, as the cases recorded it, and `moved` answers `null` only for a ref an answer gives | S9.3 |
-| A family's cases pass with the site's values, and the calls its `site.ts` replaces are counted | S10.1, S10.2 |
+| A family's cases are recorded for the site as the family asks them, with the site's values, and pass; a site has no `source.ts`, and the calls its `site.ts` replaces are counted, never all of them | S10.1, S10.2 |
 
 The rest are proved by a case (`where` points: the case shows the thing working), by `live`, or
 by the owner's look ([points.json](points.json) says which).

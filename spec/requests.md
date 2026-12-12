@@ -84,7 +84,7 @@ interface Sign {
   empty?: true;                       // the answer has no body
   redirect?: string;                  // it redirects to an address this pattern fits
   wait?: number | { header: string }; // for `throttled`: seconds to hold, or the header that says
-  page?: Address;                     // for `check`: the site's page a person passes it on
+  page?: Address | '{url}';           // for `check`: the site's page a person passes it on
 }
 ```
 
@@ -96,12 +96,15 @@ A site that asks a person to pass a check (a captcha, a challenge page) is answe
 `check` code, by a sign. The person passes it in Shiori Desktop's window, on the sources' session,
 on a page of the site: the page that earns a pass (Site pages, below) where the source declares
 one, and else the page the sign names in `page`, where the site shows its check (its front page,
-where nothing more is known). The pass the site gives is a cookie of that session, so the
+where nothing more is known). Where the site shows its check in place of the page asked for (a
+warning before one item), `page` is `{url}`: the address of the answer that met the sign, so the
+person passes it on that page itself. The pass the site gives is a cookie of that session, so the
 source's next requests carry it.
 
 - **S4.7** What a throttle, a ban, a used-up quota and a browser check look like on this site is
   declared in `signs`, wherever a reference or the site's own answers show it. A `check` sign
-  names its `page`, unless a site page earns the pass.
+  names its `page` (an address on a declared host, or `{url}`), unless a site page earns the
+  pass.
 
 ## Site pages
 
@@ -117,6 +120,7 @@ interface SitePage {
   at?: 'start' | 'ready';             // before the page's own scripts, or once it has loaded
   routes?: string[];                  // what `h.page(name, route)` may ask of it
   earns?: 'session' | Token;
+  hosts?: HostPattern[];              // more hosts the page itself may load from
 }
 
 interface Token {
@@ -145,6 +149,13 @@ What holds for all three:
 
 - **A request through a page is a request.** The source takes its turn at the gate before the
   page sends it, so it counts against the same budget.
+- **A page loads only from the hosts the manifest declares,** and those its `hosts` adds, over
+  https; everything else it asks for (a counter, an analytics script, a font, an advert) is
+  refused before it leaves, in the app and in the tester alike. `hosts` is for what the page
+  can't work without: a script or a style on another host, a check's frame. The source itself
+  never asks those hosts (`h.fetch` keeps to the declared ones), and a page's top-level
+  navigation keeps to the declared hosts alone. Fewer requests, nothing of the person's reading
+  told to a third party, and the count is the site's own.
 - **A check that needs a person** is the `check` error. The host shows the page to the person
   (this page, or the `check` sign's `page`) and resumes what waited once it passes
   ([host.md](host.md), H3).
@@ -152,6 +163,19 @@ What holds for all three:
   comes over it. It never decides whom to trust by looking at an origin.
 - **`at` says when the function is put in the page,** before the page's own scripts or once it
   has loaded. An exchange is answered only once the page has loaded, either way.
+- **A page that loads is read as an answer is,** by the manifest's `signs` first and outside 2xx
+  by the library's own reading. A sign's `text` reads the page's words: its title and the text it
+  shows, the first 64 KiB. A page a sign or its status fails is closed with that code (a `check`
+  naming its `page`, `{url}` being the page's address), and the exchange that waited for it fails
+  with it.
+- **A page's answer may be the site's own:** `{ status, type?, data? }`, what the site's client
+  got (its status, its content type, its body). The library reads one of that shape with the
+  manifest's `signs`, as it reads a request's answer: on the page's address, `type` as its
+  `content-type`, `data` as its text (JSON written out where it isn't text). A sign that holds
+  fails the exchange with its code, a throttle holding the source as a request's does and a
+  `check` naming its `page` (`{url}`: the page's address). Where no sign holds the answer is
+  handed on as it is, and the source reads its status itself: the library's own reading of a
+  status is not applied to it.
 - **An exchange is held to a text request's limits:** its time, and its answer's size. One that
   runs past its time fails as `unavailable` and the page is closed. It is never tried again by
   the host.

@@ -56,7 +56,7 @@ export interface Result {
   failed?: string;
   /** A sign-in by a key: whether a key was entered and kept. */
   kept?: boolean;
-  /** The cases left out because they run signed in and the owner hasn't entered the key (start.ts). */
+  /** The cases left out because they run signed in and the owner hasn't signed in: no key entered, no session (start.ts). */
   waiting?: string[];
 }
 

@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
-import { lintPackage, type LintFinding } from '../lint.ts';
+import { lintPackage, lintSite, type LintFinding } from '../lint.ts';
 
 const roots: string[] = [];
 after(() => { for (const root of roots) rmSync(root, { recursive: true, force: true }); });
@@ -235,4 +235,12 @@ test('S1.2 a site of a family is a manifest, with site.ts only where it needs on
   assert.deepEqual(found.map((f) => f.file), ['source.ts']);
   assert.match(of(lintPackage(make({ 'manifest.json': SITE, 'source.ts': null })), 'S1.2')[0]!.says, /families\/kin\/family\.json/);
   assert.match(of(lintPackage(make({ 'manifest.json': SITE, 'source.ts': null, 'site.ts': 'export default {};' }, 'packages/sample', kin)), 'S1.2')[0]!.says, /defineSite/);
+});
+
+test('S1.3 a site is held to its family\'s code: linting the site lints its family\'s folder too', () => {
+  const kin = { 'families/kin/family.json': FAMILY, 'families/kin/source.ts': source('', 'export const send = () => new XMLHttpRequest();'),'families/kin/cases/a.json': '{}' };
+  const dir = make({ 'manifest.json': SITE, 'source.ts': null, 'cases/': null }, 'packages/sample', kin);
+  assert.deepEqual(lintPackage(dir), [], 'the package\'s own files keep every rule');
+  const found = of(lintSite(dir), 'S1.3');
+  assert.ok(found.length && found.every((f) => f.file === '../../families/kin/source.ts'), 'its family\'s source reaches for a way to send, named from the package');
 });

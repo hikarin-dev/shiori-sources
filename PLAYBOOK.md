@@ -61,7 +61,8 @@ load the app's built `dist/`: if they say it's missing, stop and report it.
 
 Does the site run software a family in `families/` already covers? Then the source is a manifest
 naming its `family`, with its own `site` values, and its cases are the family's
-([spec/package.md](spec/package.md), Families). Skip to step 4, then 6.
+([spec/package.md](spec/package.md), Families): `record <id>` records each for the site, into its
+own `cases/`, and a case only it has goes there too. Skip to step 4, then 6.
 
 ### 2. Research from references, never from scratch
 

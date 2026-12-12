@@ -1,0 +1,26 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801.webp",
+    "headers": {
+      "referer": "https://mangafire.to/"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801.webp",
+    "headers": {
+      "content-type": "image/webp",
+      "content-length": "30",
+      "last-modified": "Sat, 28 Nov 2026 00:50:06 GMT"
+    },
+    "picture": {
+      "type": "image/webp",
+      "size": 30,
+      "sha256": "5aa818a33322681c852ffa12b04b42fb079211444bf9214671961a1b9266b0e4",
+      "width": 400,
+      "height": 600
+    }
+  },
+  "at": "2026-12-11T08:18:25.616Z"
+}

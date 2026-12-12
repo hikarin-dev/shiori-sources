@@ -1,0 +1,11 @@
+{
+  "asks": [
+    "page-site-get-9ceacf26"
+  ],
+  "call": "list",
+  "args": [
+    "new",
+    null
+  ],
+  "gives": "new-1.answer.json"
+}

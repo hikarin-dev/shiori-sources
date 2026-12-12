@@ -1,0 +1,10 @@
+{
+  "call": "page",
+  "args": [
+    "https://l1n.mfcdn2.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b34b5a37edf329c58d235ddf1e496423eaff35/h/p.jpg"
+  ],
+  "asks": [
+    "get-l1n-mfcdn2-xyz-mf-12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059-247c7a89"
+  ],
+  "gives": "page.answer.json"
+}

@@ -10,11 +10,11 @@ import { ROOT, bootScript, pageScriptOf, sourceScript } from './build.ts';
 import { stable } from './cases.ts';
 import { points, todays, verdicts, waiting, type Evidence, type LiveRecord, type Linted, type Verdict } from './checks.ts';
 import { SPEC, manifestFaults, needsOf, type CallName, type Index, type IndexEntry, type Json, type Manifest, type Published } from './host.ts';
-import { lintPackage } from './lint.ts';
+import { lintSite, siteReplaces } from './lint.ts';
 import { readAnswer, readExchanges, readPackage, readRecordings, type Package } from './store.ts';
 import { develop, type Start } from './runner/start.ts';
 import { withBrowser } from './replay/run.ts';
-import { picturesAway, waitsForOwner, type Input } from './replay/shapes.ts';
+import { picturesAway, waitsForOwner, type Case, type Input, type Loaded } from './replay/shapes.ts';
 
 const DIST = join(ROOT, 'dist');
 const sha = (data: string | Uint8Array) => createHash('sha256').update(data).digest('hex');
@@ -45,13 +45,17 @@ function typeFaults(pkg: Package): Linted[] {
 
 /**
  * What replay is given to run every case of `pkg` from its recordings: all but those that wait for the owner to sign in,
- * and those that ask for a recorded picture that isn't on this computer.
+ * those that ask for a recorded picture that isn't on this computer, and a family's cases not yet recorded for the site.
  */
 export async function inputOf(pkg: Package): Promise<Input> {
   const [boot, source] = await Promise.all([bootScript(), sourceScript(pkg.dir, pkg.family)]);
   const recordings = readRecordings(pkg.recordings, pkg.pictures);
+  return { mode: 'replay', boot, source, manifest: pkg.manifest, recordings, exchanges: readExchanges(pkg.recordings), cases: replayed(pkg, recordings) };
+}
+/** The cases replay runs (inputOf). */
+export function replayed(pkg: Package, recordings: Loaded[]): Case[] {
   const away = picturesAway(pkg.cases, recordings);
-  return { mode: 'replay', boot, source, manifest: pkg.manifest, recordings, exchanges: readExchanges(pkg.recordings), cases: pkg.cases.filter((c) => !waitsForOwner(c) && !away.includes(c.name)) };
+  return pkg.cases.filter((c) => !waitsForOwner(c) && !away.includes(c.name) && !pkg.unrecorded?.includes(c.name));
 }
 /** What `check` and the release job say of the cases left out for a picture that isn't on this computer. */
 export const awaySaid = (x: Pick<Examined, 'pkg' | 'away'>): string => `${x.away.join(', ')} ${x.away.length === 1 ? 'asks' : 'ask'} for a recorded picture that isn't on this computer, and ${x.away.length === 1 ? 'is' : 'are'} left out: record ${x.away.length === 1 ? 'it' : 'them'} again to have it (npm run sources -- record ${x.pkg.id} ${x.away.join(' ')})`;
@@ -68,10 +72,10 @@ export interface Examined { pkg: Package; evidence: Evidence; all: Record<string
 export async function examine(id: string): Promise<Examined> {
   const pkg = readPackage(id);
   const hash = sourceHash(pkg);
-  const lint: Linted[] = [...lintPackage(pkg.dir), ...typeFaults(pkg)];
+  const lint: Linted[] = [...lintSite(pkg.dir), ...typeFaults(pkg)];
   const recordings = readRecordings(pkg.recordings, pkg.pictures);
   const away = picturesAway(pkg.cases, recordings);
-  const runnable = !manifestFaults(pkg.manifest).length && pkg.cases.some((c) => !waitsForOwner(c) && !away.includes(c.name));
+  const runnable = !manifestFaults(pkg.manifest).length && replayed(pkg, recordings).length > 0;
   const out = runnable ? await withBrowser(async (run) => run(await inputOf(pkg))) : { calls: [], ran: [], said: [] };
   if (out.failed) lint.push({ point: 'S1.2', file: 'source.ts', says: out.failed });
   const answers = new Map<string, Json>(pkg.cases.flatMap((c) => (c.gives && existsSync(join(pkg.dir, 'cases', c.gives)) ? [[c.name, readAnswer(join(pkg.dir, 'cases'), c.gives)] as [string, Json]] : [])));
@@ -91,6 +95,7 @@ export function reportOf(x: Examined, version: number) {
   const record = existsSync(liveFile(x.pkg)) ? json(liveFile(x.pkg)) as LiveRecord : undefined;
   return {
     spec: SPEC, id: x.pkg.id, version, made: new Date().toISOString(), mode: 'replay' as const, points: x.all, gives: x.pkg.manifest.gives,
+    ...(x.pkg.family ? { replaces: siteReplaces(x.pkg.dir) ?? [] } : {}),
     ...(record ? { live: { at: record.at, current: x.liveIsCurrent } } : {}),
   };
 }
@@ -125,7 +130,10 @@ export async function live(pkg: Package, names: string[] = [], o: Start = {}): P
   if (names.length && before?.sourceHash !== sourceHash(pkg)) throw new Error('there is no record of a whole run against this code to put a case\'s verdict into: run every case');
   const unknown = names.filter((name) => !pkg.cases.some((c) => c.name === name));
   if (unknown.length) throw new Error(`no case named ${unknown.join(', ')}`);
-  const asked = names.length ? pkg.cases.filter((c) => names.includes(c.name)) : pkg.cases;
+  // (A family's case not yet recorded for the site has no answer to hold the site's to: it's recorded first.)
+  const unrecorded = names.filter((name) => pkg.unrecorded?.includes(name));
+  if (unrecorded.length) throw new Error(`${unrecorded.join(', ')} ${unrecorded.length === 1 ? 'is a case' : 'are cases'} of its family not yet recorded for this site: record first (npm run sources -- record ${pkg.id} ${unrecorded.join(' ')})`);
+  const asked = (names.length ? pkg.cases.filter((c) => names.includes(c.name)) : pkg.cases).filter((c) => !pkg.unrecorded?.includes(c.name));
   const out = await develop(pkg, 'live', asked, o);
   const cases: Record<string, string> = { ...before?.cases };
   const hosts = new Set<string>([...before?.hosts ?? [], ...out.hosts]);
@@ -144,7 +152,11 @@ export async function live(pkg: Package, names: string[] = [], o: Start = {}): P
   const paged = out.ran.some((ran) => ran.pages > 0) || before?.points['S5.4'] !== undefined;
   const record = {
     at: new Date().toISOString(), sourceHash: sourceHash(pkg), requests: (before?.requests ?? 0) + out.live, hosts: [...hosts].sort(), cases,
-    points: { 'S3.15': verdict, ...(reached ? { 'S1.10': verdict, 'S4.3': verdict } : {}), ...(paged ? { 'S5.1': verdict, 'S5.4': verdict } : {}) },
+    // A site of a family passes against its own site by this run alone (S10.3).
+    points: {
+      'S3.15': verdict, ...(reached ? { 'S1.10': verdict, 'S4.3': verdict } : {}), ...(paged ? { 'S5.1': verdict, 'S5.4': verdict } : {}),
+      ...(pkg.family ? { 'S10.3': verdict } : {}),
+    },
   };
   write(liveFile(pkg), record);
   return { record, live: out.live, said: out.said, waiting: out.waiting ?? [] };
