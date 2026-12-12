@@ -111,7 +111,7 @@ of the points beside it.
 | The requests' times, on the tester's clock, keep to the pace and the buckets | S8.2 |
 | Two packages whose hosts overlap name the same `shares` | S8.4 |
 | Its id is the key today's galleries carry, its chapter refs are of the form today's are kept under, and the key it makes for a stored page is that page's (`today.json`) | S9.1, S9.2, S9.4 |
-| A match `moved` answers finds a chapter in its series' chapter list, as the cases recorded it | S9.3 |
+| A match `moved` answers finds a chapter in its series' chapter list, as the cases recorded it, and `moved` answers `null` only for a ref an answer gives | S9.3 |
 | A family's cases pass with the site's values, and the calls its `site.ts` replaces are counted | S10.1, S10.2 |
 
 The rest are proved by a case (`where` points: the case shows the thing working), by `live`, or

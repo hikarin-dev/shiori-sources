@@ -328,6 +328,7 @@ interface Continuity {
   page's number in its work or chapter, and the picture's real type.
 - **`moved(ref, kept)`** answers where a gallery kept under an older form lives now, or `null`.
   It's a plain function with no request. The library runs it once over that source's galleries.
+  - `null` says the gallery is where it lives: its ref is today's. An older form always moves.
   - Where a rule turns the older ref into today's, it answers today's ref.
   - Where only the site's list can say (the site gave its chapters new ids, and the old one is
     in none of today's answers), it answers the series and what finds the chapter in it:
@@ -353,7 +354,7 @@ Points:
   chapter ref an answer gives fits the form `today.json` gives for the site's stored chapters.
 - **S9.3** Where an older form of ref exists, `moved` gives today's for it, or what finds it in
   its series' list. A case proves each form, and a match is held to that series' chapter list as
-  a case recorded it.
+  a case recorded it. A case answering `null` asks by a ref a case's answer gives.
 - **S9.4** Stored pages are found: `continuity.pageKey` makes the keys today's galleries have.
   The key made for the stored page `today.json` gives for the site is that page's, character for
   character.

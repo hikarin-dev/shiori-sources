@@ -93,7 +93,7 @@ test('S9.2 every chapter ref an answer gives is of the form today\'s chapters ar
   assert.equal(s92().is, 'pass', s92().why);
 });
 
-test('S9.3 a match moved answers is held to its series\' chapter list, as the cases recorded it', async () => {
+test('S9.3 a match moved answers is held to its series\' chapter list, as the cases recorded it, and `null` is for today\'s refs alone', async () => {
   const e = await evidence();
   e.today = { example: { home: 'example.org' } };
   const ran = (name: string, value: Json): Ran => {
@@ -110,6 +110,11 @@ test('S9.3 a match moved answers is held to its series\' chapter list, as the ca
   assert.deepEqual([s93().is, s93().why], ['fail', 'moved-old answers a match in "s1", and no case lists that series\' chapters']);
   add('chapters-s1', 'chapters', ['s1', null], { items: [{ ref: 's1~a', number: 1, language: 'en' }, { ref: 's1~b', number: 2, language: 'en' }], next: null });
   assert.equal(s93().is, 'pass', s93().why);
+  add('moved-own', 'moved', ['s1~b', { titleHid: 's1' }], null, ['S9.3']);
+  assert.equal(s93().is, 'pass', `a ref an answer gives is today's, and stays: ${s93().why}`);
+  add('moved-lost', 'moved', ['4569', { titleHid: 's1' }], null);
+  assert.deepEqual([s93().is, s93().why], ['fail', 'moved-lost answers `null` for "4569", a ref no case\'s answer gives'], 'an older form always moves');
+  e.pkg.cases = e.pkg.cases.filter((c) => c.name !== 'moved-lost');
   add('moved-none', 'moved', ['4568', { titleHid: 's1' }], { series: 's1', match: { number: 2, language: 'fr' } });
   assert.deepEqual([s93().is, s93().why], ['fail', 'moved-none\'s match finds no chapter in "s1" as its cases recorded it']);
 });

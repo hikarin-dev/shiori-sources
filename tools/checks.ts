@@ -225,9 +225,11 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       return each(chapters, '', (ch) => (fits.test(ch.ref) ? null : `the chapter ref "${ch.ref}" isn't of the form today's chapters are kept under (${form})`));
     },
     // A match moved answers is found in its series' chapter list, as the cases that list that series recorded it.
+    // `null` is for a ref that is today's already: one the cases' answers give. An older form always moves.
     'S9.3': () => each(of('moved'), 'no case asks moved yet', ({ c, r }) => {
       const to = r.value as Moved | null;
-      if (to === null || typeof to === 'string') return null;
+      if (to === null) return items.some((i) => i.ref === c.args[0]) || chapters.some((ch) => ch.ref === c.args[0]) ? null : `${c.name} answers \`null\` for "${String(c.args[0])}", a ref no case's answer gives`;
+      if (typeof to === 'string') return null;
       const listed = answered.flatMap(({ c: other, r: got }): Chapter[] => (other.call === 'chapters' && other.args[0] === to.series ? (got.value as unknown as { items: Chapter[] }).items
         : other.call === 'item' && (got.value as unknown as Item).ref === to.series ? (got.value as unknown as Item).chapters ?? [] : []));
       if (!listed.length) return `${c.name} answers a match in "${to.series}", and no case lists that series' chapters`;
