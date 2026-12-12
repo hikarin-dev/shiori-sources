@@ -41,10 +41,15 @@ export interface Evidence {
 
 /**
  * What people's galleries carry today, by the key they carry (`today.json`): the site's home, one stored page's key
- * with the ref and the page it is of, and the form of a stored chapter's ref (a regular expression a ref fits whole).
- * Read from today's code, never written by a source's author.
+ * with the ref and the page it is of (and the values its gallery keeps that the key holds, by their names in `extra`),
+ * and the form of a stored chapter's ref (a regular expression a ref fits whole). Read from today's code, never
+ * written by a source's author.
  */
-export interface Today { home: string; page?: { of: 'item' | 'chapter'; ref: string; n: number; ext: string; key: string }; chapter?: string }
+export interface Today {
+  home: string;
+  page?: { of: 'item' | 'chapter'; ref: string; n: number; ext: string; key: string; extra?: Record<string, Json> };
+  chapter?: string;
+}
 export const todays = (): Record<string, Today> => (existsSync(join(ROOT, 'today.json')) ? JSON.parse(readFileSync(join(ROOT, 'today.json'), 'utf8')) as Record<string, Today> : {});
 const homeOf = (address: unknown) => (typeof address === 'string' ? URL.parse(address)?.hostname.replace(/^www\./, '') : undefined);
 
@@ -240,7 +245,10 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       if (!page) return none('`today.json` has no stored page\'s key for it yet');
       const rule = page.of === 'chapter' ? manifest.refs.chapter : manifest.refs.item;
       if (!rule) return failed(`today's pages are a ${page.of}'s, and the manifest has no ref rule for one`);
-      const key = pageKey(manifest, rule, page.ref, page.n, page.ext);
+      const named = (manifest.continuity?.pageKey ?? '').match(/\{extra\.[^}:]+/g)?.map((hole) => hole.slice(7)) ?? [];
+      const lacking = named.filter((name) => page.extra?.[name] === undefined);
+      if (lacking.length) return none(`the key names what the gallery keeps (${lacking.map((name) => `extra.${name}`).join(', ')}), and \`today.json\`'s stored page gives no such value yet`);
+      const key = pageKey(manifest, rule, page.ref, page.n, page.ext, page.extra);
       return key === page.key ? pass : failed(`page ${page.n} of "${page.ref}" is stored today as ${page.key}, and this package would look for ${key}`);
     },
     'S8.4': () => {

@@ -91,7 +91,8 @@ A source answers `pages` and pictures. Everything around them is here.
 - **L6.2** A gallery stores its item's `extra`, with the version of the source and of the model
   that last read it.
 - **L6.3** A stored page's key comes from the source's template ([package.md](package.md),
-  Continuity) and ends with the page's number and the picture's real type.
+  Continuity), filled from the ref and what the gallery keeps, and ends with the page's number
+  and the picture's real type.
 - **L6.4** When the source's or the model's version moves on, `derive` is run over what's
   stored, with no request, and the new fields are written.
 - **L6.5** `stats` are never stored as fields.
