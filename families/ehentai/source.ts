@@ -5,7 +5,7 @@
 // `api`, its API's address; `forums`, where its account is shown (a site with a sign-in only).
 import {
   absolute, all, attr, category, compact, defineSource, fail, first, languageCode, namespaced, parse, people, plain, text,
-  type How, type Item, type Json, type Page, type Part, type PictureAnswer, type Read, type Tag,
+  type Derived, type How, type Item, type Json, type Page, type Part, type PictureAnswer, type Read, type Tag,
 } from '../../lib/index.ts';
 
 const MOST_A_REQUEST = 25;      // galleries the API answers at once (the API's page: "25 entries per request")
@@ -49,11 +49,13 @@ const isObj = (v: unknown): v is Obj => typeof v === 'object' && v !== null && !
 const asString = (v: unknown): string | undefined => (typeof v === 'string' ? v : typeof v === 'number' ? String(v) : undefined);
 const whole = (v: unknown): number | undefined => { const n = Number(v); return Number.isInteger(n) && n > 0 ? n : undefined; };
 
-/** The item a gallery's API entry says, with no request: an entry the API answers, or what an item kept of one. */
-function itemOf(entry: Obj, home: string): Item {
-  const ref = asString(entry.gid ?? entry.id);
+/** What a gallery's API entry says, with no request: an entry the API answers, or what a gallery kept of one (the
+ *  API's shape, or the shape today's galleries kept of a gallery's page, which has no title). A field it lacks is left
+ *  out, its id and its title among them. */
+function derivedOf(entry: Obj, home: string): Derived {
+  const id = asString(entry.gid ?? entry.id);
+  const ref = id && /^\d+$/.test(id) ? id : undefined;
   const title = plain(text(entry.title)) ?? plain(text(entry.title_jpn));
-  if (!ref || !/^\d+$/.test(ref) || !title) return fail('changed', 'a gallery\'s entry has no id or no title');
   const ja = plain(text(entry.title_jpn));
   const tags: Tag[] = [], artists: string[] = [], languages: string[] = [];
   for (const raw of Array.isArray(entry.tags) ? entry.tags : []) {
@@ -66,7 +68,7 @@ function itemOf(entry: Obj, home: string): Item {
     else { const t = namespaced(s, NAMESPACES); if (t) tags.push(t); }
   }
   const kind = text(entry.category);
-  return compact<Item>({
+  return compact<Derived>({
     ref,
     title,
     altTitles: ja && ja !== title ? [{ lang: 'ja', text: ja }] : undefined,
@@ -81,6 +83,12 @@ function itemOf(entry: Obj, home: string): Item {
     counts: whole(entry.filecount) ? { pages: whole(entry.filecount)! } : undefined,
     uploader: text(entry.uploader),
   });
+}
+
+/** The item a gallery's API entry says. */
+function itemOf(entry: Obj, home: string): Item {
+  const item = derivedOf(entry, home);
+  return item.ref && item.title ? item as Item : fail('changed', 'a gallery\'s entry has no id or no title');
 }
 
 /** What a gallery's page of thumbnails links to, in order, and how many such pages it has. */
@@ -272,9 +280,13 @@ export default defineSource((h, site) => {
       };
     },
 
+    // What a kept gallery holds (thumbnails where it keeps the token they're asked with); nothing, where it holds
+    // nothing this source can read.
     derive: (kept) => {
-      if (!isObj(kept) || typeof kept.token !== 'string') return fail('changed', 'nothing kept to read a gallery from');
-      return { ...itemOf(kept, home), thumbs: true, extra: kept as Json };
+      if (!isObj(kept)) return null;
+      const derived = derivedOf(kept, home);
+      if (!Object.keys(derived).length) return null;
+      return { ...derived, ...(typeof kept.token === 'string' && TOKEN.test(kept.token) ? { thumbs: true } : {}), extra: kept as Json };
     },
 
     link: (ref, kept) => (isObj(kept) && typeof kept.token === 'string' && TOKEN.test(kept.token) && /^\d+$/.test(ref) ? `${home}/g/${ref}/${kept.token}/` : null),
