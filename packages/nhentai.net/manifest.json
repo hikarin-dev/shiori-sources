@@ -24,9 +24,16 @@
     { "match": "nhentai.net/api/v2/galleries/", "method": "GET", "path": "/api/v2/galleries/{id}", "perMinute": 20, "basis": { "from": "published", "url": "https://nhentai.net/api/v2/docs" } },
     { "match": "nhentai.net/api/v2/galleries", "method": "GET", "path": "/api/v2/galleries", "perMinute": 15, "basis": { "from": "published", "url": "https://nhentai.net/api/v2/docs" } },
     { "match": "nhentai.net/api/v2/search", "perMinute": 10, "basis": { "from": "published", "url": "https://nhentai.net/api/v2/docs" } },
+    { "match": "nhentai.net/api/v2/tags/ids", "perMinute": 15, "basis": { "from": "published", "url": "https://nhentai.net/api/v2/docs" } },
     { "match": "nhentai.net/api/v2/user", "perMinute": 45, "basis": { "from": "published", "url": "https://nhentai.net/api/v2/docs" } }
   ],
-  "lists": ["latest", "popular"],
+  "lists": [
+    "latest",
+    "popular",
+    { "id": "popular-week", "name": "Popular this week" },
+    { "id": "popular-month", "name": "Popular this month" },
+    { "id": "popular-all", "name": "Popular of all time" }
+  ],
   "search": {
     "tags": ["tag", "parody", "character", "group"],
     "sorts": [
@@ -42,23 +49,62 @@
       "id": "language",
       "name": "Language",
       "kind": "one",
-      "on": ["latest", "popular", "search"],
+      "on": ["latest", "popular", "popular-week", "popular-month", "popular-all", "search"],
       "options": [
         { "id": "all", "name": "All" },
         { "id": "english", "name": "English" },
         { "id": "japanese", "name": "Japanese" },
         { "id": "chinese", "name": "Chinese" }
       ]
+    },
+    {
+      "id": "category",
+      "name": "Category",
+      "kind": "one",
+      "on": ["latest", "popular", "popular-week", "popular-month", "popular-all", "search"],
+      "options": [
+        { "id": "all", "name": "All" },
+        { "id": "doujinshi", "name": "Doujinshi" },
+        { "id": "manga", "name": "Manga" },
+        { "id": "artistcg", "name": "Artist CG" },
+        { "id": "gamecg", "name": "Game CG" },
+        { "id": "western", "name": "Western" },
+        { "id": "non-h", "name": "Non-H" },
+        { "id": "imageset", "name": "Image Set" },
+        { "id": "cosplay", "name": "Cosplay" },
+        { "id": "asianporn", "name": "Asian Porn" },
+        { "id": "misc", "name": "Misc" }
+      ]
+    },
+    {
+      "id": "pages",
+      "name": "Pages",
+      "kind": "one",
+      "on": ["latest", "popular", "popular-week", "popular-month", "popular-all", "search"],
+      "options": [
+        { "id": "any", "name": "Any" },
+        { "id": "min-20", "name": "20+" },
+        { "id": "min-50", "name": "50+" },
+        { "id": "min-100", "name": "100+" },
+        { "id": "min-200", "name": "200+" }
+      ]
+    },
+    {
+      "id": "not",
+      "name": "Tags left out",
+      "kind": "text",
+      "on": ["latest", "popular", "popular-week", "popular-month", "popular-all", "search"]
     }
   ],
-  "details": "inline",
+  "details": "apart",
   "refs": {
     "item": { "link": "{home}/g/{ref}/" }
   },
   "words": {
-    "category": [{ "id": "asian porn", "name": "Asian Porn" }]
+    "category": [{ "id": "asian porn", "name": "Asian Porn" }],
+    "rating": [{ "id": "pornographic", "name": "Pornographic" }]
   },
-  "gives": ["altTitles", "cover", "people", "tags", "category", "language", "posted", "counts.pages", "related", "pageHints", "thumbs", "stats.favourites"],
+  "gives": ["altTitles", "cover", "people", "tags", "category", "rating", "language", "posted", "counts.pages", "related", "pageHints", "thumbs", "stats.favourites"],
   "auth": {
     "kind": "key",
     "unlocks": ["archive", "limits"],
@@ -72,6 +118,7 @@
       { "match": "nhentai.net/api/v2/galleries/", "method": "GET", "path": "/api/v2/galleries/{id}", "perMinute": 45, "basis": { "from": "published", "url": "https://nhentai.net/api/v2/docs" } },
       { "match": "nhentai.net/api/v2/galleries", "method": "GET", "path": "/api/v2/galleries", "perMinute": 30, "basis": { "from": "published", "url": "https://nhentai.net/api/v2/docs" } },
       { "match": "nhentai.net/api/v2/search", "perMinute": 20, "basis": { "from": "published", "url": "https://nhentai.net/api/v2/docs" } },
+      { "match": "nhentai.net/api/v2/tags/ids", "perMinute": 15, "basis": { "from": "published", "url": "https://nhentai.net/api/v2/docs" } },
       { "match": "nhentai.net/api/v2/user", "perMinute": 45, "basis": { "from": "published", "url": "https://nhentai.net/api/v2/docs" } }
     ]
   },

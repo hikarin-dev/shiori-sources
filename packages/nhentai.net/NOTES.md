@@ -94,11 +94,22 @@ owner's), the tags' names 15, the profile 45.
 
 ## What's odd
 
-- **Lists carry tag ids, not names.** A list's item has `tag_ids` only; their names cost `/tags/ids` (one more
-  request a part, 15 a minute). Cards so carry their title, thumbnail, page count and favourites, and an item its
-  tags.
+- **Lists carry tag ids, not names.** A list's item has `tag_ids` only. Cards carry their title, thumbnail, page
+  count, favourites and language (by its tag's id) at once; their tags come apart (`details: 'apart'`): `detailsOf`
+  asks `/tags/ids` for the whole part's ids together (100 a request, at most 3 a part, 15 requests a minute), and
+  keeps the last 1000 names met (`h.cache`, an hour) so a later part asks only for those it hasn't met. A card keeps
+  its ids in `extra` for that. Today's extension does the same, with its names kept in memory.
 - **The search can't be asked with no words.** With none (a list, or a search of filters only) the source asks
   `pages:>0`, the site's own syntax for every gallery.
+- **Lists and filters.** The newest list is `/galleries`; the popular ones (now, this week, this month, all time)
+  and any list with a filter chosen are the search in that order. Filters are terms of the same search: a language
+  (`language:english`), a category (`category:artistcg`, the site's own words), the least pages (`pages:>=50`) and
+  tags left out (`-tag:"…"`, comma-separated). A gallery the person's blacklist hides (`blacklisted`, with a key) is
+  left out of a part.
+- **Category and rating.** The category is the site's category tag (`artistcg` is `artist cg`, `asianporn`
+  `asian porn`, declared), and `non-h` is `misc`, as today's galleries have it. The site is for adults, so every
+  gallery is rated `pornographic` but a `non-h` one, `suggestive`: today's rule (the shared one for adult
+  archives).
 - **Titles.** `title.english` is the gallery's title in Latin letters (often Japanese written so, with the circle
   and language in brackets), `title.japanese` the original's; the first is the title, the second an alternative in
   Japanese. `pretty` is the first without its brackets and is left out.
@@ -112,8 +123,9 @@ owner's), the tags' names 15, the profile 45.
 - **Doubled extensions.** A cover's and some thumbnails' paths end `.webp.webp` (`cover.webp.webp`, `2t.webp.webp`);
   the site serves them so, and they're asked as given (recorded: both answer a webp).
 - **A card's language** is read from its `tag_ids`, by the site's three language tags (12227 English, 6346 Japanese,
-  seen in the recorded galleries' tags; 29963 Chinese, as nhviewer-universal's notes name it). `translated` (17249)
-  names no language.
+  seen in the recorded galleries' tags; 29963 Chinese, as nhviewer-universal's notes name it and the recorded
+  `/tags/ids` answer confirms). `translated` (17249) and `rewrite` name no language: they're kept as tags of the kind
+  `other`, as today's galleries keep them among their tags.
 - **The parody `original`** is the site's word for a work that parodies nothing; it's kept as the site gives it.
 - **Covers and thumbnails are larger than the API says** (a cover listed 350×496 came 700×992): the API's sizes are
   layout sizes. Pages' sizes are their own and are given as `pageHints` and with each page.
@@ -125,12 +137,15 @@ owner's), the tags' names 15, the profile 45.
 
 - `/galleries/tagged?tag_id=` (a tag's galleries by its id, in the same five orders): the search's `tag:"…"` finds
   the same by name in one request, so a tag's id is never needed.
-- `/tags/ids` (a list's tag names), `/galleries/{id}/comments`, `/galleries/random`, `/galleries/popular` (the
-  front page's few "popular now", unpaged: the `popular-today` search pages the same order).
-- With a key: favourites, the person's blacklist applied to lists (`blacklisted`), and `cbz` and `torrent` files.
-  None is a thing the model has.
-- The search's numeric and date terms (`pages:>20`, `uploaded:<7d`, `favorites:>=100`) work when typed, as the
-  site's own syntax; they're not filters of their own.
+- `/galleries/{id}/comments`, `/galleries/random`, `/galleries/popular` (the front page's few "popular now",
+  unpaged: the `popular-today` search pages the same order).
+- With a key: favourites, and `cbz` and `torrent` files (the archive asks a `zip`: the pages and a `meta.json`,
+  which the library skips; today's extension asks a `cbz`, the same pages with a `ComicInfo.xml`). None of the rest
+  is a thing the model has.
+- The search's date and favourites terms (`uploaded:<7d`, `favorites:>=100`) work when typed, as the site's own
+  syntax; they're not filters of their own.
+- Searching by an artist (`artist:"…"`) or a language tag works when typed, but a card's artist or language can't be
+  pressed to search by it: the model's search tags are tag kinds, and an artist is a person, a language a field.
 
 ## What waits
 

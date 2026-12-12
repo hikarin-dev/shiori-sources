@@ -11,9 +11,21 @@ const CONFIG_SECONDS = 3600;     // the servers' list, kept as long as `h.cache`
 const MOST_KEPT = 120_000;       // `extra` stays within its 128 KB
 // The site's categories as the model's, with the one this source declares (`words`).
 const KINDS = [...CATEGORIES, 'asian porn'];
+// The site's category for a work with no sex in it: the model's `misc`, rated `suggestive`. Everything else the site
+// has is `pornographic`.
+const NON_H = 'non-h';
 // The site's languages, as its search names them, by the filter's options.
 const LANGUAGES = ['english', 'japanese', 'chinese'];
-// The orders a search is asked in, by the manifest's sorts: the site's `sort` values.
+// The site's categories, as its search names them (`category:artistcg`), by the filter's options.
+const CATEGORY_WORDS = ['doujinshi', 'manga', 'artistcg', 'gamecg', 'western', NON_H, 'imageset', 'cosplay', 'asianporn', 'misc'];
+// The least pages a gallery has, by the filter's options (`pages:>=20`).
+const LEAST_PAGES: Record<string, number> = { 'min-20': 20, 'min-50': 50, 'min-100': 100, 'min-200': 200 };
+// Tag names by their ids (`/tags/ids`): at most 100 ids a request, at most 3 requests for a part's cards, and the
+// last names met kept (within `h.cache`'s 64 KB a value) so the next part asks only for the ones it hasn't met.
+const IDS_A_LOOKUP = 100;
+const LOOKUPS_A_PART = 3;
+const NAMES_KEPT = 1000;
+// The orders a list or a search is asked in, by the manifest's lists and sorts: the site's `sort` values.
 const SORTS: Record<string, string> = {
   latest: 'date', popular: 'popular-today', 'popular-week': 'popular-week', 'popular-month': 'popular-month', 'popular-all': 'popular',
 };
@@ -55,6 +67,28 @@ function keptOf(g: Obj): Obj {
   return kept;
 }
 
+/** What a gallery's tags (the API's tag objects, `{ type, name }`) say: its artists, its tags by kind, its category
+ *  and rating, and its language. A language tag that names no language (`translated`, `rewrite`) is a tag of its
+ *  own. */
+function describe(tags: Obj[], scanlator?: unknown): Pick<Item, 'people' | 'tags' | 'category' | 'rating' | 'language'> {
+  const named = (type: string) => tags.filter((t) => t.type === type).map((t) => t.name);
+  const kinds = named('category').map((n) => text(n)?.toLowerCase());
+  const languages = named('language');
+  return {
+    people: mergePeople(people(named('artist'), ['art']), people(text(scanlator) ? [scanlator] : [], ['translator'])),
+    tags: [
+      ...named('tag').map((n) => tag('tag', n)),
+      ...named('parody').map((n) => tag('parody', n)),
+      ...named('character').map((n) => tag('character', n)),
+      ...named('group').map((n) => tag('group', n)),
+      ...languages.filter((n) => languageCode(n) === undefined).map((n) => tag('other', n)),
+    ].filter((t) => t !== undefined),
+    category: kinds.map((n) => (n === NON_H ? 'misc' : category(n, KINDS))).find((c) => c !== undefined),
+    rating: kinds.includes(NON_H) ? 'suggestive' : 'pornographic',
+    language: languages.map((n) => languageCode(n)).find((l) => l !== undefined),
+  };
+}
+
 /** The item a kept gallery says, with no request. */
 function itemOf(k: Obj): Item {
   const ref = idOf(k.id);
@@ -63,8 +97,6 @@ function itemOf(k: Obj): Item {
   const title = text(titles.english) ?? text(titles.japanese) ?? text(titles.pretty);
   if (!title) return fail('changed', 'a gallery has no title');
   const ja = text(titles.japanese);
-  const tags = objects(k.tags);
-  const named = (type: string) => tags.filter((t) => t.type === type).map((t) => t.name);
   const pages = objects(k.pages);
   const cover = pathOf(isObj(k.cover) ? k.cover.path : undefined) ?? pathOf(isObj(k.thumbnail) ? k.thumbnail.path : undefined);
   const favourites = positive(k.num_favorites);
@@ -74,15 +106,7 @@ function itemOf(k: Obj): Item {
     title,
     altTitles: ja && ja !== title ? [{ lang: 'ja', text: ja }] : undefined,
     cover: cover ? { path: cover } : undefined,
-    people: mergePeople(people(named('artist'), ['art']), people(text(k.scanlator) ? [k.scanlator] : [], ['translator'])),
-    tags: [
-      ...named('tag').map((n) => tag('tag', n)),
-      ...named('parody').map((n) => tag('parody', n)),
-      ...named('character').map((n) => tag('character', n)),
-      ...named('group').map((n) => tag('group', n)),
-    ].filter((t) => t !== undefined),
-    category: named('category').map((n) => category(n, KINDS)).find((c) => c !== undefined),
-    language: named('language').map((n) => languageCode(n)).find((l) => l !== undefined),
+    ...describe(objects(k.tags), k.scanlator),
     posted: seconds(k.upload_date),
     counts: count ? { pages: count } : undefined,
     related: objects(k.related).flatMap((r) => {
@@ -97,23 +121,29 @@ function itemOf(k: Obj): Item {
   });
 }
 
-/** A card, from a list's item (`GalleryListItem`): its titles, its thumbnail, its page count and favourites. */
+const tagIds = (v: unknown): number[] => (Array.isArray(v) ? v.filter((id): id is number => Number.isInteger(id)) : []);
+
+/** A card, from a list's item (`GalleryListItem`): its titles, its thumbnail, its page count and favourites, and
+ *  its language by its tags' ids. It keeps those ids (`extra`), for `detailsOf` to name. A gallery the person's
+ *  blacklist hides (`blacklisted`, with a key) is no card. */
 function cardOf(g: Obj): Item | undefined {
   const ref = idOf(g.id);
   const title = text(g.english_title) ?? text(g.japanese_title);
-  if (!ref || !title) return undefined;
+  if (!ref || !title || g.blacklisted === true) return undefined;
   const ja = text(g.japanese_title);
   const cover = pathOf(g.thumbnail);
   const pages = positive(g.num_pages);
   const favourites = positive(g.num_favorites);
+  const ids = tagIds(g.tag_ids);
   return compact<Item>({
     ref,
     title,
     altTitles: ja && ja !== title ? [{ lang: 'ja', text: ja }] : undefined,
     cover: cover ? { path: cover } : undefined,
-    language: (Array.isArray(g.tag_ids) ? g.tag_ids : []).map((id) => (typeof id === 'number' ? LANGUAGE_TAGS[id] : undefined)).find((l) => l !== undefined),
+    language: ids.map((id) => LANGUAGE_TAGS[id]).find((l) => l !== undefined),
     counts: pages ? { pages } : undefined,
     stats: favourites ? { favourites } : undefined,
+    extra: ids.length ? { tag_ids: ids } : undefined,
   });
 }
 
@@ -168,38 +198,77 @@ export default defineSource((h) => {
     return { items, next: pages !== undefined ? (page < pages ? page + 1 : null) : (items.length ? page + 1 : null) };
   };
   const pageOf = (next: Json) => (typeof next === 'number' && Number.isInteger(next) && next > 1 ? next : 1);
-  const languageOf = (how?: How) => {
-    const value = how?.filters?.language;
-    return typeof value === 'string' && LANGUAGES.includes(value) ? value : undefined;
-  };
-  // The site's search: its words as typed (the site's own syntax), the tags chosen, the language, in an order.
-  const search = async (words: string, next: Json, how: How | undefined, sort: string): Promise<Part<Item>> => {
-    const terms = [text(words)];
+  // The tags and filters chosen, as terms of the site's own search: `tag:"…"`, `language:english`,
+  // `category:manga`, `pages:>=20`, and each tag left out as `-tag:"…"`.
+  const termsOf = (how?: How): string[] => {
+    const terms: string[] = [];
     for (const t of how?.tags ?? []) {
       const ns = NAMESPACES[t.kind];
       const name = text(t.name)?.replace(/"/g, '');
       if (ns && name) terms.push(`${ns}:"${name}"`);
     }
-    const language = languageOf(how);
-    if (language) terms.push(`language:${language}`);
+    const { language, category: kind, pages, not } = how?.filters ?? {};
+    if (typeof language === 'string' && LANGUAGES.includes(language)) terms.push(`language:${language}`);
+    if (typeof kind === 'string' && CATEGORY_WORDS.includes(kind)) terms.push(`category:${kind}`);
+    if (typeof pages === 'string' && LEAST_PAGES[pages]) terms.push(`pages:>=${LEAST_PAGES[pages]}`);
+    for (const left of (typeof not === 'string' ? not.split(',') : []).map((t) => t.trim().replace(/"/g, '')).filter(Boolean)) terms.push(`-tag:"${left}"`);
+    return terms;
+  };
+  // The site's search: its words as typed (the site's own syntax) and the terms chosen, in an order.
+  const search = async (words: string, next: Json, how: How | undefined, sort: string): Promise<Part<Item>> => {
     // The site's search needs words; with none, every gallery (`pages:>0`, its documented syntax).
-    const query = terms.filter(Boolean).join(' ') || 'pages:>0';
+    const query = [text(words), ...termsOf(how)].filter(Boolean).join(' ') || 'pages:>0';
     const page = pageOf(next);
     const url = `${API}/search?${new URLSearchParams({ query, sort, page: String(page) })}`;
     return part((await h.fetch(url, { as: 'json' })).json, page);
   };
 
+  // The names of tags by their ids: those kept, and the rest asked for (`/tags/ids`), at most a part's worth.
+  const tagNames = async (ids: number[]): Promise<Map<number, Obj>> => {
+    const had = await h.cache.get('tag-names');
+    const known = new Map<number, Obj>();
+    for (const t of Array.isArray(had) ? had : []) if (Array.isArray(t) && typeof t[0] === 'number') known.set(t[0], { type: t[1], name: t[2] });
+    const unmet = [...new Set(ids)].filter((id) => !known.has(id)).slice(0, IDS_A_LOOKUP * LOOKUPS_A_PART);
+    if (!unmet.length) return known;
+    for (let i = 0; i < unmet.length; i += IDS_A_LOOKUP) {
+      const got = (await h.fetch(`${API}/tags/ids?ids=${unmet.slice(i, i + IDS_A_LOOKUP).join(',')}`, { as: 'json' })).json;
+      if (!Array.isArray(got)) return fail('changed', 'the tags\' names aren\'t a list');
+      for (const t of objects(got)) {
+        const id = num(t.id), type = text(t.type), name = text(t.name);
+        if (id !== undefined && type && name) known.set(id, { type, name });
+      }
+    }
+    let keep = [...known].slice(-NAMES_KEPT).map(([id, t]) => [id, t.type, t.name] as Json);
+    while (JSON.stringify(keep).length > 60_000) keep = keep.slice(keep.length >> 3);
+    await h.cache.set('tag-names', keep, CONFIG_SECONDS);
+    return known;
+  };
+
   return {
     list: async (kind, next, how) => {
-      if (kind === 'popular') return search('', next, how, SORTS.popular!);
-      if (kind !== 'latest') return fail('changed', `there is no list "${kind}"`);
-      // The newest galleries are a list of their own; in one language, the search in its newest first.
-      if (languageOf(how)) return search('', next, how, SORTS.latest!);
+      const sort = SORTS[kind];
+      if (!sort) return fail('changed', `there is no list "${kind}"`);
+      // The newest galleries are a list of their own; with tags or filters chosen, and in the other orders, the
+      // search.
+      if (kind !== 'latest' || termsOf(how).length) return search('', next, how, sort);
       const page = pageOf(next);
       return part((await h.fetch(`${API}/galleries?page=${page}`, { as: 'json' })).json, page);
     },
 
     search: async (query, next, how) => search(query, next, how, SORTS[how?.sort ?? ''] ?? SORTS.latest!),
+
+    // A part's cards with what their tags say: the tags' names asked for the whole part at once (a list names its
+    // galleries' tags by id alone).
+    detailsOf: async (cards) => {
+      const ids = cards.map((card) => tagIds(isObj(card.extra) ? card.extra.tag_ids : undefined));
+      const names = await tagNames(ids.flat());
+      return cards.map((card, i) => {
+        const tags = ids[i]!.flatMap((id): Obj[] => { const t = names.get(id); return t ? [t] : []; });
+        if (!tags.length) return card;
+        const said = describe(tags);
+        return compact<Item>({ ...card, ...said, language: said.language ?? card.language });
+      });
+    },
 
     item: async (ref) => {
       const kept = keptOf(await gallery(ref, true));
