@@ -56,6 +56,9 @@ waits for that one to end, it doesn't remove the hold.
     Desktop's window (its check loops or refuses there). Only then is it `cookies`, naming the
     cookies to paste from published references, with what was seen in the package's notes
     ([spec/requests.md](spec/requests.md), Accounts).
+  - A sign-in in a window names the cookies that carry it (`holds`) where a published reference
+    or the owner names them: a site that gives every visitor its session cookie, or whose sign-in
+    cookie lasts under a day, needs them, or its kept sign-in reads wrong.
 - **A site behind a check Shiori Desktop's window doesn't pass** (it never clears there, the owner
   has seen it) is read through a host whose pages do. Declare the page that sits behind it with
   `"check": true`, and give each case that needs that page `"needs": ["check"]`. `record` and

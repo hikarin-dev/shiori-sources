@@ -1,15 +1,16 @@
 // tools/runner/session.ts — whether the owner is signed in to a source whose sign-in is a window (tester.md, Cases):
-// the cookies its sign-in window set on the domains its sign-in names (`auth.cookies`), named when the window closes
-// (as Shiori Desktop notes them: desktop/source-library/sessions.ts), still in the runner's profile and unexpired.
-// Only names and domains are ever read or written here, never a value.
+// the cookies that carry its session, those its sign-in window set or changed on the domains its sign-in names
+// (`auth.cookies`; of them, those `auth.holds` names, or else those meant to outlast the visit), named when the window
+// closes (as Shiori Desktop notes them: desktop/source-library/sessions.ts), still in the runner's profile and
+// unexpired. Only names and domains are ever read or written here, never a value.
 // (Cookies pasted for a sign-in by pasting are kept as a key is, and never in the profile's cookie store: start.ts.)
 import { existsSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { join } from 'node:path';
 import type { DatabaseSync } from 'node:sqlite';
-import { sessionNotes, type Named } from '../../../desktop/source-library/sessions.ts';
+import { sessionNotes, type Named, type Seen } from '../../../desktop/source-library/sessions.ts';
 
-export type { Named };
+export type { Named, Seen };
 /** The notes of the sign-in windows' sessions in the runner's `profile`, as Shiori Desktop keeps them in its data folder. */
 export const notesIn = (profile: string) => sessionNotes(join(profile, 'source-sessions'));
 /** The sources' session's cookie store in the runner's profile (`persist:sources`). */
@@ -18,10 +19,10 @@ const STORE = ['Partitions', 'sources', 'Network', 'Cookies'];
 const FROM_1601 = 11_644_473_600_000;
 
 /**
- * What the sign-in window set, kept as the source's session: the cookies on its domains that weren't there before it
- * opened, or, where it set none new (the owner was signed in already), all those there when it closed. None removes it.
+ * What the sign-in window set, kept as the source's session: of the cookies on its domains when it closed, those new or
+ * changed since it opened that carry the sign-in (sessions.ts). Where none is, the note stands; nothing there removes it.
  */
-export const keepSession = (profile: string, id: string, before: Named[], after: Named[]): void => notesIn(profile).keep(id, before, after);
+export const keepSession = (profile: string, id: string, before: Seen[], after: Seen[], o?: { holds?: string[]; now?: number }): void => notesIn(profile).keep(id, before, after, o);
 
 /** The cookies source `id`'s sign-in kept, as `keepSession` named them; none where it has no session noted. */
 export const sessionNames = (profile: string, id: string): Named[] => notesIn(profile).names(id);
