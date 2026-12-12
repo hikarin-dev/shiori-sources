@@ -4,26 +4,30 @@ What was learned about the site while writing this source.
 
 ## References
 
-- The code today's galleries were made with (not part of this repository; read, not copied, 2026-12-12, the
-  owner's choice: this build is not clean room). Facts taken: the site's current API is `/api/v2`, signed inside an
-  obfuscated virtual machine of the site's client, its answers encoded (`application/octet-stream`) and decoded by
-  that same client; how the client is found in the site's page (below); the paths `titles`, `titles/{id}`,
-  `titles/{id}/chapters`, `titles/{id}/volumes`, `chapters/{id}`, `volumes/{id}` and `tags`; their parameters as
-  the site's own Browse page sends them (`keyword`, `order[field]`, `genres_in[]`, `genres_ex[]`, `theme_ids[]`,
-  `demographics[]`, `types[]`, `statuses[]`, `content_ratings[]`, `languages[]`, `authors[]`, `artists[]`,
-  `year_from`, `min_chap`, `genres_mode`, `theme_mode`, `page`, `limit`); the orders' fields (`chapter_updated_at`,
-  `views_30d`, `views_7d`, `views_total`, `trending`, `created_at`, `relevance`, `score`, `follows_total`, `title`,
-  `year`); the ids of the genres, formats, themes and demographics (the site's own `filter-options`); the language
-  codes (`es-la`, `pt-br`); the refs and page keys galleries carry; one release kept of each chapter number
-  (official first, then the newest); and how a gallery kept under the earlier ids is found again.
-- Keiyoushi extensions, MangaFire: https://github.com/keiyoushi/extensions-source/tree/main/src/all/mangafire, read
-  at commit `3a59f85357` (2026-12-07), and its history
+- Keiyoushi extensions, MangaFire: https://github.com/keiyoushi/extensions-source/tree/main/src/all/mangafire,
+  chiefly https://github.com/keiyoushi/extensions-source/blob/main/src/all/mangafire/src/eu/kanade/tachiyomi/extension/all/mangafire/MangaFire.kt,
+  read at commit `3a59f85357` (2026-12-07), and its history
   (https://github.com/keiyoushi/extensions-source/commits/main/src/all/mangafire). Facts taken: two requests a
   second (`rateLimit(2)`), the shape-picking check (`{"error":"captcha_required"}`, a 403, passed in a browser), the
   site's rebuild on a JSON API in July 2026 and that pages stopped being scrambled then. It still reads the
   site's earlier `/api/` (numeric chapter ids), not `/api/v2`.
 - gallery-dl, MangaFire extractor: https://github.com/mikf/gallery-dl/blob/master/gallery_dl/extractor/mangafire.py
   Facts taken: the site's older addresses, `/manga/{slug}.{hid}` and `/read/{slug}.{hid}/{lang}/chapter-{n}`.
+
+## Today's code
+
+This build is not clean room (the owner's choice, 2026-12-12): the code today's galleries were made with, which
+has no public address and is not part of this repository, was read, not copied. Facts taken: the site's current
+API is `/api/v2`, signed inside an obfuscated virtual machine of the site's client, its answers encoded (`application/octet-stream`) and decoded by
+that same client; how the client is found in the site's page (below); the paths `titles`, `titles/{id}`,
+`titles/{id}/chapters`, `titles/{id}/volumes`, `chapters/{id}`, `volumes/{id}` and `tags`; their parameters as
+the site's own Browse page sends them (`keyword`, `order[field]`, `genres_in[]`, `genres_ex[]`, `theme_ids[]`,
+`demographics[]`, `types[]`, `statuses[]`, `content_ratings[]`, `languages[]`, `authors[]`, `artists[]`,
+`year_from`, `min_chap`, `genres_mode`, `theme_mode`, `page`, `limit`); the orders' fields (`chapter_updated_at`,
+`views_30d`, `views_7d`, `views_total`, `trending`, `created_at`, `relevance`, `score`, `follows_total`, `title`,
+`year`); the ids of the genres, formats, themes and demographics (the site's own `filter-options`); the language
+codes (`es-la`, `pt-br`); the refs and page keys galleries carry; one release kept of each chapter number
+(official first, then the newest); and how a gallery kept under the earlier ids is found again.
 
 ## The site's own client, in its page
 
@@ -45,9 +49,12 @@ asks the site's own client, in a hidden page of the site (`pages`: `site`, the f
   it fails, saying how many clients it saw and what the page is titled, so a page showing the site's check in
   place of itself is told apart from a client made another way.
 - **What a request costs.** Each exchange is one request at the gate, at the source's pace. The page itself is
-  loaded once a session (about 30 requests on the sources' session: its document, scripts, styles and the
-  pictures and API calls of the front page), and closed when the source closes. The development runner closes the
-  source after every case, so `record` and `live` load it once a case that asks it.
+  loaded once a session (about 30 requests on the sources' session: its document, scripts, styles and fonts, the
+  pictures and API calls of the front page, and the counters and analytics it loads from other hosts:
+  `fonts.googleapis.com`, `fonts.gstatic.com`, `static.cloudflareinsights.com`, `count-server.sharethis.com`,
+  `whos.amung.us` in the live run of 2026-12-12), and closed when the source closes. The development runner closes
+  the source after every case, so `record` and `live` load it once a case that asks it (the live run: 633 requests
+  for 43 cases).
 - **Why a page and not a carried signer (S5.2).** The earlier build carried the `/api/` signer's tables; `/api/`'s
   chapter ids are numbers, and people's galleries are kept under `/api/v2`'s. `/api/v2`'s signer runs inside an
   obfuscated machine that changes with the site's builds, and its answers are encoded: carrying both would be a copy

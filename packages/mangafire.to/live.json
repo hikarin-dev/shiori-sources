@@ -1,11 +1,16 @@
 {
-  "at": "2026-12-11T08:54:38.165Z",
-  "sourceHash": "1245353b3bf7534c0747a0337f5781145bcde1ccb10d161f006d5eb20cbd3b89",
-  "requests": 19,
+  "at": "2026-12-12T04:07:11.146Z",
+  "sourceHash": "0abbb81144c616619c9bb947045e5d32889a4e97d6329f60e893170a91098d6c",
+  "requests": 633,
   "hosts": [
+    "count-server.sharethis.com",
+    "fonts.googleapis.com",
+    "fonts.gstatic.com",
     "l1n.mfcdn2.xyz",
     "mangafire.to",
-    "s.mfcdn.nl"
+    "s.mfcdn.nl",
+    "static.cloudflareinsights.com",
+    "whos.amung.us"
   ],
   "cases": {
     "chapters": "same",
@@ -30,22 +35,33 @@
     "pages": "same",
     "popular-1": "same",
     "popular-2": "same",
+    "popular-all-1": "same",
+    "popular-week-1": "same",
+    "reads-chapter-digits": "same",
     "reads-chapter": "same",
     "reads-older-chapter": "same",
     "reads-older-reader": "same",
     "reads-older-title": "same",
     "reads-title": "same",
-    "reads-today-chapter": "same",
     "reads-volume": "same",
+    "search-artist": "same",
+    "search-author": "same",
     "search-filtered": "same",
+    "search-genres": "same",
+    "search-language": "same",
     "search-last": "same",
+    "search-own-tag": "same",
     "search-rated": "same",
     "search-tags": "same",
-    "search": "same"
+    "search-themes": "same",
+    "search": "same",
+    "trending-1": "same"
   },
   "points": {
     "S3.15": "pass",
     "S1.10": "pass",
-    "S4.3": "pass"
+    "S4.3": "pass",
+    "S5.1": "pass",
+    "S5.4": "pass"
   }
 }
