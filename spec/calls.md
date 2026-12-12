@@ -45,7 +45,7 @@ is asynchronous bar the four at the end.
 | `thumbs(ref, next, kept?)` | `{ items: Thumb[], next }` | where the site serves a work's page thumbnails |
 | `archive(ref, kept?)` | `{ url: Address }` | where the site offers a work as one file |
 | `account()` | `{ name: string }` or `null` | with `auth` of kind `window` or `cookies`, and of kind `key` where the site says whose key it is |
-| `derive(kept)` | `Item` | required |
+| `derive(kept)` | `Item` as far as `kept` holds it, or `null` ([model.md](model.md), Kept) | required |
 | `link(ref, kept?)` | an address or `null` | only where `refs.*.link` can't say it |
 | `reads(address)` | `{ ref, kept?, chapter? }` or `null`: the item's ref, and the chapter's where the address is a chapter's | only where `refs.*.reads` can't say it |
 | `shortId(ref)` | text | only where `refs.*.short` can't say it |

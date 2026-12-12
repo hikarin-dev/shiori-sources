@@ -147,13 +147,19 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       return list.slice(first).every((ch) => ch.kind === 'volume') ? null : `${name} lists a chapter after a volume`;
     }),
     'S2.10': () => each(of('item'), 'no case answers an item yet', ({ c, r }) => (r.findings.some((f) => f.point === 'L3.4' && f.at.endsWith('extra')) ? `${c.name}: \`extra\` is over its size` : null)),
-    'S2.11': () => each(of('item'), 'no case answers an item yet', ({ c, r }) => {
-      const { stats: _stats, ...item } = r.value as unknown as Item;
-      if (!r.derived) return `${c.name} answers no \`extra\`, so nothing can be derived`;
-      if (r.derived.error) return `${c.name}: derive failed as "${r.derived.error.code}": ${r.derived.error.message}`;
-      const { stats: _derived, ...again } = r.derived.value as unknown as Item;
-      return stable(again) === stable(item) ? null : `${c.name}: derive(extra) isn't the item, field for field`;
-    }),
+    'S2.11': () => {
+      // derive answers what a kept record holds, or null: it never fails, whatever a record people keep lacks (model.md).
+      const refused = cases.find((c) => c.call === 'derive' && c.throws);
+      if (refused) return failed(`${refused.name} expects derive to fail as "${refused.throws}": derive answers what a kept record holds, or null, and never fails`);
+      return each(of('item'), 'no case answers an item yet', ({ c, r }) => {
+        const { stats: _stats, ...item } = r.value as unknown as Item;
+        if (!r.derived) return `${c.name} answers no \`extra\`, so nothing can be derived`;
+        if (r.derived.error) return `${c.name}: derive failed as "${r.derived.error.code}": ${r.derived.error.message}`;
+        if (r.derived.value === null) return `${c.name}: derive(extra) answers null, and \`extra\` is the item's own`;
+        const { stats: _derived, ...again } = r.derived.value as unknown as Item;
+        return stable(again) === stable(item) ? null : `${c.name}: derive(extra) isn't the item, field for field`;
+      });
+    },
     'S3.1': () => {
       const parts = of('list', 'search');
       const lists = new Map<string, typeof parts>();

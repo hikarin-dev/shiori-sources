@@ -138,7 +138,7 @@ of the points beside it.
 | `reads(link(ref))` is `ref`, for every ref in every answer | S1.15 |
 | Every answer fits the model, with no empty value, no markup and no word outside its list | S2.1–S2.4 |
 | Chapter refs are unique, and volumes come after chapters | S2.5, S2.7 |
-| `extra` is within its size, and `derive(extra)` of each item answers that item with no request | S2.10, S2.11, S3.12 |
+| `extra` is within its size, `derive(extra)` of each item answers that item with no request, and no case expects derive to fail | S2.10, S2.11, S3.12 |
 | A list's parts move on: no item twice, and the last `next` is `null` | S3.1 |
 | A ref a list gave opens as an item, wherever a case has both | S3.2 |
 | A series' roster took no request a chapter | S3.8 |

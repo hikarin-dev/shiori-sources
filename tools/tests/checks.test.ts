@@ -102,6 +102,13 @@ test('S8.2 a request is held to the first bucket its method and path fit', async
   assert.equal(verdicts(e)['S8.2']!.why, 'list-1: two requests to POST api.example.org/list/ (/list/{kind}/download) 3000 ms apart, where its bucket says 30000');
 });
 
+test('S2.11 derive never fails: no case expects it to, whatever a kept record lacks', async () => {
+  const e = await evidence();
+  assert.equal(verdicts(e)['S2.11']!.is, 'pass');
+  e.pkg.cases = [...e.pkg.cases, { name: 'derive-old', call: 'derive', args: [{ id: 'a1' }], asks: [], throws: 'changed' }];
+  assert.equal(verdicts(e)['S2.11']!.why, 'derive-old expects derive to fail as "changed": derive answers what a kept record holds, or null, and never fails');
+});
+
 test('S8.2 a redirect\'s steps are one request, timed by its first', async () => {
   const e = await evidence();
   const run = e.out.ran.find((r) => r.name === 'item')!;

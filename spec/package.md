@@ -385,7 +385,8 @@ Points:
 - **S9.5** What a later call needs and a gallery keeps today (a token, a key in its address) is
   read from where it's kept today.
 - **S9.6** `derive` reads each shape today's galleries keep, as its site's continuity sheet lists
-  them ([model.md](model.md)).
+  them ([model.md](model.md)): a case each, answering what that shape holds (a shape with no
+  title answers none).
 
 These hold from the first gallery a rebuilt source stores.
 
