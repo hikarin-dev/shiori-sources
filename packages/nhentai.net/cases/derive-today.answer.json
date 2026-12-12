@@ -1,0 +1,384 @@
+{
+  "ref": "705079",
+  "title": "Made in Yamato Ch. 25",
+  "tags": [
+    {
+      "kind": "tag",
+      "name": "rough translation"
+    },
+    {
+      "kind": "tag",
+      "name": "inflation"
+    },
+    {
+      "kind": "tag",
+      "name": "scanmark"
+    },
+    {
+      "kind": "tag",
+      "name": "weight gain"
+    }
+  ],
+  "category": "manga",
+  "posted": 1797039410,
+  "language": "en",
+  "counts": {
+    "pages": 22
+  },
+  "pageHints": [
+    {
+      "width": 669,
+      "height": 948
+    },
+    {
+      "width": 636,
+      "height": 950
+    },
+    {
+      "width": 655,
+      "height": 954
+    },
+    {
+      "width": 639,
+      "height": 953
+    },
+    {
+      "width": 637,
+      "height": 951
+    },
+    {
+      "width": 642,
+      "height": 953
+    },
+    {
+      "width": 642,
+      "height": 950
+    },
+    {
+      "width": 645,
+      "height": 950
+    },
+    {
+      "width": 655,
+      "height": 949
+    },
+    {
+      "width": 644,
+      "height": 951
+    },
+    {
+      "width": 652,
+      "height": 948
+    },
+    {
+      "width": 653,
+      "height": 947
+    },
+    {
+      "width": 658,
+      "height": 951
+    },
+    {
+      "width": 653,
+      "height": 951
+    },
+    {
+      "width": 662,
+      "height": 949
+    },
+    {
+      "width": 641,
+      "height": 944
+    },
+    {
+      "width": 664,
+      "height": 952
+    },
+    {
+      "width": 643,
+      "height": 950
+    },
+    {
+      "width": 657,
+      "height": 948
+    },
+    {
+      "width": 652,
+      "height": 952
+    },
+    {
+      "width": 661,
+      "height": 952
+    },
+    {
+      "width": 666,
+      "height": 950
+    }
+  ],
+  "thumbs": true,
+  "stats": {
+    "favourites": 6
+  },
+  "extra": {
+    "id": 705079,
+    "media_id": 4397654,
+    "title": {
+      "english": "Made in Yamato Ch. 25",
+      "pretty": "Made in Yamato Ch. 25"
+    },
+    "upload_date": 1797039410,
+    "tags": [
+      {
+        "id": 17249,
+        "type": "language",
+        "name": "translated",
+        "url": "/language/translated/",
+        "count": 294112
+      },
+      {
+        "id": 12227,
+        "type": "language",
+        "name": "english",
+        "url": "/language/english/",
+        "count": 152528
+      },
+      {
+        "id": 33173,
+        "type": "category",
+        "name": "manga",
+        "url": "/category/manga/",
+        "count": 140589
+      },
+      {
+        "id": 138277,
+        "type": "tag",
+        "name": "rough translation",
+        "url": "/tag/rough-translation/",
+        "count": 26013
+      },
+      {
+        "id": 21989,
+        "type": "tag",
+        "name": "inflation",
+        "url": "/tag/inflation/",
+        "count": 9440
+      },
+      {
+        "id": 15492,
+        "type": "tag",
+        "name": "scanmark",
+        "url": "/tag/scanmark/",
+        "count": 8733
+      },
+      {
+        "id": 16487,
+        "type": "tag",
+        "name": "weight gain",
+        "url": "/tag/weight-gain/",
+        "count": 609
+      }
+    ],
+    "num_pages": 22,
+    "num_favorites": 6,
+    "pages": [
+      {
+        "number": 1,
+        "path": "galleries/4397654/1.webp",
+        "width": 669,
+        "height": 948,
+        "thumbnail": "galleries/4397654/1t.webp",
+        "thumbnail_width": 200,
+        "thumbnail_height": 284
+      },
+      {
+        "number": 2,
+        "path": "galleries/4397654/2.webp",
+        "width": 636,
+        "height": 950,
+        "thumbnail": "galleries/4397654/2t.webp.webp",
+        "thumbnail_width": 200,
+        "thumbnail_height": 298
+      },
+      {
+        "number": 3,
+        "path": "galleries/4397654/3.webp",
+        "width": 655,
+        "height": 954,
+        "thumbnail": "galleries/4397654/3t.webp",
+        "thumbnail_width": 200,
+        "thumbnail_height": 292
+      },
+      {
+        "number": 4,
+        "path": "galleries/4397654/4.webp",
+        "width": 639,
+        "height": 953,
+        "thumbnail": "galleries/4397654/4t.webp.webp",
+        "thumbnail_width": 200,
+        "thumbnail_height": 298
+      },
+      {
+        "number": 5,
+        "path": "galleries/4397654/5.webp",
+        "width": 637,
+        "height": 951,
+        "thumbnail": "galleries/4397654/5t.webp.webp",
+        "thumbnail_width": 200,
+        "thumbnail_height": 298
+      },
+      {
+        "number": 6,
+        "path": "galleries/4397654/6.webp",
+        "width": 642,
+        "height": 953,
+        "thumbnail": "galleries/4397654/6t.webp.webp",
+        "thumbnail_width": 200,
+        "thumbnail_height": 297
+      },
+      {
+        "number": 7,
+        "path": "galleries/4397654/7.webp",
+        "width": 642,
+        "height": 950,
+        "thumbnail": "galleries/4397654/7t.webp",
+        "thumbnail_width": 200,
+        "thumbnail_height": 296
+      },
+      {
+        "number": 8,
+        "path": "galleries/4397654/8.webp",
+        "width": 645,
+        "height": 950,
+        "thumbnail": "galleries/4397654/8t.webp.webp",
+        "thumbnail_width": 200,
+        "thumbnail_height": 294
+      },
+      {
+        "number": 9,
+        "path": "galleries/4397654/9.webp",
+        "width": 655,
+        "height": 949,
+        "thumbnail": "galleries/4397654/9t.webp",
+        "thumbnail_width": 200,
+        "thumbnail_height": 290
+      },
+      {
+        "number": 10,
+        "path": "galleries/4397654/10.webp",
+        "width": 644,
+        "height": 951,
+        "thumbnail": "galleries/4397654/10t.webp",
+        "thumbnail_width": 200,
+        "thumbnail_height": 296
+      },
+      {
+        "number": 11,
+        "path": "galleries/4397654/11.webp",
+        "width": 652,
+        "height": 948,
+        "thumbnail": "galleries/4397654/11t.webp.webp",
+        "thumbnail_width": 200,
+        "thumbnail_height": 291
+      },
+      {
+        "number": 12,
+        "path": "galleries/4397654/12.webp",
+        "width": 653,
+        "height": 947,
+        "thumbnail": "galleries/4397654/12t.webp.webp",
+        "thumbnail_width": 200,
+        "thumbnail_height": 290
+      },
+      {
+        "number": 13,
+        "path": "galleries/4397654/13.webp",
+        "width": 658,
+        "height": 951,
+        "thumbnail": "galleries/4397654/13t.webp",
+        "thumbnail_width": 200,
+        "thumbnail_height": 289
+      },
+      {
+        "number": 14,
+        "path": "galleries/4397654/14.webp",
+        "width": 653,
+        "height": 951,
+        "thumbnail": "galleries/4397654/14t.webp",
+        "thumbnail_width": 200,
+        "thumbnail_height": 292
+      },
+      {
+        "number": 15,
+        "path": "galleries/4397654/15.webp",
+        "width": 662,
+        "height": 949,
+        "thumbnail": "galleries/4397654/15t.webp",
+        "thumbnail_width": 200,
+        "thumbnail_height": 286
+      },
+      {
+        "number": 16,
+        "path": "galleries/4397654/16.webp",
+        "width": 641,
+        "height": 944,
+        "thumbnail": "galleries/4397654/16t.webp.webp",
+        "thumbnail_width": 200,
+        "thumbnail_height": 294
+      },
+      {
+        "number": 17,
+        "path": "galleries/4397654/17.webp",
+        "width": 664,
+        "height": 952,
+        "thumbnail": "galleries/4397654/17t.webp",
+        "thumbnail_width": 200,
+        "thumbnail_height": 286
+      },
+      {
+        "number": 18,
+        "path": "galleries/4397654/18.webp",
+        "width": 643,
+        "height": 950,
+        "thumbnail": "galleries/4397654/18t.webp.webp",
+        "thumbnail_width": 200,
+        "thumbnail_height": 296
+      },
+      {
+        "number": 19,
+        "path": "galleries/4397654/19.webp",
+        "width": 657,
+        "height": 948,
+        "thumbnail": "galleries/4397654/19t.webp",
+        "thumbnail_width": 200,
+        "thumbnail_height": 288
+      },
+      {
+        "number": 20,
+        "path": "galleries/4397654/20.webp",
+        "width": 652,
+        "height": 952,
+        "thumbnail": "galleries/4397654/20t.webp.webp",
+        "thumbnail_width": 200,
+        "thumbnail_height": 292
+      },
+      {
+        "number": 21,
+        "path": "galleries/4397654/21.webp",
+        "width": 661,
+        "height": 952,
+        "thumbnail": "galleries/4397654/21t.webp",
+        "thumbnail_width": 200,
+        "thumbnail_height": 288
+      },
+      {
+        "number": 22,
+        "path": "galleries/4397654/22.webp",
+        "width": 666,
+        "height": 950,
+        "thumbnail": "galleries/4397654/22t.webp",
+        "thumbnail_width": 200,
+        "thumbnail_height": 286
+      }
+    ]
+  }
+}

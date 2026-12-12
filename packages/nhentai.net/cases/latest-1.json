@@ -1,0 +1,11 @@
+{
+  "call": "list",
+  "args": [
+    "latest",
+    null
+  ],
+  "asks": [
+    "get-nhentai-net-api-v2-galleries-0c065d52"
+  ],
+  "gives": "latest-1.answer.json"
+}

@@ -1,0 +1,79 @@
+{
+  "spec": "1.0",
+  "id": "nhentai.net",
+  "name": "nhentai",
+  "home": "https://nhentai.net",
+  "kind": "works",
+  "adult": true,
+  "languages": ["en", "ja", "zh"],
+  "hosts": [
+    { "host": "nhentai.net", "as": "client" },
+    { "host": "i*.nhentai.net", "as": "client" },
+    { "host": "t*.nhentai.net", "as": "client" }
+  ],
+  "signs": [
+    { "is": "check", "status": 403, "header": "cf-mitigated", "value": "challenge", "page": "https://nhentai.net/" },
+    { "is": "throttled", "status": 429, "wait": { "header": "retry-after" } }
+  ],
+  "pace": {
+    "interval": 1000,
+    "basis": { "from": "reference", "url": "https://github.com/yuzono/cursed-manga-extensions/blob/21c69787b53f9922fd449fcc531cdef9229dd852/src/all/nhentai/src/eu/kanade/tachiyomi/extension/all/nhentai/NHentai.kt#L76-L81" }
+  },
+  "buckets": [
+    { "match": "nhentai.net/api/v2/search", "perMinute": 10, "basis": { "from": "published", "url": "https://nhentai.net/api/v2/docs" } },
+    { "match": "nhentai.net/api/v2/galleries", "perMinute": 15, "basis": { "from": "published", "url": "https://nhentai.net/api/v2/docs" } }
+  ],
+  "lists": ["latest", "popular"],
+  "search": {
+    "tags": ["tag", "parody", "character", "group"],
+    "sorts": [
+      "latest",
+      "popular",
+      { "id": "popular-week", "name": "Popular this week" },
+      { "id": "popular-month", "name": "Popular this month" },
+      { "id": "popular-all", "name": "Popular of all time" }
+    ]
+  },
+  "filters": [
+    {
+      "id": "language",
+      "name": "Language",
+      "kind": "one",
+      "on": ["latest", "popular", "search"],
+      "options": [
+        { "id": "all", "name": "All" },
+        { "id": "english", "name": "English" },
+        { "id": "japanese", "name": "Japanese" },
+        { "id": "chinese", "name": "Chinese" }
+      ]
+    }
+  ],
+  "details": "inline",
+  "refs": {
+    "item": { "link": "{home}/g/{ref}/" }
+  },
+  "words": {
+    "category": [{ "id": "asian porn", "name": "Asian Porn" }]
+  },
+  "gives": ["altTitles", "cover", "people", "tags", "category", "language", "posted", "counts.pages", "related", "pageHints", "thumbs", "stats.favourites"],
+  "auth": {
+    "kind": "key",
+    "unlocks": ["limits"],
+    "key": { "setting": "key", "header": "authorization", "format": "Key {key}", "on": ["nhentai.net"] }
+  },
+  "settings": [
+    { "id": "key", "name": "API key", "kind": "secret" }
+  ],
+  "continuity": { "pageKey": "https://i.nhentai.net/galleries/{media}/{n}.{ext}" },
+  "na": {
+    "S2.7": { "reason": "A source of works: a gallery is one work with its pages, never chapters or volumes.", "evidence": "https://github.com/yuzono/cursed-manga-extensions/blob/21c69787b53f9922fd449fcc531cdef9229dd852/src/all/nhentai/src/eu/kanade/tachiyomi/extension/all/nhentai/Dto.kt (toSChapter: one chapter a gallery)" },
+    "S2.8": { "reason": "A source of works: no chapters, so none is locked.", "evidence": "https://github.com/yuzono/cursed-manga-extensions/blob/21c69787b53f9922fd449fcc531cdef9229dd852/src/all/nhentai/src/eu/kanade/tachiyomi/extension/all/nhentai/Dto.kt (toSChapter: one chapter a gallery)" },
+    "S2.9": { "reason": "A source of works: no chapters, so none is listed before it's out.", "evidence": "https://github.com/yuzono/cursed-manga-extensions/blob/21c69787b53f9922fd449fcc531cdef9229dd852/src/all/nhentai/src/eu/kanade/tachiyomi/extension/all/nhentai/Dto.kt (toSChapter: one chapter a gallery)" },
+    "S5.1": { "reason": "No site page: the site publishes an API, read as JSON.", "evidence": "https://github.com/YuzuharaYuka/koishi-plugin-nhentai-downloader/blob/52f07fd598376ca0fd3b2b04b84dd6de252207e2/docs/nhentai-api-v2.md (every endpoint is plain JSON over HTTP; pictures are fetched by their path as they are)" },
+    "S5.3": { "reason": "No site page: the site publishes an API, read as JSON.", "evidence": "https://github.com/YuzuharaYuka/koishi-plugin-nhentai-downloader/blob/52f07fd598376ca0fd3b2b04b84dd6de252207e2/docs/nhentai-api-v2.md (every endpoint is plain JSON over HTTP; pictures are fetched by their path as they are)" },
+    "S5.4": { "reason": "No site page: the site publishes an API, read as JSON.", "evidence": "https://github.com/YuzuharaYuka/koishi-plugin-nhentai-downloader/blob/52f07fd598376ca0fd3b2b04b84dd6de252207e2/docs/nhentai-api-v2.md (every endpoint is plain JSON over HTTP; pictures are fetched by their path as they are)" },
+    "S6.2": { "reason": "Pages are served as plain pictures, not scrambled.", "evidence": "https://github.com/YuzuharaYuka/koishi-plugin-nhentai-downloader/blob/52f07fd598376ca0fd3b2b04b84dd6de252207e2/docs/nhentai-api-v2.md (every endpoint is plain JSON over HTTP; pictures are fetched by their path as they are)" },
+    "S7.2": { "reason": "Signing in is by an API key (auth of the kind key), which has no account call: account() is owed with a sign-in window or cookies.", "evidence": "spec/calls.md (account: with auth of kind window or cookies), and https://github.com/YuzuharaYuka/koishi-plugin-nhentai-downloader/blob/52f07fd598376ca0fd3b2b04b84dd6de252207e2/docs/nhentai-api-v2.md (the key: Authorization: Key)" },
+    "S9.3": { "reason": "Today's galleries keep one form of ref only: the gallery's number as a string. No older form is found.", "evidence": ".work/compatibility.md (Lasting ref: \"No older forms found\")" }
+  }
+}

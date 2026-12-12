@@ -1,0 +1,14 @@
+{
+  "call": "item",
+  "args": [
+    "705079"
+  ],
+  "asks": [
+    "get-nhentai-net-api-v2-galleries-705079-78250a37"
+  ],
+  "proves": [
+    "S3.7",
+    "S9.2"
+  ],
+  "gives": "item.answer.json"
+}

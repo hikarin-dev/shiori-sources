@@ -1,0 +1,17 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://nhentai.net/api/v2/search?query=over+rev+group%3A%22nahapuro%22&sort=date&page=1",
+    "headers": {}
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://nhentai.net/api/v2/search?query=over+rev+group%3A%22nahapuro%22&sort=date&page=1",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "2028"
+    },
+    "body": "get-nhentai-net-api-v2-search-2180a41e.json"
+  },
+  "at": "2026-12-12T02:07:36.192Z"
+}

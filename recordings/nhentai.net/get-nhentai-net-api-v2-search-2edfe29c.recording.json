@@ -1,0 +1,17 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://nhentai.net/api/v2/search?query=pages%3A%3E0&sort=popular&page=1",
+    "headers": {}
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://nhentai.net/api/v2/search?query=pages%3A%3E0&sort=popular&page=1",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "17251"
+    },
+    "body": "get-nhentai-net-api-v2-search-2edfe29c.json"
+  },
+  "at": "2026-12-12T02:07:18.357Z"
+}

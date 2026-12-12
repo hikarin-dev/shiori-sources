@@ -1,0 +1,18 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://t3.nhentai.net/galleries/4397654/2t.webp.webp",
+    "headers": {}
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://t3.nhentai.net/galleries/4397654/2t.webp.webp",
+    "headers": {
+      "content-type": "image/webp",
+      "content-length": "30",
+      "last-modified": "Sat, 12 Dec 2026 01:36:45 GMT"
+    },
+    "body": "get-t3-nhentai-net-galleries-4397654-2t-webp-webp-f04b46bd.webp"
+  },
+  "at": "2026-12-12T02:06:45.422Z"
+}

@@ -1,0 +1,16 @@
+{
+  "call": "page",
+  "args": [
+    {
+      "path": "galleries/4397654/1.webp"
+    }
+  ],
+  "asks": [
+    "get-nhentai-net-api-v2-config-1a11fb81",
+    "get-i2-nhentai-net-galleries-4397654-1-webp-07f1112c"
+  ],
+  "proves": [
+    "S4.6"
+  ],
+  "gives": "page.answer.json"
+}
