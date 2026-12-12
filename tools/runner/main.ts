@@ -25,7 +25,7 @@ import { pathToFileURL } from 'node:url';
 import { builtSite } from '../../../build/built.mjs';
 import { pastedRestorer, prepareSession, signInWindows } from '../../../desktop/source-sign-in.js';
 import { KEYS, PASTED, hasPasted, pastedCookies, sourceKeys } from '../../../desktop/source-library/keys.ts';
-import { pastedSignIn, readInstalled, windowSignIn, type Installed } from '../../../desktop/source-library/packages.ts';
+import { pastedSignIn, readInstalled, type Installed } from '../../../desktop/source-library/packages.ts';
 import { onSession } from '../../../desktop/source-library/sender.ts';
 import { sitePages } from '../../../desktop/source-library/site-pages.ts';
 import { sourceLibrary } from '../../../desktop/source-library/surface.ts';
@@ -34,7 +34,7 @@ import { budget, spend, spent } from '../store.ts';
 import type { Case } from '../replay/shapes.ts';
 import { enterKey } from './key.ts';
 import { recorder, type Handler } from './recorder.ts';
-import { keepSession, ofDomains, sessionNames } from './session.ts';
+import { notesIn, sessionNames } from './session.ts';
 import { restoreHeld, withholder } from './withheld.ts';
 import type { Job, Prepare, Ran, Result } from './shapes.ts';
 
@@ -77,13 +77,10 @@ app.whenReady().then(async () => {
     return;
   }
   if (job.mode === 'sign-in') {
-    // In a window, what it sets on the sign-in's domains is named (never a value) as the source's session.
-    const domains = windowSignIn(job.manifest)?.cookies ?? [];
-    const named = async () => (await sources.cookies.get({})).filter((c) => ofDomains(c.domain ?? '', domains)).map((c) => ({ domain: c.domain ?? '', name: c.name }));
-    const before = await named();
-    await signInWindows({ sources: [], installed, session: sources, BrowserWindow: prepared.BrowserWindow ?? BrowserWindow, pasted }).signIn(job.id);
+    // In a window, what it sets on the sign-in's domains is named (never a value) as the source's session, as Shiori
+    // Desktop names it.
+    await signInWindows({ sources: [], installed, session: sources, BrowserWindow: prepared.BrowserWindow ?? BrowserWindow, pasted, sessions: notesIn(job.profile) }).signIn(job.id);
     await sources.cookies.flushStore();
-    if (domains.length) keepSession(job.profile, job.id, before, await named());
     finish(job.manifest.auth?.kind === 'cookies' ? { kept: hasPasted(join(job.profile, PASTED), job.id) } : {}, 0);
     return;
   }

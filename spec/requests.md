@@ -289,7 +289,7 @@ interface Auth {
     the site's scripts) and ending with the session, so the session's own cookie store never
     holds them.
   - Once they're kept the window says so, and nothing more: it doesn't try them or say whose they
-    are. `account()` says that, as for any sign-in.
+    are. `account()` says that, as for any sign-in, where the site can.
   - Only what the person pastes. Nothing reads any browser's cookie store, nothing pretends to be
     a browser or a device it isn't, and nothing passes a site's check on the person's behalf.
 - **Sign-in is offered only for what it unlocks:** `all` (the site shows nothing signed out),
@@ -304,6 +304,11 @@ interface Auth {
   person's browser is signed in to, and there's nothing to do.
 - The library provides the window, the storing, the "signed in as" line and signing out. The
   source writes `account()` and nothing else.
+- **A sign-in the host keeps is a sign-in:** a key entered, cookies pasted, or the session its
+  window set (the cookies the window set, noted by name when it closes, while they're still
+  there). The person is shown as signed in, with the name `account()` gives, or with none where
+  it gives none or the source has no `account()` because the site names no account (or names it
+  only behind a check the host's pages don't pass).
 - The domains `cookies` names lie within the hosts the manifest declares. A sign-in that names
   another site's isn't offered, and the source runs signed out: signing out must never clear
   another site's cookies.
@@ -317,7 +322,8 @@ Points:
   `limits` comes with the pace or the buckets kept to while signed in, and only it has them.
 - **S7.2** `account()` answers who is signed in, or `null` for no one, in one request. With a key
   it answers whose key it is, where the site can say (an address that answers the key's own
-  account); where the site can't, the point is `n/a`, with the evidence.
+  account). Where the site names no account a source can reach, it has no `account()` and the
+  point is `n/a`, with the evidence: the host's kept sign-in says the person is signed in.
 - **S7.3** A source never asks for, reads or sends a cookie, a password or a key.
 - **S7.4** What needs a sign-in and hasn't one fails as `sign-in`, never as `changed` or as an
   empty answer.
