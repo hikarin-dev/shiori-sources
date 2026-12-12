@@ -249,6 +249,35 @@ test('record keeps a case\'s asks in the order the source asked, where a recorde
   }
 });
 
+test('a recording keeps the headers its request went out with, and what the host attached as placeholders, never the key itself', async () => {
+  const dir = mkdtempSync(join(tmpdir(), 'sources-recorder-'));
+  try {
+    const settings = [{ id: 'key', name: 'Key', kind: 'secret' as const }];
+    const real = (channel: string) => async (_event: unknown, ...args: any[]) => (channel === 'sources:send'
+      ? { status: 200, url: (args[1] as { url: string }).url, headers: { 'content-type': 'application/json' } }
+      : { bytes: new Uint8Array(Buffer.from('{}')).buffer });
+    const sent = (manifest: Manifest, asked: Record<string, unknown>) => {
+      const rec = recorder({ mode: 'record', dir, manifest, real });
+      rec.begin();
+      return (rec.handlers['sources:send']!({} as never, 'paged', { method: 'GET', headers: {}, session: false, as: 'browser', cache: false, ...asked }, 1) as Promise<unknown>).then(() => rec.end().asks[0]!);
+    };
+    const written = (name: string) => JSON.parse(readFileSync(join(dir, `${name}.recording.json`), 'utf8')) as { request: { url: string; headers: Record<string, string> } };
+
+    const byHeader = pagedManifest({ settings, auth: { kind: 'key', unlocks: ['limits'], key: { setting: 'key', header: 'authorization', format: 'Key {key}', on: ['api.example.org'] }, pace: { interval: 100, basis: { from: 'published', url: 'https://www.example.org/limits' } } } });
+    const api = await sent(byHeader, { url: 'https://api.example.org/me', headers: { accept: 'application/json', authorization: 'Key s3cret-key' }, as: 'client' });
+    assert.deepEqual(written(api).request.headers, { accept: 'application/json', authorization: 'Key <key>', 'user-agent': '<client>' });
+    const www = await sent(byHeader, { url: 'https://www.example.org/title/a1', session: true, referer: 'https://www.example.org/' });
+    assert.deepEqual(written(www).request.headers, { referer: 'https://www.example.org/', cookie: '<session>' });
+
+    const byParam = pagedManifest({ settings, auth: { kind: 'key', unlocks: ['archive'], key: { setting: 'key', param: 'api_key', on: ['api.example.org'] } } });
+    const param = await sent(byParam, { url: 'https://api.example.org/list?page=2&api_key=s3cret-key', as: 'client' });
+    assert.equal(written(param).request.url, 'https://api.example.org/list?page=2&api_key=<key>');
+    assert.ok(readdirSync(dir).every((file) => !readFileSync(join(dir, file), 'utf8').includes('s3cret')), 'the key is written nowhere');
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
 test('the working folder the tools write is read by the desktop host: manifest, source.js and page.js', async () => {
   const base = mkdtempSync(join(tmpdir(), 'sources-working-'));
   try {

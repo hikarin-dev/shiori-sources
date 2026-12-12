@@ -11,6 +11,9 @@
 // - Of an answer's headers, a recording keeps those the library or the source reads. A token a site page earns is
 //   recorded as a stand-in ("token-1"), and put in its place wherever a request carried it, so no token is kept and
 //   replay sends what was recorded. A route that earns a token is always asked of the page: a stand-in earns nothing.
+// - A request's headers are kept as it went out: what the source set, the referer and origin its host's rule declares,
+//   and what the host attached by itself, as placeholders: the app's name as "<client>", the session's cookies as
+//   "<session>", and the person's key as "<key>", wherever the request carried it (a header, or a parameter).
 import type { IpcMainInvokeEvent } from 'electron';
 import type { Asked } from '../../../desktop/source-library/sender.ts';
 import type { PageAnswer } from '../../../desktop/source-library/site-pages.ts';
@@ -43,6 +46,15 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; manifest: Ma
   // Each token a page earned in this run, and its stand-in.
   const tokens = new Map<string, string>();
   const scrub = (text: string) => [...tokens].reduce((out, [token, stand]) => out.split(token).join(stand), text);
+  // The key the gate attached to a request, taken out of the header or the parameter it went in, to be scrubbed as "<key>".
+  const key = o.manifest.auth?.key;
+  const [before = '', after = ''] = (key?.format ?? '{key}').split('{key}');
+  const keyOf = (asked: Asked): string | undefined => {
+    if (!key) return undefined;
+    if (key.param) return URL.parse(asked.url)?.searchParams.get(key.param) ?? undefined;
+    const value = asked.headers[key.header!];
+    return value?.startsWith(before) && value.endsWith(after) ? value.slice(before.length, value.length - after.length) : undefined;
+  };
   // The body of each answer this side has read, by the runner page's number for its request, until the page reads it.
   const held = new Map<number, Read>();
   let asks: (string | null)[] = [];
@@ -59,7 +71,12 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; manifest: Ma
       held.set(ask, { bytes: new ArrayBuffer(0) });
       return { status: 204, url: asked.url, headers: {} };
     }
-    const headers = { ...asked.headers, ...(asked.referer ? { referer: asked.referer } : {}), ...(asked.origin ? { origin: asked.origin } : {}) };
+    const secret = keyOf(asked);
+    if (secret) tokens.set(secret, '<key>');
+    const headers = {
+      ...asked.headers, ...(asked.referer ? { referer: asked.referer } : {}), ...(asked.origin ? { origin: asked.origin } : {}),
+      ...(asked.as === 'client' ? { 'user-agent': '<client>' } : {}), ...(asked.session ? { cookie: '<session>' } : {}),
+    };
     const request = {
       method: asked.method, url: scrub(asked.url), ...(asked.body !== undefined ? { body: scrub(asked.body) } : {}),
       headers: Object.fromEntries(Object.entries(headers).map(([name, value]) => [name, scrub(value)])),

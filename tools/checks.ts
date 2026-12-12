@@ -14,7 +14,7 @@ import {
 import { DECLARABLE } from '../lib/words.ts';
 import type { Package } from './store.ts';
 import type { Asked, Case, Loaded, Output, PictureSeen, Ran } from './replay/shapes.ts';
-import { requestKey } from './replay/shapes.ts';
+import { declaredHeaders, requestKey } from './replay/shapes.ts';
 
 export interface Point { id: string; of: 'source' | 'library' | 'host'; owed?: 'required' | 'where' | 'series' | 'works' | 'existing' | 'family'; proof: string[]; words: string }
 export interface Verdict { is: 'pass' | 'fail' | 'untested' | 'n/a'; why?: string; evidence?: string }
@@ -186,8 +186,8 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
     'S4.3': () => {
       const byName = new Map(e.recordings.map((r) => [r.name, r]));
       return each(done.flatMap(({ c, r }) => r.asked.map((a) => ({ a, name: c.name }))).filter(({ a }) => a.recording), 'no case asks anything yet', ({ a, name }) => {
-        const recorded = byName.get(a.recording!)?.request.headers ?? {};
-        const now = { ...a.headers, ...(a.referer ? { referer: a.referer } : {}), ...(a.origin ? { origin: a.origin } : {}) };
+        const recorded = declaredHeaders(byName.get(a.recording!)?.request.headers ?? {}, manifest);
+        const now = declaredHeaders({ ...a.headers, ...(a.referer ? { referer: a.referer } : {}), ...(a.origin ? { origin: a.origin } : {}) }, manifest);
         return stable(recorded) === stable(now) ? null : `${name}: ${new URL(a.url).host} is now sent ${JSON.stringify(now)}, and was recorded with ${JSON.stringify(recorded)}. Record it again`;
       });
     },

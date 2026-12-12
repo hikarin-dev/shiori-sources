@@ -17,7 +17,7 @@ interface Recording {
     method: 'GET' | 'POST';
     url: Address;
     body?: Json | string;
-    headers: Record<string, string>;   // what the source set, and what the manifest declared
+    headers: Record<string, string>;   // what it went out with (below)
   };
   answer: {
     status: number;
@@ -38,6 +38,11 @@ interface Recording {
   what was never recorded.
 - **Text is real, and nothing personal stays.** Cookies, tokens, keys and account names are
   scrubbed as a recording is written.
+- **A request's headers are those it went out with:** what the source set, the `referer` and
+  `origin` its host's rule declares, and what the host attached by itself, each as a placeholder:
+  `user-agent: <client>` where the rule says `as: 'client'`, `cookie: <session>` where it carries
+  the session, and `<key>` wherever the key went (`authorization: Key <key>`, `?api_key=<key>`).
+  S4.3 holds the source's and the declared ones to the manifest.
 - **Pictures are stand-ins:** made-up pictures of the same type and size, so no page of a work
   is kept here. A scrambled page's stand-in is scrambled the same way.
 - **An exchange with a site page** is recorded the same way: the route, what was sent and what
