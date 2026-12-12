@@ -93,7 +93,30 @@ far faster than a reader.
   dropped: `/config` is asked once more and the picture tried once more.
 - **`scanlator`** is who translated it, where the site says: a person with the role `translator`.
 - **Popular.** The site's "popular now" is `popular-today`, the source's `popular`; the other orders are a week, a
-  month and all time.
+  month and all time. The popular orders end after 20 pages (500 galleries): the site's `num_pages` says so, and the
+  last part answers `next: null`.
+- **Doubled extensions.** A cover's and some thumbnails' paths end `.webp.webp` (`cover.webp.webp`, `2t.webp.webp`);
+  the site serves them so, and they're asked as given (recorded: both answer a webp).
+- **A card's language** is read from its `tag_ids`, by the site's three language tags (12227 English, 6346 Japanese,
+  seen in the recorded galleries' tags; 29963 Chinese, as nhviewer-universal's notes name it). `translated` (17249)
+  names no language.
+- **The parody `original`** is the site's word for a work that parodies nothing; it's kept as the site gives it.
+- **Covers and thumbnails are larger than the API says** (a cover listed 350×496 came 700×992): the API's sizes are
+  layout sizes. Pages' sizes are their own and are given as `pageHints` and with each page.
+- **A gallery's file needs a key.** `POST /galleries/{id}/download?format=zip` answers 401 `{"error":"Authentication
+  required"}` signed out (recorded), read as `sign-in`. With a key it answers a signed address on a picture server
+  that lasts about two minutes; the zip's pages are named `{n}.{ext}`, beside a `meta.json`.
+
+## What the site has that this source doesn't use
+
+- `/galleries/tagged?tag_id=` (a tag's galleries by its id, in the same five orders): the search's `tag:"…"` finds
+  the same by name in one request, so a tag's id is never needed.
+- `/tags/ids` (a list's tag names), `/galleries/{id}/comments`, `/galleries/random`, `/galleries/popular` (the
+  front page's few "popular now", unpaged: the `popular-today` search pages the same order).
+- With a key: favourites, the person's blacklist applied to lists (`blacklisted`), and `cbz` and `torrent` files.
+  None is a thing the model has.
+- The search's numeric and date terms (`pages:>20`, `uploaded:<7d`, `favorites:>=100`) work when typed, as the
+  site's own syntax; they're not filters of their own.
 
 ## What waits
 
