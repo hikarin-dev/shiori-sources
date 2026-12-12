@@ -11,8 +11,9 @@
 // and to no other. Nothing is shown: every window is hidden, but the sign-in window a job of `sign-in` opens for the
 // owner (the site's page, the app's window its cookies are pasted in, or the window a key is entered in). Cookies
 // pasted there are kept encrypted in the data folder as the app keeps them, and set on the session for each run while
-// a case that runs signed in runs: a case that doesn't runs without them, as it runs without the key. The values of
-// the cookies a sign-in kept are read for the recorder alone, which stands in for them.
+// a case that runs signed in runs: a case that doesn't runs without them, as it runs without the key. So does the
+// session a sign-in in a window set (withheld.ts). The values of the cookies a sign-in kept are read for the recorder
+// alone, which stands in for them.
 // It ends once its job is done, or as soon as the process that started it is gone.
 import { app, BrowserWindow, ipcMain, net, protocol, safeStorage, session, type IpcMainInvokeEvent } from 'electron';
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -34,6 +35,7 @@ import type { Case } from '../replay/shapes.ts';
 import { enterKey } from './key.ts';
 import { recorder, type Handler } from './recorder.ts';
 import { keepSession, ofDomains, sessionNames } from './session.ts';
+import { restoreHeld, withholder } from './withheld.ts';
 import type { Job, Prepare, Ran, Result } from './shapes.ts';
 
 const DESKTOP = resolve(import.meta.dirname, '../../../desktop');
@@ -59,6 +61,8 @@ app.whenReady().then(async () => {
   const sources = session.fromPartition('persist:sources');
   prepareSession(sources);
   prepared.session?.(sources);
+  // A window's session a run killed outright left withheld is put back first.
+  await restoreHeld({ session: sources, profile: job.profile, id: job.id, crypt: safeStorage });
   const keys = sourceKeys(join(job.profile, KEYS), safeStorage);
   // The cookies pasted for a sign-in by pasting, kept encrypted as the app keeps them, and put back on the session as
   // the package is read, before it runs.
@@ -124,6 +128,9 @@ app.whenReady().then(async () => {
       }
     }
   };
+  // And the session a sign-in in a window set: taken off for a case that runs signed out, put back for one that runs
+  // signed in and when the run ends.
+  const windowed = await withholder({ session: sources, profile: job.profile, id: job.id, named: noted, crypt: safeStorage });
   let pages = null as ReturnType<typeof sitePages> | null;
   sourceLibrary({
     ipc: { handle: (channel: string, handler: Handler) => {
@@ -159,6 +166,7 @@ app.whenReady().then(async () => {
     for (const c of job.cases) {
       current = c;
       await pastedFor(c);
+      await windowed.forCase(!!c.signedIn);
       // (A signed-in case that says whose account it is teaches the recorder what is the owner's: record.ts runs it first.)
       recording.begin(!!c.signedIn, job.mode === 'record' && !!c.signedIn && c.call === 'account');
       const out = await contents.executeJavaScript(`shioriDevelop.run(${JSON.stringify(job.id)}, ${JSON.stringify({ call: c.call, args: c.args })})`) as Pick<Ran, 'value' | 'error'>;
@@ -167,6 +175,7 @@ app.whenReady().then(async () => {
   } finally {
     pages?.close(job.id);
     server.close();
+    await windowed.end();
     await sources.cookies.flushStore();
   }
   finish({ ran, live, hosts: [...hosts].sort(), said: said.map(recording.scrubbed) }, 0);
