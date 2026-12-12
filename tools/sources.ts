@@ -126,7 +126,7 @@ async function ranLive(id: string, names: string[]): Promise<number> {
 
 // The cases a run left out, since they run signed in and the owner hasn't entered the key.
 function waitingFor(pkg: Package, names: string[] | undefined): void {
-  if (names?.length) console.log(`NOT ASKED  ${names.join(', ')}: ${names.length === 1 ? 'it runs' : 'they run'} signed in, and ${signInWait(pkg.manifest)} (npm run sources -- sign-in ${pkg.id}).`);
+  if (names?.length) console.log(`NOT ASKED  ${names.join(', ')}: ${names.length === 1 ? 'it runs' : 'they run'} signed in, and the owner hasn't entered the key yet (npm run sources -- sign-in ${pkg.id}).`);
 }
 
 async function signedIn(id: string): Promise<number> {
