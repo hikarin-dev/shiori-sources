@@ -97,7 +97,9 @@ async function run(pkg: Package, mode: Job['mode'], cases: Case[], o: Start): Pr
   const env: NodeJS.ProcessEnv = { ...process.env, SHIORI_DEVELOP_JOB: jobFile, SHIORI_DEVELOP_PARENT: String(process.pid) };
   delete env.ELECTRON_RUN_AS_NODE;
 
-  const child = spawn(electron(), [join(import.meta.dirname, 'main.ts')], { env, windowsHide: true, stdio: ['ignore', 'pipe', 'pipe'] });
+  // Hidden for every job but a sign-in: on Windows, a process started hidden shows its first window hidden too, so the
+  // window the owner signs in or types a key in would never appear.
+  const child = spawn(electron(), [join(import.meta.dirname, 'main.ts')], { env, windowsHide: mode !== 'sign-in', stdio: ['ignore', 'pipe', 'pipe'] });
   // What it printed, the last of it kept for a run that ends without a result.
   const printed: string[] = [];
   for (const stream of [child.stdout, child.stderr]) stream.on('data', (chunk: Buffer) => { printed.push(...String(chunk).split(/\r?\n/).filter(Boolean)); printed.splice(0, Math.max(0, printed.length - 40)); });
