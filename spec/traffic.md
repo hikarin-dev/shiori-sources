@@ -25,6 +25,8 @@ type Basis =
 
 interface Bucket {
   match: string;           // a host pattern and a path's start: "api.example.org/servers/"
+  method?: 'GET' | 'POST'; // only requests of this method…
+  path?: string;           // …and whose path fits this pattern: "/servers/{id}/download"
   interval?: number;       // milliseconds between requests that fit…
   perMinute?: number;      // …or how many a minute
   hold?: { remaining: string; resume: string };   // the answer's headers that say how many are
@@ -43,6 +45,12 @@ interface Rates {
   library's: one request a second, three pictures at once.
 - **`buckets`** are for an address with a limit of its own. A request that fits a bucket is
   paced by it as well as by `pace`.
+  - A request fits a bucket by its host and its path's start (`match`), and by its method and the
+    pattern its path fits, where the bucket names them. So a download asked by a POST, with a
+    limit of its own, is told from the page it hangs under. The pattern is a path from its first
+    `/`, with holes as in `reads` ([package.md](package.md), Refs): a hole fits one segment, and a
+    parameter it doesn't name is ignored.
+  - A request is held by the first bucket it fits, in the order written.
 - **Signed in, a site may allow more.** A sign-in that unlocks `limits` declares the pace and the
   buckets for then, in `auth` ([requests.md](requests.md), Accounts), on the same evidence.
 - **`shares`** names a budget several sources run on, for sites that share servers. Sources

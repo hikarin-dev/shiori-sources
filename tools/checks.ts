@@ -8,7 +8,7 @@ import { join } from 'node:path';
 import { ROOT } from './build.ts';
 import { caseFaults, stable } from './cases.ts';
 import {
-  CODES, bucketInterval, declaredHosts, givenBy, givenByChapter, manifestFaults, matchMoved, paceOf, pageKey, pattern, refFault, shortIdFault,
+  CODES, bucketFits, bucketInterval, declaredHosts, givenBy, givenByChapter, manifestFaults, matchMoved, paceOf, pageKey, refFault, shortIdFault,
   type Chapter, type Item, type Json, type Manifest, type Moved,
 } from './host.ts';
 import { DECLARABLE } from '../lib/words.ts';
@@ -209,13 +209,17 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
     'S6.3': () => each(of('page', 'cover'), 'no case answers a picture yet', ({ c, r }) => ((r.value as unknown as PictureSeen).type === 'image/jxl' ? `${c.name} answers a JXL` : null)),
     'S8.2': () => {
       const pace = paceOf(manifest.pace);
-      const buckets = (manifest.buckets ?? []).map((bucket) => { const cut = bucket.match.indexOf('/'); return { host: pattern(cut < 0 ? bucket.match : bucket.match.slice(0, cut)), path: cut < 0 ? '/' : bucket.match.slice(cut), interval: bucketInterval(bucket), match: bucket.match }; });
+      // A request is held by the first bucket it fits, as the library holds it.
+      const buckets = (manifest.buckets ?? []).map((bucket) => ({
+        fits: bucketFits(bucket), interval: bucketInterval(bucket), name: [bucket.method, bucket.match, bucket.path && `(${bucket.path})`].filter(Boolean).join(' '),
+      }));
+      const bucketOf = (a: Asked) => buckets.findIndex((bucket) => bucket.fits(new URL(a.url), a.method));
       return each(done.filter(({ r }) => r.asked.length), 'no case asks anything yet', ({ c, r }) => {
         const texts = r.asked.filter((a) => !a.picture);
         for (let i = 1; i < texts.length; i++) if (texts[i]!.at - texts[i - 1]!.at < pace.interval) return `${c.name}: two requests ${texts[i]!.at - texts[i - 1]!.at} ms apart, where the pace says ${pace.interval}`;
-        for (const bucket of buckets) {
-          const fits = r.asked.filter((a) => { const url = new URL(a.url); return bucket.host.fits(url.hostname, url.port) && url.pathname.startsWith(bucket.path); });
-          for (let i = 1; i < fits.length; i++) if (fits[i]!.at - fits[i - 1]!.at < bucket.interval) return `${c.name}: two requests to ${bucket.match} ${fits[i]!.at - fits[i - 1]!.at} ms apart, where its bucket says ${bucket.interval}`;
+        for (const [at, bucket] of buckets.entries()) {
+          const fits = r.asked.filter((a) => bucketOf(a) === at);
+          for (let i = 1; i < fits.length; i++) if (fits[i]!.at - fits[i - 1]!.at < bucket.interval) return `${c.name}: two requests to ${bucket.name} ${fits[i]!.at - fits[i - 1]!.at} ms apart, where its bucket says ${bucket.interval}`;
         }
         return null;
       });
