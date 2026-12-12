@@ -105,7 +105,9 @@ A source answers `pages` and pictures. Everything around them is here.
   status, the final address and the headers.
 - **H2 Sessions.** One session for sources, apart from the app's own. A sign-in window opens on
   it. Signing out clears the cookies of the domains the manifest names. Secrets are kept where
-  the host keeps secrets, and no source can read them.
+  the host keeps secrets, and no source can read them. The host tells the library whether the
+  person is signed in to each source (a key entered, a session signed in), for the limits that
+  raises (L2.2).
 - **H3 Site pages.** The host opens a declared page on the sources' session, runs the named
   function of `page.ts` in the page's own world at the moment the manifest says, and hands it a
   channel only the two share. On `check` it shows the person the page that earns the pass, or

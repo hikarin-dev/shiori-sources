@@ -39,7 +39,7 @@ const READ = ['content-type', 'content-length', 'content-range', 'last-modified'
 /** The headers kept of an answer from `url`: what the library reads, and what its host's rule lets the source read. */
 export function keptHeaders(manifest: Manifest, url: string): string[] {
   const signs = (manifest.signs ?? []).flatMap((s) => [s.header, typeof s.wait === 'object' ? s.wait.header : undefined]);
-  const holds = (manifest.buckets ?? []).flatMap((b) => (b.hold ? [b.hold.remaining, b.hold.resume] : []));
+  const holds = [...manifest.buckets ?? [], ...manifest.auth?.buckets ?? []].flatMap((b) => (b.hold ? [b.hold.remaining, b.hold.resume] : []));
   const sees = declaredHosts(manifest.hosts).ruleFor(new URL(url))?.sees ?? [];
   return [...READ, ...signs, ...holds, ...sees].filter((h): h is string => !!h).map((h) => h.toLowerCase());
 }

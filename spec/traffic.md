@@ -43,6 +43,8 @@ interface Rates {
   library's: one request a second, three pictures at once.
 - **`buckets`** are for an address with a limit of its own. A request that fits a bucket is
   paced by it as well as by `pace`.
+- **Signed in, a site may allow more.** A sign-in that unlocks `limits` declares the pace and the
+  buckets for then, in `auth` ([requests.md](requests.md), Accounts), on the same evidence.
 - **`shares`** names a budget several sources run on, for sites that share servers. Sources
   with the same `shares` are one visitor: one pace (the slowest declared among them), one hold,
   one ban.
@@ -78,7 +80,9 @@ Points:
   read-ahead and everything Browse asks draw on it. More jobs never mean more requests.
 - **L2.2 The pace is a ceiling.** Requests that aren't pictures start at least `interval` apart
   (plus up to `jitter`), at most `concurrency` in flight. At most `images` pictures transfer at
-  once. The library never goes faster than declared, whatever the site would bear.
+  once. The library never goes faster than declared, whatever the site would bear. While the
+  person is signed in, `auth.pace` and `auth.buckets` stand for `pace` and `buckets`, each where
+  declared, and a budget several sources share keeps to the slowest of them as each stands.
 - **L2.3 A bucket holds its own.** A request that fits one waits for the bucket and for the
   pace. Where the bucket names headers, a count of none left holds its requests until the time
   the answer names.

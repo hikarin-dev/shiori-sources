@@ -210,6 +210,8 @@ interface Auth {
     format?: string;                  // around the key: "Key {key}"
     on: HostPattern[];
   };
+  pace?: Pace;                        // `limits`: the pace kept to while signed in…
+  buckets?: Bucket[];                 // …and the buckets (traffic.md)
 }
 ```
 
@@ -224,6 +226,10 @@ interface Auth {
   `adult` (adult or hidden titles), `bought` (bought, rented or members' chapters), `original`
   (the original-quality file), `archive` (the whole work as one file, S3.11) or `limits` (higher
   limits). Never for comments, follows or anything else the app doesn't use.
+- **Higher limits are numbers.** A sign-in that unlocks `limits` says what they are: `pace` and
+  `buckets`, as [traffic.md](traffic.md) has them, each with its basis. While the person is
+  signed in the library keeps to them in place of the source's own (L2.2); one left out stays the
+  source's.
 - Signing in happens in Shiori Desktop. In the extension a source's requests carry whatever the
   person's browser is signed in to, and there's nothing to do.
 - The library provides the window, the storing, the "signed in as" line and signing out. The
@@ -238,6 +244,7 @@ interface Auth {
 Points:
 
 - **S7.1** `auth.unlocks` names at least one thing, and each is something the source gives.
+  `limits` comes with the pace or the buckets kept to while signed in, and only it has them.
 - **S7.2** `account()` answers who is signed in, or `null` for no one, in one request.
 - **S7.3** A source never asks for, reads or sends a cookie, a password or a key.
 - **S7.4** What needs a sign-in and hasn't one fails as `sign-in`, never as `changed` or as an
