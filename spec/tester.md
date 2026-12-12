@@ -23,7 +23,14 @@ interface Recording {
     status: number;
     url: Address;                      // the final address
     headers: Record<string, string>;   // the ones a source may read
-    body: string;                      // the name of the file beside it
+    body?: string;                     // text: the name of the file beside it
+    picture?: {                        // a picture: kept on this computer alone (below)
+      type: string;
+      size: number;                    // its length in bytes
+      sha256: string;                  // its name in the store
+      width?: number;
+      height?: number;
+    };
   };
   at: string;                          // when it was recorded
   signedIn?: true;                     // asked for a case that runs signed in
@@ -32,7 +39,7 @@ interface Recording {
 
 - **Each is two files:** `<name>.recording.json`, and beside it the answer's body as it came
   (`answer.body` names it). A name is the request's method, host and path, and a few characters
-  of the hash of the whole request.
+  of the hash of the whole request. A picture is the one body not kept beside it (below).
 - **They're kept by request, apart from the code that asked:** `recordings/<id>/`, one per
   request. Every build of a source reads the same store, and a rebuild asks the site only for
   what was never recorded.
@@ -48,6 +55,20 @@ interface Recording {
   in a header is another request than the same one without it.
 - **Pictures are stand-ins:** made-up pictures of the same type and size, so no page of a work
   is kept here. A scrambled page's stand-in is scrambled the same way.
+- **No recorded picture goes to GitHub** (the owner's rule, 2026-12-12). This repository is
+  public, so a picture is kept outside every checkout, on this computer alone:
+  `shiori-sources/recorded-pictures/<id>/<sha256>.<ext>` in the user's local data folder
+  (`%LOCALAPPDATA%` on Windows, `~/.local/share` elsewhere). Every checkout on the computer
+  shares it.
+  - The recording names the picture by its type, its length, its hash and its size
+    (`answer.picture`), so replay finds it and the tester can say what it was.
+  - Where the store hasn't it (another computer), replay makes a stand-in again from its type
+    and size, as long as that is the file recorded. A stand-in holds nothing of the picture.
+  - A picture that can't be made again leaves out the cases that ask for it. Their points are
+    `untested` ("the recorded picture isn't on this computer"), `check` names them, and `record`
+    asks for it again (counted).
+  - Git refuses picture files under `recordings/`, and a test fails if git tracks one, by its
+    bytes, whatever its name.
 - **An exchange with a site page** is recorded the same way: the route, what was sent and what
   came back.
 - **A recording is what a host's sender sent and got.** So each step of a redirect is a

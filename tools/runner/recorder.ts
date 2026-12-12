@@ -4,7 +4,8 @@
 // site page ('sources:page'). So what is recorded is what the host's own sender and site pages sent and were answered.
 //
 // - In `record`, what is recorded already is answered from the recordings, and never reaches the site; the rest is
-//   asked through the host and written. In `live`, everything is asked, and nothing is written.
+//   asked through the host and written. In `live`, everything is asked, and nothing is written. A recording whose
+//   picture isn't on this computer counts as not recorded: it's asked again, and its picture written to the store.
 // - A report (`h.tell`) is never sent: it would be of a stand-in picture. It is answered at once, and noted.
 // - An answer's body is read whole here before its head is handed on, so a picture is handed on as its stand-in, of
 //   the length it says: what the case answers is what replay will.
@@ -40,9 +41,9 @@ export interface Recorder {
   end(): { asks: string[]; pages: number; told: { url: string; body?: string }[] };
 }
 
-export function recorder(o: { mode: 'record' | 'live'; dir: string; manifest: Manifest; real(channel: string): Handler }): Recorder {
+export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: string; manifest: Manifest; real(channel: string): Handler }): Recorder {
   const record = o.mode === 'record';
-  const have = new Map<string, Loaded>(record ? readRecordings(o.dir).map((r) => [r.name, r]) : []);
+  const have = new Map<string, Loaded>(record ? readRecordings(o.dir, o.pictures).filter((r) => !r.missing).map((r) => [r.name, r]) : []);
   const exchanged = new Map<string, LoadedExchange>(record ? readExchanges(o.dir).map((e) => [e.name, e]) : []);
   const earning = new Set((o.manifest.pages ?? []).flatMap((p) => (typeof p.earns === 'object' ? [`${p.name}\n${p.earns.from}`] : [])));
   // Each token a page earned in this run, and its stand-in.
@@ -105,7 +106,7 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; manifest: Ma
     delete answered['content-encoding'];
     held.set(ask, { bytes: buffer(bytes) });
     if (!record) return { ...head, headers: answered };
-    const written = writeRecording(o.dir, request, { status: head.status, url: scrub(head.url), headers: answered, bytes }, keptHeaders(o.manifest, asked.url), signedIn);
+    const written = writeRecording(o.dir, o.pictures, request, { status: head.status, url: scrub(head.url), headers: answered, bytes }, keptHeaders(o.manifest, asked.url), signedIn);
     have.set(name, written);
     return { status: head.status, url: head.url, headers: written.answer.headers };
   };

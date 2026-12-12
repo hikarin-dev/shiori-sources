@@ -89,7 +89,7 @@ app.whenReady().then(async () => {
   let runner: BrowserWindow | null = null;
   // The main process's own handlers, with the recorder in front of those that reach a site.
   const own = new Map<string, Handler>();
-  const recording = recorder({ mode: job.mode, dir: job.recordings, manifest: job.manifest, real: (channel) => own.get(channel)! });
+  const recording = recorder({ mode: job.mode, dir: job.recordings, pictures: job.pictures, manifest: job.manifest, real: (channel) => own.get(channel)! });
   // The case running: the key goes only to one that runs signed in.
   let current: Case | null = null;
   sourceLibrary({

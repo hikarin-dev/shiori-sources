@@ -43,7 +43,7 @@ async function evidence(more: Case[] = [], m: Manifest = manifest): Promise<Evid
   const [boot, source] = await Promise.all([bootScript(), sourceScript(dir)]);
   const all = [...cases, ...more];
   const out = await withBrowser((run) => run({ mode: 'replay', boot, source, manifest: m, recordings, exchanges: [], cases: all }));
-  return { pkg: { id: 'example', dir, manifest: m, cases: all, recordings: '' }, out, answers, recordings, lint: [], others: [], accepted: [], today: {} };
+  return { pkg: { id: 'example', dir, manifest: m, cases: all, recordings: '', pictures: '' }, out, answers, recordings, lint: [], others: [], accepted: [], today: {} };
 }
 
 test('one verdict per point of the spec: what the cases prove passes, what nothing proves is untested', async () => {
@@ -58,6 +58,15 @@ test('one verdict per point of the spec: what the cases prove passes, what nothi
   assert.deepEqual([is('S9.1'), is('S10.1'), all['S9.1']!.why], ['n/a', 'n/a', 'no one has galleries from it yet']);
   assert.equal(Object.keys(all).length, 74, 'every point a source owes has a verdict');
   assert.deepEqual(waiting(e, all), []);
+});
+
+test('a case that asks for a recorded picture not on this computer proves nothing, and its points say why', async () => {
+  const e = await evidence();
+  const request = { method: 'GET' as const, url: 'https://a.cdn.example.net/a1/cover.png', headers: {} };
+  e.recordings = [...e.recordings, { request, answer: { status: 200, url: request.url, headers: {}, picture: { type: 'image/png', size: 900, sha256: '0'.repeat(64) } }, at: '2026-03-04T05:06:07.000Z', name: nameOf(request), bytes: '', missing: true }];
+  e.pkg.cases = [...e.pkg.cases, { name: 'cover-a1', call: 'cover', args: ['a1'], asks: [nameOf(request)], gives: 'x', proves: ['S2.6'] }];
+  const all = verdicts(e);
+  for (const id of ['S2.6', 'S6.1']) assert.deepEqual([all[id]!.is, all[id]!.why], ['untested', 'the recorded picture isn\'t on this computer: cover-a1 asks for it, and runs once recorded again'], id);
 });
 
 test('S9 a site people already have galleries from is known by its key or its home, and held to both', async () => {

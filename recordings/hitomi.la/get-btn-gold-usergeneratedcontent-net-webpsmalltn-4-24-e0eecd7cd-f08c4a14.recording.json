@@ -14,7 +14,13 @@
       "content-length": "30",
       "last-modified": "Fri, 11 Dec 2026 06:26:03 GMT"
     },
-    "body": "get-btn-gold-usergeneratedcontent-net-webpsmalltn-4-24-e0eecd7cd-f08c4a14.webp"
+    "picture": {
+      "type": "image/webp",
+      "size": 30,
+      "sha256": "e71fc2f93ae61a9e78ab515edc23959ea5f7a90a6913fe06f60b5286fb8aa524",
+      "width": 213,
+      "height": 300
+    }
   },
   "at": "2026-12-12T01:35:46.967Z"
 }

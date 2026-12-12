@@ -14,7 +14,7 @@ import { lintPackage } from './lint.ts';
 import { readAnswer, readExchanges, readPackage, readRecordings, type Package } from './store.ts';
 import { develop, type Start } from './runner/start.ts';
 import { withBrowser } from './replay/run.ts';
-import { waitsForOwner, type Input } from './replay/shapes.ts';
+import { picturesAway, waitsForOwner, type Input } from './replay/shapes.ts';
 
 const DIST = join(ROOT, 'dist');
 const sha = (data: string | Uint8Array) => createHash('sha256').update(data).digest('hex');
@@ -43,35 +43,47 @@ function typeFaults(pkg: Package): Linted[] {
   });
 }
 
-/** What replay is given to run every case of `pkg` from its recordings: all but those that wait for the owner to sign in. */
+/**
+ * What replay is given to run every case of `pkg` from its recordings: all but those that wait for the owner to sign in,
+ * and those that ask for a recorded picture that isn't on this computer.
+ */
 export async function inputOf(pkg: Package): Promise<Input> {
   const [boot, source] = await Promise.all([bootScript(), sourceScript(pkg.dir, pkg.family)]);
-  return { mode: 'replay', boot, source, manifest: pkg.manifest, recordings: readRecordings(pkg.recordings), exchanges: readExchanges(pkg.recordings), cases: pkg.cases.filter((c) => !waitsForOwner(c)) };
+  const recordings = readRecordings(pkg.recordings, pkg.pictures);
+  const away = picturesAway(pkg.cases, recordings);
+  return { mode: 'replay', boot, source, manifest: pkg.manifest, recordings, exchanges: readExchanges(pkg.recordings), cases: pkg.cases.filter((c) => !waitsForOwner(c) && !away.includes(c.name)) };
 }
+/** What `check` and the release job say of the cases left out for a picture that isn't on this computer. */
+export const awaySaid = (x: Pick<Examined, 'pkg' | 'away'>): string => `${x.away.join(', ')} ${x.away.length === 1 ? 'asks' : 'ask'} for a recorded picture that isn't on this computer, and ${x.away.length === 1 ? 'is' : 'are'} left out: record ${x.away.length === 1 ? 'it' : 'them'} again to have it (npm run sources -- record ${x.pkg.id} ${x.away.join(' ')})`;
 const liveFile = (pkg: Package) => join(pkg.dir, 'live.json');
 const accepted = (id: string): string[] => (existsSync(join(ROOT, 'accepted.json')) ? (json(join(ROOT, 'accepted.json')) as Record<string, string[]>)[id] ?? [] : []);
 
-/** `signedOut`: the cases that run signed in and wait for the owner to sign in before they are recorded. */
-export interface Examined { pkg: Package; evidence: Evidence; all: Record<string, Verdict>; waits: string[]; signedOut: string[]; hash: string; liveIsCurrent: boolean }
+/**
+ * `signedOut`: the cases that run signed in and wait for the owner to sign in before they are recorded. `away`: the cases
+ * left out, as they ask for a recorded picture that isn't on this computer.
+ */
+export interface Examined { pkg: Package; evidence: Evidence; all: Record<string, Verdict>; waits: string[]; signedOut: string[]; away: string[]; hash: string; liveIsCurrent: boolean }
 
 /** Everything that proves a package, run now. */
 export async function examine(id: string): Promise<Examined> {
   const pkg = readPackage(id);
   const hash = sourceHash(pkg);
   const lint: Linted[] = [...lintPackage(pkg.dir), ...typeFaults(pkg)];
-  const runnable = !manifestFaults(pkg.manifest).length && pkg.cases.some((c) => !waitsForOwner(c));
+  const recordings = readRecordings(pkg.recordings, pkg.pictures);
+  const away = picturesAway(pkg.cases, recordings);
+  const runnable = !manifestFaults(pkg.manifest).length && pkg.cases.some((c) => !waitsForOwner(c) && !away.includes(c.name));
   const out = runnable ? await withBrowser(async (run) => run(await inputOf(pkg))) : { calls: [], ran: [], said: [] };
   if (out.failed) lint.push({ point: 'S1.2', file: 'source.ts', says: out.failed });
   const answers = new Map<string, Json>(pkg.cases.flatMap((c) => (c.gives && existsSync(join(pkg.dir, 'cases', c.gives)) ? [[c.name, readAnswer(join(pkg.dir, 'cases'), c.gives)] as [string, Json]] : [])));
   const record = existsSync(liveFile(pkg)) ? json(liveFile(pkg)) as LiveRecord : undefined;
   const liveIsCurrent = record?.sourceHash === hash;
   const evidence: Evidence = {
-    pkg, out, answers, recordings: readRecordings(pkg.recordings), lint, accepted: accepted(id), today: todays(),
+    pkg, out, answers, recordings, lint, accepted: accepted(id), today: todays(),
     others: packageIds().filter((other) => other !== id).map((other) => readPackage(other).manifest),
     ...(record && liveIsCurrent ? { live: record } : {}),
   };
   const all = verdicts(evidence);
-  return { pkg, evidence, all, waits: waiting(evidence, all), signedOut: pkg.cases.filter(waitsForOwner).map((c) => c.name), hash, liveIsCurrent };
+  return { pkg, evidence, all, waits: waiting(evidence, all), signedOut: pkg.cases.filter(waitsForOwner).map((c) => c.name), away, hash, liveIsCurrent };
 }
 
 /** The tester's verdict on a source as it stands (tester.md, The report). */
@@ -145,6 +157,7 @@ export function stops(x: Examined): string[] {
     ...owed.filter((p) => x.all[p.id]?.is === 'fail').map((p) => `${p.id} fails (${p.words}): ${x.all[p.id]!.why}`),
     ...owed.filter((p) => x.all[p.id]?.is === 'untested').map((p) => `${p.id} is untested (${p.words}): ${x.all[p.id]!.why}`),
     ...x.waits.map((wait) => `waits for the owner: ${wait}`),
+    ...(x.away.length ? [awaySaid(x)] : []),
     ...(existsSync(liveFile(x.pkg)) ? (x.liveIsCurrent ? [] : ['its live record is of older code: run it against the site again']) : ['it has no live record']),
   ];
 }
