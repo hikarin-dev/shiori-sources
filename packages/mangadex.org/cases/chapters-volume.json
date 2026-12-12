@@ -1,0 +1,14 @@
+{
+  "call": "chapters",
+  "args": [
+    "d8f1d7da-8bb1-407b-8be3-10ac2894d3c6",
+    null
+  ],
+  "asks": [
+    "get-api-mangadex-org-manga-d8f1d7da-8bb1-407b-8be3-10ac2894d3c6--db61bcc1"
+  ],
+  "proves": [
+    "S2.7"
+  ],
+  "gives": "chapters-volume.answer.json"
+}
