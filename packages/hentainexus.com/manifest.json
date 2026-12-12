@@ -165,6 +165,9 @@
     "page": "https://hentainexus.com/login",
     "cookies": [
       "hentainexus.com"
+    ],
+    "holds": [
+      "session"
     ]
   },
   "continuity": {

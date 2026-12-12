@@ -106,6 +106,10 @@ original (`.jpg` or `.png`), as today.
 - **Accounts.** The site has accounts (`/login`, `/register` in its menu). Signed out only the WebP
   (`image_fallback`) is given (recorded). Favourites and the search's `favorited:` are an account's too, and
   nothing the model has.
+- **The sign-in's cookie** is `session` on `hentainexus.com` (`auth.holds`), seen in the runner's profile by name
+  and expiry alone (2026-12-12): the site sets it for every visitor, for three months, and signing in changes its
+  value. The window also sets two advert cookies for ten minutes (`ts_popunder`, `ts_popunder-cnt`), which once
+  stood for the sign-in and read it as ended when they expired.
 - **Originals.** Keiyoushi's extension says "Original quality requires a user account" and, where it isn't given,
   "Selected quality … is not available. Login or select another quality"; the other references read `image_source`
   where it's there and say nothing of who gets it. The owner's account, signed in (2026-12-12), was given the same
