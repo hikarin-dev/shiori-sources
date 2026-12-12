@@ -163,6 +163,11 @@ interface Case {
     window closes, the runner names the cookies it set on the domains `auth.cookies` names (those
     that weren't there before it opened; all of them there, where it set none new) in its data
     folder. The source has a session while each is still in the runner's profile and unexpired.
+    Like pasted cookies, they go only with the cases that run signed in: for a case that doesn't
+    they're taken off the session (with whatever the site set under their names), and they're
+    put back as they were for a case that does and when the run ends. While they're off they're
+    held encrypted in the runner's profile, so a run killed outright leaves them to be put back
+    as the next run starts.
   - **Pasted cookies are kept as a key is,** encrypted in the runner's profile, and set on its
     session while a case that runs signed in runs: a case that doesn't runs without them (and
     without whatever the site set under their names), as it runs without the key. The source has

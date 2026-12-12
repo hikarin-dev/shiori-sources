@@ -46,6 +46,8 @@ export const sessionNames = (profile: string, id: string): Named[] => (existsSyn
 export function sessionKept(profile: string, id: string, now = Date.now()): boolean {
   const wanted = sessionNames(profile, id);
   if (!wanted.length) return false;
+  // (Withheld by a run killed outright, it's put back as the next run starts: withheld.ts.)
+  if (existsSync(join(profile, 'source-sessions', `${id}.held`))) return true;
   const store = join(profile, ...STORE);
   if (!existsSync(store)) return false;
   let db: DatabaseSync;

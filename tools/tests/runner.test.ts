@@ -195,9 +195,19 @@ test('the sign-in opens the source\'s own page on the runner\'s session and ends
     assert.equal(signedInNow(pkg, { data }), true);
     // What signing in set is the session's: the source's next request carries it, and the signed-in case runs.
     // (Recorded afresh, so it is asked again.)
+    // A case that runs signed out runs without it, as without pasted cookies; it is the session's again after the run.
+    const now = site.seen.length;
     const after = await develop({ ...pkg, recordings: join(base, 'again') }, 'record', pkg.cases.filter((c) => c.name === 'pages-a1' || c.name === 'item-signed'), o);
     assert.equal(after.waiting, undefined);
-    assert.match(site.seen.slice(seen).find((s) => s.path === '/pages/a1')!.cookie ?? '', /signed=/);
+    const run = site.seen.slice(now);
+    assert.match(run.find((s) => s.path === '/reader')!.cookie ?? '', /signed=/, 'the signed-in case\'s page carried it');
+    assert.doesNotMatch(run.find((s) => s.path === '/pages/a1')!.cookie ?? '', /signed=/, 'the signed-out case\'s request did not');
+    assert.match(run.find((s) => s.path === '/pages/a1')!.cookie ?? '', /visit=/, 'what isn\'t the sign-in\'s still goes');
+    assert.equal(existsSync(join(data, 'profile', 'source-sessions', 'paged.held')), false, 'nothing left held');
+    assert.equal(signedInNow(pkg, { data }), true);
+    const again = site.seen.length;
+    await develop({ ...pkg, recordings: join(base, 'third') }, 'record', pkg.cases.filter((c) => c.name === 'item-signed'), o);
+    assert.match(site.seen.slice(again).find((s) => s.path === '/reader')!.cookie ?? '', /signed=/, 'put back for the next run');
 
     await assert.rejects(signIn(packageIn(join(base, 'none')), { data, prepare: HIDDEN, timeout: 60_000 }), /no sign-in in a window/);
   });
