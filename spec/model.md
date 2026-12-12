@@ -153,7 +153,8 @@ once a source that offers them is installed: the source declares the word in its
 
 - **S2.5** A series lists every chapter the site lists, each with a ref of its own, no ref twice.
   Where a site keeps one series in many languages, the list is the chapters in the languages the
-  person chose (a setting of the source's), and all of them where they chose none.
+  person chose, and all of them where they chose none. The choice is the source's setting
+  `languages`, of the kind `many`, its options the languages' codes.
 - **S2.6** `number` is the site's own chapter number as a number, decimals kept. Where the site
   gives none and the name plainly holds one, the helper reads it from the name. Else it's left
   out.

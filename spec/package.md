@@ -335,6 +335,10 @@ interface Continuity {
     series' chapters. Of those of its number and kind (and language, where `match` says one), it
     takes the one posted at `posted`, else the one whose `extra` holds every value `match.extra`
     names, else the first. The gallery takes that chapter's ref and keeps its pages.
+  - A match in a language the person didn't choose is in none of their lists. For it the library
+    lists that series once, for the move alone, with `languages` set to that one language (S2.5),
+    and keeps nothing of that list but the ref the match finds. A language `languages` doesn't
+    offer can't be listed, and its gallery stays.
   - A gallery that nothing matches stays as it is, and so does one whose match already has a
     gallery, its own or one moved before it. Nothing is ever made a second time.
 
