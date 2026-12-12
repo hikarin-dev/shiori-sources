@@ -216,7 +216,9 @@ export function writeRecording(dir: string, pictures: string, request: Recording
  * Writes again what recording or exchange `name` in `dir` was answered, through `how`: its body (read as single bytes:
  * `bytes`), the address and headers it was answered with, an exchange's value. What it asked, and so its name, stays.
  */
-export function rescrub(dir: string, name: string, how: (text: string, bytes?: boolean) => string): void {
+/** An answer of this content type is a page's markup, where a stand-in is written as markup escapes it. */
+export const isMarkup = (type: string | undefined): boolean => /\b(?:x?html|xml)\b/i.test(type ?? '');
+export function rescrub(dir: string, name: string, how: (text: string, bytes?: boolean, html?: boolean) => string): void {
   const exchange = join(dir, `${name}.exchange.json`);
   if (existsSync(exchange)) {
     const recorded = JSON.parse(readFileSync(exchange, 'utf8')) as Exchange;
@@ -231,7 +233,7 @@ export function rescrub(dir: string, name: string, how: (text: string, bytes?: b
   answer.headers = Object.fromEntries(Object.entries(answer.headers).map(([n, v]) => [n, how(v)]));
   // (A picture holds no text.)
   if (answer.body) {
-    const bytes = Buffer.from(how(readFileSync(join(dir, answer.body)).toString('latin1'), true), 'latin1');
+    const bytes = Buffer.from(how(readFileSync(join(dir, answer.body)).toString('latin1'), true, isMarkup(answer.headers['content-type'])), 'latin1');
     if (answer.headers['content-length'] !== undefined) answer.headers['content-length'] = String(bytes.length);
     writeFileSync(join(dir, answer.body), bytes);
   }

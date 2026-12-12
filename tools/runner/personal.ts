@@ -47,9 +47,11 @@ export interface Personal {
   redirected(location: string): void;
   /**
    * The owner's values and, where `signed`, the credentials in addresses, as their stand-ins. `bytes`: the text is a
-   * body read as single bytes, so a value is looked for as its UTF-8.
+   * body read as single bytes, so a value is looked for as its UTF-8. `html`: the text is a page's markup, so a value is
+   * looked for as markup escapes it too, and a stand-in is written as markup escapes it (`&lt;account&gt;`), to be read
+   * from the page as the text it is.
    */
-  scrub(text: string, signed: boolean, bytes?: boolean): string;
+  scrub(text: string, signed: boolean, bytes?: boolean, html?: boolean): string;
   /** The stand-ins in what goes out, as what they stand for. */
   unscrub(text: string): string;
 }
@@ -57,6 +59,8 @@ export interface Personal {
 const escaped = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const alone = (form: string) => new RegExp(`(?<![\\p{L}\\p{N}_])${escaped(form)}(?![\\p{L}\\p{N}_])`, 'gu');
 const asBytes = (text: string) => Buffer.from(text, 'utf8').toString('latin1');
+const MARKUP: Record<string, string> = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;' };
+const markup = (text: string) => text.replace(/[&<>"']/g, (c) => MARKUP[c]!);
 const PARAM = new RegExp(`((?:[?&;]|\\\\u0026|&amp;)(?:${SECRET.join('|')})=)([^&#"'\\s<>\\\\]+)`, 'gi');
 // A script's `var name = "value"` (let, const), or `name: "value"` with the name quoted or not; group 1 is the name, 3 the value.
 const NAMED = `(?<![\\w$-])(?:var|let|const)\\s+(${SCRIPTED.join('|')})\\s*=\\s*|(?<![\\w$-])["']?(${SCRIPTED.join('|')})["']?\\s*:\\s*`;
@@ -81,10 +85,12 @@ export function personal(session: string[] = []): Personal {
     for (const key of [...NAMES, ...IDS]) one(of[key]);
     if (!wrapped) for (const key of WRAPS) walk(of[key], true);
   };
-  // Each value's forms, with its stand-in's: as written, as JSON writes it, as an address carries it; the longest first,
-  // so a value within another (a login within an email) leaves the other whole.
-  const forms = (bytes: boolean) => pairs.flatMap(({ real, stand }) => {
-    const all: [string, string][] = [[real, stand], [JSON.stringify(real).slice(1, -1), stand], [encodeURIComponent(real), encodeURIComponent(stand)]];
+  // Each value's forms, with its stand-in's: as written, as JSON writes it, as an address carries it (and in a page's
+  // markup, as markup escapes it, every stand-in escaped); the longest first, so a value within another (a login within
+  // an email) leaves the other whole.
+  const forms = (bytes: boolean, html: boolean) => pairs.flatMap(({ real, stand: plain }) => {
+    const stand = html ? markup(plain) : plain;
+    const all: [string, string][] = [[real, stand], [JSON.stringify(real).slice(1, -1), stand], [encodeURIComponent(real), encodeURIComponent(plain)], ...(html ? [[markup(real), stand] as [string, string]] : [])];
     const once = new Map<string, string>();
     for (const [form, standing] of all) if (!once.has(bytes ? asBytes(form) : form)) once.set(bytes ? asBytes(form) : form, standing);
     return [...once];
@@ -110,9 +116,9 @@ export function personal(session: string[] = []): Personal {
         secrets.set(stand, segment);
       }
     },
-    scrub(text, signed, bytes = false) {
+    scrub(text, signed, bytes = false, html = false) {
       let out = [...passes].reduce((acc, [real, stand]) => acc.split(real).join(stand), text);
-      out = forms(bytes).reduce((acc, [real, stand]) => acc.replace(alone(real), () => stand), out);
+      out = forms(bytes, html).reduce((acc, [real, stand]) => acc.replace(alone(real), () => stand), out);
       if (signed) {
         const standIn = (name: string, value: string) => {
           if (secrets.has(value)) return value;
