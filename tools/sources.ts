@@ -16,7 +16,7 @@ import { LIVE_REQUESTS, budget, packageDir, pruneRecordings, readAnswer, readExc
 import { notSignedIn, signIn, signOut } from './runner/start.ts';
 import { withBrowser } from './replay/run.ts';
 import { GIVES } from '../../desktop/source-library/packages.ts';
-import { PICTURE_AWAY, hostWait, neededElsewhere, picturesAway, type Case, type Input, type Ran } from './replay/shapes.ts';
+import { PICTURE_AWAY, hostWait, neededElsewhere, picturesAway, waitsForHost, type Case, type Input, type Ran } from './replay/shapes.ts';
 
 const USAGE = `npm run sources -- <command>
 
@@ -82,11 +82,14 @@ async function replay(id: string): Promise<number> {
   const pkg = readPackage(id);
   if (!pkg.cases.length) throw new Error('the package has no case yet');
   const away = picturesAway(pkg.cases, readRecordings(pkg.recordings, pkg.pictures));
-  const out = await withBrowser(async (run) => run(await input(pkg, pkg.cases.filter((c) => !away.includes(c.name) && !pkg.unrecorded?.includes(c.name)))));
+  // A case that needs what this host can't give, never recorded, has nothing to replay until that host's runner records it.
+  const elsewhere = pkg.cases.filter((c) => waitsForHost(c, GIVES)).map((c) => c.name);
+  const out = await withBrowser(async (run) => run(await input(pkg, pkg.cases.filter((c) => !away.includes(c.name) && !pkg.unrecorded?.includes(c.name) && !elsewhere.includes(c.name)))));
   if (out.failed) throw new Error(out.failed);
   const passed = out.ran.map((ran) => tell(pkg, pkg.cases.find((c) => c.name === ran.name)!, ran));
   for (const name of away) console.log(`untested  ${name}: ${PICTURE_AWAY}. Record it again to have it (npm run sources -- record ${id} ${name})`);
   for (const name of pkg.unrecorded ?? []) console.log(`untested  ${name}: its family's case, not yet recorded for this site (npm run sources -- record ${id} ${name})`);
+  for (const name of elsewhere) console.log(`untested  ${name}: it ${hostWait(neededElsewhere(pkg.cases.find((c) => c.name === name)!, GIVES))}, and is recorded in that host's runner`);
   for (const line of out.said) console.log(`      the page said: ${line}`);
   console.log(`${passed.filter(Boolean).length} of ${passed.length} cases pass.${away.length ? ` ${away.length} untested: ${PICTURE_AWAY}.` : ''}`);
   return passed.every(Boolean) ? 0 : 1;
@@ -175,7 +178,7 @@ function waitingFor(pkg: Package, names: string[] | undefined): void {
 function elsewhereFor(pkg: Package, names: string[] | undefined): void {
   if (!names?.length) return;
   const needs = [...new Set(pkg.cases.filter((c) => names.includes(c.name)).flatMap((c) => neededElsewhere(c, GIVES)))];
-  console.log(`NOT ASKED  ${names.join(', ')}: ${names.length === 1 ? 'it' : 'they'} ${hostWait(needs)}, and ${names.length === 1 ? 'is' : 'are'} recorded and asked in the runner of a host whose do.`);
+  console.log(`NOT ASKED  ${names.join(', ')}: ${names.length === 1 ? 'it' : 'they'} ${hostWait(needs)}, and ${names.length === 1 ? 'is' : 'are'} recorded and asked in that host's runner.`);
 }
 
 async function signedIn(id: string): Promise<number> {
