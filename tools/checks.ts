@@ -9,12 +9,12 @@ import { ROOT } from './build.ts';
 import { caseFaults, stable } from './cases.ts';
 import {
   CODES, bucketFits, bucketInterval, declaredHosts, givenBy, givenByChapter, manifestFaults, matchMoved, paceOf, pageKey, refFault, shortIdFault,
-  type Chapter, type Item, type Json, type Manifest, type Moved,
+  type Chapter, type How, type Item, type Json, type Manifest, type Moved,
 } from './host.ts';
 import { DECLARABLE } from '../lib/words.ts';
 import type { Package } from './store.ts';
 import type { Asked, Case, Loaded, Output, PictureSeen, Ran } from './replay/shapes.ts';
-import { declaredHeaders, requestKey } from './replay/shapes.ts';
+import { declaredHeaders, requestKey, waitsForOwner } from './replay/shapes.ts';
 
 export interface Point { id: string; of: 'source' | 'library' | 'host'; owed?: 'required' | 'where' | 'series' | 'works' | 'existing' | 'family'; proof: string[]; words: string }
 export interface Verdict { is: 'pass' | 'fail' | 'untested' | 'n/a'; why?: string; evidence?: string }
@@ -65,7 +65,8 @@ const sameRequest = (a: Asked) => requestKey(a);
 export function verdicts(e: Evidence): Record<string, Verdict> {
   const { pkg: { manifest, cases, family }, out } = e;
   const ran = new Map(out.ran.map((r) => [r.name, r]));
-  const done = cases.flatMap((c) => { const r = ran.get(c.name); return r ? [{ c, r, faults: caseFaults(c, r, e.answers.get(c.name)) }] : []; });
+  // (A case that waits for the owner to sign in was never recorded, and proves nothing yet.)
+  const done = cases.filter((c) => !waitsForOwner(c)).flatMap((c) => { const r = ran.get(c.name); return r ? [{ c, r, faults: caseFaults(c, r, e.answers.get(c.name)) }] : []; });
   const answered = done.filter(({ r }) => !r.error);
   const of = (...calls: string[]) => answered.filter(({ c }) => calls.includes(c.call));
   // Every item and card an answer held, and every chapter.
@@ -279,6 +280,8 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
     tester: (id) => { try { return tester[id]?.() ?? none('the tester has no check for it'); } catch (thrown) { return none(`it couldn't be checked: ${thrown instanceof Error ? thrown.message : String(thrown)}`); } },
     case: (id) => {
       const offered = done.filter(({ c }) => c.proves?.includes(id));
+      const waits = cases.filter((c) => waitsForOwner(c) && c.proves?.includes(id)).map((c) => c.name);
+      if (!offered.length && waits.length) return none(`${signInWait(manifest)}: ${waits.join(', ')} ${waits.length === 1 ? 'runs' : 'run'} signed in, and ${waits.length === 1 ? 'is' : 'are'} recorded once they have`);
       if (!offered.length) return none('no case is offered as its proof (`proves`)');
       const broken = offered.find(({ faults }) => faults.length);
       return broken ? failed(`${broken.c.name}: ${broken.faults[0]}`) : pass;
@@ -305,6 +308,9 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
   return all;
 }
 
+/** What a case that runs signed in waits for: the owner's key, or their sign-in in the site's window. */
+export const signInWait = (m: Pick<Manifest, 'auth'>): string => (m.auth?.kind === 'key' ? 'waits for the owner\'s key' : 'waits for the owner to sign in');
+
 /** What waits for the owner before a release (tester.md, Verdicts): each needs their word in `accepted.json`. What looks carried from a site's client is listed by `check`, and waits for no one (S5.2). */
 export function waiting(e: Evidence, all: Record<string, Verdict>): string[] {
   const list = points();
@@ -321,6 +327,10 @@ export function waiting(e: Evidence, all: Record<string, Verdict>): string[] {
       const how = args(c, 2) as { filters?: Record<string, unknown> } | undefined;
       return (c.call === 'list' || c.call === 'search') && how?.filters?.[f.id] !== undefined;
     })).map((f): [string, string] => [`filter:${f.id}`, `the filter "${f.id}" is declared and no case chooses it`]),
+    ...(manifest.search?.people ?? []).filter((role) => !proved.some((c) => c.call === 'search' && (args(c, 2) as How | undefined)?.people?.some((p) => p.role === role)))
+      .map((role): [string, string] => [`person:${role}`, `a search by a person in the role "${role}" is declared and no case asks it`]),
+    ...(manifest.search?.languages?.length && !proved.some((c) => c.call === 'search' && (args(c, 2) as How | undefined)?.language !== undefined)
+      ? [['language', 'a search by a language is declared and no case asks it'] as [string, string]] : []),
     ...(manifest.search?.sorts ?? []).slice(1).map((sort) => (typeof sort === 'string' ? sort : (sort as { id: string }).id))
       .filter((id) => !proved.some((c) => (c.call === 'search' || c.call === 'list') && (args(c, 2) as { sort?: unknown } | undefined)?.sort === id))
       .map((id): [string, string] => [`sort:${id}`, `the order "${id}" is declared and no case asks it`]),

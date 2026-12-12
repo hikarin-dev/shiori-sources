@@ -54,7 +54,12 @@ is asynchronous bar the four at the end.
 ```ts
 interface Page  { picture: Picture; width?: number; height?: number }
 interface Thumb { page: number; picture: Picture | { picture: Picture; x: number; y: number; w: number; h: number } }
-interface How   { filters?: Record<string, Json>; sort?: string; tags?: { kind: TagKind; name: string }[] }
+interface How   {
+  filters?: Record<string, Json>; sort?: string;
+  tags?: { kind: TagKind; name: string }[];
+  people?: { name: string; role: Role }[];   // a person, by a role `search.people` names
+  language?: Lang;                           // one of `search.languages`
+}
 type Moved = string | { series: string; match: Match };   // today's ref, or what finds it in its series
 interface Match {
   number: number;                  // its number
@@ -74,6 +79,9 @@ interface Match {
 - Tags the person typed arrive as `how.tags`, in the model's kinds, only where every one is a
   kind `search.tags` names. The source turns them into the site's own syntax, in the same one
   request.
+- A person pressed or typed arrives the same way in `how.people`, with the role a search finds
+  them by (one `search.people` names), and a language in `how.language`, one of
+  `search.languages`. A search that can't find by what it's handed isn't asked.
 
 Points:
 
@@ -83,8 +91,9 @@ Points:
 - **S3.3** Search, where the site has one.
 - **S3.4** Filters and orders, where the site serves them in the list's or the search's own
   request.
-- **S3.5** Tags in the search, where the site's search finds by tag in its own request. A site
-  that finds by a tag's id may first fetch its list of tags, once, and keep it (S4.6).
+- **S3.5** Tags, people and a language in the search, where the site's search finds by them in
+  its own request. A site that finds by a tag's id may first fetch its list of tags, once, and
+  keep it (S4.6).
 
 ### Details on cards
 

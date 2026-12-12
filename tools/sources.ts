@@ -5,14 +5,14 @@ import { join } from 'node:path';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { ROOT, bootScript, sourceScript } from './build.ts';
 import { caseFaults } from './cases.ts';
-import { points } from './checks.ts';
+import { points, signInWait } from './checks.ts';
 import { manifestFaults, type Json } from './host.ts';
 import { lintPackage } from './lint.ts';
 import { examine, live, release, reportOf, stops } from './release.ts';
 import { record } from './record.ts';
 import { scaffold } from './scaffold.ts';
 import { LIVE_REQUESTS, budget, readAnswer, readExchanges, readPackage, readRecordings, recordingsDir, spent, type Package } from './store.ts';
-import { signIn } from './runner/start.ts';
+import { signIn, signOut } from './runner/start.ts';
 import { withBrowser } from './replay/run.ts';
 import type { Case, Input, Ran } from './replay/shapes.ts';
 
@@ -30,7 +30,10 @@ const USAGE = `npm run sources -- <command>
                         live.json. With cases named, ask those alone again and put their verdicts into the
                         record of this code.
   sign-in <id>          the owner's alone: open the source's sign-in window, on the runner's own session, and
-                        end when it is closed. Nothing else ever shows a window.
+                        end when it is closed. For a sign-in by a key, the window the key is typed or pasted
+                        into: it's kept encrypted in the runner's profile, and handed only to the cases that run
+                        signed in (\`signedIn\`). Nothing else ever shows a window.
+  sign-out <id>         remove the key entered for the source.
   spent <id>            how many live requests the build has used.
   release [id…]         the release job: pack every package that passes, and write the index.`;
 
@@ -58,6 +61,7 @@ async function recorded(id: string, names: string[]): Promise<number> {
     for (const report of ran.told) console.log(`      a report, not sent from here: ${report.url} ${report.body ?? ''}`);
   }
   for (const { name, why } of out.unwritten) console.log(`NOT WRITTEN  ${name}: ${why}. Fix the source and record it again.`);
+  waitingFor(pkg, out.waiting);
   for (const line of out.said) console.log(`      the page said: ${line}`);
   console.log(`${out.live} asked of the site now; ${spent(pkg.recordings)} of ${budget(pkg.recordings)} live requests used.`);
   return out.unwritten.length ? 1 : 0;
@@ -98,6 +102,7 @@ async function check(id: string): Promise<number> {
     for (const [point, verdict] of by(is)) console.log(`${is.padEnd(8)}  ${point.padEnd(6)}  ${words.get(point)}${verdict.why ? `: ${verdict.why}` : ''}`);
   }
   for (const wait of x.waits) console.log(`waits for the owner: ${wait}`);
+  if (x.signedOut.length) console.log(`${signInWait(x.pkg.manifest)}: ${x.signedOut.join(', ')} ${x.signedOut.length === 1 ? 'runs' : 'run'} signed in, and ${x.signedOut.length === 1 ? 'is' : 'are'} recorded once they have (npm run sources -- sign-in ${id}, then record ${x.signedOut.join(' ')})`);
   for (const f of x.evidence.lint.filter((l) => l.review)) console.log(`carries   ${f.point}  ${f.file}${f.line ? `:${f.line}` : ''}  ${f.says}`);
   for (const line of x.evidence.out.said) console.log(`the page said: ${line}`);
   mkdirSync(join(ROOT, '.work', id), { recursive: true });
@@ -110,12 +115,26 @@ async function check(id: string): Promise<number> {
 
 async function ranLive(id: string, names: string[]): Promise<number> {
   const pkg = readPackage(id);
-  const { record, said, live: asked } = await live(pkg, names);
+  const { record, said, live: asked, waiting } = await live(pkg, names);
   for (const [name, verdict] of Object.entries(record.cases)) console.log(`${verdict === 'same' ? 'same' : 'FAIL'}  ${name}${verdict === 'same' ? '' : `  ${verdict}`}`);
+  waitingFor(pkg, waiting);
   for (const line of said) console.log(`      the page said: ${line}`);
   console.log(`Hosts its requests reached: ${record.hosts.join(', ') || 'none'}`);
   console.log(`${asked} asked of the site now; ${spent(pkg.recordings)} of ${budget(pkg.recordings)} live requests used. Wrote live.json.`);
   return Object.values(record.cases).every((verdict) => verdict === 'same') ? 0 : 1;
+}
+
+// The cases a run left out, since they run signed in and the owner hasn't entered the key.
+function waitingFor(pkg: Package, names: string[] | undefined): void {
+  if (names?.length) console.log(`NOT ASKED  ${names.join(', ')}: ${names.length === 1 ? 'it runs' : 'they run'} signed in, and ${signInWait(pkg.manifest)} (npm run sources -- sign-in ${pkg.id}).`);
+}
+
+async function signedIn(id: string): Promise<number> {
+  const pkg = readPackage(id);
+  const { kept } = await signIn(pkg);
+  if (kept === undefined) console.log('The sign-in window was closed.');
+  else console.log(kept ? 'The key is kept, encrypted, for the cases that run signed in.' : 'The window was closed, and no key was kept.');
+  return 0;
 }
 
 async function released(ids: string[]): Promise<number> {
@@ -135,7 +154,8 @@ try {
   else if (command === 'check' && id) process.exitCode = await check(id);
   else if (command === 'live' && id) process.exitCode = await ranLive(id, rest);
   else if (command === 'release') process.exitCode = await released([id, ...rest].filter((one): one is string => !!one));
-  else if (command === 'sign-in' && id) { await signIn(readPackage(id)); console.log('The sign-in window was closed.'); }
+  else if (command === 'sign-in' && id) process.exitCode = await signedIn(id);
+  else if (command === 'sign-out' && id) console.log(signOut(readPackage(id)) ? 'The key is removed.' : 'No key was kept for it.');
   else if (command === 'spent' && id) console.log(`${spent(recordingsDir(id))} of ${budget(recordingsDir(id))} live requests used.`);
   else console.log(USAGE);
 } catch (thrown) {

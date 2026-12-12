@@ -26,7 +26,7 @@ interface Recording {
     body: string;                      // the name of the file beside it
   };
   at: string;                          // when it was recorded
-  signedIn?: true;                     // recorded on a signed-in session
+  signedIn?: true;                     // asked for a case that runs signed in
 }
 ```
 
@@ -37,12 +37,15 @@ interface Recording {
   request. Every build of a source reads the same store, and a rebuild asks the site only for
   what was never recorded.
 - **Text is real, and nothing personal stays.** Cookies, tokens, keys and account names are
-  scrubbed as a recording is written.
+  scrubbed as a recording is written: the key wherever it went, an answer's text included, and
+  the name a signed-in `account` case answered, as `<account>` in its answers' bodies and its
+  own.
 - **A request's headers are those it went out with:** what the source set, the `referer` and
   `origin` its host's rule declares, and what the host attached by itself, each as a placeholder:
   `user-agent: <client>` where the rule says `as: 'client'`, `cookie: <session>` where it carries
   the session, and `<key>` wherever the key went (`authorization: Key <key>`, `?api_key=<key>`).
-  S4.3 holds the source's and the declared ones to the manifest.
+  S4.3 holds the source's and the declared ones to the manifest. A request that carried the key
+  in a header is another request than the same one without it.
 - **Pictures are stand-ins:** made-up pictures of the same type and size, so no page of a work
   is kept here. A scrambled page's stand-in is scrambled the same way.
 - **An exchange with a site page** is recorded the same way: the route, what was sent and what
@@ -64,6 +67,7 @@ interface Case {
   throws?: string;             // …or the code it must fail with
   proves?: string[];           // the points it's offered as proof of
   settings?: Record<string, Json>;   // what the person chose, for this case: a setting it doesn't name has its default
+  signedIn?: true;             // it needs the person signed in
 }
 ```
 
@@ -78,6 +82,10 @@ interface Case {
     the model) leaves the case as it was, and the recorder says so. Where a site's answer truly
     is what the source can't read, its author writes `throws` by hand.
   - A picture in an answer is compared by its type, its size and the hash of its bytes.
+- **A case that needs the person signed in says `signedIn`.** It's recorded and asked live only
+  once the owner has signed in: for a key, the runner hands the key to such a case and to no
+  other. Until it's recorded, `record` and `live` leave it out, and each point it `proves` is
+  `untested`, waiting for the owner. In replay it's handed `<key>`, as its recordings have it.
 - A family's cases run for each of its sites, with that site's values put in.
 - **A report (`h.tell`) is never sent by the tester,** in any mode. The picture it would report
   is a stand-in, so what it says would be false. It's shown with the case's run, counts as no
@@ -142,7 +150,8 @@ Each point of a source is one of:
   (S5.2) is reported and waits for no one. The release job stops on each until the owner has recorded their acceptance in
   `accepted.json`, the one file only they edit.
   - A declaration with no case is named there by what it is: `list:popular`, `search`,
-    `filter:period`, `sort:popular` (every order but the site's own first one). `check` lists each one until a case asks it or the owner accepts it.
+    `filter:period`, `sort:popular` (every order but the site's own first one), `person:art`
+    (a role `search.people` names), `language` (`search.languages`). `check` lists each one until a case asks it or the owner accepts it.
   - A `where` point the site lacks is `n/a` with its evidence, listed, and the release goes on.
   - A release lists every `n/a` that's new since the last, so the owner can send any back.
 

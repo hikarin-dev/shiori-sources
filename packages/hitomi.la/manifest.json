@@ -123,10 +123,11 @@
   "refs": {
     "item": { "link": "{home}/reader/{ref}.html" }
   },
+  "defaults": { "rating": "pornographic" },
+  "words": { "rating": [{ "id": "pornographic", "name": "Pornographic" }] },
   "gives": ["altTitles", "cover", "people", "tags", "category", "years", "posted", "language", "counts.pages", "links", "related", "pageHints", "thumbs"],
   "continuity": { "pageKey": "hitomi://{ref}/{n}.{ext}" },
   "na": {
-    "S1.16": { "reason": "Every category the site uses is one of the app's own (doujinshi, manga, artist CG, game CG, image set, anime), and it gives no rating: the whole site is for adults (`adult`).", "evidence": "https://github.com/keiyoushi/extensions-source/blob/0231fdbaa5ec585ae2189199e6740ce8af0506c3/src/all/hitomi/src/eu/kanade/tachiyomi/extension/all/hitomi/Filters.kt (the site's types)" },
     "S2.7": { "reason": "A source of works: a gallery is one work with its pages, never chapters or volumes.", "evidence": "https://github.com/keiyoushi/extensions-source/blob/0231fdbaa5ec585ae2189199e6740ce8af0506c3/src/all/hitomi/src/eu/kanade/tachiyomi/extension/all/hitomi/Hitomi.kt (one chapter a gallery)" },
     "S2.8": { "reason": "A source of works: no chapters, so none is locked.", "evidence": "https://github.com/keiyoushi/extensions-source/blob/0231fdbaa5ec585ae2189199e6740ce8af0506c3/src/all/hitomi/src/eu/kanade/tachiyomi/extension/all/hitomi/Hitomi.kt (one chapter a gallery)" },
     "S2.9": { "reason": "A source of works: no chapters, so none is listed before it's out.", "evidence": "https://github.com/keiyoushi/extensions-source/blob/0231fdbaa5ec585ae2189199e6740ce8af0506c3/src/all/hitomi/src/eu/kanade/tachiyomi/extension/all/hitomi/Hitomi.kt (one chapter a gallery)" },

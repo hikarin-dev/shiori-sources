@@ -114,6 +114,8 @@ type List = string | (Named & { id: string });
 
 interface Search {
   tags?: TagKind[];                // kinds of tag its search finds by, in the same one request
+  people?: Role[];                 // the roles a person is found by, the same way
+  languages?: Lang[];              // the languages a work is found in, the same way
   sorts?: List[];                  // its orders, the first the one the site uses by itself
 }
 
