@@ -192,7 +192,7 @@
       "evidence": "https://ehwiki.org/wiki/API (a gallery is one gid with its filecount)"
     },
     "S3.11": {
-      "reason": "The site's archive of a gallery (archiver.php) is only for a signed-in account, and each one is paid for in the account's GP, by the gallery's size. A download never spends what the person pays with, so a gallery is read page by page.",
+      "reason": "The site's archive of a gallery (archiver.php) is only for a signed-in account, and each one is paid for in the account's GP, by the gallery's size. A download never spends what the person pays with, so a gallery is read page by page (the owner, 2026-12-12: leave it out for now).",
       "evidence": "https://github.com/Difegue/LANraragi/blob/e1b35132b1c9032de1d39c49c80fee0363dddbfd/lib/LANraragi/Plugin/Download/EHentai.pm (archiver.php: \"This page requires you to log on\", \"This uses GP to call the archiver\", \"Insufficient funds\")"
     },
     "S4.6": {
