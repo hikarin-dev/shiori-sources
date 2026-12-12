@@ -106,7 +106,9 @@ A source answers `pages` and pictures. Everything around them is here.
   follows no redirect by itself, streams what comes back, can be stopped, and reports the
   status, the final address and the headers.
 - **H2 Sessions.** One session for sources, apart from the app's own. A sign-in window opens on
-  it. Signing out clears the cookies of the domains the manifest names. Secrets are kept where
+  it; for a sign-in by pasting, the cookies pasted into the host's own window are kept as a key
+  is and set on it while the host runs ([requests.md](requests.md), Accounts). Signing out
+  clears the cookies of the domains the manifest names, and forgets what was pasted. Secrets are kept where
   the host keeps secrets, and no source can read them: a key is entered in the source's
   settings, kept encrypted by the system's own store, handed to the gate alone, and removed by
   signing out. The host tells the library whether the
@@ -230,9 +232,12 @@ runner, started for development.**
   budget of live requests ([tester.md](tester.md)).
 - A source only one kind of host can run is developed in that host's runner.
 - It shows nothing on the screen but the sign-in window, which only the owner opens: the site's
-  sign-in page, or, for a key, a small window the key is typed or pasted into. The key is kept
+  sign-in page; for a sign-in by pasting, Shiori Desktop's own window the cookies are pasted
+  into; or, for a key, a small window the key is typed or pasted into. The key is kept
   encrypted in the runner's data folder, handed only to the cases that run signed in, and never
-  shown, printed or written as itself. Signing out removes it.
+  shown, printed or written as itself; pasted cookies are kept as the app keeps them (encrypted,
+  set on the runner's session for each run), and never shown, printed or written as themselves
+  either. Signing out removes them.
 - It refuses to start for a build whose budget of live requests is spent, or beside an app that
   isn't built.
 - It chooses no settings yet. A case that names settings is asked there once a host lets a

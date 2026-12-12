@@ -53,6 +53,11 @@ interface Recording {
     Each stands in wherever the run meets it standing on its own (as written, as JSON writes it,
     as an address carries it): a text as `<account>` (the first, its name where it gives one),
     then `<account-2>`, …; a number of 3 digits or more as `100000001`, `100000002`, ….
+  - **The session's own values.** The value of each cookie the source's sign-in kept (those its
+    session is known by, below) stands in wherever a run meets it on its own, in every mode: in
+    what is recorded, in what the source answered and in what a run reports. A number of 3 digits
+    or more stands in as an account's id does; any other value as `<session>`, then
+    `<session-2>`, ….
   - **Credentials in addresses.** In what a signed-in request was answered with (its body, its
     headers, its address), the value of a parameter that signs a link or carries a token
     (`sig`, `signature`, `token`, `access_token`, `auth`, `hmac`, `session`, `sid`) stands in as
@@ -130,6 +135,8 @@ interface Case {
     window closes, the runner names the cookies it set on the domains `auth.cookies` names (those
     that weren't there before it opened; all of them there, where it set none new) in its data
     folder. The source has a session while each is still in the runner's profile and unexpired.
+  - **Pasted cookies are kept as a key is,** encrypted in the runner's profile, and set on its
+    session for each run. The source has a session while they're kept.
   - **The runner's profile is the user's, not a checkout's** ([host.md](host.md), Where
     development runs): the key and the session are kept once for every worktree.
 - A family's cases run for each of its sites, with that site's values put in, each as the site
