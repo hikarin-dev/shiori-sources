@@ -157,7 +157,7 @@ test('the data folder is kept: a cookie the site set in one run is sent in the n
 test('the sign-in opens the source\'s own page on the runner\'s session and ends when its window closes (kept hidden here)', SLOW, async () => {
   await withStandIn(async (site, base) => {
     const data = join(base, 'data');
-    const pkg = packageIn(base, pagedManifest({ auth: { kind: 'window', unlocks: ['limits'], page: 'https://www.example.org/sign-in', cookies: ['example.org'] } }));
+    const pkg = packageIn(base, pagedManifest({ auth: { kind: 'window', unlocks: ['adult'], page: 'https://www.example.org/sign-in', cookies: ['example.org'] } }));
     await signIn(pkg, { data, prepare: HIDDEN, timeout: 120_000 });
     assert.deepEqual(site.seen.map((s) => s.path), ['/sign-in']);
     assert.equal(spent(pkg.recordings), 0, 'signing in spends nothing of the budget');
