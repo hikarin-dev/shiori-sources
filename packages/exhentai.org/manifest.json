@@ -34,10 +34,10 @@
     { "is": "not-found", "text": "Key missing, or incorrect key provided" }
   ],
   "auth": {
-    "kind": "window",
+    "kind": "cookies",
     "unlocks": ["all"],
-    "page": "https://forums.e-hentai.org/index.php?act=Login&CODE=00",
-    "cookies": ["exhentai.org", "forums.e-hentai.org"]
+    "cookies": ["exhentai.org", "forums.e-hentai.org"],
+    "asks": ["ipb_member_id", "ipb_pass_hash", "igneous"]
   },
   "continuity": { "pageKey": "exhentai://{ref}/{n}.{ext}" }
 }
