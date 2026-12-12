@@ -12,7 +12,7 @@ import { awaySaid, examine, live, release, reportOf, stops } from './release.ts'
 import { record } from './record.ts';
 import { scaffold } from './scaffold.ts';
 import { LIVE_REQUESTS, budget, packageDir, readAnswer, readExchanges, readPackage, readRecordings, recordingsDir, spent, type Package } from './store.ts';
-import { signIn, signOut } from './runner/start.ts';
+import { notSignedIn, signIn, signOut } from './runner/start.ts';
 import { withBrowser } from './replay/run.ts';
 import { PICTURE_AWAY, picturesAway, type Case, type Input, type Ran } from './replay/shapes.ts';
 
@@ -133,9 +133,9 @@ async function ranLive(id: string, names: string[]): Promise<number> {
   return Object.values(record.cases).every((verdict) => verdict === 'same') ? 0 : 1;
 }
 
-// The cases a run left out, since they run signed in and the owner hasn't entered the key.
+// The cases a run left out, since they run signed in and the owner hasn't signed in: no key entered, or no session.
 function waitingFor(pkg: Package, names: string[] | undefined): void {
-  if (names?.length) console.log(`NOT ASKED  ${names.join(', ')}: ${names.length === 1 ? 'it runs' : 'they run'} signed in, and the owner hasn't entered the key yet (npm run sources -- sign-in ${pkg.id}).`);
+  if (names?.length) console.log(`NOT ASKED  ${names.join(', ')}: ${names.length === 1 ? 'it runs' : 'they run'} signed in, and ${notSignedIn(pkg.manifest)} (npm run sources -- sign-in ${pkg.id}).`);
 }
 
 async function signedIn(id: string): Promise<number> {

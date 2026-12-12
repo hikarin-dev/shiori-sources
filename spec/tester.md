@@ -105,8 +105,15 @@ interface Case {
   - A picture in an answer is compared by its type, its size and the hash of its bytes.
 - **A case that needs the person signed in says `signedIn`.** It's recorded and asked live only
   once the owner has signed in: for a key, the runner hands the key to such a case and to no
-  other. Until it's recorded, `record` and `live` leave it out, and each point it `proves` is
-  `untested`, waiting for the owner. In replay it's handed `<key>`, as its recordings have it.
+  other; for a sign-in in a window, the runner's session holds what the window set. With no key
+  kept, or no session, `record` and `live` leave it out ("NOT ASKED": the owner hasn't signed in
+  yet), and until it's recorded each point it `proves` is `untested`, waiting for the owner;
+  `check` says so and prints the command. In replay it's handed `<key>`, as its recordings have
+  it.
+  - **A window's session is known by its cookies' names, never their values.** When the sign-in
+    window closes, the runner names the cookies it set on the domains `auth.cookies` names (those
+    that weren't there before it opened; all of them there, where it set none new) in its data
+    folder. The source has a session while each is still in the runner's profile and unexpired.
 - A family's cases run for each of its sites, with that site's values put in, each as the site
   recorded it ([package.md](package.md), Families).
 - **A report (`h.tell`) is never sent by the tester,** in any mode. The picture it would report

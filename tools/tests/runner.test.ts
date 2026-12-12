@@ -12,7 +12,8 @@ import { caseFaults } from '../cases.ts';
 import type { Manifest } from '../host.ts';
 import { ACCOUNT, ownFault, record } from '../record.ts';
 import { inputOf, live } from '../release.ts';
-import { develop, keyKept, signIn, signOut, writeWorking } from '../runner/start.ts';
+import { develop, keyKept, signIn, signOut, signedInNow, writeWorking } from '../runner/start.ts';
+import { keepSession, sessionKept } from '../runner/session.ts';
 import { recorder } from '../runner/recorder.ts';
 import { keptHeaders, madeUp, nameOf, readAnswer, readCases, spent, writeRecording, type Package } from '../store.ts';
 import { withBrowser } from '../replay/run.ts';
@@ -163,13 +164,29 @@ test('the data folder is kept: a cookie the site set in one run is sent in the n
 test('the sign-in opens the source\'s own page on the runner\'s session and ends when its window closes (kept hidden here)', SLOW, async () => {
   await withStandIn(async (site, base) => {
     const data = join(base, 'data');
-    const pkg = packageIn(base, pagedManifest({ auth: { kind: 'window', unlocks: ['adult'], page: 'https://www.example.org/sign-in', cookies: ['example.org'] } }));
+    let pkg = packageIn(base, pagedManifest({ auth: { kind: 'window', unlocks: ['adult'], page: 'https://www.example.org/sign-in', cookies: ['example.org'] } }));
+    writeFileSync(join(pkg.dir, 'cases', 'item-signed.json'), JSON.stringify({ call: 'item', args: ['a1'], asks: [], signedIn: true }));
+    pkg = reread(pkg);
+    // With no session, the case that runs signed in waits, as for a key; the rest run (and the site sets a visitor's cookie).
+    const o = { data, prepare: STAND_IN, timeout: 120_000 };
+    const before = await develop(pkg, 'record', pkg.cases.filter((c) => c.name === 'pages-a1' || c.name === 'item-signed'), o);
+    assert.deepEqual(before.waiting, ['item-signed']);
+    await assert.rejects(develop(pkg, 'record', pkg.cases.filter((c) => c.name === 'item-signed'), o), /item-signed runs signed in, and the owner hasn't signed in yet/);
+    assert.equal(signedInNow(pkg, { data }), false);
+
+    const seen = site.seen.length, used = spent(pkg.recordings);
     await signIn(pkg, { data, prepare: HIDDEN, timeout: 120_000 });
-    assert.deepEqual(site.seen.map((s) => s.path), ['/sign-in']);
-    assert.equal(spent(pkg.recordings), 0, 'signing in spends nothing of the budget');
-    // What signing in set is the session's: the source's next request carries it.
-    await develop(pkg, 'record', pkg.cases.filter((c) => c.name === 'pages-a1'), { data, prepare: STAND_IN, timeout: 120_000 });
-    assert.match(site.seen.find((s) => s.path === '/pages/a1')!.cookie ?? '', /signed=/);
+    assert.deepEqual(site.seen.slice(seen).map((s) => s.path), ['/sign-in']);
+    assert.equal(spent(pkg.recordings), used, 'signing in spends nothing of the budget');
+    // Its session is what the window set, by name alone: the visitor's cookie set before isn't it, and no value is written.
+    const session = readFileSync(join(data, 'profile', 'source-sessions', 'paged.json'), 'utf8');
+    assert.deepEqual(JSON.parse(session), { cookies: [{ domain: 'www.example.org', name: 'signed' }] });
+    assert.equal(signedInNow(pkg, { data }), true);
+    // What signing in set is the session's: the source's next request carries it, and the signed-in case runs.
+    // (Recorded afresh, so it is asked again.)
+    const after = await develop({ ...pkg, recordings: join(base, 'again') }, 'record', pkg.cases.filter((c) => c.name === 'pages-a1' || c.name === 'item-signed'), o);
+    assert.equal(after.waiting, undefined);
+    assert.match(site.seen.slice(seen).find((s) => s.path === '/pages/a1')!.cookie ?? '', /signed=/);
 
     await assert.rejects(signIn(packageIn(join(base, 'none')), { data, prepare: HIDDEN, timeout: 60_000 }), /no sign-in in a window/);
   });
@@ -292,6 +309,31 @@ function processesNaming(text: string): number[] {
     : spawnSync('pgrep', ['-f', text], { encoding: 'utf8' }).stdout;
   return found.split(/\s+/).filter(Boolean).map(Number).filter((pid) => pid !== process.pid);
 }
+
+test('a sign-in in a window is known by the cookies it set, by name alone, still in the profile and unexpired', async () => {
+  const profile = mkdtempSync(join(tmpdir(), 'sources-session-'));
+  try {
+    const { DatabaseSync } = await import('node:sqlite');
+    mkdirSync(join(profile, 'Partitions', 'sources', 'Network'), { recursive: true });
+    const db = new DatabaseSync(join(profile, 'Partitions', 'sources', 'Network', 'Cookies'));
+    db.exec('CREATE TABLE cookies (host_key TEXT, name TEXT, value TEXT, has_expires INTEGER, expires_utc INTEGER)');
+    const at = (ms: number) => BigInt(ms + 11_644_473_600_000) * 1000n;
+    const now = Date.UTC(2026, 11, 12);
+    const put = db.prepare('INSERT INTO cookies VALUES (?, ?, ?, ?, ?)');
+    put.run('.example.org', 'member', 'made-up-1', 1, at(now + 86_400_000));
+    put.run('www.example.org', 'visit', 'made-up-2', 1, at(now + 86_400_000));
+    put.run('.example.org', 'pass', 'made-up-3', 1, at(now - 1000));
+    db.close();
+    assert.equal(sessionKept(profile, 'paged', now), false, 'no sign-in yet');
+    keepSession(profile, 'paged', [{ domain: 'www.example.org', name: 'visit' }], [{ domain: 'www.example.org', name: 'visit' }, { domain: '.example.org', name: 'member' }]);
+    assert.equal(readFileSync(join(profile, 'source-sessions', 'paged.json'), 'utf8').includes('made-up'), false, 'no value is written');
+    assert.equal(sessionKept(profile, 'paged', now), true, 'what the window set is there, and the visitor\'s cookie before it isn\'t the session');
+    keepSession(profile, 'paged', [], [{ domain: '.example.org', name: 'member' }, { domain: '.example.org', name: 'pass' }]);
+    assert.equal(sessionKept(profile, 'paged', now), false, 'one of them has expired');
+    keepSession(profile, 'paged', [], []);
+    assert.equal(existsSync(join(profile, 'source-sessions', 'paged.json')), false, 'a window closed with nothing set keeps no session');
+  } finally { rmSync(profile, { recursive: true, force: true }); }
+});
 
 test('a recording never makes the source\'s own fault a case\'s expected failure', () => {
   assert.equal(ownFault({ code: 'changed', message: 'Cannot read properties of undefined (reading \'title\')' }), true, 'its own code threw');

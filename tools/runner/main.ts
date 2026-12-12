@@ -21,7 +21,7 @@ import { pathToFileURL } from 'node:url';
 import { builtSite } from '../../../build/built.mjs';
 import { prepareSession, signInWindows } from '../../../desktop/source-sign-in.js';
 import { KEYS, sourceKeys } from '../../../desktop/source-library/keys.ts';
-import { readInstalled } from '../../../desktop/source-library/packages.ts';
+import { readInstalled, windowSignIn } from '../../../desktop/source-library/packages.ts';
 import { onSession } from '../../../desktop/source-library/sender.ts';
 import { sitePages } from '../../../desktop/source-library/site-pages.ts';
 import { sourceLibrary } from '../../../desktop/source-library/surface.ts';
@@ -30,6 +30,7 @@ import { budget, spend, spent } from '../store.ts';
 import type { Case } from '../replay/shapes.ts';
 import { enterKey } from './key.ts';
 import { recorder, type Handler } from './recorder.ts';
+import { keepSession, ofDomains } from './session.ts';
 import type { Job, Prepare, Ran, Result } from './shapes.ts';
 
 const DESKTOP = resolve(import.meta.dirname, '../../../desktop');
@@ -63,8 +64,13 @@ app.whenReady().then(async () => {
     return;
   }
   if (job.mode === 'sign-in') {
+    // What the window sets on the sign-in's domains is named (never a value) as the source's session.
+    const domains = windowSignIn(job.manifest)?.cookies ?? [];
+    const named = async () => (await sources.cookies.get({})).filter((c) => ofDomains(c.domain ?? '', domains)).map((c) => ({ domain: c.domain ?? '', name: c.name }));
+    const before = await named();
     await signInWindows({ sources: [], installed, session: sources, BrowserWindow: prepared.BrowserWindow ?? BrowserWindow }).signIn(job.id);
     await sources.cookies.flushStore();
+    keepSession(job.profile, job.id, before, await named());
     finish({}, 0);
     return;
   }
