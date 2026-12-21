@@ -318,14 +318,18 @@ interface Auth {
   - **The ones `holds` names, where it's given.** A window's sign-in names them where its site's
     cookie is known (seen as the owner signs in, by name and expiry alone, or from a published
     reference); it needs them where the site's sign-in cookie lasts under a day, or the window
-    sets or changes other lasting cookies beside it. They're noted however long they last.
+    sets or changes other lasting cookies beside it. They're noted however long they last, and,
+    where the window ended past its sign-in page (`page`'s path left, still on the sign-in's
+    domains), whether or not they changed: a site may tie the sign-in to the visitor's cookie on
+    its own side and leave the cookie as it was. Such a sign-in may also end there with the
+    cookie still in place, which only `account()` or a refused request tells.
   - **Else those meant to outlast the visit:** with no expiry, or ending more than a day after the
     window closes. What a window sets beside a sign-in is mostly short-lived (an advert's counter,
     a check's pass, a visit's analytics), and it ends long before the sign-in, so counting it
     would read a working sign-in as ended; the long-lived ones (an analytics id) mostly outlast
     the sign-in, so its own cookie ends it.
-  - Where none of them changed (the window was opened and closed with no sign-in, or the person
-    was signed in already), what was noted stands. Where nothing is left on the domains, it's
+  - Where none is noted so (the window was opened and closed with no sign-in), what was noted
+    stands. Where nothing is left on the domains, it's
     forgotten, as it is on signing out. A person whose kept sign-in reads as ended while the
     site still shows them signed in signs out of the site in the window and in again.
 - The domains `cookies` names lie within the hosts the manifest declares. A sign-in that names

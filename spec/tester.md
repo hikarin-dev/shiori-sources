@@ -171,8 +171,9 @@ interface Case {
   - **A window's session is known by its cookies' names, never their values.** When the sign-in
     window closes, the runner names the cookies that carry it in its data folder, as Shiori
     Desktop does ([requests.md](requests.md), Accounts): those the window set or changed on the
-    domains `auth.cookies` names, of them the ones `auth.holds` names, or else those that outlast
-    the window by more than a day; where none did, what was noted stands. The source has a
+    domains `auth.cookies` names, of them the ones `auth.holds` names (changed or not, where the
+    window ended past its sign-in page), or else those that outlast the window by more than a
+    day; where none did, what was noted stands. The source has a
     session while each is still in the runner's profile and unexpired. Where it reads as ended
     while the site still shows the owner signed in, the owner signs out of the site in the
     window and in again. Like pasted cookies, they go only with the cases that run signed in: for a case that doesn't
