@@ -97,9 +97,11 @@ sign says, and the redirect is never followed.
 
 A site that asks a person to pass a check (a captcha, a challenge page) is answered with the
 `check` code, by a sign. The person passes it in Shiori Desktop's window, on the sources' session,
-on a page of the site: the page that earns a pass (Site pages, below) where the source declares
-one, and else the page the sign names in `page`, where the site shows its check (its front page,
-where nothing more is known). Where the site shows its check in place of the page asked for (a
+on a page of the site: the page the sign names in `page`, where the site shows its check (its front
+page, where nothing more is known). An age page, or any page that asks the person to say something
+of themselves, is such a check: a source never answers it for them. A check a page of the site
+passes by itself names no `page`: the source declares the page that earns the pass (Site pages,
+below). Where the site shows its check in place of the page asked for (a
 warning before one item), `page` is `{url}`: the address of the answer that met the sign, so the
 person passes it on that page itself. The pass the site gives is a cookie of that session, so the
 source's next requests carry it.
@@ -157,14 +159,18 @@ There are three uses, and a page may have more than one:
   before the first request `on` names, sends it on every such request and on no other, and when one is refused drops it, earns it once
   more and tries once more. A second refusal is the `check` error. The source never sees the
   token.
-- **A page that earns a pass** (`earns: 'session'`). Where a request meets a `check` sign, the
+- **A page that earns a pass** (`earns: 'session'`). Where a request meets a `check` sign that
+  names no page, the
   library opens the page on the same session, waits for it to load clear of the check, and tries
-  the request once more. Still checked, it's the `check` error.
+  the request once more. Still checked, it's the `check` error, and the person passes it on that
+  page. This is for a check a real page passes by itself (one that has the browser work for a
+  moment, and leads on), so it takes nothing of the host that a page doesn't. The page's `check`
+  sign must hold for the page as it's shown as well as for the answer a request gets: a page is
+  read by its title and the words it shows.
 
 **A page behind a check** says `check: true`: the site shows a check in it (a challenge before its
 own scripts give what it's asked for), and the page does its work only once that's passed, which
-not every host's pages do. Its source then `needs` `check`, as one with a page that earns a pass
-does: a host whose pages don't pass such checks lists it as unavailable, and never runs it in
+not every host's pages do. Its source then `needs` `check`: a host whose pages don't pass such checks lists it as unavailable, and never runs it in
 part ([host.md](host.md), H6). Its cases that need the page say so (`needs`, [tester.md](tester.md),
 Cases), and are recorded in the runner of a host whose pages do.
 

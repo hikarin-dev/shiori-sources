@@ -103,7 +103,7 @@ export async function examine(id: string): Promise<Examined> {
   const owed = evidence.live ? owedLive(evidence) : [];
   const elsewhere = pkg.cases.filter((c) => neededElsewhere(c, GIVES).length && (waitsForHost(c, GIVES) || owed.includes(c.name) || !evidence.live)).map((c) => c.name);
   const needs = needsOf(pkg.manifest) as string[];
-  const needless = pkg.cases.flatMap((c) => (c.needs ?? []).filter((need) => !needs.includes(need)).map((need) => `${c.name} needs "${need}", which its manifest doesn't (${need === 'check' ? 'no site page says `check`, or earns a pass' : 'nothing in it needs that'})`));
+  const needless = pkg.cases.flatMap((c) => (c.needs ?? []).filter((need) => !needs.includes(need)).map((need) => `${c.name} needs "${need}", which its manifest doesn't (${need === 'check' ? 'no site page says `check`' : 'nothing in it needs that'})`));
   return {
     pkg, evidence, all, waits: waiting(evidence, all), signedOut: pkg.cases.filter(waitsForOwner).map((c) => c.name), away,
     owedLive: owed.filter((name) => !elsewhere.includes(name)), elsewhere, needless, unused: unusedRecordings(pkg.recordings, pkg.cases).map((one) => one.name),

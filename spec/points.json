@@ -83,6 +83,7 @@
     {"id":"L1.6","of":"library","proof":["library"],"words":"Text is never answered from an HTTP cache"},
     {"id":"L1.7","of":"library","proof":["library"],"words":"Answers are capped in size"},
     {"id":"L1.8","of":"library","proof":["library"],"words":"A token a site page earned is attached and renewed by the gate"},
+    {"id":"L1.9","of":"library","proof":["library"],"words":"A check is passed once by the page that earns its pass, and the request tried again"},
     {"id":"L2.1","of":"library","proof":["library"],"words":"One budget per source"},
     {"id":"L2.2","of":"library","proof":["library"],"words":"The declared pace is a ceiling"},
     {"id":"L2.3","of":"library","proof":["library"],"words":"Buckets are held apart"},

@@ -199,7 +199,7 @@ The published manifest carries these too. An author never writes them:
 |---|---|
 | `version` | A whole number, one more than the last published package whose files differed. So no one forgets to raise it, and packing again after a helper changes raises it by itself |
 | `calls` | The calls `source.ts` has, read from the module, so a host knows them without running it |
-| `needs` | What it asks of a host beyond requests: `page` where it declares `pages`; `check`, a host whose site pages pass the site's check, where one of them earns a pass or says `check` (Site pages) |
+| `needs` | What it asks of a host beyond requests: `page` where it declares `pages`; `check`, a host whose site pages pass the site's check, where one of them says `check` (Site pages) |
 | `sourceHash` | SHA-256 over the authored files, by which the live record is matched to the code it ran against |
 
 A host reads a published manifest with the library's check for one: these four fields, each of

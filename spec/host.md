@@ -27,6 +27,8 @@ Every request passes here, and the rules hold whatever a source asks for.
   archive.
 - **L1.8 A token a site page earned** is attached here and renewed here
   ([requests.md](requests.md), Site pages).
+- **L1.9 A pass a site page earns:** a request that meets a `check` sign that names no page has it opened,
+  once for every request waiting on it and in a turn of its own, and is tried once more.
 
 ## Answers are checked (L3)
 
@@ -117,8 +119,8 @@ A source answers `pages` and pictures. Everything around them is here.
   (L2.2), and to show them signed in whether or not the source's `account()` names them.
 - **H3 Site pages.** The host opens a declared page on the sources' session, runs the named
   function of `page.ts` in the page's own world at the moment the manifest says, and hands it a
-  channel only the two share. On `check` it shows the person the page that earns the pass, or
-  else the page the `check` sign names, on the same session, and resumes what waited once it
+  channel only the two share. On `check` it shows the person the page the `check` sign names, or
+  else the page that earns the pass, on the same session, and resumes what waited once it
   passes. It closes a page no one has used for a while. The site's own scripts can
   neither read nor forge what passes between the function and the host. The page goes only to
   the hosts the manifest declares, opens no window, downloads nothing and is granted nothing.

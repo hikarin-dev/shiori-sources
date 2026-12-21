@@ -13,7 +13,7 @@ import type { Manifest } from '../host.ts';
 import { ownFault, record } from '../record.ts';
 import { ACCOUNT, SESSION } from '../runner/personal.ts';
 import { inputOf, live } from '../release.ts';
-import { DATA, develop, holding, keyKept, signIn, signOut, signedInNow, writeWorking } from '../runner/start.ts';
+import { DATA, develop, holding, keyKept, pass, signIn, signOut, signedInNow, writeWorking } from '../runner/start.ts';
 import { keepSession, sessionKept, sessionNames } from '../runner/session.ts';
 import { recorder } from '../runner/recorder.ts';
 import { LOCAL, keptHeaders, madeUp, nameOf, readAnswer, readCases, spent, writeRecording, type Package } from '../store.ts';
@@ -211,6 +211,11 @@ test('the sign-in opens the source\'s own page on the runner\'s session and ends
     assert.match(site.seen.slice(again).find((s) => s.path === '/reader')!.cookie ?? '', /signed=/, 'put back for the next run');
 
     await assert.rejects(signIn(packageIn(join(base, 'none')), { data, prepare: HIDDEN, timeout: 60_000 }), /no sign-in in a window/);
+    // A page of the site for the owner to pass what it shows a person first: on the same session, and free.
+    const passing = site.seen.length;
+    await pass(pkg, 'https://www.example.org/pages/door', { data, prepare: HIDDEN, timeout: 120_000 });
+    assert.deepEqual(site.seen.slice(passing).map((s) => s.path), ['/pages/door']);
+    assert.equal(spent(pkg.recordings), used);
   });
 });
 
@@ -566,6 +571,40 @@ test('record keeps a case\'s asks in the order the source asked, where a recorde
     await Promise.all([fresh, down]);
     assert.equal(kept.status, 200);
     assert.deepEqual(rec.end().asks, [nameOf(asked('fresh')), nameOf(asked('kept'))], 'the order asked, not the order answered');
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test('the site\'s check, where a page of the source\'s earns its pass, is handed on and recorded nowhere: the answer to the retry is', async () => {
+  const dir = mkdtempSync(join(tmpdir(), 'sources-recorder-'));
+  try {
+    const url = 'https://www.example.org/list';
+    let sent = 0;
+    const real = (channel: string) => async (_event: unknown, ...args: any[]) => {
+      if (channel === 'sources:send') { sent++; return { status: 200, url: (args[1] as { url: string }).url, headers: { 'content-type': 'text/html' } }; }
+      return { bytes: new Uint8Array(Buffer.from(sent % 2 ? '<p>Not a bot? You ask from 192.0.2.44' : '<p>the list')).buffer };
+    };
+    const ask = { method: 'GET', url, headers: {}, session: true, as: 'browser', cache: false };
+    const run = async (mode: 'record' | 'live', manifest: Manifest) => {
+      const rec = recorder({ mode, dir, pictures: join(dir, 'pictures'), manifest, real });
+      const got: string[] = [];
+      rec.begin();
+      for (const nth of [1, 2]) {
+        await rec.handlers['sources:send']!({} as never, 'paged', ask, nth);
+        got.push(Buffer.from((await rec.handlers['sources:read']!({} as never, nth, 1 << 20) as { bytes: ArrayBuffer }).bytes).toString());
+      }
+      return { asks: rec.end().asks.length, got, files: readdirSync(dir).filter((f) => /^get-/.test(f)).map((f) => readFileSync(join(dir, f), 'utf8')).join('\n') };
+    };
+    const signs = [{ is: 'check' as const, text: 'not a bot' }];
+    const passing = pagedManifest({ signs, pages: [{ name: 'door', url: 'https://www.example.org/', earns: 'session' }] });
+    for (const mode of ['live', 'record'] as const) {
+      const { asks, got, files } = await run(mode, passing);
+      assert.deepEqual([asks, got], [1, ['<p>Not a bot? You ask from 192.0.2.44', '<p>the list']], mode);
+      assert.ok(!files.includes('192.0.2.44'));
+      assert.equal(files.includes('the list'), mode === 'record');
+    }
+    assert.equal(sent, 4);
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }

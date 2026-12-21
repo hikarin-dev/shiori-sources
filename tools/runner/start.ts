@@ -108,6 +108,15 @@ export async function signIn(pkg: Package, o: Start = {}): Promise<{ kept?: bool
 }
 
 /**
+ * The owner passes what the site shows a person before it answers (an age page, a warning, a check): its page at
+ * `address` in a window on the runner's own session. Resolves once the window is closed.
+ */
+export async function pass(pkg: Package, address: string, o: Start = {}): Promise<void> {
+  const result = await holding(o, () => run(pkg, 'pass', [], o, address));
+  if (result.failed) throw new Error(result.failed);
+}
+
+/**
  * Removes the key the owner entered for `pkg`, or the cookies they pasted for it, with no window (pasted cookies are
  * set on the session only while a run goes on). Whether there was anything to remove.
  */
@@ -147,7 +156,7 @@ function alive(pid: number): boolean {
   try { process.kill(pid, 0); return true; } catch (thrown) { return (thrown as NodeJS.ErrnoException).code === 'EPERM'; }
 }
 
-async function run(pkg: Package, mode: Job['mode'], cases: Case[], o: Start): Promise<Result> {
+async function run(pkg: Package, mode: Job['mode'], cases: Case[], o: Start, page?: string): Promise<Result> {
   builtSite();
   const data = o.data ?? DATA;
   const working = join(data, 'working', pkg.id);
@@ -157,15 +166,15 @@ async function run(pkg: Package, mode: Job['mode'], cases: Case[], o: Start): Pr
   rmSync(result, { force: true });
   const job: Job = {
     mode, id: pkg.id, manifest: pkg.manifest, working, recordings: pkg.recordings, pictures: pkg.pictures, profile: join(data, 'profile'), runner: await runnerScript(),
-    cases, result, ...(o.prepare ? { prepare: o.prepare } : {}),
+    cases, result, ...(page ? { page } : {}), ...(o.prepare ? { prepare: o.prepare } : {}),
   };
   writeFileSync(jobFile, JSON.stringify(job));
   const env: NodeJS.ProcessEnv = { ...process.env, SHIORI_DEVELOP_JOB: jobFile, SHIORI_DEVELOP_PARENT: String(process.pid) };
   delete env.ELECTRON_RUN_AS_NODE;
 
-  // Hidden for every job but a sign-in: on Windows, a process started hidden shows its first window hidden too, so the
+  // Hidden for every job but the owner's own: on Windows, a process started hidden shows its first window hidden too, so the
   // window the owner signs in or types a key in would never appear.
-  const child = spawn(electron(), [join(import.meta.dirname, 'main.ts')], { env, windowsHide: mode !== 'sign-in', stdio: ['ignore', 'pipe', 'pipe'] });
+  const child = spawn(electron(), [join(import.meta.dirname, 'main.ts')], { env, windowsHide: mode === 'record' || mode === 'live', stdio: ['ignore', 'pipe', 'pipe'] });
   // What it printed, the last of it kept for a run that ends without a result.
   const printed: string[] = [];
   for (const stream of [child.stdout, child.stderr]) stream.on('data', (chunk: Buffer) => { printed.push(...String(chunk).split(/\r?\n/).filter(Boolean)); printed.splice(0, Math.max(0, printed.length - 40)); });
