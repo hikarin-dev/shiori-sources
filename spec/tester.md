@@ -69,7 +69,8 @@ interface Recording {
     a script gives a name that carries a key or a token (`var apikey = "…"`, `"csrf_token": "…"`,
     `token: '…'`; the names are `api_key`, `apikey`, `access_token`, `auth_token`, `csrf`,
     `csrf_token`, `xsrf`, `xsrf_token`, `secret`, `session_id`, `sid`, `token` and their like), 8
-    characters or more, stands in the same way (`apikey-1a2b3c4d`).
+    characters or more, stands in the same way (`apikey-1a2b3c4d`). A `token` of hexadecimal digits
+    alone stands in as as many digits of its hash: it may be an item's own, whose form a source checks.
   - **A pass in a redirect's path.** Where a signed-in request is redirected, a segment of the
     path its `location` leads to that is 24 characters or more of letters, digits and
     `-_.~=%+`, with a letter and a digit (a download's signed pass), stands in as `pass-1a2b3c4d` wherever

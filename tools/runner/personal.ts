@@ -97,7 +97,11 @@ export function personal(session: string[] = []): Personal {
   }).sort(([a], [b]) => b.length - a.length);
   // The credentials met, by their stand-ins.
   const secrets = new Map<string, string>();
-  const hashed = (name: string, value: string) => `${name.toLowerCase()}-${createHash('sha256').update(value).digest('hex').slice(0, 8)}`;
+  const hashOf = (value: string) => createHash('sha256').update(value).digest('hex');
+  const hashed = (name: string, value: string) => `${name.toLowerCase()}-${hashOf(value).slice(0, 8)}`;
+  // A `token` a script or a JSON answer names may be an item's own, which a source reads and checks the form of: one of
+  // hexadecimal digits alone stands in as as many of its hash's.
+  const named = (name: string, value: string) => (/^token$/i.test(name) && /^[0-9a-f]{8,64}$/.test(value) ? hashOf(value).slice(0, value.length) : hashed(name, value));
   // The passes learnt from redirects, and their stand-ins: found wherever they're met.
   const passes = new Map<string, string>();
 
@@ -120,14 +124,14 @@ export function personal(session: string[] = []): Personal {
       let out = [...passes].reduce((acc, [real, stand]) => acc.split(real).join(stand), text);
       out = forms(bytes, html).reduce((acc, [real, stand]) => acc.replace(alone(real), () => stand), out);
       if (signed) {
-        const standIn = (name: string, value: string) => {
+        const standIn = (name: string, value: string, of = hashed) => {
           if (secrets.has(value)) return value;
-          const stand = hashed(name, value);
+          const stand = of(name, value);
           secrets.set(stand, value);
           return stand;
         };
         out = out.replace(PARAM, (_all, at: string, value: string) => at + standIn(at.replace(/^.*?([a-z_]+)=$/i, '$1'), value));
-        out = out.replace(SCRIPT, (_all, at: string, declared: string | undefined, keyed: string | undefined, _quote: string, value: string) => at + standIn(declared ?? keyed!, value));
+        out = out.replace(SCRIPT, (_all, at: string, declared: string | undefined, keyed: string | undefined, _quote: string, value: string) => at + standIn(declared ?? keyed!, value, named));
       }
       return out;
     },

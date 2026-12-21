@@ -52,6 +52,15 @@ test('a credential a signed-in page\'s script holds stands in by its name and ha
   assert.equal(mine.unscrub(`{"method":"gdata","apikey":"${key}"}`), '{"method":"gdata","apikey":"4f1e9a0b2c3d5e6f7a8b"}');
 });
 
+test('an item\'s own token, of hexadecimal digits, stands in as as many, so a source that checks its form reads it; and goes out as itself', () => {
+  const mine = personal();
+  const out = mine.scrub('{"tokenlist":[{"gid":7,"token":"5a39ee0803"}]}', true);
+  const stand = /"token":"([0-9a-f]{10})"/.exec(out)?.[1];
+  assert.ok(stand && stand !== '5a39ee0803', out);
+  assert.equal(mine.scrub(out, true), out, 'a stand-in stands');
+  assert.equal(mine.unscrub(`/g/7/${stand}/`), '/g/7/5a39ee0803/');
+});
+
 test('the session\'s own values stand in from the first, a number as an account\'s id does, any other as <session>, and go out as themselves', () => {
   const mine = personal(['4821', 'made-up-pass-0123abcd', 'made-up-igneous', 'ab']);
   const body = 'member=4821; pass "made-up-pass-0123abcd" at /u/4821/x?i=made-up-igneous, 148213, ab';
