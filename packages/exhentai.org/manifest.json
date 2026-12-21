@@ -29,7 +29,7 @@
     { "is": "banned", "text": "IP address has been temporarily banned" },
     { "is": "quota", "text": "You have exceeded your image" },
     { "is": "throttled", "on": ["exhentai.org"], "text": "You are opening", "wait": 60 },
-    { "is": "check", "on": ["exhentai.org"], "text": "Never Warn Me Again", "page": "https://exhentai.org/" },
+    { "is": "check", "on": ["exhentai.org"], "text": "Never Warn Me Again", "page": "{url}" },
     { "is": "not-found", "text": "Key missing, or incorrect key provided" }
   ],
   "auth": {
