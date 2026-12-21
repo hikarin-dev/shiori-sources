@@ -3,9 +3,12 @@
   "args": [
     "22557"
   ],
-  "asks": [],
+  "asks": [
+    "get-hentainexus-com-read-22557-616405f4"
+  ],
   "signedIn": true,
   "proves": [
     "S6.1"
-  ]
+  ],
+  "gives": "pages-signed-in.answer.json"
 }

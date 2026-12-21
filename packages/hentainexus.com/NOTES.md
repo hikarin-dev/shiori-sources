@@ -107,9 +107,9 @@ original (`.jpg` or `.png`), as today.
   (`image_fallback`) is given (recorded). Favourites and the search's `favorited:` are an account's too, and
   nothing the model has.
 - **The sign-in's cookie** is `session` on `hentainexus.com` (`auth.holds`), seen in the runner's profile by name
-  and expiry alone (2026-12-12): the site sets it for every visitor, for three months, and signing in changes its
-  value. The window also sets two advert cookies for ten minutes (`ts_popunder`, `ts_popunder-cnt`), which once
-  stood for the sign-in and read it as ended when they expired.
+  and expiry alone: the site sets it for every visitor, for three months. Signing in doesn't change it (2026-12-22:
+  signed in, the cookie as it was set ten days before): the site ties the sign-in to it on its own side. So the
+  sign-in may end there with the cookie still in place, and only `account()` tells.
 - **Originals.** Keiyoushi's extension says "Original quality requires a user account" and, where it isn't given,
   "Selected quality … is not available. Login or select another quality"; the other references read `image_source`
   where it's there and say nothing of who gets it. The owner's account, signed in (2026-12-12), was given the same
@@ -136,11 +136,3 @@ original (`.jpg` or `.png`), as today.
 - `image_avif`, an AVIF encode beside the WebP (not given signed out in the recorded reader page): the source takes
   the original where it's given, else the WebP, as today's galleries have them.
 
-## What waits for the owner
-
-- **A sign-in** (`auth` of the kind `window`, on `https://hentainexus.com/login`): it unlocks each page's original
-  (`original`, for an account the site gives them to) and the gallery as one file (`archive`). `archive` is
-  recorded signed in. `account` (who is signed in: the name the site's menu shows where "Login" stands signed out)
-  and `pages-signed-in` were answered signed in once, and wait to be recorded again and asked live
-  (`record hentainexus.com account archive pages-signed-in`, then `live hentainexus.com account archive
-  pages-signed-in`) once the runner counts the owner signed in again.

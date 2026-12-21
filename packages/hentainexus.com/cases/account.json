@@ -1,9 +1,12 @@
 {
   "call": "account",
   "args": [],
-  "asks": [],
+  "asks": [
+    "get-hentainexus-com-75b78fba"
+  ],
   "signedIn": true,
   "proves": [
     "S7.2"
-  ]
+  ],
+  "gives": "account.answer.json"
 }

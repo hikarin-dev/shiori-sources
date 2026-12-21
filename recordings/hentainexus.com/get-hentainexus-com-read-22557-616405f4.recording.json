@@ -1,7 +1,7 @@
 {
   "request": {
     "method": "GET",
-    "url": "https://hentainexus.com/page/search",
+    "url": "https://hentainexus.com/read/22557",
     "headers": {
       "referer": "https://hentainexus.com/",
       "cookie": "<session>"
@@ -9,12 +9,13 @@
   },
   "answer": {
     "status": 200,
-    "url": "https://hentainexus.com/page/search",
+    "url": "https://hentainexus.com/read/22557",
     "headers": {
       "content-type": "text/html; charset=UTF-8",
-      "content-length": "12991"
+      "content-length": "139159"
     },
-    "body": "get-hentainexus-com-page-search-5a006cef.html"
+    "body": "get-hentainexus-com-read-22557-616405f4.html"
   },
-  "at": "2026-12-12T07:14:47.853Z"
+  "at": "2026-12-21T21:52:40.169Z",
+  "signedIn": true
 }
