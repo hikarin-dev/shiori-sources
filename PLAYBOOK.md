@@ -19,6 +19,7 @@ npm run sources -- <command>
 | `spent <id>` | How many of the build's live requests are used |
 | `sign-in <id>` | The owner's alone: opens the source's sign-in window (for a sign-in by pasting, the window the site's cookies are pasted in; for a key, the window it's entered in) and ends when it is closed. Never run it |
 | `sign-out <id>` | Removes the key the owner entered, or the cookies they pasted |
+| `pass <id> [address]` | The owner's alone: opens a page of the site for them to pass what it shows a person first (an age page, a warning, a check), and ends when it is closed. Never run it |
 | `release` | The release job. It runs on the owner's word, not as a step here |
 
 `record` and `live` run the package in Shiori Desktop's own runner, with nothing on the screen:
@@ -47,6 +48,9 @@ waits for that one to end, it doesn't remove the hold.
   you can't find that way is reported, never hunted for.
 - **Never raise a pace to see what a site bears.** A limit comes from what the site publishes,
   from what a reference keeps to, or it's the library's default.
+- **What a site asks a person is the owner's to answer:** an age page, a warning, a check. The source
+  names it as a `check` sign with its `page`, never answers it, and you ask the owner to run
+  `npm run sources -- pass <id>`.
 - **Signing in is the owner's.** You never handle a password, a cookie, a key or a token. Do
   every signed-out call first, then stop once and ask the owner to run `npm run sources --
   sign-in <id>`. Once they have, `record` and `live` run signed in.

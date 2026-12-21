@@ -13,7 +13,7 @@ import { record } from './record.ts';
 import { markReviewed } from './review.ts';
 import { scaffold } from './scaffold.ts';
 import { LIVE_REQUESTS, budget, packageDir, pruneRecordings, readAnswer, readExchanges, readPackage, readRecordings, recordingsDir, spent, type Package } from './store.ts';
-import { notSignedIn, signIn, signOut } from './runner/start.ts';
+import { notSignedIn, pass, signIn, signOut } from './runner/start.ts';
 import { withBrowser } from './replay/run.ts';
 import { GIVES } from '../../desktop/source-library/packages.ts';
 import { PICTURE_AWAY, hostWait, neededElsewhere, picturesAway, waitsForHost, type Case, type Input, type Ran } from './replay/shapes.ts';
@@ -42,8 +42,11 @@ const USAGE = `npm run sources -- <command>
                         cookies are pasted into: they're kept encrypted in the runner's profile, and set on its
                         session for the cases that run signed in. For a sign-in by a key, the window the key is
                         typed or pasted into: it's kept encrypted in the runner's profile, and handed only to the
-                        cases that run signed in (\`signedIn\`). Nothing else ever shows a window.
+                        cases that run signed in (\`signedIn\`).
   sign-out <id>         remove the key entered for the source, or the cookies pasted for it.
+  pass <id> [address]   the owner's alone: open a page of the site (its home, or \`address\`) in a window on the runner's
+                        own session, for the owner to pass what the site shows a person first (an age page, a
+                        warning, a check), and end when it is closed. Nothing but this and sign-in shows a window.
   spent <id>            how many live requests the build has used.
   release [id…]         the release job: pack every package that passes, and write the index.`;
 
@@ -219,6 +222,7 @@ try {
   else if (command === 'release') process.exitCode = await released([id, ...rest].filter((one): one is string => !!one));
   else if (command === 'sign-in' && id) process.exitCode = await signedIn(id);
   else if (command === 'sign-out' && id) process.exitCode = await signedOut(id);
+  else if (command === 'pass' && id) { const pkg = readPackage(id); await pass(pkg, rest[0] ?? pkg.manifest.home); console.log('The window was closed.'); }
   else if (command === 'spent' && id) console.log(`${spent(recordingsDir(id))} of ${budget(recordingsDir(id))} live requests used.`);
   else console.log(USAGE);
 } catch (thrown) {

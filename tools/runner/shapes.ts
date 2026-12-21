@@ -9,9 +9,11 @@ export interface Job {
    * `record`: what is recorded already is answered from the recordings; the rest is asked of the site and recorded.
    * `live`: every request is asked of the site afresh, and nothing is written. `sign-in`: the source's sign-in
    * window alone, until it is closed: the site's own page, the window its site's cookies are pasted in, or, for a
-   * sign-in by a key, the window it is entered in.
+   * sign-in by a key, the window it is entered in. `pass`: a page of the source's site alone (`page`), until its window
+   * is closed, for the owner to pass what the site shows a person first.
    */
-  mode: 'record' | 'live' | 'sign-in';
+  mode: 'record' | 'live' | 'sign-in' | 'pass';
+  page?: string;
   id: string;
   /** The package's manifest, as the tools read it. */
   manifest: Manifest;

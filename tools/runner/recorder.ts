@@ -23,13 +23,16 @@
 //   case (asked afresh, never answered from the recordings, and run first: record.ts), wherever the run meets it; and
 //   the credentials in the addresses a signed-in request was answered with, and the passes in the path it was redirected
 //   to. The stand-ins are handed on, and put back in what goes out to the site.
+// - The site's check, answered where a page of the source's earns its pass (`earns: 'session'`), is handed on and kept
+//   nowhere: the gate has the page pass it and asks again, and the answer to that is what is recorded. (Kept, it would
+//   answer the retry, and such a page may hold the address of whoever asked.)
 // - In every mode, the values of the cookies the source's sign-in kept (`session`, read from the runner's session by
 //   main.ts) stand in the same way, from the first: in what is recorded and handed on, and in what a case answered, the
 //   words it failed with and the reports it made, so none reaches a recording, an answer or a report.
 import type { IpcMainInvokeEvent } from 'electron';
 import type { Asked } from '../../../desktop/source-library/sender.ts';
 import type { PageAnswer } from '../../../desktop/source-library/site-pages.ts';
-import type { Manifest } from '../host.ts';
+import { signed, type Manifest } from '../host.ts';
 import { exchangeName, isMarkup, keptHeaders, nameOf, readExchanges, readRecordings, rescrub, standIn, writeExchange, writeRecording } from '../store.ts';
 import { KEY, exchangeKey, signedInBySession, type Exchange, type Loaded, type LoadedExchange } from '../replay/shapes.ts';
 import type { Json } from '../host.ts';
@@ -66,6 +69,13 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: st
   const have = new Map<string, Loaded>(record ? readRecordings(o.dir, o.pictures).filter((r) => !r.missing).map((r) => [r.name, r]) : []);
   const exchanged = new Map<string, LoadedExchange>(record ? readExchanges(o.dir).map((e) => [e.name, e]) : []);
   const earning = new Set((o.manifest.pages ?? []).flatMap((p) => (typeof p.earns === 'object' ? [`${p.name}\n${p.earns.from}`] : [])));
+  const passes = (o.manifest.pages ?? []).some((p) => p.earns === 'session');
+  // Whether an answer is the site's check, for a page of the source's to pass (one whose sign names a page is a person's).
+  const checked = (address: string, head: Head, body: string) => {
+    const url = passes ? URL.parse(address) : null;
+    const sign = url && signed(o.manifest.signs, { url, status: head.status, headers: head.headers, text: body, length: body.length }, { home: o.manifest.home, now: Date.now() });
+    return sign?.is === 'check' && !sign.page;
+  };
   // Each token a page earned in this run, and its stand-in.
   const tokens = new Map<string, string>();
   // What is the owner's: in `record`, and in any run that meets the values of the session's own cookies.
@@ -134,6 +144,7 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: st
     if (!('bytes' in read)) { unplace(); held.set(ask, read); return head; }
     const real = new Uint8Array(read.bytes);
     const picture = standIn(real);
+    if (!picture && checked(asked.url, head, Buffer.from(real).toString('utf8'))) { unplace(); held.set(ask, read); return head; }
     if (learns && !picture) mine?.learn(Buffer.from(real).toString('utf8'));
     // (Read as single bytes, so whatever isn't the key, a token or the owner's comes back byte for byte.)
     const bytes = picture ?? (tokens.size || mine ? new Uint8Array(Buffer.from(scrub(Buffer.from(real).toString('latin1'), true, isMarkup(head.headers['content-type'])), 'latin1')) : real);

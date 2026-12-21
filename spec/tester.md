@@ -188,7 +188,7 @@ interface Case {
   - **The runner's profile is the user's, not a checkout's** ([host.md](host.md), Where
     development runs): the key and the session are kept once for every worktree.
 - **A case that needs what a host's runner can't give says `needs`:** `["check"]` where it asks
-  a site page behind a check (one that says `check`, or earns a pass) that the host's pages don't
+  a site page behind a check (one that says `check`) that the host's pages don't
   pass. The source's manifest must need it too; a case that names a need its manifest doesn't
   have holds the release up. That runner leaves such a case out of `record` and `live` ("NOT
   ASKED", saying which host it waits for) and runs the rest; it's recorded and asked live in the
@@ -304,7 +304,8 @@ build of a source**, and it stops when they're spent. Everything already recorde
   the tools add it to the number for that build alone.
 - Requests go out at the source's declared pace, never faster.
 - **Every request on the sources' session counts:** a source's own, a site page's load, and what
-  that page loads in turn. The sign-in window's don't: they're the owner's own hand.
+  that page loads in turn. What the owner's own windows load (`sign-in`, `pass`) doesn't: it's
+  their own hand.
 - A build whose budget is spent is refused before the runner is started.
 - **The count is kept beside the build's recordings** (`spent.json`) and committed with them, as
   a grant is. So a build taken up in another checkout or on another branch counts on from where

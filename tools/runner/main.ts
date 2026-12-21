@@ -8,8 +8,8 @@
 //
 // The data folder is its own and is kept between runs, so a site signed in to stays signed in and no library is
 // touched; a key the owner entered is kept there too, encrypted (key.ts), and handed to the cases that run signed in
-// and to no other. Nothing is shown: every window is hidden, but the sign-in window a job of `sign-in` opens for the
-// owner (the site's page, the app's window its cookies are pasted in, or the window a key is entered in). Cookies
+// and to no other. Nothing is shown: every window is hidden, but the site's page a job of `pass` opens for the owner,
+// and the sign-in window a job of `sign-in` does (the site's page, the app's window its cookies are pasted in, or the window a key is entered in). Cookies
 // pasted there are kept encrypted in the data folder as the app keeps them, and set on the session for each run while
 // a case that runs signed in runs: a case that doesn't runs without them, as it runs without the key. So does the
 // session a sign-in in a window set (withheld.ts). The values of the cookies a sign-in kept are read for the recorder
@@ -84,6 +84,12 @@ app.whenReady().then(async () => {
     finish(job.manifest.auth?.kind === 'cookies' ? { kept: hasPasted(join(job.profile, PASTED), job.id) } : {}, 0);
     return;
   }
+  if (job.mode === 'pass') {
+    await signInWindows({ sources: [], installed, session: sources, BrowserWindow: prepared.BrowserWindow ?? BrowserWindow }).passCheck(job.id, job.page!);
+    await sources.cookies.flushStore();
+    finish({}, 0);
+    return;
+  }
   const listed = (await installed()).find((p) => p.id === job.id);
   if (!listed?.script) { finish({ failed: `the package can't run in the host: ${listed?.unavailable.map((r) => r.says).join('; ') ?? 'it isn\'t listed'}` }, 1); return; }
 
@@ -91,14 +97,14 @@ app.whenReady().then(async () => {
   // moment it leaves; once the budget is spent, nothing more leaves.
   let live = 0;
   const hosts = new Set<string>();
-  sources.webRequest.onBeforeSendHeaders((details, answer) => {
-    if (!/^(?:https?|wss?):/.test(details.url)) { answer({}); return; }
-    if (spent(job.recordings) >= budget(job.recordings)) { answer({ cancel: true }); return; }
+  const network = { ...onSession(net as never, sources, (url) => {
+    if (!/^(?:https?|wss?):/.test(url)) return true;
+    if (spent(job.recordings) >= budget(job.recordings)) return false;
     spend(job.recordings);
     live++;
-    hosts.add(new URL(details.url).host);
-    answer({});
-  });
+    hosts.add(new URL(url).host);
+    return true;
+  }), ...(prepared.resolve ? { resolve: prepared.resolve } : {}) };
 
   const site = builtSite();
   const server = await serve(site, job.runner);
@@ -145,10 +151,10 @@ app.whenReady().then(async () => {
     installed,
     boot: () => readFile(join(site, 'source-frame', 'boot.js'), 'utf8'),
     wall: () => wall({ session: session.fromPartition('source-wall'), BrowserWindow, dir: join(site, 'source-frame'), preload: join(DESKTOP, 'source-relay-preload.cjs') }),
-    network: () => ({ ...onSession(net as never, sources), ...(prepared.resolve ? { resolve: prepared.resolve } : {}) }),
+    network: () => network,
     // A site page stays open across the run's cases, as it stays across a source's calls in the app: each case's source
     // is fresh (its frame, and what it keeps in h.cache), and closing it doesn't close the page. Closed when the run ends.
-    pages: () => { pages = sitePages({ session: sources, BrowserWindow }); return { ask: pages.ask, close: () => {} }; },
+    pages: () => { pages = sitePages({ session: sources, BrowserWindow }); return { ask: pages.ask, pass: pages.pass, close: () => {} }; },
     secret: async (id, setting) => (current?.signedIn && id === job.id ? keys.get(id, setting) : undefined),
   });
   // The preload gives the runner page the sources' surface where the main process answers it its config.

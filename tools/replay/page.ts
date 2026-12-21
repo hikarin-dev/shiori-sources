@@ -73,6 +73,8 @@ async function run(input: Input): Promise<Output> {
         if (answer.ok) return answer.value;
         throw new SourceError(isCode(answer.code) ? answer.code : 'changed', answer.message, { ...(answer.status !== undefined ? { status: answer.status } : {}), ...(answer.page !== undefined ? { page: answer.page } : {}) });
       },
+      // No recording holds a site's check, where a page earns its pass (the recorder keeps none), so none is asked here.
+      async pass(_id, name) { throw new SourceError('check', `the page "${name}" earns no pass in replay`); },
       setting: async (_source, id) => c.settings?.[id],
       hold: () => clock.hold(),
       finding: (_id, call, finding: Finding) => { findings.push({ ...finding, call }); },
