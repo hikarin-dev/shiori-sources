@@ -7,7 +7,7 @@ import {
 } from '../../lib/index.ts';
 
 const HOME = 'https://mangafire.to';
-const LIST_SIZE = 50;       // titles a list's part
+const LIST_SIZE = 30;       // titles a list's part, as the site's own pages ask
 const ROSTER_SIZE = 200;    // chapters a request, as the site's own client asks
 // Galleries kept under the oldest form of ref: a chapter's id alone, a volume's as this plus its id.
 const OLD_VOLUME_BASE = 900000000000;
@@ -108,7 +108,8 @@ const tagsOf = (list: unknown, kind: TagKind) => asList(list).filter(isObj).map(
 const yearOf = (t: Obj) => { const year = num(t.year); return year ? { start: year } : undefined; };
 const ratingOf = (t: Obj) => { const r = str(either(t, 'content_rating', 'contentRating')); return r && RATINGS.includes(r) ? r : undefined; };
 
-/** A card, from what a list gives of a title. */
+/** A card, from what a list gives of a title: its newest chapter's number, whole, standing for its chapter count, which
+ *  the site names nowhere (its own cards show that number). Its tags and people are its own page's (`detailsOf`). */
 function cardOf(t: unknown): Item {
   if (!isObj(t)) return fail('changed', 'a title isn\'t as expected');
   const ref = str(either(t, 'hid', 'id'));
@@ -116,7 +117,8 @@ function cardOf(t: unknown): Item {
   if (!ref || !title) return fail('changed', 'a title has no id or no name');
   return compact<Item>({
     ref, title, cover: cover(t.poster, true), category: kindOf(t.type), rating: ratingOf(t), status: statusOf(t.status),
-    years: yearOf(t), stats: compact({ score: num(t.rated_avg) || undefined, rank: num(t.rank) }),
+    years: yearOf(t), counts: compact({ chapters: Math.floor(num(either(t, 'latest_chapter', 'latestChapter')) ?? 0) || undefined }),
+    stats: compact({ score: num(t.rated_avg) || undefined, rank: num(t.rank) }),
   });
 }
 
@@ -356,6 +358,20 @@ export default defineSource((h) => {
   return {
     list: async (kind, next, how?: How) => (LISTS.has(kind) ? browse('', how, kind, next) : fail('changed', `there is no list "${kind}"`)),
     search: async (query, next, how?: How) => browse(query, how, undefined, next),
+
+    // A list names no title's tags or people: each card's own title is asked. One that can't be had leaves its card
+    // as it was; none of them, the call fails as the first did.
+    detailsOf: async (cards) => {
+      const got = await Promise.allSettled(cards.map((card) => title(card.ref)));
+      const failed = got.find((g) => g.status === 'rejected');
+      if (failed && got.every((g) => g.status === 'rejected')) throw failed.reason;
+      return cards.map((card, i) => {
+        const g = got[i]!;
+        if (g.status === 'rejected') return card;
+        const { altTitles, people, tags } = derivedOf(g.value);
+        return compact<Item>({ ...card, altTitles, people, tags });
+      });
+    },
 
     item: async (ref, kept) => {
       // A gallery kept under an older ref, or a chapter's, names its title in what it kept.

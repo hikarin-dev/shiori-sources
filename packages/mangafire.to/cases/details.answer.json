@@ -1,0 +1,1225 @@
+[
+  {
+    "ref": "yqwpx",
+    "title": "Overgeared",
+    "altTitles": [
+      {
+        "text": "Item-ppal"
+      },
+      {
+        "text": "템빨"
+      },
+      {
+        "text": "Во всеоружии"
+      },
+      {
+        "text": "تا دندان مسلح"
+      },
+      {
+        "text": "テムパル〜アイテムの力〜"
+      },
+      {
+        "text": "Kekuatan Item"
+      },
+      {
+        "text": "裝備仔"
+      },
+      {
+        "text": "装备我最强"
+      },
+      {
+        "text": "Temppal"
+      },
+      {
+        "text": "Overgeared (Team Argo)"
+      },
+      {
+        "text": "Sobreequipado"
+      },
+      {
+        "text": "템빨 (Team Argo)"
+      },
+      {
+        "text": "Overgeared (2020)"
+      },
+      {
+        "text": "Во всеоружии (перезапуск)"
+      },
+      {
+        "text": "Tempal: Item no Chikara"
+      }
+    ],
+    "cover": "https://s.mfcdn.nl/images/poster/6/e6/6e6cd1659213affb55e4993269fc39ac@300.webp",
+    "people": [
+      {
+        "name": "Saenal (박새날)",
+        "roles": [
+          "story"
+        ]
+      },
+      {
+        "name": "Lee Dong-uk (이동욱)",
+        "roles": [
+          "story"
+        ]
+      },
+      {
+        "name": "Team Argo",
+        "roles": [
+          "art"
+        ]
+      }
+    ],
+    "tags": [
+      {
+        "kind": "genre",
+        "name": "action"
+      },
+      {
+        "kind": "genre",
+        "name": "comedy"
+      },
+      {
+        "kind": "genre",
+        "name": "sci-fi"
+      },
+      {
+        "kind": "genre",
+        "name": "adventure"
+      },
+      {
+        "kind": "genre",
+        "name": "fantasy"
+      },
+      {
+        "kind": "theme",
+        "name": "demons"
+      },
+      {
+        "kind": "theme",
+        "name": "harem"
+      },
+      {
+        "kind": "theme",
+        "name": "magic"
+      },
+      {
+        "kind": "theme",
+        "name": "video games"
+      },
+      {
+        "kind": "theme",
+        "name": "virtual reality"
+      },
+      {
+        "kind": "demographic",
+        "name": "shounen"
+      },
+      {
+        "kind": "format",
+        "name": "long strip"
+      },
+      {
+        "kind": "format",
+        "name": "web comic"
+      },
+      {
+        "kind": "format",
+        "name": "full color"
+      },
+      {
+        "kind": "tag",
+        "name": "game"
+      },
+      {
+        "kind": "tag",
+        "name": "fate"
+      },
+      {
+        "kind": "tag",
+        "name": "rpg"
+      },
+      {
+        "kind": "tag",
+        "name": "corruption"
+      },
+      {
+        "kind": "tag",
+        "name": "virtual world"
+      },
+      {
+        "kind": "tag",
+        "name": "breaking the rules"
+      },
+      {
+        "kind": "tag",
+        "name": "economics"
+      },
+      {
+        "kind": "tag",
+        "name": "craftsman"
+      },
+      {
+        "kind": "tag",
+        "name": "level system"
+      },
+      {
+        "kind": "tag",
+        "name": "luck"
+      },
+      {
+        "kind": "tag",
+        "name": "crafting"
+      },
+      {
+        "kind": "tag",
+        "name": "modern era"
+      },
+      {
+        "kind": "tag",
+        "name": "male protagonist"
+      },
+      {
+        "kind": "tag",
+        "name": "overpowered protagonist"
+      },
+      {
+        "kind": "tag",
+        "name": "character growth"
+      },
+      {
+        "kind": "tag",
+        "name": "dragons"
+      },
+      {
+        "kind": "tag",
+        "name": "weak to strong"
+      },
+      {
+        "kind": "tag",
+        "name": "based on a novel"
+      },
+      {
+        "kind": "tag",
+        "name": "dumb male lead"
+      },
+      {
+        "kind": "tag",
+        "name": "game world"
+      },
+      {
+        "kind": "tag",
+        "name": "strong-willed protagonist"
+      },
+      {
+        "kind": "tag",
+        "name": "poor protagonist"
+      },
+      {
+        "kind": "tag",
+        "name": "overpowered male lead"
+      },
+      {
+        "kind": "tag",
+        "name": "lucky protagonist"
+      },
+      {
+        "kind": "tag",
+        "name": "dumb protagonist"
+      },
+      {
+        "kind": "tag",
+        "name": "swordplay"
+      },
+      {
+        "kind": "tag",
+        "name": "primarily adult cast"
+      },
+      {
+        "kind": "tag",
+        "name": "assassins"
+      },
+      {
+        "kind": "tag",
+        "name": "politics"
+      },
+      {
+        "kind": "tag",
+        "name": "special ability"
+      },
+      {
+        "kind": "tag",
+        "name": "competitions"
+      },
+      {
+        "kind": "tag",
+        "name": "subtle romance"
+      },
+      {
+        "kind": "tag",
+        "name": "vrmmorpg"
+      },
+      {
+        "kind": "tag",
+        "name": "strong-willed character"
+      },
+      {
+        "kind": "tag",
+        "name": "special technique"
+      },
+      {
+        "kind": "tag",
+        "name": "unlucky protagonist"
+      },
+      {
+        "kind": "tag",
+        "name": "kingdom management"
+      },
+      {
+        "kind": "tag",
+        "name": "poor to rich"
+      },
+      {
+        "kind": "tag",
+        "name": "corrupt organizations"
+      },
+      {
+        "kind": "tag",
+        "name": "blacksmiths"
+      },
+      {
+        "kind": "tag",
+        "name": "gaming addict"
+      },
+      {
+        "kind": "tag",
+        "name": "dumb character"
+      },
+      {
+        "kind": "tag",
+        "name": "unique protagonist"
+      },
+      {
+        "kind": "tag",
+        "name": "greedy protagonist"
+      },
+      {
+        "kind": "tag",
+        "name": "greedy male lead"
+      }
+    ],
+    "category": "manhwa",
+    "rating": "safe",
+    "status": "ongoing",
+    "years": {
+      "start": 2020
+    },
+    "counts": {
+      "chapters": 353
+    },
+    "stats": {
+      "score": 9.17,
+      "rank": 1
+    }
+  },
+  {
+    "ref": "dkw",
+    "title": "One Piece",
+    "altTitles": [
+      {
+        "text": "ワンピース"
+      },
+      {
+        "text": "Ван Піс"
+      },
+      {
+        "text": "One Piece. Большой куш"
+      },
+      {
+        "text": "Ван Пис"
+      },
+      {
+        "text": "وان پیس"
+      },
+      {
+        "text": "वन पीस"
+      },
+      {
+        "text": "ওয়ান পিস"
+      },
+      {
+        "text": "वान पिस"
+      },
+      {
+        "text": "वान पीस"
+      },
+      {
+        "text": "ஒன் பீஸ்"
+      },
+      {
+        "text": "วันพีซ"
+      },
+      {
+        "text": "Уан Пийс"
+      },
+      {
+        "text": "Уан Пис"
+      },
+      {
+        "text": "One Piece. Батпан құйрық"
+      },
+      {
+        "text": "Бір бөлік"
+      },
+      {
+        "text": "וואן פיס"
+      },
+      {
+        "text": "ون بيس"
+      },
+      {
+        "text": "قطعة واحدة"
+      },
+      {
+        "text": "海贼王"
+      },
+      {
+        "text": "海盗路飞"
+      },
+      {
+        "text": "航海王"
+      },
+      {
+        "text": "海賊王"
+      },
+      {
+        "text": "ဝမ်းပိစ်"
+      },
+      {
+        "text": "Đảo Hải Tặc"
+      },
+      {
+        "text": "Vua Hải Tặc"
+      },
+      {
+        "text": "Budak Getah"
+      },
+      {
+        "text": "원피스"
+      },
+      {
+        "text": "వన్ పీస్"
+      },
+      {
+        "text": "Ўан Піс"
+      },
+      {
+        "text": "Ўанпіс"
+      },
+      {
+        "text": "Ўан-Піс"
+      },
+      {
+        "text": "ون پیس"
+      },
+      {
+        "text": "Wanpiisu"
+      },
+      {
+        "text": "ONE PIECE～航海王～"
+      },
+      {
+        "text": "Большой куш"
+      },
+      {
+        "text": "Ван-Пис"
+      },
+      {
+        "text": "Վան Փիս"
+      },
+      {
+        "text": "وان بيس"
+      },
+      {
+        "text": "وەن پیس"
+      },
+      {
+        "text": "ዋንፒስ"
+      }
+    ],
+    "cover": "https://s.mfcdn.nl/images/poster/1/69/169ec28da56827dee7912155a336cf21@300.webp",
+    "people": [
+      {
+        "name": "Oda Eiichirou (尾田栄一郎)",
+        "roles": [
+          "story",
+          "art"
+        ]
+      }
+    ],
+    "tags": [
+      {
+        "kind": "genre",
+        "name": "action"
+      },
+      {
+        "kind": "genre",
+        "name": "comedy"
+      },
+      {
+        "kind": "genre",
+        "name": "drama"
+      },
+      {
+        "kind": "genre",
+        "name": "adventure"
+      },
+      {
+        "kind": "genre",
+        "name": "fantasy"
+      },
+      {
+        "kind": "genre",
+        "name": "crime"
+      },
+      {
+        "kind": "genre",
+        "name": "medical"
+      },
+      {
+        "kind": "theme",
+        "name": "animals"
+      },
+      {
+        "kind": "theme",
+        "name": "cooking"
+      },
+      {
+        "kind": "theme",
+        "name": "genderswap"
+      },
+      {
+        "kind": "theme",
+        "name": "military"
+      },
+      {
+        "kind": "theme",
+        "name": "monster girls"
+      },
+      {
+        "kind": "theme",
+        "name": "ninja"
+      },
+      {
+        "kind": "theme",
+        "name": "samurai"
+      },
+      {
+        "kind": "theme",
+        "name": "zombies"
+      },
+      {
+        "kind": "demographic",
+        "name": "shounen"
+      },
+      {
+        "kind": "format",
+        "name": "award winning"
+      },
+      {
+        "kind": "tag",
+        "name": "underwater"
+      },
+      {
+        "kind": "tag",
+        "name": "island"
+      },
+      {
+        "kind": "tag",
+        "name": "henshin"
+      },
+      {
+        "kind": "tag",
+        "name": "brothers"
+      },
+      {
+        "kind": "tag",
+        "name": "battle royale"
+      },
+      {
+        "kind": "tag",
+        "name": "death"
+      },
+      {
+        "kind": "tag",
+        "name": "ocean"
+      },
+      {
+        "kind": "tag",
+        "name": "marine"
+      },
+      {
+        "kind": "tag",
+        "name": "war"
+      },
+      {
+        "kind": "tag",
+        "name": "queen"
+      },
+      {
+        "kind": "tag",
+        "name": "desert"
+      },
+      {
+        "kind": "tag",
+        "name": "robotics"
+      },
+      {
+        "kind": "tag",
+        "name": "cyborg"
+      },
+      {
+        "kind": "tag",
+        "name": "revenge"
+      },
+      {
+        "kind": "tag",
+        "name": "guns"
+      },
+      {
+        "kind": "tag",
+        "name": "amnesia"
+      },
+      {
+        "kind": "tag",
+        "name": "chef"
+      },
+      {
+        "kind": "tag",
+        "name": "unrequited love"
+      },
+      {
+        "kind": "tag",
+        "name": "mermaid"
+      },
+      {
+        "kind": "tag",
+        "name": "alliance"
+      },
+      {
+        "kind": "tag",
+        "name": "aromantic"
+      },
+      {
+        "kind": "tag",
+        "name": "centaur"
+      },
+      {
+        "kind": "tag",
+        "name": "bounty hunter"
+      },
+      {
+        "kind": "tag",
+        "name": "corruption"
+      },
+      {
+        "kind": "tag",
+        "name": "sisters"
+      },
+      {
+        "kind": "tag",
+        "name": "pirates"
+      },
+      {
+        "kind": "tag",
+        "name": "sea"
+      },
+      {
+        "kind": "tag",
+        "name": "angels"
+      },
+      {
+        "kind": "tag",
+        "name": "robots"
+      },
+      {
+        "kind": "tag",
+        "name": "exploration"
+      },
+      {
+        "kind": "tag",
+        "name": "auction house"
+      },
+      {
+        "kind": "tag",
+        "name": "anthropomorphic"
+      },
+      {
+        "kind": "tag",
+        "name": "beautiful female lead"
+      },
+      {
+        "kind": "tag",
+        "name": "male protagonist"
+      },
+      {
+        "kind": "tag",
+        "name": "past plays a big role"
+      },
+      {
+        "kind": "tag",
+        "name": "slavery"
+      },
+      {
+        "kind": "tag",
+        "name": "smart female lead"
+      },
+      {
+        "kind": "tag",
+        "name": "abuse of power"
+      },
+      {
+        "kind": "tag",
+        "name": "social hierarchy"
+      },
+      {
+        "kind": "tag",
+        "name": "big breasts"
+      },
+      {
+        "kind": "tag",
+        "name": "dumb male lead"
+      },
+      {
+        "kind": "tag",
+        "name": "kemonomimi"
+      },
+      {
+        "kind": "tag",
+        "name": "strong male lead"
+      },
+      {
+        "kind": "tag",
+        "name": "young male lead"
+      },
+      {
+        "kind": "tag",
+        "name": "strong female lead"
+      },
+      {
+        "kind": "tag",
+        "name": "dark past"
+      },
+      {
+        "kind": "tag",
+        "name": "discrimination"
+      },
+      {
+        "kind": "tag",
+        "name": "dumb protagonist"
+      },
+      {
+        "kind": "tag",
+        "name": "gangs"
+      },
+      {
+        "kind": "tag",
+        "name": "human auction"
+      },
+      {
+        "kind": "tag",
+        "name": "terrorism"
+      },
+      {
+        "kind": "tag",
+        "name": "travel"
+      },
+      {
+        "kind": "tag",
+        "name": "swordplay"
+      },
+      {
+        "kind": "tag",
+        "name": "sailing"
+      },
+      {
+        "kind": "tag",
+        "name": "treasure hunt"
+      },
+      {
+        "kind": "tag",
+        "name": "anti-hero"
+      },
+      {
+        "kind": "tag",
+        "name": "perverts"
+      },
+      {
+        "kind": "tag",
+        "name": "disproportionate body"
+      },
+      {
+        "kind": "tag",
+        "name": "glutton"
+      },
+      {
+        "kind": "tag",
+        "name": "immature adult"
+      },
+      {
+        "kind": "tag",
+        "name": "primarily adult cast"
+      },
+      {
+        "kind": "tag",
+        "name": "primarily male cast"
+      },
+      {
+        "kind": "tag",
+        "name": "female fighters"
+      },
+      {
+        "kind": "tag",
+        "name": "strong-willed female lead"
+      },
+      {
+        "kind": "tag",
+        "name": "fugitive"
+      },
+      {
+        "kind": "tag",
+        "name": "hot-blooded male lead"
+      },
+      {
+        "kind": "tag",
+        "name": "strong-willed male lead"
+      },
+      {
+        "kind": "tag",
+        "name": "immature protagonist"
+      },
+      {
+        "kind": "tag",
+        "name": "quirky character"
+      },
+      {
+        "kind": "tag",
+        "name": "strong leader"
+      },
+      {
+        "kind": "tag",
+        "name": "ensemble cast"
+      },
+      {
+        "kind": "tag",
+        "name": "large cast"
+      },
+      {
+        "kind": "tag",
+        "name": "bar"
+      },
+      {
+        "kind": "tag",
+        "name": "dead family member"
+      },
+      {
+        "kind": "tag",
+        "name": "hidden past"
+      },
+      {
+        "kind": "tag",
+        "name": "body swapping"
+      },
+      {
+        "kind": "tag",
+        "name": "shapeshifting"
+      },
+      {
+        "kind": "tag",
+        "name": "curses"
+      },
+      {
+        "kind": "tag",
+        "name": "dead friend"
+      },
+      {
+        "kind": "tag",
+        "name": "death of loved one"
+      },
+      {
+        "kind": "tag",
+        "name": "memory manipulation"
+      },
+      {
+        "kind": "tag",
+        "name": "anachronism"
+      },
+      {
+        "kind": "tag",
+        "name": "important non-romantic relationship"
+      },
+      {
+        "kind": "tag",
+        "name": "flashbacks"
+      },
+      {
+        "kind": "tag",
+        "name": "extended flashbacks"
+      },
+      {
+        "kind": "tag",
+        "name": "boat"
+      },
+      {
+        "kind": "tag",
+        "name": "power-boosting item"
+      },
+      {
+        "kind": "tag",
+        "name": "ship"
+      },
+      {
+        "kind": "tag",
+        "name": "swords"
+      },
+      {
+        "kind": "tag",
+        "name": "trains"
+      },
+      {
+        "kind": "tag",
+        "name": "kings"
+      },
+      {
+        "kind": "tag",
+        "name": "doctors"
+      },
+      {
+        "kind": "tag",
+        "name": "assassins"
+      },
+      {
+        "kind": "tag",
+        "name": "sniper"
+      },
+      {
+        "kind": "tag",
+        "name": "navigator"
+      },
+      {
+        "kind": "tag",
+        "name": "absent parent"
+      },
+      {
+        "kind": "tag",
+        "name": "quirky family"
+      },
+      {
+        "kind": "tag",
+        "name": "strong family"
+      },
+      {
+        "kind": "tag",
+        "name": "trainer-trainee relationship"
+      },
+      {
+        "kind": "tag",
+        "name": "lost civilization"
+      },
+      {
+        "kind": "tag",
+        "name": "mythology"
+      },
+      {
+        "kind": "tag",
+        "name": "dinosaurs"
+      },
+      {
+        "kind": "tag",
+        "name": "kaiju"
+      },
+      {
+        "kind": "tag",
+        "name": "merman"
+      },
+      {
+        "kind": "tag",
+        "name": "skeleton"
+      },
+      {
+        "kind": "tag",
+        "name": "ambitious goals"
+      },
+      {
+        "kind": "tag",
+        "name": "artificial intelligence"
+      },
+      {
+        "kind": "tag",
+        "name": "slapstick"
+      },
+      {
+        "kind": "tag",
+        "name": "surreal comedy"
+      },
+      {
+        "kind": "tag",
+        "name": "difficult childhood"
+      },
+      {
+        "kind": "tag",
+        "name": "drugs"
+      },
+      {
+        "kind": "tag",
+        "name": "alcohol"
+      },
+      {
+        "kind": "tag",
+        "name": "ecology"
+      },
+      {
+        "kind": "tag",
+        "name": "espionage"
+      },
+      {
+        "kind": "tag",
+        "name": "matriarchy"
+      },
+      {
+        "kind": "tag",
+        "name": "adoption"
+      },
+      {
+        "kind": "tag",
+        "name": "dead parents"
+      },
+      {
+        "kind": "tag",
+        "name": "found family"
+      },
+      {
+        "kind": "tag",
+        "name": "legends"
+      },
+      {
+        "kind": "tag",
+        "name": "loyalty"
+      },
+      {
+        "kind": "tag",
+        "name": "navy"
+      },
+      {
+        "kind": "tag",
+        "name": "politics"
+      },
+      {
+        "kind": "tag",
+        "name": "conspiracy"
+      },
+      {
+        "kind": "tag",
+        "name": "shipbuilding"
+      },
+      {
+        "kind": "tag",
+        "name": "nobility"
+      },
+      {
+        "kind": "tag",
+        "name": "racism"
+      },
+      {
+        "kind": "tag",
+        "name": "super powers"
+      },
+      {
+        "kind": "tag",
+        "name": "inhuman power"
+      },
+      {
+        "kind": "tag",
+        "name": "special ability"
+      },
+      {
+        "kind": "tag",
+        "name": "teamwork"
+      }
+    ],
+    "category": "manga",
+    "rating": "safe",
+    "status": "ongoing",
+    "years": {
+      "start": 1997
+    },
+    "counts": {
+      "chapters": 1202
+    },
+    "stats": {
+      "score": 9.68,
+      "rank": 2
+    }
+  },
+  {
+    "ref": "ro8ro",
+    "title": "All-Class Awakening: God Slayer",
+    "altTitles": [
+      {
+        "text": "5(All) Elements"
+      },
+      {
+        "text": "Full-Time Awakening"
+      },
+      {
+        "text": "Omni-Class: Unlimited Awakening"
+      },
+      {
+        "text": "Omni-Classe: Despertar Sem Limites"
+      },
+      {
+        "text": "Toàn Chức Giác Tỉnh"
+      },
+      {
+        "text": "ผู้ปลุกพลังไร้ขีดจำกัด"
+      },
+      {
+        "text": "オールエレメンツ～無限覚醒～"
+      },
+      {
+        "text": "全职觉醒"
+      },
+      {
+        "text": "全職覺醒"
+      },
+      {
+        "text": "무한 직업 각성자"
+      },
+      {
+        "text": "Multiclase: El despertar omnipotente"
+      },
+      {
+        "text": "Quanzhi Juexing"
+      }
+    ],
+    "cover": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18@300.webp",
+    "people": [
+      {
+        "name": "绘世TONY",
+        "roles": [
+          "story",
+          "art"
+        ]
+      },
+      {
+        "name": "Drag Co.",
+        "roles": [
+          "art"
+        ]
+      }
+    ],
+    "tags": [
+      {
+        "kind": "genre",
+        "name": "action"
+      },
+      {
+        "kind": "genre",
+        "name": "fantasy"
+      },
+      {
+        "kind": "theme",
+        "name": "monsters"
+      },
+      {
+        "kind": "demographic",
+        "name": "shounen"
+      },
+      {
+        "kind": "format",
+        "name": "long strip"
+      },
+      {
+        "kind": "format",
+        "name": "web comic"
+      },
+      {
+        "kind": "format",
+        "name": "full color"
+      },
+      {
+        "kind": "tag",
+        "name": "revenge"
+      },
+      {
+        "kind": "tag",
+        "name": "corruption"
+      },
+      {
+        "kind": "tag",
+        "name": "abuse"
+      },
+      {
+        "kind": "tag",
+        "name": "system"
+      },
+      {
+        "kind": "tag",
+        "name": "male protagonist"
+      },
+      {
+        "kind": "tag",
+        "name": "ugly male lead"
+      },
+      {
+        "kind": "tag",
+        "name": "abuse of power"
+      },
+      {
+        "kind": "tag",
+        "name": "big breasts"
+      },
+      {
+        "kind": "tag",
+        "name": "regressed male lead"
+      },
+      {
+        "kind": "tag",
+        "name": "regressor protagonist"
+      },
+      {
+        "kind": "tag",
+        "name": "abusive father"
+      },
+      {
+        "kind": "tag",
+        "name": "skills"
+      },
+      {
+        "kind": "tag",
+        "name": "age regression"
+      },
+      {
+        "kind": "tag",
+        "name": "rpg character role"
+      },
+      {
+        "kind": "tag",
+        "name": "abusive family member"
+      }
+    ],
+    "category": "manhua",
+    "rating": "safe",
+    "status": "ongoing",
+    "years": {
+      "start": 2025
+    },
+    "counts": {
+      "chapters": 176
+    },
+    "stats": {
+      "score": 7.69,
+      "rank": 3
+    }
+  }
+]

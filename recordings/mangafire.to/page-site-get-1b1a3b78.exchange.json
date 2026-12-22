@@ -1,0 +1,740 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/titles/dkw",
+      "params": {}
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": {
+          "alt_titles": [
+            "ワンピース",
+            "Ван Піс",
+            "One Piece. Большой куш",
+            "Ван Пис",
+            "وان پیس",
+            "वन पीस",
+            "ওয়ান পিস",
+            "वान पिस",
+            "वान पीस",
+            "ஒன் பீஸ்",
+            "วันพีซ",
+            "Уан Пийс",
+            "Уан Пис",
+            "One Piece. Батпан құйрық",
+            "Бір бөлік",
+            "וואן פיס",
+            "ون بيس",
+            "قطعة واحدة",
+            "海贼王",
+            "海盗路飞",
+            "航海王",
+            "海賊王",
+            "ဝမ်းပိစ်",
+            "Đảo Hải Tặc",
+            "Vua Hải Tặc",
+            "Budak Getah",
+            "원피스",
+            "వన్ పీస్",
+            "Ўан Піс",
+            "Ўанпіс",
+            "Ўан-Піс",
+            "ون پیس",
+            "Wanpiisu",
+            "ONE PIECE～航海王～",
+            "Большой куш",
+            "Ван-Пис",
+            "Վան Փիս",
+            "وان بيس",
+            "وەن پیس",
+            "ዋንፒስ"
+          ],
+          "anilist_id": "30013",
+          "artists": [
+            {
+              "id": 289138,
+              "name": "Oda Eiichirou (尾田栄一郎)"
+            }
+          ],
+          "authors": [
+            {
+              "id": 281134,
+              "name": "Oda Eiichirou (尾田栄一郎)"
+            }
+          ],
+          "chapter_updated_at": 1797638406,
+          "content_rating": "safe",
+          "demographics": [
+            {
+              "id": 268918,
+              "name": "Shounen"
+            }
+          ],
+          "follows": 70081,
+          "formats": [
+            {
+              "id": 268972,
+              "name": "Award Winning"
+            }
+          ],
+          "genres": [
+            {
+              "id": 1,
+              "name": "Action"
+            },
+            {
+              "id": 5,
+              "name": "Comedy"
+            },
+            {
+              "id": 6,
+              "name": "Drama"
+            },
+            {
+              "id": 78,
+              "name": "Adventure"
+            },
+            {
+              "id": 79,
+              "name": "Fantasy"
+            },
+            {
+              "id": 268921,
+              "name": "Crime"
+            },
+            {
+              "id": 268924,
+              "name": "Medical"
+            }
+          ],
+          "has_volumes": true,
+          "id": "dkw",
+          "languages": [
+            "en",
+            "es",
+            "es-la",
+            "fr",
+            "ja",
+            "pt-br"
+          ],
+          "latest_chapter": 1202,
+          "links": [
+            {
+              "host": "myanimelist.net",
+              "name": "MyAnimeList",
+              "site": "mal",
+              "url": "https://myanimelist.net/manga/13"
+            },
+            {
+              "host": "anilist.co",
+              "name": "AniList",
+              "site": "al",
+              "url": "https://anilist.co/manga/30013"
+            },
+            {
+              "host": "mangaupdates.com",
+              "name": "MangaUpdates",
+              "site": "mu",
+              "url": "https://mangaupdates.com/series/pb8uwds"
+            },
+            {
+              "host": "mangadex.org",
+              "name": "MangaDex",
+              "site": "md",
+              "url": "https://mangadex.org/title/a1c7c817-4e59-43b7-9365-09675a149a6f"
+            },
+            {
+              "host": "mangabaka.org",
+              "name": "MangaBaka",
+              "site": "mb",
+              "url": "https://mangabaka.org/377"
+            }
+          ],
+          "mal_id": "13",
+          "poster": {
+            "large": "https://s.mfcdn.nl/images/poster/1/69/169ec28da56827dee7912155a336cf21.webp",
+            "medium": "https://s.mfcdn.nl/images/poster/1/69/169ec28da56827dee7912155a336cf21@300.webp",
+            "small": "https://s.mfcdn.nl/images/poster/1/69/169ec28da56827dee7912155a336cf21@100.webp"
+          },
+          "rank": 2,
+          "rated_avg": 9.68,
+          "rating": {
+            "average": 9.7,
+            "count": 1514
+          },
+          "slug": "one-piece",
+          "status": "releasing",
+          "synopsis_html": "Gol D. Roger, a man referred to as the &quot;Pirate King,&quot; is set to be executed by the World Government. But just before his demise, he confirms the existence of a great treasure, One Piece, located somewhere within the vast ocean known as the Grand Line. Announcing that One Piece can be claimed by anyone worthy enough to reach it, the Pirate King is executed and the Great Age of Pirates begins.  <br>\n  <br>\nTwenty-two years later, a young man by the name of Monkey D. Luffy is ready to embark on his own adventure, searching for One Piece and striving to become the new Pirate King. Armed with just a straw hat, a small boat, and an elastic body, he sets out on a fantastic journey to gather his own crew and a worthy ship that will take them across the Grand Line to claim the greatest status on the high seas.<br>\n<br>\n---<br>\n<br>\n<b>Note:</b>  <br>\n<b>Because a takedown notice was sent to MangaDex from the owners of this series, English fan translations of One Piece are unable to be posted at this time. The series can be read in its entirety at <a href=\"https://www.viz.com/shonenjump/chapters/one-piece\" target=\"_blank\" rel=\"noopener noreferrer\">the official Shonen Jump website,</a> with the first and latest three chapters available at any time and the rest accessible with a Shonen Jump membership (which costs about $2 a month and can be accessed via a VPN if you are outside the US). The three most recent chapters can also be read on MangaPlus for free by clicking the chapter links below.</b><br>\n<br>\n---<br>\n- <b>The Best-Selling Manga in History</b><br>\n- <b>Won the 41st Japan Cartoonists Association Award Grand Prize alongside Neko Darake in 2012</b> <br>\n- <b>Received the Kumamoto Prefecture Honorary Prize in 2018</b>",
+          "tags": [
+            {
+              "id": 4964,
+              "name": "underwater"
+            },
+            {
+              "id": 6277,
+              "name": "island"
+            },
+            {
+              "id": 7316,
+              "name": "henshin"
+            },
+            {
+              "id": 8085,
+              "name": "brothers"
+            },
+            {
+              "id": 18459,
+              "name": "battle royale"
+            },
+            {
+              "id": 19728,
+              "name": "death"
+            },
+            {
+              "id": 26325,
+              "name": "ocean"
+            },
+            {
+              "id": 28783,
+              "name": "marine"
+            },
+            {
+              "id": 30312,
+              "name": "war"
+            },
+            {
+              "id": 31829,
+              "name": "queen"
+            },
+            {
+              "id": 32142,
+              "name": "desert"
+            },
+            {
+              "id": 33043,
+              "name": "robotics"
+            },
+            {
+              "id": 35523,
+              "name": "cyborg"
+            },
+            {
+              "id": 39230,
+              "name": "revenge"
+            },
+            {
+              "id": 51333,
+              "name": "guns"
+            },
+            {
+              "id": 52142,
+              "name": "amnesia"
+            },
+            {
+              "id": 52191,
+              "name": "chef"
+            },
+            {
+              "id": 61398,
+              "name": "unrequited love"
+            },
+            {
+              "id": 64934,
+              "name": "mermaid"
+            },
+            {
+              "id": 73048,
+              "name": "alliance"
+            },
+            {
+              "id": 78826,
+              "name": "aromantic"
+            },
+            {
+              "id": 79367,
+              "name": "centaur"
+            },
+            {
+              "id": 83293,
+              "name": "bounty hunter"
+            },
+            {
+              "id": 100315,
+              "name": "corruption"
+            },
+            {
+              "id": 102585,
+              "name": "sisters"
+            },
+            {
+              "id": 129202,
+              "name": "pirates"
+            },
+            {
+              "id": 149286,
+              "name": "sea"
+            },
+            {
+              "id": 152409,
+              "name": "angels"
+            },
+            {
+              "id": 170112,
+              "name": "robots"
+            },
+            {
+              "id": 216710,
+              "name": "exploration"
+            },
+            {
+              "id": 218229,
+              "name": "auction house"
+            },
+            {
+              "id": 331170,
+              "name": "Anthropomorphic"
+            },
+            {
+              "id": 331231,
+              "name": "Beautiful Female Lead"
+            },
+            {
+              "id": 331243,
+              "name": "Male Protagonist"
+            },
+            {
+              "id": 331285,
+              "name": "Past Plays a Big Role"
+            },
+            {
+              "id": 331398,
+              "name": "Slavery"
+            },
+            {
+              "id": 331400,
+              "name": "Smart Female Lead"
+            },
+            {
+              "id": 331687,
+              "name": "Abuse of Power"
+            },
+            {
+              "id": 331708,
+              "name": "Social Hierarchy"
+            },
+            {
+              "id": 331725,
+              "name": "Big Breasts"
+            },
+            {
+              "id": 331817,
+              "name": "Dumb Male Lead"
+            },
+            {
+              "id": 332316,
+              "name": "Kemonomimi"
+            },
+            {
+              "id": 332467,
+              "name": "Strong Male Lead"
+            },
+            {
+              "id": 332942,
+              "name": "Young Male Lead"
+            },
+            {
+              "id": 333027,
+              "name": "Strong Female Lead"
+            },
+            {
+              "id": 334375,
+              "name": "Dark Past"
+            },
+            {
+              "id": 335198,
+              "name": "Discrimination"
+            },
+            {
+              "id": 335352,
+              "name": "Dumb Protagonist"
+            },
+            {
+              "id": 336494,
+              "name": "Gangs"
+            },
+            {
+              "id": 336495,
+              "name": "Human Auction"
+            },
+            {
+              "id": 336496,
+              "name": "Terrorism"
+            },
+            {
+              "id": 336497,
+              "name": "Travel"
+            },
+            {
+              "id": 336498,
+              "name": "Swordplay"
+            },
+            {
+              "id": 336499,
+              "name": "Sailing"
+            },
+            {
+              "id": 336500,
+              "name": "Treasure Hunt"
+            },
+            {
+              "id": 336501,
+              "name": "Anti-Hero"
+            },
+            {
+              "id": 336502,
+              "name": "Perverts"
+            },
+            {
+              "id": 336503,
+              "name": "Disproportionate Body"
+            },
+            {
+              "id": 336504,
+              "name": "Glutton"
+            },
+            {
+              "id": 336505,
+              "name": "Immature Adult"
+            },
+            {
+              "id": 336506,
+              "name": "Primarily Adult Cast"
+            },
+            {
+              "id": 336507,
+              "name": "Primarily Male Cast"
+            },
+            {
+              "id": 336508,
+              "name": "Female Fighters"
+            },
+            {
+              "id": 336509,
+              "name": "Strong-Willed Female Lead"
+            },
+            {
+              "id": 336510,
+              "name": "Fugitive"
+            },
+            {
+              "id": 336511,
+              "name": "Hot-Blooded Male Lead"
+            },
+            {
+              "id": 336512,
+              "name": "Strong-Willed Male Lead"
+            },
+            {
+              "id": 336513,
+              "name": "Immature Protagonist"
+            },
+            {
+              "id": 336514,
+              "name": "Quirky Character"
+            },
+            {
+              "id": 336515,
+              "name": "Strong Leader"
+            },
+            {
+              "id": 336516,
+              "name": "Ensemble Cast"
+            },
+            {
+              "id": 336517,
+              "name": "Large Cast"
+            },
+            {
+              "id": 336518,
+              "name": "Bar"
+            },
+            {
+              "id": 336519,
+              "name": "Dead Family Member"
+            },
+            {
+              "id": 336520,
+              "name": "Hidden past"
+            },
+            {
+              "id": 336521,
+              "name": "Body Swapping"
+            },
+            {
+              "id": 336522,
+              "name": "Shapeshifting"
+            },
+            {
+              "id": 336523,
+              "name": "Curses"
+            },
+            {
+              "id": 336524,
+              "name": "Dead Friend"
+            },
+            {
+              "id": 336525,
+              "name": "Death of Loved One"
+            },
+            {
+              "id": 336526,
+              "name": "Memory Manipulation"
+            },
+            {
+              "id": 336527,
+              "name": "Anachronism"
+            },
+            {
+              "id": 336528,
+              "name": "Important Non-Romantic Relationship"
+            },
+            {
+              "id": 336529,
+              "name": "Flashbacks"
+            },
+            {
+              "id": 336530,
+              "name": "Extended Flashbacks"
+            },
+            {
+              "id": 336531,
+              "name": "Boat"
+            },
+            {
+              "id": 336532,
+              "name": "Power-Boosting Item"
+            },
+            {
+              "id": 336533,
+              "name": "Ship"
+            },
+            {
+              "id": 336534,
+              "name": "Swords"
+            },
+            {
+              "id": 336535,
+              "name": "Trains"
+            },
+            {
+              "id": 336536,
+              "name": "Kings"
+            },
+            {
+              "id": 336537,
+              "name": "Doctors"
+            },
+            {
+              "id": 336538,
+              "name": "Assassins"
+            },
+            {
+              "id": 336539,
+              "name": "Sniper"
+            },
+            {
+              "id": 336540,
+              "name": "Navigator"
+            },
+            {
+              "id": 336541,
+              "name": "Absent Parent"
+            },
+            {
+              "id": 336542,
+              "name": "Quirky Family"
+            },
+            {
+              "id": 336543,
+              "name": "Strong Family"
+            },
+            {
+              "id": 336544,
+              "name": "Trainer-Trainee Relationship"
+            },
+            {
+              "id": 336545,
+              "name": "Lost Civilization"
+            },
+            {
+              "id": 336546,
+              "name": "Mythology"
+            },
+            {
+              "id": 336547,
+              "name": "Dinosaurs"
+            },
+            {
+              "id": 336548,
+              "name": "Kaiju"
+            },
+            {
+              "id": 336549,
+              "name": "Merman"
+            },
+            {
+              "id": 336550,
+              "name": "Skeleton"
+            },
+            {
+              "id": 336551,
+              "name": "Ambitious Goals"
+            },
+            {
+              "id": 336552,
+              "name": "Artificial Intelligence"
+            },
+            {
+              "id": 336553,
+              "name": "Slapstick"
+            },
+            {
+              "id": 336554,
+              "name": "Surreal Comedy"
+            },
+            {
+              "id": 336555,
+              "name": "Difficult Childhood"
+            },
+            {
+              "id": 336556,
+              "name": "Drugs"
+            },
+            {
+              "id": 336557,
+              "name": "Alcohol"
+            },
+            {
+              "id": 336558,
+              "name": "Ecology"
+            },
+            {
+              "id": 336559,
+              "name": "Espionage"
+            },
+            {
+              "id": 336560,
+              "name": "Matriarchy"
+            },
+            {
+              "id": 336561,
+              "name": "Adoption"
+            },
+            {
+              "id": 336562,
+              "name": "Dead Parents"
+            },
+            {
+              "id": 336563,
+              "name": "Found Family"
+            },
+            {
+              "id": 336564,
+              "name": "Legends"
+            },
+            {
+              "id": 336565,
+              "name": "Loyalty"
+            },
+            {
+              "id": 336566,
+              "name": "Navy"
+            },
+            {
+              "id": 336567,
+              "name": "Politics"
+            },
+            {
+              "id": 336568,
+              "name": "Conspiracy"
+            },
+            {
+              "id": 336569,
+              "name": "Shipbuilding"
+            },
+            {
+              "id": 336570,
+              "name": "Nobility"
+            },
+            {
+              "id": 336571,
+              "name": "Racism"
+            },
+            {
+              "id": 336572,
+              "name": "Super Powers"
+            },
+            {
+              "id": 336573,
+              "name": "Inhuman Power"
+            },
+            {
+              "id": 336574,
+              "name": "Special Ability"
+            },
+            {
+              "id": 336575,
+              "name": "Teamwork"
+            }
+          ],
+          "themes": [
+            {
+              "id": 268934,
+              "name": "Animals"
+            },
+            {
+              "id": 268935,
+              "name": "Cooking"
+            },
+            {
+              "id": 268939,
+              "name": "Genderswap"
+            },
+            {
+              "id": 268948,
+              "name": "Military"
+            },
+            {
+              "id": 268949,
+              "name": "Monster Girls"
+            },
+            {
+              "id": 268952,
+              "name": "Ninja"
+            },
+            {
+              "id": 268958,
+              "name": "Samurai"
+            },
+            {
+              "id": 268969,
+              "name": "Zombies"
+            }
+          ],
+          "title": "One Piece",
+          "type": "manga",
+          "url": "/title/dkw-one-piece",
+          "year": 1997
+        }
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-22T02:57:07.715Z"
+}

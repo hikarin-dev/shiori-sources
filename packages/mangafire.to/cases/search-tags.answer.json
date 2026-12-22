@@ -10,9 +10,12 @@
       "years": {
         "start": 2017
       },
+      "counts": {
+        "chapters": 259
+      },
       "stats": {
-        "score": 9.82,
-        "rank": 1332
+        "score": 9.83,
+        "rank": 1235
       }
     },
     {
@@ -25,9 +28,12 @@
       "years": {
         "start": 2012
       },
+      "counts": {
+        "chapters": 95
+      },
       "stats": {
-        "score": 9.67,
-        "rank": 1166
+        "score": 9.62,
+        "rank": 1364
       }
     },
     {
@@ -40,9 +46,12 @@
       "years": {
         "start": 2007
       },
+      "counts": {
+        "chapters": 67
+      },
       "stats": {
         "score": 9.67,
-        "rank": 3831
+        "rank": 3833
       }
     },
     {
@@ -55,9 +64,12 @@
       "years": {
         "start": 2021
       },
+      "counts": {
+        "chapters": 95
+      },
       "stats": {
-        "score": 9.52,
-        "rank": 2485
+        "score": 9.49,
+        "rank": 2768
       }
     },
     {
@@ -84,24 +96,12 @@
       "years": {
         "start": 2019
       },
-      "stats": {
-        "score": 10,
-        "rank": 7358
-      }
-    },
-    {
-      "ref": "29rn4",
-      "title": "Firefly Wedding",
-      "cover": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@300.webp",
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "completed",
-      "years": {
-        "start": 2023
+      "counts": {
+        "chapters": 82
       },
       "stats": {
-        "score": 9.3,
-        "rank": 26
+        "score": 10,
+        "rank": 7969
       }
     },
     {
@@ -119,21 +119,6 @@
       }
     },
     {
-      "ref": "zlx3m",
-      "title": "Dead Man's Switch",
-      "cover": "https://s.mfcdn.nl/images/poster/6/bc/6bcbb3a676a0592d4bfadfbed41f5c2a@300.webp",
-      "category": "manhwa",
-      "rating": "pornographic",
-      "status": "completed",
-      "years": {
-        "start": 2022
-      },
-      "stats": {
-        "score": 9.3,
-        "rank": 5079
-      }
-    },
-    {
       "ref": "4vk",
       "title": "Is This a Zombie?",
       "cover": "https://s.mfcdn.nl/images/poster/d/83/d8338e318e1ffa236b86859d67b60356@300.webp",
@@ -142,6 +127,9 @@
       "status": "completed",
       "years": {
         "start": 2010
+      },
+      "counts": {
+        "chapters": 45
       },
       "stats": {
         "score": 10,
@@ -158,6 +146,9 @@
       "years": {
         "start": 2025
       },
+      "counts": {
+        "chapters": 10
+      },
       "stats": {
         "score": 10,
         "rank": 0
@@ -172,6 +163,9 @@
       "status": "completed",
       "years": {
         "start": 2018
+      },
+      "counts": {
+        "chapters": 12
       },
       "stats": {
         "score": 10,
@@ -188,6 +182,9 @@
       "years": {
         "start": 2025
       },
+      "counts": {
+        "chapters": 6
+      },
       "stats": {
         "score": 9.27,
         "rank": 0
@@ -202,6 +199,9 @@
       "status": "completed",
       "years": {
         "start": 2007
+      },
+      "counts": {
+        "chapters": 27
       },
       "stats": {
         "score": 10,
@@ -218,6 +218,9 @@
       "years": {
         "start": 2006
       },
+      "counts": {
+        "chapters": 44
+      },
       "stats": {
         "score": 10,
         "rank": 0
@@ -232,6 +235,9 @@
       "status": "completed",
       "years": {
         "start": 2020
+      },
+      "counts": {
+        "chapters": 12
       },
       "stats": {
         "score": 10,
@@ -248,6 +254,9 @@
       "years": {
         "start": 2016
       },
+      "counts": {
+        "chapters": 26
+      },
       "stats": {
         "score": 10,
         "rank": 0
@@ -263,24 +272,30 @@
       "years": {
         "start": 2020
       },
+      "counts": {
+        "chapters": 35
+      },
       "stats": {
         "score": 10,
         "rank": 0
       }
     },
     {
-      "ref": "80pxq",
-      "title": "Creature Girls: A Hands-On Field Journal in Another World",
-      "cover": "https://s.mfcdn.nl/images/poster/2/e2/2e2616575f51d068d6a1d9d7b1476592@300.webp",
-      "category": "manga",
-      "rating": "erotica",
-      "status": "ongoing",
+      "ref": "zlx3m",
+      "title": "Dead Man's Switch",
+      "cover": "https://s.mfcdn.nl/images/poster/6/bc/6bcbb3a676a0592d4bfadfbed41f5c2a@300.webp",
+      "category": "manhwa",
+      "rating": "pornographic",
+      "status": "completed",
       "years": {
-        "start": 2017
+        "start": 2022
+      },
+      "counts": {
+        "chapters": 67
       },
       "stats": {
-        "score": 9.1,
-        "rank": 1300
+        "score": 9.14,
+        "rank": 6057
       }
     },
     {
@@ -293,9 +308,12 @@
       "years": {
         "start": 2019
       },
+      "counts": {
+        "chapters": 321
+      },
       "stats": {
         "score": 10,
-        "rank": 3239
+        "rank": 3527
       }
     },
     {
@@ -308,39 +326,12 @@
       "years": {
         "start": 2023
       },
+      "counts": {
+        "chapters": 9
+      },
       "stats": {
         "score": 10,
         "rank": 0
-      }
-    },
-    {
-      "ref": "o4q5y",
-      "title": "Stay Alive",
-      "cover": "https://s.mfcdn.nl/images/poster/8/11/81109b8e2eaeacdd993718b9827b0ebc@300.webp",
-      "category": "manhwa",
-      "rating": "erotica",
-      "status": "ongoing",
-      "years": {
-        "start": 2024
-      },
-      "stats": {
-        "score": 9.29,
-        "rank": 5948
-      }
-    },
-    {
-      "ref": "rw7vm",
-      "title": "Let's Make a Harem in a Zombie World!",
-      "cover": "https://s.mfcdn.nl/images/poster/5/c3/5c32038261ebe487b863d1462dbe0428@300.webp",
-      "category": "manga",
-      "rating": "erotica",
-      "status": "ongoing",
-      "years": {
-        "start": 2024
-      },
-      "stats": {
-        "score": 9.07,
-        "rank": 505
       }
     },
     {
@@ -353,9 +344,48 @@
       "years": {
         "start": 2025
       },
+      "counts": {
+        "chapters": 92
+      },
       "stats": {
-        "score": 9.02,
-        "rank": 1897
+        "score": 9.06,
+        "rank": 1074
+      }
+    },
+    {
+      "ref": "o4q5y",
+      "title": "Stay Alive",
+      "cover": "https://s.mfcdn.nl/images/poster/8/11/81109b8e2eaeacdd993718b9827b0ebc@300.webp",
+      "category": "manhwa",
+      "rating": "erotica",
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "counts": {
+        "chapters": 69
+      },
+      "stats": {
+        "score": 9.29,
+        "rank": 8005
+      }
+    },
+    {
+      "ref": "80pxq",
+      "title": "Creature Girls: A Hands-On Field Journal in Another World",
+      "cover": "https://s.mfcdn.nl/images/poster/2/e2/2e2616575f51d068d6a1d9d7b1476592@300.webp",
+      "category": "manga",
+      "rating": "erotica",
+      "status": "ongoing",
+      "years": {
+        "start": 2017
+      },
+      "counts": {
+        "chapters": 89
+      },
+      "stats": {
+        "score": 9.06,
+        "rank": 1326
       }
     },
     {
@@ -368,24 +398,30 @@
       "years": {
         "start": 2019
       },
+      "counts": {
+        "chapters": 10
+      },
       "stats": {
         "score": 10,
         "rank": 0
       }
     },
     {
-      "ref": "591n9",
-      "title": "My Sexy Legion in the Apocalypse",
-      "cover": "https://s.mfcdn.nl/images/poster/a/be/abe5a954390b3e4243959238865be768@300.webp",
-      "category": "manhua",
+      "ref": "3706",
+      "title": "Highschool of the Dead",
+      "cover": "https://s.mfcdn.nl/images/poster/f/a1/fa17a8fc75884d3c26fa70803adb917c@300.webp",
+      "category": "manga",
       "rating": "suggestive",
-      "status": "completed",
+      "status": "cancelled",
       "years": {
-        "start": 2020
+        "start": 2006
+      },
+      "counts": {
+        "chapters": 30
       },
       "stats": {
-        "score": 9.33,
-        "rank": 0
+        "score": 9.08,
+        "rank": 6662
       }
     },
     {
@@ -397,6 +433,9 @@
       "status": "completed",
       "years": {
         "start": 2023
+      },
+      "counts": {
+        "chapters": 78
       },
       "stats": {
         "score": 10,
@@ -427,9 +466,12 @@
       "years": {
         "start": 2020
       },
+      "counts": {
+        "chapters": 101
+      },
       "stats": {
         "score": 10,
-        "rank": 8848
+        "rank": 0
       }
     },
     {
@@ -442,9 +484,12 @@
       "years": {
         "start": 2021
       },
+      "counts": {
+        "chapters": 60
+      },
       "stats": {
         "score": 10,
-        "rank": 7095
+        "rank": 5974
       }
     },
     {
@@ -456,6 +501,9 @@
       "status": "completed",
       "years": {
         "start": 2012
+      },
+      "counts": {
+        "chapters": 19
       },
       "stats": {
         "score": 10,
@@ -472,278 +520,11 @@
       "years": {
         "start": 2020
       },
+      "counts": {
+        "chapters": 11
+      },
       "stats": {
         "score": 10,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "x245q",
-      "title": "Last Love Once More",
-      "cover": "https://s.mfcdn.nl/images/poster/6/45/64577ae947aaedfc58c1855b30d276e4@300.webp",
-      "category": "manhua",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2019
-      },
-      "stats": {
-        "score": 9,
-        "rank": 6987
-      }
-    },
-    {
-      "ref": "pjvwx",
-      "title": "When Sato-kun Died...",
-      "cover": "https://s.mfcdn.nl/images/poster/a/56/a561f0e94a1c974fa5b2dfb5e2c917d7@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2021
-      },
-      "stats": {
-        "score": 9,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "3706",
-      "title": "Highschool of the Dead",
-      "cover": "https://s.mfcdn.nl/images/poster/f/a1/fa17a8fc75884d3c26fa70803adb917c@300.webp",
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "cancelled",
-      "years": {
-        "start": 2006
-      },
-      "stats": {
-        "score": 9,
-        "rank": 7212
-      }
-    },
-    {
-      "ref": "2p280",
-      "title": "Believe My Sign",
-      "cover": "https://s.mfcdn.nl/images/poster/a/a2/aa2bdcf7a429a61ea7c9802107a02492@300.webp",
-      "category": "manhwa",
-      "rating": "erotica",
-      "status": "completed",
-      "years": {
-        "start": 2022
-      },
-      "stats": {
-        "score": 9,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "llrzq",
-      "title": "The Grim Reaper and an Argent Cavalier",
-      "cover": "https://s.mfcdn.nl/images/poster/9/fb/9fbe22ec56bab568b0c578cfb370d368@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2014
-      },
-      "stats": {
-        "score": 8.75,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "0xk",
-      "title": "Sankarea: Undying Love",
-      "cover": "https://s.mfcdn.nl/images/poster/6/b3/6b3130e33302b402257a01babf23e136@300.webp",
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "completed",
-      "years": {
-        "start": 2009
-      },
-      "stats": {
-        "score": 8.89,
-        "rank": 5186
-      }
-    },
-    {
-      "ref": "1noox",
-      "title": "First Love Zombie",
-      "cover": "https://s.mfcdn.nl/images/poster/8/bb/8bb6e1aca809afa22026caa80010f46b@300.webp",
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "completed",
-      "years": {
-        "start": 2015
-      },
-      "stats": {
-        "score": 8.92,
-        "rank": 5005
-      }
-    },
-    {
-      "ref": "l3njm",
-      "title": "No Outtakes",
-      "cover": "https://s.mfcdn.nl/images/poster/4/7a/47a9fd28c03fb5684d7f45d7aa81f8e6@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2021
-      },
-      "stats": {
-        "score": 9,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "lxqjn",
-      "title": "Let Me Fix You",
-      "cover": "https://s.mfcdn.nl/images/poster/c/30/c306a030db8d14d14656cf5003d7f445@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2021
-      },
-      "stats": {
-        "score": 8,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "qznq3",
-      "title": "The Hounds of Sisyphus",
-      "cover": "https://s.mfcdn.nl/images/poster/5/5d/55d5c06bf28a4fd150a0aa28be568c56@300.webp",
-      "category": "manhwa",
-      "rating": "pornographic",
-      "status": "hiatus",
-      "years": {
-        "start": 2025
-      },
-      "stats": {
-        "score": 8.82,
-        "rank": 6791
-      }
-    },
-    {
-      "ref": "2prz0",
-      "title": "Zombie Girlfriend!",
-      "cover": "https://s.mfcdn.nl/images/poster/2/b5/2b55086a9309d83d155dce40f670f64a@300.webp",
-      "category": "manhwa",
-      "rating": "pornographic",
-      "status": "completed",
-      "years": {
-        "start": 2021
-      },
-      "stats": {
-        "score": 8.82,
-        "rank": 4671
-      }
-    },
-    {
-      "ref": "qkm4j",
-      "title": "Necromance",
-      "cover": "https://s.mfcdn.nl/images/poster/2/b1/2b1b60ad701b4a205ac369a39dcd9979@300.webp",
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "completed",
-      "years": {
-        "start": 2019
-      },
-      "stats": {
-        "score": 8.5,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "4qkrk",
-      "title": "The Necromancer Maid",
-      "cover": "https://s.mfcdn.nl/images/poster/6/5c/65c643bb7c88de80355847ea4f550540@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2019
-      },
-      "stats": {
-        "score": 8.5,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "k319",
-      "title": "Corpse Princess",
-      "cover": "https://s.mfcdn.nl/images/poster/c/7f/c7fc45b162ee2ef6658654c7062683ac@300.webp",
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "completed",
-      "years": {
-        "start": 2005
-      },
-      "stats": {
-        "score": 7,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "prx69",
-      "title": "A Pretty's Super Zombie",
-      "cover": "https://s.mfcdn.nl/images/poster/d/48/d48725bea1b88c2f9784fafeb0895310@300.webp",
-      "category": "manhua",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2017
-      },
-      "stats": {
-        "score": 7,
-        "rank": 9716
-      }
-    },
-    {
-      "ref": "qwnj",
-      "title": "Regina Rena: To the Unforgiven",
-      "cover": "https://s.mfcdn.nl/images/poster/e/d2/ed201a55e9631f234e9434013af726bb@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "hiatus",
-      "years": {
-        "start": 2021
-      },
-      "stats": {
-        "score": 8.33,
-        "rank": 9149
-      }
-    },
-    {
-      "ref": "wq3zk",
-      "title": "Ms. Undead's Awkward Age",
-      "cover": "https://s.mfcdn.nl/images/poster/8/b7/8b734ec91ade5097711c9926f3c5caf5@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2026
-      },
-      "stats": {
-        "score": 8.65,
-        "rank": 1748
-      }
-    },
-    {
-      "ref": "npnr8",
-      "title": "Chimidoro Ice Cream",
-      "cover": "https://s.mfcdn.nl/images/poster/4/e2/4e2155eefea85e6a58bbb11e813c3255@300.webp",
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "completed",
-      "years": {
-        "start": 2023
-      },
-      "stats": {
-        "score": 8.4,
         "rank": 0
       }
     }

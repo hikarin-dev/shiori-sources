@@ -760,7 +760,7 @@
       "kind": "text"
     }
   ],
-  "details": "inline",
+  "details": "apart",
   "refs": {
     "item": {},
     "chapter": {
@@ -780,6 +780,7 @@
     "status",
     "years",
     "links",
+    "counts.chapters",
     "stats.score",
     "stats.votes",
     "stats.favourites",

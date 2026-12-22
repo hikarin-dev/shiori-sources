@@ -12,7 +12,7 @@
           "es-la"
         ],
         "page": 1,
-        "limit": 50
+        "limit": 30
       }
     }
   },
@@ -21,6 +21,44 @@
     "value": {
       "data": {
         "data": [
+          {
+            "chapter_updated_at": 1797746719,
+            "content_rating": "suggestive",
+            "id": "r403y",
+            "latest_chapter": 1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/23/023bc2e5effbb36d7d12fd584af69a9d.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/23/023bc2e5effbb36d7d12fd584af69a9d@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/23/023bc2e5effbb36d7d12fd584af69a9d@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "daigaku-de-ichiban-kawaii-senpai-wo-tasuketara-nomi-tomodachi-ni-natta-hanashi",
+            "status": "releasing",
+            "title": "Daigaku de Ichiban Kawaii Senpai wo Tasuketara Nomi Tomodachi ni Natta Hanashi",
+            "type": "manga",
+            "url": "/title/r403y-daigaku-de-ichiban-kawaii-senpai-wo-tasuketara-nomi-tomodachi-ni-natta-hanashi",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1797286809,
+            "content_rating": "suggestive",
+            "id": "y8mzj",
+            "latest_chapter": 2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/b8/6b8f07e9c3643a77e19805637b224562.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/b8/6b8f07e9c3643a77e19805637b224562@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/b8/6b8f07e9c3643a77e19805637b224562@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "the-plot-of-what-introverted-girls-want-to-do",
+            "status": "releasing",
+            "title": "The Plot of What Introverted Girls Want to Do",
+            "type": "manga",
+            "url": "/title/y8mzj-the-plot-of-what-introverted-girls-want-to-do",
+            "year": 2026
+          },
           {
             "chapter_updated_at": 1796867713,
             "content_rating": "safe",
@@ -60,16 +98,16 @@
             "year": 2026
           },
           {
-            "chapter_updated_at": 1796185615,
+            "chapter_updated_at": 1797268225,
             "content_rating": "suggestive",
             "id": "mzo88",
-            "latest_chapter": 22,
+            "latest_chapter": 27,
             "poster": {
               "large": "https://s.mfcdn.nl/images/poster/d/70/d7019cd94fe30848515960b1eea63c2d.webp",
               "medium": "https://s.mfcdn.nl/images/poster/d/70/d7019cd94fe30848515960b1eea63c2d@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/d/70/d7019cd94fe30848515960b1eea63c2d@100.webp"
             },
-            "rank": 0,
+            "rank": 8068,
             "rated_avg": null,
             "slug": "ts-magical-girl",
             "status": "releasing",
@@ -205,7 +243,7 @@
             "rank": 0,
             "rated_avg": null,
             "slug": "seonbae-wa-hubae-ga-aeching-i-doeeodo-johji-ana",
-            "status": "",
+            "status": "finished",
             "title": "Seonbae-wa hubae-ga aeching-i doeeodo johji ana?",
             "type": "other",
             "url": "/title/2vx95-seonbae-wa-hubae-ga-aeching-i-doeeodo-johji-ana",
@@ -240,7 +278,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/7/c2/7c2d2543e4e4a1ea93e7ab756e8ace8f@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/7/c2/7c2d2543e4e4a1ea93e7ab756e8ace8f@100.webp"
             },
-            "rank": 8495,
+            "rank": 7783,
             "rated_avg": null,
             "slug": "im-in-charge-of-monsters",
             "status": "releasing",
@@ -281,7 +319,7 @@
             "rank": 0,
             "rated_avg": null,
             "slug": "my-30-years-with-ampharos",
-            "status": "",
+            "status": "finished",
             "title": "My 30 Years with Ampharos",
             "type": "manga",
             "url": "/title/qv75v-my-30-years-with-ampharos",
@@ -300,7 +338,7 @@
             "rank": 0,
             "rated_avg": null,
             "slug": "the-promise",
-            "status": "",
+            "status": "finished",
             "title": "The Promise",
             "type": "other",
             "url": "/title/jzwon-the-promise",
@@ -317,7 +355,7 @@
               "small": "https://s.mfcdn.nl/images/poster/3/64/364652d4753cd14ed18b5d23452e18a8@100.webp"
             },
             "rank": 0,
-            "rated_avg": null,
+            "rated_avg": 6,
             "slug": "turn-the-tables-yuri-h-anthology",
             "status": "finished",
             "title": "Turn the Tables Yuri H Anthology",
@@ -376,7 +414,7 @@
             "rank": 0,
             "rated_avg": null,
             "slug": "look-at-me-without-disgust",
-            "status": "",
+            "status": "finished",
             "title": "Look at me without disgust",
             "type": "other",
             "url": "/title/6j1p7-look-at-me-without-disgust",
@@ -402,10 +440,10 @@
             "year": 2026
           },
           {
-            "chapter_updated_at": 1796184401,
+            "chapter_updated_at": 1797107107,
             "content_rating": "safe",
             "id": "8l2xn",
-            "latest_chapter": 5,
+            "latest_chapter": 6,
             "poster": {
               "large": "https://s.mfcdn.nl/images/poster/4/d6/4d6bd9dafca5faa84c12b6a72a43fb21.webp",
               "medium": "https://s.mfcdn.nl/images/poster/4/d6/4d6bd9dafca5faa84c12b6a72a43fb21@300.webp",
@@ -440,10 +478,10 @@
             "year": 2026
           },
           {
-            "chapter_updated_at": 1796182933,
+            "chapter_updated_at": 1797724218,
             "content_rating": "safe",
             "id": "7x508",
-            "latest_chapter": 1,
+            "latest_chapter": 2,
             "poster": {
               "large": "https://s.mfcdn.nl/images/poster/d/00/d0016bf259531691f2675c8b8b72af6b.webp",
               "medium": "https://s.mfcdn.nl/images/poster/d/00/d0016bf259531691f2675c8b8b72af6b@300.webp",
@@ -469,7 +507,7 @@
               "small": "https://s.mfcdn.nl/images/poster/a/c2/ac2c0a41268e94b1cd3742adaa9f26a9@100.webp"
             },
             "rank": 0,
-            "rated_avg": 8.5,
+            "rated_avg": 9,
             "slug": "the-retired-dukes-attendant-ends-up-with-a-harem-on-a-journey-to-set-the-world-right",
             "status": "releasing",
             "title": "The Retired Duke's Attendant Ends Up With A Harem On A Journey To Set The World Right",
@@ -478,10 +516,10 @@
             "year": 2026
           },
           {
-            "chapter_updated_at": 1796507117,
+            "chapter_updated_at": 1797131413,
             "content_rating": "safe",
             "id": "qqjyj",
-            "latest_chapter": 7,
+            "latest_chapter": 8,
             "poster": {
               "large": "https://s.mfcdn.nl/images/poster/5/e5/5e5915e863f97f586ac55221e6641c68.webp",
               "medium": "https://s.mfcdn.nl/images/poster/5/e5/5e5915e863f97f586ac55221e6641c68@300.webp",
@@ -516,10 +554,10 @@
             "year": 2026
           },
           {
-            "chapter_updated_at": 1796706017,
+            "chapter_updated_at": 1797705915,
             "content_rating": "safe",
             "id": "3xzq9",
-            "latest_chapter": 2,
+            "latest_chapter": 3,
             "poster": {
               "large": "https://s.mfcdn.nl/images/poster/1/05/1052333c1f9e8dd9db0457d901adbe0e.webp",
               "medium": "https://s.mfcdn.nl/images/poster/1/05/1052333c1f9e8dd9db0457d901adbe0e@300.webp",
@@ -552,429 +590,11 @@
             "type": "manga",
             "url": "/title/9yrkq-038f8050e9",
             "year": 2026
-          },
-          {
-            "chapter_updated_at": 1796867714,
-            "content_rating": "safe",
-            "id": "4xm3x",
-            "latest_chapter": 3,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/9/51/951d90501d2d424f4ff90b58bba722e9.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/9/51/951d90501d2d424f4ff90b58bba722e9@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/9/51/951d90501d2d424f4ff90b58bba722e9@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": null,
-            "slug": "shoujo-doreishou-no-ossan",
-            "status": "releasing",
-            "title": "Shoujo Doreishou no Ossan",
-            "type": "manga",
-            "url": "/title/4xm3x-shoujo-doreishou-no-ossan",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1797005715,
-            "content_rating": "safe",
-            "id": "w6477",
-            "latest_chapter": 3,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/4/44/444cab264458f5fdbbf8afad3853b46e.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/4/44/444cab264458f5fdbbf8afad3853b46e@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/4/44/444cab264458f5fdbbf8afad3853b46e@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 9.4,
-            "slug": "dazzling-and-mellow",
-            "status": "releasing",
-            "title": "Dazzling and Mellow",
-            "type": "manga",
-            "url": "/title/w6477-dazzling-and-mellow",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1797004802,
-            "content_rating": "safe",
-            "id": "kmlp4",
-            "latest_chapter": 4,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/2/a4/2a4b72ccc5789fcdfafd12c21fc2054d.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/2/a4/2a4b72ccc5789fcdfafd12c21fc2054d@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/2/a4/2a4b72ccc5789fcdfafd12c21fc2054d@100.webp"
-            },
-            "rank": 8186,
-            "rated_avg": 9.4,
-            "slug": "legend-of-the-harem-hero",
-            "status": "releasing",
-            "title": "Legend of the Harem Hero",
-            "type": "manga",
-            "url": "/title/kmlp4-legend-of-the-harem-hero",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1796931617,
-            "content_rating": "safe",
-            "id": "6xo79",
-            "latest_chapter": 9,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/2/ce/2cefacbf4db6d714a9ac03053bc5928e.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/2/ce/2cefacbf4db6d714a9ac03053bc5928e@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/2/ce/2cefacbf4db6d714a9ac03053bc5928e@100.webp"
-            },
-            "rank": 1041,
-            "rated_avg": 8.72,
-            "slug": "the-discarded-former-knight-commander-is-taken-in-by-a-single-mother",
-            "status": "releasing",
-            "title": "The Discarded Former Knight Commander Is Taken in by a Single Mother",
-            "type": "manga",
-            "url": "/title/6xo79-the-discarded-former-knight-commander-is-taken-in-by-a-single-mother",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1795863819,
-            "content_rating": "safe",
-            "id": "lnm7n",
-            "latest_chapter": 1,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/e/71/e71d8f73cd9652c3323d0da7cdb6ad1e.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/e/71/e71d8f73cd9652c3323d0da7cdb6ad1e@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/e/71/e71d8f73cd9652c3323d0da7cdb6ad1e@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 8.33,
-            "slug": "bare-knuckle-high-disciplinary-committee",
-            "status": "finished",
-            "title": "Bare-Knuckle High Disciplinary Committee",
-            "type": "other",
-            "url": "/title/lnm7n-bare-knuckle-high-disciplinary-committee",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1796933428,
-            "content_rating": "safe",
-            "id": "2xk35",
-            "latest_chapter": 3,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/7/c0/7c02a06e2b71b32074c9aab8ba2b333e.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/7/c0/7c02a06e2b71b32074c9aab8ba2b333e@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/7/c0/7c02a06e2b71b32074c9aab8ba2b333e@100.webp"
-            },
-            "rank": 7992,
-            "rated_avg": 8,
-            "slug": "the-student-council-is-full-of-beautiful-girls-and-im-always-their-topic-of-discussion",
-            "status": "releasing",
-            "title": "The Student Council Is Full of Beautiful Girls, and I'm Always Their Topic of Discussion",
-            "type": "manga",
-            "url": "/title/2xk35-the-student-council-is-full-of-beautiful-girls-and-im-always-their-topic-of-discussion",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1796572803,
-            "content_rating": "safe",
-            "id": "8yq7o",
-            "latest_chapter": 6,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/9/90/990fe3ef66647007bc4a611150c69ba6.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/9/90/990fe3ef66647007bc4a611150c69ba6@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/9/90/990fe3ef66647007bc4a611150c69ba6@100.webp"
-            },
-            "rank": 7493,
-            "rated_avg": 9.5,
-            "slug": "bartlet-fairy-basslet",
-            "status": "releasing",
-            "title": "Bartlet Fairy Basslet",
-            "type": "manga",
-            "url": "/title/8yq7o-bartlet-fairy-basslet",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1794473414,
-            "content_rating": "safe",
-            "id": "y25p0",
-            "latest_chapter": 1,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/5/0d/50dad545ba038f969c01fbc9b92c4439.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/5/0d/50dad545ba038f969c01fbc9b92c4439@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/5/0d/50dad545ba038f969c01fbc9b92c4439@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 9.33,
-            "slug": "can-you-have-a-rom-com-even-if-the-person-you-love-is-a-hopeless-pervert",
-            "status": "releasing",
-            "title": "Can You Do a Rom-Com Even if the Person You Like Is a Helpless Pervert?",
-            "type": "manga",
-            "url": "/title/y25p0-can-you-have-a-rom-com-even-if-the-person-you-love-is-a-hopeless-pervert",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1794473407,
-            "content_rating": "safe",
-            "id": "xx4oz",
-            "latest_chapter": 0,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/3/bd/3bdb1f033c375e88cb42db103848e918.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/3/bd/3bdb1f033c375e88cb42db103848e918@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/3/bd/3bdb1f033c375e88cb42db103848e918@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 8,
-            "slug": "watashi-mahou-shoujo-watashi",
-            "status": "finished",
-            "title": "\"I\", the Magical Girl, and \"Me\".",
-            "type": "other",
-            "url": "/title/xx4oz-watashi-mahou-shoujo-watashi",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1794473412,
-            "content_rating": "safe",
-            "id": "qqr8v",
-            "latest_chapter": 2,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/8/61/861b5a2bac9f8a79bc04dda89b18f85a.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/8/61/861b5a2bac9f8a79bc04dda89b18f85a@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/8/61/861b5a2bac9f8a79bc04dda89b18f85a@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 10,
-            "slug": "my-downer-boss-wants-to-drink-outdoors",
-            "status": "releasing",
-            "title": "My Downer Boss Wants to Drink in the Park...",
-            "type": "manga",
-            "url": "/title/qqr8v-my-downer-boss-wants-to-drink-outdoors",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1796180875,
-            "content_rating": "safe",
-            "id": "9yrmx",
-            "latest_chapter": 3,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/d/b6/db6fecf085233e51603c3850623d29fc.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/d/b6/db6fecf085233e51603c3850623d29fc@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/d/b6/db6fecf085233e51603c3850623d29fc@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": null,
-            "slug": "av-danyuu-hajimemashita-reiwahen",
-            "status": "releasing",
-            "title": "AV Danyuu Hajimemashita Reiwahen",
-            "type": "manga",
-            "url": "/title/9yrmx-av-danyuu-hajimemashita-reiwahen",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1796180835,
-            "content_rating": "suggestive",
-            "id": "z5482",
-            "latest_chapter": 3,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/2/7f/27ff53b5fcd39b8ec8f28252e20a835a.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/2/7f/27ff53b5fcd39b8ec8f28252e20a835a@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/2/7f/27ff53b5fcd39b8ec8f28252e20a835a@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 10,
-            "slug": "the-magical-girl-cant-wear-panties-today-either",
-            "status": "releasing",
-            "title": "The Magical Girl Can't Wear Panties Today Either",
-            "type": "manga",
-            "url": "/title/z5482-the-magical-girl-cant-wear-panties-today-either",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1795026015,
-            "content_rating": "safe",
-            "id": "oqpvj",
-            "latest_chapter": 2,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/6/c1/6c10acc5e3c3601864418b24108a7eab.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/6/c1/6c10acc5e3c3601864418b24108a7eab@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/6/c1/6c10acc5e3c3601864418b24108a7eab@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 6.86,
-            "slug": "my-adorable-tomboy",
-            "status": "releasing",
-            "title": "My Adorable Tomboy",
-            "type": "manga",
-            "url": "/title/oqpvj-my-adorable-tomboy",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1794473110,
-            "content_rating": "safe",
-            "id": "z54k2",
-            "latest_chapter": 0,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/8/7e/87e2fa6f480b86d4d79e72fa710ffd96.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/8/7e/87e2fa6f480b86d4d79e72fa710ffd96@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/8/7e/87e2fa6f480b86d4d79e72fa710ffd96@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 5.5,
-            "slug": "kurenai-san-wont-give-me-the-night",
-            "status": "finished",
-            "title": "Kurenai-san Won't Give Me the Night",
-            "type": "other",
-            "url": "/title/z54k2-kurenai-san-wont-give-me-the-night",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1796636408,
-            "content_rating": "safe",
-            "id": "w645o",
-            "latest_chapter": 8,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/8/c1/8c1b24fdb88e03f54f14c25f35ef7ae6.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/8/c1/8c1b24fdb88e03f54f14c25f35ef7ae6@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/8/c1/8c1b24fdb88e03f54f14c25f35ef7ae6@100.webp"
-            },
-            "rank": 2902,
-            "rated_avg": 9.38,
-            "slug": "my-youth-begins-on-a-train-platform-with-a-top-tier-gal-from-another-school",
-            "status": "releasing",
-            "title": "My Youth Begins on a Train Platform with a Top-Tier Gal from Another School.",
-            "type": "manga",
-            "url": "/title/w645o-my-youth-begins-on-a-train-platform-with-a-top-tier-gal-from-another-school",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1796744720,
-            "content_rating": "safe",
-            "id": "qqrk5",
-            "latest_chapter": 6,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/d/f0/df0a1dc9545d201ca8a64d0587d27506.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/d/f0/df0a1dc9545d201ca8a64d0587d27506@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/d/f0/df0a1dc9545d201ca8a64d0587d27506@100.webp"
-            },
-            "rank": 4321,
-            "rated_avg": 9.26,
-            "slug": "futari-wa-sekai-to-kamiawanai",
-            "status": "releasing",
-            "title": "The Two Just Don't Fit into the World.",
-            "type": "manga",
-            "url": "/title/qqrk5-futari-wa-sekai-to-kamiawanai",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1795863965,
-            "content_rating": "safe",
-            "id": "7xpw8",
-            "latest_chapter": 3,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/5/36/53688233a0079f467329143d059e3ced.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/5/36/53688233a0079f467329143d059e3ced@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/5/36/53688233a0079f467329143d059e3ced@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 9.71,
-            "slug": "oshi-yori-koishite-oshino-kun",
-            "status": "releasing",
-            "title": "Fall in Love with Me, Not Your Oshi, Oshino-Kun!",
-            "type": "manga",
-            "url": "/title/7xpw8-oshi-yori-koishite-oshino-kun",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1795653324,
-            "content_rating": "safe",
-            "id": "4xmr7",
-            "latest_chapter": 5,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/4/24/4241962ba88240e771368478eb076a7d.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/4/24/4241962ba88240e771368478eb076a7d@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/4/24/4241962ba88240e771368478eb076a7d@100.webp"
-            },
-            "rank": 6191,
-            "rated_avg": 9.23,
-            "slug": "the-worlds-strongest-fire-mage",
-            "status": "releasing",
-            "title": "The World's Strongest Fire Mage",
-            "type": "manga",
-            "url": "/title/4xmr7-the-worlds-strongest-fire-mage",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1796918403,
-            "content_rating": "safe",
-            "id": "vyznv",
-            "latest_chapter": 7,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/c/69/c69e7bafa47050c901539d21e617c3a9.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/c/69/c69e7bafa47050c901539d21e617c3a9@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/c/69/c69e7bafa47050c901539d21e617c3a9@100.webp"
-            },
-            "rank": 3898,
-            "rated_avg": 9.26,
-            "slug": "evershifting-girlfriends",
-            "status": "releasing",
-            "title": "Evershifting Girlfriends",
-            "type": "manga",
-            "url": "/title/vyznv-evershifting-girlfriends",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1796901611,
-            "content_rating": "safe",
-            "id": "p4539",
-            "latest_chapter": 7,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/7/38/73839a4058db8204f89828f92f011b9a.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/7/38/73839a4058db8204f89828f92f011b9a@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/7/38/73839a4058db8204f89828f92f011b9a@100.webp"
-            },
-            "rank": 4523,
-            "rated_avg": 9.43,
-            "slug": "fun-with-music",
-            "status": "releasing",
-            "title": "Fun with Music",
-            "type": "manga",
-            "url": "/title/p4539-fun-with-music",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1796745602,
-            "content_rating": "safe",
-            "id": "mo5x7",
-            "latest_chapter": 5,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/0/8f/08f982067b51a573896252b06fb79e34.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/0/8f/08f982067b51a573896252b06fb79e34@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/0/8f/08f982067b51a573896252b06fb79e34@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 3,
-            "slug": "nightmare-of-oveja-negra",
-            "status": "releasing",
-            "title": "NIGHTMARE OF OVEJA NEGRA",
-            "type": "manga",
-            "url": "/title/mo5x7-nightmare-of-oveja-negra",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1794907220,
-            "content_rating": "safe",
-            "id": "2x8r0",
-            "latest_chapter": 2,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/3/7b/37b268911d726e4968087593ca23004b.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/3/7b/37b268911d726e4968087593ca23004b@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/3/7b/37b268911d726e4968087593ca23004b@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 10,
-            "slug": "immortal-detective-reidou-momiji",
-            "status": "releasing",
-            "title": "Immortal Detective, Reidou Momiji",
-            "type": "manga",
-            "url": "/title/2x8r0-immortal-detective-reidou-momiji",
-            "year": 2026
           }
         ],
         "meta": {
           "has_more": true,
-          "limit": 50,
+          "limit": 30,
           "page": 1
         }
       },
@@ -982,5 +602,5 @@
       "type": "application/octet-stream"
     }
   },
-  "at": "2026-12-12T04:02:48.461Z"
+  "at": "2026-12-22T02:57:14.981Z"
 }

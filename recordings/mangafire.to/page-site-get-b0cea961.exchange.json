@@ -1,0 +1,363 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/titles/yqwpx",
+      "params": {}
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": {
+          "alt_titles": [
+            "Item-ppal",
+            "템빨",
+            "Во всеоружии",
+            "تا دندان مسلح",
+            "テムパル〜アイテムの力〜",
+            "Kekuatan Item",
+            "裝備仔",
+            "装备我最强",
+            "Temppal",
+            "Overgeared (Team Argo)",
+            "Sobreequipado",
+            "템빨 (Team Argo)",
+            "Overgeared (2020)",
+            "Во всеоружии (перезапуск)",
+            "Tempal: Item no Chikara"
+          ],
+          "anilist_id": "117460",
+          "artists": [
+            {
+              "id": 306613,
+              "name": "Team Argo"
+            }
+          ],
+          "authors": [
+            {
+              "id": 340648,
+              "name": "Saenal (박새날)"
+            },
+            {
+              "id": 340653,
+              "name": "Lee Dong-uk (이동욱)"
+            }
+          ],
+          "chapter_updated_at": 1797603020,
+          "content_rating": "safe",
+          "demographics": [
+            {
+              "id": 268918,
+              "name": "Shounen"
+            }
+          ],
+          "follows": 26195,
+          "formats": [
+            {
+              "id": 268976,
+              "name": "Long Strip"
+            },
+            {
+              "id": 268977,
+              "name": "Web Comic"
+            },
+            {
+              "id": 268978,
+              "name": "Full Color"
+            }
+          ],
+          "genres": [
+            {
+              "id": 1,
+              "name": "Action"
+            },
+            {
+              "id": 5,
+              "name": "Comedy"
+            },
+            {
+              "id": 28,
+              "name": "Sci-Fi"
+            },
+            {
+              "id": 78,
+              "name": "Adventure"
+            },
+            {
+              "id": 79,
+              "name": "Fantasy"
+            }
+          ],
+          "has_volumes": false,
+          "id": "yqwpx",
+          "languages": [
+            "en",
+            "pt-br"
+          ],
+          "latest_chapter": 353,
+          "links": [
+            {
+              "host": "myanimelist.net",
+              "name": "MyAnimeList",
+              "site": "mal",
+              "url": "https://myanimelist.net/manga/147727"
+            },
+            {
+              "host": "anilist.co",
+              "name": "AniList",
+              "site": "al",
+              "url": "https://anilist.co/manga/117460"
+            },
+            {
+              "host": "mangaupdates.com",
+              "name": "MangaUpdates",
+              "site": "mu",
+              "url": "https://mangaupdates.com/series/9dvc1hr"
+            },
+            {
+              "host": "mangadex.org",
+              "name": "MangaDex",
+              "site": "md",
+              "url": "https://mangadex.org/title/3fc308c9-4b00-4dc3-943e-1f39242bc708"
+            },
+            {
+              "host": "mangabaka.org",
+              "name": "MangaBaka",
+              "site": "mb",
+              "url": "https://mangabaka.org/833"
+            }
+          ],
+          "mal_id": "147727",
+          "poster": {
+            "large": "https://s.mfcdn.nl/images/poster/6/e6/6e6cd1659213affb55e4993269fc39ac.webp",
+            "medium": "https://s.mfcdn.nl/images/poster/6/e6/6e6cd1659213affb55e4993269fc39ac@300.webp",
+            "small": "https://s.mfcdn.nl/images/poster/6/e6/6e6cd1659213affb55e4993269fc39ac@100.webp"
+          },
+          "rank": 1,
+          "rated_avg": 9.17,
+          "rating": {
+            "average": 9.2,
+            "count": 301
+          },
+          "slug": "overgeared",
+          "status": "releasing",
+          "synopsis_html": "Shin Youngwoo (aka Grid), an unlucky man in life and a low-level player in the popular VR game Satisfy, finds a powerful item that earns him a rare legendary class title: Pagma’s Successor. Now a skilled blacksmith, he can forge unique weapons and equip the game’s most powerful gear!Grid resolves to use his new abilities to achieve fame and fortune, but as his very existence begins to stir up trouble in Satisfy, he realizes that life as a legend may be more than he bargained for….---Alternative Official English: <a href=\"https://www.webtoons.com/en/fantasy/overgeared/list?title_no=10941\" target=\"_blank\" rel=\"noopener noreferrer\">WebToon</a>",
+          "tags": [
+            {
+              "id": 1710,
+              "name": "game"
+            },
+            {
+              "id": 3777,
+              "name": "fate"
+            },
+            {
+              "id": 18100,
+              "name": "rpg"
+            },
+            {
+              "id": 100315,
+              "name": "corruption"
+            },
+            {
+              "id": 120096,
+              "name": "virtual world"
+            },
+            {
+              "id": 147577,
+              "name": "breaking the rules"
+            },
+            {
+              "id": 152158,
+              "name": "economics"
+            },
+            {
+              "id": 152749,
+              "name": "craftsman"
+            },
+            {
+              "id": 152952,
+              "name": "level system"
+            },
+            {
+              "id": 210655,
+              "name": "luck"
+            },
+            {
+              "id": 247980,
+              "name": "crafting"
+            },
+            {
+              "id": 331175,
+              "name": "Modern Era"
+            },
+            {
+              "id": 331243,
+              "name": "Male Protagonist"
+            },
+            {
+              "id": 331245,
+              "name": "Overpowered Protagonist"
+            },
+            {
+              "id": 331275,
+              "name": "Character Growth"
+            },
+            {
+              "id": 331277,
+              "name": "Dragons"
+            },
+            {
+              "id": 331288,
+              "name": "Weak to Strong"
+            },
+            {
+              "id": 331386,
+              "name": "Based on a Novel"
+            },
+            {
+              "id": 331817,
+              "name": "Dumb Male Lead"
+            },
+            {
+              "id": 332108,
+              "name": "Game World"
+            },
+            {
+              "id": 334128,
+              "name": "Strong-Willed Protagonist"
+            },
+            {
+              "id": 334170,
+              "name": "Poor Protagonist"
+            },
+            {
+              "id": 334522,
+              "name": "Overpowered Male Lead"
+            },
+            {
+              "id": 334563,
+              "name": "Lucky Protagonist"
+            },
+            {
+              "id": 335352,
+              "name": "Dumb Protagonist"
+            },
+            {
+              "id": 336498,
+              "name": "Swordplay"
+            },
+            {
+              "id": 336506,
+              "name": "Primarily Adult Cast"
+            },
+            {
+              "id": 336538,
+              "name": "Assassins"
+            },
+            {
+              "id": 336567,
+              "name": "Politics"
+            },
+            {
+              "id": 336574,
+              "name": "Special Ability"
+            },
+            {
+              "id": 336590,
+              "name": "Competitions"
+            },
+            {
+              "id": 336637,
+              "name": "Subtle Romance"
+            },
+            {
+              "id": 336718,
+              "name": "VRMMORPG"
+            },
+            {
+              "id": 336815,
+              "name": "Strong-Willed Character"
+            },
+            {
+              "id": 336848,
+              "name": "Special Technique"
+            },
+            {
+              "id": 336921,
+              "name": "Unlucky Protagonist"
+            },
+            {
+              "id": 336954,
+              "name": "Kingdom Management"
+            },
+            {
+              "id": 337162,
+              "name": "Poor to Rich"
+            },
+            {
+              "id": 337347,
+              "name": "Corrupt Organizations"
+            },
+            {
+              "id": 337918,
+              "name": "Blacksmiths"
+            },
+            {
+              "id": 338455,
+              "name": "Gaming Addict"
+            },
+            {
+              "id": 338754,
+              "name": "Dumb Character"
+            },
+            {
+              "id": 338867,
+              "name": "Unique Protagonist"
+            },
+            {
+              "id": 339154,
+              "name": "Greedy Protagonist"
+            },
+            {
+              "id": 339684,
+              "name": "Greedy Male Lead"
+            }
+          ],
+          "themes": [
+            {
+              "id": 268938,
+              "name": "Demons"
+            },
+            {
+              "id": 268942,
+              "name": "Harem"
+            },
+            {
+              "id": 268946,
+              "name": "Magic"
+            },
+            {
+              "id": 268966,
+              "name": "Video Games"
+            },
+            {
+              "id": 268968,
+              "name": "Virtual Reality"
+            }
+          ],
+          "title": "Overgeared",
+          "type": "manhwa",
+          "url": "/title/yqwpx-overgeared",
+          "year": 2020
+        }
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-22T02:57:07.285Z"
+}

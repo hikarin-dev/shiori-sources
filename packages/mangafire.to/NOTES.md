@@ -110,14 +110,17 @@ source gives the same refs, character for character.
   `mfcdn1.xyz` too before), so the pages' host is `*.mfcdn#.xyz`.
 - **Covers:** a card takes the poster at the size the site's own cards show (`medium`, 300px wide), an item the
   full one (`large`).
-- **Cards carry details** (`type`, `status`, `content_rating`, `year`, `rank`, `rated_avg`), so `details` is
-  `inline`. A title of `type` `other` has no category. `latest_chapter` is a number, not a count, and is left out.
+- **Cards' details are `apart`.** A list gives `type`, `status`, `content_rating`, `year`, `rank` and `rated_avg`, but
+  no tags or people: those are asked a title a card (`/titles/{hid}`), as today's source does. A title of `type`
+  `other` has no category. `latest_chapter` is the newest chapter's number, not a count; whole, it stands for the
+  chapter count on a card, as the site's own cards and today's source show it (the owner, 2026-12-22: cards as
+  today's source has them).
 - **Item.** `/api/v2` gives the description (`synopsis_html`), alt titles, authors and artists, genres, themes,
   demographics, formats and the site's own tags (each `{ id, name }`), links (`[{ site, url }]`), the score and
   its votes (`rating: { average, count }`), follows and rank. It doesn't give a title's view counts, and its list
   entries give no tags or people.
 - **Lists** are the site's orders: latest (chapter updated), popular (30 days), popular this week, of all time,
-  trending, new (added). 50 titles a part: the site's own pages ask fewer, and it answers 50.
+  trending, new (added). 30 titles a part, as the site's own pages ask: a part's details are then 30 requests.
 - **Search** finds by words, by genre, format, theme and demographic (by the ids above), by the site's own tags and
   by a person (an author for `story`, an artist for `art`), each name looked up by `/tags?keyword=` (one request,
   kept an hour), and by a language. A name the site doesn't have finds nothing. With no words, relevance is the

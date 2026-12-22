@@ -5,11 +5,10 @@
     null
   ],
   "asks": [
-    "page-site-get-deec7a66"
+    "page-site-get-3e0d963e"
   ],
   "proves": [
-    "S3.1",
-    "S3.6"
+    "S3.1"
   ],
   "gives": "popular-1.answer.json"
 }

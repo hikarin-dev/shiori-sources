@@ -15,7 +15,7 @@
           "en"
         ],
         "page": 1,
-        "limit": 50
+        "limit": 30
       }
     }
   },
@@ -24,25 +24,6 @@
     "value": {
       "data": {
         "data": [
-          {
-            "chapter_updated_at": 1790938803,
-            "content_rating": "safe",
-            "id": "6xq0",
-            "latest_chapter": 19,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/f/e4/fe420f159e54c94b6c333d3b9be2935e.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/f/e4/fe420f159e54c94b6c333d3b9be2935e@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/f/e4/fe420f159e54c94b6c333d3b9be2935e@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 6,
-            "slug": "reversall",
-            "status": "finished",
-            "title": ":REverSAL",
-            "type": "manga",
-            "url": "/title/6xq0-reversall",
-            "year": 2011
-          },
           {
             "chapter_updated_at": 1713121266,
             "content_rating": "safe",
@@ -53,7 +34,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/b/f3/bf3eea7664986ef24556bc43fe3dcb0f@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/b/f3/bf3eea7664986ef24556bc43fe3dcb0f@100.webp"
             },
-            "rank": 8272,
+            "rank": 8807,
             "rated_avg": 7.4,
             "slug": "zombie-sagashitemasuu",
             "status": "finished",
@@ -101,6 +82,25 @@
             "year": 2016
           },
           {
+            "chapter_updated_at": 1790938803,
+            "content_rating": "safe",
+            "id": "6xq0",
+            "latest_chapter": 19,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/e4/fe420f159e54c94b6c333d3b9be2935e.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/e4/fe420f159e54c94b6c333d3b9be2935e@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/e4/fe420f159e54c94b6c333d3b9be2935e@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 6,
+            "slug": "reversall",
+            "status": "finished",
+            "title": ":REverSAL",
+            "type": "manga",
+            "url": "/title/6xq0-reversall",
+            "year": 2011
+          },
+          {
             "chapter_updated_at": 1765160057,
             "content_rating": "safe",
             "id": "rjx6m",
@@ -111,7 +111,7 @@
               "small": "https://s.mfcdn.nl/images/poster/f/b0/fb05fd9474cc86354bdcc6a8df70e340@100.webp"
             },
             "rank": 0,
-            "rated_avg": 7.43,
+            "rated_avg": 5,
             "slug": "eschaton-gamee",
             "status": "finished",
             "title": "A Conscious Zombie",
@@ -130,7 +130,7 @@
               "small": "https://s.mfcdn.nl/images/poster/9/05/9057665558803c51dcf23e1b78358def@100.webp"
             },
             "rank": 0,
-            "rated_avg": 9.33,
+            "rated_avg": 8.75,
             "slug": "dead-crows-gazee",
             "status": "finished",
             "title": "A Dead Crow's Stare",
@@ -186,7 +186,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/d/48/d48725bea1b88c2f9784fafeb0895310@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/d/48/d48725bea1b88c2f9784fafeb0895310@100.webp"
             },
-            "rank": 9716,
+            "rank": 0,
             "rated_avg": 7,
             "slug": "the-ladys-zombie-bodyguard",
             "status": "finished",
@@ -208,7 +208,7 @@
             "rank": 0,
             "rated_avg": null,
             "slug": "a-pro-maid-even-as-a-zombie",
-            "status": "",
+            "status": "finished",
             "title": "A Pro Maid Even as a Zombie",
             "type": "other",
             "url": "/title/jznj3-a-pro-maid-even-as-a-zombie",
@@ -329,25 +329,6 @@
             "year": 2024
           },
           {
-            "chapter_updated_at": 1711671488,
-            "content_rating": "safe",
-            "id": "4v7o",
-            "latest_chapter": 39.5,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/8/0e/80e56fc67f54b4305fc915122f8a94f9.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/8/0e/80e56fc67f54b4305fc915122f8a94f9@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/8/0e/80e56fc67f54b4305fc915122f8a94f9@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 9.33,
-            "slug": "nickelodeonn",
-            "status": "finished",
-            "title": "Afterlife Jaunte",
-            "type": "manga",
-            "url": "/title/4v7o-nickelodeonn",
-            "year": 2010
-          },
-          {
             "chapter_updated_at": 1711409500,
             "content_rating": "erotica",
             "id": "kwvzv",
@@ -376,7 +357,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/0/f8/0f8f25a64c617901400c1085bc9ef34d@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/0/f8/0f8f25a64c617901400c1085bc9ef34d@100.webp"
             },
-            "rank": 5583,
+            "rank": 6819,
             "rated_avg": 10,
             "slug": "all-of-us-are-deadd",
             "status": "finished",
@@ -414,7 +395,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/5/0e/50e05c2c3ae716d4abf83114967d3fff@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/5/0e/50e05c2c3ae716d4abf83114967d3fff@100.webp"
             },
-            "rank": 6833,
+            "rank": 8874,
             "rated_avg": 9.5,
             "slug": "all-rounder",
             "status": "finished",
@@ -453,7 +434,7 @@
               "small": "https://s.mfcdn.nl/images/poster/6/80/68064f67062003a540f80fe5c8cd8212@100.webp"
             },
             "rank": 0,
-            "rated_avg": null,
+            "rated_avg": 10,
             "slug": "apocalypse-hunter",
             "status": "finished",
             "title": "Apocalypse Hunter",
@@ -490,8 +471,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/c/e9/ce9a741df42ccd0598b0ec5ef14d33af@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/c/e9/ce9a741df42ccd0598b0ec5ef14d33af@100.webp"
             },
-            "rank": 3086,
-            "rated_avg": 8.27,
+            "rank": 3148,
+            "rated_avg": 10,
             "slug": "apocalypse-savior",
             "status": "finished",
             "title": "Apocalypse Savior",
@@ -509,8 +490,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/6/5a/65aad2d0d57e04a47956f7b772f1e6d8@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/6/5a/65aad2d0d57e04a47956f7b772f1e6d8@100.webp"
             },
-            "rank": 0,
-            "rated_avg": 5,
+            "rank": 7791,
+            "rated_avg": 6.25,
             "slug": "the-end-of-the-world-the-emperor-banner-invites-all-female-disciples-to-take-their-seats",
             "status": "finished",
             "title": "Apocalypse Throne: All Disciples, Answer My Call",
@@ -528,7 +509,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/9/ab/9ab24dbc87c575aa8d1a3afbcf8d2099@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/9/ab/9ab24dbc87c575aa8d1a3afbcf8d2099@100.webp"
             },
-            "rank": 0,
+            "rank": 9897,
             "rated_avg": 6.75,
             "slug": "apocalypse-zero",
             "status": "finished",
@@ -538,17 +519,17 @@
             "year": 1994
           },
           {
-            "chapter_updated_at": 1796472006,
+            "chapter_updated_at": 1797688800,
             "content_rating": "safe",
             "id": "lr25n",
-            "latest_chapter": 136,
+            "latest_chapter": 138,
             "poster": {
               "large": "https://s.mfcdn.nl/images/poster/b/21/b211e3c36d58c1237a5f9fc9df1f8c7e.webp",
               "medium": "https://s.mfcdn.nl/images/poster/b/21/b211e3c36d58c1237a5f9fc9df1f8c7e@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/b/21/b211e3c36d58c1237a5f9fc9df1f8c7e@100.webp"
             },
-            "rank": 924,
-            "rated_avg": 9.22,
+            "rank": 1396,
+            "rated_avg": 9.3,
             "slug": "apocalyptic-chef-awakeningg",
             "status": "releasing",
             "title": "Apocalyptic Chef Awakening",
@@ -604,7 +585,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/4/60/4606e9f1a420eacee3f1728d5e11edf1@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/4/60/4606e9f1a420eacee3f1728d5e11edf1@100.webp"
             },
-            "rank": 3281,
+            "rank": 3733,
             "rated_avg": 6.24,
             "slug": "apocalyptic-super-systemm",
             "status": "finished",
@@ -612,372 +593,11 @@
             "type": "manhua",
             "url": "/title/ojp25-apocalyptic-super-systemm",
             "year": 2019
-          },
-          {
-            "chapter_updated_at": 1766955621,
-            "content_rating": "safe",
-            "id": "91ox",
-            "latest_chapter": 4,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/d/10/d1033ffd6e834e7356257482e868b0ed.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/d/10/d1033ffd6e834e7356257482e868b0ed@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/d/10/d1033ffd6e834e7356257482e868b0ed@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": null,
-            "slug": "arthur-pyuty-wa-yoru-no-majo",
-            "status": "finished",
-            "title": "Arthur Pyuty the Night Witch",
-            "type": "manga",
-            "url": "/title/91ox-arthur-pyuty-wa-yoru-no-majo",
-            "year": 2009
-          },
-          {
-            "chapter_updated_at": 1697168470,
-            "content_rating": "safe",
-            "id": "52yj0",
-            "latest_chapter": 12.5,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/f/b3/fb3a95a0d1a187cc667ceb639ea57891.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/f/b3/fb3a95a0d1a187cc667ceb639ea57891@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/f/b3/fb3a95a0d1a187cc667ceb639ea57891@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 9,
-            "slug": "assault-girls-after-school",
-            "status": "finished",
-            "title": "Assault Girls After School",
-            "type": "manga",
-            "url": "/title/52yj0-assault-girls-after-school",
-            "year": 2015
-          },
-          {
-            "chapter_updated_at": 1711530477,
-            "content_rating": "safe",
-            "id": "801qy",
-            "latest_chapter": 8,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/5/52/552e37d6d8c5231fe9915b82d016b7b9.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/5/52/552e37d6d8c5231fe9915b82d016b7b9@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/5/52/552e37d6d8c5231fe9915b82d016b7b9@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 9,
-            "slug": "bs-lovey-anthology-bl-of-the-dea",
-            "status": "finished",
-            "title": "B's-LOVEY Anthology: BL of the Dead",
-            "type": "other",
-            "url": "/title/801qy-bs-lovey-anthology-bl-of-the-dea",
-            "year": 2016
-          },
-          {
-            "chapter_updated_at": 1763432205,
-            "content_rating": "safe",
-            "id": "52n09",
-            "latest_chapter": 16,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/c/76/c76a2fa59f89f95d47b2091dc65014f9.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/c/76/c76a2fa59f89f95d47b2091dc65014f9@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/c/76/c76a2fa59f89f95d47b2091dc65014f9@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 8,
-            "slug": "hungry-cityy",
-            "status": "finished",
-            "title": "Baegopeun Jadeurui Dosi",
-            "type": "manhwa",
-            "url": "/title/52n09-hungry-cityy",
-            "year": 2018
-          },
-          {
-            "chapter_updated_at": 1688861466,
-            "content_rating": "safe",
-            "id": "mv2jz",
-            "latest_chapter": 40,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/6/1c/61ce713d1d202f2151d3c53a482f2154.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/6/1c/61ce713d1d202f2151d3c53a482f2154@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/6/1c/61ce713d1d202f2151d3c53a482f2154@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 10,
-            "slug": "bandit-kingg",
-            "status": "releasing",
-            "title": "Bandit King",
-            "type": "other",
-            "url": "/title/mv2jz-bandit-kingg",
-            "year": 2021
-          },
-          {
-            "chapter_updated_at": 1796256259,
-            "content_rating": "safe",
-            "id": "z59z2",
-            "latest_chapter": 0,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/9/b2/9b23f0b9626d7a73917eb2ae155c6d41.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/9/b2/9b23f0b9626d7a73917eb2ae155c6d41@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/9/b2/9b23f0b9626d7a73917eb2ae155c6d41@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": null,
-            "slug": "bang-dream-the-someday-evening-post-doujinshi",
-            "status": "",
-            "title": "BanG Dream! - THE SOMEDAY EVENING POST (doujinshi)",
-            "type": "other",
-            "url": "/title/z59z2-bang-dream-the-someday-evening-post-doujinshi",
-            "year": null
-          },
-          {
-            "chapter_updated_at": 1711461480,
-            "content_rating": "safe",
-            "id": "6vky7",
-            "latest_chapter": 0,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/a/ff/afff6b75f8b217674dea07dc273448df.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/a/ff/afff6b75f8b217674dea07dc273448df@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/a/ff/afff6b75f8b217674dea07dc273448df@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 7.5,
-            "slug": "uruwashiki-shuuenn",
-            "status": "finished",
-            "title": "Beautiful Demise",
-            "type": "other",
-            "url": "/title/6vky7-uruwashiki-shuuenn",
-            "year": 2017
-          },
-          {
-            "chapter_updated_at": 1711256389,
-            "content_rating": "safe",
-            "id": "wooq4",
-            "latest_chapter": 2,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/a/c8/ac8c23b67ab863499e24559c9e9b87ed.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/a/c8/ac8c23b67ab863499e24559c9e9b87ed@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/a/c8/ac8c23b67ab863499e24559c9e9b87ed@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": null,
-            "slug": "zombiess",
-            "status": "finished",
-            "title": "Become a Zombie",
-            "type": "other",
-            "url": "/title/wooq4-zombiess",
-            "year": null
-          },
-          {
-            "chapter_updated_at": 1712801519,
-            "content_rating": "erotica",
-            "id": "2p280",
-            "latest_chapter": 41,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/a/a2/aa2bdcf7a429a61ea7c9802107a02492.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/a/a2/aa2bdcf7a429a61ea7c9802107a02492@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/a/a2/aa2bdcf7a429a61ea7c9802107a02492@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 9,
-            "slug": "believe-my-signn",
-            "status": "finished",
-            "title": "Believe My Sign",
-            "type": "manhwa",
-            "url": "/title/2p280-believe-my-signn",
-            "year": 2022
-          },
-          {
-            "chapter_updated_at": 1711151797,
-            "content_rating": "safe",
-            "id": "vv844",
-            "latest_chapter": 10,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/7/40/74039e50fca9d50db7c121481b380e7f.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/7/40/74039e50fca9d50db7c121481b380e7f@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/7/40/74039e50fca9d50db7c121481b380e7f@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 7,
-            "slug": "beyond-the-bad-dreamm",
-            "status": "finished",
-            "title": "Beyond the Bad Dream...",
-            "type": "other",
-            "url": "/title/vv844-beyond-the-bad-dreamm",
-            "year": 2009
-          },
-          {
-            "chapter_updated_at": 1711496409,
-            "content_rating": "safe",
-            "id": "831q",
-            "latest_chapter": 2,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/f/29/f290f99784f2ee6bcdcc00ebc406fb96.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/f/29/f290f99784f2ee6bcdcc00ebc406fb96@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/f/29/f290f99784f2ee6bcdcc00ebc406fb96@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 10,
-            "slug": "resident-evil-umbrella-chronicles-prelude-to-the-fall",
-            "status": "finished",
-            "title": "Biohazard Umbrella Chronicles - Prelude to Destruction",
-            "type": "manga",
-            "url": "/title/831q-resident-evil-umbrella-chronicles-prelude-to-the-fall",
-            "year": 2007
-          },
-          {
-            "chapter_updated_at": 1711047551,
-            "content_rating": "suggestive",
-            "id": "60o0",
-            "latest_chapter": 42,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/f/43/f43cb77a6262eff7ce21f1e404083573.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/f/43/f43cb77a6262eff7ce21f1e404083573@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/f/43/f43cb77a6262eff7ce21f1e404083573@100.webp"
-            },
-            "rank": 8092,
-            "rated_avg": 7.91,
-            "slug": "biomega",
-            "status": "finished",
-            "title": "Biomega",
-            "type": "manga",
-            "url": "/title/60o0-biomega",
-            "year": 2004
-          },
-          {
-            "chapter_updated_at": 1711355773,
-            "content_rating": "safe",
-            "id": "yy9z",
-            "latest_chapter": 8,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/1/59/15999d94eff252f0aa6015778bc03016.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/1/59/15999d94eff252f0aa6015778bc03016@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/1/59/15999d94eff252f0aa6015778bc03016@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 9,
-            "slug": "black-street",
-            "status": "finished",
-            "title": "Black Street",
-            "type": "manga",
-            "url": "/title/yy9z-black-street",
-            "year": 2014
-          },
-          {
-            "chapter_updated_at": 1758446696,
-            "content_rating": "safe",
-            "id": "0m75",
-            "latest_chapter": 36,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/d/b5/db55eac65979313173fa28dd5aca5546.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/d/b5/db55eac65979313173fa28dd5aca5546@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/d/b5/db55eac65979313173fa28dd5aca5546@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 9,
-            "slug": "blaster-knucklee",
-            "status": "finished",
-            "title": "Blaster Knuckle",
-            "type": "manga",
-            "url": "/title/0m75-blaster-knucklee",
-            "year": 1992
-          },
-          {
-            "chapter_updated_at": 1710791803,
-            "content_rating": "suggestive",
-            "id": "wpl",
-            "latest_chapter": 85.5,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/5/4c/54c543609b20348e0e73138083aca4ee.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/5/4c/54c543609b20348e0e73138083aca4ee@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/5/4c/54c543609b20348e0e73138083aca4ee@100.webp"
-            },
-            "rank": 9370,
-            "rated_avg": 8.25,
-            "slug": "blood-ladd",
-            "status": "finished",
-            "title": "Blood Lad",
-            "type": "manga",
-            "url": "/title/wpl-blood-ladd",
-            "year": 2009
-          },
-          {
-            "chapter_updated_at": 1783487656,
-            "content_rating": "safe",
-            "id": "wwv1l",
-            "latest_chapter": 9,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/d/83/d838aa8842527af67c053f251bf6ee19.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/d/83/d838aa8842527af67c053f251bf6ee19@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/d/83/d838aa8842527af67c053f251bf6ee19@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": null,
-            "slug": "blood-c-izayoi-kitan",
-            "status": "finished",
-            "title": "Blood-C: Demonic Moonlight",
-            "type": "manga",
-            "url": "/title/wwv1l-blood-c-izayoi-kitan",
-            "year": 2011
-          },
-          {
-            "chapter_updated_at": 1711800361,
-            "content_rating": "suggestive",
-            "id": "m2p1x",
-            "latest_chapter": 89,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/d/fe/dfe6a1fe2f8fb40a0bdb949c0f8d989e.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/d/fe/dfe6a1fe2f8fb40a0bdb949c0f8d989e@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/d/fe/dfe6a1fe2f8fb40a0bdb949c0f8d989e@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 7,
-            "slug": "bloody-delinquent-chainsaw",
-            "status": "finished",
-            "title": "Bloody Delinquent Girl Chainsaw",
-            "type": "manga",
-            "url": "/title/m2p1x-bloody-delinquent-chainsaw",
-            "year": 2009
-          },
-          {
-            "chapter_updated_at": 1711415050,
-            "content_rating": "suggestive",
-            "id": "kwyk9",
-            "latest_chapter": 13,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/1/3c/13cf8f13f25cfb6b425662e07e76df27.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/1/3c/13cf8f13f25cfb6b425662e07e76df27@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/1/3c/13cf8f13f25cfb6b425662e07e76df27@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 2,
-            "slug": "chimamire-sukeban-chainsaw-reflesh",
-            "status": "finished",
-            "title": "Bloody Delinquent Girl Chainsaw: Reflesh",
-            "type": "manga",
-            "url": "/title/kwyk9-chimamire-sukeban-chainsaw-reflesh",
-            "year": 2018
-          },
-          {
-            "chapter_updated_at": 1796401516,
-            "content_rating": "suggestive",
-            "id": "kl6",
-            "latest_chapter": 172,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/7/06/706e4ad3469895e7cfcd8c6bce6736f7.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/7/06/706e4ad3469895e7cfcd8c6bce6736f7@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/7/06/706e4ad3469895e7cfcd8c6bce6736f7@100.webp"
-            },
-            "rank": 980,
-            "rated_avg": 9.19,
-            "slug": "blue-exorcist",
-            "status": "releasing",
-            "title": "Blue Exorcist",
-            "type": "manga",
-            "url": "/title/kl6-blue-exorcist",
-            "year": 2009
           }
         ],
         "meta": {
           "has_more": true,
-          "limit": 50,
+          "limit": 30,
           "page": 1
         }
       },
@@ -985,5 +605,5 @@
       "type": "application/octet-stream"
     }
   },
-  "at": "2026-12-12T04:02:57.218Z"
+  "at": "2026-12-22T02:57:18.278Z"
 }

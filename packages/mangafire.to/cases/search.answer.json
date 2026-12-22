@@ -10,9 +10,12 @@
       "years": {
         "start": 2023
       },
+      "counts": {
+        "chapters": 79
+      },
       "stats": {
-        "score": 9.3,
-        "rank": 26
+        "score": 9.32,
+        "rank": 29
       }
     },
     {
@@ -39,6 +42,9 @@
       "years": {
         "start": 2016
       },
+      "counts": {
+        "chapters": 21
+      },
       "stats": {
         "score": 5.5,
         "rank": 0
@@ -53,6 +59,9 @@
       "status": "completed",
       "years": {
         "start": 1974
+      },
+      "counts": {
+        "chapters": 5
       },
       "stats": {
         "score": 4,
@@ -69,6 +78,9 @@
       "years": {
         "start": 2009
       },
+      "counts": {
+        "chapters": 5
+      },
       "stats": {
         "rank": 0
       }
@@ -82,6 +94,9 @@
       "status": "completed",
       "years": {
         "start": 2004
+      },
+      "counts": {
+        "chapters": 91
       },
       "stats": {
         "score": 9.5,
@@ -97,6 +112,9 @@
       "status": "ongoing",
       "years": {
         "start": 2024
+      },
+      "counts": {
+        "chapters": 5
       },
       "stats": {
         "score": 8.5,
@@ -126,6 +144,9 @@
       "years": {
         "start": 2017
       },
+      "counts": {
+        "chapters": 63
+      },
       "stats": {
         "score": 1,
         "rank": 0
@@ -139,6 +160,9 @@
       "status": "completed",
       "years": {
         "start": 2002
+      },
+      "counts": {
+        "chapters": 64
       },
       "stats": {
         "score": 10,
@@ -155,6 +179,9 @@
       "years": {
         "start": 2013
       },
+      "counts": {
+        "chapters": 6
+      },
       "stats": {
         "rank": 0
       }
@@ -169,6 +196,9 @@
       "years": {
         "start": 2013
       },
+      "counts": {
+        "chapters": 10
+      },
       "stats": {
         "rank": 0
       }
@@ -182,6 +212,9 @@
       "status": "ongoing",
       "years": {
         "start": 2025
+      },
+      "counts": {
+        "chapters": 10
       },
       "stats": {
         "score": 10,
@@ -198,19 +231,8 @@
       "years": {
         "start": 2010
       },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "2vv42",
-      "title": "The Mountain God's Wedding",
-      "cover": "https://s.mfcdn.nl/images/poster/9/f7/9f7c9f7a23ac76e2716c502223edafda@300.webp",
-      "category": "manhwa",
-      "rating": "erotica",
-      "status": "completed",
-      "years": {
-        "start": 2025
+      "counts": {
+        "chapters": 14
       },
       "stats": {
         "rank": 0
@@ -225,6 +247,9 @@
       "status": "completed",
       "years": {
         "start": 2025
+      },
+      "counts": {
+        "chapters": 6
       },
       "stats": {
         "score": 10,
@@ -241,6 +266,27 @@
       "years": {
         "start": 2026
       },
+      "counts": {
+        "chapters": 18
+      },
+      "stats": {
+        "score": 9,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "2vv42",
+      "title": "The Mountain God's Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/9/f7/9f7c9f7a23ac76e2716c502223edafda@300.webp",
+      "category": "manhwa",
+      "rating": "erotica",
+      "status": "completed",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 4
+      },
       "stats": {
         "rank": 0
       }
@@ -251,6 +297,9 @@
       "cover": "https://s.mfcdn.nl/images/poster/5/46/546ce42955efac3c31c26545f19164d6@300.webp",
       "rating": "safe",
       "status": "ongoing",
+      "counts": {
+        "chapters": 1
+      },
       "stats": {
         "rank": 0
       }
@@ -270,20 +319,6 @@
       }
     },
     {
-      "ref": "vy9v4",
-      "title": "Try Again",
-      "cover": "https://s.mfcdn.nl/images/poster/b/3d/b3d551db6f00e1df4247e870956449ad@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2000
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
       "ref": "xxv0w",
       "title": "Obscene Wedding: Netorare Bride",
       "cover": "https://s.mfcdn.nl/images/poster/e/b0/eb0350a47911a53cc2ae481df94a8a4a@300.webp",
@@ -293,9 +328,12 @@
       "years": {
         "start": 2021
       },
+      "counts": {
+        "chapters": 12
+      },
       "stats": {
         "score": 1,
-        "rank": 9841
+        "rank": 0
       }
     },
     {
@@ -308,75 +346,25 @@
       "years": {
         "start": 2015
       },
+      "counts": {
+        "chapters": 18
+      },
       "stats": {
         "rank": 0
       }
     },
     {
-      "ref": "k9lwr",
-      "title": "Heidelberg Wedding",
-      "cover": "https://s.mfcdn.nl/images/poster/5/0b/50bc33b4a5f81f372c867f594645248a@300.webp",
+      "ref": "vy9v4",
+      "title": "Try Again",
+      "cover": "https://s.mfcdn.nl/images/poster/b/3d/b3d551db6f00e1df4247e870956449ad@300.webp",
       "category": "manga",
       "rating": "safe",
       "status": "completed",
       "years": {
-        "start": 1998
+        "start": 2000
       },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "71828",
-      "title": "Ghost Wedding",
-      "cover": "https://s.mfcdn.nl/images/poster/c/99/c994fc8e061204a13f16f332f4ad126e@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2018
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "x2owv",
-      "title": "Unwanted Wedding",
-      "cover": "https://s.mfcdn.nl/images/poster/0/09/0095a3feeea7c20329de27999e7d6481@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2015
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "r3y7m",
-      "title": "Honeymoon Wedding",
-      "cover": "https://s.mfcdn.nl/images/poster/1/79/179231bf46ac6fdac03998bb53159423@300.webp",
-      "category": "manga",
-      "rating": "erotica",
-      "status": "completed",
-      "years": {
-        "start": 2017
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "51v9q",
-      "title": "Marriage Chains",
-      "cover": "https://s.mfcdn.nl/images/poster/c/4c/c4c965917bb78ac1609e1f320273c618@300.webp",
-      "category": "manhwa",
-      "rating": "erotica",
-      "status": "completed",
-      "years": {
-        "start": 2023
+      "counts": {
+        "chapters": 6
       },
       "stats": {
         "rank": 0
@@ -392,6 +380,43 @@
       "years": {
         "start": 2011
       },
+      "counts": {
+        "chapters": 10
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "k9lwr",
+      "title": "Heidelberg Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/5/0b/50bc33b4a5f81f372c867f594645248a@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 1998
+      },
+      "counts": {
+        "chapters": 1
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "71828",
+      "title": "Ghost Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/c/99/c994fc8e061204a13f16f332f4ad126e@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "counts": {
+        "chapters": 38
+      },
       "stats": {
         "rank": 0
       }
@@ -405,6 +430,60 @@
       "status": "completed",
       "years": {
         "start": 2010
+      },
+      "counts": {
+        "chapters": 24
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "x2owv",
+      "title": "Unwanted Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/0/09/0095a3feeea7c20329de27999e7d6481@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2015
+      },
+      "counts": {
+        "chapters": 1
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "r3y7m",
+      "title": "Honeymoon Wedding",
+      "cover": "https://s.mfcdn.nl/images/poster/1/79/179231bf46ac6fdac03998bb53159423@300.webp",
+      "category": "manga",
+      "rating": "erotica",
+      "status": "completed",
+      "years": {
+        "start": 2017
+      },
+      "counts": {
+        "chapters": 3
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "51v9q",
+      "title": "Marriage Chains",
+      "cover": "https://s.mfcdn.nl/images/poster/c/4c/c4c965917bb78ac1609e1f320273c618@300.webp",
+      "category": "manhwa",
+      "rating": "erotica",
+      "status": "completed",
+      "years": {
+        "start": 2023
+      },
+      "counts": {
+        "chapters": 60
       },
       "stats": {
         "rank": 0
@@ -420,295 +499,8 @@
       "years": {
         "start": 2013
       },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "pwpk4",
-      "title": "Ninth Life Love",
-      "cover": "https://s.mfcdn.nl/images/poster/a/2c/a2ca5ee381ba65a739a3d1e76a6995ee@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2011
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "61l3z",
-      "title": "Winter Wedding",
-      "cover": "https://s.mfcdn.nl/images/poster/8/ba/8baa06fd4552e536ddc74b5dcbafd891@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2016
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "30wky",
-      "title": "A May Wedding",
-      "cover": "https://s.mfcdn.nl/images/poster/7/05/70517c856b88eca142e91c9cac879fb2@300.webp",
-      "category": "manhwa",
-      "rating": "erotica",
-      "status": "completed",
-      "years": {
-        "start": 2024
-      },
-      "stats": {
-        "score": 6,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "ol16z",
-      "title": "Scandalous Wedding",
-      "cover": "https://s.mfcdn.nl/images/poster/9/98/998e02291b76c0c25a70115fa3606650@300.webp",
-      "category": "manhwa",
-      "rating": "erotica",
-      "status": "completed",
-      "years": {
-        "start": 2024
-      },
-      "stats": {
-        "score": 9,
-        "rank": 9289
-      }
-    },
-    {
-      "ref": "vq1x7",
-      "title": "Wedding Surprise",
-      "cover": "https://s.mfcdn.nl/images/poster/e/82/e8221eb5012f62d664c84f418d437cab@300.webp",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2017
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "607x4",
-      "title": "Hatsukoi Moratorium",
-      "cover": "https://s.mfcdn.nl/images/poster/4/db/4db6533f413b1e61e90de45f00cf6886@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2004
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "j2048",
-      "title": "Wedding Strategy",
-      "cover": "https://s.mfcdn.nl/images/poster/2/fc/2fc0621001b1f35ae0c0e76e00a848ee@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2022
-      },
-      "stats": {
-        "score": 8.33,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "200o5",
-      "title": "Doomsday Wedding!",
-      "cover": "https://s.mfcdn.nl/images/poster/9/93/99366fc8eed7342e116af2fadc36f365@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2025
-      },
-      "stats": {
-        "score": 6.67,
-        "rank": 9208
-      }
-    },
-    {
-      "ref": "20w60",
-      "title": "Royal Wedding",
-      "cover": "https://s.mfcdn.nl/images/poster/6/11/6113905df445c20c6cc324e6d90099be@300.webp",
-      "category": "manhwa",
-      "rating": "pornographic",
-      "status": "completed",
-      "years": {
-        "start": 2024
-      },
-      "stats": {
-        "score": 6,
-        "rank": 9557
-      }
-    },
-    {
-      "ref": "oljv5",
-      "title": "Contractual Marriage Vows",
-      "cover": "https://s.mfcdn.nl/images/poster/2/22/2229c4021bc9476afe2782bd8d3bc12b@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2025
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "0q2rk",
-      "title": "Billionaire's Masked Bride",
-      "cover": "https://s.mfcdn.nl/images/poster/5/7a/57a3c0a2148f6d8da0a346f9adb36e26@300.webp",
-      "category": "manhua",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2021
-      },
-      "stats": {
-        "score": 1,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "lrrkm",
-      "title": "Warm Wedding",
-      "cover": "https://s.mfcdn.nl/images/poster/d/47/d47d4dc72ff7c531974072da96719546@300.webp",
-      "category": "manhua",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2017
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "6w7wz",
-      "title": "Wedding Peach: Young Love",
-      "cover": "https://s.mfcdn.nl/images/poster/8/e0/8e0893b1c6a7fc2436b2da7a8ce94cbf@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2004
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "59yov",
-      "title": "My Boss's Perfect Wedding",
-      "cover": "https://s.mfcdn.nl/images/poster/b/0c/b0cb3148d9133c4408f762a2db8fbd63@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2023
-      },
-      "stats": {
-        "score": 10,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "jp824",
-      "title": "Kitsch Wedding",
-      "cover": "https://s.mfcdn.nl/images/poster/b/62/b6239fc5d5f193b2830ac22c91ab3121@300.webp",
-      "category": "manhwa",
-      "rating": "erotica",
-      "status": "completed",
-      "years": {
-        "start": 2023
-      },
-      "stats": {
-        "score": 9.33,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "pjqnq",
-      "title": "My Marital Delusions!",
-      "cover": "https://s.mfcdn.nl/images/poster/7/97/797cc9e472d3f928aeda045f7ffbef8d@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2020
-      },
-      "stats": {
-        "score": 4.5,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "xjopv",
-      "title": "Tengu's Wedding",
-      "cover": "https://s.mfcdn.nl/images/poster/a/e2/ae2e3f7c1d31e7b728aa3212b1e7b50f@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2017
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "woqok",
-      "title": "Wedding Peach",
-      "cover": "https://s.mfcdn.nl/images/poster/9/12/9125fcbf28ef12f3589e9213a55a8234@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 1994
-      },
-      "stats": {
-        "score": 6,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "m2kkv",
-      "title": "Romance of Flash Wedding",
-      "cover": "https://s.mfcdn.nl/images/poster/6/5b/65b50bc8e9c6ccff8935e595481df1cd@300.webp",
-      "category": "manhua",
-      "rating": "suggestive",
-      "status": "completed",
-      "years": {
-        "start": 2018
-      },
-      "stats": {
-        "score": 6.75,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "5245j",
-      "title": "The Wedding of the Shadow Princess",
-      "cover": "https://s.mfcdn.nl/images/poster/f/06/f065876c48b7533e288e323d0e1c9448@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2017
+      "counts": {
+        "chapters": 1
       },
       "stats": {
         "rank": 0

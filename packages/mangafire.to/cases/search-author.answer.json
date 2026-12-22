@@ -10,9 +10,12 @@
       "years": {
         "start": 2023
       },
+      "counts": {
+        "chapters": 79
+      },
       "stats": {
-        "score": 9.3,
-        "rank": 26
+        "score": 9.32,
+        "rank": 29
       }
     },
     {
@@ -25,9 +28,12 @@
       "years": {
         "start": 2017
       },
+      "counts": {
+        "chapters": 120
+      },
       "stats": {
-        "score": 8.56,
-        "rank": 3575
+        "score": 8.54,
+        "rank": 4062
       }
     },
     {
@@ -39,6 +45,9 @@
       "status": "completed",
       "years": {
         "start": 2022
+      },
+      "counts": {
+        "chapters": 5
       },
       "stats": {
         "score": 9.42,
@@ -54,6 +63,9 @@
       "status": "completed",
       "years": {
         "start": 2019
+      },
+      "counts": {
+        "chapters": 3
       },
       "stats": {
         "score": 4,
@@ -84,6 +96,24 @@
         "start": 2018
       },
       "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "7k368",
+      "title": "The Warrior Maiden and the Thunder Emperor",
+      "cover": "https://s.mfcdn.nl/images/poster/5/32/532a9440b1d1859c2b26dbf884caa6c6@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "counts": {
+        "chapters": 2
+      },
+      "stats": {
+        "score": 9.33,
         "rank": 0
       }
     },

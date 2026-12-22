@@ -10,9 +10,12 @@
       "years": {
         "start": 2020
       },
+      "counts": {
+        "chapters": 214
+      },
       "stats": {
         "score": 9.63,
-        "rank": 69
+        "rank": 82
       }
     },
     {
@@ -25,9 +28,12 @@
       "years": {
         "start": 2022
       },
+      "counts": {
+        "chapters": 61
+      },
       "stats": {
-        "score": 8.98,
-        "rank": 446
+        "score": 8.99,
+        "rank": 356
       }
     },
     {
@@ -40,9 +46,12 @@
       "years": {
         "start": 2022
       },
+      "counts": {
+        "chapters": 187
+      },
       "stats": {
         "score": 9.42,
-        "rank": 53
+        "rank": 49
       }
     },
     {
@@ -55,9 +64,12 @@
       "years": {
         "start": 2022
       },
+      "counts": {
+        "chapters": 132
+      },
       "stats": {
         "score": 9.45,
-        "rank": 330
+        "rank": 278
       }
     },
     {
@@ -70,9 +82,12 @@
       "years": {
         "start": 2021
       },
+      "counts": {
+        "chapters": 139
+      },
       "stats": {
-        "score": 9.63,
-        "rank": 309
+        "score": 9.66,
+        "rank": 230
       }
     },
     {
@@ -85,9 +100,12 @@
       "years": {
         "start": 2023
       },
+      "counts": {
+        "chapters": 79
+      },
       "stats": {
-        "score": 9.3,
-        "rank": 26
+        "score": 9.32,
+        "rank": 29
       }
     },
     {
@@ -100,9 +118,12 @@
       "years": {
         "start": 2020
       },
+      "counts": {
+        "chapters": 232
+      },
       "stats": {
-        "score": 9.6,
-        "rank": 75
+        "score": 9.59,
+        "rank": 77
       }
     },
     {
@@ -115,9 +136,12 @@
       "years": {
         "start": 2024
       },
+      "counts": {
+        "chapters": 132
+      },
       "stats": {
-        "score": 9.31,
-        "rank": 539
+        "score": 9.26,
+        "rank": 346
       }
     },
     {
@@ -130,9 +154,12 @@
       "years": {
         "start": 2022
       },
+      "counts": {
+        "chapters": 114
+      },
       "stats": {
-        "score": 9.41,
-        "rank": 433
+        "score": 9.31,
+        "rank": 379
       }
     },
     {
@@ -145,9 +172,12 @@
       "years": {
         "start": 2019
       },
+      "counts": {
+        "chapters": 77
+      },
       "stats": {
-        "score": 9.7,
-        "rank": 907
+        "score": 9.72,
+        "rank": 959
       }
     },
     {
@@ -160,9 +190,12 @@
       "years": {
         "start": 2020
       },
+      "counts": {
+        "chapters": 171
+      },
       "stats": {
-        "score": 9.44,
-        "rank": 658
+        "score": 9.46,
+        "rank": 680
       }
     },
     {
@@ -175,9 +208,12 @@
       "years": {
         "start": 2022
       },
+      "counts": {
+        "chapters": 138
+      },
       "stats": {
-        "score": 9.26,
-        "rank": 384
+        "score": 9.3,
+        "rank": 283
       }
     },
     {
@@ -190,24 +226,12 @@
       "years": {
         "start": 2021
       },
-      "stats": {
-        "score": 9.21,
-        "rank": 1202
-      }
-    },
-    {
-      "ref": "3ryl2",
-      "title": "Villainess Level 99: I May Be the Hidden Boss but I'm Not the Demon Lord",
-      "cover": "https://s.mfcdn.nl/images/poster/b/28/b28450fbf861e0c9ade31e1b661dbaa1@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2020
+      "counts": {
+        "chapters": 102
       },
       "stats": {
-        "score": 9.11,
-        "rank": 3733
+        "score": 9.21,
+        "rank": 1410
       }
     },
     {
@@ -220,9 +244,30 @@
       "years": {
         "start": 2022
       },
+      "counts": {
+        "chapters": 142
+      },
       "stats": {
-        "score": 9.33,
-        "rank": 755
+        "score": 9.31,
+        "rank": 613
+      }
+    },
+    {
+      "ref": "3ryl2",
+      "title": "Villainess Level 99: I May Be the Hidden Boss but I'm Not the Demon Lord",
+      "cover": "https://s.mfcdn.nl/images/poster/b/28/b28450fbf861e0c9ade31e1b661dbaa1@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2020
+      },
+      "counts": {
+        "chapters": 26
+      },
+      "stats": {
+        "score": 9.11,
+        "rank": 3993
       }
     },
     {
@@ -235,24 +280,12 @@
       "years": {
         "start": 2018
       },
-      "stats": {
-        "score": 9.23,
-        "rank": 2050
-      }
-    },
-    {
-      "ref": "yq6vj",
-      "title": "The Remarried Empress",
-      "cover": "https://s.mfcdn.nl/images/poster/7/bf/7bf7b4c2cd1aba66351ba56fc129c8b6@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2019
+      "counts": {
+        "chapters": 74
       },
       "stats": {
-        "score": 8.82,
-        "rank": 8
+        "score": 9.3,
+        "rank": 1315
       }
     },
     {
@@ -265,9 +298,30 @@
       "years": {
         "start": 2020
       },
+      "counts": {
+        "chapters": 230
+      },
       "stats": {
-        "score": 8.94,
-        "rank": 636
+        "score": 8.97,
+        "rank": 638
+      }
+    },
+    {
+      "ref": "yq6vj",
+      "title": "The Remarried Empress",
+      "cover": "https://s.mfcdn.nl/images/poster/7/bf/7bf7b4c2cd1aba66351ba56fc129c8b6@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2019
+      },
+      "counts": {
+        "chapters": 253
+      },
+      "stats": {
+        "score": 8.69,
+        "rank": 27
       }
     },
     {
@@ -280,9 +334,12 @@
       "years": {
         "start": 2021
       },
+      "counts": {
+        "chapters": 124
+      },
       "stats": {
-        "score": 9.5,
-        "rank": 1004
+        "score": 9.51,
+        "rank": 1167
       }
     },
     {
@@ -295,9 +352,12 @@
       "years": {
         "start": 2023
       },
+      "counts": {
+        "chapters": 69
+      },
       "stats": {
-        "score": 9.36,
-        "rank": 970
+        "score": 9.33,
+        "rank": 883
       }
     },
     {
@@ -310,9 +370,12 @@
       "years": {
         "start": 2021
       },
+      "counts": {
+        "chapters": 193
+      },
       "stats": {
-        "score": 8.73,
-        "rank": 1123
+        "score": 8.63,
+        "rank": 1295
       }
     },
     {
@@ -325,24 +388,12 @@
       "years": {
         "start": 2022
       },
-      "stats": {
-        "score": 8.44,
-        "rank": 1027
-      }
-    },
-    {
-      "ref": "rj2lq",
-      "title": "Unholy Blood",
-      "cover": "https://s.mfcdn.nl/images/poster/5/60/5607bffb57cfe00b362a710b3d08e3f4@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2020
+      "counts": {
+        "chapters": 121
       },
       "stats": {
-        "score": 9.04,
-        "rank": 2813
+        "score": 8.45,
+        "rank": 1257
       }
     },
     {
@@ -355,9 +406,30 @@
       "years": {
         "start": 2023
       },
+      "counts": {
+        "chapters": 116
+      },
       "stats": {
-        "score": 8.95,
-        "rank": 348
+        "score": 9,
+        "rank": 321
+      }
+    },
+    {
+      "ref": "rj2lq",
+      "title": "Unholy Blood",
+      "cover": "https://s.mfcdn.nl/images/poster/5/60/5607bffb57cfe00b362a710b3d08e3f4@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2020
+      },
+      "counts": {
+        "chapters": 93
+      },
+      "stats": {
+        "score": 9.07,
+        "rank": 2659
       }
     },
     {
@@ -370,9 +442,12 @@
       "years": {
         "start": 2020
       },
+      "counts": {
+        "chapters": 265
+      },
       "stats": {
-        "score": 8.1,
-        "rank": 1472
+        "score": 8.04,
+        "rank": 1706
       }
     },
     {
@@ -385,9 +460,12 @@
       "years": {
         "start": 2019
       },
+      "counts": {
+        "chapters": 64
+      },
       "stats": {
-        "score": 9.19,
-        "rank": 3175
+        "score": 9.17,
+        "rank": 3357
       }
     },
     {
@@ -400,24 +478,12 @@
       "years": {
         "start": 2025
       },
-      "stats": {
-        "score": 9.36,
-        "rank": 1583
-      }
-    },
-    {
-      "ref": "rly6y",
-      "title": "Within The Villainess",
-      "cover": "https://s.mfcdn.nl/images/poster/1/76/1768552b2347b2747ca9403e3b87ab59@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2021
+      "counts": {
+        "chapters": 475
       },
       "stats": {
-        "score": 9.64,
-        "rank": 2390
+        "score": 9.33,
+        "rank": 1456
       }
     },
     {
@@ -430,24 +496,30 @@
       "years": {
         "start": 2021
       },
+      "counts": {
+        "chapters": 50
+      },
       "stats": {
-        "score": 9.7,
-        "rank": 801
+        "score": 9.63,
+        "rank": 731
       }
     },
     {
-      "ref": "1njov",
-      "title": "Positively Yours",
-      "cover": "https://s.mfcdn.nl/images/poster/9/6f/96f516fe1256e4be32625583bf7be593@300.webp",
-      "category": "manhwa",
+      "ref": "rly6y",
+      "title": "Within The Villainess",
+      "cover": "https://s.mfcdn.nl/images/poster/1/76/1768552b2347b2747ca9403e3b87ab59@300.webp",
+      "category": "manga",
       "rating": "safe",
       "status": "completed",
       "years": {
-        "start": 2020
+        "start": 2021
+      },
+      "counts": {
+        "chapters": 28
       },
       "stats": {
-        "score": 9.2,
-        "rank": 615
+        "score": 9.59,
+        "rank": 2671
       }
     },
     {
@@ -460,293 +532,12 @@
       "years": {
         "start": 2020
       },
+      "counts": {
+        "chapters": 37
+      },
       "stats": {
         "score": 9.65,
-        "rank": 1054
-      }
-    },
-    {
-      "ref": "42pnk",
-      "title": "Love by Mistake",
-      "cover": "https://s.mfcdn.nl/images/poster/b/8f/b8fa0f06cd694c52070c76087e9ecf43@300.webp",
-      "category": "manhua",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2024
-      },
-      "stats": {
-        "score": 9.6,
-        "rank": 416
-      }
-    },
-    {
-      "ref": "yvqy0",
-      "title": "Mother's Contract Marriage",
-      "cover": "https://s.mfcdn.nl/images/poster/2/13/21326a5fad18200210524d4045daa29c@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2022
-      },
-      "stats": {
-        "score": 9.68,
-        "rank": 989
-      }
-    },
-    {
-      "ref": "29240",
-      "title": "Charming the Duke of the North",
-      "cover": "https://s.mfcdn.nl/images/poster/9/2d/92d62e60c4b24a025c38c6c2020c4006@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2022
-      },
-      "stats": {
-        "score": 9.03,
-        "rank": 2201
-      }
-    },
-    {
-      "ref": "z12k2",
-      "title": "I Married the Male Lead's Dad",
-      "cover": "https://s.mfcdn.nl/images/poster/6/c4/6c4844cd6d12ca274caffc345f0bfcdb@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2020
-      },
-      "stats": {
-        "score": 9.13,
-        "rank": 831
-      }
-    },
-    {
-      "ref": "6l3p0",
-      "title": "I Failed to Oust the Villain!",
-      "cover": "https://s.mfcdn.nl/images/poster/1/49/149a4f44ebaf4e8a265af54f95fa35fc@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2022
-      },
-      "stats": {
-        "score": 8.68,
-        "rank": 873
-      }
-    },
-    {
-      "ref": "zxql2",
-      "title": "Iseop's Romance",
-      "cover": "https://s.mfcdn.nl/images/poster/5/29/5299cfcc30f21d38e54fb1f03a5c9822@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2023
-      },
-      "stats": {
-        "score": 9.61,
-        "rank": 1312
-      }
-    },
-    {
-      "ref": "37jq2",
-      "title": "For My Derelict Favorite",
-      "cover": "https://s.mfcdn.nl/images/poster/f/54/f54b4d47b7f8dc9724a6be979acec2ca@300.webp",
-      "category": "manhwa",
-      "rating": "suggestive",
-      "status": "completed",
-      "years": {
-        "start": 2022
-      },
-      "stats": {
-        "score": 9.4,
-        "rank": 747
-      }
-    },
-    {
-      "ref": "rj5wn",
-      "title": "Daytime Star",
-      "cover": "https://s.mfcdn.nl/images/poster/7/e1/7e1b8df3ad993a78563972e408cdd62f@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2021
-      },
-      "stats": {
-        "score": 9.58,
-        "rank": 1149
-      }
-    },
-    {
-      "ref": "4189o",
-      "title": "My Possession Became a Ghost Story",
-      "cover": "https://s.mfcdn.nl/images/poster/a/f0/af02c59b26c9febb6909167014e759e1@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "hiatus",
-      "years": {
-        "start": 2026
-      },
-      "stats": {
-        "score": 9.54,
-        "rank": 1053
-      }
-    },
-    {
-      "ref": "rl10m",
-      "title": "The Crimson Lady",
-      "cover": "https://s.mfcdn.nl/images/poster/7/e5/7e5eebf864425427811424bf1bca4942@300.webp",
-      "category": "manhwa",
-      "rating": "suggestive",
-      "status": "completed",
-      "years": {
-        "start": 2022
-      },
-      "stats": {
-        "score": 9.17,
-        "rank": 1919
-      }
-    },
-    {
-      "ref": "xvoxz",
-      "title": "The Age of Arrogance",
-      "cover": "https://s.mfcdn.nl/images/poster/c/bc/cbc9dc1343cd2de0ba4c89b6ba6752cd@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2023
-      },
-      "stats": {
-        "score": 9.19,
-        "rank": 1729
-      }
-    },
-    {
-      "ref": "vvp94",
-      "title": "Another Typical Fantasy Romance",
-      "cover": "https://s.mfcdn.nl/images/poster/f/88/f88bba9e9f88c10856063ab28b861b89@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2021
-      },
-      "stats": {
-        "score": 9.7,
-        "rank": 614
-      }
-    },
-    {
-      "ref": "301q8",
-      "title": "Why the Villainess Wields the Sword",
-      "cover": "https://s.mfcdn.nl/images/poster/9/af/9af80d7ba77e2495606bcfd59fe2af18@300.webp",
-      "category": "manhwa",
-      "rating": "suggestive",
-      "status": "ongoing",
-      "years": {
-        "start": 2025
-      },
-      "stats": {
-        "score": 8.91,
-        "rank": 733
-      }
-    },
-    {
-      "ref": "npm1j",
-      "title": "My Older Sister's Friend is Annoying",
-      "cover": "https://s.mfcdn.nl/images/poster/d/87/d87a05bed6b51adeb655c99004e873bc@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2021
-      },
-      "stats": {
-        "score": 8.89,
-        "rank": 1996
-      }
-    },
-    {
-      "ref": "pr0k6",
-      "title": "I'll Become a Villainess Who Goes Down in History: It Seems Turning into a High-Born Baddie Makes the Prince All the More Lovestruck",
-      "cover": "https://s.mfcdn.nl/images/poster/a/d3/ad307f3353e930aef4493d8fa601af02@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2020
-      },
-      "stats": {
-        "score": 8.82,
-        "rank": 5336
-      }
-    },
-    {
-      "ref": "l36xz",
-      "title": "How Do We Relationship?",
-      "cover": "https://s.mfcdn.nl/images/poster/2/e5/2e571aab2c158986b7a11ed9d201290b@300.webp",
-      "category": "manga",
-      "rating": "suggestive",
-      "years": {
-        "start": 2018
-      },
-      "stats": {
-        "score": 9.57,
-        "rank": 675
-      }
-    },
-    {
-      "ref": "0r2k9",
-      "title": "The Taming of the Tyrant",
-      "cover": "https://s.mfcdn.nl/images/poster/e/68/e684db7ab043f87cf5d0dfa912fc6b53@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2021
-      },
-      "stats": {
-        "score": 9.19,
-        "rank": 1968
-      }
-    },
-    {
-      "ref": "52ow9",
-      "title": "My Senpai is Annoying",
-      "cover": "https://s.mfcdn.nl/images/poster/4/68/468cd3d19d3d7aff2b112d649bfa5f80@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2017
-      },
-      "stats": {
-        "score": 8.85,
-        "rank": 1299
-      }
-    },
-    {
-      "ref": "5233q",
-      "title": "Cassmire: The Loyal Sword",
-      "cover": "https://s.mfcdn.nl/images/poster/c/57/c57ec47eb1ef5a5d2a6b266ec52365f6@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2022
-      },
-      "stats": {
-        "score": 7.71,
-        "rank": 1595
+        "rank": 908
       }
     }
   ],

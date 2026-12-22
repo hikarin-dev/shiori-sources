@@ -5,17 +5,17 @@
     "value": {
       "path": "/titles",
       "params": {
-        "authors": [
-          "146486"
+        "artists": [
+          "292507"
         ],
         "order": {
-          "views_total": "desc"
+          "views_7d": "desc"
         },
         "languages": [
           "en"
         ],
         "page": 1,
-        "limit": 50
+        "limit": 30
       }
     }
   },
@@ -34,8 +34,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@100.webp"
             },
-            "rank": 26,
-            "rated_avg": 9.3,
+            "rank": 29,
+            "rated_avg": 9.32,
             "slug": "firefly-wedding",
             "status": "finished",
             "title": "Firefly Wedding",
@@ -53,8 +53,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/f/5e/f5e7fbcdcc547bb6c6e5caf5cce2a1ea@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/f/5e/f5e7fbcdcc547bb6c6e5caf5cce2a1ea@100.webp"
             },
-            "rank": 3575,
-            "rated_avg": 8.56,
+            "rank": 4062,
+            "rated_avg": 8.54,
             "slug": "puromisu-shinderera",
             "status": "finished",
             "title": "Promise Cinderella",
@@ -63,23 +63,23 @@
             "year": 2017
           },
           {
-            "chapter_updated_at": 1679076661,
+            "chapter_updated_at": 1797544801,
             "content_rating": "safe",
-            "id": "qk51v",
-            "latest_chapter": 5,
+            "id": "7k368",
+            "latest_chapter": 2,
             "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/6/c5/6c5329e234a42ff22b5b41ee34c6d0d1.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/6/c5/6c5329e234a42ff22b5b41ee34c6d0d1@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/6/c5/6c5329e234a42ff22b5b41ee34c6d0d1@100.webp"
+              "large": "https://s.mfcdn.nl/images/poster/5/32/532a9440b1d1859c2b26dbf884caa6c6.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/32/532a9440b1d1859c2b26dbf884caa6c6@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/32/532a9440b1d1859c2b26dbf884caa6c6@100.webp"
             },
             "rank": 0,
-            "rated_avg": 9.42,
-            "slug": "just-a-few-wordss",
-            "status": "finished",
-            "title": "Just a Few Words",
+            "rated_avg": 9.33,
+            "slug": "the-warrior-maiden-the-thunder-emperor",
+            "status": "releasing",
+            "title": "The Warrior Maiden and the Thunder Emperor",
             "type": "manga",
-            "url": "/title/qk51v-just-a-few-wordss",
-            "year": 2022
+            "url": "/title/7k368-the-warrior-maiden-the-thunder-emperor",
+            "year": 2026
           },
           {
             "chapter_updated_at": 1711262992,
@@ -101,25 +101,6 @@
             "year": 2019
           },
           {
-            "chapter_updated_at": 1711452601,
-            "content_rating": "safe",
-            "id": "mq5k8",
-            "latest_chapter": 0,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/4/f5/4f506779636eb01cd8cccc7b19b1d3c1.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/4/f5/4f506779636eb01cd8cccc7b19b1d3c1@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/4/f5/4f506779636eb01cd8cccc7b19b1d3c1@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 10,
-            "slug": "tsundere-orihimee",
-            "status": "finished",
-            "title": "Tsundere Orihime",
-            "type": "other",
-            "url": "/title/mq5k8-tsundere-orihimee",
-            "year": 2018
-          },
-          {
             "chapter_updated_at": 1681995865,
             "content_rating": "safe",
             "id": "xvrwz",
@@ -136,6 +117,25 @@
             "title": "Good Couple Day",
             "type": "other",
             "url": "/title/xvrwz-good-couple-dayy",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1711452601,
+            "content_rating": "safe",
+            "id": "mq5k8",
+            "latest_chapter": 0,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/f5/4f506779636eb01cd8cccc7b19b1d3c1.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/f5/4f506779636eb01cd8cccc7b19b1d3c1@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/f5/4f506779636eb01cd8cccc7b19b1d3c1@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "tsundere-orihimee",
+            "status": "finished",
+            "title": "Tsundere Orihime",
+            "type": "other",
+            "url": "/title/mq5k8-tsundere-orihimee",
             "year": 2018
           },
           {
@@ -160,7 +160,7 @@
         ],
         "meta": {
           "has_more": false,
-          "limit": 50,
+          "limit": 30,
           "page": 1
         }
       },
@@ -168,5 +168,5 @@
       "type": "application/octet-stream"
     }
   },
-  "at": "2026-12-12T04:02:43.303Z"
+  "at": "2026-12-22T02:57:12.206Z"
 }

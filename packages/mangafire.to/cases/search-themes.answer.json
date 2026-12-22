@@ -1,21 +1,6 @@
 {
   "items": [
     {
-      "ref": "6xq0",
-      "title": ":REverSAL",
-      "cover": "https://s.mfcdn.nl/images/poster/f/e4/fe420f159e54c94b6c333d3b9be2935e@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2011
-      },
-      "stats": {
-        "score": 6,
-        "rank": 0
-      }
-    },
-    {
       "ref": "808lq",
       "title": "#ImLookingForZombies",
       "cover": "https://s.mfcdn.nl/images/poster/b/f3/bf3eea7664986ef24556bc43fe3dcb0f@300.webp",
@@ -25,9 +10,12 @@
       "years": {
         "start": 2022
       },
+      "counts": {
+        "chapters": 18
+      },
       "stats": {
         "score": 7.4,
-        "rank": 8272
+        "rank": 8807
       }
     },
     {
@@ -39,6 +27,9 @@
       "status": "completed",
       "years": {
         "start": 2017
+      },
+      "counts": {
+        "chapters": 3
       },
       "stats": {
         "rank": 0
@@ -54,8 +45,29 @@
       "years": {
         "start": 2016
       },
+      "counts": {
+        "chapters": 8
+      },
       "stats": {
         "score": 7,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "6xq0",
+      "title": ":REverSAL",
+      "cover": "https://s.mfcdn.nl/images/poster/f/e4/fe420f159e54c94b6c333d3b9be2935e@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2011
+      },
+      "counts": {
+        "chapters": 19
+      },
+      "stats": {
+        "score": 6,
         "rank": 0
       }
     },
@@ -69,8 +81,11 @@
       "years": {
         "start": 2020
       },
+      "counts": {
+        "chapters": 65
+      },
       "stats": {
-        "score": 7.43,
+        "score": 5,
         "rank": 0
       }
     },
@@ -84,8 +99,11 @@
       "years": {
         "start": 2017
       },
+      "counts": {
+        "chapters": 46
+      },
       "stats": {
-        "score": 9.33,
+        "score": 8.75,
         "rank": 0
       }
     },
@@ -112,6 +130,9 @@
       "years": {
         "start": 2020
       },
+      "counts": {
+        "chapters": 24
+      },
       "stats": {
         "score": 6,
         "rank": 0
@@ -127,9 +148,12 @@
       "years": {
         "start": 2017
       },
+      "counts": {
+        "chapters": 171
+      },
       "stats": {
         "score": 7,
-        "rank": 9716
+        "rank": 0
       }
     },
     {
@@ -137,6 +161,7 @@
       "title": "A Pro Maid Even as a Zombie",
       "cover": "https://s.mfcdn.nl/images/poster/2/cf/2cf75428e5107944cb15381bc150e863@300.webp",
       "rating": "safe",
+      "status": "completed",
       "years": {
         "start": 2021
       },
@@ -168,6 +193,9 @@
       "years": {
         "start": 2019
       },
+      "counts": {
+        "chapters": 57
+      },
       "stats": {
         "score": 9.25,
         "rank": 0
@@ -182,6 +210,9 @@
       "status": "completed",
       "years": {
         "start": 2020
+      },
+      "counts": {
+        "chapters": 7
       },
       "stats": {
         "score": 6.38,
@@ -198,6 +229,9 @@
       "years": {
         "start": 2003
       },
+      "counts": {
+        "chapters": 24
+      },
       "stats": {
         "score": 7.75,
         "rank": 0
@@ -213,6 +247,9 @@
       "years": {
         "start": 2015
       },
+      "counts": {
+        "chapters": 26
+      },
       "stats": {
         "rank": 0
       }
@@ -226,23 +263,11 @@
       "years": {
         "start": 2024
       },
-      "stats": {
-        "score": 9.67,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "4v7o",
-      "title": "Afterlife Jaunte",
-      "cover": "https://s.mfcdn.nl/images/poster/8/0e/80e56fc67f54b4305fc915122f8a94f9@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2010
+      "counts": {
+        "chapters": 33
       },
       "stats": {
-        "score": 9.33,
+        "score": 9.67,
         "rank": 0
       }
     },
@@ -255,6 +280,9 @@
       "status": "completed",
       "years": {
         "start": 2017
+      },
+      "counts": {
+        "chapters": 9
       },
       "stats": {
         "score": 5,
@@ -271,9 +299,12 @@
       "years": {
         "start": 2009
       },
+      "counts": {
+        "chapters": 130
+      },
       "stats": {
         "score": 10,
-        "rank": 5583
+        "rank": 6819
       }
     },
     {
@@ -285,6 +316,9 @@
       "status": "ongoing",
       "years": {
         "start": 2023
+      },
+      "counts": {
+        "chapters": 32
       },
       "stats": {
         "score": 8.67,
@@ -301,9 +335,12 @@
       "years": {
         "start": 2021
       },
+      "counts": {
+        "chapters": 118
+      },
       "stats": {
         "score": 9.5,
-        "rank": 6833
+        "rank": 8874
       }
     },
     {
@@ -315,6 +352,9 @@
       "status": "completed",
       "years": {
         "start": 2018
+      },
+      "counts": {
+        "chapters": 20
       },
       "stats": {
         "score": 1,
@@ -331,7 +371,11 @@
       "years": {
         "start": 2021
       },
+      "counts": {
+        "chapters": 35
+      },
       "stats": {
+        "score": 10,
         "rank": 0
       }
     },
@@ -344,6 +388,9 @@
       "status": "completed",
       "years": {
         "start": 2022
+      },
+      "counts": {
+        "chapters": 43
       },
       "stats": {
         "score": 10,
@@ -360,9 +407,12 @@
       "years": {
         "start": 2018
       },
+      "counts": {
+        "chapters": 664
+      },
       "stats": {
-        "score": 8.27,
-        "rank": 3086
+        "score": 10,
+        "rank": 3148
       }
     },
     {
@@ -375,9 +425,12 @@
       "years": {
         "start": 2025
       },
+      "counts": {
+        "chapters": 75
+      },
       "stats": {
-        "score": 5,
-        "rank": 0
+        "score": 6.25,
+        "rank": 7791
       }
     },
     {
@@ -390,9 +443,12 @@
       "years": {
         "start": 1994
       },
+      "counts": {
+        "chapters": 100
+      },
       "stats": {
         "score": 6.75,
-        "rank": 0
+        "rank": 9897
       }
     },
     {
@@ -405,9 +461,12 @@
       "years": {
         "start": 2023
       },
+      "counts": {
+        "chapters": 138
+      },
       "stats": {
-        "score": 9.22,
-        "rank": 924
+        "score": 9.3,
+        "rank": 1396
       }
     },
     {
@@ -419,6 +478,9 @@
       "status": "completed",
       "years": {
         "start": 2018
+      },
+      "counts": {
+        "chapters": 13
       },
       "stats": {
         "score": 9.67,
@@ -435,6 +497,9 @@
       "years": {
         "start": 2023
       },
+      "counts": {
+        "chapters": 27
+      },
       "stats": {
         "score": 6.8,
         "rank": 0
@@ -450,277 +515,12 @@
       "years": {
         "start": 2019
       },
+      "counts": {
+        "chapters": 472
+      },
       "stats": {
         "score": 6.24,
-        "rank": 3281
-      }
-    },
-    {
-      "ref": "91ox",
-      "title": "Arthur Pyuty the Night Witch",
-      "cover": "https://s.mfcdn.nl/images/poster/d/10/d1033ffd6e834e7356257482e868b0ed@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2009
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "52yj0",
-      "title": "Assault Girls After School",
-      "cover": "https://s.mfcdn.nl/images/poster/f/b3/fb3a95a0d1a187cc667ceb639ea57891@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2015
-      },
-      "stats": {
-        "score": 9,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "801qy",
-      "title": "B's-LOVEY Anthology: BL of the Dead",
-      "cover": "https://s.mfcdn.nl/images/poster/5/52/552e37d6d8c5231fe9915b82d016b7b9@300.webp",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2016
-      },
-      "stats": {
-        "score": 9,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "52n09",
-      "title": "Baegopeun Jadeurui Dosi",
-      "cover": "https://s.mfcdn.nl/images/poster/c/76/c76a2fa59f89f95d47b2091dc65014f9@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2018
-      },
-      "stats": {
-        "score": 8,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "mv2jz",
-      "title": "Bandit King",
-      "cover": "https://s.mfcdn.nl/images/poster/6/1c/61ce713d1d202f2151d3c53a482f2154@300.webp",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2021
-      },
-      "stats": {
-        "score": 10,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "z59z2",
-      "title": "BanG Dream! - THE SOMEDAY EVENING POST (doujinshi)",
-      "cover": "https://s.mfcdn.nl/images/poster/9/b2/9b23f0b9626d7a73917eb2ae155c6d41@300.webp",
-      "rating": "safe",
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "6vky7",
-      "title": "Beautiful Demise",
-      "cover": "https://s.mfcdn.nl/images/poster/a/ff/afff6b75f8b217674dea07dc273448df@300.webp",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2017
-      },
-      "stats": {
-        "score": 7.5,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "wooq4",
-      "title": "Become a Zombie",
-      "cover": "https://s.mfcdn.nl/images/poster/a/c8/ac8c23b67ab863499e24559c9e9b87ed@300.webp",
-      "rating": "safe",
-      "status": "completed",
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "2p280",
-      "title": "Believe My Sign",
-      "cover": "https://s.mfcdn.nl/images/poster/a/a2/aa2bdcf7a429a61ea7c9802107a02492@300.webp",
-      "category": "manhwa",
-      "rating": "erotica",
-      "status": "completed",
-      "years": {
-        "start": 2022
-      },
-      "stats": {
-        "score": 9,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "vv844",
-      "title": "Beyond the Bad Dream...",
-      "cover": "https://s.mfcdn.nl/images/poster/7/40/74039e50fca9d50db7c121481b380e7f@300.webp",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2009
-      },
-      "stats": {
-        "score": 7,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "831q",
-      "title": "Biohazard Umbrella Chronicles - Prelude to Destruction",
-      "cover": "https://s.mfcdn.nl/images/poster/f/29/f290f99784f2ee6bcdcc00ebc406fb96@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2007
-      },
-      "stats": {
-        "score": 10,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "60o0",
-      "title": "Biomega",
-      "cover": "https://s.mfcdn.nl/images/poster/f/43/f43cb77a6262eff7ce21f1e404083573@300.webp",
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "completed",
-      "years": {
-        "start": 2004
-      },
-      "stats": {
-        "score": 7.91,
-        "rank": 8092
-      }
-    },
-    {
-      "ref": "yy9z",
-      "title": "Black Street",
-      "cover": "https://s.mfcdn.nl/images/poster/1/59/15999d94eff252f0aa6015778bc03016@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2014
-      },
-      "stats": {
-        "score": 9,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "0m75",
-      "title": "Blaster Knuckle",
-      "cover": "https://s.mfcdn.nl/images/poster/d/b5/db55eac65979313173fa28dd5aca5546@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 1992
-      },
-      "stats": {
-        "score": 9,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "wpl",
-      "title": "Blood Lad",
-      "cover": "https://s.mfcdn.nl/images/poster/5/4c/54c543609b20348e0e73138083aca4ee@300.webp",
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "completed",
-      "years": {
-        "start": 2009
-      },
-      "stats": {
-        "score": 8.25,
-        "rank": 9370
-      }
-    },
-    {
-      "ref": "wwv1l",
-      "title": "Blood-C: Demonic Moonlight",
-      "cover": "https://s.mfcdn.nl/images/poster/d/83/d838aa8842527af67c053f251bf6ee19@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2011
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "m2p1x",
-      "title": "Bloody Delinquent Girl Chainsaw",
-      "cover": "https://s.mfcdn.nl/images/poster/d/fe/dfe6a1fe2f8fb40a0bdb949c0f8d989e@300.webp",
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "completed",
-      "years": {
-        "start": 2009
-      },
-      "stats": {
-        "score": 7,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "kwyk9",
-      "title": "Bloody Delinquent Girl Chainsaw: Reflesh",
-      "cover": "https://s.mfcdn.nl/images/poster/1/3c/13cf8f13f25cfb6b425662e07e76df27@300.webp",
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "completed",
-      "years": {
-        "start": 2018
-      },
-      "stats": {
-        "score": 2,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "kl6",
-      "title": "Blue Exorcist",
-      "cover": "https://s.mfcdn.nl/images/poster/7/06/706e4ad3469895e7cfcd8c6bce6736f7@300.webp",
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "ongoing",
-      "years": {
-        "start": 2009
-      },
-      "stats": {
-        "score": 9.19,
-        "rank": 980
+        "rank": 3733
       }
     }
   ],

@@ -1,0 +1,618 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/titles",
+      "params": {
+        "genres_in": [
+          "26"
+        ],
+        "genres_ex": [
+          "268930"
+        ],
+        "demographics": [
+          "268919"
+        ],
+        "year_from": 2015,
+        "min_chap": 20,
+        "genres_mode": "and",
+        "order": {
+          "follows_total": "desc"
+        },
+        "languages": [
+          "en"
+        ],
+        "page": 1,
+        "limit": 30
+      }
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": [
+          {
+            "chapter_updated_at": 1786924893,
+            "content_rating": "safe",
+            "id": "jp324",
+            "latest_chapter": 214,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/21/b2181cd73a3eb6f50a45e87a81947026.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/21/b2181cd73a3eb6f50a45e87a81947026@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/21/b2181cd73a3eb6f50a45e87a81947026@100.webp"
+            },
+            "rank": 82,
+            "rated_avg": 9.63,
+            "slug": "villains-are-destined-to-die",
+            "status": "on_hiatus",
+            "title": "Villains Are Destined to Die",
+            "type": "manhwa",
+            "url": "/title/jp324-villains-are-destined-to-die",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1797571210,
+            "content_rating": "safe",
+            "id": "k3w66",
+            "latest_chapter": 61,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/a6/ca621d925392da3ab3f9b46d90ceff11.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/a6/ca621d925392da3ab3f9b46d90ceff11@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/a6/ca621d925392da3ab3f9b46d90ceff11@100.webp"
+            },
+            "rank": 356,
+            "rated_avg": 8.99,
+            "slug": "kusunokis-flunking-her-high-school-glow-up",
+            "status": "releasing",
+            "title": "Kusunoki's Flunking Her High School Glow-Up",
+            "type": "manga",
+            "url": "/title/k3w66-kusunokis-flunking-her-high-school-glow-up",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1794738097,
+            "content_rating": "safe",
+            "id": "2onw2",
+            "latest_chapter": 187,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/9b/a9b11226e6775b0e2a428fa25baf718e.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/9b/a9b11226e6775b0e2a428fa25baf718e@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/9b/a9b11226e6775b0e2a428fa25baf718e@100.webp"
+            },
+            "rank": 49,
+            "rated_avg": 9.42,
+            "slug": "the-guy-she-was-interested-in-wasnt-a-guy-at-alll",
+            "status": "releasing",
+            "title": "The Guy She Was Interested in Wasn't a Guy at All",
+            "type": "manga",
+            "url": "/title/2onw2-the-guy-she-was-interested-in-wasnt-a-guy-at-alll",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1783305083,
+            "content_rating": "safe",
+            "id": "jvvnn",
+            "latest_chapter": 132.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/38/f38ad61dbea1efa060b62b62f0feba24.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/38/f38ad61dbea1efa060b62b62f0feba24@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/38/f38ad61dbea1efa060b62b62f0feba24@100.webp"
+            },
+            "rank": 278,
+            "rated_avg": 9.45,
+            "slug": "maybe-meant-to-bee",
+            "status": "finished",
+            "title": "Maybe Meant to Be",
+            "type": "manhwa",
+            "url": "/title/jvvnn-maybe-meant-to-bee",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1797688800,
+            "content_rating": "safe",
+            "id": "xj93q",
+            "latest_chapter": 139,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/da/0daa3a422c91d0ffac157729cd268a02.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/da/0daa3a422c91d0ffac157729cd268a02@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/da/0daa3a422c91d0ffac157729cd268a02@100.webp"
+            },
+            "rank": 230,
+            "rated_avg": 9.66,
+            "slug": "how-to-win-my-husband-over",
+            "status": "on_hiatus",
+            "title": "How to Win My Husband Over",
+            "type": "manhwa",
+            "url": "/title/xj93q-how-to-win-my-husband-over",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1796177715,
+            "content_rating": "suggestive",
+            "id": "29rn4",
+            "latest_chapter": 79.6,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@100.webp"
+            },
+            "rank": 29,
+            "rated_avg": 9.32,
+            "slug": "firefly-wedding",
+            "status": "finished",
+            "title": "Firefly Wedding",
+            "type": "manga",
+            "url": "/title/29rn4-firefly-wedding",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1787259602,
+            "content_rating": "safe",
+            "id": "2oxp4",
+            "latest_chapter": 232,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/4e/b4e162548b7011cb6a4fb0dd18b1b1fd.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/4e/b4e162548b7011cb6a4fb0dd18b1b1fd@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/4e/b4e162548b7011cb6a4fb0dd18b1b1fd@100.webp"
+            },
+            "rank": 77,
+            "rated_avg": 9.59,
+            "slug": "jeomuneun-hae-silin-nunn",
+            "status": "finished",
+            "title": "The Spark in Your Eyes",
+            "type": "manhwa",
+            "url": "/title/2oxp4-jeomuneun-hae-silin-nunn",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1797811370,
+            "content_rating": "pornographic",
+            "id": "8x9wn",
+            "latest_chapter": 132,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/3f/63f3377397a15ddd1aff163bed2bdcac.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/3f/63f3377397a15ddd1aff163bed2bdcac@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/3f/63f3377397a15ddd1aff163bed2bdcac@100.webp"
+            },
+            "rank": 346,
+            "rated_avg": 9.26,
+            "slug": "tears-over-withered-flowerss",
+            "status": "releasing",
+            "title": "Tears on a Withered Flower",
+            "type": "manhwa",
+            "url": "/title/8x9wn-tears-over-withered-flowerss",
+            "year": 2024
+          },
+          {
+            "chapter_updated_at": 1797606000,
+            "content_rating": "safe",
+            "id": "m2z6v",
+            "latest_chapter": 114,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/73/1732e751b221a05ae45adfdb4db6d210.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/73/1732e751b221a05ae45adfdb4db6d210@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/73/1732e751b221a05ae45adfdb4db6d210@100.webp"
+            },
+            "rank": 379,
+            "rated_avg": 9.31,
+            "slug": "the-perks-of-being-a-villainess",
+            "status": "releasing",
+            "title": "The Perks of Being a Villainess",
+            "type": "manhwa",
+            "url": "/title/m2z6v-the-perks-of-being-a-villainess",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1769768458,
+            "content_rating": "safe",
+            "id": "ooj2j",
+            "latest_chapter": 77,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/70/770d909b85f828f6522cede5b92db713.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/70/770d909b85f828f6522cede5b92db713@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/70/770d909b85f828f6522cede5b92db713@100.webp"
+            },
+            "rank": 959,
+            "rated_avg": 9.72,
+            "slug": "veill",
+            "status": "releasing",
+            "title": "Veil",
+            "type": "manga",
+            "url": "/title/ooj2j-veill",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1792249202,
+            "content_rating": "suggestive",
+            "id": "3r2m6",
+            "latest_chapter": 171,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/9c/a9c98abe3bc7379ba289bb77694ce432.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/9c/a9c98abe3bc7379ba289bb77694ce432@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/9c/a9c98abe3bc7379ba289bb77694ce432@100.webp"
+            },
+            "rank": 680,
+            "rated_avg": 9.46,
+            "slug": "sangsurinamu-araee",
+            "status": "releasing",
+            "title": "Under the Oak Tree",
+            "type": "manhwa",
+            "url": "/title/3r2m6-sangsurinamu-araee",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1797526801,
+            "content_rating": "suggestive",
+            "id": "jjom4",
+            "latest_chapter": 138,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/32/c325582d5f6b9acbd58a4579bff46450.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/32/c325582d5f6b9acbd58a4579bff46450@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/32/c325582d5f6b9acbd58a4579bff46450@100.webp"
+            },
+            "rank": 283,
+            "rated_avg": 9.3,
+            "slug": "the-broken-ring-this-marriage-will-fail-anywayy",
+            "status": "releasing",
+            "title": "The Broken Ring: This Marriage Will Fail Anyway",
+            "type": "manhwa",
+            "url": "/title/jjom4-the-broken-ring-this-marriage-will-fail-anywayy",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1709603348,
+            "content_rating": "safe",
+            "id": "y050",
+            "latest_chapter": 102,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/5a/85a3755b502a6888370580f0c4d45369.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/5a/85a3755b502a6888370580f0c4d45369@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/5a/85a3755b502a6888370580f0c4d45369@100.webp"
+            },
+            "rank": 1410,
+            "rated_avg": 9.21,
+            "slug": "kill-the-villainess",
+            "status": "finished",
+            "title": "Kill the Villainess",
+            "type": "manhwa",
+            "url": "/title/y050-kill-the-villainess",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1786640402,
+            "content_rating": "suggestive",
+            "id": "1rwwx",
+            "latest_chapter": 142,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/e2/1e239d426f90f2e225b933f5ca4442a5.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/e2/1e239d426f90f2e225b933f5ca4442a5@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/e2/1e239d426f90f2e225b933f5ca4442a5@100.webp"
+            },
+            "rank": 613,
+            "rated_avg": 9.31,
+            "slug": "gyeolhon-jangsaa",
+            "status": "finished",
+            "title": "Marriage of Convenience",
+            "type": "manhwa",
+            "url": "/title/1rwwx-gyeolhon-jangsaa",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1792872003,
+            "content_rating": "safe",
+            "id": "3ryl2",
+            "latest_chapter": 26,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/28/b28450fbf861e0c9ade31e1b661dbaa1.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/28/b28450fbf861e0c9ade31e1b661dbaa1@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/28/b28450fbf861e0c9ade31e1b661dbaa1@100.webp"
+            },
+            "rank": 3993,
+            "rated_avg": 9.11,
+            "slug": "villainess-level-99-i-may-be-the-hidden-boss-but-im-not-the-demon-lord",
+            "status": "releasing",
+            "title": "Villainess Level 99: I May Be the Hidden Boss but I'm Not the Demon Lord",
+            "type": "manga",
+            "url": "/title/3ryl2-villainess-level-99-i-may-be-the-hidden-boss-but-im-not-the-demon-lord",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1797314406,
+            "content_rating": "safe",
+            "id": "llr13",
+            "latest_chapter": 74,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/b0/5b004158b0cf121e1909e3c5aed8699f.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/b0/5b004158b0cf121e1909e3c5aed8699f@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/b0/5b004158b0cf121e1909e3c5aed8699f@100.webp"
+            },
+            "rank": 1315,
+            "rated_avg": 9.3,
+            "slug": "koori-zokusei-danshi-to-cool-na-douryou-joshi",
+            "status": "releasing",
+            "title": "The Ice Guy and the Cool Girl",
+            "type": "manga",
+            "url": "/title/llr13-koori-zokusei-danshi-to-cool-na-douryou-joshi",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1796093314,
+            "content_rating": "safe",
+            "id": "yk151",
+            "latest_chapter": 230,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/7e/27ed61bef943bfa9bb2e92c6cf5977cf.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/7e/27ed61bef943bfa9bb2e92c6cf5977cf@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/7e/27ed61bef943bfa9bb2e92c6cf5977cf@100.webp"
+            },
+            "rank": 638,
+            "rated_avg": 8.97,
+            "slug": "agnyeoneun-du-beon-sandaa",
+            "status": "finished",
+            "title": "The Villainess Lives Again",
+            "type": "manhwa",
+            "url": "/title/yk151-agnyeoneun-du-beon-sandaa",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1796598001,
+            "content_rating": "safe",
+            "id": "yq6vj",
+            "latest_chapter": 253,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/bf/7bf7b4c2cd1aba66351ba56fc129c8b6.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/bf/7bf7b4c2cd1aba66351ba56fc129c8b6@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/bf/7bf7b4c2cd1aba66351ba56fc129c8b6@100.webp"
+            },
+            "rank": 27,
+            "rated_avg": 8.69,
+            "slug": "the-remarried-empress",
+            "status": "releasing",
+            "title": "The Remarried Empress",
+            "type": "manhwa",
+            "url": "/title/yq6vj-the-remarried-empress",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1783305289,
+            "content_rating": "suggestive",
+            "id": "lljmz",
+            "latest_chapter": 124,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/96/a967689cb50f00b68c48a920cdcbd4e2.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/96/a967689cb50f00b68c48a920cdcbd4e2@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/96/a967689cb50f00b68c48a920cdcbd4e2@100.webp"
+            },
+            "rank": 1167,
+            "rated_avg": 9.51,
+            "slug": "secret-ladyy",
+            "status": "on_hiatus",
+            "title": "Secret Lady",
+            "type": "manhwa",
+            "url": "/title/lljmz-secret-ladyy",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1783305682,
+            "content_rating": "safe",
+            "id": "k38kv",
+            "latest_chapter": 69.1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/c5/4c53d94a816cff2fd87d81f6f9854d92.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/c5/4c53d94a816cff2fd87d81f6f9854d92@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/c5/4c53d94a816cff2fd87d81f6f9854d92@100.webp"
+            },
+            "rank": 883,
+            "rated_avg": 9.33,
+            "slug": "the-dawn-to-come",
+            "status": "finished",
+            "title": "The Dawn to Come",
+            "type": "manhwa",
+            "url": "/title/k38kv-the-dawn-to-come",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1796123826,
+            "content_rating": "safe",
+            "id": "7wm2j",
+            "latest_chapter": 193,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/3/40/3406e84a6ae9445beff257bece748dd3.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/3/40/3406e84a6ae9445beff257bece748dd3@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/3/40/3406e84a6ae9445beff257bece748dd3@100.webp"
+            },
+            "rank": 1295,
+            "rated_avg": 8.63,
+            "slug": "not-sew-wicked-stepmomm",
+            "status": "releasing",
+            "title": "Not-Sew-Wicked Stepmom",
+            "type": "manhwa",
+            "url": "/title/7wm2j-not-sew-wicked-stepmomm",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1764507603,
+            "content_rating": "safe",
+            "id": "qk6x5",
+            "latest_chapter": 121,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/20/f201738183abeb47ae4d1317689f4a5b.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/20/f201738183abeb47ae4d1317689f4a5b@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/20/f201738183abeb47ae4d1317689f4a5b@100.webp"
+            },
+            "rank": 1257,
+            "rated_avg": 8.45,
+            "slug": "the-villainesss-stationery-shop",
+            "status": "finished",
+            "title": "The Villainess's Stationery Shop",
+            "type": "manhwa",
+            "url": "/title/qk6x5-the-villainesss-stationery-shop",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1783305651,
+            "content_rating": "safe",
+            "id": "3p9x2",
+            "latest_chapter": 116,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/cb/bcbb51984f7f3893de488ac7a9a198f9.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/cb/bcbb51984f7f3893de488ac7a9a198f9@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/cb/bcbb51984f7f3893de488ac7a9a198f9@100.webp"
+            },
+            "rank": 321,
+            "rated_avg": 9,
+            "slug": "not-your-typical-reincarnation-story",
+            "status": "finished",
+            "title": "Not Your Typical Reincarnation Story",
+            "type": "manhwa",
+            "url": "/title/3p9x2-not-your-typical-reincarnation-story",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1784282403,
+            "content_rating": "safe",
+            "id": "rj2lq",
+            "latest_chapter": 93,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/60/5607bffb57cfe00b362a710b3d08e3f4.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/60/5607bffb57cfe00b362a710b3d08e3f4@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/60/5607bffb57cfe00b362a710b3d08e3f4@100.webp"
+            },
+            "rank": 2659,
+            "rated_avg": 9.07,
+            "slug": "white-bloodd",
+            "status": "finished",
+            "title": "Unholy Blood",
+            "type": "manhwa",
+            "url": "/title/rj2lq-white-bloodd",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1787529603,
+            "content_rating": "safe",
+            "id": "n3v4j",
+            "latest_chapter": 265,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/0f/10f9dc13f09c486a2a5061488d1775d1.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/0f/10f9dc13f09c486a2a5061488d1775d1@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/0f/10f9dc13f09c486a2a5061488d1775d1@100.webp"
+            },
+            "rank": 1706,
+            "rated_avg": 8.04,
+            "slug": "your-thronee",
+            "status": "on_hiatus",
+            "title": "Your Throne",
+            "type": "manhwa",
+            "url": "/title/n3v4j-your-thronee",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1780275603,
+            "content_rating": "safe",
+            "id": "1rl6m",
+            "latest_chapter": 64,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/99/79977db444c34b5bc782e290902e7284.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/99/79977db444c34b5bc782e290902e7284@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/99/79977db444c34b5bc782e290902e7284@100.webp"
+            },
+            "rank": 3357,
+            "rated_avg": 9.17,
+            "slug": "saigo-ni-hitotsu-dake-onegai-shite-mo-yoroshii-deshou-ka",
+            "status": "releasing",
+            "title": "May I Ask for One Final Thing?",
+            "type": "manga",
+            "url": "/title/1rl6m-saigo-ni-hitotsu-dake-onegai-shite-mo-yoroshii-deshou-ka",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1791244903,
+            "content_rating": "erotica",
+            "id": "lxpkq",
+            "latest_chapter": 475,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/09/a0904f193a5c36e031277270a7e6a56d.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/09/a0904f193a5c36e031277270a7e6a56d@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/09/a0904f193a5c36e031277270a7e6a56d@100.webp"
+            },
+            "rank": 1456,
+            "rated_avg": 9.33,
+            "slug": "flower-of-allure",
+            "status": "releasing",
+            "title": "Flower of Allure",
+            "type": "manhwa",
+            "url": "/title/lxpkq-flower-of-allure",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797519606,
+            "content_rating": "safe",
+            "id": "1rkvq",
+            "latest_chapter": 50,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/a3/ca3e683c0f2c2f5422d562ac6afcbbfb.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/a3/ca3e683c0f2c2f5422d562ac6afcbbfb@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/a3/ca3e683c0f2c2f5422d562ac6afcbbfb@100.webp"
+            },
+            "rank": 731,
+            "rated_avg": 9.63,
+            "slug": "yeojuingongui-oppareul-jikineun-bangbeopp",
+            "status": "releasing",
+            "title": "Roxana",
+            "type": "manhwa",
+            "url": "/title/1rkvq-yeojuingongui-oppareul-jikineun-bangbeopp",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1784804573,
+            "content_rating": "safe",
+            "id": "rly6y",
+            "latest_chapter": 28.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/76/1768552b2347b2747ca9403e3b87ab59.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/76/1768552b2347b2747ca9403e3b87ab59@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/76/1768552b2347b2747ca9403e3b87ab59@100.webp"
+            },
+            "rank": 2671,
+            "rated_avg": 9.59,
+            "slug": "the-one-within-the-villainesss",
+            "status": "finished",
+            "title": "Within The Villainess",
+            "type": "manga",
+            "url": "/title/rly6y-the-one-within-the-villainesss",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1797036908,
+            "content_rating": "pornographic",
+            "id": "rlpon",
+            "latest_chapter": 37,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/db/fdb4e91642fdc6e658fc04d0a50e5fb7.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/db/fdb4e91642fdc6e658fc04d0a50e5fb7@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/db/fdb4e91642fdc6e658fc04d0a50e5fb7@100.webp"
+            },
+            "rank": 908,
+            "rated_avg": 9.65,
+            "slug": "asumi-chan-is-interested-in-lesbian-brothelss",
+            "status": "releasing",
+            "title": "Asumi-chan is Interested in Lesbian Brothels",
+            "type": "manga",
+            "url": "/title/rlpon-asumi-chan-is-interested-in-lesbian-brothelss",
+            "year": 2020
+          }
+        ],
+        "meta": {
+          "has_more": true,
+          "limit": 30,
+          "page": 1
+        }
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-22T02:57:14.412Z"
+}

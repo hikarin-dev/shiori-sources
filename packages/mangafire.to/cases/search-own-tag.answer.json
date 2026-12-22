@@ -10,9 +10,12 @@
       "years": {
         "start": 2023
       },
+      "counts": {
+        "chapters": 79
+      },
       "stats": {
-        "score": 9.3,
-        "rank": 26
+        "score": 9.32,
+        "rank": 29
       }
     },
     {
@@ -25,24 +28,12 @@
       "years": {
         "start": 2019
       },
-      "stats": {
-        "score": 9.29,
-        "rank": 2051
-      }
-    },
-    {
-      "ref": "1n5q",
-      "title": "A Cruel God Reigns",
-      "cover": "https://s.mfcdn.nl/images/poster/2/41/2416bc3ed7ebdd0e236c9188660ed260@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 1992
+      "counts": {
+        "chapters": 78
       },
       "stats": {
-        "score": 9,
-        "rank": 0
+        "score": 9.06,
+        "rank": 1973
       }
     },
     {
@@ -55,8 +46,29 @@
       "years": {
         "start": 2012
       },
+      "counts": {
+        "chapters": 55
+      },
       "stats": {
         "score": 8,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "1n5q",
+      "title": "A Cruel God Reigns",
+      "cover": "https://s.mfcdn.nl/images/poster/2/41/2416bc3ed7ebdd0e236c9188660ed260@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 1992
+      },
+      "counts": {
+        "chapters": 86
+      },
+      "stats": {
+        "score": 9,
         "rank": 0
       }
     }

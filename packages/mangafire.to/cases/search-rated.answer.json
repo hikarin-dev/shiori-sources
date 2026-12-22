@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "ref": "yqwpx",
+      "title": "Overgeared",
+      "cover": "https://s.mfcdn.nl/images/poster/6/e6/6e6cd1659213affb55e4993269fc39ac@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2020
+      },
+      "counts": {
+        "chapters": 353
+      },
+      "stats": {
+        "score": 9.17,
+        "rank": 1
+      }
+    },
+    {
       "ref": "dkw",
       "title": "One Piece",
       "cover": "https://s.mfcdn.nl/images/poster/1/69/169ec28da56827dee7912155a336cf21@300.webp",
@@ -10,23 +28,11 @@
       "years": {
         "start": 1997
       },
-      "stats": {
-        "score": 9.72,
-        "rank": 1
-      }
-    },
-    {
-      "ref": "kw9j9",
-      "title": "Blue Lock",
-      "cover": "https://s.mfcdn.nl/images/poster/d/13/d1390b24bbcc0e54df50872e02283abf@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2018
+      "counts": {
+        "chapters": 1202
       },
       "stats": {
-        "score": 9.57,
+        "score": 9.68,
         "rank": 2
       }
     },
@@ -40,39 +46,30 @@
       "years": {
         "start": 2025
       },
+      "counts": {
+        "chapters": 176
+      },
       "stats": {
-        "score": 7.75,
+        "score": 7.69,
         "rank": 3
       }
     },
     {
-      "ref": "yqwpx",
-      "title": "Overgeared",
-      "cover": "https://s.mfcdn.nl/images/poster/6/e6/6e6cd1659213affb55e4993269fc39ac@300.webp",
-      "category": "manhwa",
+      "ref": "kw9j9",
+      "title": "Blue Lock",
+      "cover": "https://s.mfcdn.nl/images/poster/d/13/d1390b24bbcc0e54df50872e02283abf@300.webp",
+      "category": "manga",
       "rating": "safe",
       "status": "ongoing",
       "years": {
-        "start": 2020
+        "start": 2018
+      },
+      "counts": {
+        "chapters": 372
       },
       "stats": {
-        "score": 9.17,
+        "score": 9.57,
         "rank": 4
-      }
-    },
-    {
-      "ref": "5k9q",
-      "title": "Omniscient Reader",
-      "cover": "https://s.mfcdn.nl/images/poster/0/cc/0cc1ccc38fc9dc890f54806c4f1a6ac5@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2020
-      },
-      "stats": {
-        "score": 9.77,
-        "rank": 5
       }
     },
     {
@@ -85,8 +82,29 @@
       "years": {
         "start": 2021
       },
+      "counts": {
+        "chapters": 224
+      },
       "stats": {
-        "score": 9.87,
+        "score": 9.86,
+        "rank": 5
+      }
+    },
+    {
+      "ref": "5k9q",
+      "title": "Omniscient Reader",
+      "cover": "https://s.mfcdn.nl/images/poster/0/cc/0cc1ccc38fc9dc890f54806c4f1a6ac5@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2020
+      },
+      "counts": {
+        "chapters": 320
+      },
+      "stats": {
+        "score": 9.76,
         "rank": 6
       }
     },
@@ -100,24 +118,12 @@
       "years": {
         "start": 2019
       },
-      "stats": {
-        "score": 9.61,
-        "rank": 7
-      }
-    },
-    {
-      "ref": "yq6vj",
-      "title": "The Remarried Empress",
-      "cover": "https://s.mfcdn.nl/images/poster/7/bf/7bf7b4c2cd1aba66351ba56fc129c8b6@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2019
+      "counts": {
+        "chapters": 951
       },
       "stats": {
-        "score": 8.82,
-        "rank": 8
+        "score": 9.6,
+        "rank": 9
       }
     },
     {
@@ -126,117 +132,16 @@
       "cover": "https://s.mfcdn.nl/images/poster/0/a8/0a84e8097e069ce4fe01fff2ba7fc660@300.webp",
       "category": "manga",
       "rating": "safe",
+      "status": "completed",
       "years": {
         "start": 2015
       },
-      "stats": {
-        "score": 9.74,
-        "rank": 9
-      }
-    },
-    {
-      "ref": "qx0v5",
-      "title": "Eleceed",
-      "cover": "https://s.mfcdn.nl/images/poster/4/06/406bce5d44b4ffac2b1dfdaad2ecbf52@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2018
+      "counts": {
+        "chapters": 410
       },
       "stats": {
-        "score": 9.71,
-        "rank": 12
-      }
-    },
-    {
-      "ref": "m2y8v",
-      "title": "Nano Machine",
-      "cover": "https://s.mfcdn.nl/images/poster/2/8d/28d5396bf83d0850e9c7ec19ca424446@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2020
-      },
-      "stats": {
-        "score": 8.96,
-        "rank": 16
-      }
-    },
-    {
-      "ref": "kxozr",
-      "title": "God-Tier Assassin: I Am the Shadow",
-      "cover": "https://s.mfcdn.nl/images/poster/f/0a/f0ac4b1091307c5a1f12dddf0fffb31a@300.webp",
-      "category": "manhua",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2025
-      },
-      "stats": {
-        "score": 7.85,
-        "rank": 17
-      }
-    },
-    {
-      "ref": "6v55p",
-      "title": "The Beginning After the End",
-      "cover": "https://s.mfcdn.nl/images/poster/7/94/79480450ebb3e55ede1cd2c3c4c4783b@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "hiatus",
-      "years": {
-        "start": 2018
-      },
-      "stats": {
-        "score": 9.45,
-        "rank": 18
-      }
-    },
-    {
-      "ref": "qk47j",
-      "title": "Rebirth of the Ultimate Master",
-      "cover": "https://s.mfcdn.nl/images/poster/2/60/260ca97e603ebb041b573d09e2243f74@300.webp",
-      "category": "manhua",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2021
-      },
-      "stats": {
-        "score": 9.47,
-        "rank": 19
-      }
-    },
-    {
-      "ref": "w1nz4",
-      "title": "My Blasted Reincarnated Life",
-      "cover": "https://s.mfcdn.nl/images/poster/0/e2/0e27de0825dc052a50f87ed2104ad7c1@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2022
-      },
-      "stats": {
-        "score": 9.48,
-        "rank": 21
-      }
-    },
-    {
-      "ref": "92lx",
-      "title": "Shangri-La Frontier: From Trash-Game Hunter to God-Tier Game Master!",
-      "cover": "https://s.mfcdn.nl/images/poster/3/e5/3e56049fe0b9c9cddaf354a3a01a4eed@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2020
-      },
-      "stats": {
-        "score": 9.77,
-        "rank": 22
+        "score": 9.7,
+        "rank": 10
       }
     },
     {
@@ -249,9 +154,155 @@
       "years": {
         "start": 2022
       },
+      "counts": {
+        "chapters": 232
+      },
       "stats": {
-        "score": 9.57,
+        "score": 9.58,
+        "rank": 13
+      }
+    },
+    {
+      "ref": "qx0v5",
+      "title": "Eleceed",
+      "cover": "https://s.mfcdn.nl/images/poster/4/06/406bce5d44b4ffac2b1dfdaad2ecbf52@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2018
+      },
+      "counts": {
+        "chapters": 431
+      },
+      "stats": {
+        "score": 9.71,
+        "rank": 14
+      }
+    },
+    {
+      "ref": "6v55p",
+      "title": "The Beginning After the End",
+      "cover": "https://s.mfcdn.nl/images/poster/7/94/79480450ebb3e55ede1cd2c3c4c4783b@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "hiatus",
+      "years": {
+        "start": 2018
+      },
+      "counts": {
+        "chapters": 259
+      },
+      "stats": {
+        "score": 9.45,
+        "rank": 17
+      }
+    },
+    {
+      "ref": "92lx",
+      "title": "Shangri-La Frontier: From Trash-Game Hunter to God-Tier Game Master!",
+      "cover": "https://s.mfcdn.nl/images/poster/3/e5/3e56049fe0b9c9cddaf354a3a01a4eed@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2020
+      },
+      "counts": {
+        "chapters": 290
+      },
+      "stats": {
+        "score": 9.75,
+        "rank": 18
+      }
+    },
+    {
+      "ref": "kxozr",
+      "title": "God-Tier Assassin: I Am the Shadow",
+      "cover": "https://s.mfcdn.nl/images/poster/f/0a/f0ac4b1091307c5a1f12dddf0fffb31a@300.webp",
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 163
+      },
+      "stats": {
+        "score": 7.84,
+        "rank": 19
+      }
+    },
+    {
+      "ref": "m2y8v",
+      "title": "Nano Machine",
+      "cover": "https://s.mfcdn.nl/images/poster/2/8d/28d5396bf83d0850e9c7ec19ca424446@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2020
+      },
+      "counts": {
+        "chapters": 343
+      },
+      "stats": {
+        "score": 8.94,
+        "rank": 20
+      }
+    },
+    {
+      "ref": "42kvx",
+      "title": "My New Girlfriend Is Not Human?",
+      "cover": "https://s.mfcdn.nl/images/poster/9/9c/99c878b9b14ad5611805529c9a9cf3ec@300.webp",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "counts": {
+        "chapters": 210
+      },
+      "stats": {
+        "score": 9.5,
         "rank": 23
+      }
+    },
+    {
+      "ref": "qk47j",
+      "title": "Rebirth of the Ultimate Master",
+      "cover": "https://s.mfcdn.nl/images/poster/2/60/260ca97e603ebb041b573d09e2243f74@300.webp",
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2021
+      },
+      "counts": {
+        "chapters": 594
+      },
+      "stats": {
+        "score": 9.44,
+        "rank": 21
+      }
+    },
+    {
+      "ref": "90vp0",
+      "title": "The Bastard of Swordborne",
+      "cover": "https://s.mfcdn.nl/images/poster/8/dc/8dc9a841ccd6e84b0c79182a9741532c@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "hiatus",
+      "years": {
+        "start": 2024
+      },
+      "counts": {
+        "chapters": 125
+      },
+      "stats": {
+        "score": 9.06,
+        "rank": 25
       }
     },
     {
@@ -264,24 +315,12 @@
       "years": {
         "start": 2021
       },
-      "stats": {
-        "score": 9.71,
-        "rank": 25
-      }
-    },
-    {
-      "ref": "jpvky",
-      "title": "Revenge of the Baskerville Bloodhound",
-      "cover": "https://s.mfcdn.nl/images/poster/8/ca/8cae0322de04ce8c4beec2df258ecdeb@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "hiatus",
-      "years": {
-        "start": 2023
+      "counts": {
+        "chapters": 209
       },
       "stats": {
-        "score": 9.3,
-        "rank": 29
+        "score": 9.69,
+        "rank": 26
       }
     },
     {
@@ -294,52 +333,101 @@
       "years": {
         "start": 2023
       },
+      "counts": {
+        "chapters": 143
+      },
       "stats": {
         "score": 9.63,
+        "rank": 28
+      }
+    },
+    {
+      "ref": "w1nz4",
+      "title": "My Blasted Reincarnated Life",
+      "cover": "https://s.mfcdn.nl/images/poster/0/e2/0e27de0825dc052a50f87ed2104ad7c1@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2022
+      },
+      "counts": {
+        "chapters": 105
+      },
+      "stats": {
+        "score": 9.43,
+        "rank": 24
+      }
+    },
+    {
+      "ref": "yq6vj",
+      "title": "The Remarried Empress",
+      "cover": "https://s.mfcdn.nl/images/poster/7/bf/7bf7b4c2cd1aba66351ba56fc129c8b6@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2019
+      },
+      "counts": {
+        "chapters": 253
+      },
+      "stats": {
+        "score": 8.69,
+        "rank": 27
+      }
+    },
+    {
+      "ref": "l33",
+      "title": "Naruto",
+      "cover": "https://s.mfcdn.nl/images/poster/b/4a/b4a08fca65ac3bcbd0fb8e69350b3d16@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 1999
+      },
+      "counts": {
+        "chapters": 700
+      },
+      "stats": {
+        "score": 9.5,
         "rank": 30
       }
     },
     {
-      "ref": "29yqq",
-      "title": "The Swordmaster's Son",
-      "cover": "https://s.mfcdn.nl/images/poster/f/98/f98926211c8f0700b7efa2e3f31b7904@300.webp",
+      "ref": "w5y8k",
+      "title": "The Stellar Swordmaster",
+      "cover": "https://s.mfcdn.nl/images/poster/2/8f/28f7807b563f68706a006918a78be364@300.webp",
       "category": "manhwa",
       "rating": "safe",
       "status": "ongoing",
       "years": {
-        "start": 2022
+        "start": 2023
+      },
+      "counts": {
+        "chapters": 150
       },
       "stats": {
-        "score": 9.48,
-        "rank": 31
+        "score": 9.7,
+        "rank": 33
       }
     },
     {
-      "ref": "42kvx",
-      "title": "My New Girlfriend Is Not Human?",
-      "cover": "https://s.mfcdn.nl/images/poster/9/9c/99c878b9b14ad5611805529c9a9cf3ec@300.webp",
+      "ref": "jjrxn",
+      "title": "Bleach",
+      "cover": "https://s.mfcdn.nl/images/poster/2/e2/2e236f209e649f1c914f36b348d01f3d@300.webp",
+      "category": "manga",
       "rating": "safe",
-      "status": "ongoing",
+      "status": "completed",
       "years": {
-        "start": 2024
+        "start": 2001
+      },
+      "counts": {
+        "chapters": 698
       },
       "stats": {
-        "score": 9.58,
-        "rank": 32
-      }
-    },
-    {
-      "ref": "90vp0",
-      "title": "The Bastard of Swordborne",
-      "cover": "https://s.mfcdn.nl/images/poster/8/dc/8dc9a841ccd6e84b0c79182a9741532c@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2024
-      },
-      "stats": {
-        "score": 9.1,
+        "score": 9.5,
         "rank": 35
       }
     },
@@ -353,309 +441,48 @@
       "years": {
         "start": 2020
       },
-      "stats": {
-        "score": 9.64,
-        "rank": 33
-      }
-    },
-    {
-      "ref": "zllwp",
-      "title": "Log-In Murim",
-      "cover": "https://s.mfcdn.nl/images/poster/9/b4/9b44d99d5ec437391a9405b05ca2285b@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2020
+      "counts": {
+        "chapters": 163
       },
       "stats": {
-        "score": 9.64,
-        "rank": 36
+        "score": 9.61,
+        "rank": 34
       }
     },
     {
-      "ref": "mvzz",
-      "title": "Hajime no Ippo: Fighting Spirit!",
-      "cover": "https://s.mfcdn.nl/images/poster/0/3c/03cd156f8d250caff83ff90a9eb66e9f@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "hiatus",
-      "years": {
-        "start": 1989
-      },
-      "stats": {
-        "score": 9.64,
-        "rank": 37
-      }
-    },
-    {
-      "ref": "jjrxn",
-      "title": "Bleach",
-      "cover": "https://s.mfcdn.nl/images/poster/2/e2/2e236f209e649f1c914f36b348d01f3d@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2001
-      },
-      "stats": {
-        "score": 9.49,
-        "rank": 38
-      }
-    },
-    {
-      "ref": "511q",
-      "title": "Tokyo Ghoul",
-      "cover": "https://s.mfcdn.nl/images/poster/2/cf/2cfc2025023a21bc218e2b583c7ca840@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2011
-      },
-      "stats": {
-        "score": 9.66,
-        "rank": 39
-      }
-    },
-    {
-      "ref": "w5y8k",
-      "title": "The Stellar Swordmaster",
-      "cover": "https://s.mfcdn.nl/images/poster/2/8f/28f7807b563f68706a006918a78be364@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2023
-      },
-      "stats": {
-        "score": 9.7,
-        "rank": 40
-      }
-    },
-    {
-      "ref": "nrlon",
-      "title": "Tales of Demons and Gods",
-      "cover": "https://s.mfcdn.nl/images/poster/c/65/c658f8672781c71d06e491741b6b4be0@300.webp",
+      "ref": "418lo",
+      "title": "Infinite Evolution Starting from Zero",
+      "cover": "https://s.mfcdn.nl/images/poster/a/1c/a1cabad5610b82b7b954556915b31072@300.webp",
       "category": "manhua",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2015
-      },
-      "stats": {
-        "score": 9.23,
-        "rank": 41
-      }
-    },
-    {
-      "ref": "4q91m",
-      "title": "The Exiled Heavy Knight Knows How to Game the System",
-      "cover": "https://s.mfcdn.nl/images/poster/2/03/203a95c6bb8d01d8abb6a6a002cdd5bf@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2022
-      },
-      "stats": {
-        "score": 9.27,
-        "rank": 42
-      }
-    },
-    {
-      "ref": "zlnn3",
-      "title": "Descended from Divinity",
-      "cover": "https://s.mfcdn.nl/images/poster/c/94/c945b044b043739d6337e126210f4708@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2021
-      },
-      "stats": {
-        "score": 9.15,
-        "rank": 43
-      }
-    },
-    {
-      "ref": "k71v",
-      "title": "Welcome to Demon School! Iruma-kun",
-      "cover": "https://s.mfcdn.nl/images/poster/f/97/f97dd340f4871683f19c4b79fa77a81e@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2017
-      },
-      "stats": {
-        "score": 9.7,
-        "rank": 44
-      }
-    },
-    {
-      "ref": "pmlx",
-      "title": "Tokyo Revengers",
-      "cover": "https://s.mfcdn.nl/images/poster/e/cf/ecf423ead32047c0765cb0e47edcab31@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2017
-      },
-      "stats": {
-        "score": 9.01,
-        "rank": 45
-      }
-    },
-    {
-      "ref": "rw10o",
-      "title": "Blink Master of the Magic Academy",
-      "cover": "https://s.mfcdn.nl/images/poster/5/89/5890722c47b568268698aacf974abc9f@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2024
-      },
-      "stats": {
-        "score": 9.41,
-        "rank": 46
-      }
-    },
-    {
-      "ref": "z1my2",
-      "title": "I'm the Max-Level Newbie",
-      "cover": "https://s.mfcdn.nl/images/poster/c/65/c655ad946ed9ab054617073bc8c76e6c@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2021
-      },
-      "stats": {
-        "score": 9.1,
-        "rank": 48
-      }
-    },
-    {
-      "ref": "l33",
-      "title": "Naruto",
-      "cover": "https://s.mfcdn.nl/images/poster/b/4a/b4a08fca65ac3bcbd0fb8e69350b3d16@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 1999
-      },
-      "stats": {
-        "score": 9.51,
-        "rank": 49
-      }
-    },
-    {
-      "ref": "17rzm",
-      "title": "I'll Use My Skill Taming to Be the Strongest...",
-      "cover": "https://s.mfcdn.nl/images/poster/c/48/c48510dc1ee5dfdc92759fe0f511975c@300.webp",
-      "category": "manga",
       "rating": "safe",
       "status": "ongoing",
       "years": {
         "start": 2025
       },
-      "stats": {
-        "score": 8.6,
-        "rank": 51
-      }
-    },
-    {
-      "ref": "2onw2",
-      "title": "The Guy She Was Interested in Wasn't a Guy at All",
-      "cover": "https://s.mfcdn.nl/images/poster/a/9b/a9b11226e6775b0e2a428fa25baf718e@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2022
+      "counts": {
+        "chapters": 153
       },
       "stats": {
-        "score": 9.42,
-        "rank": 53
+        "score": 7.16,
+        "rank": 38
       }
     },
     {
-      "ref": "wq837",
-      "title": "Return of the Blossoming Blade",
-      "cover": "https://s.mfcdn.nl/images/poster/b/de/bde4b3275874d71398e859fda94d7892@300.webp",
+      "ref": "jpvky",
+      "title": "Revenge of the Baskerville Bloodhound",
+      "cover": "https://s.mfcdn.nl/images/poster/8/ca/8cae0322de04ce8c4beec2df258ecdeb@300.webp",
       "category": "manhwa",
       "rating": "safe",
-      "status": "ongoing",
+      "status": "hiatus",
       "years": {
-        "start": 2021
+        "start": 2023
+      },
+      "counts": {
+        "chapters": 190
       },
       "stats": {
-        "score": 9.68,
-        "rank": 54
-      }
-    },
-    {
-      "ref": "8no",
-      "title": "Komi Can't Communicate",
-      "cover": "https://s.mfcdn.nl/images/poster/a/78/a78de2fe09f0170281f44f3e561f3e12@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2016
-      },
-      "stats": {
-        "score": 9.21,
-        "rank": 56
-      }
-    },
-    {
-      "ref": "qx40n",
-      "title": "Reality Quest",
-      "cover": "https://s.mfcdn.nl/images/poster/a/ef/aef733e90c7570228d6c3358fb1ed011@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2021
-      },
-      "stats": {
-        "score": 9.25,
-        "rank": 57
-      }
-    },
-    {
-      "ref": "8037o",
-      "title": "Sakamoto Days",
-      "cover": "https://s.mfcdn.nl/images/poster/c/cc/ccc25672e3d464cc9c583b8f55aa3eda@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2020
-      },
-      "stats": {
-        "score": 9.07,
-        "rank": 58
-      }
-    },
-    {
-      "ref": "vvjx2",
-      "title": "The Legend of the Northern Blade",
-      "cover": "https://s.mfcdn.nl/images/poster/7/ae/7ae4512ebdfe27a79368340cb97b97f3@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2019
-      },
-      "stats": {
-        "score": 9.74,
-        "rank": 59
+        "score": 9.27,
+        "rank": 36
       }
     },
     {
@@ -668,84 +495,48 @@
       "years": {
         "start": 2018
       },
+      "counts": {
+        "chapters": 200
+      },
       "stats": {
-        "score": 9.17,
-        "rank": 60
+        "score": 9.15,
+        "rank": 40
       }
     },
     {
-      "ref": "kkyo9",
-      "title": "Lucky Me: I Secretly Cultivated for 1,000 Years",
-      "cover": "https://s.mfcdn.nl/images/poster/a/9a/a9af2507f7e4a6fedb259350480f4bf2@300.webp",
-      "category": "manhua",
+      "ref": "kkym4",
+      "title": "The Infinite Mage",
+      "cover": "https://s.mfcdn.nl/images/poster/4/94/494d641681e42e5d86625f2c91cc74c3@300.webp",
+      "category": "manhwa",
       "rating": "safe",
       "status": "ongoing",
       "years": {
         "start": 2022
       },
-      "stats": {
-        "score": 9.34,
-        "rank": 61
-      }
-    },
-    {
-      "ref": "j20vy",
-      "title": "The Wandering Knight's Survival Manual",
-      "cover": "https://s.mfcdn.nl/images/poster/7/20/7200ef274913c2dfc54ba0c24c45f243@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2025
+      "counts": {
+        "chapters": 198
       },
       "stats": {
-        "score": 8.96,
-        "rank": 62
+        "score": 8.93,
+        "rank": 43
       }
     },
     {
-      "ref": "1731m",
-      "title": "I Became a Genius at the Academy in a World Where Magic Reigns Supreme",
-      "cover": "https://s.mfcdn.nl/images/poster/7/6f/76f207f311c1cbc4e92752dfb6f075eb@300.webp",
-      "category": "manhua",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2025
-      },
-      "stats": {
-        "score": 6.42,
-        "rank": 64
-      }
-    },
-    {
-      "ref": "7ww78",
-      "title": "The Boxer",
-      "cover": "https://s.mfcdn.nl/images/poster/4/32/432c8fb3f583ed733ca96f1a6412c477@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2019
-      },
-      "stats": {
-        "score": 9.59,
-        "rank": 65
-      }
-    },
-    {
-      "ref": "ykk9z",
-      "title": "The Lazy Lord Masters the Sword",
-      "cover": "https://s.mfcdn.nl/images/poster/6/95/695d50c2219e50e599d378727d8625a6@300.webp",
+      "ref": "29yqq",
+      "title": "The Swordmaster's Son",
+      "cover": "https://s.mfcdn.nl/images/poster/f/98/f98926211c8f0700b7efa2e3f31b7904@300.webp",
       "category": "manhwa",
       "rating": "safe",
       "status": "ongoing",
       "years": {
-        "start": 2021
+        "start": 2022
+      },
+      "counts": {
+        "chapters": 225
       },
       "stats": {
-        "score": 9.14,
-        "rank": 66
+        "score": 9.45,
+        "rank": 37
       }
     }
   ],

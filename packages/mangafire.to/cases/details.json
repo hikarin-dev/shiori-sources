@@ -1,0 +1,70 @@
+{
+  "call": "detailsOf",
+  "args": [
+    [
+      {
+        "ref": "yqwpx",
+        "title": "Overgeared",
+        "cover": "https://s.mfcdn.nl/images/poster/6/e6/6e6cd1659213affb55e4993269fc39ac@300.webp",
+        "category": "manhwa",
+        "rating": "safe",
+        "status": "ongoing",
+        "years": {
+          "start": 2020
+        },
+        "counts": {
+          "chapters": 353
+        },
+        "stats": {
+          "score": 9.17,
+          "rank": 1
+        }
+      },
+      {
+        "ref": "dkw",
+        "title": "One Piece",
+        "cover": "https://s.mfcdn.nl/images/poster/1/69/169ec28da56827dee7912155a336cf21@300.webp",
+        "category": "manga",
+        "rating": "safe",
+        "status": "ongoing",
+        "years": {
+          "start": 1997
+        },
+        "counts": {
+          "chapters": 1202
+        },
+        "stats": {
+          "score": 9.68,
+          "rank": 2
+        }
+      },
+      {
+        "ref": "ro8ro",
+        "title": "All-Class Awakening: God Slayer",
+        "cover": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18@300.webp",
+        "category": "manhua",
+        "rating": "safe",
+        "status": "ongoing",
+        "years": {
+          "start": 2025
+        },
+        "counts": {
+          "chapters": 176
+        },
+        "stats": {
+          "score": 7.69,
+          "rank": 3
+        }
+      }
+    ]
+  ],
+  "asks": [
+    "page-site-get-b0cea961",
+    "page-site-get-1b1a3b78",
+    "page-site-get-26279c8e"
+  ],
+  "proves": [
+    "S3.6"
+  ],
+  "gives": "details.answer.json"
+}

@@ -1,157 +1,211 @@
 {
   "items": [
     {
-      "ref": "qv6mw",
-      "title": "Honto Hane.",
-      "cover": "https://s.mfcdn.nl/images/poster/1/67/1673862ddfc851a12f21c1b8fbf8bc93@300.webp",
+      "ref": "jlkm3",
+      "title": "There Is No Philter for Watchdog.",
+      "cover": "https://s.mfcdn.nl/images/poster/7/15/7156678b48015fd69410e7d2b8d1ce61@300.webp",
       "category": "manga",
       "rating": "safe",
       "status": "completed",
       "years": {
-        "start": 2011
+        "start": 2024
+      },
+      "counts": {
+        "chapters": 2
       },
       "stats": {
+        "score": 2,
         "rank": 0
       }
     },
     {
-      "ref": "p86lx",
-      "title": "Ijiwaru Denka wa Hanayome wo Nigasanai",
-      "cover": "https://s.mfcdn.nl/images/poster/a/a2/aa23f05c1e429bbf34ebc0a59d75f117@300.webp",
-      "category": "manga",
-      "rating": "pornographic",
-      "status": "completed",
-      "years": {
-        "start": 2022
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "mz617",
-      "title": "Tokyo Toy BoxES",
-      "cover": "https://s.mfcdn.nl/images/poster/1/cd/1cd9b9a94fb88b1615b1ef0db805017d@300.webp",
+      "ref": "nl6j",
+      "title": "Student Council for Two",
+      "cover": "https://s.mfcdn.nl/images/poster/1/ae/1ae0a7e46e9d65103205c05627d834a5@300.webp",
       "category": "manga",
       "rating": "safe",
       "status": "completed",
       "years": {
-        "start": 2020
+        "start": 2017
+      },
+      "counts": {
+        "chapters": 111
       },
       "stats": {
-        "rank": 0
+        "score": 6.29,
+        "rank": 6547
       }
     },
     {
-      "ref": "qqrx5",
-      "title": "Ruri to Ryouri no Ousama to",
-      "cover": "https://s.mfcdn.nl/images/poster/9/92/992c5294d58093ed2ba1f30b26c61786@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2015
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "ov6ky",
-      "title": "Haraguro Ouji no Ryakudatsu Dekiai - Haikaburi Reijou wa Amayakasaretemasu",
-      "cover": "https://s.mfcdn.nl/images/poster/7/a6/7a6a38cbd861166777a255bc21cfa1bf@300.webp",
+      "ref": "qv3vv",
+      "title": "Loving Living VR. Mushoku na Ore no BL (Babinikus Love)",
+      "cover": "https://s.mfcdn.nl/images/poster/c/31/c31207f22fc3267521e30c91c26ca543@300.webp",
       "category": "manga",
       "rating": "pornographic",
       "status": "completed",
       "years": {
         "start": 2021
       },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "n46jj",
-      "title": "Ikenai Onmyouji",
-      "cover": "https://s.mfcdn.nl/images/poster/4/65/4658296e5c8d53a0d39bb7806af8f7e7@300.webp",
-      "category": "manga",
-      "rating": "erotica",
-      "status": "completed",
-      "years": {
-        "start": 2009
+      "counts": {
+        "chapters": 1
       },
       "stats": {
         "rank": 0
       }
     },
     {
-      "ref": "51w8v",
-      "title": "Tomorrow",
-      "cover": "https://s.mfcdn.nl/images/poster/c/e9/ce903d017a331d157d515fe231f09905@300.webp",
+      "ref": "lllqq",
+      "title": "Moonlight Act",
+      "cover": "https://s.mfcdn.nl/images/poster/d/c3/dc35400fc73688731183902f21823004@300.webp",
       "category": "manga",
       "rating": "safe",
       "status": "completed",
       "years": {
-        "start": 1997
+        "start": 2008
+      },
+      "counts": {
+        "chapters": 142
       },
       "stats": {
-        "rank": 0
+        "score": 8.5,
+        "rank": 6283
       }
     },
     {
-      "ref": "l860m",
-      "title": "Nanten desu ka?",
-      "cover": "https://s.mfcdn.nl/images/poster/4/b1/4b1e1443c0d5ac727ecc2467c71285ee@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2012
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "510vv",
-      "title": "Yamasugi-san wa Seiheki Yabasugi",
-      "cover": "https://s.mfcdn.nl/images/poster/9/38/93820a8597b98d829652f9a6f5dced6c@300.webp",
+      "ref": "w64yk",
+      "title": "The Dwarf Next Door",
+      "cover": "https://s.mfcdn.nl/images/poster/c/cd/ccd8da0fb96f41a1e745f15326401d53@300.webp",
       "category": "manga",
       "rating": "safe",
       "status": "completed",
       "years": {
         "start": 2025
       },
+      "counts": {
+        "chapters": 10
+      },
       "stats": {
-        "rank": 0
+        "score": 9,
+        "rank": 4038
       }
     },
     {
-      "ref": "v970l",
-      "title": "Kasane no Tao",
-      "cover": "https://s.mfcdn.nl/images/poster/c/74/c7442979a5b4d41eb3f1039b97794f27@300.webp",
+      "ref": "jwx0y",
+      "title": "I Don't Want to Become a Saint! I Want to Hide My Exceptional Skills to Live in Peace With the Little Ones",
+      "cover": "https://s.mfcdn.nl/images/poster/d/cb/dcb576dbd22f98bff06985f829a3c5dc@300.webp",
       "category": "manga",
       "rating": "safe",
       "status": "completed",
       "years": {
-        "start": 2010
+        "start": 2022
+      },
+      "counts": {
+        "chapters": 10
+      },
+      "stats": {
+        "score": 8,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "39638",
+      "title": "I Will Live as the Wife of a Sweet Madman",
+      "cover": "https://s.mfcdn.nl/images/poster/7/df/7df3dc29fd8c6b0842d0d66889b30986@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2023
+      },
+      "counts": {
+        "chapters": 25
+      },
+      "stats": {
+        "score": 10,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "v772l",
+      "title": "Happiness Recommended",
+      "cover": "https://s.mfcdn.nl/images/poster/b/13/b130b00fa1b6301790532a3ad13d39e0@300.webp",
+      "category": "manga",
+      "rating": "erotica",
+      "status": "completed",
+      "years": {
+        "start": 2003
+      },
+      "counts": {
+        "chapters": 2
       },
       "stats": {
         "rank": 0
       }
     },
     {
-      "ref": "w8yok",
-      "title": "Totsunagi Kaoru Kimi no Kou",
-      "cover": "https://s.mfcdn.nl/images/poster/7/21/72153956bee1a14ca0b49246d4246119@300.webp",
+      "ref": "wq96",
+      "title": "High School Exciting",
+      "cover": "https://s.mfcdn.nl/images/poster/6/71/6715b90e2c9303324d7997738a5ee2d0@300.webp",
       "category": "manga",
-      "rating": "erotica",
+      "rating": "safe",
       "status": "completed",
       "years": {
-        "start": 2024
+        "start": 1993
+      },
+      "counts": {
+        "chapters": 433
       },
       "stats": {
-        "score": 10,
+        "score": 7.33,
+        "rank": 4004
+      }
+    },
+    {
+      "ref": "ll0o3",
+      "title": "The Mute Girl and Her New Friend",
+      "cover": "https://s.mfcdn.nl/images/poster/b/be/bbe6bd8903445defbac46b5a71b14e83@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2020
+      },
+      "counts": {
+        "chapters": 89
+      },
+      "stats": {
+        "score": 9.25,
+        "rank": 2632
+      }
+    },
+    {
+      "ref": "y2xwj",
+      "title": "Legend of the Galactic Heroes - Portraits of Heroes",
+      "cover": "https://s.mfcdn.nl/images/poster/a/1f/a1f1b7c5d20f378b1388dcdb69c3f716@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2006
+      },
+      "counts": {
+        "chapters": 31
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "p86n9",
+      "title": "Macross FF",
+      "cover": "https://s.mfcdn.nl/images/poster/d/75/d75d12bc31bc3f72fa1406fd38667e34@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "counts": {
+        "chapters": 2
+      },
+      "stats": {
         "rank": 0
       }
     },
@@ -165,334 +219,63 @@
       "years": {
         "start": 1999
       },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "w61kl",
-      "title": "Royal Sex Education",
-      "cover": "https://s.mfcdn.nl/images/poster/6/ab/6abb2a618f0647f666a383329f7c92b6@300.webp",
-      "category": "manga",
-      "rating": "erotica",
-      "status": "completed",
-      "years": {
-        "start": 2025
+      "counts": {
+        "chapters": 10
       },
       "stats": {
-        "score": 10,
-        "rank": 0
+        "score": 7,
+        "rank": 4731
       }
     },
     {
-      "ref": "r4rpo",
-      "title": "We're Expelling you. The One Getting Expelled Wasn't Me but the Silent Magic Girl",
-      "cover": "https://s.mfcdn.nl/images/poster/8/6e/86eab5d19ab22496d149f2b46be6b9e4@300.webp",
+      "ref": "jz14y",
+      "title": "Macross ff: Fortissimo",
+      "cover": "https://s.mfcdn.nl/images/poster/8/98/898638c3f5cf474d53b3097666d4da72@300.webp",
       "category": "manga",
       "rating": "suggestive",
       "status": "completed",
       "years": {
-        "start": 2023
-      },
-      "stats": {
-        "score": 8.5,
-        "rank": 4248
-      }
-    },
-    {
-      "ref": "kvvw",
-      "title": "Hitokui",
-      "cover": "https://s.mfcdn.nl/images/poster/4/2f/42fb8c58f37241ad9f7afadf9044f77f@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
         "start": 2012
       },
-      "stats": {
-        "score": 1,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "l867m",
-      "title": "What The Millionaire Wants...",
-      "cover": "https://s.mfcdn.nl/images/poster/a/0d/a0daffa58763ff3ff711bc6880819f77@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2018
+      "counts": {
+        "chapters": 2
       },
       "stats": {
         "rank": 0
       }
     },
     {
-      "ref": "qn6p3",
-      "title": "Cross-Country",
-      "cover": "https://s.mfcdn.nl/images/poster/5/ad/5ad6fbddc5358481291baa6e0cb44de1@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 1996
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "vvow4",
-      "title": "Dokushi",
-      "cover": "https://s.mfcdn.nl/images/poster/c/31/c3164bda611f5801899b44cd425c8cb6@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2009
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "k2176",
-      "title": "Yoru, Anata no Amai Koe",
-      "cover": "https://s.mfcdn.nl/images/poster/6/38/638a3a3fd53d3242d28e46929d0b592c@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2010
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "k2174",
-      "title": "Ochita Watashi wa, Amaku Kawareru.",
-      "cover": "https://s.mfcdn.nl/images/poster/d/79/d79c46a0f74bbd3419c6b062db648d7c@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2020
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "1vyvm",
-      "title": "Demons Hot Spring Mysterious Story",
-      "cover": "https://s.mfcdn.nl/images/poster/7/b7/7b76a205f23c3e8b7cea1bed341ab635@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2018
-      },
-      "stats": {
-        "score": 8,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "l8676",
-      "title": "Otonari to, Harebare",
-      "cover": "https://s.mfcdn.nl/images/poster/a/e5/ae5fce1d46fe85287c532300cf9cf61d@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2019
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "jz173",
-      "title": "Soshite, Kimi o Suki ni Naru",
-      "cover": "https://s.mfcdn.nl/images/poster/b/d8/bd80dba0ab5f9e5b483c32b066ffa3f4@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2011
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "9m3nm",
-      "title": "Boku no Shiranai Koi no Hanashi",
-      "cover": "https://s.mfcdn.nl/images/poster/2/83/2839e12f8f595cab688a60a59ad07362@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2009
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "8l3my",
-      "title": "Watashitachi ni wa Furerarenai Jijou ga aru",
-      "cover": "https://s.mfcdn.nl/images/poster/5/5b/55bde3dde4f2fc6a0fa1baee801df84d@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2021
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "lnrn6",
-      "title": "Yuri on Livestream, Yaoi Behind the Screen",
-      "cover": "https://s.mfcdn.nl/images/poster/1/10/1108d0fa683ea49dde1a290da562a23e@300.webp",
-      "category": "manga",
-      "rating": "erotica",
-      "status": "completed",
-      "years": {
-        "start": 2022
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "y8m1p",
-      "title": "Hidden Heart",
-      "cover": "https://s.mfcdn.nl/images/poster/b/f0/bf024369aa987315b9ad38caf2750d25@300.webp",
-      "category": "manga",
-      "rating": "erotica",
-      "status": "completed",
-      "years": {
-        "start": 2023
-      },
-      "stats": {
-        "score": 10,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "yokz",
-      "title": "Alice in the Country of Clover: Bloody Twins",
-      "cover": "https://s.mfcdn.nl/images/poster/c/b3/cb3c7aac03afe9eb2a3c18400a893154@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2009
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "2v3y2",
-      "title": "Ichiya Kagirija Owarenai",
-      "cover": "https://s.mfcdn.nl/images/poster/6/34/634ef99520d4d566cf8e0de9652d1ff4@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2021
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "moz68",
-      "title": "The Crown Prince is Obsessed with the Girl of His Dreams",
-      "cover": "https://s.mfcdn.nl/images/poster/6/89/689986b9bb7923dfe4fe0167bd2fac6b@300.webp",
-      "category": "manga",
-      "rating": "erotica",
-      "status": "completed",
-      "years": {
-        "start": 2025
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "0x375",
-      "title": "Koushi Ankokuden",
-      "cover": "https://s.mfcdn.nl/images/poster/9/33/93391bed8d669f7a610601e9cbcc6bb1@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 1977
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "ovv35",
-      "title": "Your voice makes me melt meaning",
-      "cover": "https://s.mfcdn.nl/images/poster/e/63/e63b16a67a490a7f659375755a3199a0@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2024
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "z8n4m",
-      "title": "Ijiwaru Onzoushi no Kani na Dokuga - Sono Kyuuai kara wa Nigerarenai",
-      "cover": "https://s.mfcdn.nl/images/poster/f/4c/f4c3d5a814b938532b2fd9a525408743@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2024
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "y8m5z",
-      "title": "Azato Kawaii Watashi ga Yuushou",
-      "cover": "https://s.mfcdn.nl/images/poster/e/74/e74dcd27584d2fe22b02ab160ffa24c7@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2022
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "3vp5y",
-      "title": "Retro Game",
-      "cover": "https://s.mfcdn.nl/images/poster/4/4d/44daa9445c970806cc592add6941ca9a@300.webp",
+      "ref": "y89nj",
+      "title": "Boku no Kanojo wa Kessen Heiki",
+      "cover": "https://s.mfcdn.nl/images/poster/f/4d/f4d0c8f0fcb5becc63746ddfa2171dee@300.webp",
       "category": "manga",
       "rating": "safe",
       "status": "completed",
       "years": {
         "start": 2023
       },
+      "counts": {
+        "chapters": 2
+      },
       "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "026nk",
+      "title": "Reliance",
+      "cover": "https://s.mfcdn.nl/images/poster/0/a7/0a788ab9371c5370714a23b5a5730d59@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2022
+      },
+      "counts": {
+        "chapters": 21
+      },
+      "stats": {
+        "score": 4,
         "rank": 0
       }
     },
@@ -506,37 +289,11 @@
       "years": {
         "start": 2023
       },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "5k8vj",
-      "title": "Legend of the Galactic Heroes",
-      "cover": "https://s.mfcdn.nl/images/poster/4/f4/4f4d422c95967586903fb75165cf07ac@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 1986
+      "counts": {
+        "chapters": 30
       },
       "stats": {
-        "score": 10,
-        "rank": 8257
-      }
-    },
-    {
-      "ref": "l3pxn",
-      "title": "Yokai Hunter",
-      "cover": "https://s.mfcdn.nl/images/poster/4/0d/40d3ad6f5c55c225e640c775fcf9e79f@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 1974
-      },
-      "stats": {
-        "rank": 0
+        "rank": 8175
       }
     },
     {
@@ -549,68 +306,12 @@
       "years": {
         "start": 2019
       },
-      "stats": {
-        "score": 9.06,
-        "rank": 835
-      }
-    },
-    {
-      "ref": "7zz6",
-      "title": "Mei's Butler",
-      "cover": "https://s.mfcdn.nl/images/poster/8/8f/88f6676f4bab3e70ab3bf56427bde972@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2006
+      "counts": {
+        "chapters": 191
       },
       "stats": {
-        "score": 8,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "6v80",
-      "title": "Ojosama Wa Oyomesama. ‐The Young Lady Gets Married‐",
-      "cover": "https://s.mfcdn.nl/images/poster/b/be/bbed9a175e4c8dd8e79a6bf94790482f@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2007
-      },
-      "stats": {
-        "score": 10,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "9o90q",
-      "title": "Spirits & Cat Ears",
-      "cover": "https://s.mfcdn.nl/images/poster/f/cc/fccd786256ae67ad97d98aaebe49f29d@300.webp",
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "completed",
-      "years": {
-        "start": 2014
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "npl6l",
-      "title": "Punch Rush JK Tara-chan",
-      "cover": "https://s.mfcdn.nl/images/poster/9/6c/96c619024ab5204eaf215d9b74687df7@300.webp",
-      "category": "manga",
-      "rating": "erotica",
-      "status": "completed",
-      "years": {
-        "start": 2023
-      },
-      "stats": {
-        "score": 10,
-        "rank": 0
+        "score": 8.76,
+        "rank": 748
       }
     },
     {
@@ -623,60 +324,79 @@
       "years": {
         "start": 2006
       },
+      "counts": {
+        "chapters": 397
+      },
       "stats": {
         "score": 9.44,
-        "rank": 1396
+        "rank": 1521
       }
     },
     {
-      "ref": "mzqj8",
-      "title": "Gon, The Tanukitsune",
-      "cover": "https://s.mfcdn.nl/images/poster/c/85/c85d17af621313a4a0a1cb67f6d8d2ea@300.webp",
+      "ref": "lrozn",
+      "title": "I Was Reincarnated as the Strongest Protagonist Who Would Eventually Become a Hero, but It Seems the Burden Was Too Heavy for Me",
+      "cover": "https://s.mfcdn.nl/images/poster/0/96/09631613c00bff81ed31129b8d5222a8@300.webp",
       "category": "manga",
       "rating": "safe",
       "status": "completed",
       "years": {
-        "start": 2022
+        "start": 2024
+      },
+      "counts": {
+        "chapters": 17
+      },
+      "stats": {
+        "score": 8.59,
+        "rank": 3723
+      }
+    },
+    {
+      "ref": "k21kv",
+      "title": "Bachi-Bachi BURST",
+      "cover": "https://s.mfcdn.nl/images/poster/6/65/6657887b0723fe3095bf34d9bddbc74d@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2012
+      },
+      "counts": {
+        "chapters": 26
       },
       "stats": {
         "rank": 0
       }
     },
     {
-      "ref": "09qx5",
-      "title": "She Is a Countess Whose Face Is Unrecognizable, But She Is Doted Upon By the Evil Duke! @comic",
-      "cover": "https://s.mfcdn.nl/images/poster/e/58/e58e0f771a1aa7fdb138c982f769a03d@300.webp",
+      "ref": "pw45x",
+      "title": "Notes for a C-Class Esper",
+      "cover": "https://s.mfcdn.nl/images/poster/6/96/696d4d835c82316c8c9a9fe43d96c4d8@300.webp",
       "category": "manga",
-      "rating": "safe",
+      "rating": "erotica",
       "status": "completed",
       "years": {
-        "start": 2026
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 55
       },
       "stats": {
-        "score": 10,
-        "rank": 0
+        "score": 5.43,
+        "rank": 6016
       }
     },
     {
-      "ref": "5o3v",
-      "title": "Marriage Without Love",
-      "cover": "https://s.mfcdn.nl/images/poster/8/a0/8a00175670384657bb6df7500e9f029b@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "gxz",
-      "title": "Summertime Rendering 2026: The Room that Dreams of Murder",
-      "cover": "https://s.mfcdn.nl/images/poster/4/c8/4c8909787d64c86d586360d33640d95d@300.webp",
+      "ref": "w14z6",
+      "title": "Night of a Thousand Nights",
+      "cover": "https://s.mfcdn.nl/images/poster/d/69/d69fcdf9a55a8b6878510b47dd115eb7@300.webp",
       "category": "manga",
       "rating": "safe",
       "status": "completed",
       "years": {
-        "start": 2022
+        "start": 2007
+      },
+      "counts": {
+        "chapters": 45
       },
       "stats": {
         "score": 9,
@@ -684,32 +404,125 @@
       }
     },
     {
-      "ref": "09307",
-      "title": "Platinum Dyed in Spring",
-      "cover": "https://s.mfcdn.nl/images/poster/a/8d/a8d0e1241a78dae1e5700c44514a8c81@300.webp",
+      "ref": "jlyw4",
+      "title": "Zoku Takeda Shingen",
+      "cover": "https://s.mfcdn.nl/images/poster/1/1d/11d35f51bf4a1b936b60783a083693a5@300.webp",
       "category": "manga",
       "rating": "safe",
       "status": "completed",
       "years": {
-        "start": 2023
+        "start": 1988
+      },
+      "counts": {
+        "chapters": 11
       },
       "stats": {
-        "score": 5.5,
-        "rank": 8181
+        "rank": 0
       }
     },
     {
-      "ref": "mvp8p",
-      "title": "Beloved Lion and Omega Cage",
-      "cover": "https://s.mfcdn.nl/images/poster/6/3a/63a9b206464dd3e82222c71830dc03f4@300.webp",
+      "ref": "ov0l4",
+      "title": "May I Help You? (merorico)",
+      "cover": "https://s.mfcdn.nl/images/poster/8/79/879d11930971599e67c639fd56796d87@300.webp",
       "category": "manga",
-      "rating": "erotica",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2026
+      },
+      "counts": {
+        "chapters": 4
+      },
+      "stats": {
+        "score": 9,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "jz02n",
+      "title": "May I help you?",
+      "cover": "https://s.mfcdn.nl/images/poster/f/bd/fbd9cc7f447c2af50d104dc39c0e9562@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 4
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "8yq63",
+      "title": "Menchantachi wa Koi Shiteru.",
+      "cover": "https://s.mfcdn.nl/images/poster/0/87/087abb9675bffe74253a223922503234@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2026
+      },
+      "counts": {
+        "chapters": 1
+      },
+      "stats": {
+        "score": 2.5,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "mz6qx",
+      "title": "The Dog that Doesn't Bark Pet a Cat",
+      "cover": "https://s.mfcdn.nl/images/poster/9/9e/99eedac1382e174e2e10680c3c997c26@300.webp",
+      "category": "manga",
+      "rating": "safe",
       "status": "completed",
       "years": {
         "start": 2022
       },
+      "counts": {
+        "chapters": 5
+      },
       "stats": {
-        "score": 2.5,
+        "score": 8.67,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "vy82",
+      "title": "Kaze Hikaru",
+      "cover": "https://s.mfcdn.nl/images/poster/c/a4/ca430e3d6994167ad634cece777c0fc7@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 1997
+      },
+      "counts": {
+        "chapters": 187
+      },
+      "stats": {
+        "score": 8,
+        "rank": 9183
+      }
+    },
+    {
+      "ref": "5vmxq",
+      "title": "Small Planet",
+      "cover": "https://s.mfcdn.nl/images/poster/c/99/c9960668cf1e89e48d3167359bb3ba6e@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 1985
+      },
+      "counts": {
+        "chapters": 1
+      },
+      "stats": {
         "rank": 0
       }
     }
