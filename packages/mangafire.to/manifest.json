@@ -3,6 +3,7 @@
   "id": "mangafire.to",
   "name": "MangaFire",
   "home": "https://mangafire.to",
+  "icon": "https://mangafire.to/images/icons/favicon.svg",
   "kind": "series",
   "adult": false,
   "languages": [

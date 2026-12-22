@@ -9,7 +9,7 @@ import { join, relative } from 'node:path';
 import { ROOT, bootScript, pageScriptOf, sourceScript } from './build.ts';
 import { stable } from './cases.ts';
 import { owedLive, points, todays, verdicts, waiting, type Evidence, type LiveRecord, type Linted, type Verdict } from './checks.ts';
-import { SPEC, manifestFaults, needsOf, type CallName, type Index, type IndexEntry, type Json, type Manifest, type Published } from './host.ts';
+import { SPEC, manifestFaults, needsOf, nextVersion, type CallName, type Index, type IndexEntry, type Json, type Manifest, type Published } from './host.ts';
 import { lintSite, siteReplaces } from './lint.ts';
 import { toReview } from './review.ts';
 import { readAnswer, readExchanges, readPackage, readRecordings, unusedRecordings, type Package } from './store.ts';
@@ -112,7 +112,7 @@ export async function examine(id: string): Promise<Examined> {
 }
 
 /** The tester's verdict on a source as it stands (tester.md, The report). */
-export function reportOf(x: Examined, version: number) {
+export function reportOf(x: Examined, version: string) {
   const record = existsSync(liveFile(x.pkg)) ? json(liveFile(x.pkg)) as LiveRecord : undefined;
   return {
     spec: SPEC, id: x.pkg.id, version, made: new Date().toISOString(), mode: 'replay' as const, points: x.all, gives: x.pkg.manifest.gives,
@@ -228,7 +228,9 @@ export async function pack(x: Examined, index: Index, dist: string): Promise<{ s
   const page = x.pkg.manifest.pages?.some((p) => p.run) ? await pageScriptOf(x.pkg.dir, x.pkg.family) : null;
   const same = last !== undefined && last.files['source.js'] === sha(source) && last.files['page.js'] === (page === null ? undefined : sha(page))
     && stable(withoutVersion(json(join(dist, last.path, 'manifest.json')))) === stable(fixed);
-  const version = same ? last.version : (last?.version ?? 0) + 1;
+  // (The first packages' index said a whole number.)
+  const before = last && String(last.version);
+  const version = same ? before! : nextVersion(before, x.pkg.manifest.spec);
   if (same) return { said: `${id} ${version} (unchanged)`, news };
   const path = `packages/${id}/${version}/`;
   mkdirSync(join(dist, path), { recursive: true });
@@ -239,14 +241,14 @@ export async function pack(x: Examined, index: Index, dist: string): Promise<{ s
   for (const [name, text] of Object.entries(files)) writeFileSync(join(dist, path, name), text);
   const m: Manifest = x.pkg.manifest;
   const entry: IndexEntry = {
-    id, version, spec: m.spec, name: m.name, ...(m.names ? { names: m.names } : {}), kind: m.kind, adult: m.adult, languages: m.languages,
+    id, version, spec: m.spec, name: m.name, ...(m.names ? { names: m.names } : {}), ...(m.icon ? { icon: m.icon } : {}), kind: m.kind, adult: m.adult, languages: m.languages,
     hosts: m.hosts.map((h) => (typeof h === 'string' ? h : h.host)), needs: needsOf(m), path,
     files: Object.fromEntries(Object.entries(files).map(([name, text]) => [name, sha(text)])),
   };
   // What's new for the owner: a host it didn't reach before, and each point newly marked not applicable.
   for (const host of entry.hosts) if (last && !last.hosts.includes(host)) news.push(`${id} now also reaches ${host}`);
-  const before = last ? (json(join(dist, last.path, 'report.json')) as { points: Record<string, Verdict> }).points : {};
-  for (const [point, verdict] of Object.entries(x.all)) if (verdict.is === 'n/a' && verdict.evidence !== undefined && before[point]?.is !== 'n/a') news.push(`${id}: ${point} is marked not applicable: ${verdict.why} (${verdict.evidence})`);
+  const said = last ? (json(join(dist, last.path, 'report.json')) as { points: Record<string, Verdict> }).points : {};
+  for (const [point, verdict] of Object.entries(x.all)) if (verdict.is === 'n/a' && verdict.evidence !== undefined && said[point]?.is !== 'n/a') news.push(`${id}: ${point} is marked not applicable: ${verdict.why} (${verdict.evidence})`);
   index.packages = [...index.packages.filter((other) => other.id !== id), entry].sort((a, b) => (a.id < b.id ? -1 : 1));
   return { said: `${id} ${version}`, news };
 }

@@ -243,7 +243,7 @@ test('S10.1 S10.2 a site of a family: its family\'s cases recorded for it as the
 
     writeFileSync(join(dir, 'site.ts'), "import { defineSite } from '../../lib/index.ts';\nexport default defineSite((h, site, family) => ({ item: family.item }));\n");
     assert.deepEqual(of()[0], { is: 'pass' }, 'it replaces one call');
-    assert.deepEqual(reportOf({ pkg: site({}).pkg, all: {}, liveIsCurrent: false } as never, 1).replaces, ['item'], 'the report counts it');
+    assert.deepEqual(reportOf({ pkg: site({}).pkg, all: {}, liveIsCurrent: false } as never, '1').replaces, ['item'], 'the report counts it');
     writeFileSync(join(dir, 'site.ts'), `export default defineSite(() => ({ ${e.out.calls.map((call) => `${call}: () => null`).join(', ')} }));\n`);
     assert.match(of()[0]!.why!, /replaces every call the source has/);
     writeFileSync(join(dir, 'site.ts'), 'export default defineSite((h, site, family) => ({ ...family }));\n');

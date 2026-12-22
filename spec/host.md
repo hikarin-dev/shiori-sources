@@ -177,6 +177,8 @@ How strongly the wall is held differs by host, and the difference is deliberate:
 - **A package of another major** is treated the same. One major is live at a time, and the index
   says which.
 - **The model's version is the spec's.**
+- **A source's version is the spec's major, then its releases under it:** `1`, `1.1`, `1.2`, …, compared part by
+  part as numbers. A new major is every source rebuilt against the next spec, never one source's own news.
 
 ## The index
 
@@ -193,9 +195,10 @@ interface Index {
 
 interface IndexEntry {
   id: string;
-  version: number;
+  version: string;                 // "1", "1.1", … (Versions)
   spec: string;                    // "1.0"
   name: string; names?: Record<Lang, string>;
+  icon?: Address;                  // the site's own icon, for a list of sources not installed yet
   kind: 'works' | 'series' | 'both';
   adult: boolean;
   languages: Lang[];

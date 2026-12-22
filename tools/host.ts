@@ -5,6 +5,7 @@ export * from '../../src/sources/errors.ts';
 export * from '../../src/sources/hosts.ts';
 export * from '../../src/sources/templates.ts';
 export * from '../../src/sources/manifest.ts';
+export * from '../../src/sources/version.ts';
 export * from '../../src/sources/model.ts';
 export * from '../../src/sources/pictures.ts';
 export * from '../../src/sources/signs.ts';

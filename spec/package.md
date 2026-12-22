@@ -73,7 +73,8 @@ interface Manifest {
   name: string;                    // shown everywhere, readable in every language
   names?: Record<Lang, string>;
   home: Address;                   // the site's front page
-  icon?: Address;                  // the site's own icon, at a lasting address
+  icon?: Address;                  // the site's own icon, at a lasting address; for a site with none, a small mark drawn
+                                   // for the package, as an SVG `data:` address. Shown beside the source's name
   kind: 'works' | 'series' | 'both';
   adult: boolean;                  // for Safe Mode
   languages: Lang[];               // the languages it serves works in
@@ -197,7 +198,7 @@ The published manifest carries these too. An author never writes them:
 
 | Field | What it is |
 |---|---|
-| `version` | A whole number, one more than the last published package whose files differed. So no one forgets to raise it, and packing again after a helper changes raises it by itself |
+| `version` | `1` for the first release under the spec's major, then `1.1`, `1.2`, … each time its files differ from the last published ones: every fix or addition is a `.x`. The next major (`2`) is the spec's own, for every source at once. The release job counts it, so no one forgets to raise it, and packing again after a helper changes raises it by itself. (The first packages say it as a whole number, `1`.) |
 | `calls` | The calls `source.ts` has, read from the module, so a host knows them without running it |
 | `needs` | What it asks of a host beyond requests: `page` where it declares `pages`; `check`, a host whose site pages pass the site's check, where one of them says `check` (Site pages) |
 | `sourceHash` | SHA-256 over the authored files, by which the live record is matched to the code it ran against |

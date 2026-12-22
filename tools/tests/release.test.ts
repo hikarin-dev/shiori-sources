@@ -43,11 +43,11 @@ test('the release job\'s packing: a package under its version with the index bes
     assert.deepEqual(first, { said: 'example 1', news: [] });
     const at = join(dist, 'packages/example/1');
     const published = JSON.parse(readFileSync(join(at, 'manifest.json'), 'utf8')) as Published;
-    assert.deepEqual([published.id, published.version, published.sourceHash, [...published.calls].sort()], ['example', 1, 'the-hash', ['derive', 'item', 'list', 'page', 'pages']]);
-    const report = JSON.parse(readFileSync(join(at, 'report.json'), 'utf8')) as { id: string; version: number; points: Record<string, { is: string }> };
-    assert.deepEqual([report.id, report.version, Object.keys(report.points).length], ['example', 1, 74]);
+    assert.deepEqual([published.id, published.version, published.sourceHash, [...published.calls].sort()], ['example', '1', 'the-hash', ['derive', 'item', 'list', 'page', 'pages']]);
+    const report = JSON.parse(readFileSync(join(at, 'report.json'), 'utf8')) as { id: string; version: string; points: Record<string, { is: string }> };
+    assert.deepEqual([report.id, report.version, Object.keys(report.points).length], ['example', '1', 74]);
     const entry = index.packages[0]!;
-    assert.deepEqual([entry.id, entry.version, entry.path, entry.hosts], ['example', 1, 'packages/example/1/', ['example.org', 'api.example.org', '*.cdn.example.net']]);
+    assert.deepEqual([entry.id, entry.version, entry.path, entry.hosts], ['example', '1', 'packages/example/1/', ['example.org', 'api.example.org', '*.cdn.example.net']]);
     for (const [name, hash] of Object.entries(entry.files)) assert.equal(sha(readFileSync(join(at, name), 'utf8')), hash, `${name} is the file the index names`);
 
     // The published script, as a host would load it: the same case answers the same.
@@ -56,11 +56,11 @@ test('the release job\'s packing: a package under its version with the index bes
     assert.deepEqual([out.failed, (out.ran[0]!.value as { title: string }).title], [undefined, 'First']);
 
     assert.deepEqual(await pack(await examined(manifest), index, dist), { said: 'example 1 (unchanged)', news: [] });
-    assert.equal(existsSync(join(dist, 'packages/example/2')), false, 'nothing changed, so no new version');
+    assert.equal(existsSync(join(dist, 'packages/example/1.1')), false, 'nothing changed, so no new version');
 
     const wider = await pack(await examined({ ...manifest, hosts: [...manifest.hosts, 'more.example.org'] }), index, dist);
-    assert.deepEqual(wider, { said: 'example 2', news: ['example now also reaches more.example.org'] });
-    assert.deepEqual(index.packages.map((p) => [p.id, p.version]), [['example', 2]]);
+    assert.deepEqual(wider, { said: 'example 1.1', news: ['example now also reaches more.example.org'] });
+    assert.deepEqual(index.packages.map((p) => [p.id, p.version]), [['example', '1.1']]);
   } finally { rmSync(dist, { recursive: true, force: true }); }
 });
 
@@ -91,7 +91,7 @@ test('a package whose site pages run a function carries page.js: in the index by
     assert.equal(index.packages[0]!.files['page.js'], sha(page));
 
     const [installed] = await readInstalled({ index: dist });
-    assert.deepEqual([installed!.id, installed!.version, installed!.unavailable.map((r) => r.says), installed!.page], ['paged', 1, [], page], 'the desktop host reads it whole, and can run it');
+    assert.deepEqual([installed!.id, installed!.version, installed!.unavailable.map((r) => r.says), installed!.page], ['paged', '1', [], page], 'the desktop host reads it whole, and can run it');
     // As the desktop host's site pages put it in a page and take the function a page's `run` names (site-pages.ts).
     const siteClient = { list: async (kind: string) => ({ items: [{ ref: 'a1', title: `Listed ${kind}` }] }), token: async () => 'made-up' };
     const ran = (run: string, route: string, value?: string) => runInNewContext(`(() => {\n${page}\n;return __page;\n})()[${JSON.stringify(run)}]`, { window: { siteClient } })(route, value) as Promise<unknown>;

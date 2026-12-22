@@ -138,7 +138,7 @@ async function check(id: string): Promise<number> {
   for (const f of x.evidence.lint.filter((l) => l.review)) console.log(`carries   ${f.point}  ${f.file}${f.line ? `:${f.line}` : ''}  ${f.says}`);
   for (const line of x.evidence.out.said) console.log(`the page said: ${line}`);
   mkdirSync(join(ROOT, '.work', id), { recursive: true });
-  writeFileSync(join(ROOT, '.work', id, 'report.json'), `${JSON.stringify(reportOf(x, 0), null, 2)}\n`);
+  writeFileSync(join(ROOT, '.work', id, 'report.json'), `${JSON.stringify(reportOf(x, '0'), null, 2)}\n`);
   const why = stops(x);
   const desktop = inDesktop(x.pkg.manifest);
   if (desktop) console.log(`In Shiori Desktop: ${desktop}.`);

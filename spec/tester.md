@@ -324,7 +324,7 @@ build of a source**, and it stops when they're spent. Everything already recorde
 interface Report {
   spec: string;                        // "1.0"
   id: string;
-  version: number;
+  version: string;
   made: string;                        // when
   mode: 'replay';
   points: Record<string, {
