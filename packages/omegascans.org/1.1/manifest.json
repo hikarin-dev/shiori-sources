@@ -1,0 +1,231 @@
+{
+  "spec": "1.0",
+  "id": "omegascans.org",
+  "name": "Omega Scans",
+  "home": "https://omegascans.org",
+  "icon": "https://omegascans.org/favicon.ico",
+  "kind": "series",
+  "adult": true,
+  "languages": [
+    "en"
+  ],
+  "hosts": [
+    "omegascans.org",
+    {
+      "host": "api.omegascans.org",
+      "referer": "https://omegascans.org/",
+      "origin": "https://omegascans.org"
+    },
+    {
+      "host": "media.omegascans.org",
+      "referer": "https://omegascans.org/",
+      "origin": "https://omegascans.org"
+    }
+  ],
+  "pace": {
+    "interval": 1000,
+    "basis": {
+      "from": "reference",
+      "url": "https://github.com/keiyoushi/extensions-source/blob/main/src/en/omegascans/src/eu/kanade/tachiyomi/extension/en/omegascans/OmegaScans.kt"
+    }
+  },
+  "lists": [
+    "latest",
+    "popular",
+    "new"
+  ],
+  "search": {
+    "tags": [
+      "genre"
+    ],
+    "sorts": [
+      "popular",
+      "latest",
+      "new",
+      {
+        "id": "title",
+        "name": "Title, A to Z"
+      }
+    ]
+  },
+  "filters": [
+    {
+      "id": "genre",
+      "name": "Genres",
+      "kind": "many",
+      "on": [
+        "search",
+        "latest",
+        "popular",
+        "new"
+      ],
+      "options": [
+        {
+          "id": "drama",
+          "name": "Drama"
+        },
+        {
+          "id": "fantasy",
+          "name": "Fantasy"
+        },
+        {
+          "id": "harem",
+          "name": "Harem"
+        },
+        {
+          "id": "milf",
+          "name": "MILF"
+        },
+        {
+          "id": "romance",
+          "name": "Romance"
+        }
+      ]
+    },
+    {
+      "id": "status",
+      "name": "Status",
+      "kind": "one",
+      "on": [
+        "search",
+        "latest",
+        "popular",
+        "new"
+      ],
+      "options": [
+        {
+          "id": "all",
+          "name": "All"
+        },
+        {
+          "id": "ongoing",
+          "name": "Ongoing"
+        },
+        {
+          "id": "hiatus",
+          "name": "On hiatus"
+        },
+        {
+          "id": "dropped",
+          "name": "Dropped"
+        },
+        {
+          "id": "completed",
+          "name": "Completed"
+        }
+      ]
+    }
+  ],
+  "details": "apart",
+  "refs": {
+    "item": {
+      "link": "{home}/series/{ref}",
+      "reads": [
+        "{home}/series/{ref}"
+      ]
+    },
+    "chapter": {
+      "shape": "{title}~{chapter}",
+      "of": "{title}",
+      "link": "{home}/series/{title}/{chapter}",
+      "reads": [
+        "{home}/series/{title}/{chapter}"
+      ]
+    }
+  },
+  "defaults": {
+    "language": "en",
+    "title": "en"
+  },
+  "gives": [
+    "altTitles",
+    "description",
+    "cover",
+    "people",
+    "tags",
+    "category",
+    "status",
+    "years",
+    "original",
+    "counts.chapters",
+    "direction",
+    "schedule",
+    "stats.score",
+    "stats.views",
+    "chapter.number",
+    "chapter.title",
+    "chapter.posted",
+    "chapter.lock",
+    "chapter.thumbnail"
+  ],
+  "continuity": {
+    "pageKey": "omegascans://{title}/{chapter}/{n}.{ext}"
+  },
+  "na": {
+    "S1.16": {
+      "reason": "The source gives no category or rating outside the app's own: its categories are manhwa and manga, and it gives no rating (the API says nothing of one title's content; the site as a whole is adult).",
+      "evidence": "https://api.omegascans.org/series/i-possessed-the-body-of-a-delinquent-girl and https://api.omegascans.org/query (recorded): no rating or content field on a series"
+    },
+    "S2.7": {
+      "reason": "The site releases no volumes: a series is a list of chapters. Its `seasons` are empty and its chapter list names no volume.",
+      "evidence": "https://api.omegascans.org/series/i-possessed-the-body-of-a-delinquent-girl (`seasons: []`) and https://api.omegascans.org/chapter/query?page=1&perPage=1000&series_id=800 (recorded)"
+    },
+    "S2.9": {
+      "reason": "No chapter list asked holds a chapter before it is out: every chapter is dated at or before the time it was asked, the timed releases (`drip_interval_hours`) included. The reference leaves out a chapter dated after now, and so does this source, but there is no such chapter to prove it by.",
+      "evidence": "https://api.omegascans.org/chapter/query?page=1&perPage=1000&series_id=800, https://api.omegascans.org/chapter/query?page=1&perPage=1000&series_id=821 (a series released one chapter a day) and https://api.omegascans.org/chapter/query?page=1&perPage=1000&series_id=489 (recorded); https://github.com/keiyoushi/extensions-source/blob/main/lib-multisrc/heancms/src/eu/kanade/tachiyomi/multisrc/heancms/HeanCms.kt (fetchChapters filters dateUpload after now)"
+    },
+    "S3.10": {
+      "reason": "The site serves no thumbnails of a chapter's pages: a chapter's answer is its pages' full pictures. `chapter_thumbnail` is one picture for the chapter, given as its thumbnail.",
+      "evidence": "https://api.omegascans.org/chapter/i-possessed-the-body-of-a-delinquent-girl/chapter-17 (recorded): `chapter_data.images` and nothing else of its pages"
+    },
+    "S3.11": {
+      "reason": "The site offers no chapter as one file: pages are fetched one by one.",
+      "evidence": "https://api.omegascans.org/chapter/i-possessed-the-body-of-a-delinquent-girl/chapter-17 (recorded), and https://github.com/keiyoushi/extensions-source/blob/main/lib-multisrc/heancms/src/eu/kanade/tachiyomi/multisrc/heancms/HeanCms.kt (pages one by one)"
+    },
+    "S4.6": {
+      "reason": "The site ships no rules a source must fetch: every address is in the API's own answers, which are plain JSON.",
+      "evidence": "https://api.omegascans.org/series/i-possessed-the-body-of-a-delinquent-girl, https://api.omegascans.org/chapter/query?page=1&perPage=1000&series_id=800 and https://api.omegascans.org/chapter/i-possessed-the-body-of-a-delinquent-girl/chapter-17 (recorded)"
+    },
+    "S5.1": {
+      "reason": "No site page: every call is a plain request to the site's public JSON API.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/main/lib-multisrc/heancms/src/eu/kanade/tachiyomi/multisrc/heancms/HeanCms.kt (plain requests to the API), and every recording here"
+    },
+    "S5.3": {
+      "reason": "No site page: every call is a plain request to the site's public JSON API.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/main/lib-multisrc/heancms/src/eu/kanade/tachiyomi/multisrc/heancms/HeanCms.kt (plain requests to the API), and every recording here"
+    },
+    "S5.4": {
+      "reason": "No site page: every call is a plain request to the site's public JSON API.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/main/lib-multisrc/heancms/src/eu/kanade/tachiyomi/multisrc/heancms/HeanCms.kt (plain requests to the API), and every recording here"
+    },
+    "S6.2": {
+      "reason": "Pages are served as plain pictures, nothing scrambled.",
+      "evidence": "https://api.omegascans.org/chapter/i-possessed-the-body-of-a-delinquent-girl/chapter-17 (recorded: plain picture addresses on media.omegascans.org), and https://github.com/keiyoushi/extensions-source/blob/main/lib-multisrc/heancms/src/eu/kanade/tachiyomi/multisrc/heancms/HeanCms.kt (pages fetched as they are)"
+    },
+    "S7.2": {
+      "reason": "No sign-in: every series and every free chapter is read signed out. An account only buys chapters sold for coins, which are listed locked.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/main/lib-multisrc/heancms/src/eu/kanade/tachiyomi/multisrc/heancms/HeanCms.kt (sign-in only adds a bearer token for paid chapters), and every case here was recorded signed out"
+    },
+    "S7.4": {
+      "reason": "No sign-in: nothing the source reads needs one. A paid chapter is listed locked and its pages are never asked.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/main/lib-multisrc/heancms/src/eu/kanade/tachiyomi/multisrc/heancms/HeanCms.kt (sign-in only adds a bearer token for paid chapters), and every case here was recorded signed out"
+    },
+    "S9.3": {
+      "reason": "Today's galleries keep one form of ref only: a series by its slug, a chapter as `{series}~{chapter}`. No older form exists.",
+      "evidence": "The continuity sheet for the site (.work/compatibility.md): \"No older forms found\"; today.json gives the one form of a stored chapter's ref"
+    }
+  },
+  "calls": [
+    "list",
+    "search",
+    "detailsOf",
+    "item",
+    "chapters",
+    "pages",
+    "derive",
+    "shortId"
+  ],
+  "needs": [],
+  "sourceHash": "1c05b62f0bb2d7e663f94921bfe2f4852fb4880e5346251534b76b15818954af",
+  "version": "1.1"
+}
