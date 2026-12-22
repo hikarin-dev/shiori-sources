@@ -17,3 +17,5 @@ recordings/**/*.heic
 recordings/**/*.heif
 recordings/**/*.ico
 recordings/**/*.svg
+# What the release job packed: published on the `repo` branch.
+dist/

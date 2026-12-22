@@ -3,6 +3,17 @@
 Every source Shiori reads from lives here as a package, with the spec they're written
 against and (from P2) the tools that test and pack them. Nothing here ships inside the public app.
 
+## Installing them
+
+In Shiori Desktop, open **Settings → Browse → Repositories** and paste this repository's address:
+
+```
+https://github.com/hikarin-dev/shiori-sources
+```
+
+Shiori reads the packed sources from the `repo` branch: what the release job wrote (`index.json` and
+`packages/<id>/<version>/`), byte for byte, and nothing else. It's never edited by hand.
+
 ## What's here
 
 | Folder | What it holds | Since |
