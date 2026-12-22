@@ -1,0 +1,31 @@
+{
+  "call": "detailsOf",
+  "args": [
+    [
+      {
+        "ref": "22557",
+        "title": "Imaizumi Brings All the Gyarus to His House 8",
+        "cover": "https://images.hentainexus.com/v2/78da2d8e416a43310c05efe2750892255b56cef237b264a5942604d2ae42ee5e53ba9d8179ef559ee55252aa4d231e0a75f404875c94c1868b41671d4b1842599268c5ea813aa532bbf8f2d015e655d8a0270b938ab750c031daceea740e02ebd1493a224c5fb5a1785f131c3118b89c4aec1bafa3e4512e4701a031ab8390b668d667523431b5a63cb2fb543449eb7dd418b4b7f667135e2d1b8e26ed28a7a3dcff53787edcafe7ef8f9fdb3c7f3eae7feeb61d8a7618540136786c90f6f55ceff2fe05a3ae4b84/001.png.thumb.jpg"
+      },
+      {
+        "ref": "22556",
+        "title": "All for You - Nicole's Visit -",
+        "cover": "https://images.hentainexus.com/v2/78da1d8e4b8e02310c05ef923542761c270e67e98d3f31a3d1805a626685b83b3d2c5f95547acff22897d2fa5c8950b5810c1fd634d4a94e1cc8ec0a64e22a582da6395274e6d5c6e8ab8ea486c62e42ec64238c5963799bbd0a691b24961ab192a5438e2055e6e94642c30157f609544e258e1bcfade4562e5b099bf21f424aa4d9392782670ac831341bd66804e2312a8800af5cb238a89b2e3097ad9cb672ffa400f0bcdfafe7dfafbf9b9dbff7ebc7dd0e87637610aa0007d80f90faf358aff27a03aa934c1c/001.png.thumb.jpg"
+      },
+      {
+        "ref": "22555",
+        "title": "I Wanna Wipe My Memory and Do It All Over Again!",
+        "cover": "https://images.hentainexus.com/v2/78da1d8ecd6a03310c84dfc5e71024d9ab9f3ccb5e24db4a294d58487b0a79f79a45a0c37cd2ccbccbabdc8ab9ca9af41432e8696dd6e9ba355765370a844901d616c0acd32293b9458078c74144885b7440ebda557003e4e9915e7b9348630f731e2ece3046aba09bf2e8c4b23e03b45cca5835de7bc9bddcd60e43adf33c4bd495832662bc3af4a0ad2a77211d1ac2b5cfa099ea83836c5bbd86f85e2e7b799e5600783d9ef7ebefd7df23aedfc7fd648fc5701982560258c2b184f49fd7fc94cf3f9e3c4bff/001.png.thumb.jpg"
+      }
+    ]
+  ],
+  "asks": [
+    "get-hentainexus-com-view-22557-574c554f",
+    "get-hentainexus-com-view-22556-b0f01671",
+    "get-hentainexus-com-view-22555-97aa799f"
+  ],
+  "proves": [
+    "S3.6"
+  ],
+  "gives": "details.answer.json"
+}

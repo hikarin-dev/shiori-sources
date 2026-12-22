@@ -1,0 +1,94 @@
+{
+  "call": "detailsOf",
+  "args": [
+    [
+      {
+        "ref": "big-shot",
+        "title": "Big Shot!",
+        "altTitles": [
+          {
+            "lang": "ko",
+            "text": "빅샷!"
+          }
+        ],
+        "description": "Hyunsoo is a long-time batboy dreaming of becoming a professional baseball player. But now, he's aiming for the first homerun of his life, with the captain's girlfriend as his target?!",
+        "cover": "https://media.omegascans.org/file/zFSsXt/znqmp3sg5pz6ryrnwsbltp28.webp",
+        "category": "manhwa",
+        "status": "ongoing",
+        "original": "ko",
+        "counts": {
+          "chapters": 7
+        },
+        "direction": "vertical",
+        "schedule": [
+          "thu"
+        ],
+        "stats": {
+          "score": 4.75,
+          "views": 143102
+        }
+      },
+      {
+        "ref": "new-town-massage",
+        "title": "New Town Massage",
+        "altTitles": [
+          {
+            "lang": "ko",
+            "text": "신도시 마사지"
+          }
+        ],
+        "description": "Such a soft and plump texture, like pudding… Ji Seongmin became a massage therapist just so he could touch women. Now he lives out his dreams in the New Town of Seotan, a place filled with young, fit married women!\n“I don’t think I can touch a body like yours without feeling something.”",
+        "cover": "https://media.omegascans.org/file/zFSsXt/kn4kr7whrhxatwt0cl2j9evs.webp",
+        "category": "manhwa",
+        "status": "ongoing",
+        "original": "ko",
+        "counts": {
+          "chapters": 39
+        },
+        "direction": "vertical",
+        "schedule": [
+          "thu"
+        ],
+        "stats": {
+          "score": 4.6,
+          "views": 1343576
+        }
+      },
+      {
+        "ref": "i-possessed-the-body-of-a-delinquent-girl",
+        "title": "I Possessed the Body of a Delinquent Girl",
+        "altTitles": [
+          {
+            "lang": "ko",
+            "text": "일진녀 몸속에 빙의합니다"
+          }
+        ],
+        "description": "Those bitches who tormented me all through school... You ruined my life, and now get to live happily? I'll ruin every last one of you. Starting with you, the one living the perfect college life everyone envies.",
+        "cover": "https://media.omegascans.org/file/zFSsXt/tz60qermv71wb5080a6921cn.webp",
+        "category": "manhwa",
+        "status": "ongoing",
+        "original": "ko",
+        "counts": {
+          "chapters": 18
+        },
+        "direction": "vertical",
+        "schedule": [
+          "tue"
+        ],
+        "stats": {
+          "score": 4.2352943,
+          "views": 689250
+        }
+      }
+    ]
+  ],
+  "asks": [
+    "get-api-omegascans-org-series-big-shot-578ae919",
+    "get-api-omegascans-org-series-new-town-massage-727ef1b4",
+    "get-api-omegascans-org-series-i-possessed-the-body-of-a-delinque-58d0b80f"
+  ],
+  "proves": [
+    "S3.6"
+  ],
+  "gives": "details.answer.json"
+}

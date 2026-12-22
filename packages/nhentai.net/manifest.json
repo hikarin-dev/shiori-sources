@@ -3,6 +3,7 @@
   "id": "nhentai.net",
   "name": "nhentai",
   "home": "https://nhentai.net",
+  "icon": "https://nhentai.net/favicon.png",
   "kind": "works",
   "adult": true,
   "languages": ["en", "ja", "zh"],

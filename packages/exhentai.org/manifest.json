@@ -3,6 +3,7 @@
   "id": "exhentai.org",
   "name": "ExHentai",
   "home": "https://exhentai.org",
+  "icon": "https://exhentai.org/favicon.ico",
   "family": "ehentai",
   "site": {
     "home": "https://exhentai.org",
@@ -35,6 +36,7 @@
   "auth": {
     "kind": "cookies",
     "unlocks": ["all"],
+    "page": "https://forums.e-hentai.org/index.php?act=Login&CODE=00",
     "cookies": ["exhentai.org"],
     "asks": ["ipb_member_id", "ipb_pass_hash", "igneous"]
   },

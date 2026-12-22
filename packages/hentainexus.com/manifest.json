@@ -3,6 +3,7 @@
   "id": "hentainexus.com",
   "name": "HentaiNexus",
   "home": "https://hentainexus.com",
+  "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PGcgZmlsbD0iI2Y5NzMxNiI+PHJlY3QgeD0iMSIgeT0iNiIgd2lkdGg9IjUiIGhlaWdodD0iMjAiIHJ4PSIxLjI1Ii8+PHJlY3QgeD0iMTAiIHk9IjYiIHdpZHRoPSI1IiBoZWlnaHQ9IjIwIiByeD0iMS4yNSIvPjxyZWN0IHg9IjUiIHk9IjEzLjUiIHdpZHRoPSI2IiBoZWlnaHQ9IjUiLz48cmVjdCB4PSIxNyIgeT0iNiIgd2lkdGg9IjUiIGhlaWdodD0iMjAiIHJ4PSIxLjI1Ii8+PHJlY3QgeD0iMjYiIHk9IjYiIHdpZHRoPSI1IiBoZWlnaHQ9IjIwIiByeD0iMS4yNSIvPjxwYXRoIGQ9Ik0xOC40IDZoMy4zYTEuNCAxLjQgMCAwIDEgMS4yNS43OEwzMC42IDIyLjZWMjZoLTMuM2ExLjQgMS40IDAgMCAxLTEuMjUtLjc4TDE4LjQgOS40eiIvPjwvZz48L3N2Zz4=",
   "kind": "works",
   "adult": true,
   "languages": [
@@ -128,6 +129,7 @@
       ]
     }
   ],
+  "details": "apart",
   "refs": {
     "item": {
       "link": "{home}/view/{ref}"

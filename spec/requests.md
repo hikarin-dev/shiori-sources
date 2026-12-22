@@ -262,9 +262,9 @@ file) is one of the source's `settings`, with the best as its default.
 interface Auth {
   kind: 'window' | 'cookies' | 'key';
   unlocks: ('all' | 'adult' | 'bought' | 'original' | 'archive' | 'limits')[];
-  page?: Address;                     // `window`: the site's own sign-in page
+  page?: Address;                     // `window`, and `cookies` where it has one: the site's own sign-in page
   cookies?: string[];                 // `window`, `cookies`: the domains signing out clears
-  asks?: string[];                    // `cookies`: the names of the cookies to paste, each a cookie's name
+  asks?: string[];                    // `cookies`: the names of the cookies that sign in, each a cookie's name
   holds?: string[];                   // `window`: the names of the cookies that carry the sign-in
   key?: {                             // `key`: how the key is sent
     setting: string;                  // the `secret` setting that holds it
@@ -281,15 +281,27 @@ interface Auth {
 | `kind` | How the person signs in |
 |---|---|
 | `window` | On the site's own sign-in page, in a window of Shiori Desktop. Its cookies are kept on the sources' session |
-| `cookies` | By pasting the named cookies, copied from the site in their own browser, into a window of Shiori Desktop, for a site whose sign-in page can't be passed in such a window |
+| `cookies` | On `page`, in a window of the Chrome or Edge installed there, on an empty profile of its own, from which Shiori Desktop takes the named cookies; or by pasting them, copied from the site in their own browser. For a site whose sign-in page can't be passed in a window of Shiori Desktop |
 | `key` | By entering an API key the site gave them |
 
 - A source with no `auth` has no sign-in.
-- **Pasting is for a site whose own sign-in can't be passed in the window** (the owner, 2026-12-12):
+- **`cookies` is for a site whose own sign-in can't be passed in the window** (the owner, 2026-12-12
+  and 2026-12-22):
   its check loops or refuses there. The package's notes say what was seen. A sign-in is one kind:
-  where the window works, it's `window`, with no pasting beside it or after it, and a source goes
+  where the window works, it's `window`, with nothing beside it or after it, and a source goes
   back to `window` once the site's page can be passed there again.
-  - The window has a password field for each name in `asks`. The values are kept as a key is:
+  - **Where the source names its `page`, a browser opens it first:** Chrome, else Edge, started by
+    Shiori Desktop on a profile made empty for this one sign-in and deleted after it. The person
+    signs in there and passes whatever the site asks of them. Once every cookie in `asks` is on
+    the domains `cookies` names, with a value the site gives someone signed in, their values are
+    taken and kept as pasted ones are, and the window closes. A site that signs in on another
+    domain of its own has the source's `home` opened once that is done, in a tab beside it, since
+    it may set these cookies only there.
+  - Nothing is done to a page in that window: Shiori Desktop asks the browser for that profile's
+    cookies and nothing else, and the browser says of itself what it always says.
+  - **Pasting is there too:** at once where no `page` is named or neither browser is installed,
+    and whenever the person asks for it. The window has a password field for each name in `asks`.
+  - The values are kept as a key is:
     encrypted by the system's own store, and not at all where the system can't encrypt, until
     the person signs out. While the host runs, each is set on the sources' session for every
     domain `cookies` names (and its subdomains), as the site sets its own (https only, unseen by
@@ -297,7 +309,8 @@ interface Auth {
     holds them.
   - Once they're kept the window says so, and nothing more: it doesn't try them or say whose they
     are. `account()` says that, as for any sign-in, where the site can.
-  - Only what the person pastes. Nothing reads any browser's cookie store, nothing pretends to be
+  - Only what the person pastes, or that one profile holds. Nothing reads the person's own
+    browser or any profile of theirs, nothing pretends to be
     a browser or a device it isn't, and nothing passes a site's check on the person's behalf.
 - **Sign-in is offered only for what it unlocks:** `all` (the site shows nothing signed out),
   `adult` (adult or hidden titles), `bought` (bought, rented or members' chapters), `original`

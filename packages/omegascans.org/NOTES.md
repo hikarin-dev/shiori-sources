@@ -87,8 +87,9 @@ Read from this source's recordings (`recordings/omegascans.org`).
   Korean (`original: ko`, a `manhwa`, read top to bottom), one in kana Japanese (`manga`). Otherwise the work
   is a `manhwa` read top to bottom, as today's galleries keep every one of this site's works (the owner's
   review, 2026-12-12); its first language is then not given.
-- **What a list's entry carries** (`details: inline`): its title, other names, description, cover, status,
-  schedule, chapter count (`meta.chapters_count`), views and score. Tags and people only come with the series.
+- **What a list's entry carries**: its title, other names, description, cover, status,
+  schedule, chapter count (`meta.chapters_count`), views and score. Tags and people only come with the series, so
+  they are asked a series a card (`/series/{slug}`) and `details` is `apart` (the owner, 2026-12-22).
 - **A chapter's own answer names who bought it** (`who_bought`: other readers' account ids and roles). The
   recorder keeps answers whole, so `recordings/omegascans.org/get-api-omegascans-org-chapter-…` holds those ids
   as the site gave them to anyone.

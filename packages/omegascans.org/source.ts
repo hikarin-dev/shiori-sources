@@ -2,7 +2,7 @@
 // (api.omegascans.org): its lists and search, a series, its chapters (paid and early-access ones listed locked) and a
 // free chapter's pages, which are plain pictures on the site's media server.
 import {
-  absolute, chapterNumber, compact, defineSource, fail, people, plain, seconds, status as statusOf, tag, text,
+  absolute, chapterNumber, compact, defineSource, fail, filled, people, plain, seconds, status as statusOf, tag, text,
   type Chapter, type Derived, type How, type Item, type Json, type Part, type Weekday,
 } from '../../lib/index.ts';
 
@@ -231,6 +231,12 @@ export default defineSource((h) => {
   return {
     list: async (kind, next, how?: How) => (LISTS.has(kind) ? browse('', how, kind, next) : fail('changed', `there is no list "${kind}"`)),
     search: async (query, next, how?: How) => browse(query, how, undefined, next),
+
+    // A list names no series' tags or people: each card's own series is asked.
+    detailsOf: (cards) => filled(cards, async ({ ref }) => {
+      const { people, tags } = derivedOf(await series(ref));
+      return compact({ people, tags });
+    }),
 
     item: async (ref, kept) => itemOf(await series(slugOf(ref, kept))),
 

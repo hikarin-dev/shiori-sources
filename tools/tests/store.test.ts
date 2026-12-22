@@ -68,6 +68,9 @@ test('against the site, an answer is held to the fields its recording had, not t
   const accepted = { items: [{ ref: 'a', title: { en: 'A', ja: 'エー' }, cover: 'https://example.org/a.png', tags: [{ kind: 'genre', name: 'x' }] }, { ref: 'b', title: 'B', description: { en: 'About b.' } }], next: 2 };
   assert.deepEqual(lacks(accepted, { items: [{ ref: 'c', title: { ko: '씨' }, cover: 'https://example.org/c.png', tags: [{ kind: 'genre', name: 'y' }], description: { fr: 'De c.' } }], next: null }), []);
   assert.deepEqual(lacks(accepted, { items: [{ ref: 'c', title: 'C', tags: [{ name: 'y' }] }], next: 3 }), ['.items[].cover', '.items[].tags[].kind', '.items[].description']);
+  // An early-access lock whose time has come is over; one still to come, and a paid one, are missed.
+  const locked = (lock: object) => ({ items: [{ ref: 'a', lock }] }), free = { items: [{ ref: 'a' }] };
+  assert.deepEqual([locked({ kind: 'early', freeAt: 1_000_000 }), locked({ kind: 'early', freeAt: 99_999_999_999 }), locked({ kind: 'paid' })].map((was) => lacks(was, free)), [[], ['.items[].lock'], ['.items[].lock']]);
 });
 
 test('a build\'s budget is the number, and what the owner granted that build above it', () => {

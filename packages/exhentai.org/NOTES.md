@@ -32,12 +32,13 @@ The family's, listed in full in `families/ehentai/NOTES.md`:
   site's pages and the account's settings, and a gallery's page carries the member's number for its own scripts
   (`apiuid`), never a name. So the source can't say whose account is signed in, and offers no `account()`; a signed-in
   case reads the site as the account sees it all the same.
-- **Signed in by pasting the site's cookies** (auth kind `cookies`, `spec/requests.md` Accounts). The forums' sign-in
+- **Signed in by the site's cookies** (auth kind `cookies`, `spec/requests.md` Accounts). The forums' sign-in
   page (`https://forums.e-hentai.org/index.php?act=Login&CODE=00`, JHenTai's `ELogin`) can't be passed in Shiori
   Desktop's window (the owner, 2026-12-12): its Cloudflare check never ends there. The Turnstile widget times out,
   `cf_clearance` is set, and the page that loads next is challenged again, while the same page passes in the owner's
-  own Chrome. So the person signs in to `exhentai.org` in their own browser and pastes three of its cookies into
-  Shiori Desktop's window. These are the three that the apps reading the site with a sign-in keep:
+  own Chrome. So that page (`auth.page`) opens in Chrome's own window, on an empty profile, and Shiori Desktop
+  takes three cookies of `exhentai.org` from it; or the person pastes them from their own browser (the owner,
+  2026-12-22). The forums sign in on `e-hentai.org`: `exhentai.org` sets its own as its home is visited after that. These are the three that the apps reading the site with a sign-in keep:
   - `ipb_member_id` and `ipb_pass_hash`, the forums' account and its password's hash;
   - `igneous`, ExHentai's own access.
 

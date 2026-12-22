@@ -3,6 +3,7 @@
   "id": "mangadex.org",
   "name": "MangaDex",
   "home": "https://mangadex.org",
+  "icon": "https://mangadex.org/edge/challenge-assets/favicon.svg",
   "kind": "series",
   "adult": false,
   "languages": [

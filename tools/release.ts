@@ -124,9 +124,11 @@ export function reportOf(x: Examined, version: string) {
 // The shape of a value: what kind each field is, a list as the fields its entries have between them. A text
 // by language is one thing: which languages an item has is the item's own, and moves with the site's content.
 const TEXTS = new Set(['title', 'description', 'names']);
+// An early-access lock ends by itself: a chapter whose time has come is free, and lacks nothing.
+const ended = (key: string, v: unknown) => key === 'lock' && isRecord(v) && v.kind === 'early' && typeof v.freeAt === 'number' && v.freeAt * 1000 <= Date.now();
 function shape(value: unknown): unknown {
   if (Array.isArray(value)) return [value.map(shape).reduce((all: unknown, one) => (isRecord(all) && isRecord(one) ? { ...all, ...one } : one), undefined) ?? 'nothing'];
-  if (isRecord(value)) return Object.fromEntries(Object.entries(value).filter(([key]) => key !== 'extra' && key !== 'sha256' && key !== 'size').map(([key, v]) => [key, TEXTS.has(key) && isRecord(v) ? 'texts' : shape(v)]));
+  if (isRecord(value)) return Object.fromEntries(Object.entries(value).filter(([key, v]) => key !== 'extra' && key !== 'sha256' && key !== 'size' && !ended(key, v)).map(([key, v]) => [key, TEXTS.has(key) && isRecord(v) ? 'texts' : shape(v)]));
   return value === null ? 'null' : typeof value;
 }
 const isRecord = (value: unknown): value is Record<string, unknown> => typeof value === 'object' && value !== null && !Array.isArray(value);

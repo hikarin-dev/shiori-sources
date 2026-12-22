@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-12T04:51:49.046Z",
-  "sourceHash": "c0bcb6e7aa5eb96901e5ee286fdd70ec6dee7aa9f4b150f53898a189fa2b3d9f",
+  "at": "2026-12-22T03:29:45.124Z",
+  "sourceHash": "3e94c35dfa87d9bdb7779d499c643e70917651c5bbe4d41cfe8d2ba712d35b8d",
   "requests": 248,
   "hosts": [
     "btn.gold-usergeneratedcontent.net",
@@ -33,6 +33,33 @@
     "search": "same",
     "thumb": "same",
     "thumbs": "same"
+  },
+  "asked": {
+    "cover": "2026-12-22T03:29:45.124Z",
+    "derive-no-id": "2026-12-22T03:29:45.124Z",
+    "derive-today": "2026-12-22T03:29:45.124Z",
+    "item-long": "2026-12-22T03:29:45.124Z",
+    "item": "2026-12-22T03:29:45.124Z",
+    "latest-1": "2026-12-22T03:29:45.124Z",
+    "latest-end": "2026-12-22T03:29:45.124Z",
+    "not-found": "2026-12-22T03:29:45.124Z",
+    "page": "2026-12-22T03:29:45.124Z",
+    "pages-kept-today": "2026-12-22T03:29:45.124Z",
+    "pages": "2026-12-22T03:29:45.124Z",
+    "popular": "2026-12-22T03:29:45.124Z",
+    "published": "2026-12-22T03:29:45.124Z",
+    "reads-galleries": "2026-12-22T03:29:45.124Z",
+    "reads-reader": "2026-12-22T03:29:45.124Z",
+    "reads-typed": "2026-12-22T03:29:45.124Z",
+    "search-exclude": "2026-12-22T03:29:45.124Z",
+    "search-tag-popular-month": "2026-12-22T03:29:45.124Z",
+    "search-tag-popular-week": "2026-12-22T03:29:45.124Z",
+    "search-tag-popular-year": "2026-12-22T03:29:45.124Z",
+    "search-tag-popular": "2026-12-22T03:29:45.124Z",
+    "search-tag-sorted": "2026-12-22T03:29:45.124Z",
+    "search": "2026-12-22T03:29:45.124Z",
+    "thumb": "2026-12-22T03:29:45.124Z",
+    "thumbs": "2026-12-22T03:29:45.124Z"
   },
   "points": {
     "S3.15": "pass",

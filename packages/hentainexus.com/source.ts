@@ -2,7 +2,7 @@
 // and its search (`/?q=`), the popular page, a gallery's page (`/view/{id}`) and its reader (`/read/{id}`), whose
 // page list the reader's script carries encoded (decoded here: see `readerList`).
 import {
-  absolute, all, attr, compact, defineSource, fail, first, parse, plain, seconds, tag, text,
+  absolute, all, attr, compact, defineSource, fail, filled, first, parse, plain, seconds, tag, text,
   type Derived, type How, type Item, type Json, type Page, type Part, type Read, type Tag, type TagKind,
 } from '../../lib/index.ts';
 
@@ -195,6 +195,12 @@ export default defineSource((h) => {
     },
 
     search: async (query, next, how) => listed([text(query), ...termsOf(how)].filter(Boolean).join(' '), next),
+
+    // A list gives a gallery's title and cover alone: the rest is on each card's own page.
+    detailsOf: (cards) => filled(cards, async ({ ref }) => {
+      const { people, tags, counts, posted } = derivedOf((await gallery(ref)).kept);
+      return compact({ people, tags, counts, posted });
+    }),
 
     item: async (ref) => {
       const { kept } = await gallery(ref);

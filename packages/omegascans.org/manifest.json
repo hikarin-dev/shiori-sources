@@ -3,6 +3,7 @@
   "id": "omegascans.org",
   "name": "Omega Scans",
   "home": "https://omegascans.org",
+  "icon": "https://omegascans.org/favicon.ico",
   "kind": "series",
   "adult": true,
   "languages": [
@@ -115,7 +116,7 @@
       ]
     }
   ],
-  "details": "inline",
+  "details": "apart",
   "refs": {
     "item": {
       "link": "{home}/series/{ref}",

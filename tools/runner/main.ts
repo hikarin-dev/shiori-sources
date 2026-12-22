@@ -24,6 +24,7 @@ import { extname, join, resolve, sep } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { builtSite } from '../../../build/built.mjs';
 import { pastedRestorer, prepareSession, signInWindows } from '../../../desktop/source-sign-in.js';
+import { browserSignIn, installedBrowser } from '../../../desktop/source-library/browser-sign-in.ts';
 import { KEYS, PASTED, hasPasted, pastedCookies, sourceKeys } from '../../../desktop/source-library/keys.ts';
 import { pastedSignIn, readInstalled, type Installed } from '../../../desktop/source-library/packages.ts';
 import { onSession } from '../../../desktop/source-library/sender.ts';
@@ -79,7 +80,9 @@ app.whenReady().then(async () => {
   if (job.mode === 'sign-in') {
     // In a window, what it sets on the sign-in's domains is named (never a value) as the source's session, as Shiori
     // Desktop names it.
-    await signInWindows({ sources: [], installed, session: sources, BrowserWindow: prepared.BrowserWindow ?? BrowserWindow, pasted, sessions: notesIn(job.profile) }).signIn(job.id);
+    const found = prepared.BrowserWindow ? null : installedBrowser();
+    const browser = found && { name: found.name, open: (o: Omit<Parameters<typeof browserSignIn>[0], 'browser' | 'dir'>) => browserSignIn({ browser: found, dir: join(job.profile, 'sign-in-browser'), ...o }) };
+    await signInWindows({ sources: [], installed, session: sources, BrowserWindow: prepared.BrowserWindow ?? BrowserWindow, pasted, sessions: notesIn(job.profile), browser }).signIn(job.id);
     await sources.cookies.flushStore();
     finish(job.manifest.auth?.kind === 'cookies' ? { kept: hasPasted(join(job.profile, PASTED), job.id) } : {}, 0);
     return;

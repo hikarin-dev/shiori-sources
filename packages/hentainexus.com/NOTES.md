@@ -91,7 +91,8 @@ original (`.jpg` or `.png`), as today.
   file's own (zlib and hex: a signature, the file's hash, its name and a month). They hold no time of their own
   that would end them; whether the site stops honouring an old one isn't known, so the pages are plain addresses
   and `pages` hands out fresh ones each time it's asked.
-- **Cards** carry a title and a cover (the first page's thumbnail) and nothing more: no `details`.
+- **Cards** carry a title and a cover (the first page's thumbnail) and nothing more. Their tags, people, page count
+  and date are asked a gallery a card (`/view/{id}`), so `details` is `apart` (the owner, 2026-12-22).
 - **Lists.** `latest` is the front page (the order the site adds galleries in, which isn't the galleries'
   numbers: an older gallery listed again comes first). `popular` is the "Popular" page (`/explore/hot`): one page
   of 30, no next. "Most favourited" is the search ordered `sort:popular`, with no words. The pages filter and tags
