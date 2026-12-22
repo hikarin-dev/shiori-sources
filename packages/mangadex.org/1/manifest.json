@@ -1,0 +1,579 @@
+{
+  "spec": "1.0",
+  "id": "mangadex.org",
+  "name": "MangaDex",
+  "home": "https://mangadex.org",
+  "kind": "series",
+  "adult": false,
+  "languages": [
+    "af",
+    "sq",
+    "ar",
+    "az",
+    "eu",
+    "be",
+    "bn",
+    "bg",
+    "my",
+    "ca",
+    "zh-Hans",
+    "zh-Hant",
+    "cv",
+    "hr",
+    "cs",
+    "da",
+    "nl",
+    "en",
+    "eo",
+    "et",
+    "fil",
+    "fi",
+    "fr",
+    "ka",
+    "de",
+    "el",
+    "he",
+    "hi",
+    "hu",
+    "ga",
+    "id",
+    "it",
+    "ja",
+    "jv",
+    "kk",
+    "ko",
+    "la",
+    "lt",
+    "ms",
+    "mn",
+    "ne",
+    "no",
+    "fa",
+    "pl",
+    "pt-BR",
+    "pt",
+    "ro",
+    "ru",
+    "sr",
+    "sk",
+    "es-419",
+    "es",
+    "sv",
+    "ta",
+    "te",
+    "th",
+    "tr",
+    "uk",
+    "ur",
+    "uz",
+    "vi"
+  ],
+  "hosts": [
+    "mangadex.org",
+    {
+      "host": "api.mangadex.org",
+      "as": "client"
+    },
+    {
+      "host": "uploads.mangadex.org",
+      "as": "client",
+      "referer": "https://mangadex.org/"
+    },
+    {
+      "host": "api.mangadex.network",
+      "as": "client"
+    },
+    {
+      "host": "*.mangadex.network:*",
+      "as": "client",
+      "referer": "https://mangadex.org/",
+      "origin": "https://mangadex.org",
+      "sees": [
+        "x-cache"
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "is": "throttled",
+      "on": [
+        "*.mangadex.org"
+      ],
+      "status": 429,
+      "wait": {
+        "header": "x-ratelimit-retry-after"
+      }
+    },
+    {
+      "is": "unavailable",
+      "on": [
+        "*.mangadex.org"
+      ],
+      "status": 403,
+      "header": "content-type",
+      "value": "json"
+    },
+    {
+      "is": "banned",
+      "on": [
+        "*.mangadex.org"
+      ],
+      "status": 403
+    }
+  ],
+  "pace": {
+    "interval": 334,
+    "basis": {
+      "from": "reference",
+      "url": "https://github.com/keiyoushi/extensions-source/blob/main/src/all/mangadex/src/eu/kanade/tachiyomi/extension/all/mangadex/MangaDex.kt"
+    }
+  },
+  "buckets": [
+    {
+      "match": "api.mangadex.org/at-home/",
+      "perMinute": 40,
+      "hold": {
+        "remaining": "x-ratelimit-remaining",
+        "resume": "x-ratelimit-retry-after"
+      },
+      "basis": {
+        "from": "published",
+        "url": "https://api.mangadex.org/docs/2-limitations/"
+      }
+    }
+  ],
+  "lists": [
+    "latest",
+    "popular"
+  ],
+  "search": {
+    "tags": [
+      "genre",
+      "theme",
+      "format",
+      "tag",
+      "demographic"
+    ],
+    "sorts": [
+      "latest",
+      {
+        "id": "relevance",
+        "name": "Best match"
+      },
+      "popular",
+      "new",
+      {
+        "id": "title",
+        "name": "Title"
+      },
+      {
+        "id": "year",
+        "name": "Year"
+      }
+    ]
+  },
+  "filters": [
+    {
+      "id": "status",
+      "name": "Status",
+      "kind": "many",
+      "options": [
+        {
+          "id": "ongoing",
+          "name": "Ongoing"
+        },
+        {
+          "id": "completed",
+          "name": "Completed"
+        },
+        {
+          "id": "hiatus",
+          "name": "Hiatus"
+        },
+        {
+          "id": "cancelled",
+          "name": "Cancelled"
+        }
+      ]
+    },
+    {
+      "id": "rating",
+      "name": "Content rating",
+      "kind": "many",
+      "options": [
+        {
+          "id": "safe",
+          "name": "Safe"
+        },
+        {
+          "id": "suggestive",
+          "name": "Suggestive"
+        },
+        {
+          "id": "erotica",
+          "name": "Erotica"
+        },
+        {
+          "id": "pornographic",
+          "name": "Pornographic"
+        }
+      ]
+    }
+  ],
+  "details": "inline",
+  "refs": {
+    "item": {
+      "link": "{home}/title/{ref}",
+      "short": "{ref:8}"
+    },
+    "chapter": {
+      "link": "{home}/chapter/{ref}",
+      "short": "{ref:8}"
+    }
+  },
+  "words": {
+    "rating": [
+      {
+        "id": "erotica",
+        "name": "Erotica"
+      },
+      {
+        "id": "pornographic",
+        "name": "Pornographic"
+      }
+    ]
+  },
+  "gives": [
+    "altTitles",
+    "description",
+    "cover",
+    "people",
+    "tags",
+    "category",
+    "rating",
+    "status",
+    "years",
+    "original",
+    "direction",
+    "related",
+    "chapter.kind",
+    "chapter.number",
+    "chapter.volume",
+    "chapter.title",
+    "chapter.posted",
+    "chapter.groups",
+    "chapter.language",
+    "chapter.pages",
+    "chapter.lock"
+  ],
+  "settings": [
+    {
+      "id": "languages",
+      "name": "Chapter languages",
+      "kind": "many",
+      "default": [
+        "en"
+      ],
+      "options": [
+        {
+          "id": "af",
+          "name": "Afrikaans"
+        },
+        {
+          "id": "sq",
+          "name": "Albanian"
+        },
+        {
+          "id": "ar",
+          "name": "Arabic"
+        },
+        {
+          "id": "az",
+          "name": "Azerbaijani"
+        },
+        {
+          "id": "eu",
+          "name": "Basque"
+        },
+        {
+          "id": "be",
+          "name": "Belarusian"
+        },
+        {
+          "id": "bn",
+          "name": "Bengali"
+        },
+        {
+          "id": "bg",
+          "name": "Bulgarian"
+        },
+        {
+          "id": "my",
+          "name": "Burmese"
+        },
+        {
+          "id": "ca",
+          "name": "Catalan"
+        },
+        {
+          "id": "zh",
+          "name": "Chinese (Simplified)"
+        },
+        {
+          "id": "zh-hk",
+          "name": "Chinese (Traditional)"
+        },
+        {
+          "id": "cv",
+          "name": "Chuvash"
+        },
+        {
+          "id": "hr",
+          "name": "Croatian"
+        },
+        {
+          "id": "cs",
+          "name": "Czech"
+        },
+        {
+          "id": "da",
+          "name": "Danish"
+        },
+        {
+          "id": "nl",
+          "name": "Dutch"
+        },
+        {
+          "id": "en",
+          "name": "English"
+        },
+        {
+          "id": "eo",
+          "name": "Esperanto"
+        },
+        {
+          "id": "et",
+          "name": "Estonian"
+        },
+        {
+          "id": "tl",
+          "name": "Filipino"
+        },
+        {
+          "id": "fi",
+          "name": "Finnish"
+        },
+        {
+          "id": "fr",
+          "name": "French"
+        },
+        {
+          "id": "ka",
+          "name": "Georgian"
+        },
+        {
+          "id": "de",
+          "name": "German"
+        },
+        {
+          "id": "el",
+          "name": "Greek"
+        },
+        {
+          "id": "he",
+          "name": "Hebrew"
+        },
+        {
+          "id": "hi",
+          "name": "Hindi"
+        },
+        {
+          "id": "hu",
+          "name": "Hungarian"
+        },
+        {
+          "id": "ga",
+          "name": "Irish"
+        },
+        {
+          "id": "id",
+          "name": "Indonesian"
+        },
+        {
+          "id": "it",
+          "name": "Italian"
+        },
+        {
+          "id": "ja",
+          "name": "Japanese"
+        },
+        {
+          "id": "jv",
+          "name": "Javanese"
+        },
+        {
+          "id": "kk",
+          "name": "Kazakh"
+        },
+        {
+          "id": "ko",
+          "name": "Korean"
+        },
+        {
+          "id": "la",
+          "name": "Latin"
+        },
+        {
+          "id": "lt",
+          "name": "Lithuanian"
+        },
+        {
+          "id": "ms",
+          "name": "Malay"
+        },
+        {
+          "id": "mn",
+          "name": "Mongolian"
+        },
+        {
+          "id": "ne",
+          "name": "Nepali"
+        },
+        {
+          "id": "no",
+          "name": "Norwegian"
+        },
+        {
+          "id": "fa",
+          "name": "Persian"
+        },
+        {
+          "id": "pl",
+          "name": "Polish"
+        },
+        {
+          "id": "pt-br",
+          "name": "Portuguese (Brazil)"
+        },
+        {
+          "id": "pt",
+          "name": "Portuguese"
+        },
+        {
+          "id": "ro",
+          "name": "Romanian"
+        },
+        {
+          "id": "ru",
+          "name": "Russian"
+        },
+        {
+          "id": "sr",
+          "name": "Serbian"
+        },
+        {
+          "id": "sk",
+          "name": "Slovak"
+        },
+        {
+          "id": "es-la",
+          "name": "Spanish (Latin America)"
+        },
+        {
+          "id": "es",
+          "name": "Spanish"
+        },
+        {
+          "id": "sv",
+          "name": "Swedish"
+        },
+        {
+          "id": "ta",
+          "name": "Tamil"
+        },
+        {
+          "id": "te",
+          "name": "Telugu"
+        },
+        {
+          "id": "th",
+          "name": "Thai"
+        },
+        {
+          "id": "tr",
+          "name": "Turkish"
+        },
+        {
+          "id": "uk",
+          "name": "Ukrainian"
+        },
+        {
+          "id": "ur",
+          "name": "Urdu"
+        },
+        {
+          "id": "uz",
+          "name": "Uzbek"
+        },
+        {
+          "id": "vi",
+          "name": "Vietnamese"
+        }
+      ]
+    }
+  ],
+  "continuity": {
+    "pageKey": "mangadex://{ref}/{n}.{ext}"
+  },
+  "na": {
+    "S3.10": {
+      "reason": "The site serves no thumbnails of a chapter's pages: a chapter's pages are the original files and a reduced set of the same pages (data-saver), nothing smaller.",
+      "evidence": "https://api.mangadex.org/docs/04-chapter/retrieving-chapter/"
+    },
+    "S3.11": {
+      "reason": "The site offers no chapter or title as one file: pages are fetched one by one from a MangaDex@Home node.",
+      "evidence": "https://api.mangadex.org/docs/04-chapter/retrieving-chapter/"
+    },
+    "S5.1": {
+      "reason": "No site page: every request is to the public JSON API, which needs no signer, token or check.",
+      "evidence": "https://api.mangadex.org/docs/"
+    },
+    "S5.3": {
+      "reason": "No site page: every request is to the public JSON API, which needs no signer, token or check.",
+      "evidence": "https://api.mangadex.org/docs/"
+    },
+    "S5.4": {
+      "reason": "No site page: every request is to the public JSON API, which needs no signer, token or check.",
+      "evidence": "https://api.mangadex.org/docs/"
+    },
+    "S6.2": {
+      "reason": "Pages are served as plain pictures, not scrambled.",
+      "evidence": "https://api.mangadex.org/docs/04-chapter/retrieving-chapter/"
+    },
+    "S7.2": {
+      "reason": "No sign-in: every title and chapter is read signed out; an account adds follows and lists, which the app doesn't use.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/main/src/all/mangadex/src/eu/kanade/tachiyomi/extension/all/mangadex/MangaDex.kt (reads everything signed out), and every case here was recorded signed out"
+    },
+    "S7.4": {
+      "reason": "No sign-in: nothing the source reads needs one.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/main/src/all/mangadex/src/eu/kanade/tachiyomi/extension/all/mangadex/MangaDex.kt (reads everything signed out), and every case here was recorded signed out"
+    },
+    "S9.3": {
+      "reason": "Today's galleries keep one form of ref only: the title's or the chapter's UUID in lower case. No older form is found.",
+      "evidence": "plans/source-spec-research/continuity/mangadex.md (Lasting ref: \"No older forms found\")"
+    }
+  },
+  "calls": [
+    "list",
+    "search",
+    "item",
+    "chapters",
+    "pages",
+    "page",
+    "derive",
+    "reads"
+  ],
+  "needs": [],
+  "sourceHash": "798e4c0cf43134f1419d6529a64a9586c851a2c2f0efedc397657bc5b6e59338",
+  "version": 1
+}

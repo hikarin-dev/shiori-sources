@@ -1,0 +1,278 @@
+{
+  "spec": "1.0",
+  "id": "hitomi.la",
+  "version": 1,
+  "made": "2026-12-21T23:36:32.295Z",
+  "mode": "replay",
+  "points": {
+    "S1.1": {
+      "is": "pass"
+    },
+    "S1.2": {
+      "is": "pass"
+    },
+    "S1.3": {
+      "is": "pass"
+    },
+    "S1.4": {
+      "is": "pass"
+    },
+    "S1.5": {
+      "is": "pass"
+    },
+    "S1.6": {
+      "is": "pass"
+    },
+    "S1.7": {
+      "is": "pass"
+    },
+    "S1.8": {
+      "is": "pass"
+    },
+    "S1.9": {
+      "is": "pass"
+    },
+    "S1.10": {
+      "is": "pass"
+    },
+    "S1.11": {
+      "is": "pass"
+    },
+    "S1.12": {
+      "is": "pass"
+    },
+    "S1.13": {
+      "is": "pass"
+    },
+    "S1.14": {
+      "is": "pass"
+    },
+    "S1.15": {
+      "is": "pass"
+    },
+    "S1.16": {
+      "is": "pass"
+    },
+    "S2.1": {
+      "is": "pass"
+    },
+    "S2.2": {
+      "is": "pass"
+    },
+    "S2.3": {
+      "is": "pass"
+    },
+    "S2.4": {
+      "is": "pass"
+    },
+    "S2.5": {
+      "is": "n/a",
+      "why": "not a source of series"
+    },
+    "S2.6": {
+      "is": "n/a",
+      "why": "not a source of series"
+    },
+    "S2.7": {
+      "is": "n/a",
+      "why": "A source of works: a gallery is one work with its pages, never chapters or volumes.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/0231fdbaa5ec585ae2189199e6740ce8af0506c3/src/all/hitomi/src/eu/kanade/tachiyomi/extension/all/hitomi/Hitomi.kt (one chapter a gallery)"
+    },
+    "S2.8": {
+      "is": "n/a",
+      "why": "A source of works: no chapters, so none is locked.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/0231fdbaa5ec585ae2189199e6740ce8af0506c3/src/all/hitomi/src/eu/kanade/tachiyomi/extension/all/hitomi/Hitomi.kt (one chapter a gallery)"
+    },
+    "S2.9": {
+      "is": "n/a",
+      "why": "A source of works: no chapters, so none is listed before it's out.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/0231fdbaa5ec585ae2189199e6740ce8af0506c3/src/all/hitomi/src/eu/kanade/tachiyomi/extension/all/hitomi/Hitomi.kt (one chapter a gallery)"
+    },
+    "S2.10": {
+      "is": "pass"
+    },
+    "S2.11": {
+      "is": "pass"
+    },
+    "S3.1": {
+      "is": "pass"
+    },
+    "S3.2": {
+      "is": "pass"
+    },
+    "S3.3": {
+      "is": "pass"
+    },
+    "S3.4": {
+      "is": "pass"
+    },
+    "S3.5": {
+      "is": "pass"
+    },
+    "S3.6": {
+      "is": "pass"
+    },
+    "S3.7": {
+      "is": "pass"
+    },
+    "S3.8": {
+      "is": "n/a",
+      "why": "not a source of series"
+    },
+    "S3.9": {
+      "is": "pass"
+    },
+    "S3.10": {
+      "is": "pass"
+    },
+    "S3.11": {
+      "is": "n/a",
+      "why": "The site offers no gallery as one file: every client fetches its pages one by one from the picture servers.",
+      "evidence": "https://github.com/H2Owater425/node-hitomi/blob/main/source/structures/media.ts (an image a request), and https://github.com/KotatsuApp/kotatsu-parsers/blob/master/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/HitomiLaParser.kt (getPages)"
+    },
+    "S3.12": {
+      "is": "pass"
+    },
+    "S3.13": {
+      "is": "pass"
+    },
+    "S3.14": {
+      "is": "pass"
+    },
+    "S3.15": {
+      "is": "pass"
+    },
+    "S4.1": {
+      "is": "pass"
+    },
+    "S4.2": {
+      "is": "pass"
+    },
+    "S4.3": {
+      "is": "pass"
+    },
+    "S4.4": {
+      "is": "pass"
+    },
+    "S4.5": {
+      "is": "pass"
+    },
+    "S4.6": {
+      "is": "pass"
+    },
+    "S4.7": {
+      "is": "pass"
+    },
+    "S5.1": {
+      "is": "n/a",
+      "why": "No site page: the gallery files, lists, word index and picture rules are public files read as data.",
+      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/master/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/HitomiLaParser.kt (plain requests only)"
+    },
+    "S5.2": {
+      "is": "pass"
+    },
+    "S5.3": {
+      "is": "n/a",
+      "why": "No site page: the gallery files, lists, word index and picture rules are public files read as data.",
+      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/master/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/HitomiLaParser.kt (plain requests only)"
+    },
+    "S5.4": {
+      "is": "n/a",
+      "why": "No site page: the gallery files, lists, word index and picture rules are public files read as data.",
+      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/master/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/HitomiLaParser.kt (plain requests only)"
+    },
+    "S6.1": {
+      "is": "pass"
+    },
+    "S6.2": {
+      "is": "n/a",
+      "why": "Pages are served as plain pictures, not scrambled.",
+      "evidence": "https://github.com/H2Owater425/node-hitomi/blob/main/source/structures/media.ts (an image is fetched and used as it is)"
+    },
+    "S6.3": {
+      "is": "pass"
+    },
+    "S7.1": {
+      "is": "pass"
+    },
+    "S7.2": {
+      "is": "n/a",
+      "why": "No sign-in: the site has no accounts; everything is read signed out.",
+      "evidence": "https://github.com/H2Owater425/node-hitomi/issues/46 (\"does not require account registration\"), and every case here was recorded signed out"
+    },
+    "S7.3": {
+      "is": "pass"
+    },
+    "S7.4": {
+      "is": "n/a",
+      "why": "No sign-in: the site has no accounts, so nothing needs one.",
+      "evidence": "https://github.com/H2Owater425/node-hitomi/issues/46 (\"does not require account registration\"), and every case here was recorded signed out"
+    },
+    "S7.5": {
+      "is": "pass"
+    },
+    "S8.1": {
+      "is": "pass"
+    },
+    "S8.2": {
+      "is": "pass"
+    },
+    "S8.3": {
+      "is": "pass"
+    },
+    "S8.4": {
+      "is": "pass"
+    },
+    "S9.1": {
+      "is": "pass"
+    },
+    "S9.2": {
+      "is": "pass"
+    },
+    "S9.3": {
+      "is": "n/a",
+      "why": "Today's galleries keep one form of ref only: the gallery's number as a string. No older form is found.",
+      "evidence": ".work/compatibility.md (Lasting ref: \"No older forms found\")"
+    },
+    "S9.4": {
+      "is": "pass"
+    },
+    "S9.5": {
+      "is": "pass"
+    },
+    "S9.6": {
+      "is": "pass"
+    },
+    "S10.1": {
+      "is": "n/a",
+      "why": "not a site of a family"
+    },
+    "S10.2": {
+      "is": "n/a",
+      "why": "not a site of a family"
+    },
+    "S10.3": {
+      "is": "n/a",
+      "why": "not a site of a family"
+    }
+  },
+  "gives": [
+    "altTitles",
+    "cover",
+    "people",
+    "tags",
+    "category",
+    "years",
+    "posted",
+    "language",
+    "counts.pages",
+    "links",
+    "related",
+    "pageHints",
+    "thumbs"
+  ],
+  "live": {
+    "at": "2026-12-12T04:51:49.046Z",
+    "current": true
+  }
+}

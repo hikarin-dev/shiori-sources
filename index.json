@@ -1,0 +1,337 @@
+{
+  "format": 1,
+  "spec": "1",
+  "made": "2026-12-21T23:40:10.849Z",
+  "packages": [
+    {
+      "id": "e-hentai.org",
+      "version": 1,
+      "spec": "1.0",
+      "name": "E-Hentai",
+      "kind": "works",
+      "adult": true,
+      "languages": [
+        "ja",
+        "en",
+        "zh",
+        "ko",
+        "nl",
+        "fr",
+        "de",
+        "hu",
+        "it",
+        "pl",
+        "pt",
+        "ru",
+        "es",
+        "th",
+        "vi"
+      ],
+      "hosts": [
+        "e-hentai.org",
+        "api.e-hentai.org",
+        "ehgt.org",
+        "*.hath.network:*"
+      ],
+      "needs": [],
+      "path": "packages/e-hentai.org/1/",
+      "files": {
+        "manifest.json": "f74461f221d5c684e62f996f9d7dfdbb2a8a882c033982d428d15b98982c6b12",
+        "source.js": "d08eb84f7e14dda3380edfd066608c860ed19ee146e29749ac60b90d1bac0a9b",
+        "report.json": "540003d6db7664abf299489076e4959e8275e0e601d6a553c6d1add46ac81821"
+      }
+    },
+    {
+      "id": "exhentai.org",
+      "version": 1,
+      "spec": "1.0",
+      "name": "ExHentai",
+      "kind": "works",
+      "adult": true,
+      "languages": [
+        "ja",
+        "en",
+        "zh",
+        "ko",
+        "nl",
+        "fr",
+        "de",
+        "hu",
+        "it",
+        "pl",
+        "pt",
+        "ru",
+        "es",
+        "th",
+        "vi"
+      ],
+      "hosts": [
+        "exhentai.org",
+        "s.exhentai.org",
+        "forums.e-hentai.org",
+        "ehgt.org",
+        "*.hath.network:*"
+      ],
+      "needs": [],
+      "path": "packages/exhentai.org/1/",
+      "files": {
+        "manifest.json": "eef422e5fc98b7b069350630a6f7f96f6bf78b37a060d6c46e9bb9169d9ad036",
+        "source.js": "488a8d50f43c02cc552a76cd2eabd73a1f85f75a131361d221b523bb3addccff",
+        "report.json": "8faa2510188183644bedba5681d0c9528d336369b03ca2328d5ced99c12de399"
+      }
+    },
+    {
+      "id": "hentainexus.com",
+      "version": 1,
+      "spec": "1.0",
+      "name": "HentaiNexus",
+      "kind": "works",
+      "adult": true,
+      "languages": [
+        "en"
+      ],
+      "hosts": [
+        "hentainexus.com",
+        "images.hentainexus.com",
+        "downloads.hentainexus.com"
+      ],
+      "needs": [],
+      "path": "packages/hentainexus.com/1/",
+      "files": {
+        "manifest.json": "d0ea11812bc166347ae6a2a9b6c12ca11212a384f1181b19f087a0016fe252d1",
+        "source.js": "cdc47c9086b38be8cea7fe22d515de7d264c06623467788e440293d5bca28401",
+        "report.json": "27e4830be791829f6f0698ec0ff8489ed053444c74c9be43d090a4e75216a334"
+      }
+    },
+    {
+      "id": "hitomi.la",
+      "version": 1,
+      "spec": "1.0",
+      "name": "Hitomi",
+      "kind": "works",
+      "adult": true,
+      "languages": [
+        "en",
+        "id",
+        "jv",
+        "ca",
+        "ceb",
+        "cs",
+        "da",
+        "de",
+        "et",
+        "es",
+        "eo",
+        "fr",
+        "hi",
+        "is",
+        "it",
+        "km",
+        "la",
+        "hu",
+        "nl",
+        "no",
+        "pl",
+        "pt",
+        "ro",
+        "sq",
+        "sk",
+        "sr",
+        "fi",
+        "sv",
+        "fil",
+        "vi",
+        "tr",
+        "el",
+        "bg",
+        "mn",
+        "ru",
+        "uk",
+        "he",
+        "ar",
+        "fa",
+        "th",
+        "my",
+        "ko",
+        "zh",
+        "ja"
+      ],
+      "hosts": [
+        "hitomi.la",
+        "*.gold-usergeneratedcontent.net"
+      ],
+      "needs": [],
+      "path": "packages/hitomi.la/1/",
+      "files": {
+        "manifest.json": "a65401c6e3011a27b4adbba6ad5dbc2b07cf9a45d24bc276855cbf926cfc7f3f",
+        "source.js": "cc7e043453114d6e49df9f88403e42c5cd37aa91ae2e7c675b0dca1a8dcd1504",
+        "report.json": "aeb748128d65e3a48d946d3db6ca392a660d36aef397cfb3a30d38bdf6a0b646"
+      }
+    },
+    {
+      "id": "mangadex.org",
+      "version": 1,
+      "spec": "1.0",
+      "name": "MangaDex",
+      "kind": "series",
+      "adult": false,
+      "languages": [
+        "af",
+        "sq",
+        "ar",
+        "az",
+        "eu",
+        "be",
+        "bn",
+        "bg",
+        "my",
+        "ca",
+        "zh-Hans",
+        "zh-Hant",
+        "cv",
+        "hr",
+        "cs",
+        "da",
+        "nl",
+        "en",
+        "eo",
+        "et",
+        "fil",
+        "fi",
+        "fr",
+        "ka",
+        "de",
+        "el",
+        "he",
+        "hi",
+        "hu",
+        "ga",
+        "id",
+        "it",
+        "ja",
+        "jv",
+        "kk",
+        "ko",
+        "la",
+        "lt",
+        "ms",
+        "mn",
+        "ne",
+        "no",
+        "fa",
+        "pl",
+        "pt-BR",
+        "pt",
+        "ro",
+        "ru",
+        "sr",
+        "sk",
+        "es-419",
+        "es",
+        "sv",
+        "ta",
+        "te",
+        "th",
+        "tr",
+        "uk",
+        "ur",
+        "uz",
+        "vi"
+      ],
+      "hosts": [
+        "mangadex.org",
+        "api.mangadex.org",
+        "uploads.mangadex.org",
+        "api.mangadex.network",
+        "*.mangadex.network:*"
+      ],
+      "needs": [],
+      "path": "packages/mangadex.org/1/",
+      "files": {
+        "manifest.json": "2196294da492ae1e5b52a655e7416e926e084e5dd7621aaaf0a882e950452be5",
+        "source.js": "8c11b6fc7ac5693d046364528d5d10a9dc46d15a657371e26c8ae7ae732ff70b",
+        "report.json": "ccf6aefc7b4b98daebcfc1d4b42ba3a83e6e22af269dea0ab708ad43a49ab389"
+      }
+    },
+    {
+      "id": "mangafire.to",
+      "version": 1,
+      "spec": "1.0",
+      "name": "MangaFire",
+      "kind": "series",
+      "adult": false,
+      "languages": [
+        "en",
+        "es",
+        "es-419",
+        "fr",
+        "ja",
+        "pt",
+        "pt-BR"
+      ],
+      "hosts": [
+        "mangafire.to",
+        "*.mfcdn.nl",
+        "*.mfcdn#.xyz"
+      ],
+      "needs": [
+        "page"
+      ],
+      "path": "packages/mangafire.to/1/",
+      "files": {
+        "manifest.json": "90136b4a13ae82204d533263d6d07beae7a8576c4c968a584e606fe3a3b1d4d9",
+        "source.js": "def786bc33c63ff02ff06355b769b704703ba76888427ffe1cb51b5752d8103c",
+        "page.js": "abcaadbb109b4300196a1977372a4383013b34db0abcac672dee3e338fe9e2e5",
+        "report.json": "5ba23d32a93dea1cf39e29b35db202960162837f00eef08de8f472b3c5085dc4"
+      }
+    },
+    {
+      "id": "nhentai.net",
+      "version": 1,
+      "spec": "1.0",
+      "name": "nhentai",
+      "kind": "works",
+      "adult": true,
+      "languages": [
+        "en",
+        "ja",
+        "zh"
+      ],
+      "hosts": [
+        "nhentai.net",
+        "i*.nhentai.net",
+        "t*.nhentai.net"
+      ],
+      "needs": [],
+      "path": "packages/nhentai.net/1/",
+      "files": {
+        "manifest.json": "f72308255cfc57dea9975e57beb4fd4bbb8f273276db28f8eef6d6c6400d4d65",
+        "source.js": "6ba93482eb640b20c93096d8da83c0360ee6011d685159c8c28bdf5c2414d010",
+        "report.json": "c68be62abc487be6399c0ee18cfadcebe2ad805a5ad66a8cec59b9c981350a83"
+      }
+    },
+    {
+      "id": "omegascans.org",
+      "version": 1,
+      "spec": "1.0",
+      "name": "Omega Scans",
+      "kind": "series",
+      "adult": true,
+      "languages": [
+        "en"
+      ],
+      "hosts": [
+        "omegascans.org",
+        "api.omegascans.org",
+        "media.omegascans.org"
+      ],
+      "needs": [],
+      "path": "packages/omegascans.org/1/",
+      "files": {
+        "manifest.json": "6a881d5ba8ea5bd1b6e2c80da04d560af5360a271efa6a212b197a656eb49bb0",
+        "source.js": "1984e8c95dba5a39c3daaf4eb01c11721d676cbc04f12451db41d72658229246",
+        "report.json": "4be765c36717c59f633b519b5b03c1c0670dc92df988f220a77a90caba8a6710"
+      }
+    }
+  ]
+}
