@@ -194,7 +194,7 @@ alone, never the gallery's other fields (its address, its title, its ref).
 
 - **S2.10** `extra` holds what `derive` needs to answer the item again, within its size.
 - **S2.11** `derive(extra)` of an item answers that same item, field for field, and makes no
-  request. Of any kept record it answers what the record holds, or `null`, and never fails.
+  request (bar its `stats`, and its `chapters`, which are each a gallery of their own). Of any kept record it answers what the record holds, or `null`, and never fails.
 
 ## A list of words can grow
 

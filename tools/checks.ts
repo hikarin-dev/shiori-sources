@@ -142,7 +142,8 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       return each(done.flatMap(({ c, r }) => [...r.asked, ...r.again.asked].map((a) => ({ a, name: c.name }))), 'no case asks anything yet', ({ a, name }) => (hosts.fits(new URL(a.url)) ? null : `${name} reached ${new URL(a.url).host}`));
     },
     'S1.12': () => {
-      const asked = of('item');
+      // (Asked with what a gallery kept, an item may answer the ref that gallery is kept under: S9.2.)
+      const asked = of('item').filter(({ c, r }) => (c.args[1] as { titleKey?: unknown } | null | undefined)?.titleKey !== (r.value as { ref: string }).ref || (r.value as { ref: string }).ref === c.args[0]);
       if (!asked.length) return none('no case answers an item yet');
       const byLasting = asked.filter(({ c, r }) => (r.value as { ref: string }).ref === c.args[0]);
       if (!byLasting.length) return failed('no case asks an item by the ref it answers');
@@ -180,7 +181,7 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       const refused = cases.find((c) => c.call === 'derive' && c.throws);
       if (refused) return failed(`${refused.name} expects derive to fail as "${refused.throws}": derive answers what a kept record holds, or null, and never fails`);
       return each(of('item'), 'no case answers an item yet', ({ c, r }) => {
-        const { stats: _stats, ...item } = r.value as unknown as Item;
+        const { stats: _stats, chapters: _chapters, ...item } = r.value as unknown as Item;
         if (!r.derived) return `${c.name} answers no \`extra\`, so nothing can be derived`;
         if (r.derived.error) return `${c.name}: derive failed as "${r.derived.error.code}": ${r.derived.error.message}`;
         if (r.derived.value === null) return `${c.name}: derive(extra) answers null, and \`extra\` is the item's own`;

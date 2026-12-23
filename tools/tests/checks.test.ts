@@ -109,6 +109,19 @@ test('S2.11 derive never fails: no case expects it to, whatever a kept record la
   assert.equal(verdicts(e)['S2.11']!.why, 'derive-old expects derive to fail as "changed": derive answers what a kept record holds, or null, and never fails');
 });
 
+test('S2.11 an item\'s chapters are galleries of their own, not derived; S1.12 a kept ref the site has since changed stays', async () => {
+  const e = await evidence([{ name: 'item-kept', call: 'item', args: ['old~1', { titleKey: 'old' }], asks: [], gives: 'x' }]);
+  const run = e.out.ran.find((r) => r.name === 'item')!, value = run.value as Record<string, Json>;
+  value.chapters = [{ ref: 'a1~1', number: 1 }];
+  assert.equal(verdicts(e)['S2.11']!.is, 'pass', verdicts(e)['S2.11']!.why);
+  const kept = e.out.ran.find((r) => r.name === 'item-kept')!;
+  delete kept.error;
+  Object.assign(kept, { value: { ref: 'old', title: 'First' }, asked: run.asked });
+  assert.equal(verdicts(e)['S1.12']!.is, 'pass', verdicts(e)['S1.12']!.why);
+  Object.assign(kept, { value: { ref: 'other', title: 'First' } });
+  assert.equal(verdicts(e)['S1.12']!.why, 'item-kept answers the ref other, which no case asks by');
+});
+
 test('S8.2 a redirect\'s steps are one request, timed by its first', async () => {
   const e = await evidence();
   const run = e.out.ran.find((r) => r.name === 'item')!;

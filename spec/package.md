@@ -278,7 +278,8 @@ interface RefRule {
 Points:
 
 - **S1.12** One lasting ref per item. An item reached by several refs answers its lasting one,
-  and answers the same when asked by it.
+  and answers the same when asked by it. Where the site itself gives an item another id later, an
+  item asked with what a gallery kept answers the ref that gallery is kept under (S9.2).
 - **S1.13** A ref is the site's own id for the thing: at most 128 characters, starting with a
   letter or a digit, of letters, digits and `. _ ~ : -`. It's never an address, never holds
   anything that changes (a page number, a token that expires, a server's name), and is never 13
