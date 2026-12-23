@@ -52,7 +52,9 @@ export async function browserHost(o: { manifest: Manifest; profile: string; allo
   const port = await freePort();
   // (The process started here may hand over to another and end, so the browser is known by its port, then by the
   // process id it says it has.)
-  const child = spawn(browserHere()!, [`--user-data-dir=${o.profile}`, `--remote-debugging-port=${port}`, `--load-extension=${EXTENSION}`, '--no-first-run', '--no-default-browser-check', '--no-startup-window', ...(o.args ?? [])], { stdio: 'ignore' });
+  const child = spawn(browserHere()!, [`--user-data-dir=${o.profile}`, `--remote-debugging-port=${port}`, `--load-extension=${EXTENSION}`, '--no-first-run', '--no-default-browser-check', '--no-startup-window',
+    // (Edge signs a new profile in to the computer's own Microsoft account by itself: this one stays nobody's.)
+    '--disable-features=msImplicitSignin,msForceBrowserSignIn', ...(o.args ?? [])], { stdio: 'ignore' });
   let failed = false;
   child.once('error', () => { failed = true; });
   let address = '';
@@ -109,6 +111,13 @@ async function host({ manifest, allowed, reached, call, gone, close }: { manifes
     return result.value;
   };
   const own = (file: string) => (t: Target) => t.url.startsWith('chrome-extension://') && t.url.endsWith(`/${file}`);
+  // The browser switches an unpacked extension off on a profile it keeps, but where the profile's own Developer mode
+  // is on: put on as a person does, on its extensions page (in a target shown nowhere).
+  const { targetId } = await call<{ targetId: string }>('Target.createTarget', { url: 'chrome://extensions', hidden: true });
+  const settings = await attach({ targetId } as Target);
+  for (const until = Date.now() + 10_000; !await run<boolean>(settings, '!!globalThis.chrome?.developerPrivate'); await wait(50)) if (Date.now() > until) throw new Error('the browser host\'s extensions page didn\'t load');
+  await run(settings, 'chrome.developerPrivate.updateProfileConfiguration({ inDeveloperMode: true })');
+  await call('Target.closeTarget', { targetId });
   // (By names no extension of the browser's own has.)
   const ready = async (what: string, file: string) => {
     const session = await attach(await found(what, own(file)));
