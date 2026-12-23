@@ -69,10 +69,10 @@ test('S1.2 S1.3 S1.5 S4.1 S4.2 S4.5 S5.2 S7.3 a package that keeps every rule ha
   assert.deepEqual(lintPackage(make()), []);
 });
 
-test('S1.2 a file the spec does not name, and the reserved capture.ts, are findings', () => {
+test('S1.2 a file the spec does not name is a finding, and so is a capture.ts with no default export of its open', () => {
   const found = of(lintPackage(make({ 'extra.ts': 'export {};', 'capture.ts': 'export {};', 'live.json': '{}', 'bench.json': '{}' })), 'S1.2');
   assert.deepEqual(found.map((f) => f.file).sort(), ['capture.ts', 'extra.ts']);
-  assert.match(found.find((f) => f.file === 'capture.ts')!.says, /reserved/);
+  assert.match(found.find((f) => f.file === 'capture.ts')!.says, /defineCapture/);
 });
 
 test('S1.2 a package lacking its manifest, its source, its cases or its notes is a finding for each', () => {
@@ -253,4 +253,13 @@ test('S1.3 a site is held to its family\'s code: linting the site lints its fami
   assert.deepEqual(lintPackage(dir), [], 'the package\'s own files keep every rule');
   const found = of(lintSite(dir), 'S1.3');
   assert.ok(found.length && found.every((f) => f.file === '../../families/kin/source.ts'), 'its family\'s source reaches for a way to send, named from the package');
+});
+
+test('S1.3 capture.ts reads the site\'s page, and does nothing else there', () => {
+  const capture = (body: string) => `import { defineCapture } from '../../lib/index.ts';\nexport default defineCapture((at) => ({ pictures: 'img', page: (img) => { ${body} return null; } }));\n`;
+  assert.deepEqual(lintPackage(make({ 'capture.ts': capture('if (location.pathname === "/read") return Number(document.title) || img.dataset.n?.length || 1;') })), []);
+  for (const body of ['fetch("https://example.org");', 'setTimeout(() => {}, 1);', 'localStorage.getItem("a");', 'window.localStorage.getItem("a");', 'document.addEventListener("click", () => {});', 'window.postMessage("a");', 'new Image();']) {
+    assert.ok(of(lintPackage(make({ 'capture.ts': capture(body) })), 'S1.3').length, body);
+  }
+  assert.ok(of(lintPackage(make({ 'capture.ts': capture('String(document.cookie);') })), 'S7.3').length);
 });

@@ -56,6 +56,7 @@ const says = {
   global: (name: string) => `"${name}" reaches past the frame: a source has its handles and nothing else`,
   evals: (name: string) => `"${name}" runs text as code: a source reads the values it needs out of a script as text`,
   messages: (name: string) => `"${name}" uses the page's own messages: page.ts answers only over the channel it is handed`,
+  listens: (name: string) => `"${name}" listens to the page: capture.ts is asked, and only reads the page as it stands`,
 };
 
 // ── Reading code ──
@@ -171,11 +172,11 @@ function keyIn(text: string): string | undefined {
 type Push = (point: string | string[], says: string, line?: number, review?: true) => void;
 interface Pages { name: string; run?: string; routes?: string[] }
 interface CodeContext {
-  /** `frame` for source.ts and site.ts, which run in the walled frame; `page` for page.ts, in the site's page. */
-  where: 'frame' | 'page';
+  /** `frame` for source.ts and site.ts, which run in the walled frame; `page` for page.ts, in the site's page; `shown` for capture.ts, which only reads that page. */
+  where: 'frame' | 'page' | 'shown';
   file: string;                    // its absolute path, to read its imports against
   helpers: string;                 // lib/index.ts, the one file a package imports
-  opens?: 'defineSource' | 'defineSite';
+  opens?: 'defineSource' | 'defineSite' | 'defineCapture';
   secrets: Set<string>;
   pages: Pages[];
 }
@@ -201,13 +202,13 @@ function lintCode(text: string, c: CodeContext, push: Push): void {
   };
   // Names used and never declared: the globals the file reaches for. `at`: where the name is used, for what page.ts may read.
   const reach = (name: string, line?: number, at?: At) => {
-    if (!frame && SITE_STORAGE.includes(name)) { if (!at || !onlyRead(at.node, at.path)) push('S1.3', says.storage(name), line); }
+    if (c.where === 'page' && SITE_STORAGE.includes(name)) { if (!at || !onlyRead(at.node, at.path)) push('S1.3', says.storage(name), line); }
     else if (SENDS.includes(name)) push(['S4.1', 'S1.3'], says.sends(name), line);
     else if (WAITS.includes(name)) push('S1.3', says.waits(name), line);
     else if (KEEPS.includes(name)) push(name === 'cookieStore' ? ['S1.3', 'S7.3'] : 'S1.3', says.keeps(name), line);
     else if (EVALS.includes(name)) push(['S4.5', 'S1.3'], says.evals(name), line);
     else if (HOSTED.includes(name)) push('S1.3', says.hosted(name), line);
-    else if (MESSAGES.includes(name)) push(frame ? 'S1.3' : 'S5.1', frame ? says.hosted(name) : says.messages(name), line);
+    else if (MESSAGES.includes(name)) push(c.where === 'page' ? 'S5.1' : 'S1.3', c.where === 'page' ? says.messages(name) : says.hosted(name), line);
     else if (frame && GLOBAL.includes(name)) push(['S4.1', 'S1.3'], says.global(name), line);
   };
   const free = new Set(code.free.map((at) => at.node));
@@ -237,12 +238,13 @@ function lintCode(text: string, c: CodeContext, push: Push): void {
         else if (CREDENTIAL_HEADERS.includes(name.toLowerCase()) && node.computed) push('S7.3', `reads the header "${name}": a source never reads a cookie or a key`, line);
         // In the page, the global object's own members are the same globals by another name.
         if (!frame && node.object.type === 'Identifier' && free.has(node.object) && GLOBAL.includes(node.object.name)) {
-          if (name === 'onmessage' || name === 'postMessage') push('S5.1', says.messages(name), line);
-          else if (name !== 'addEventListener' && name !== 'removeEventListener') reach(name, line, { node, path });
+          if (c.where === 'page' && (name === 'onmessage' || name === 'postMessage')) push('S5.1', says.messages(name), line);
+          else if (c.where === 'shown' || (name !== 'addEventListener' && name !== 'removeEventListener')) reach(name, line, { node, path });
         }
         if ((name === 'addEventListener' || name === 'removeEventListener') && parent?.type === 'CallExpression' && parent.callee === node) {
           const event = nameOf(parent.arguments[0]);
-          if (event === undefined || event === 'message') push(frame ? 'S1.3' : 'S5.1', says.messages(name), line);
+          if (c.where === 'shown') push('S1.3', says.listens(name), line);
+          else if (event === undefined || event === 'message') push(frame ? 'S1.3' : 'S5.1', says.messages(name), line);
         }
         break;
       }
@@ -311,7 +313,7 @@ function lintCode(text: string, c: CodeContext, push: Push): void {
     const exported = body.find((s) => s.type === 'ExportDefaultDeclaration')?.declaration as N | undefined;
     const opens = !!exported && (exported.type === 'CallExpression' && nameOf(exported.callee) === c.opens
       || FUNCTIONS.has(exported.type));
-    if (!opens) push('S1.2', `has no default export of its open: it's \`export default ${c.opens}((h, site) => …)\``);
+    if (!opens) push('S1.2', `has no default export of its open: it's \`export default ${c.opens}(${c.where === 'shown' ? 'at' : '(h, site)'} => …)\``);
   }
   if (c.where === 'page') lintRoutes(code, body, c.pages, push);
 }
@@ -427,6 +429,7 @@ export function lintPackage(dir: string): LintFinding[] {
   // The files (S1.2).
   const files: Record<string, { needed: boolean; dir?: true } | string> = isFamily
     ? { 'family.json': { needed: true }, 'source.ts': { needed: true }, 'cases': { needed: true, dir: true }, 'NOTES.md': { needed: false },
+      'capture.ts': { needed: false },
       'page.ts': runs ? { needed: true } : 'page.ts is for a family whose pages run a function',
       'manifest.json': 'a family holds family.json; each of its sites is a package with its own manifest.json',
       'site.ts': 'site.ts is a site\'s own, in its package', 'live.json': 'live.json is a site\'s own: a family\'s pass proves nothing about a site' }
@@ -435,14 +438,14 @@ export function lintPackage(dir: string): LintFinding[] {
       'cases': { needed: !family, dir: true },
       'source.ts': family ? `a site of a family has no source.ts of its own: the family's code is in families/${family}/` : { needed: true },
       'site.ts': family ? { needed: false } : 'site.ts is for a site of a family',
+      'capture.ts': { needed: false },
       'page.ts': runs ? { needed: !(familyDir && existsSync(join(familyDir, 'page.ts'))) } : 'page.ts is for a source whose manifest declares pages that run a function',
     };
   const entries = existsSync(dir) ? readdirSync(dir, { withFileTypes: true }) : [];
   for (const entry of entries) {
     const rule = files[entry.name];
     const push = pusher(entry.isDirectory() ? `${entry.name}/` : entry.name);
-    if (entry.name === 'capture.ts') push('S1.2', 'capture.ts is a reserved name: capture while a person reads isn\'t part of spec 1.0');
-    else if (rule === undefined) push('S1.2', `${entry.name} isn't a file a package holds (package.md, What a package is)`);
+    if (rule === undefined) push('S1.2', `${entry.name} isn't a file a package holds (package.md, What a package is)`);
     else if (typeof rule === 'string') push('S1.2', rule);
     else if (!!rule.dir !== entry.isDirectory()) push('S1.2', `${entry.name} is ${rule.dir ? 'a folder' : 'a file'}`);
   }
@@ -456,7 +459,7 @@ export function lintPackage(dir: string): LintFinding[] {
   // The code.
   const helpers = join(root, 'lib', 'index.ts');
   const code: [string, CodeContext['where'], CodeContext['opens']][] = [
-    ['source.ts', 'frame', 'defineSource'], ['site.ts', 'frame', 'defineSite'], ['page.ts', 'page', undefined]];
+    ['source.ts', 'frame', 'defineSource'], ['site.ts', 'frame', 'defineSite'], ['page.ts', 'page', undefined], ['capture.ts', 'shown', 'defineCapture']];
   for (const [name, where, opens] of code) {
     if (!has(name) || typeof files[name] === 'string') continue;
     lintCode(readFileSync(join(dir, name), 'utf8'), { where, file: join(dir, name), helpers, ...(opens ? { opens } : {}), secrets, pages }, pusher(name));
@@ -472,7 +475,7 @@ export function lintPackage(dir: string): LintFinding[] {
   }
 
   // What the scaffold left to fill.
-  for (const name of [manifestFile, 'source.ts', 'site.ts', 'page.ts', 'NOTES.md']) {
+  for (const name of [manifestFile, 'source.ts', 'site.ts', 'page.ts', 'capture.ts', 'NOTES.md']) {
     if (!has(name)) continue;
     const lines = readFileSync(join(dir, name), 'utf8').split('\n');
     const left = lines.filter((l) => l.includes(PLACEHOLDER)).length;

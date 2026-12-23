@@ -34,6 +34,7 @@ import { NO_HINTS, WALL, wall } from '../../../desktop/source-library/wall.ts';
 import { budget, spend, spent } from '../store.ts';
 import type { Case } from '../replay/shapes.ts';
 import { enterKey } from './key.ts';
+import { look } from './look.ts';
 import { recorder, type Handler } from './recorder.ts';
 import { notesIn, sessionNames } from './session.ts';
 import { restoreHeld, withholder } from './withheld.ts';
@@ -91,6 +92,12 @@ app.whenReady().then(async () => {
     await signInWindows({ sources: [], installed, session: sources, BrowserWindow: prepared.BrowserWindow ?? BrowserWindow }).passCheck(job.id, job.page!);
     await sources.cookies.flushStore();
     finish({}, 0);
+    return;
+  }
+  if (job.mode === 'look') {
+    // (The cookies pasted for its sign-in are put on the session as the package is read.)
+    await installed();
+    finish(await look(job, sources, prepared.BrowserWindow ?? BrowserWindow), 0);
     return;
   }
   const listed = (await installed()).find((p) => p.id === job.id);

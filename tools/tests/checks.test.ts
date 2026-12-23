@@ -59,7 +59,7 @@ test('one verdict per point of the spec: what the cases prove passes, what nothi
   assert.match(all['S1.8']!.why!, /in `gives` and filled by no case: cover/);
   assert.deepEqual([is('S3.9'), is('S6.1'), is('S3.15'), is('S1.10')], ['untested', 'untested', 'untested', 'untested'], 'S1.10 also needs a run against the site');
   assert.deepEqual([is('S9.1'), is('S10.1'), all['S9.1']!.why], ['n/a', 'n/a', 'no one has galleries from it yet']);
-  assert.equal(Object.keys(all).length, 74, 'every point a source owes has a verdict');
+  assert.equal(Object.keys(all).length, 76, 'every point a source owes has a verdict');
   assert.deepEqual(waiting(e, all), []);
 });
 

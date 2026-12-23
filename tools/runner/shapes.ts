@@ -2,7 +2,7 @@
 // Electron starts) and what the main process hands back (a result, written as a file before it ends).
 import type { App, BrowserWindow, Session } from 'electron';
 import type { Json, Manifest } from '../host.ts';
-import type { Case } from '../replay/shapes.ts';
+import type { Case, PageCase, PageSeen } from '../replay/shapes.ts';
 
 export interface Job {
   /**
@@ -10,10 +10,13 @@ export interface Job {
    * `live`: every request is asked of the site afresh, and nothing is written. `sign-in`: the source's sign-in
    * window alone, until it is closed: the site's own page, the window its site's cookies are pasted in, or, for a
    * sign-in by a key, the window it is entered in. `pass`: a page of the source's site alone (`page`), until its window
-   * is closed, for the owner to pass what the site shows a person first.
+   * is closed, for the owner to pass what the site shows a person first. `look`: pages of the site opened, one after another,
+   * each in a hidden window, for what `capture.ts` says of them and a snapshot of each (spec/capture.md).
    */
-  mode: 'record' | 'live' | 'sign-in' | 'pass';
+  mode: 'record' | 'live' | 'sign-in' | 'pass' | 'look';
   page?: string;
+  /** For `look`: the pages of the site to read, and the script that reads them (pages.ts lookScript). */
+  looks?: { pages: PageCase[]; script: string };
   id: string;
   /** The package's manifest, as the tools read it. */
   manifest: Manifest;
@@ -57,6 +60,8 @@ export interface Result {
   said: string[];
   /** Why the run didn't go through its cases. */
   failed?: string;
+  /** What a `look` saw of each page: what `capture.ts` says (nothing where it saw no reader and no list in time), and the page cut down. */
+  looked?: { name: string; title: string; address: string; seen?: PageSeen; html?: string; /** What a page that showed nothing is: its status, its first words and pictures. */ met?: string }[];
   /** A sign-in by a key, or by pasting: whether a key, or the cookies, are kept. */
   kept?: boolean;
   /** The cases left out because they run signed in and the owner hasn't signed in: no key entered, no session (start.ts). */

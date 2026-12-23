@@ -348,6 +348,7 @@ interface Report {
   is made by hand. It carries its date, the hash of the files it ran against, its verdicts (each
   case's, and when each was given) and the hosts its requests reached. The job copies its date into the report and says whether the code
   has changed since.
+- The site's own pages are read from snapshots, with cases of their own ([capture.md](capture.md)).
 - The app shows the report in the source's own settings, by point, in plain words, with "checked
   against the site on …". Replay proves the parser, not the site, so nothing there reads as
   "works today".
@@ -360,7 +361,8 @@ The one way a package is made.
 2. It replays every case and runs every check above.
 3. It stops where a point owed is `fail` or `untested`, where something waits for the owner, or
    where there's no live record.
-4. It packs `source.ts` with the helpers it uses (and its family's code) into `source.js`, and computes
+4. It packs `source.ts` with the helpers it uses (and its family's code) into `source.js`, `capture.ts`
+   the same way into `capture.js`, and computes
    `version`, `calls`, `needs` and `sourceHash` ([package.md](package.md)).
 5. It writes the package under `packages/<id>/<version>/` and the index beside them
    ([host.md](host.md)), all into one folder.

@@ -12,11 +12,10 @@ One folder, `packages/<id>/`, written by an author:
 | `source.ts` | The site's own parsing: one module, written against what it's handed and the helpers ([calls.md](calls.md)) | always, bar a site of a family |
 | `site.ts` | For a site of a family: the few calls it must replace (Families) | only where data can't say it |
 | `page.ts` | Functions that run inside the site's own page ([requests.md](requests.md), Site pages) | only for a source that declares `pages` with `run` |
+| `capture.ts` | What the site's own pages show, as a person browses them ([capture.md](capture.md)) | wherever the site has a reader or lists worth reading |
 | `cases/` | The source's own cases ([tester.md](tester.md)) | always |
 | `NOTES.md` | What was learned about the site: the references read, with their addresses, and what's odd | always |
 | `live.json` | The record of the last run against the real site ([tester.md](tester.md)) | before its first release |
-
-`capture.ts` is a reserved name (the spec's README says why).
 
 **Code is written in TypeScript,** against the library's own types: the model, the manifest and
 the handles are the same declarations the library reads answers with. So a source that answers
@@ -28,6 +27,7 @@ What reaches a host is **the published package**, made by the release job alone
 computes, `source.js` (the source's module bundled with the helpers it uses and its family's
 code, its types taken out), `page.js` (`page.ts`, the same way: one script that leaves its
 functions in a single object, listed in the index with its hash where a site page has `run`),
+`capture.js` (`capture.ts` and the source's own module, the same way, where the package has one),
 and `report.json`.
 
 `source.js` is one plain script, not a module: run in a frame, it leaves the source's `open` at
@@ -38,13 +38,14 @@ address to fetch it from and nothing to import.
   shape, and no field the schema doesn't know.
 - **S1.2** The package holds only the files named above, `source.ts` is one module whose
   default export is `open` ([calls.md](calls.md)), and every code file passes the type check.
-- **S1.3** `source.ts`, `site.ts` and `page.ts` pass the lint: no `fetch` or other way to send a
+- **S1.3** `source.ts`, `site.ts`, `page.ts` and `capture.ts` pass the lint: no `fetch` or other way to send a
   request, no timers, no storage, no API of a host, no dynamic `import`, and no evaluating of text
   (`eval`, `new Function`). One reading is `page.ts`'s alone: in the site's page it may read the
   site's own `localStorage` and `sessionStorage` (`getItem`, `key`, `length`), to hand back a value
   the site keeps there, such as a token its check left. It never writes them, and the source
   itself reads no storage at all: reading what the site keeps is the site's state, not the
-  source keeping anything.
+  source keeping anything. `capture.ts` reads the page's elements and address, and besides the
+  above sends no message and listens to nothing.
 - **S1.4** A source keeps nothing between calls. Each call gives the same answer in a fresh frame
   as in a used one.
 - **S1.5** `NOTES.md` names each reference the source was researched from, with its address.

@@ -13,7 +13,8 @@ import { record } from './record.ts';
 import { markReviewed } from './review.ts';
 import { scaffold } from './scaffold.ts';
 import { LIVE_REQUESTS, budget, packageDir, pruneRecordings, readAnswer, readExchanges, readPackage, readRecordings, recordingsDir, spent, type Package } from './store.ts';
-import { notSignedIn, pass, signIn, signOut } from './runner/start.ts';
+import { lookScript, readPageCases, readSnapshots, writePageCase, writeSnapshot } from './pages.ts';
+import { lookAt, notSignedIn, pass, signIn, signOut } from './runner/start.ts';
 import { withBrowser } from './replay/run.ts';
 import { GIVES } from '../../desktop/source-library/packages.ts';
 import { PICTURE_AWAY, hostWait, neededElsewhere, picturesAway, waitsForHost, type Case, type Input, type Ran } from './replay/shapes.ts';
@@ -47,6 +48,10 @@ const USAGE = `npm run sources -- <command>
   pass <id> [address]   the owner's alone: open a page of the site (its home, or \`address\`) in a window on the runner's
                         own session, for the owner to pass what the site shows a person first (an age page, a
                         warning, a check), and end when it is closed. Nothing but this and sign-in shows a window.
+  look <id> [name [address]]
+                        open the pages of the site that capture.ts's cases name (or one alone; or a new one, at
+                        \`address\`), each counted as a request, cut each down to what capture.ts reads of it, and
+                        write the snapshot and what it says, for the author to read and accept.
   spent <id>            how many live requests the build has used.
   release [id…]         the release job: pack every package that passes, and write the index.`;
 
@@ -201,6 +206,27 @@ async function signedOut(id: string): Promise<number> {
   return 0;
 }
 
+async function looked(id: string, name?: string, address?: string): Promise<number> {
+  const pkg = readPackage(id);
+  const script = await lookScript(pkg);
+  if (script === null) throw new Error('the package has no capture.ts');
+  if (name && address && !readPageCases(pkg).some((c) => c.name === name)) writePageCase(pkg, { name, address });
+  const cases = readPageCases(pkg).filter((c) => !name || c.name === name);
+  if (!cases.length) throw new Error(name ? `no page case named ${name}: give its address too` : 'the package has no case of a page yet (cases/pages/)');
+  let missed = 0;
+  for (const got of await lookAt(pkg, cases, script)) {
+    if (!got.html || !got.seen) { missed++; console.log(`NOTHING SEEN  ${got.name}: the page at ${got.address} is titled "${got.title}", and capture.ts saw no reader and no list in it. It answered ${got.met}`); continue; }
+    writeSnapshot(pkg, got.name, got.html);
+    const c = cases.find((one) => one.name === got.name)!;
+    const seen = (await readSnapshots(pkg, [c])).get(c.name)!;
+    writePageCase(pkg, { ...c, gives: seen });
+    const listed = (of: typeof seen) => of.listed?.length ?? 0;
+    console.log(`looked  ${c.name}: on the site ${JSON.stringify(got.seen.open)}, ${got.seen.pages.length} pictures, ${listed(got.seen)} listed; in the snapshot ${JSON.stringify(seen.open)}, ${seen.pages.length} pictures, ${listed(seen)} listed`);
+    if (JSON.stringify(seen.open) !== JSON.stringify(got.seen.open) || seen.pages.length !== got.seen.pages.length || !!listed(seen) !== !!listed(got.seen)) { missed++; console.log('      the snapshot lost what the page says: name what it needs in the case\'s `keep`, and look again'); }
+  }
+  return missed ? 1 : 0;
+}
+
 async function released(ids: string[]): Promise<number> {
   const result = await release(ids.length ? ids : undefined);
   for (const line of result.released) console.log(`released  ${line}`);
@@ -223,6 +249,7 @@ try {
   else if (command === 'sign-in' && id) process.exitCode = await signedIn(id);
   else if (command === 'sign-out' && id) process.exitCode = await signedOut(id);
   else if (command === 'pass' && id) { const pkg = readPackage(id); await pass(pkg, rest[0] ?? pkg.manifest.home); console.log('The window was closed.'); }
+  else if (command === 'look' && id) process.exitCode = await looked(id, rest[0], rest[1]);
   else if (command === 'spent' && id) console.log(`${spent(recordingsDir(id))} of ${budget(recordingsDir(id))} live requests used.`);
   else console.log(USAGE);
 } catch (thrown) {

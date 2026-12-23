@@ -17,7 +17,7 @@ import { KEYS, PASTED, forgetKeys, forgetPasted, hasKey, hasPasted } from '../..
 import { GIVES, pastedSignIn, windowSignIn } from '../../../desktop/source-library/packages.ts';
 import { ROOT, pageScriptOf, runnerScript, sourceScript } from '../build.ts';
 import { LOCAL, budget, spent, type Package } from '../store.ts';
-import { hostWait, neededElsewhere, type Case } from '../replay/shapes.ts';
+import { hostWait, neededElsewhere, type Case, type PageCase } from '../replay/shapes.ts';
 import { sessionKept } from './session.ts';
 import type { Job, Result } from './shapes.ts';
 
@@ -156,7 +156,14 @@ function alive(pid: number): boolean {
   try { process.kill(pid, 0); return true; } catch (thrown) { return (thrown as NodeJS.ErrnoException).code === 'EPERM'; }
 }
 
-async function run(pkg: Package, mode: Job['mode'], cases: Case[], o: Start, page?: string): Promise<Result> {
+/** Opens each of `pages` on the site, one after another, counted, and gives what `script` (pages.ts lookScript) saw of each. */
+export async function lookAt(pkg: Package, pages: PageCase[], script: string, o: Start = {}): Promise<NonNullable<Result['looked']>> {
+  const result = await holding(o, () => run(pkg, 'look', [], { timeout: LONGEST, ...o }, undefined, { pages, script }));
+  if (result.failed) throw new Error(result.failed);
+  return result.looked ?? [];
+}
+
+async function run(pkg: Package, mode: Job['mode'], cases: Case[], o: Start, page?: string, looks?: Job['looks']): Promise<Result> {
   builtSite();
   const data = o.data ?? DATA;
   const working = join(data, 'working', pkg.id);
@@ -166,7 +173,7 @@ async function run(pkg: Package, mode: Job['mode'], cases: Case[], o: Start, pag
   rmSync(result, { force: true });
   const job: Job = {
     mode, id: pkg.id, manifest: pkg.manifest, working, recordings: pkg.recordings, pictures: pkg.pictures, profile: join(data, 'profile'), runner: await runnerScript(),
-    cases, result, ...(page ? { page } : {}), ...(o.prepare ? { prepare: o.prepare } : {}),
+    cases, result, ...(page ? { page } : {}), ...(looks ? { looks } : {}), ...(o.prepare ? { prepare: o.prepare } : {}),
   };
   writeFileSync(jobFile, JSON.stringify(job));
   const env: NodeJS.ProcessEnv = { ...process.env, SHIORI_DEVELOP_JOB: jobFile, SHIORI_DEVELOP_PARENT: String(process.pid) };
@@ -174,7 +181,7 @@ async function run(pkg: Package, mode: Job['mode'], cases: Case[], o: Start, pag
 
   // Hidden for every job but the owner's own: on Windows, a process started hidden shows its first window hidden too, so the
   // window the owner signs in or types a key in would never appear.
-  const child = spawn(electron(), [join(import.meta.dirname, 'main.ts')], { env, windowsHide: mode === 'record' || mode === 'live', stdio: ['ignore', 'pipe', 'pipe'] });
+  const child = spawn(electron(), [join(import.meta.dirname, 'main.ts')], { env, windowsHide: mode === 'record' || mode === 'live' || mode === 'look', stdio: ['ignore', 'pipe', 'pipe'] });
   // What it printed, the last of it kept for a run that ends without a result.
   const printed: string[] = [];
   for (const stream of [child.stdout, child.stderr]) stream.on('data', (chunk: Buffer) => { printed.push(...String(chunk).split(/\r?\n/).filter(Boolean)); printed.splice(0, Math.max(0, printed.length - 40)); });

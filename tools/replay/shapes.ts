@@ -1,6 +1,6 @@
 // tools/replay/shapes.ts — what the tester's page is handed and what it hands back. Both sides of a run (the
 // page in the browser, the checks in Node) read these, and nothing else crosses between them.
-import type { Finding, Json, Manifest, Need, TrafficEntry } from '../host.ts';
+import type { Finding, Json, Listed, Manifest, Need, Read, Shows, TrafficEntry } from '../host.ts';
 
 /**
  * A fact about a site: a request, and what the site answered (tester.md, Recordings). A text body is the file beside it
@@ -151,3 +151,22 @@ export interface Ran extends Outcome {
   traffic: TrafficEntry[];
 }
 export interface Output { calls: string[]; ran: Ran[]; failed?: string }
+
+/** What `capture.ts` says of a page of the site (spec/capture.md). */
+export interface PageSeen {
+  open: Read | null;
+  /** Each picture of the reader it knows, in the page's order. */
+  pages: Shows[];
+  listed: Listed[] | null;
+  /** The page isn't as it was before it was asked. */
+  changed?: true;
+}
+/** A case of `capture.ts`: one page of the site. */
+export interface PageCase {
+  name: string;
+  address: string;
+  /** What its snapshot keeps besides the reader's pictures, as selectors. */
+  keep?: string[];
+  /** What must be said of it. */
+  gives?: PageSeen;
+}

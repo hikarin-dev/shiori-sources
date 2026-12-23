@@ -14,7 +14,7 @@ import {
 import { DECLARABLE } from '../lib/words.ts';
 import { siteReplaces } from './lint.ts';
 import type { Package } from './store.ts';
-import type { Asked, Case, Loaded, Output, PictureSeen, Ran } from './replay/shapes.ts';
+import type { Asked, Case, Loaded, Output, PageCase, PageSeen, PictureSeen, Ran } from './replay/shapes.ts';
 import { GIVES } from '../../desktop/source-library/packages.ts';
 import { PICTURE_AWAY, declaredHeaders, hostWait, neededElsewhere, picturesAway, requestKey, waitsForHost, waitsForOwner } from './replay/shapes.ts';
 
@@ -33,6 +33,8 @@ export interface LiveRecord {
 }
 
 export interface Evidence {
+  /** Its cases of `capture.ts`, each with what it says of its snapshot. Left out: the package has none. */
+  pages?: { case: PageCase; seen?: PageSeen }[];
   pkg: Package;
   out: Output & { said: string[] };
   /** Each case's accepted answer, by the case's name. */
@@ -107,6 +109,21 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
   const noPicture = awayOf(cases.filter((c) => away.includes(c.name) && (c.call === 'page' || c.call === 'cover')).map((c) => c.name)) ?? 'no case answers a picture yet';
   const was = Object.entries(e.today).find(([key, today]) => key === manifest.id || today.home === homeOf(manifest.home));
   const existing = was !== undefined;
+
+  // The cases of `capture.ts` (pages.ts): each as its snapshot must read, and at least one that `shows` the thing.
+  const ofPages = (nothing: string, shows: (seen: PageSeen) => string | null): Part => {
+    if (!e.pages) return none('the package has no capture.ts');
+    let proved = false;
+    for (const { case: c, seen } of e.pages) {
+      if (!seen || !c.gives) return none(`${c.name} has no snapshot of its page yet (npm run sources -- look ${e.pkg.id} ${c.name})`);
+      if (seen.changed) return failed(`${c.name}: the page isn't as it was before it was asked`);
+      if (stable(seen) !== stable(c.gives)) return failed(`${c.name}: it now says ${JSON.stringify(seen).slice(0, 300)}, and must say ${JSON.stringify(c.gives).slice(0, 300)}`);
+      const said = shows(seen);
+      if (said !== null && said !== 'proves') return failed(`${c.name}: ${said}`);
+      proved ||= said === 'proves';
+    }
+    return proved ? pass : none(nothing);
+  };
 
   // ── The checks the tester owns, by point ──
   const tester: Record<string, () => Part> = {
@@ -230,6 +247,12 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       });
     },
     'S6.3': () => each(of('page', 'cover'), noPicture, ({ c, r }) => ((r.value as unknown as PictureSeen).type === 'image/jxl' ? `${c.name} answers a JXL` : null)),
+    'S11.1': () => ofPages('no case shows a page of a reader yet', ({ open, pages }) => (!open || !pages.length ? null
+      : manifest.kind === 'series' && !open.chapter ? 'names no chapter of what is read' : 'proves')),
+    'S11.2': () => ofPages('no case shows a page that lists anything yet', ({ listed }) => {
+      const bad = listed?.find((card) => refFault(card.ref) || !card.title);
+      return !listed?.length ? null : bad ? (refFault(bad.ref) ? `lists the ref "${bad.ref}", which ${refFault(bad.ref)}` : `lists "${bad.ref}" with no title`) : 'proves';
+    }),
     'S8.2': () => {
       const pace = paceOf(manifest.pace);
       // A request is held by the first bucket it fits, as the library holds it.

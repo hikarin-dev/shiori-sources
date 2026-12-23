@@ -28,6 +28,7 @@ by the library ([calls.md](calls.md)).
 | [requests.md](requests.md) | What a request may be, site pages, pictures, accounts and settings | S4–S7 |
 | [traffic.md](traffic.md) | Pace, budgets, turns, priority, back-off, and the error codes | S8, L2, L7 |
 | [host.md](host.md) | What the library's host half does for every source, what a host supplies, the wall, versions, the index | L1, L3–L6, H |
+| [capture.md](capture.md) | What a source says of its site's own pages, as a person browses them | S11 |
 | [tester.md](tester.md) | Cases, recordings, the checks no package can change, the report, the release job | none of its own |
 | [points.json](points.json) | Every point: its id, who owes it, and what proves it. The tester reads its list from here | all |
 
@@ -78,7 +79,6 @@ Where two proofs are named, both must hold.
 
 Each is an addition for a later version, not a gap:
 
-- capture while a person reads on the site (`capture.ts`): written with the extension's host;
 - sign-in by OAuth: no site needs it yet;
 - a `referer` that changes with each request;
 - reading rules as data in place of code;

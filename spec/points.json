@@ -75,6 +75,8 @@
     {"id":"S10.1","of":"source","owed":"family","proof":["tester"],"words":"It differs from its family in data alone, or little more"},
     {"id":"S10.2","of":"source","owed":"family","proof":["tester"],"words":"Its family's cases pass for it"},
     {"id":"S10.3","of":"source","owed":"family","proof":["live"],"words":"It passes against its own site"},
+    {"id":"S11.1","of":"source","owed":"where","proof":["tester"],"words":"It knows what is open on its site's pages"},
+    {"id":"S11.2","of":"source","owed":"where","proof":["tester"],"words":"It knows what its site's pages list"},
     {"id":"L1.1","of":"library","proof":["library"],"words":"Requests go only to declared hosts, over https"},
     {"id":"L1.2","of":"library","proof":["library"],"words":"Never to a private or loopback address"},
     {"id":"L1.3","of":"library","proof":["library"],"words":"Only the headers a source may set"},

@@ -19,6 +19,8 @@ async function pack(entry: string | { contents: string; resolveDir: string }, mo
 
 /** The first script of a source's frame. */
 export const bootScript = (): Promise<string> => pack(resolve(ROOT, '../src/sources/frame/boot.ts'));
+/** The first script of a source's code on its site's page. */
+export const captureBootScript = (): Promise<string> => pack(resolve(ROOT, '../src/sources/capture/boot.ts'));
 /** The tester's page. */
 export const pageScript = (): Promise<string> => pack(resolve(tools, 'replay/page.ts'));
 /** The tools' page in the development start's runner. */
@@ -30,11 +32,24 @@ export const runnerScript = (): Promise<string> => pack(resolve(tools, 'runner/p
  */
 export function sourceScript(dir: string, family?: string): Promise<string> {
   const own = (file: string) => existsSync(join(dir, file));
-  const from = family ? JSON.stringify(join(ROOT, 'families', family, 'source.ts').replace(/\\/g, '/')) : '';
+  const from = family ? sharedFile(family, 'source.ts') : '';
   const contents = !family ? "export { default } from './source.ts';"
     : own('site.ts') ? `import family from ${from};\nimport site from './site.ts';\nexport default (h, s) => { const calls = family(h, s); return { ...calls, ...site(h, s, calls) }; };`
       : `export { default } from ${from};`;
   return pack({ contents, resolveDir: dir }, { globalName: '__source', footer: 'globalThis.source = __source.default;' });
+}
+const sharedFile = (family: string, file: string) => JSON.stringify(join(ROOT, 'families', family, file).replace(/\\/g, '/'));
+
+/**
+ * A package's `capture.ts` as the one script a host puts in its site's pages, leaving `__capture`: the module, and the
+ * source's (its family's, for a site of one), for what an address is the page of (`reads`). A site of a family with none takes its family's. Null where
+ * neither has one.
+ */
+export function captureScriptOf(dir: string, family?: string): Promise<string> | null {
+  const from = existsSync(join(dir, 'capture.ts')) ? "'./capture.ts'"
+    : family && existsSync(join(ROOT, 'families', family, 'capture.ts')) ? sharedFile(family, 'capture.ts') : null;
+  const source = family ? sharedFile(family, 'source.ts') : "'./source.ts'";
+  return from ? pack({ contents: `export { default as capture } from ${from};\nexport { default as source } from ${source};`, resolveDir: dir }, { globalName: '__capture' }) : null;
 }
 
 /**

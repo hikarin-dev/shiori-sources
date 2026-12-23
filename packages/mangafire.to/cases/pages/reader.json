@@ -1,0 +1,36 @@
+{
+  "address": "https://mangafire.to/title/29rn4-firefly-wedding/chapter/y4n4ykv",
+  "gives": {
+    "open": {
+      "ref": "29rn4",
+      "chapter": "29rn4~y4n4ykv"
+    },
+    "pages": [
+      {
+        "n": 1,
+        "file": "https://m3z.mfcdn1.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b34b5a37edf329c58d235ddf1e496423eaff35/h/p.jpg"
+      },
+      {
+        "n": 2,
+        "file": "https://m3z.mfcdn1.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b3485a37edf329c58d235ddf1e496423eaff35/h/p.jpg"
+      },
+      {
+        "n": 3,
+        "file": "https://m3z.mfcdn1.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b3495a37edf329c58d235ddf1e496423eaff35/h/p.jpg"
+      },
+      {
+        "n": 4,
+        "file": "https://m3z.mfcdn1.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b34e5a37edf329c58d235ddf1e496423eaff35/h/p.jpg"
+      },
+      {
+        "n": 5,
+        "file": "https://m3z.mfcdn1.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b34f5a37edf329c58d235ddf1e496423eaff35/h/p.jpg"
+      },
+      {
+        "n": 6,
+        "file": "https://m3z.mfcdn1.xyz/mf/12a3db61fa0a4f41a6cf795c8ca7e8069539aa4059bca1b34c5a37edf329c58d235ddf1e496423eaff35/h/p.jpg"
+      }
+    ],
+    "listed": null
+  }
+}

@@ -6,11 +6,12 @@ import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
-import { ROOT, bootScript, pageScriptOf, sourceScript } from './build.ts';
+import { ROOT, bootScript, captureScriptOf, pageScriptOf, sourceScript } from './build.ts';
 import { stable } from './cases.ts';
 import { owedLive, points, todays, verdicts, waiting, type Evidence, type LiveRecord, type Linted, type Verdict } from './checks.ts';
 import { SPEC, manifestFaults, needsOf, nextVersion, type CallName, type Index, type IndexEntry, type Json, type Manifest, type Published } from './host.ts';
 import { lintSite, siteReplaces } from './lint.ts';
+import { readPageCases, readSnapshots } from './pages.ts';
 import { toReview } from './review.ts';
 import { readAnswer, readExchanges, readPackage, readRecordings, unusedRecordings, type Package } from './store.ts';
 import { develop, type Start } from './runner/start.ts';
@@ -24,7 +25,10 @@ const json = (file: string): unknown => JSON.parse(readFileSync(file, 'utf8'));
 const write = (file: string, value: unknown) => writeFileSync(file, `${JSON.stringify(value, null, 2)}\n`);
 export const packageIds = (): string[] => (existsSync(join(ROOT, 'packages')) ? readdirSync(join(ROOT, 'packages')).filter((id) => existsSync(join(ROOT, 'packages', id, 'manifest.json'))).sort() : []);
 
-/** The files an author wrote that make the source what it is, and their hash (package.md, `sourceHash`). */
+/**
+ * The files an author wrote that make the source what it is, and their hash (package.md, `sourceHash`): what a run against
+ * the site proves. (`capture.ts` asks the site nothing, and is proved by its snapshots: pages.ts.)
+ */
 function authored(pkg: Package): string[] {
   const own = ['manifest.json', 'source.ts', 'site.ts', 'page.ts'].map((file) => join(pkg.dir, file));
   const shared = pkg.family ? ['family.json', 'source.ts', 'page.ts'].map((file) => join(ROOT, 'families', pkg.family!, file)) : [];
@@ -38,7 +42,7 @@ function typeFaults(pkg: Package): Linted[] {
   try { execFileSync(process.execPath, [join(ROOT, 'node_modules/typescript/bin/tsc'), '--noEmit', '--pretty', 'false'], { cwd: ROOT, encoding: 'utf8', stdio: 'pipe' }); } catch (thrown) {
     said = `${(thrown as { stdout?: string }).stdout ?? ''}`;
   }
-  const mine = authored(pkg).map((file) => relative(ROOT, file).replace(/\\/g, '/'));
+  const mine = [...authored(pkg), join(pkg.dir, 'capture.ts'), ...(pkg.family ? [join(ROOT, 'families', pkg.family, 'capture.ts')] : [])].map((file) => relative(ROOT, file).replace(/\\/g, '/'));
   return said.split(/\r?\n/).flatMap((line): Linted[] => {
     const found = /^(.+?)\((\d+),\d+\): error (TS\d+: .+)$/.exec(line);
     return found && mine.includes(found[1]!.replace(/\\/g, '/')) ? [{ point: 'S1.2', file: found[1]!, line: Number(found[2]), says: found[3]! }] : [];
@@ -94,7 +98,10 @@ export async function examine(id: string): Promise<Examined> {
   const answers = new Map<string, Json>(pkg.cases.flatMap((c) => (c.gives && existsSync(join(pkg.dir, 'cases', c.gives)) ? [[c.name, readAnswer(join(pkg.dir, 'cases'), c.gives)] as [string, Json]] : [])));
   const record = existsSync(liveFile(pkg)) ? json(liveFile(pkg)) as LiveRecord : undefined;
   const liveIsCurrent = record?.sourceHash === hash;
+  const pageCases = readPageCases(pkg);
+  const seen = captureScriptOf(pkg.dir, pkg.family) === null ? null : await readSnapshots(pkg, pageCases);
   const evidence: Evidence = {
+    ...(seen ? { pages: pageCases.map((c) => ({ case: c, ...(seen.has(c.name) ? { seen: seen.get(c.name)! } : {}) })) } : {}),
     pkg, out, answers, recordings, exchanges: readExchanges(pkg.recordings), lint, accepted: accepted(id), today: todays(),
     others: packageIds().filter((other) => other !== id).map((other) => readPackage(other).manifest),
     ...(record && liveIsCurrent ? { live: record } : {}),
@@ -228,7 +235,8 @@ export async function pack(x: Examined, index: Index, dist: string): Promise<{ s
   const source = await sourceScript(x.pkg.dir, x.pkg.family);
   // The page script, where a site page of it runs a function (package.md, What a package is).
   const page = x.pkg.manifest.pages?.some((p) => p.run) ? await pageScriptOf(x.pkg.dir, x.pkg.family) : null;
-  const same = last !== undefined && last.files['source.js'] === sha(source) && last.files['page.js'] === (page === null ? undefined : sha(page))
+  const capture = await captureScriptOf(x.pkg.dir, x.pkg.family);
+  const same = last !== undefined && last.files['capture.js'] === (capture === null ? undefined : sha(capture)) && last.files['source.js'] === sha(source) && last.files['page.js'] === (page === null ? undefined : sha(page))
     && stable(withoutVersion(json(join(dist, last.path, 'manifest.json')))) === stable(fixed);
   // (The first packages' index said a whole number.)
   const before = last && String(last.version);
@@ -237,7 +245,7 @@ export async function pack(x: Examined, index: Index, dist: string): Promise<{ s
   const path = `packages/${id}/${version}/`;
   mkdirSync(join(dist, path), { recursive: true });
   const files: Record<string, string> = {
-    'manifest.json': `${JSON.stringify({ ...fixed, version }, null, 2)}\n`, 'source.js': source, ...(page !== null ? { 'page.js': page } : {}),
+    'manifest.json': `${JSON.stringify({ ...fixed, version }, null, 2)}\n`, 'source.js': source, ...(page !== null ? { 'page.js': page } : {}), ...(capture !== null ? { 'capture.js': capture } : {}),
     'report.json': `${JSON.stringify(reportOf(x, version), null, 2)}\n`,
   };
   for (const [name, text] of Object.entries(files)) writeFileSync(join(dist, path, name), text);
