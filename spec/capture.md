@@ -22,8 +22,8 @@ interface Capture {
   page(img: HTMLImageElement): number | Shows | null; // which page a picture is
   listed?(): Listed[] | null;                        // what the page lists
 }
-interface Shows { n?: number; holds?: string; file?: string }
-interface Listed { ref: string; title?: string; cover?: Address }
+interface Shows { n?: number; holds?: string; picture?: Json; file?: string }
+interface Listed { ref: string; link?: Address; title?: string; cover?: Address }
 ```
 
 - **`pictures`** is what `page` is asked of, and nothing else on the page is.
@@ -32,11 +32,15 @@ interface Listed { ref: string; title?: string; cover?: Address }
 - **`page`** answers the page's number, from 1. Where the site names its files and not their place, it
   answers `holds`: text (8 characters or more, such as the file's hash) that only that page's `picture`
   holds, of those `pages` answers. `null` where the picture is no page, or isn't there yet.
+- **`picture`** goes with a number: the page's `picture` as `pages` answers it, where the site's page says all
+  of it. The host then asks for that page alone, and not for the whole of what is open.
 - **`file`** is the address the picture was loaded from (`https:` or `blob:`), said only where that is
   the very file `pages` answers for the page. The host then keeps that file and asks the site for no
   other. Left out, as where the site shows a smaller copy, the host asks for the page as a download does.
 - **`listed`** answers `null` on a page that isn't a list, an item's own page included. Refs are the
-  source's own; a card listed twice is one.
+  source's own; a card listed twice is one. **`link`** is the card's own page, said where the manifest's
+  `link` can't make it of the ref alone (a gallery opened with a token): the source's `reads` of it says
+  what is kept beside the ref.
 - **`at.reads(address)`** is the source's `reads`, for a card's link.
 
 It is asked again and again, as the page changes, and answers from the page as it stands. It sends

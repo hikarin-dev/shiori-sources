@@ -1,0 +1,72 @@
+{
+  "address": "https://mangafire.to/",
+  "keep": [
+    "a[href*='/title/']"
+  ],
+  "gives": {
+    "open": null,
+    "pages": [],
+    "listed": [
+      {
+        "ref": "ro8ro",
+        "title": "All-Class Awakening: God Slayer",
+        "cover": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18@300.webp"
+      },
+      {
+        "ref": "418lo",
+        "title": "Infinite Evolution Starting from Zero",
+        "cover": "https://s.mfcdn.nl/images/poster/a/1c/a1cabad5610b82b7b954556915b31072@300.webp"
+      },
+      {
+        "ref": "0m1q9",
+        "title": "The Apocalypse-Level Death Knight Returns",
+        "cover": "https://s.mfcdn.nl/images/poster/c/61/c610c0f501894cf5e1e07f043ecc8dd1@300.webp"
+      },
+      {
+        "ref": "mj40p",
+        "title": "Job Switch Log",
+        "cover": "https://s.mfcdn.nl/images/poster/b/f1/bf194202e3c33382e0cb59db82449776@300.webp"
+      },
+      {
+        "ref": "olo0y",
+        "title": "Martial Evolution: The Beast King Awakens",
+        "cover": "https://s.mfcdn.nl/images/poster/c/40/c40eac7f675024e875ee36873b93580a@300.webp"
+      },
+      {
+        "ref": "yjvwx",
+        "title": "She's Likely Aiming for My Older Brother",
+        "cover": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2@300.webp"
+      },
+      {
+        "ref": "0m2x5",
+        "title": "The Villain's Survival Route",
+        "cover": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27@300.webp"
+      },
+      {
+        "ref": "j20vy",
+        "title": "The Wandering Knight's Survival Manual",
+        "cover": "https://s.mfcdn.nl/images/poster/7/20/7200ef274913c2dfc54ba0c24c45f243@300.webp"
+      },
+      {
+        "ref": "kxozr",
+        "title": "God-Tier Assassin: I Am the Shadow",
+        "cover": "https://s.mfcdn.nl/images/poster/f/0a/f0ac4b1091307c5a1f12dddf0fffb31a@300.webp"
+      },
+      {
+        "ref": "zkwzm",
+        "title": "Chronicles of the Lazy Sovereign",
+        "cover": "https://s.mfcdn.nl/images/poster/8/9c/89ce115641eda13025e58b7700e41e89@300.webp"
+      },
+      {
+        "ref": "km056",
+        "title": "Rebirth: Monarch of the Dead",
+        "cover": "https://s.mfcdn.nl/images/poster/5/38/538329b4716f90f899cc3c7e95139e64@300.webp"
+      },
+      {
+        "ref": "kxk44",
+        "title": "The Mob Soldier Who Became the Strongest with His Game Knowledge Wants to Hide His True Strength",
+        "cover": "https://s.mfcdn.nl/images/poster/9/90/9902a5047290e114d31401eccfd6131f@300.webp"
+      }
+    ]
+  }
+}

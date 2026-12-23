@@ -20,7 +20,7 @@ export default defineCapture((at) => ({
       const link = card.querySelector<HTMLAnchorElement>('a[href*="/g/"]');
       const read = link && at.reads(link.href);
       const cover = card.querySelector('img');
-      return read ? [{ ref: read.ref, title: card.querySelector('[class*="caption"]')?.textContent ?? link.title, cover: cover?.dataset.src ?? cover?.src ?? '' }] : [];
+      return read ? [{ ref: read.ref, title: card.querySelector('[class*="caption"]')?.textContent ?? link.title, cover: URL.parse(cover?.dataset.src ?? cover?.src ?? '', location.href)?.href ?? '' }] : [];
     });
   },
 }));
