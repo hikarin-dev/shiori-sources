@@ -43,7 +43,9 @@ Everything here is TypeScript, run by Node as it stands (Node 24 or later: no bu
 
 `record`, `live` and `sign-in` run the package in Shiori Desktop's own runner, started for
 development (`tools/runner/`): the app's Electron, its sender, its site pages and its session,
-with the package loaded as its working folder. Nothing is shown on the screen. `replay` and
+with the package loaded as its working folder. A source whose manifest needs what Shiori Desktop
+can't give (a site's check that passes only in a real browser) is run in Edge or Chrome instead, on
+a profile of the tool's own (`tools/runner/browser.ts`). Nothing is shown on the screen. `replay` and
 `check` need none of it: they run offline, in a browser, from the recordings.
 
 - **Build the app first.** In the app's folder: `npm install` there and in `desktop/`, then

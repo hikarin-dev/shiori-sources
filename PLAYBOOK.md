@@ -10,12 +10,12 @@ npm run sources -- <command>
 | Command | What it does |
 |---|---|
 | `new <id> --kind <works\|series\|both> [--family <name>]` | Writes a new package to start from |
-| `record <id> [case…]` | Runs cases against the site, in Shiori Desktop's runner. What's recorded already is free. The rest is asked once, recorded and counted |
+| `record <id> [case…]` | Runs cases against the site, in Shiori Desktop's runner, or in a browser's (Edge or Chrome, on a profile of its own) where the manifest needs what Shiori Desktop can't give. What's recorded already is free. The rest is asked once, recorded and counted |
 | `replay <id>` | Runs every case from the recordings, offline, and says what fails |
 | `check <id>` | The lint, the type check, replay, and every check the tester owns: one verdict per point. Lists the recordings no case asks |
 | `prune <id>` | Removes the recordings and exchanges no case asks |
 | `reviewed <id>` | Marks the recordings `check` lists as saying something of people reviewed, as they are now |
-| `live <id> [case…]` | Asks the real site for every case afresh, in Shiori Desktop's runner, and writes `live.json`. With cases named, asks those alone again |
+| `live <id> [case…]` | Asks the real site for every case afresh, in the same runner, and writes `live.json`. With cases named, asks those alone again |
 | `spent <id>` | How many of the build's live requests are used |
 | `sign-in <id>` | The owner's alone: opens the source's sign-in window (for a sign-in by pasting, the window the site's cookies are pasted in; for a key, the window it's entered in) and ends when it is closed. Never run it |
 | `sign-out <id>` | Removes the key the owner entered, or the cookies they pasted |
@@ -66,9 +66,9 @@ waits for that one to end, it doesn't remove the hold.
 - **A site behind a check Shiori Desktop's window doesn't pass** (it never clears there, the owner
   has seen it) is read through a host whose pages do. Declare the page that sits behind it with
   `"check": true`, and give each case that needs that page `"needs": ["check"]`. `record` and
-  `live` leave those cases out and run the rest; `check` says they wait for that host, and the
-  source isn't ready until they're recorded and asked there. Once released, Shiori Desktop lists
-  it as unavailable and never runs it in part: say so in the report.
+  `live` run such a source in Edge or Chrome, on a profile of the tool's own. Once released, Shiori
+  Desktop lists it as unavailable and never runs it in part: say so in the report. What only a person
+  passes (an age page, a check by hand) waits for the owner's `pass`.
 - **No recorded picture goes to GitHub.** `record` keeps a site's pictures outside git, on this
   computer alone ([spec/tester.md](spec/tester.md), Recordings), and git refuses them under
   `recordings/`. Never add one by hand. On another computer, a case whose picture isn't there is

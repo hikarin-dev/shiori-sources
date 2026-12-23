@@ -113,7 +113,15 @@ async function host({ manifest, allowed, reached, call, gone, close }: { manifes
   const own = (file: string) => (t: Target) => t.url.startsWith('chrome-extension://') && t.url.endsWith(`/${file}`);
   // The browser switches an unpacked extension off on a profile it keeps, but where the profile's own Developer mode
   // is on: put on as a person does, on its extensions page (in a target shown nowhere).
-  const { targetId } = await call<{ targetId: string }>('Target.createTarget', { url: 'chrome://extensions', hidden: true });
+  // (Refused for a moment after the port first answers, longer on a busy computer: asked till it is taken.)
+  const hidden = async (until: number): Promise<{ targetId: string }> => {
+    try { return await call('Target.createTarget', { url: 'chrome://extensions', hidden: true }); } catch (e) {
+      if (gone() || Date.now() > until) throw e;
+      await wait(100);
+      return hidden(until);
+    }
+  };
+  const { targetId } = await hidden(Date.now() + 10_000);
   const settings = await attach({ targetId } as Target);
   for (const until = Date.now() + 10_000; !await run<boolean>(settings, '!!globalThis.chrome?.developerPrivate'); await wait(50)) if (Date.now() > until) throw new Error('the browser host\'s extensions page didn\'t load');
   await run(settings, 'chrome.developerPrivate.updateProfileConfiguration({ inDeveloperMode: true })');
