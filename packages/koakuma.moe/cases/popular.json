@@ -1,0 +1,17 @@
+{
+  "call": "list",
+  "args": [
+    "popular",
+    null,
+    {
+      "filters": {
+        "period": "month",
+        "category": [
+          "doujinshi"
+        ],
+        "language": "en"
+      }
+    }
+  ],
+  "asks": []
+}

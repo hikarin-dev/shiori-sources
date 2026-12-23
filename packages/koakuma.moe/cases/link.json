@@ -1,0 +1,8 @@
+{
+  "call": "link",
+  "args": [
+    "75394"
+  ],
+  "asks": [],
+  "gives": "link.answer.json"
+}

@@ -1,0 +1,28 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "tags": [
+        {
+          "kind": "tag:male",
+          "name": "tomgirl"
+        }
+      ],
+      "language": "ja",
+      "filters": {
+        "exclude": "male:yaoi",
+        "category": [
+          "doujinshi",
+          "manga"
+        ]
+      }
+    }
+  ],
+  "proves": [
+    "S3.4",
+    "S3.5"
+  ],
+  "asks": []
+}

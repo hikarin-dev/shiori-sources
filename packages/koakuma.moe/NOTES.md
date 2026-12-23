@@ -1,0 +1,30 @@
+# koakuma.moe
+
+What was learned about the site while writing this source (2026-12-21 to 2026-12-24).
+
+## References
+
+- The site's own description of its API, version 1, `https://koakuma.moe/api/v1/openapi.yaml` (its pages: `https://koakuma.moe/api/docs`), asked once
+  through the recorder. Facts taken: `GET /galleries` with `page[number]` (to 10,000), `page[size]` (to 48), `sort` (`-published_at`,
+  `-popularity`), `filter[window]` (`day`, `week`, `month`, `halfyear`, `year`, for popularity alone), `filter[q]` (never with
+  popularity), `filter[cat]` (Manga 1, Doujinshi 2, Artist CG 4, Non-H 8, Cosplay 16) and `filter[lang]` (ISO 639 codes, by commas);
+  what a gallery is there; that a signed-out request is given no tags; its limits, 120 requests a minute for one address and a
+  search every 3 seconds (the basis of the bucket); 429 with `Retry-After`; and its errors `/api/v1/problems/age-gate` and
+  `/api/v1/problems/human-check` (two of the `check` signs).
+- Keiyoushi's Koakuma extension (Apache-2.0), at commit `df1599af46777c1c63f36341fd3fe30560feeb8b`:
+  https://github.com/keiyoushi/extensions-source/blob/df1599af46777c1c63f36341fd3fe30560feeb8b/src/all/koakuma/src/eu/kanade/tachiyomi/extension/all/koakuma/Koakuma.kt#L69-L71
+  Facts taken: two requests a second (the basis of `pace`); the reader at `/g/{id}/read/1`, whose previews
+  (`a[data-reader-preview][data-src]`) name every page's picture; its daily check, a form posted to `/clearance`.
+
+## What's odd
+
+- **Three things may stand before a page.** A check that passes by itself in a real page ("re not a bot!"), kept in the browser's
+  session, so the source declares a page of the site that earns it. An 18+ page (a form posted to `/age`), and in the reader a check
+  once a day (a form posted to `/clearance`): a person passes those two, on the site, and the source says so.
+- **The API gives no tags signed out**, and no address of a page's picture. A card's tags and people come of the gallery's own page,
+  each card its own request (`details: apart`), and the pictures of the reader.
+- **A gallery's language** in the API is a flag's code (`jp`), not a language's: its name is read.
+- **A gallery replaced by a newer version** links the older one ("Previous version"); one merged into another answers 301 with
+  the other's address.
+- **The site took over from two older ones** (`niyaniya.moe`, `hdoujin.org`). An older address of theirs (`/g/{id}/{key}`) answered 404
+  here, so galleries kept from them keep their own source.

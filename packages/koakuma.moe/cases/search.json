@@ -1,0 +1,14 @@
+{
+  "call": "search",
+  "args": [
+    "bunny",
+    null,
+    {
+      "sort": "latest"
+    }
+  ],
+  "proves": [
+    "S3.3"
+  ],
+  "asks": []
+}

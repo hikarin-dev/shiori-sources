@@ -1,0 +1,282 @@
+{
+  "spec": "1.0",
+  "id": "koakuma.moe",
+  "name": "Koakuma",
+  "home": "https://koakuma.moe",
+  "kind": "works",
+  "adult": true,
+  "languages": [
+    "ja",
+    "en",
+    "zh",
+    "fr",
+    "it",
+    "ko",
+    "pt"
+  ],
+  "hosts": [
+    {
+      "host": "koakuma.moe",
+      "referer": "https://koakuma.moe/",
+      "session": true
+    },
+    {
+      "host": "s*.ibarakasen.org",
+      "referer": "https://koakuma.moe/"
+    }
+  ],
+  "signs": [
+    {
+      "is": "check",
+      "on": [
+        "koakuma.moe"
+      ],
+      "text": "re not a bot!"
+    },
+    {
+      "is": "check",
+      "on": [
+        "koakuma.moe"
+      ],
+      "text": "action=\"/age\"",
+      "page": "{url}"
+    },
+    {
+      "is": "check",
+      "on": [
+        "koakuma.moe"
+      ],
+      "text": "action=\"/clearance\"",
+      "page": "{url}"
+    },
+    {
+      "is": "check",
+      "on": [
+        "koakuma.moe"
+      ],
+      "text": "/api/v1/problems/age-gate",
+      "page": "https://koakuma.moe/browse"
+    },
+    {
+      "is": "check",
+      "on": [
+        "koakuma.moe"
+      ],
+      "text": "/api/v1/problems/human-check",
+      "page": "https://koakuma.moe/browse"
+    },
+    {
+      "is": "throttled",
+      "status": 429,
+      "wait": {
+        "header": "retry-after"
+      }
+    }
+  ],
+  "pace": {
+    "interval": 500,
+    "basis": {
+      "from": "reference",
+      "url": "https://github.com/keiyoushi/extensions-source/blob/df1599af46777c1c63f36341fd3fe30560feeb8b/src/all/koakuma/src/eu/kanade/tachiyomi/extension/all/koakuma/Koakuma.kt#L69-L71"
+    }
+  },
+  "buckets": [
+    {
+      "match": "koakuma.moe/api/v1/galleries",
+      "path": "/api/v1/galleries?filter[q]={q}",
+      "interval": 3000,
+      "basis": {
+        "from": "published",
+        "url": "https://koakuma.moe/api/v1/openapi.yaml"
+      }
+    }
+  ],
+  "lists": [
+    "latest",
+    "popular"
+  ],
+  "refs": {
+    "item": {
+      "link": "{home}/g/{ref}"
+    }
+  },
+  "gives": [
+    "altTitles",
+    "cover",
+    "people",
+    "tags",
+    "category",
+    "language",
+    "posted",
+    "counts.pages",
+    "thumbs"
+  ],
+  "pages": [
+    {
+      "name": "site",
+      "url": "https://koakuma.moe/browse",
+      "earns": "session",
+      "check": true
+    }
+  ],
+  "search": {
+    "tags": [
+      "tag",
+      "tag:female",
+      "tag:male",
+      "tag:mixed",
+      "parody",
+      "character",
+      "group",
+      "cosplayer",
+      "other"
+    ],
+    "people": [
+      "art"
+    ],
+    "languages": [
+      "ja",
+      "en",
+      "zh",
+      "fr",
+      "it",
+      "ko",
+      "pt"
+    ],
+    "sorts": [
+      {
+        "id": "relevance",
+        "name": "Best match"
+      },
+      "latest"
+    ]
+  },
+  "filters": [
+    {
+      "id": "period",
+      "name": "Popular in",
+      "kind": "one",
+      "on": [
+        "popular"
+      ],
+      "options": [
+        {
+          "id": "week",
+          "name": "This week"
+        },
+        {
+          "id": "day",
+          "name": "Today"
+        },
+        {
+          "id": "month",
+          "name": "This month"
+        },
+        {
+          "id": "halfyear",
+          "name": "Six months"
+        },
+        {
+          "id": "year",
+          "name": "This year"
+        }
+      ]
+    },
+    {
+      "id": "category",
+      "name": "Categories",
+      "kind": "many",
+      "on": [
+        "latest",
+        "popular",
+        "search"
+      ],
+      "options": [
+        {
+          "id": "manga",
+          "name": "Manga"
+        },
+        {
+          "id": "doujinshi",
+          "name": "Doujinshi"
+        },
+        {
+          "id": "artistcg",
+          "name": "Artist CG"
+        },
+        {
+          "id": "nonh",
+          "name": "Non-H"
+        },
+        {
+          "id": "cosplay",
+          "name": "Cosplay"
+        }
+      ]
+    },
+    {
+      "id": "language",
+      "name": "Language",
+      "kind": "one",
+      "on": [
+        "latest",
+        "popular",
+        "search"
+      ],
+      "options": [
+        {
+          "id": "any",
+          "name": "Any"
+        },
+        {
+          "id": "en",
+          "name": "English"
+        },
+        {
+          "id": "ja",
+          "name": "Japanese"
+        },
+        {
+          "id": "zh",
+          "name": "Chinese"
+        },
+        {
+          "id": "ko",
+          "name": "Korean"
+        },
+        {
+          "id": "fr",
+          "name": "French"
+        },
+        {
+          "id": "it",
+          "name": "Italian"
+        },
+        {
+          "id": "pt",
+          "name": "Portuguese"
+        }
+      ]
+    },
+    {
+      "id": "exclude",
+      "name": "Leave out tags (by commas)",
+      "kind": "text",
+      "on": [
+        "search"
+      ]
+    }
+  ],
+  "details": "apart",
+  "defaults": {
+    "rating": "pornographic"
+  },
+  "words": {
+    "rating": [
+      {
+        "id": "pornographic",
+        "name": "Pornographic"
+      }
+    ]
+  }
+}

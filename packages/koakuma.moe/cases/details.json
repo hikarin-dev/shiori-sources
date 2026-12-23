@@ -1,0 +1,15 @@
+{
+  "call": "detailsOf",
+  "args": [
+    [
+      {
+        "ref": "75394",
+        "title": "x"
+      }
+    ]
+  ],
+  "asks": [
+    "get-koakuma-moe-g-75394-b42bb6d7"
+  ],
+  "gives": "details.answer.json"
+}

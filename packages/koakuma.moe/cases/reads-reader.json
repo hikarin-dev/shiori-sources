@@ -1,0 +1,8 @@
+{
+  "call": "reads",
+  "args": [
+    "https://koakuma.moe/g/75394/read/3"
+  ],
+  "asks": [],
+  "gives": "reads-reader.answer.json"
+}
