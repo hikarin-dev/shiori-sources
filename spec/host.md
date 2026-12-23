@@ -236,6 +236,12 @@ runner, started for development.**
 - **It's the only way anyone asks a site while writing a source.** No script of one's own, no
   browser tool, no other sender. Each would have a pace and a session of its own, outside the
   budget of live requests ([tester.md](tester.md)).
+- **The browser host.** Where a source `needs` `check` for pages that earn a pass, the runner asks its
+  site through the Edge installed on the computer instead of Shiori Desktop's session: started with nothing shown,
+  on a profile of its own kept in the same data folder, with a small extension of the tools' in it that asks as
+  Shiori's browser extension does (the browser's own `fetch`; the site's page in a hidden frame). It says of itself
+  what that browser always says, and what a framed page asks leaves as the page sent it. A check that doesn't pass
+  by itself is the owner's to pass (`pass`). Where no such browser is installed, the runner can't give `check`.
 - A source only one kind of host can run is developed in that host's runner. Of a source that
   needs what a host can't give (`needs`), that host's runner runs the cases that don't need it,
   and leaves out those that do for a host that can ([tester.md](tester.md), Cases).

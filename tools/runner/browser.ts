@@ -46,8 +46,9 @@ export interface BrowserHost {
   close(): Promise<void>;
 }
 
-/** Starts the host for `manifest` on `profile`. `reached` is told of every address that leaves for the network. */
-export async function browserHost(o: { manifest: Manifest; profile: string; reached(url: string): void; args?: string[] }): Promise<BrowserHost> {
+/** Starts the host for `manifest` on `profile`. `reached` is told of every address that leaves for the network; after
+ *  `allowed` of them nothing more leaves. */
+export async function browserHost(o: { manifest: Manifest; profile: string; allowed: number; reached(url: string): void; args?: string[] }): Promise<BrowserHost> {
   const port = await freePort();
   // (The process started here may hand over to another and end, so the browser is known by its port, then by the
   // process id it says it has.)
@@ -90,10 +91,10 @@ export async function browserHost(o: { manifest: Manifest; profile: string; reac
     await wait(500);
     kill();
   };
-  try { return await host({ manifest: o.manifest, reached: o.reached, call, gone, close }); } catch (e) { await close(); throw e; }
+  try { return await host({ manifest: o.manifest, allowed: o.allowed, reached: o.reached, call, gone, close }); } catch (e) { await close(); throw e; }
 }
 
-async function host({ manifest, reached, call, gone, close }: { manifest: Manifest; reached(url: string): void; call: Call; gone(): boolean; close(): Promise<void> }): Promise<BrowserHost> {
+async function host({ manifest, allowed, reached, call, gone, close }: { manifest: Manifest; allowed: number; reached(url: string): void; call: Call; gone(): boolean; close(): Promise<void> }): Promise<BrowserHost> {
   // Attached to: the extension's own two, and a page `look` reads. A page that passes a check is never attached to.
   const targets = async () => (await call<{ targetInfos: Target[] }>('Target.getTargets', { filter: [{}] })).targetInfos;
   const found = async (what: string, is: (t: Target) => boolean, within = 15_000): Promise<Target> => {
@@ -115,8 +116,11 @@ async function host({ manifest, reached, call, gone, close }: { manifest: Manife
     return session;
   };
   const background = await ready('background', 'sources-background.js'), page = await ready('hidden page', 'sources-page.html');
+  await run(background, `host.allow(${allowed})`);
   const said = (expression: string) => run<any>(page, `host.${expression}`);
-  const counted = async <T>(work: Promise<T>): Promise<T> => { try { return await work; } finally { for (const url of gone() ? [] : await run<string[]>(background, 'host.left()')) reached(url); } };
+  let left = allowed;
+  const count = async () => { for (const url of gone() ? [] : await run<string[]>(background, 'host.left()')) { left--; reached(url); } };
+  const counted = async <T>(work: Promise<T>): Promise<T> => { try { return await work; } finally { await count(); } };
 
   const set = new Map<string, Promise<unknown>>();
   const send: BrowserHost['send'] = async (a) => {
@@ -141,6 +145,8 @@ async function host({ manifest, reached, call, gone, close }: { manifest: Manife
       try {
         // (Asked each time the frame has loaded: the check's own page first, then the site's, once it passed.)
         for (let seen = 0, until = Date.now() + PASSES; Date.now() < until; await wait(300)) {
+          await count();
+          if (left <= 0) throw new Error('the budget of live requests is spent');
           const loads = await said(`loads(${id})`);
           if (loads === seen) continue;
           seen = loads;

@@ -95,7 +95,8 @@ app.whenReady().then(async () => {
   const hosts = new Set<string>();
   const reached = (url: string) => { spend(job.recordings); live++; hosts.add(new URL(url).host); };
   const spentAll = () => spent(job.recordings) >= budget(job.recordings);
-  checked = job.browser ? await browserHost({ manifest: job.manifest, profile: job.browser, reached, args: prepared.browserArgs ?? [] }) : null;
+  checked = job.browser ? await browserHost({ manifest: job.manifest, profile: job.browser, reached,
+    allowed: job.mode === 'pass' ? Infinity : budget(job.recordings) - spent(job.recordings), args: prepared.browserArgs ?? [] }) : null;
   if (job.mode === 'pass' && checked) {
     await checked.show(job.page!);
     await checked.close();

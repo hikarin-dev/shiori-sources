@@ -304,6 +304,7 @@ build of a source**, and it stops when they're spent. Everything already recorde
   (`granted.json`: how many, the day, what for), on the owner's word and no one else's, and
   the tools add it to the number for that build alone.
 - Requests go out at the source's declared pace, never faster.
+- A site's page loads all its own pictures and scripts, dozens at once: a page that earns a pass is best a light one.
 - **Every request on the sources' session counts:** a source's own, a site page's load, and what
   that page loads in turn. What the owner's own windows load (`sign-in`, `pass`) doesn't: it's
   their own hand.
