@@ -15,7 +15,7 @@ import { DECLARABLE } from '../lib/words.ts';
 import { siteReplaces } from './lint.ts';
 import type { Package } from './store.ts';
 import type { Asked, Case, Loaded, Output, PageCase, PageSeen, PictureSeen, Ran } from './replay/shapes.ts';
-import { GIVES } from '../../desktop/source-library/packages.ts';
+import { givesHere } from './runner/browser.ts';
 import { PICTURE_AWAY, declaredHeaders, hostWait, neededElsewhere, picturesAway, requestKey, waitsForHost, waitsForOwner } from './replay/shapes.ts';
 
 export interface Point { id: string; of: 'source' | 'library' | 'host'; owed?: 'required' | 'where' | 'series' | 'works' | 'existing' | 'family'; proof: string[]; words: string }
@@ -83,7 +83,7 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
   const away = picturesAway(cases, e.recordings);
   const awayOf = (ids: string[]) => (ids.length ? `${PICTURE_AWAY}: ${ids.join(', ')} ${ids.length === 1 ? 'asks' : 'ask'} for it, and ${ids.length === 1 ? 'runs' : 'run'} once recorded again` : null);
   // (Nor one that needs a host Shiori Desktop's runner isn't, until that host's runner has recorded it.)
-  const done = cases.filter((c) => !waitsForOwner(c) && !waitsForHost(c, GIVES) && !away.includes(c.name)).flatMap((c) => { const r = ran.get(c.name); return r ? [{ c, r, faults: caseFaults(c, r, e.answers.get(c.name)) }] : []; });
+  const done = cases.filter((c) => !waitsForOwner(c) && !waitsForHost(c, givesHere(e.pkg.manifest)) && !away.includes(c.name)).flatMap((c) => { const r = ran.get(c.name); return r ? [{ c, r, faults: caseFaults(c, r, e.answers.get(c.name)) }] : []; });
   const answered = done.filter(({ r }) => !r.error);
   const of = (...calls: string[]) => answered.filter(({ c }) => calls.includes(c.call));
   // Every item and card an answer held, and every chapter.
@@ -357,8 +357,8 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       const offered = done.filter(({ c }) => c.proves?.includes(id));
       const waits = cases.filter((c) => waitsForOwner(c) && c.proves?.includes(id)).map((c) => c.name);
       if (!offered.length && waits.length) return none(`${signInWait(manifest)}: ${waits.join(', ')} ${waits.length === 1 ? 'runs' : 'run'} signed in, and ${waits.length === 1 ? 'is' : 'are'} recorded once they have`);
-      const elsewhere = cases.filter((c) => waitsForHost(c, GIVES) && c.proves?.includes(id));
-      if (!offered.length && elsewhere.length) return none(`${hostWait(elsewhere.flatMap((c) => neededElsewhere(c, GIVES)))}: ${elsewhere.map((c) => c.name).join(', ')} ${elsewhere.length === 1 ? 'is' : 'are'} recorded in its runner`);
+      const elsewhere = cases.filter((c) => waitsForHost(c, givesHere(e.pkg.manifest)) && c.proves?.includes(id));
+      if (!offered.length && elsewhere.length) return none(`${hostWait(elsewhere.flatMap((c) => neededElsewhere(c, givesHere(e.pkg.manifest))))}: ${elsewhere.map((c) => c.name).join(', ')} ${elsewhere.length === 1 ? 'is' : 'are'} recorded in its runner`);
       const lost = awayOf(cases.filter((c) => away.includes(c.name) && c.proves?.includes(id)).map((c) => c.name));
       if (!offered.length && lost) return none(lost);
       const unrecorded = cases.filter((c) => e.pkg.unrecorded?.includes(c.name) && c.proves?.includes(id)).map((c) => c.name);

@@ -17,6 +17,7 @@ import { readAnswer, readExchanges, readPackage, readRecordings, unusedRecording
 import { develop, type Start } from './runner/start.ts';
 import { withBrowser } from './replay/run.ts';
 import { GIVES } from '../../desktop/source-library/packages.ts';
+import { givesHere } from './runner/browser.ts';
 import { hostWait, neededElsewhere, picturesAway, waitsForHost, waitsForOwner, type Case, type Input, type Loaded } from './replay/shapes.ts';
 
 const DIST = join(ROOT, 'dist');
@@ -62,7 +63,7 @@ export async function inputOf(pkg: Package): Promise<Input> {
 /** The cases replay runs (inputOf). */
 export function replayed(pkg: Package, recordings: Loaded[]): Case[] {
   const away = picturesAway(pkg.cases, recordings);
-  return pkg.cases.filter((c) => !waitsForOwner(c) && !waitsForHost(c, GIVES) && !away.includes(c.name) && !pkg.unrecorded?.includes(c.name));
+  return pkg.cases.filter((c) => !waitsForOwner(c) && !waitsForHost(c, givesHere(pkg.manifest)) && !away.includes(c.name) && !pkg.unrecorded?.includes(c.name));
 }
 /** What `check` and the release job say of the cases left out for a picture that isn't on this computer. */
 export const awaySaid = (x: Pick<Examined, 'pkg' | 'away'>): string => `${x.away.join(', ')} ${x.away.length === 1 ? 'asks' : 'ask'} for a recorded picture that isn't on this computer, and ${x.away.length === 1 ? 'is' : 'are'} left out: record ${x.away.length === 1 ? 'it' : 'them'} again to have it (npm run sources -- record ${x.pkg.id} ${x.away.join(' ')})`;
@@ -108,7 +109,8 @@ export async function examine(id: string): Promise<Examined> {
   };
   const all = verdicts(evidence);
   const owed = evidence.live ? owedLive(evidence) : [];
-  const elsewhere = pkg.cases.filter((c) => neededElsewhere(c, GIVES).length && (waitsForHost(c, GIVES) || owed.includes(c.name) || !evidence.live)).map((c) => c.name);
+  const gives = givesHere(pkg.manifest);
+  const elsewhere = pkg.cases.filter((c) => neededElsewhere(c, gives).length && (waitsForHost(c, gives) || owed.includes(c.name) || !evidence.live)).map((c) => c.name);
   const needs = needsOf(pkg.manifest) as string[];
   const needless = pkg.cases.flatMap((c) => (c.needs ?? []).filter((need) => !needs.includes(need)).map((need) => `${c.name} needs "${need}", which its manifest doesn't (${need === 'check' ? 'no site page says `check`' : 'nothing in it needs that'})`));
   return {
@@ -199,7 +201,7 @@ export async function live(pkg: Package, names: string[] = [], o: Start = {}): P
 
 /** What `check` and the release job say of the cases that wait for a host Shiori Desktop's runner isn't. */
 export const elsewhereSaid = (x: Pick<Examined, 'pkg' | 'elsewhere'>): string => {
-  const needs = [...new Set(x.pkg.cases.filter((c) => x.elsewhere.includes(c.name)).flatMap((c) => neededElsewhere(c, GIVES)))];
+  const needs = [...new Set(x.pkg.cases.filter((c) => x.elsewhere.includes(c.name)).flatMap((c) => neededElsewhere(c, givesHere(x.pkg.manifest))))];
   return `${x.elsewhere.join(', ')} ${x.elsewhere.length === 1 ? 'needs' : 'need'} a host Shiori Desktop's runner isn't, and ${hostWait(needs)}: not ready until ${x.elsewhere.length === 1 ? 'it is' : 'they are'} recorded and asked against the site in that host's runner`;
 };
 /** What a package that needs what Shiori Desktop can't give is there, once released (host.md, H6). Null where it runs there. */

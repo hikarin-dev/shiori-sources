@@ -15,6 +15,7 @@ import { ACCOUNT, SESSION } from '../runner/personal.ts';
 import { inputOf, live } from '../release.ts';
 import { DATA, develop, holding, keyKept, pass, signIn, signOut, signedInNow, writeWorking } from '../runner/start.ts';
 import { keepSession, sessionKept, sessionNames } from '../runner/session.ts';
+import { browserHere } from '../runner/browser.ts';
 import { recorder } from '../runner/recorder.ts';
 import { LOCAL, keptHeaders, madeUp, nameOf, readAnswer, readCases, spent, writeRecording, type Package } from '../store.ts';
 import { withBrowser } from '../replay/run.ts';
@@ -56,7 +57,7 @@ async function withStandIn(work: (site: Awaited<ReturnType<typeof standInSite>>,
   } finally {
     site?.close();
     delete process.env.SOURCES_TEST_SITE_PORT;
-    rmSync(base, { recursive: true, force: true });
+    rmSync(base, { recursive: true, force: true, maxRetries: 20, retryDelay: 250 });
   }
 }
 
@@ -259,6 +260,31 @@ test('a case that needs a host whose site pages pass the site\'s check is left o
     assert.deepEqual([out.elsewhere, out.ran.map((r) => r.name)], [['item-a1'], ['list-popular']]);
     assert.ok(!site.seen.some((s) => s.path === '/token' || s.host === 'api.example.org'), 'the page behind the check never earned a token');
     assert.deepEqual(reread(pkg).cases.find((c) => c.name === 'item-a1')!.asks, [], 'left as it was');
+  });
+});
+
+test('a site whose check only a browser\'s own page passes is asked through the browser host: the pass earned in a hidden frame, the check kept nowhere, every request counted', { ...SLOW, skip: !browserHere() && 'no browser here the host can be' }, async () => {
+  await withStandIn(async (site, base) => {
+    site.state.checked = true;
+    const { pages: _pages, ...m } = pagedManifest();
+    let pkg = packageIn(base, { ...m, signs: [{ is: 'check', status: 403, text: 'Just checking' }], pages: [{ name: 'site', url: 'https://www.example.org/check', earns: 'session', check: true }] });
+    writeFileSync(join(pkg.dir, 'cases', 'pages-a1.json'), JSON.stringify({ ...CASES['pages-a1'], asks: [], needs: ['check'] }));
+    pkg = reread(pkg);
+    const o = { data: join(base, 'data'), prepare: STAND_IN, timeout: 120_000 };
+    const out = await record(pkg, ['pages-a1', 'page-a1'], o);
+    pkg = reread(pkg);
+    assert.deepEqual([out.elsewhere, out.ran.map((r) => [r.name, r.error])], [undefined, [['page-a1', undefined], ['pages-a1', undefined]]]);
+    const asks = pkg.cases.find((c) => c.name === 'pages-a1')!.asks;
+    assert.deepEqual([asks.length, out.ran[1]!.pages], [1, 0], 'one recording: the list itself');
+    const written = readdirSync(pkg.recordings).map((f) => readFileSync(join(pkg.recordings, f), 'latin1')).join('\n');
+    assert.ok(!/Just checking|passed=1/.test(written), 'neither the check nor its pass is kept');
+    assert.equal(out.live, site.seen.length);
+    assert.equal(spent(pkg.recordings), out.live);
+    assert.ok(site.seen.filter((s) => s.host === 'img.example.org').every((s) => !s.cookie));
+    // Kept between runs: the next is let straight in.
+    const before = site.seen.length;
+    const again = await develop({ ...pkg, recordings: join(base, 'again') }, 'record', pkg.cases.filter((c) => c.name === 'pages-a1'), o);
+    assert.deepEqual([again.ran[0]!.error, site.seen.slice(before).map((s) => s.path)], [undefined, ['/pages/a1']]);
   });
 });
 
@@ -748,6 +774,6 @@ test('the working folder the tools write is read by the desktop host: manifest, 
     assert.equal(found!.page, readFileSync(join(working, 'page.js'), 'utf8'));
     assert.match(found!.page!, /var __page\b/);
   } finally {
-    rmSync(base, { recursive: true, force: true });
+    rmSync(base, { recursive: true, force: true, maxRetries: 20, retryDelay: 250 });
   }
 });

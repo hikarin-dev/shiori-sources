@@ -27,12 +27,13 @@ import { pastedRestorer, prepareSession, signInWindows } from '../../../desktop/
 import { browserSignIn, installedBrowser } from '../../../desktop/source-library/browser-sign-in.ts';
 import { KEYS, PASTED, hasPasted, pastedCookies, sourceKeys } from '../../../desktop/source-library/keys.ts';
 import { pastedSignIn, readInstalled, type Installed } from '../../../desktop/source-library/packages.ts';
-import { onSession } from '../../../desktop/source-library/sender.ts';
+import { onSession, type Asked } from '../../../desktop/source-library/sender.ts';
 import { sitePages } from '../../../desktop/source-library/site-pages.ts';
 import { sourceLibrary } from '../../../desktop/source-library/surface.ts';
 import { NO_HINTS, WALL, wall } from '../../../desktop/source-library/wall.ts';
 import { budget, spend, spent } from '../store.ts';
 import type { Case } from '../replay/shapes.ts';
+import { browserHost, type BrowserHost } from './browser.ts';
 import { enterKey } from './key.ts';
 import { look } from './look.ts';
 import { recorder, type Handler } from './recorder.ts';
@@ -59,6 +60,7 @@ app.on('window-all-closed', () => {});
 const parent = Number(process.env.SHIORI_DEVELOP_PARENT);
 setInterval(() => { try { process.kill(parent, 0); } catch { app.exit(1); } }, 1000).unref();
 
+let checked: BrowserHost | null = null;
 app.whenReady().then(async () => {
   const sources = session.fromPartition('persist:sources');
   prepareSession(sources);
@@ -88,6 +90,18 @@ app.whenReady().then(async () => {
     finish(job.manifest.auth?.kind === 'cookies' ? { kept: hasPasted(join(job.profile, PASTED), job.id) } : {}, 0);
     return;
   }
+  // Every address that leaves for the network is counted, a site page's own among them.
+  let live = 0;
+  const hosts = new Set<string>();
+  const reached = (url: string) => { spend(job.recordings); live++; hosts.add(new URL(url).host); };
+  const spentAll = () => spent(job.recordings) >= budget(job.recordings);
+  checked = job.browser ? await browserHost({ manifest: job.manifest, profile: job.browser, reached, args: prepared.browserArgs ?? [] }) : null;
+  if (job.mode === 'pass' && checked) {
+    await checked.show(job.page!);
+    await checked.close();
+    finish({}, 0);
+    return;
+  }
   if (job.mode === 'pass') {
     await signInWindows({ sources: [], installed, session: sources, BrowserWindow: prepared.BrowserWindow ?? BrowserWindow }).passCheck(job.id, job.page!);
     await sources.cookies.flushStore();
@@ -97,22 +111,19 @@ app.whenReady().then(async () => {
   if (job.mode === 'look') {
     // (The cookies pasted for its sign-in are put on the session as the package is read.)
     await installed();
-    finish(await look(job, sources, prepared.BrowserWindow ?? BrowserWindow), 0);
+    const looked = await look(job, sources, prepared.BrowserWindow ?? BrowserWindow, checked);
+    await checked?.close();
+    finish(looked, 0);
     return;
   }
   const listed = (await installed()).find((p) => p.id === job.id);
   if (!listed?.script) { finish({ failed: `the package can't run in the host: ${listed?.unavailable.map((r) => r.says).join('; ') ?? 'it isn\'t listed'}` }, 1); return; }
 
-  // Every request that reaches the network on the sources' session counts, a site page's own among them, from the
-  // moment it leaves; once the budget is spent, nothing more leaves.
-  let live = 0;
-  const hosts = new Set<string>();
+  // On the sources' session it is counted the moment it leaves; once the budget is spent, nothing more leaves.
   const network = { ...onSession(net as never, sources, (url) => {
     if (!/^(?:https?|wss?):/.test(url)) return true;
-    if (spent(job.recordings) >= budget(job.recordings)) return false;
-    spend(job.recordings);
-    live++;
-    hosts.add(new URL(url).host);
+    if (spentAll()) return false;
+    reached(url);
     return true;
   }), ...(prepared.resolve ? { resolve: prepared.resolve } : {}) };
 
@@ -167,6 +178,26 @@ app.whenReady().then(async () => {
     pages: () => { pages = sitePages({ session: sources, BrowserWindow }); return { ask: pages.ask, pass: pages.pass, close: () => {} }; },
     secret: async (id, setting) => (current?.signedIn && id === job.id ? keys.get(id, setting) : undefined),
   });
+  const asks = checked;
+  if (asks) {
+    // The browser host asks instead: the same answers, whole as they come. (Where the site led a request on, the gate is
+    // told of one step to where it ended, and the answer that came of it is its next request's.)
+    type Came = Awaited<ReturnType<typeof asks.send>>;
+    const bodies = new Map<number, Buffer>(), ended = new Map<string, Came>();
+    own.set('sources:send', async (_event, _id, asked: Asked, ask: number) => {
+      if (spentAll()) throw new Error('the budget of live requests is spent');
+      const came = ended.get(asked.url) ?? await asks.send(asked);
+      ended.delete(asked.url);
+      const on = came.url !== asked.url;
+      if (on) ended.set(came.url, came);
+      bodies.set(ask, on ? Buffer.alloc(0) : came.body);
+      return on ? { status: 302, url: asked.url, headers: { location: came.url } } : { status: came.status, url: came.url, headers: came.headers };
+    });
+    own.set('sources:read', (_event, ask: number) => { const body = bodies.get(ask)!; bodies.delete(ask); return { bytes: body.buffer.slice(body.byteOffset, body.byteOffset + body.byteLength) }; });
+    own.set('sources:stop', () => undefined);
+    ipcMain.removeHandler('sources:pass');
+    ipcMain.handle('sources:pass', (_event, _id, name: string) => asks.pass(name));
+  }
   // The preload gives the runner page the sources' surface where the main process answers it its config.
   ipcMain.on('shiori:config', (event) => { event.returnValue = event.sender === runner?.webContents ? { url: server.url, token: '' } : null; });
 
@@ -189,12 +220,13 @@ app.whenReady().then(async () => {
     }
   } finally {
     pages?.close(job.id);
+    await checked?.close();
     server.close();
     await windowed.end();
     await sources.cookies.flushStore();
   }
   finish({ ran, live, hosts: [...hosts].sort(), said: said.map(recording.scrubbed) }, 0);
-}).catch((e: Error) => finish({ failed: String(e?.stack ?? e) }, 1));
+}).catch(async (e: Error) => { await checked?.close(); finish({ failed: String(e?.stack ?? e) }, 1); });
 
 // The runner page, and the built site its module and that module's own imports come from, on this machine alone.
 async function serve(site: string, script: string): Promise<{ url: string; close(): void }> {

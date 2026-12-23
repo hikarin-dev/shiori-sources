@@ -26,6 +26,8 @@ export interface Job {
   recordings: string;
   /** Where its recorded pictures are kept: on this computer, outside git. */
   pictures: string;
+  /** The data folder of the browser host (browser.ts), where it asks the site: a package whose site's check Shiori Desktop's windows don't pass. */
+  browser?: string;
   /** The data folder the host keeps between runs: its sessions, the site's cookies among them. */
   profile: string;
   /** The tools' runner page's script. */
@@ -81,6 +83,8 @@ export interface Prepare {
   session?(session: Session): void;
   /** What a name resolves to, for the sender's own check of where a request goes. */
   resolve?(host: string): Promise<string[]>;
+  /** How the browser host is started beside its own way (a resolver rule that leads the site's names to the stand-in). */
+  browserArgs?: string[];
   /** The windows the sign-in makes (kept hidden by a test). */
   BrowserWindow?: typeof BrowserWindow;
 }
