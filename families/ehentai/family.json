@@ -145,6 +145,52 @@
           "name": "5 stars"
         }
       ]
+    },
+    {
+      "id": "pages",
+      "name": "Pages",
+      "kind": "one",
+      "on": [
+        "search"
+      ],
+      "options": [
+        {
+          "id": "any",
+          "name": "Any"
+        },
+        {
+          "id": "min-20",
+          "name": "20+"
+        },
+        {
+          "id": "min-50",
+          "name": "50+"
+        },
+        {
+          "id": "min-100",
+          "name": "100+"
+        },
+        {
+          "id": "min-200",
+          "name": "200+"
+        }
+      ]
+    },
+    {
+      "id": "expunged",
+      "name": "Show expunged galleries",
+      "kind": "toggle",
+      "on": [
+        "search"
+      ]
+    },
+    {
+      "id": "exclude",
+      "name": "Leave out tags (by commas)",
+      "kind": "text",
+      "on": [
+        "search"
+      ]
     }
   ],
   "details": "inline",

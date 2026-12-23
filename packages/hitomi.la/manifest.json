@@ -23,6 +23,8 @@
   ],
   "search": {
     "tags": ["tag", "tag:female", "tag:male", "parody", "character", "group"],
+    "people": ["art"],
+    "languages": ["en", "id", "jv", "ca", "ceb", "cs", "da", "de", "et", "es", "eo", "fr", "hi", "is", "it", "km", "la", "hu", "nl", "no", "pl", "pt", "ro", "sq", "sk", "sr", "fi", "sv", "fil", "vi", "tr", "el", "bg", "mn", "ru", "uk", "he", "ar", "fa", "th", "my", "ko", "zh", "ja"],
     "sorts": [
       "latest",
       { "id": "published", "name": "Recently published" },

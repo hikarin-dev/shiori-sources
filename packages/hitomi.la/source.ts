@@ -25,6 +25,14 @@ const AREAS: Partial<Record<Tag['kind'], [area: string, prefix: string]>> = {
   'tag': ['tag', ''], 'tag:female': ['tag', 'female:'], 'tag:male': ['tag', 'male:'],
   'parody': ['series', ''], 'character': ['character', ''], 'group': ['group', ''],
 };
+// The site's languages, as its lists name them.
+const LANGUAGES = [
+  'indonesian', 'javanese', 'catalan', 'cebuano', 'czech', 'danish', 'german', 'estonian', 'english', 'spanish',
+  'esperanto', 'french', 'hindi', 'icelandic', 'italian', 'khmer', 'latin', 'hungarian', 'dutch', 'norwegian',
+  'polish', 'portuguese', 'romanian', 'albanian', 'slovak', 'serbian', 'finnish', 'swedish', 'tagalog',
+  'vietnamese', 'turkish', 'greek', 'bulgarian', 'mongolian', 'russian', 'ukrainian', 'hebrew', 'arabic',
+  'persian', 'thai', 'burmese', 'korean', 'chinese', 'japanese',
+];
 /** The site's orders, by the ids of the lists and sorts: how its files are named (`{by}/{key}`). */
 type Order = readonly [by: 'date' | 'popular', key: string];
 const ADDED: Order = ['date', 'added'];
@@ -286,7 +294,8 @@ export default defineSource((h) => {
     const value = how?.filters?.[id];
     return typeof value === 'string' && may(value) ? value : undefined;
   };
-  const languageOf = (how?: How) => chosen(how, 'language', (v) => /^[a-z]+$/.test(v)) ?? 'all';
+  const languageOf = (how?: How) => (how?.language && LANGUAGES.find((name) => languageCode(name) === how.language))
+    || (chosen(how, 'language', (v) => /^[a-z]+$/.test(v)) ?? 'all');
   const typeOf = (how?: How) => chosen(how, 'category', (v) => TYPES.includes(v));
 
   // The word index's version, and its nodes near the root, which every word's lookup reads.
@@ -352,6 +361,7 @@ export default defineSource((h) => {
         const name = text(t.name)?.toLowerCase();
         if (area && name) terms.push(`${area === 'tag' && prefix ? prefix : `${area}:`}${name}`);
       }
+      for (const p of how?.people ?? []) { const name = text(p.name)?.toLowerCase(); if (p.role === 'art' && name) terms.push(`artist:${name}`); }
       const type = typeOf(how);
       if (type) terms.push(`type:${type}`);
       // Tags left out, by commas: a namespace where one is given, else a plain tag.

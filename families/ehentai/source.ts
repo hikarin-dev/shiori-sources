@@ -22,6 +22,8 @@ const BITS: Record<string, number> = {
 const ALL_BITS = 1023;
 // The minimum rating, as the search's `f_srdd`.
 const STARS: Record<string, number> = { two: 2, three: 3, four: 4, five: 5 };
+// The fewest pages, as the search's `f_spf`.
+const FEWEST: Record<string, number> = { 'min-20': 20, 'min-50': 50, 'min-100': 100, 'min-200': 200 };
 // The site's languages, by the model's codes, as its `language:` tags name them.
 const LANGUAGES: Record<string, string> = {
   ja: 'japanese', en: 'english', zh: 'chinese', ko: 'korean', nl: 'dutch', fr: 'french', de: 'german', hu: 'hungarian',
@@ -186,6 +188,12 @@ export default defineSource((h, site) => {
     for (const t of how?.tags ?? []) { const space = SEARCHED[t.kind]; const name = text(t.name); if (space && name) terms.push(quoted(space, name.toLowerCase())); }
     for (const p of how?.people ?? []) { const name = text(p.name); if (p.role === 'art' && name) terms.push(quoted('artist', name.toLowerCase())); }
     if (how?.language && LANGUAGES[how.language]) terms.push(quoted('language', LANGUAGES[how.language]!));
+    // Tags left out, by commas: in the namespace given (`female:glasses`), else in any.
+    const out = how?.filters?.exclude;
+    for (const one of typeof out === 'string' ? out.toLowerCase().split(',') : []) {
+      const [, space, name] = /^\s*-*(?:([a-z]+):)?(.*?)\s*$/.exec(one.replace(/["$]/g, ''))!;
+      if (name) terms.push(space ? `-${quoted(space, name)}` : `-"${name}$"`);
+    }
     return terms.filter(Boolean).join(' ');
   };
 
@@ -237,6 +245,10 @@ export default defineSource((h, site) => {
       if (kept.length) url.searchParams.set('f_cats', String(ALL_BITS - kept.reduce((sum, c) => sum + BITS[c]!, 0)));
       const stars = STARS[String(how?.filters?.rating ?? '')];
       if (stars) { url.searchParams.set('f_srdd', String(stars)); url.searchParams.set('f_sr', 'on'); }
+      const fewest = FEWEST[String(how?.filters?.pages ?? '')];
+      if (fewest) url.searchParams.set('f_spf', String(fewest));
+      if (how?.filters?.expunged === true) url.searchParams.set('f_sh', 'on');
+      if (fewest || how?.filters?.expunged === true) url.searchParams.set('advsearch', '1');
       return results(paged(url, next));
     },
 

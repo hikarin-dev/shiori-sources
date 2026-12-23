@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://e-hentai.org/?f_search=parody%3A%22pokemon%24%22+-female%3A%22ahegao%24%22+-%22full+color%24%22&f_spf=100&f_sh=on&advsearch=1",
+    "headers": {
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://e-hentai.org/?f_search=parody%3A%22pokemon%24%22+-female%3A%22ahegao%24%22+-%22full+color%24%22&f_spf=100&f_sh=on&advsearch=1",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "64992"
+    },
+    "body": "get-e-hentai-org-057fc73e.html"
+  },
+  "at": "2026-12-23T17:43:47.291Z"
+}

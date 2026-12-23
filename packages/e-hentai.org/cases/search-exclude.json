@@ -1,0 +1,29 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "tags": [
+        {
+          "kind": "parody",
+          "name": "pokemon"
+        }
+      ],
+      "filters": {
+        "pages": "min-100",
+        "expunged": true,
+        "exclude": "female:ahegao, full color"
+      }
+    }
+  ],
+  "proves": [
+    "S3.4",
+    "S3.5"
+  ],
+  "asks": [
+    "get-e-hentai-org-057fc73e",
+    "post-api-e-hentai-org-api-php-1695143e"
+  ],
+  "gives": "search-exclude.answer.json"
+}

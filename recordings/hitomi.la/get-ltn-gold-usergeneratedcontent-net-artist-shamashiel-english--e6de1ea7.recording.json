@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://ltn.gold-usergeneratedcontent.net/artist/shamashiel-english.nozomi",
+    "headers": {
+      "range": "bytes=0-99",
+      "referer": "https://hitomi.la/"
+    }
+  },
+  "answer": {
+    "status": 206,
+    "url": "https://ltn.gold-usergeneratedcontent.net/artist/shamashiel-english.nozomi",
+    "headers": {
+      "content-type": "application/x-nozomi",
+      "content-length": "4",
+      "content-range": "bytes 0-3/4"
+    },
+    "body": "get-ltn-gold-usergeneratedcontent-net-artist-shamashiel-english--e6de1ea7.bin"
+  },
+  "at": "2026-12-23T17:43:44.181Z"
+}

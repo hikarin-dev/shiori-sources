@@ -65,7 +65,8 @@ A source answers `pages` and pictures. Everything around them is here.
   A page's plain address that answers as gone or refused is asked for once more, from a page
   list asked afresh.
 - **L5.2 Read-ahead** stores only what's missing around the page on screen, nearest first: that
-  page, then outwards, the page after before the page before.
+  page, then outwards, the page after before the page before: as many pages as the source's
+  `ahead`, or as the person chose. The page count of a gallery that had none is written then.
 - **L5.3 A series' roster comes first, whole.** Every chapter is written in one go from the
   chapter list, each with what the list gives. Page counts the list lacks are filled in after,
   by `pages`, nearest the chapter being read first, a failing chapter skipped. It stops if the

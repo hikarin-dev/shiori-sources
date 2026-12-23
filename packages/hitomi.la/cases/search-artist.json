@@ -1,0 +1,24 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "people": [
+        {
+          "name": "shamashiel",
+          "role": "art"
+        }
+      ],
+      "language": "en"
+    }
+  ],
+  "proves": [
+    "S3.5"
+  ],
+  "asks": [
+    "get-ltn-gold-usergeneratedcontent-net-artist-shamashiel-english--e6de1ea7",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3079330-js-9ee3275c"
+  ],
+  "gives": "search-artist.answer.json"
+}
