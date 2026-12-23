@@ -1,0 +1,25 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "people": [
+        {
+          "name": "Kim Chiwoo",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "asks": [
+    "get-www-toongod-org-11b52a56"
+  ],
+  "proves": [
+    "S3.5"
+  ],
+  "needs": [
+    "check"
+  ],
+  "gives": "search-author.answer.json"
+}

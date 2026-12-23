@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://www.toongod.org/webtoon/infinite-mage/chapter-2/",
+    "headers": {
+      "referer": "https://www.toongod.org/",
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://www.toongod.org/webtoon/infinite-mage/chapter-2/",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "245899"
+    },
+    "body": "get-www-toongod-org-webtoon-infinite-mage-chapter-2-80c101e1.html"
+  },
+  "at": "2026-12-23T17:21:15.335Z"
+}

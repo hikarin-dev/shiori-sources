@@ -1,0 +1,11 @@
+{
+  "call": "derive",
+  "args": [
+    {
+      "kind": "title",
+      "titleKey": "infinite-mage"
+    }
+  ],
+  "asks": [],
+  "gives": "derive-nothing.answer.json"
+}

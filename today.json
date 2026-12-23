@@ -109,7 +109,15 @@
     "chapter": "[a-z0-9][a-z0-9-]*~[a-z0-9][a-z0-9-]*"
   },
   "toongod.org": {
-    "home": "toongod.org"
+    "home": "toongod.org",
+    "page": {
+      "of": "chapter",
+      "ref": "some-series~chapter-12",
+      "n": 1,
+      "ext": "jpg",
+      "key": "toongod://some-series/chapter-12/1.jpg"
+    },
+    "chapter": "[a-z0-9][a-z0-9-]*~[a-z0-9][a-z0-9-]*"
   },
   "webtoon": {
     "home": "webtoons.com"

@@ -1,0 +1,16 @@
+{
+  "call": "item",
+  "args": [
+    "infinite-mage~chapter-2"
+  ],
+  "asks": [
+    "get-www-toongod-org-webtoon-infinite-mage-d3181902"
+  ],
+  "proves": [
+    "S3.7"
+  ],
+  "needs": [
+    "check"
+  ],
+  "gives": "item-by-chapter.answer.json"
+}

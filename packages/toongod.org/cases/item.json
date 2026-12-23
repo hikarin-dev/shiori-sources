@@ -1,0 +1,19 @@
+{
+  "call": "item",
+  "args": [
+    "infinite-mage"
+  ],
+  "asks": [
+    "get-www-toongod-org-webtoon-infinite-mage-d3181902"
+  ],
+  "proves": [
+    "S2.5",
+    "S2.6",
+    "S3.7",
+    "S3.8"
+  ],
+  "needs": [
+    "check"
+  ],
+  "gives": "item.answer.json"
+}

@@ -1,0 +1,17 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "sort": "latest"
+    }
+  ],
+  "asks": [
+    "get-www-toongod-org-9aeb5bde"
+  ],
+  "needs": [
+    "check"
+  ],
+  "gives": "search-sorted-latest.answer.json"
+}

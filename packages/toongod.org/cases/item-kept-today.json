@@ -1,0 +1,53 @@
+{
+  "call": "item",
+  "args": [
+    "infinite-mage~chapter-2",
+    {
+      "kind": "chapter",
+      "titleKey": "infinite-mage",
+      "series": {
+        "key": "infinite-mage",
+        "title": "Infinite Mage",
+        "alternative": "Infinite Mage",
+        "authors": [
+          "Kim Chiwoo"
+        ],
+        "artists": [
+          "Redice Studio"
+        ],
+        "genres": [
+          "Action",
+          "Adventure",
+          "Drama",
+          "Fantasy",
+          "Supernatural"
+        ],
+        "type": "Manhwa",
+        "status": "OnGoing",
+        "adult": false,
+        "cover": "https://www.toongod.org/wp-content/uploads/2022/12/Infinite-Mage.jpg"
+      },
+      "chapter": {
+        "ref": "infinite-mage~chapter-2",
+        "slug": "chapter-2",
+        "name": "Chapter 2",
+        "number": 2,
+        "date": 1672444800
+      },
+      "pages": [
+        "https://i.tngcdn.com/manga_63af0f930d930/3e143f8557af314de936b46c4dd8eb27/infinite-mage-2-1.jpg"
+      ]
+    }
+  ],
+  "asks": [
+    "get-www-toongod-org-webtoon-infinite-mage-d3181902"
+  ],
+  "proves": [
+    "S9.2",
+    "S9.5"
+  ],
+  "needs": [
+    "check"
+  ],
+  "gives": "item-kept-today.answer.json"
+}

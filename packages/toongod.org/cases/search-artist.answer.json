@@ -1,0 +1,752 @@
+{
+  "items": [
+    {
+      "ref": "crimson-reset",
+      "title": "Crimson Reset",
+      "cover": "https://www.toongod.org/wp-content/uploads/2025/12/Crimson-Reset.jpg",
+      "people": [
+        {
+          "name": "Kim Hyungjoon (Frozen)",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Moksu",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Redice Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "stats": {
+        "score": 4.6
+      }
+    },
+    {
+      "ref": "the-wandering-knights-survival-manual",
+      "title": "The Wandering Knight’s Survival Manual",
+      "cover": "https://www.toongod.org/wp-content/uploads/2025/11/The-Wandering-Knights-Survival-Manual.jpg",
+      "people": [
+        {
+          "name": "Redice Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "stats": {
+        "score": 4.6
+      }
+    },
+    {
+      "ref": "breakers",
+      "title": "Breakers",
+      "cover": "https://www.toongod.org/wp-content/uploads/2025/08/Breakers.jpg",
+      "people": [
+        {
+          "name": "Redice Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "martial arts"
+        },
+        {
+          "kind": "genre",
+          "name": "supernatural"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "stats": {
+        "score": 4.5
+      }
+    },
+    {
+      "ref": "the-cold-blooded-warrior",
+      "title": "The Cold-Blooded Warrior",
+      "cover": "https://www.toongod.org/wp-content/uploads/2025/06/The-Cold-Blooded-Warrior.jpg",
+      "people": [
+        {
+          "name": "Redice Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "stats": {
+        "score": 4.1
+      }
+    },
+    {
+      "ref": "emperor-of-solo-play",
+      "title": "Emperor of Solo Play",
+      "cover": "https://www.toongod.org/wp-content/uploads/2025/04/Emperor-of-Solo-Play.jpg",
+      "people": [
+        {
+          "name": "Didat",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Redice Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "completed",
+      "stats": {
+        "score": 4.1
+      }
+    },
+    {
+      "ref": "light-of-arad-forerunner",
+      "title": "Light of Arad: Forerunner",
+      "cover": "https://www.toongod.org/wp-content/uploads/2024/08/Light-of-Arad-Forerunner.jpg",
+      "people": [
+        {
+          "name": "Redice Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "score": 4.1
+      }
+    },
+    {
+      "ref": "solo-leveling-ragnarok",
+      "title": "Solo Leveling: Ragnarok",
+      "altTitles": [
+        {
+          "text": "나 혼자만 레벨업 : 라그나로크"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2024/07/Solo-Leveling-Ragnarok.jpg",
+      "people": [
+        {
+          "name": "Daul",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Redice Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "score": 4.6
+      }
+    },
+    {
+      "ref": "my-exclusive-tower-guide",
+      "title": "My Exclusive Tower Guide",
+      "cover": "https://www.toongod.org/wp-content/uploads/2024/04/My-Exclusive-Tower-Guide.jpg",
+      "people": [
+        {
+          "name": "Redice Studio",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "X-NAME",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "score": 4.1
+      }
+    },
+    {
+      "ref": "the-indomitable-martial-king",
+      "title": "The Indomitable Martial King",
+      "altTitles": [
+        {
+          "text": "Time Slip of the Fist King"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2024/03/The-Indomitable-Martial-King.jpg",
+      "people": [
+        {
+          "name": "Redice Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "martial arts"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "score": 4.3
+      }
+    },
+    {
+      "ref": "the-last-adventurer",
+      "title": "The Last Adventurer",
+      "cover": "https://www.toongod.org/wp-content/uploads/2024/03/The-Last-Adventurer.jpg",
+      "people": [
+        {
+          "name": "3B2S",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Redice Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "score": 4.2
+      }
+    },
+    {
+      "ref": "myst-might-mayhem",
+      "title": "Myst, Might, Mayhem",
+      "cover": "https://www.toongod.org/wp-content/uploads/2024/03/Myst-Might-Mayhem.jpg",
+      "people": [
+        {
+          "name": "Hanjoong Wolya",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Redice Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "martial arts"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "score": 4.8
+      }
+    },
+    {
+      "ref": "the-regressed-son-of-a-duke-is-an-assassin",
+      "title": "The Regressed Son of a Duke is an Assassin",
+      "altTitles": [
+        {
+          "text": "회귀한 공작가의 막내도련님은 암살자"
+        },
+        {
+          "text": "The Regressed Youngest Son of the Duke is an Assassin"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2024/02/The-Regressed-Son-of-a-Duke-is-an-Assassin.jpg",
+      "people": [
+        {
+          "name": "Redice Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "score": 4.5
+      }
+    },
+    {
+      "ref": "regressing-with-the-kings-power",
+      "title": "Regressing with the King’s Power",
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/11/Regressing-with-the-Kings-Power.jpg",
+      "people": [
+        {
+          "name": "Ahn So-seol",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Redice Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 4.2
+      }
+    },
+    {
+      "ref": "insanely-talented-player",
+      "title": "Insanely-Talented Player",
+      "altTitles": [
+        {
+          "text": "미친 재능의 플레이어"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/09/Insanely-Talented-Player.jpg",
+      "people": [
+        {
+          "name": "Redice Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 3.7
+      }
+    },
+    {
+      "ref": "f-class-destiny-hunter",
+      "title": "F-Class Destiny Hunter",
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/04/F-Class-Destiny-Hunter.jpg",
+      "people": [
+        {
+          "name": "Redice Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 4.2
+      }
+    },
+    {
+      "ref": "infinite-mage",
+      "title": "Infinite Mage",
+      "cover": "https://www.toongod.org/wp-content/uploads/2022/12/Infinite-Mage.jpg",
+      "people": [
+        {
+          "name": "Kim Chiwoo",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Redice Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "supernatural"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2022
+      },
+      "stats": {
+        "score": 4.5
+      }
+    },
+    {
+      "ref": "pick-me-up",
+      "title": "Pick Me Up",
+      "altTitles": [
+        {
+          "text": "Infinite Gacha"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2022/12/Pick-Me-Up.jpg",
+      "people": [
+        {
+          "name": "Cho Wooneh",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Hermode",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "3B2S",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Redice Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2022
+      },
+      "stats": {
+        "score": 4.8
+      }
+    },
+    {
+      "ref": "my-insanely-competent-underlings",
+      "title": "My Insanely Competent Underlings",
+      "cover": "https://www.toongod.org/wp-content/uploads/2022/11/My-Insanely-Competent-Underlings.jpg",
+      "people": [
+        {
+          "name": "Ant Studio",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Redice Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2022
+      },
+      "stats": {
+        "score": 4.4
+      }
+    }
+  ],
+  "next": 2
+}

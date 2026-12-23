@@ -1,0 +1,13 @@
+{
+  "call": "pages",
+  "args": [
+    "infinite-mage~chapter-2"
+  ],
+  "asks": [
+    "get-www-toongod-org-webtoon-infinite-mage-chapter-2-80c101e1"
+  ],
+  "needs": [
+    "check"
+  ],
+  "gives": "pages.answer.json"
+}

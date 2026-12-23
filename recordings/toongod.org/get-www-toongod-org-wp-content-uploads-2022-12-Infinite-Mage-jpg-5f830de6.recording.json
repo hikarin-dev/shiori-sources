@@ -1,0 +1,27 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://www.toongod.org/wp-content/uploads/2022/12/Infinite-Mage.jpg",
+    "headers": {
+      "referer": "https://www.toongod.org/",
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://www.toongod.org/wp-content/uploads/2022/12/Infinite-Mage.jpg",
+    "headers": {
+      "content-type": "image/jpeg",
+      "content-length": "23",
+      "last-modified": "Sat, 01 Apr 2023 05:48:01 GMT"
+    },
+    "picture": {
+      "type": "image/jpeg",
+      "size": 23,
+      "sha256": "8be36f08b0ae0e24b3b77dc296e931ea71b2df5939a01bbad332ad5bd96249cd",
+      "width": 350,
+      "height": 490
+    }
+  },
+  "at": "2026-12-23T17:23:01.245Z"
+}

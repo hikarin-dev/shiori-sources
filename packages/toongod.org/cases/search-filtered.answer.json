@@ -1,0 +1,742 @@
+{
+  "items": [
+    {
+      "ref": "star-embracing-swordmaster",
+      "title": "Star-Embracing Swordmaster",
+      "altTitles": [
+        {
+          "text": "Star-fostered Swordmaster"
+        },
+        {
+          "text": "별을 품은 소드마스터"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/09/Star-Embracing-Swordmaster.jpg",
+      "people": [
+        {
+          "name": "Hong Dae-Wui",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Q10",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Juno",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 4.8
+      }
+    },
+    {
+      "ref": "revenge-of-the-iron-blooded-sword-hound",
+      "title": "Revenge of the Iron-Blooded Sword Hound",
+      "altTitles": [
+        {
+          "text": "철혈검가 사냥개의 회귀"
+        },
+        {
+          "text": "Revenge of the Sword Clan's Hound"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/04/Revenge-of-the-Iron-Blooded-Sword-Hound.jpg",
+      "people": [
+        {
+          "name": "I Stepped On Lego",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Reduce Studio",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Seol Ahrang",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "martial arts"
+        },
+        {
+          "kind": "genre",
+          "name": "supernatural"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 4.7
+      }
+    },
+    {
+      "ref": "the-extras-academy-survival-guide",
+      "title": "The Extra’s Academy Survival Guide",
+      "altTitles": [
+        {
+          "text": "Extra’s Academy Survival Guide"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/12/The-Extras-Academy-Survival-Guide.jpg",
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "supernatural"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 4.7
+      }
+    },
+    {
+      "ref": "killer-pietro",
+      "title": "Killer Pietro",
+      "altTitles": [
+        {
+          "text": "Killer Peter"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/09/Killer-Pietro.jpg",
+      "people": [
+        {
+          "name": "김정현",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "임리나",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 4.7
+      }
+    },
+    {
+      "ref": "everyone-else-is-a-returnee",
+      "title": "Everyone Else is A Returnee",
+      "altTitles": [
+        {
+          "text": "Last on Earth"
+        },
+        {
+          "text": "나 빼고 다 귀환자"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/01/Everyone-Else-is-A-Returnee.jpg",
+      "people": [
+        {
+          "name": "Toika",
+          "roles": [
+            "author"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "martial arts"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 4.7
+      }
+    },
+    {
+      "ref": "surviving-the-game-as-a-barbarian",
+      "title": "Surviving The Game as a Barbarian",
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/04/Surviving-The-Game-as-a-Barbarian.jpg",
+      "people": [
+        {
+          "name": "Jung Yun-kang",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "MIDNIGHT Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 4.7
+      }
+    },
+    {
+      "ref": "drug-eating-genius-mage",
+      "title": "Drug-Eating Genius Mage",
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/02/Drug-Eating-Genius-Mage.jpg",
+      "people": [
+        {
+          "name": "Terapin Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 4.6
+      }
+    },
+    {
+      "ref": "i-killed-an-academy-player",
+      "title": "I Killed an Academy Player",
+      "altTitles": [
+        {
+          "text": "I Killed the Player of the Academy"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/11/I-Killed-an-Academy-Player.jpg",
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "completed",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 4.6
+      }
+    },
+    {
+      "ref": "the-max-level-players-100th-regression",
+      "title": "The Max-Level Player’s 100th Regression",
+      "altTitles": [
+        {
+          "text": "The 100th Regression of the Max-Level Player"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/10/The-Max-Level-Players-100th-Regression.jpg",
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 4.6
+      }
+    },
+    {
+      "ref": "writer-sungs-life",
+      "title": "Writer Sung’s Life",
+      "altTitles": [
+        {
+          "text": "성스러운 작가생활"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/04/Writer-Sungs-Life.jpg",
+      "people": [
+        {
+          "name": "ThisAuthor",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "JooYa",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 4.6
+      }
+    },
+    {
+      "ref": "the-priest-of-corruption",
+      "title": "The Priest of Corruption",
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/06/The-Priest-of-Corruption.jpg",
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 4.5
+      }
+    },
+    {
+      "ref": "bloodhounds-regression-instinct",
+      "title": "Bloodhound’s Regression Instinct",
+      "altTitles": [
+        {
+          "text": "Bloodhound Regression Instinct"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/11/Bloodhounds-Regression-Instinct.jpg",
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "completed",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 4.5
+      }
+    },
+    {
+      "ref": "necromancers-evolutionary-traits",
+      "title": "Necromancer’s Evolutionary Traits",
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/07/Necromancers-Evolutionary-Traits.jpg",
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 4.5
+      }
+    },
+    {
+      "ref": "11336",
+      "title": "11336",
+      "altTitles": [
+        {
+          "text": "일일삼삼육"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2024/03/11336.jpg",
+      "people": [
+        {
+          "name": "Domi",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Susuk",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "josei"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        }
+      ],
+      "status": "completed",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 4.5
+      }
+    },
+    {
+      "ref": "mean-guy",
+      "title": "Mean Guy",
+      "altTitles": [
+        {
+          "text": "못돼먹은 놈"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/10/Mean-Guy.jpg",
+      "people": [
+        {
+          "name": "Tarcho",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Lee Eul",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "mature"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 4.4
+      }
+    },
+    {
+      "ref": "moon-shadow-sword-emperor",
+      "title": "Moon-Shadow Sword Emperor",
+      "altTitles": [
+        {
+          "text": "월령검제"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/01/Moon-Shadow-Sword-Emperor.jpg",
+      "people": [
+        {
+          "name": "bePopularAuthor",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "StroyPlus Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "martial arts"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 4.4
+      }
+    },
+    {
+      "ref": "regressor-of-the-fallen-family",
+      "title": "Regressor of the Fallen family",
+      "cover": "https://www.toongod.org/wp-content/uploads/2024/01/Regressor-of-the-Fallen-family.jpg",
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 4.4
+      }
+    },
+    {
+      "ref": "martial-god-regressed-to-level-2",
+      "title": "Martial God Regressed to Level 2",
+      "altTitles": [
+        {
+          "text": "The Martial God who Regressed to Level 2"
+        },
+        {
+          "text": "2레벨로 회귀한 무신"
+        },
+        {
+          "text": "The Martial God who Regressed Back to Level 2"
+        },
+        {
+          "text": "The God of War Who Regressed to Level 2"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/07/Martial-God-Regressed-to-Level-2.jpg",
+      "people": [
+        {
+          "name": "Ah Nyunsung",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "D&C Webtoon Biz",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Yeombi",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Ah Yoongu",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 4.4
+      }
+    }
+  ],
+  "next": 2
+}

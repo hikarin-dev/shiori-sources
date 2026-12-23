@@ -1,0 +1,70 @@
+{
+  "ref": "infinite-mage",
+  "title": "Infinite Mage",
+  "cover": "https://www.toongod.org/wp-content/uploads/2022/12/Infinite-Mage.jpg",
+  "people": [
+    {
+      "name": "Kim Chiwoo",
+      "roles": [
+        "author"
+      ]
+    },
+    {
+      "name": "Redice Studio",
+      "roles": [
+        "art"
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "kind": "genre",
+      "name": "action"
+    },
+    {
+      "kind": "genre",
+      "name": "adventure"
+    },
+    {
+      "kind": "genre",
+      "name": "drama"
+    },
+    {
+      "kind": "genre",
+      "name": "fantasy"
+    },
+    {
+      "kind": "genre",
+      "name": "supernatural"
+    }
+  ],
+  "category": "manhwa",
+  "status": "ongoing",
+  "direction": "vertical",
+  "extra": {
+    "kind": "title",
+    "titleKey": "infinite-mage",
+    "series": {
+      "key": "infinite-mage",
+      "title": "Infinite Mage",
+      "alternative": "Infinite Mage",
+      "authors": [
+        "Kim Chiwoo"
+      ],
+      "artists": [
+        "Redice Studio"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "type": "Manhwa",
+      "status": "OnGoing",
+      "adult": false,
+      "cover": "https://www.toongod.org/wp-content/uploads/2022/12/Infinite-Mage.jpg"
+    }
+  }
+}

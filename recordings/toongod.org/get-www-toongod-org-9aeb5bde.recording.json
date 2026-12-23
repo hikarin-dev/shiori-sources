@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://www.toongod.org/?s=&post_type=wp-manga&m_orderby=latest",
+    "headers": {
+      "referer": "https://www.toongod.org/",
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://www.toongod.org/?s=&post_type=wp-manga&m_orderby=latest",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "188086"
+    },
+    "body": "get-www-toongod-org-9aeb5bde.html"
+  },
+  "at": "2026-12-23T17:21:16.389Z"
+}

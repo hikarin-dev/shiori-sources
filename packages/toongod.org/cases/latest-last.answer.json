@@ -1,0 +1,602 @@
+{
+  "items": [
+    {
+      "ref": "tong-edge",
+      "title": "Tong Edge",
+      "altTitles": [
+        {
+          "text": "통 Edge"
+        },
+        {
+          "text": "통 엣지"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2020/09/Tong-Edge.jpg",
+      "people": [
+        {
+          "name": "CLOUD",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Light",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2017
+      },
+      "stats": {
+        "score": 3.3
+      }
+    },
+    {
+      "ref": "oh-my-chaozu",
+      "title": "Oh My, Chaozu",
+      "altTitles": [
+        {
+          "text": "Updating"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2020/09/Oh-My-Chaozu.jpg",
+      "people": [
+        {
+          "name": "Potdo",
+          "roles": [
+            "author",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2018
+      },
+      "stats": {
+        "score": 2.9
+      }
+    },
+    {
+      "ref": "volt",
+      "title": "Volt",
+      "altTitles": [
+        {
+          "text": "Updating"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2020/09/Volt.jpg",
+      "people": [
+        {
+          "name": "Cheolhwan Jo",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Jiyeong Hong",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2018
+      },
+      "stats": {
+        "score": 3.1
+      }
+    },
+    {
+      "ref": "sperman",
+      "title": "Sperman",
+      "altTitles": [
+        {
+          "text": "精子侠"
+        },
+        {
+          "text": "스퍼맨"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2020/09/Sperman.jpg",
+      "people": [
+        {
+          "name": "HA Il-Kwon",
+          "roles": [
+            "author",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "ecchi"
+        },
+        {
+          "kind": "genre",
+          "name": "mature"
+        },
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2016
+      },
+      "stats": {
+        "score": 2.7
+      }
+    },
+    {
+      "ref": "the-woman-next-door",
+      "title": "The Woman Next Door",
+      "altTitles": [
+        {
+          "text": "옆집여자"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2020/09/The-Woman-Next-Door.jpg",
+      "people": [
+        {
+          "name": "JongPyo Yoo",
+          "roles": [
+            "author",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "harem"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2016
+      },
+      "stats": {
+        "score": 2.5
+      }
+    },
+    {
+      "ref": "seduction",
+      "title": "Seduction",
+      "altTitles": [
+        {
+          "text": "유혹"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2020/09/Seduction.jpg",
+      "people": [
+        {
+          "name": "Ewha",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Liangshan Bo",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "mature"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2015
+      },
+      "stats": {
+        "score": 3.1
+      }
+    },
+    {
+      "ref": "tell-me-your-wish",
+      "title": "Tell Me Your Wish",
+      "altTitles": [
+        {
+          "text": "Updating"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2020/09/Tell-Me-Your-Wish.jpg",
+      "people": [
+        {
+          "name": "Ginny",
+          "roles": [
+            "author",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2018
+      },
+      "stats": {
+        "score": 3.9
+      }
+    },
+    {
+      "ref": "naughty-girl",
+      "title": "Naughty Girl",
+      "altTitles": [
+        {
+          "text": "못된 여자"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2020/09/Naughty-Girl.jpg",
+      "people": [
+        {
+          "name": "Bbangbbare",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Hwanazzung",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "psychological"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2015
+      },
+      "stats": {
+        "score": 2.8
+      }
+    },
+    {
+      "ref": "hand-play",
+      "title": "Hand Play",
+      "altTitles": [
+        {
+          "text": "핸드 플레이"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2020/09/Hand-Play.jpg",
+      "people": [
+        {
+          "name": "HB",
+          "roles": [
+            "author",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "ecchi"
+        },
+        {
+          "kind": "genre",
+          "name": "harem"
+        },
+        {
+          "kind": "genre",
+          "name": "supernatural"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2015
+      },
+      "stats": {
+        "score": 3.2
+      }
+    },
+    {
+      "ref": "bastards-dead-man",
+      "title": "Bastard’s Dead Man",
+      "altTitles": [
+        {
+          "text": "Kill the Dead Bastard"
+        },
+        {
+          "text": "죽일놈의 죽은놈"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2020/09/Bastards-Dead-Man.jpg",
+      "people": [
+        {
+          "name": "Gyou",
+          "roles": [
+            "author",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "harem"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2016
+      },
+      "stats": {
+        "score": 3.5
+      }
+    },
+    {
+      "ref": "rugal",
+      "title": "Rugal",
+      "altTitles": [
+        {
+          "text": "Updating"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2020/09/Rugal.jpg",
+      "people": [
+        {
+          "name": "rel.mae",
+          "roles": [
+            "author",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2016
+      },
+      "stats": {
+        "score": 4.1
+      }
+    },
+    {
+      "ref": "mz",
+      "title": "MZ",
+      "altTitles": [
+        {
+          "text": "MZ (Hun CHOE)"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2020/09/MZ.jpg",
+      "people": [
+        {
+          "name": "Sang-jun PARK",
+          "roles": [
+            "author",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2016
+      },
+      "stats": {
+        "score": 2.6
+      }
+    },
+    {
+      "ref": "summer-snow",
+      "title": "Summer Snow",
+      "altTitles": [
+        {
+          "text": "Isanggihu"
+        },
+        {
+          "text": "이상기후"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2020/09/Summer-Snow.jpg",
+      "people": [
+        {
+          "name": "OMOON",
+          "roles": [
+            "author",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "bl"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2018
+      },
+      "stats": {
+        "score": 3.2
+      }
+    },
+    {
+      "ref": "classroom-of-murder",
+      "title": "Classroom of Murder",
+      "altTitles": [
+        {
+          "text": "Classroom of Murder (Studio moon)"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2020/09/Classroom-of-Murder.jpeg",
+      "people": [
+        {
+          "name": "Studio moon",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Boy f",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "horror"
+        },
+        {
+          "kind": "genre",
+          "name": "mature"
+        },
+        {
+          "kind": "genre",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "smut"
+        },
+        {
+          "kind": "genre",
+          "name": "thriller"
+        }
+      ],
+      "status": "completed",
+      "years": {
+        "start": 2016
+      },
+      "stats": {
+        "score": 2.8
+      }
+    }
+  ],
+  "next": null
+}

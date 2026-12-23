@@ -1,0 +1,43 @@
+# toongod.org
+
+What was learned about the site while writing this source: from the spec, the references below and the site's own answers
+through the recorder. How people's galleries keep its titles and chapters (their refs, their page keys, what they
+kept) is from Shiori's own earlier module for the site.
+
+## References
+
+Each gives facts (addresses, parameters, fields), never code.
+
+- Keiyoushi extensions, ToonGod (Apache-2.0):
+  https://github.com/keiyoushi/extensions-source/blob/main/src/en/toongod/src/eu/kanade/tachiyomi/extension/en/toongod/ToonGod.kt,
+  read 2026-12-24. Facts taken: the site runs the Madara theme; its series are under `/webtoons/`; its dates are written
+  `d MMM yyyy`; no pace is set, so this source keeps the library's own.
+- Keiyoushi's Madara theme, the code the extension above is built on (Apache-2.0):
+  https://github.com/keiyoushi/extensions-source/blob/main/lib-multisrc/madara/src/eu/kanade/tachiyomi/multisrc/madara/MadaraBase.kt,
+  read the same day. Facts taken: the search page `/?s=…&post_type=wp-manga` with `genre[]`, `op`, `author`, `artist`,
+  `release`, `adult`, `status[]` and `m_orderby`, and `/page/{n}/` before the query for a further part; the rows of a
+  series' page (`.post-content_item`); its chapters (`li.wp-manga-chapter`); a chapter's pictures (`data-src`).
+
+## What the site's answers show
+
+Read from this source's recordings (`recordings/toongod.org`).
+
+- **Cloudflare's check** stands before every page of the site ("Just a moment…", 403). A real page of a browser passes it by
+  itself in a few seconds, with nothing to press, in a hidden frame too. A window of Shiori Desktop doesn't
+  (2026-12-10). So the source declares a page that earns a pass, and `needs` `check`.
+  - It passes only where the page's own requests leave as the page sent them: with their `Referer` and `Origin` changed
+    it never cleared (2026-12-24).
+- **Every list is the search page with no words.** It holds the same series in the same order as the site's own list pages
+  (`/webtoon/?m_orderby=latest`, asked once to compare: 118 parts of 18 in both), and gives each one's other names, people,
+  genres, status and year besides. So a card's details cost no request (`details: inline`).
+- **Several genres** are asked together with `op=1`, the site's "having all selected genres": a second genre narrows a list.
+  Its own default is any of them.
+- **Covers.** A list's picture is a small copy that says its size in its name (`-193x278`); the file without it is the full
+  one, the same address the series' own page gives (`og:image`).
+- **The summary** stands among paragraphs the site writes for search engines, after a heading of its own and before a
+  line that names the series again by its link. Only what stands between is kept.
+- **Other names** are on one line, split by commas or ` / `. A title with a comma of its own is split at ` / ` alone.
+- **A new chapter's date** is written as how long ago ("15 minutes ago"); it is counted back from the hour, so that a chapter's
+  time stays as it was when its series is read again.
+- **Chapter names** are "Chapter {n}", sometimes with more ("Chapter 65 - Season 1 END"), which is the chapter's title.
+- **Its tags** are the 38 genres its search filters by. A typed tag outside them finds nothing.

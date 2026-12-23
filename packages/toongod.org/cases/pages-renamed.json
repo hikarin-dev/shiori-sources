@@ -1,0 +1,15 @@
+{
+  "call": "pages",
+  "args": [
+    "secret-class~chapter-1"
+  ],
+  "asks": [
+    "get-www-toongod-org-webtoon-secret-class-chapter-1-4737b605",
+    "get-www-toongod-org-webtoon-secret-class-manhwa-aa0bbc-2b77c14f",
+    "get-www-toongod-org-webtoon-secret-class-manhwa-aa0bbc-chapter-1-9d4d122c"
+  ],
+  "needs": [
+    "check"
+  ],
+  "gives": "pages-renamed.answer.json"
+}

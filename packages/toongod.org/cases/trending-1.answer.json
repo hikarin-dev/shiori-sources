@@ -1,0 +1,908 @@
+{
+  "items": [
+    {
+      "ref": "secret-class-manhwa-aa0bbc",
+      "title": "Secret Class",
+      "altTitles": [
+        {
+          "text": "Bimilsueop"
+        },
+        {
+          "text": "비밀 수업"
+        },
+        {
+          "text": "秘密教學"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2020/09/Secret-Class-manhwa-free.jpg",
+      "people": [
+        {
+          "name": "Gang-cheol Wang",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Minachan",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "harem"
+        },
+        {
+          "kind": "genre",
+          "name": "mature"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        }
+      ],
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "stats": {
+        "score": 4.1
+      }
+    },
+    {
+      "ref": "wireless-onahole",
+      "title": "Wireless Onahole",
+      "altTitles": [
+        {
+          "text": "무선 연결 오나홀"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2025/03/wireless-onahole.jpg",
+      "people": [
+        {
+          "name": "Swehwangjorongie",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Ottogi",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "school life"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "stats": {
+        "score": 4.5
+      }
+    },
+    {
+      "ref": "stop-smoking",
+      "title": "Someone Stop Her!",
+      "altTitles": [
+        {
+          "text": "담배피지 마세요!"
+        },
+        {
+          "text": "Stop Smoking!"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2024/08/Stop-Smoking.jpg",
+      "people": [
+        {
+          "name": "AA",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Momobird",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "score": 4.7
+      }
+    },
+    {
+      "ref": "milf-hunting-in-another-world",
+      "title": "Milf Hunting in Another World",
+      "altTitles": [
+        {
+          "text": "이세계 밀프 헌터"
+        },
+        {
+          "text": "Isekai Milf Hunter"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/06/isekai-milf-hunter-manhwa-free.jpg",
+      "people": [
+        {
+          "name": "Ero404",
+          "roles": [
+            "author",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "mature"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 4.3
+      }
+    },
+    {
+      "ref": "circles",
+      "title": "Circles",
+      "altTitles": [
+        {
+          "text": "Theater Society"
+        },
+        {
+          "text": "동아리"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2021/05/circles-manhwa-free-webtoon-toongod-com.jpg",
+      "people": [
+        {
+          "name": "QRQ",
+          "roles": [
+            "author",
+            "art"
+          ]
+        },
+        {
+          "name": "슈리넬",
+          "roles": [
+            "author",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "harem"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "school life"
+        }
+      ],
+      "status": "completed",
+      "years": {
+        "start": 2020
+      },
+      "stats": {
+        "score": 4.6
+      }
+    },
+    {
+      "ref": "moby-dick",
+      "title": "Moby Dick",
+      "altTitles": [
+        {
+          "text": "모비딕"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/12/Moby-dick-toptoon-manhwa-free.jpg",
+      "people": [
+        {
+          "name": "Yansae",
+          "roles": [
+            "author",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "mature"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 4.5
+      }
+    },
+    {
+      "ref": "love-quest",
+      "title": "Love Quest",
+      "altTitles": [
+        {
+          "text": "돈놀이"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2026/03/Love-Quest.jpg",
+      "people": [
+        {
+          "name": "QRQ",
+          "roles": [
+            "author",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "stats": {
+        "score": 4.7
+      }
+    },
+    {
+      "ref": "regressed-warriors-female-dominance-diary",
+      "title": "Regressed Warrior’s Female Dominance Diary",
+      "altTitles": [
+        {
+          "text": "회귀병사의 암컷 정복일지!"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2024/02/Regressed-warriors-female-dominance-diary.jpg",
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "mature"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "score": 4.6
+      }
+    },
+    {
+      "ref": "the-teachers-effort",
+      "title": "Teacher’s Efforts",
+      "altTitles": [
+        {
+          "text": "선생님의 노력"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2024/07/The-Teachers-Effort.jpg",
+      "people": [
+        {
+          "name": "haron",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "NOKO",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "mature"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "school life"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "score": 4.2
+      }
+    },
+    {
+      "ref": "someone-stop-her-uncensored",
+      "title": "Someone Stop Her (Uncensored)",
+      "altTitles": [
+        {
+          "text": "담배피지 마세요!"
+        },
+        {
+          "text": "お隣さんと俺の××攻防戦"
+        },
+        {
+          "text": "缺德邻居难相处"
+        },
+        {
+          "text": "缺德鄰居麥相害"
+        },
+        {
+          "text": "ใครก็ได้ห้ามเธอหน่อ..."
+        },
+        {
+          "text": "Arrêtez-la!"
+        },
+        {
+          "text": "Haltet sie auf!"
+        },
+        {
+          "text": "Fermatela!"
+        },
+        {
+          "text": "Alguém Segure Essa Mulher!"
+        },
+        {
+          "text": "¡Que alguien la detenga por favor!"
+        },
+        {
+          "text": "Stop Smoking!"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2025/07/someone-stop-her-uncensored.jpg",
+      "people": [
+        {
+          "name": "AA",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Momobird",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "uncensored"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "stats": {
+        "score": 4.4
+      }
+    },
+    {
+      "ref": "im-the-only-man-on-the-military-base",
+      "title": "I’m the Only Man on the Military Base",
+      "altTitles": [
+        {
+          "text": "주웠다부대에 남군이 나 혼자"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2025/05/im-the-only-man-on-the-military-base.webp",
+      "people": [
+        {
+          "name": "TwoJ",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Pab",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "mature"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "stats": {
+        "score": 4.5
+      }
+    },
+    {
+      "ref": "set-it",
+      "title": "Set It!",
+      "altTitles": [
+        {
+          "text": "세트업"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2024/08/set-it.jpg",
+      "people": [
+        {
+          "name": "Kim Mundo",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Kim Zeta",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "harem"
+        },
+        {
+          "kind": "genre",
+          "name": "mature"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "sport"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "score": 4.3
+      }
+    },
+    {
+      "ref": "milf-exchange-plan",
+      "title": "MILF Exchange Plan",
+      "altTitles": [
+        {
+          "text": "아줌마 교환계획"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2025/01/milf-exchange-plan.png",
+      "people": [
+        {
+          "name": "YaGyung",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Baengkki",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "mature"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "stats": {
+        "score": 4
+      }
+    },
+    {
+      "ref": "the-hole-is-open",
+      "title": "The Hole is Open",
+      "altTitles": [
+        {
+          "text": "The Shop of Pleasure"
+        },
+        {
+          "text": "Glory Hole Shop"
+        },
+        {
+          "text": "洞洞雜貨店"
+        },
+        {
+          "text": "구멍가게"
+        },
+        {
+          "text": "구멍 열었습니다"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/03/The-Shop-of-Pleasure.jpg",
+      "people": [
+        {
+          "name": "Kimtuk",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "DDOT",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "mature"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        }
+      ],
+      "status": "completed",
+      "years": {
+        "start": 2022
+      },
+      "stats": {
+        "score": 4.4
+      }
+    },
+    {
+      "ref": "eleceed-manhwa",
+      "title": "Eleceed",
+      "altTitles": [
+        {
+          "text": "일렉시드"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2021/08/read-Eleceed-manhwa-for-free-toongod-com.jpg",
+      "people": [
+        {
+          "name": "Jeho Son",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Zhena",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "martial arts"
+        },
+        {
+          "kind": "genre",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "shounen"
+        },
+        {
+          "kind": "genre",
+          "name": "supernatural"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2020
+      },
+      "stats": {
+        "score": 4.5
+      }
+    },
+    {
+      "ref": "rooftop-sex-king",
+      "title": "Rooftop Sex King",
+      "altTitles": [
+        {
+          "text": "옥탑방 야스킹"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2025/01/rooftop-sex-king-manhwa.jpg",
+      "people": [
+        {
+          "name": "Sangijun",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "MAD",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Yangyang",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "mature"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "smut"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "stats": {
+        "score": 4.3
+      }
+    },
+    {
+      "ref": "a-wonderful-new-world-manhwa-aa0bbc",
+      "title": "A Wonderful New World",
+      "altTitles": [
+        {
+          "text": "Amazing New World"
+        },
+        {
+          "text": "Brave New World (Yoon Gon-ji)"
+        },
+        {
+          "text": "멋진 신세계"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2020/09/a-wonderful-new-world-manhwa-toptoon-free-webtoon-toongod-com.jpg",
+      "people": [
+        {
+          "name": "Yoon Gon-ji",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Hard Work",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "mature"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        }
+      ],
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "stats": {
+        "score": 4.5
+      }
+    },
+    {
+      "ref": "the-professors-secret-account",
+      "title": "The Professor’s Secret Account",
+      "cover": "https://www.toongod.org/wp-content/uploads/2025/09/The-Professors-Secret-Account.jpg",
+      "people": [
+        {
+          "name": "Friends",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Wooniwoose",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "mature"
+        },
+        {
+          "kind": "genre",
+          "name": "school life"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "stats": {
+        "score": 4.3
+      }
+    }
+  ],
+  "next": 2
+}

@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://www.toongod.org/?s=&post_type=wp-manga&author=Kim+Chiwoo",
+    "headers": {
+      "referer": "https://www.toongod.org/",
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://www.toongod.org/?s=&post_type=wp-manga&author=Kim+Chiwoo",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "105901"
+    },
+    "body": "get-www-toongod-org-11b52a56.html"
+  },
+  "at": "2026-12-23T17:23:15.202Z"
+}

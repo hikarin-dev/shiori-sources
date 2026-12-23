@@ -1,0 +1,10 @@
+{
+  "call": "page",
+  "args": [
+    "https://i.tngcdn.com/manga_63af0f930d930/3e143f8557af314de936b46c4dd8eb27/infinite-mage-2-1.jpg"
+  ],
+  "asks": [
+    "get-i-tngcdn-com-manga-63af0f930d930-3e143f8557af314de936b46c4dd-e16709a4"
+  ],
+  "gives": "page.answer.json"
+}

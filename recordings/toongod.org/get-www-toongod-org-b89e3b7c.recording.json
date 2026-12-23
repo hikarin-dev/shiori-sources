@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://www.toongod.org/?s=&post_type=wp-manga&genre%5B%5D=martial-arts&m_orderby=alphabet",
+    "headers": {
+      "referer": "https://www.toongod.org/",
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://www.toongod.org/?s=&post_type=wp-manga&genre%5B%5D=martial-arts&m_orderby=alphabet",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "188546"
+    },
+    "body": "get-www-toongod-org-b89e3b7c.html"
+  },
+  "at": "2026-12-23T17:23:18.598Z"
+}

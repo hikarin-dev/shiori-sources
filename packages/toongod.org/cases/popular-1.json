@@ -1,0 +1,14 @@
+{
+  "call": "list",
+  "args": [
+    "popular",
+    null
+  ],
+  "asks": [
+    "get-www-toongod-org-b1b248fb"
+  ],
+  "needs": [
+    "check"
+  ],
+  "gives": "popular-1.answer.json"
+}

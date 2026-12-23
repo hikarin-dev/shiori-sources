@@ -1,0 +1,16 @@
+{
+  "call": "item",
+  "args": [
+    "secret-class-manhwa-aa0bbc"
+  ],
+  "asks": [
+    "get-www-toongod-org-webtoon-secret-class-manhwa-aa0bbc-2b77c14f"
+  ],
+  "proves": [
+    "S1.12"
+  ],
+  "needs": [
+    "check"
+  ],
+  "gives": "item-adult-lasting.answer.json"
+}

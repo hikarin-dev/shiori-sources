@@ -1,0 +1,14 @@
+{
+  "call": "list",
+  "args": [
+    "trending",
+    null
+  ],
+  "asks": [
+    "get-www-toongod-org-33d25f44"
+  ],
+  "needs": [
+    "check"
+  ],
+  "gives": "trending-1.answer.json"
+}

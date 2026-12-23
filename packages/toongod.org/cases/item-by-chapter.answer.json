@@ -1,0 +1,1090 @@
+{
+  "ref": "infinite-mage",
+  "title": "Infinite Mage",
+  "description": "This is the tale of a boy dreaming about infinity as a human!\n\nFound abandoned in a stable, Shirone is the son of a hunter—and a peasant through and through.\nDespite hardships, he’s a genius that manages to learn to read by himself and becomes obsessed with it.\n\nBrimming with genius talent, he goes to the city with his father, where he learns about magic—\nbeginning his journey as an explosive rising star!",
+  "cover": "https://www.toongod.org/wp-content/uploads/2022/12/Infinite-Mage.jpg",
+  "people": [
+    {
+      "name": "Kim Chiwoo",
+      "roles": [
+        "author"
+      ]
+    },
+    {
+      "name": "Redice Studio",
+      "roles": [
+        "art"
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "kind": "genre",
+      "name": "action"
+    },
+    {
+      "kind": "genre",
+      "name": "adventure"
+    },
+    {
+      "kind": "genre",
+      "name": "drama"
+    },
+    {
+      "kind": "genre",
+      "name": "fantasy"
+    },
+    {
+      "kind": "genre",
+      "name": "supernatural"
+    }
+  ],
+  "category": "manhwa",
+  "status": "ongoing",
+  "years": {
+    "start": 2022
+  },
+  "counts": {
+    "chapters": 201
+  },
+  "direction": "vertical",
+  "chapters": [
+    {
+      "ref": "infinite-mage~chapter-1",
+      "number": 1,
+      "posted": 1672444800
+    },
+    {
+      "ref": "infinite-mage~chapter-2",
+      "number": 2,
+      "posted": 1672444800
+    },
+    {
+      "ref": "infinite-mage~chapter-3",
+      "number": 3,
+      "posted": 1672444800
+    },
+    {
+      "ref": "infinite-mage~chapter-4",
+      "number": 4,
+      "posted": 1672444800
+    },
+    {
+      "ref": "infinite-mage~chapter-5",
+      "number": 5,
+      "posted": 1672444800
+    },
+    {
+      "ref": "infinite-mage~chapter-6",
+      "number": 6,
+      "posted": 1672444800
+    },
+    {
+      "ref": "infinite-mage~chapter-7",
+      "number": 7,
+      "posted": 1672444800
+    },
+    {
+      "ref": "infinite-mage~chapter-8",
+      "number": 8,
+      "posted": 1672444800
+    },
+    {
+      "ref": "infinite-mage~chapter-9",
+      "number": 9,
+      "posted": 1672444800
+    },
+    {
+      "ref": "infinite-mage~chapter-10",
+      "number": 10,
+      "posted": 1672444800
+    },
+    {
+      "ref": "infinite-mage~chapter-11",
+      "number": 11,
+      "posted": 1672444800
+    },
+    {
+      "ref": "infinite-mage~chapter-12",
+      "number": 12,
+      "posted": 1672444800
+    },
+    {
+      "ref": "infinite-mage~chapter-13",
+      "number": 13,
+      "posted": 1672444800
+    },
+    {
+      "ref": "infinite-mage~chapter-14",
+      "number": 14,
+      "posted": 1672444800
+    },
+    {
+      "ref": "infinite-mage~chapter-15",
+      "number": 15,
+      "posted": 1672444800
+    },
+    {
+      "ref": "infinite-mage~chapter-16",
+      "number": 16,
+      "posted": 1672444800
+    },
+    {
+      "ref": "infinite-mage~chapter-17",
+      "number": 17,
+      "posted": 1672444800
+    },
+    {
+      "ref": "infinite-mage~chapter-18",
+      "number": 18,
+      "posted": 1672444800
+    },
+    {
+      "ref": "infinite-mage~chapter-19",
+      "number": 19,
+      "posted": 1672704000
+    },
+    {
+      "ref": "infinite-mage~chapter-20",
+      "number": 20,
+      "posted": 1673308800
+    },
+    {
+      "ref": "infinite-mage~chapter-21",
+      "number": 21,
+      "posted": 1673913600
+    },
+    {
+      "ref": "infinite-mage~chapter-22",
+      "number": 22,
+      "posted": 1674518400
+    },
+    {
+      "ref": "infinite-mage~chapter-22-5",
+      "number": 22.5,
+      "posted": 1675296000
+    },
+    {
+      "ref": "infinite-mage~chapter-23",
+      "number": 23,
+      "posted": 1675814400
+    },
+    {
+      "ref": "infinite-mage~chapter-24",
+      "number": 24,
+      "posted": 1676419200
+    },
+    {
+      "ref": "infinite-mage~chapter-25",
+      "number": 25,
+      "posted": 1676937600
+    },
+    {
+      "ref": "infinite-mage~chapter-26",
+      "number": 26,
+      "posted": 1677542400
+    },
+    {
+      "ref": "infinite-mage~chapter-27",
+      "number": 27,
+      "posted": 1678147200
+    },
+    {
+      "ref": "infinite-mage~chapter-27-5",
+      "number": 27.5,
+      "posted": 1678924800
+    },
+    {
+      "ref": "infinite-mage~chapter-28",
+      "number": 28,
+      "posted": 1679356800
+    },
+    {
+      "ref": "infinite-mage~chapter-29",
+      "number": 29,
+      "posted": 1679961600
+    },
+    {
+      "ref": "infinite-mage~chapter-30",
+      "number": 30,
+      "posted": 1680652800
+    },
+    {
+      "ref": "infinite-mage~chapter-31",
+      "number": 31,
+      "posted": 1681171200
+    },
+    {
+      "ref": "infinite-mage~chapter-32",
+      "number": 32,
+      "posted": 1681776000
+    },
+    {
+      "ref": "infinite-mage~chapter-33",
+      "number": 33,
+      "posted": 1683072000
+    },
+    {
+      "ref": "infinite-mage~chapter-34",
+      "number": 34,
+      "posted": 1683590400
+    },
+    {
+      "ref": "infinite-mage~chapter-35",
+      "number": 35,
+      "posted": 1684195200
+    },
+    {
+      "ref": "infinite-mage~chapter-36",
+      "number": 36,
+      "posted": 1684800000
+    },
+    {
+      "ref": "infinite-mage~chapter-37",
+      "number": 37,
+      "posted": 1685404800
+    },
+    {
+      "ref": "infinite-mage~chapter-38",
+      "number": 38,
+      "posted": 1686614400
+    },
+    {
+      "ref": "infinite-mage~chapter-39",
+      "number": 39,
+      "posted": 1687219200
+    },
+    {
+      "ref": "infinite-mage~chapter-40",
+      "number": 40,
+      "posted": 1687824000
+    },
+    {
+      "ref": "infinite-mage~chapter-41",
+      "number": 41,
+      "posted": 1688428800
+    },
+    {
+      "ref": "infinite-mage~chapter-42",
+      "number": 42,
+      "posted": 1689033600
+    },
+    {
+      "ref": "infinite-mage~chapter-43",
+      "number": 43,
+      "posted": 1690329600
+    },
+    {
+      "ref": "infinite-mage~chapter-44",
+      "number": 44,
+      "posted": 1690848000
+    },
+    {
+      "ref": "infinite-mage~chapter-45",
+      "number": 45,
+      "posted": 1691539200
+    },
+    {
+      "ref": "infinite-mage~chapter-46",
+      "number": 46,
+      "posted": 1692057600
+    },
+    {
+      "ref": "infinite-mage~chapter-47",
+      "number": 47,
+      "posted": 1692662400
+    },
+    {
+      "ref": "infinite-mage~chapter-48",
+      "number": 48,
+      "posted": 1693872000
+    },
+    {
+      "ref": "infinite-mage~chapter-49",
+      "number": 49,
+      "posted": 1694476800
+    },
+    {
+      "ref": "infinite-mage~chapter-50",
+      "number": 50,
+      "posted": 1695168000
+    },
+    {
+      "ref": "infinite-mage~chapter-51",
+      "number": 51,
+      "posted": 1695686400
+    },
+    {
+      "ref": "infinite-mage~chapter-52",
+      "number": 52,
+      "posted": 1696291200
+    },
+    {
+      "ref": "infinite-mage~chapter-53",
+      "number": 53,
+      "posted": 1697500800
+    },
+    {
+      "ref": "infinite-mage~chapter-54",
+      "number": 54,
+      "posted": 1698105600
+    },
+    {
+      "ref": "infinite-mage~chapter-55",
+      "number": 55,
+      "posted": 1699142400
+    },
+    {
+      "ref": "infinite-mage~chapter-56",
+      "number": 56,
+      "posted": 1699315200
+    },
+    {
+      "ref": "infinite-mage~chapter-57",
+      "number": 57,
+      "posted": 1699920000
+    },
+    {
+      "ref": "infinite-mage~chapter-58",
+      "number": 58,
+      "posted": 1701129600
+    },
+    {
+      "ref": "infinite-mage~chapter-59",
+      "number": 59,
+      "posted": 1701734400
+    },
+    {
+      "ref": "infinite-mage~chapter-60",
+      "number": 60,
+      "posted": 1702339200
+    },
+    {
+      "ref": "infinite-mage~chapter-61",
+      "number": 61,
+      "posted": 1702944000
+    },
+    {
+      "ref": "infinite-mage~chapter-62",
+      "number": 62,
+      "posted": 1703548800
+    },
+    {
+      "ref": "infinite-mage~chapter-63",
+      "number": 63,
+      "posted": 1704758400
+    },
+    {
+      "ref": "infinite-mage~chapter-64",
+      "number": 64,
+      "posted": 1705363200
+    },
+    {
+      "ref": "infinite-mage~chapter-65",
+      "number": 65,
+      "title": "Season 1 END",
+      "posted": 1705968000
+    },
+    {
+      "ref": "infinite-mage~chapter-66",
+      "number": 66,
+      "title": "Season 2 Start",
+      "posted": 1716854400
+    },
+    {
+      "ref": "infinite-mage~chapter-67",
+      "number": 67,
+      "posted": 1716854400
+    },
+    {
+      "ref": "infinite-mage~chapter-68",
+      "number": 68,
+      "posted": 1716854400
+    },
+    {
+      "ref": "infinite-mage~chapter-69",
+      "number": 69,
+      "posted": 1717459200
+    },
+    {
+      "ref": "infinite-mage~chapter-70",
+      "number": 70,
+      "posted": 1718064000
+    },
+    {
+      "ref": "infinite-mage~chapter-71",
+      "number": 71,
+      "posted": 1718668800
+    },
+    {
+      "ref": "infinite-mage~chapter-72",
+      "number": 72,
+      "posted": 1719273600
+    },
+    {
+      "ref": "infinite-mage~chapter-73",
+      "number": 73,
+      "posted": 1719878400
+    },
+    {
+      "ref": "infinite-mage~chapter-74",
+      "number": 74,
+      "posted": 1720483200
+    },
+    {
+      "ref": "infinite-mage~chapter-75",
+      "number": 75,
+      "posted": 1721088000
+    },
+    {
+      "ref": "infinite-mage~chapter-76",
+      "number": 76,
+      "posted": 1721692800
+    },
+    {
+      "ref": "infinite-mage~chapter-77",
+      "number": 77,
+      "posted": 1722297600
+    },
+    {
+      "ref": "infinite-mage~chapter-78",
+      "number": 78,
+      "posted": 1722902400
+    },
+    {
+      "ref": "infinite-mage~chapter-79",
+      "number": 79,
+      "posted": 1723507200
+    },
+    {
+      "ref": "infinite-mage~chapter-80",
+      "number": 80,
+      "posted": 1724112000
+    },
+    {
+      "ref": "infinite-mage~chapter-81",
+      "number": 81,
+      "posted": 1724716800
+    },
+    {
+      "ref": "infinite-mage~chapter-82",
+      "number": 82,
+      "posted": 1725321600
+    },
+    {
+      "ref": "infinite-mage~chapter-83",
+      "number": 83,
+      "posted": 1725926400
+    },
+    {
+      "ref": "infinite-mage~chapter-84",
+      "number": 84,
+      "posted": 1726531200
+    },
+    {
+      "ref": "infinite-mage~chapter-85",
+      "number": 85,
+      "posted": 1727222400
+    },
+    {
+      "ref": "infinite-mage~chapter-86",
+      "number": 86,
+      "posted": 1727740800
+    },
+    {
+      "ref": "infinite-mage~chapter-87",
+      "number": 87,
+      "posted": 1728345600
+    },
+    {
+      "ref": "infinite-mage~chapter-88",
+      "number": 88,
+      "posted": 1728950400
+    },
+    {
+      "ref": "infinite-mage~chapter-89",
+      "number": 89,
+      "posted": 1729555200
+    },
+    {
+      "ref": "infinite-mage~chapter-90",
+      "number": 90,
+      "posted": 1730160000
+    },
+    {
+      "ref": "infinite-mage~chapter-91",
+      "number": 91,
+      "posted": 1730764800
+    },
+    {
+      "ref": "infinite-mage~chapter-92",
+      "number": 92,
+      "posted": 1731369600
+    },
+    {
+      "ref": "infinite-mage~chapter-93",
+      "number": 93,
+      "posted": 1731974400
+    },
+    {
+      "ref": "infinite-mage~chapter-94",
+      "number": 94,
+      "posted": 1732579200
+    },
+    {
+      "ref": "infinite-mage~chapter-95",
+      "number": 95,
+      "posted": 1733184000
+    },
+    {
+      "ref": "infinite-mage~chapter-96",
+      "number": 96,
+      "posted": 1733788800
+    },
+    {
+      "ref": "infinite-mage~chapter-97",
+      "number": 97,
+      "posted": 1734393600
+    },
+    {
+      "ref": "infinite-mage~chapter-98",
+      "number": 98,
+      "posted": 1734998400
+    },
+    {
+      "ref": "infinite-mage~chapter-99",
+      "number": 99,
+      "posted": 1735689600
+    },
+    {
+      "ref": "infinite-mage~chapter-100",
+      "number": 100,
+      "posted": 1736208000
+    },
+    {
+      "ref": "infinite-mage~chapter-101",
+      "number": 101,
+      "posted": 1736812800
+    },
+    {
+      "ref": "infinite-mage~chapter-102",
+      "number": 102,
+      "posted": 1737417600
+    },
+    {
+      "ref": "infinite-mage~chapter-103",
+      "number": 103,
+      "posted": 1738022400
+    },
+    {
+      "ref": "infinite-mage~chapter-104",
+      "number": 104,
+      "posted": 1738627200
+    },
+    {
+      "ref": "infinite-mage~chapter-105",
+      "number": 105,
+      "posted": 1739232000
+    },
+    {
+      "ref": "infinite-mage~chapter-106",
+      "number": 106,
+      "posted": 1739836800
+    },
+    {
+      "ref": "infinite-mage~chapter-107",
+      "number": 107,
+      "posted": 1740441600
+    },
+    {
+      "ref": "infinite-mage~chapter-108",
+      "number": 108,
+      "posted": 1741046400
+    },
+    {
+      "ref": "infinite-mage~chapter-109",
+      "number": 109,
+      "posted": 1741651200
+    },
+    {
+      "ref": "infinite-mage~chapter-110",
+      "number": 110,
+      "posted": 1742256000
+    },
+    {
+      "ref": "infinite-mage~chapter-111",
+      "number": 111,
+      "posted": 1742860800
+    },
+    {
+      "ref": "infinite-mage~chapter-112",
+      "number": 112,
+      "posted": 1743465600
+    },
+    {
+      "ref": "infinite-mage~chapter-113",
+      "number": 113,
+      "posted": 1744070400
+    },
+    {
+      "ref": "infinite-mage~chapter-114",
+      "number": 114,
+      "posted": 1744675200
+    },
+    {
+      "ref": "infinite-mage~chapter-115",
+      "number": 115,
+      "posted": 1745280000
+    },
+    {
+      "ref": "infinite-mage~chapter-116",
+      "number": 116,
+      "posted": 1745884800
+    },
+    {
+      "ref": "infinite-mage~chapter-117",
+      "number": 117,
+      "posted": 1746489600
+    },
+    {
+      "ref": "infinite-mage~chapter-118",
+      "number": 118,
+      "posted": 1747094400
+    },
+    {
+      "ref": "infinite-mage~chapter-119",
+      "number": 119,
+      "posted": 1747699200
+    },
+    {
+      "ref": "infinite-mage~chapter-120",
+      "number": 120,
+      "posted": 1748390400
+    },
+    {
+      "ref": "infinite-mage~chapter-121",
+      "number": 121,
+      "posted": 1749513600
+    },
+    {
+      "ref": "infinite-mage~chapter-122",
+      "number": 122,
+      "posted": 1749513600
+    },
+    {
+      "ref": "infinite-mage~chapter-123",
+      "number": 123,
+      "posted": 1750204800
+    },
+    {
+      "ref": "infinite-mage~chapter-124",
+      "number": 124,
+      "posted": 1750723200
+    },
+    {
+      "ref": "infinite-mage~chapter-125",
+      "number": 125,
+      "posted": 1751328000
+    },
+    {
+      "ref": "infinite-mage~chapter-126",
+      "number": 126,
+      "posted": 1752019200
+    },
+    {
+      "ref": "infinite-mage~chapter-127",
+      "number": 127,
+      "posted": 1752624000
+    },
+    {
+      "ref": "infinite-mage~chapter-128",
+      "number": 128,
+      "posted": 1753228800
+    },
+    {
+      "ref": "infinite-mage~chapter-129",
+      "number": 129,
+      "posted": 1753747200
+    },
+    {
+      "ref": "infinite-mage~chapter-130",
+      "number": 130,
+      "posted": 1754438400
+    },
+    {
+      "ref": "infinite-mage~chapter-131",
+      "number": 131,
+      "posted": 1755043200
+    },
+    {
+      "ref": "infinite-mage~chapter-132",
+      "number": 132,
+      "posted": 1755561600
+    },
+    {
+      "ref": "infinite-mage~chapter-133",
+      "number": 133,
+      "posted": 1756252800
+    },
+    {
+      "ref": "infinite-mage~chapter-134",
+      "number": 134,
+      "posted": 1756771200
+    },
+    {
+      "ref": "infinite-mage~chapter-135",
+      "number": 135,
+      "posted": 1757462400
+    },
+    {
+      "ref": "infinite-mage~chapter-136",
+      "number": 136,
+      "posted": 1757980800
+    },
+    {
+      "ref": "infinite-mage~chapter-137",
+      "number": 137,
+      "posted": 1758672000
+    },
+    {
+      "ref": "infinite-mage~chapter-138",
+      "number": 138,
+      "posted": 1759276800
+    },
+    {
+      "ref": "infinite-mage~chapter-139",
+      "number": 139,
+      "posted": 1759881600
+    },
+    {
+      "ref": "infinite-mage~chapter-140",
+      "number": 140,
+      "posted": 1760486400
+    },
+    {
+      "ref": "infinite-mage~chapter-141",
+      "number": 141,
+      "posted": 1761091200
+    },
+    {
+      "ref": "infinite-mage~chapter-142",
+      "number": 142,
+      "posted": 1761696000
+    },
+    {
+      "ref": "infinite-mage~chapter-143",
+      "number": 143,
+      "posted": 1762300800
+    },
+    {
+      "ref": "infinite-mage~chapter-144",
+      "number": 144,
+      "posted": 1762905600
+    },
+    {
+      "ref": "infinite-mage~chapter-145",
+      "number": 145,
+      "posted": 1763856000
+    },
+    {
+      "ref": "infinite-mage~chapter-146",
+      "number": 146,
+      "posted": 1764115200
+    },
+    {
+      "ref": "infinite-mage~chapter-147",
+      "number": 147,
+      "posted": 1764720000
+    },
+    {
+      "ref": "infinite-mage~chapter-148",
+      "number": 148,
+      "posted": 1765324800
+    },
+    {
+      "ref": "infinite-mage~chapter-149",
+      "number": 149,
+      "posted": 1765929600
+    },
+    {
+      "ref": "infinite-mage~chapter-150",
+      "number": 150,
+      "title": "S2 END",
+      "posted": 1766534400
+    },
+    {
+      "ref": "infinite-mage~chapter-151",
+      "number": 151,
+      "title": "S3 Start",
+      "posted": 1768953600
+    },
+    {
+      "ref": "infinite-mage~chapter-152",
+      "number": 152,
+      "posted": 1768953600
+    },
+    {
+      "ref": "infinite-mage~chapter-153",
+      "number": 153,
+      "posted": 1769558400
+    },
+    {
+      "ref": "infinite-mage~chapter-154",
+      "number": 154,
+      "posted": 1770249600
+    },
+    {
+      "ref": "infinite-mage~chapter-155",
+      "number": 155,
+      "posted": 1770768000
+    },
+    {
+      "ref": "infinite-mage~chapter-156",
+      "number": 156,
+      "posted": 1771372800
+    },
+    {
+      "ref": "infinite-mage~chapter-157",
+      "number": 157,
+      "posted": 1771977600
+    },
+    {
+      "ref": "infinite-mage~chapter-158",
+      "number": 158,
+      "posted": 1772582400
+    },
+    {
+      "ref": "infinite-mage~chapter-159",
+      "number": 159,
+      "posted": 1773187200
+    },
+    {
+      "ref": "infinite-mage~chapter-160",
+      "number": 160,
+      "posted": 1773792000
+    },
+    {
+      "ref": "infinite-mage~chapter-161",
+      "number": 161,
+      "posted": 1774396800
+    },
+    {
+      "ref": "infinite-mage~chapter-162",
+      "number": 162,
+      "posted": 1775001600
+    },
+    {
+      "ref": "infinite-mage~chapter-163",
+      "number": 163,
+      "posted": 1775606400
+    },
+    {
+      "ref": "infinite-mage~chapter-164",
+      "number": 164,
+      "posted": 1776297600
+    },
+    {
+      "ref": "infinite-mage~chapter-165",
+      "number": 165,
+      "posted": 1776816000
+    },
+    {
+      "ref": "infinite-mage~chapter-166",
+      "number": 166,
+      "posted": 1777420800
+    },
+    {
+      "ref": "infinite-mage~chapter-167",
+      "number": 167,
+      "posted": 1778025600
+    },
+    {
+      "ref": "infinite-mage~chapter-168",
+      "number": 168,
+      "posted": 1778630400
+    },
+    {
+      "ref": "infinite-mage~chapter-169",
+      "number": 169,
+      "posted": 1779235200
+    },
+    {
+      "ref": "infinite-mage~chapter-170",
+      "number": 170,
+      "posted": 1779840000
+    },
+    {
+      "ref": "infinite-mage~chapter-171",
+      "number": 171,
+      "posted": 1780444800
+    },
+    {
+      "ref": "infinite-mage~chapter-172",
+      "number": 172,
+      "posted": 1781049600
+    },
+    {
+      "ref": "infinite-mage~chapter-173",
+      "number": 173,
+      "posted": 1781654400
+    },
+    {
+      "ref": "infinite-mage~chapter-174",
+      "number": 174,
+      "posted": 1782259200
+    },
+    {
+      "ref": "infinite-mage~chapter-175",
+      "number": 175,
+      "posted": 1782864000
+    },
+    {
+      "ref": "infinite-mage~chapter-176",
+      "number": 176,
+      "posted": 1783468800
+    },
+    {
+      "ref": "infinite-mage~chapter-177",
+      "number": 177,
+      "posted": 1784073600
+    },
+    {
+      "ref": "infinite-mage~chapter-178",
+      "number": 178,
+      "posted": 1784678400
+    },
+    {
+      "ref": "infinite-mage~chapter-179",
+      "number": 179,
+      "posted": 1785283200
+    },
+    {
+      "ref": "infinite-mage~chapter-180",
+      "number": 180,
+      "posted": 1785888000
+    },
+    {
+      "ref": "infinite-mage~chapter-181",
+      "number": 181,
+      "posted": 1786492800
+    },
+    {
+      "ref": "infinite-mage~chapter-182",
+      "number": 182,
+      "posted": 1787097600
+    },
+    {
+      "ref": "infinite-mage~chapter-183",
+      "number": 183,
+      "posted": 1787702400
+    },
+    {
+      "ref": "infinite-mage~chapter-184",
+      "number": 184,
+      "posted": 1788307200
+    },
+    {
+      "ref": "infinite-mage~chapter-185",
+      "number": 185,
+      "posted": 1788912000
+    },
+    {
+      "ref": "infinite-mage~chapter-186",
+      "number": 186,
+      "posted": 1789516800
+    },
+    {
+      "ref": "infinite-mage~chapter-187",
+      "number": 187,
+      "posted": 1790121600
+    },
+    {
+      "ref": "infinite-mage~chapter-188",
+      "number": 188,
+      "posted": 1790726400
+    },
+    {
+      "ref": "infinite-mage~chapter-189",
+      "number": 189,
+      "posted": 1791331200
+    },
+    {
+      "ref": "infinite-mage~chapter-190",
+      "number": 190,
+      "posted": 1791936000
+    },
+    {
+      "ref": "infinite-mage~chapter-191",
+      "number": 191,
+      "posted": 1792627200
+    },
+    {
+      "ref": "infinite-mage~chapter-192",
+      "number": 192,
+      "posted": 1793145600
+    },
+    {
+      "ref": "infinite-mage~chapter-193",
+      "number": 193,
+      "posted": 1794355200
+    },
+    {
+      "ref": "infinite-mage~chapter-194",
+      "number": 194,
+      "posted": 1794960000
+    },
+    {
+      "ref": "infinite-mage~chapter-195",
+      "number": 195,
+      "posted": 1795651200
+    },
+    {
+      "ref": "infinite-mage~chapter-196",
+      "number": 196,
+      "posted": 1796256000
+    },
+    {
+      "ref": "infinite-mage~chapter-197",
+      "number": 197,
+      "posted": 1796860800
+    },
+    {
+      "ref": "infinite-mage~chapter-198",
+      "number": 198,
+      "posted": 1797465600
+    },
+    {
+      "ref": "infinite-mage~chapter-199",
+      "number": 199,
+      "posted": 1798044300
+    }
+  ],
+  "extra": {
+    "kind": "title",
+    "titleKey": "infinite-mage",
+    "series": {
+      "key": "infinite-mage",
+      "title": "Infinite Mage",
+      "alternative": "Infinite Mage",
+      "authors": [
+        "Kim Chiwoo"
+      ],
+      "artists": [
+        "Redice Studio"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "type": "Manhwa",
+      "status": "OnGoing",
+      "year": 2022,
+      "cover": "https://www.toongod.org/wp-content/uploads/2022/12/Infinite-Mage.jpg",
+      "description": "This is the tale of a boy dreaming about infinity as a human!\n\nFound abandoned in a stable, Shirone is the son of a hunter—and a peasant through and through.\nDespite hardships, he’s a genius that manages to learn to read by himself and becomes obsessed with it.\n\nBrimming with genius talent, he goes to the city with his father, where he learns about magic—\nbeginning his journey as an explosive rising star!",
+      "chapters": 201
+    }
+  }
+}

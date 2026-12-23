@@ -1,0 +1,25 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "people": [
+        {
+          "name": "Redice Studio",
+          "role": "art"
+        }
+      ]
+    }
+  ],
+  "asks": [
+    "get-www-toongod-org-5db0508b"
+  ],
+  "proves": [
+    "S3.5"
+  ],
+  "needs": [
+    "check"
+  ],
+  "gives": "search-artist.answer.json"
+}

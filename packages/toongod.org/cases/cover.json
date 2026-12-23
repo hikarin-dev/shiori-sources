@@ -1,0 +1,10 @@
+{
+  "call": "cover",
+  "args": [
+    "https://www.toongod.org/wp-content/uploads/2022/12/Infinite-Mage.jpg"
+  ],
+  "asks": [
+    "get-www-toongod-org-wp-content-uploads-2022-12-Infinite-Mage-jpg-5f830de6"
+  ],
+  "gives": "cover.answer.json"
+}

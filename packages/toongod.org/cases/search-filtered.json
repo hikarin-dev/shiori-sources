@@ -1,0 +1,24 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "filters": {
+        "content": "none",
+        "year": "2023"
+      },
+      "sort": "rated"
+    }
+  ],
+  "asks": [
+    "get-www-toongod-org-e1210a7c"
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "needs": [
+    "check"
+  ],
+  "gives": "search-filtered.answer.json"
+}

@@ -1,0 +1,647 @@
+{
+  "items": [
+    {
+      "ref": "the-regressed-mercenarys-machinations",
+      "title": "The Regressed Mercenary’s Machinations",
+      "cover": "https://www.toongod.org/wp-content/uploads/2024/09/The-Regressed-Mercenarys-Machinations.jpg",
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "score": 4.7
+      }
+    },
+    {
+      "ref": "infinite-mage",
+      "title": "Infinite Mage",
+      "cover": "https://www.toongod.org/wp-content/uploads/2022/12/Infinite-Mage.jpg",
+      "people": [
+        {
+          "name": "Kim Chiwoo",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Redice Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "supernatural"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2022
+      },
+      "stats": {
+        "score": 4.5
+      }
+    },
+    {
+      "ref": "the-ultimate-shut-in",
+      "title": "The Ultimate Shut-In",
+      "cover": "https://www.toongod.org/wp-content/uploads/2024/11/The-Ultimate-Shut-In.jpg",
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "score": 4.4
+      }
+    },
+    {
+      "ref": "the-regressed-son-of-a-duke-is-an-assassin",
+      "title": "The Regressed Son of a Duke is an Assassin",
+      "altTitles": [
+        {
+          "text": "회귀한 공작가의 막내도련님은 암살자"
+        },
+        {
+          "text": "The Regressed Youngest Son of the Duke is an Assassin"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2024/02/The-Regressed-Son-of-a-Duke-is-an-Assassin.jpg",
+      "people": [
+        {
+          "name": "Redice Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "score": 4.5
+      }
+    },
+    {
+      "ref": "the-heavenly-demon-wants-a-quiet-life",
+      "title": "The Heavenly Demon Wants a Quiet Life",
+      "cover": "https://www.toongod.org/wp-content/uploads/2024/11/The-Heavenly-Demon-Wants-a-Quiet-Life.jpg",
+      "people": [
+        {
+          "name": "JH Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "martial arts"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "score": 4.5
+      }
+    },
+    {
+      "ref": "absolute-regression",
+      "title": "Absolute Regression",
+      "cover": "https://www.toongod.org/wp-content/uploads/2024/07/Absolute-Regression.jpg",
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "martial arts"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "score": 4.7
+      }
+    },
+    {
+      "ref": "the-wandering-knights-survival-manual",
+      "title": "The Wandering Knight’s Survival Manual",
+      "cover": "https://www.toongod.org/wp-content/uploads/2025/11/The-Wandering-Knights-Survival-Manual.jpg",
+      "people": [
+        {
+          "name": "Redice Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "stats": {
+        "score": 4.6
+      }
+    },
+    {
+      "ref": "the-player-hides-his-past",
+      "title": "The Player Hides His Past",
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/06/The-Player-Hides-His-Past.jpg",
+      "people": [
+        {
+          "name": "MIDNIGHT Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 4.3
+      }
+    },
+    {
+      "ref": "the-world-after-the-end-manhwa",
+      "title": "The World After The End",
+      "altTitles": [
+        {
+          "text": "The World After the Fall"
+        },
+        {
+          "text": "멸망 이후의 세계"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2022/02/The-World-After-The-End-Manhwa-Free.jpg",
+      "people": [
+        {
+          "name": "S-Cynaan",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Sing Shong",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Undead Potato",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "completed",
+      "years": {
+        "start": 2022
+      },
+      "stats": {
+        "score": 4.5
+      }
+    },
+    {
+      "ref": "genius-martial-arts-trainer",
+      "title": "Genius Martial Arts Trainer",
+      "cover": "https://www.toongod.org/wp-content/uploads/2024/05/Genius-Martial-Arts-Trainer.jpg",
+      "people": [
+        {
+          "name": "MIDNIGHT Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "martial arts"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "score": 4.4
+      }
+    },
+    {
+      "ref": "regressor-of-the-fallen-family",
+      "title": "Regressor of the Fallen family",
+      "cover": "https://www.toongod.org/wp-content/uploads/2024/01/Regressor-of-the-Fallen-family.jpg",
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "stats": {
+        "score": 4.4
+      }
+    },
+    {
+      "ref": "the-shepherd-wizard",
+      "title": "The Shepherd Wizard",
+      "cover": "https://www.toongod.org/wp-content/uploads/2026/02/The-Shepherd-Wizard.jpg",
+      "people": [
+        {
+          "name": "Yu",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "stats": {
+        "score": 4.7
+      }
+    },
+    {
+      "ref": "the-heavenly-demon-cant-live-a-normal-life",
+      "title": "The Heavenly Demon Can’t Live a Normal Life",
+      "altTitles": [
+        {
+          "text": "천마는 평범하게 살 수 없다"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2021/06/the-heavenly-demon-cant-live-a-normal-life-manhwa-free-webtoon-toongod-com.jpg",
+      "people": [
+        {
+          "name": "San Cheon",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "ZAINO",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Altoran",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2021
+      },
+      "stats": {
+        "score": 4.6
+      }
+    },
+    {
+      "ref": "return-of-the-apocalypse-class-death-knight",
+      "title": "Return of the Apocalypse-Class Death Knight",
+      "cover": "https://www.toongod.org/wp-content/uploads/2025/07/Return-of-the-Apocalypse-Class-Death-Knight.jpg",
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "stats": {
+        "score": 3.9
+      }
+    },
+    {
+      "ref": "myst-might-mayhem",
+      "title": "Myst, Might, Mayhem",
+      "cover": "https://www.toongod.org/wp-content/uploads/2024/03/Myst-Might-Mayhem.jpg",
+      "people": [
+        {
+          "name": "Hanjoong Wolya",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Redice Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "martial arts"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "stats": {
+        "score": 4.8
+      }
+    },
+    {
+      "ref": "chronicles-of-the-lazy-sovereign",
+      "title": "Chronicles of the Lazy Sovereign",
+      "cover": "https://www.toongod.org/wp-content/uploads/2025/07/Chronicles-of-the-Lazy-Sovereign.jpg",
+      "people": [
+        {
+          "name": "dirge",
+          "roles": [
+            "author"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "martial arts"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "stats": {
+        "score": 4.4
+      }
+    },
+    {
+      "ref": "talent-swallowing-magician-manhwa-250422",
+      "title": "Talent-Swallowing Magician",
+      "altTitles": [
+        {
+          "text": "Talent Eating Magician"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2021/12/Talent-Swallowing-Magician-Manhwa-ToonGod.jpg",
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2021
+      },
+      "stats": {
+        "score": 4.3
+      }
+    },
+    {
+      "ref": "a-wimps-strategy-guide-to-conquer-the-tower",
+      "title": "A Wimp’s Strategy Guide to Conquer the Tower",
+      "cover": "https://www.toongod.org/wp-content/uploads/2025/12/A-Wimps-Strategy-Guide-to-Conquer-the-Tower.jpg",
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "stats": {
+        "score": 4.6
+      }
+    }
+  ],
+  "next": 2
+}

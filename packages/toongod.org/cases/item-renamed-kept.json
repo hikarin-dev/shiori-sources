@@ -1,0 +1,35 @@
+{
+  "call": "item",
+  "args": [
+    "secret-class~chapter-1",
+    {
+      "kind": "chapter",
+      "titleKey": "secret-class",
+      "chapter": {
+        "ref": "secret-class~chapter-1",
+        "slug": "chapter-1",
+        "name": "Chapter 1",
+        "number": 1
+      },
+      "pages": [],
+      "series": {
+        "key": "secret-class",
+        "title": "Secret Class",
+        "authors": [],
+        "artists": [],
+        "genres": []
+      }
+    }
+  ],
+  "asks": [
+    "get-www-toongod-org-webtoon-secret-class-2221fefb",
+    "get-www-toongod-org-webtoon-secret-class-manhwa-aa0bbc-2b77c14f"
+  ],
+  "proves": [
+    "S9.2"
+  ],
+  "needs": [
+    "check"
+  ],
+  "gives": "item-renamed-kept.answer.json"
+}

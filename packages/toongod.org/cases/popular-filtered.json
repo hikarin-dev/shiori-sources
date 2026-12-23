@@ -1,0 +1,28 @@
+{
+  "call": "list",
+  "args": [
+    "popular",
+    null,
+    {
+      "filters": {
+        "genre": [
+          "action",
+          "romance"
+        ],
+        "status": [
+          "completed"
+        ]
+      }
+    }
+  ],
+  "asks": [
+    "get-www-toongod-org-7e11f571"
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "needs": [
+    "check"
+  ],
+  "gives": "popular-filtered.answer.json"
+}

@@ -1,0 +1,27 @@
+{
+  "address": "https://www.toongod.org/webtoon/?m_orderby=latest",
+  "keep": [
+    "a[href*='/webtoon/']"
+  ],
+  "gives": {
+    "open": null,
+    "pages": [],
+    "listed": [
+      {
+        "ref": "the-regressed-mercenarys-machinations",
+        "title": "The Regressed Mercenary’s Machinations",
+        "cover": "https://www.toongod.org/wp-content/uploads/2024/09/The-Regressed-Mercenarys-Machinations-350x476.jpg"
+      },
+      {
+        "ref": "infinite-mage",
+        "title": "Infinite Mage",
+        "cover": "https://www.toongod.org/wp-content/uploads/2022/12/Infinite-Mage-350x476.jpg"
+      },
+      {
+        "ref": "the-ultimate-shut-in",
+        "title": "The Ultimate Shut-In",
+        "cover": "https://www.toongod.org/wp-content/uploads/2024/11/The-Ultimate-Shut-In-350x476.jpg"
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "call": "item",
+  "args": [
+    "no-such-series-on-this-site"
+  ],
+  "asks": [
+    "get-www-toongod-org-webtoon-no-such-series-on-this-site-4bbb36fa"
+  ],
+  "needs": [
+    "check"
+  ],
+  "throws": "not-found"
+}

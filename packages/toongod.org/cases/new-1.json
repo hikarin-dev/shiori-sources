@@ -1,0 +1,14 @@
+{
+  "call": "list",
+  "args": [
+    "new",
+    null
+  ],
+  "asks": [
+    "get-www-toongod-org-84fcd55a"
+  ],
+  "needs": [
+    "check"
+  ],
+  "gives": "new-1.answer.json"
+}

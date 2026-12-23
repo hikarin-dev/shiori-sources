@@ -1,0 +1,17 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "sort": "trending"
+    }
+  ],
+  "asks": [
+    "get-www-toongod-org-33d25f44"
+  ],
+  "needs": [
+    "check"
+  ],
+  "gives": "search-sorted-trending.answer.json"
+}

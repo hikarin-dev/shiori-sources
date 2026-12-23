@@ -1,0 +1,26 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://i.tngcdn.com/manga_63af0f930d930/3e143f8557af314de936b46c4dd8eb27/infinite-mage-2-1.jpg",
+    "headers": {
+      "referer": "https://www.toongod.org/"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://i.tngcdn.com/manga_63af0f930d930/3e143f8557af314de936b46c4dd8eb27/infinite-mage-2-1.jpg",
+    "headers": {
+      "content-type": "image/jpeg",
+      "content-length": "23",
+      "last-modified": "Sun, 10 Aug 2025 01:22:38 GMT"
+    },
+    "picture": {
+      "type": "image/jpeg",
+      "size": 23,
+      "sha256": "b5bb2007b1aa3711be7a5e56e8a985d91cb3c5104b819f96ac39c846d6d659dc",
+      "width": 1200,
+      "height": 800
+    }
+  },
+  "at": "2026-12-23T17:23:10.045Z"
+}

@@ -1,0 +1,26 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "Martial Arts"
+        }
+      ],
+      "sort": "title"
+    }
+  ],
+  "asks": [
+    "get-www-toongod-org-b89e3b7c"
+  ],
+  "proves": [
+    "S3.5"
+  ],
+  "needs": [
+    "check"
+  ],
+  "gives": "search-tags.answer.json"
+}

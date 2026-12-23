@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://www.toongod.org/?s=&post_type=wp-manga&genre%5B%5D=action&genre%5B%5D=romance&op=1&status%5B%5D=end&m_orderby=views",
+    "headers": {
+      "referer": "https://www.toongod.org/",
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://www.toongod.org/?s=&post_type=wp-manga&genre%5B%5D=action&genre%5B%5D=romance&op=1&status%5B%5D=end&m_orderby=views",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "174375"
+    },
+    "body": "get-www-toongod-org-7e11f571.html"
+  },
+  "at": "2026-12-23T17:23:13.224Z"
+}

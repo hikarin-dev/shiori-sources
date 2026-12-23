@@ -1,0 +1,17 @@
+{
+  "call": "list",
+  "args": [
+    "latest",
+    2
+  ],
+  "asks": [
+    "get-www-toongod-org-page-2-7d3cacb3"
+  ],
+  "proves": [
+    "S3.1"
+  ],
+  "needs": [
+    "check"
+  ],
+  "gives": "latest-2.answer.json"
+}
