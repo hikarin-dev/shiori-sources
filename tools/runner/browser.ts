@@ -16,8 +16,8 @@ import { needsOf, signed, type Manifest } from '../host.ts';
 import { GIVES } from '../../../desktop/source-library/packages.ts';
 
 const EXTENSION = join(import.meta.dirname, 'browser');
-/** How long a site's check has to pass by itself. */
-const PASSES = 40_000;
+/** How long a site's check has to pass by itself, and how often the site is asked whether it has. */
+const PASSES = 40_000, ASKS = 4000;
 
 /** The browser this host is, where one is installed here. */
 export const browserHere = (): string | null => [process.env.SOURCES_BROWSER,
@@ -152,14 +152,16 @@ async function host({ manifest, allowed, reached, call, gone, close }: { manifes
     async pass(name) {
       const { url } = manifest.pages!.find((p) => p.name === name)!, id = await framed(url);
       try {
-        // (Asked each time the frame has loaded: the check's own page first, then the site's, once it passed.)
-        for (let seen = 0, until = Date.now() + PASSES; Date.now() < until; await wait(300)) {
+        // (Asked when the frame has loaded, the check's own page first, then every few seconds: the site's page may never
+        // end loading, for one picture of its that doesn't come.)
+        for (let seen = 0, asked = Date.now(), until = asked + PASSES; Date.now() < until; await wait(300)) {
           await count();
           if (left <= 0) throw new Error('the budget of live requests is spent');
           const loads = await said(`loads(${id})`);
-          if (loads === seen) continue;
+          if (loads === seen && Date.now() < asked + ASKS) continue;
           seen = loads;
           if (!await checked(url)) return { ok: true, value: null };
+          asked = Date.now();
         }
         return { ok: false, code: 'check', message: 'the site\'s check didn\'t pass by itself', page: url };
       } finally { await counted(said(`close(${id})`)); }

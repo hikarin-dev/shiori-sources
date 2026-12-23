@@ -60,7 +60,9 @@ export async function standInSite() {
     if (host === 'www.example.org' && state.checked && (path === '/check' || path.startsWith('/pages/')) && !/(?:^|; )passed=1/.test(req.headers.cookie ?? '')) {
       res.writeHead(403, { 'content-type': 'text/html', 'x-frame-options': 'DENY' }).end(`<!doctype html><title>Just checking</title><script>setTimeout(async () => { if (!(await fetch('/check/verify', { method: 'POST' })).ok) return; document.cookie = 'passed=1; Path=/; Secure; SameSite=None; Partitioned; Max-Age=3600'; location.reload(); }, 300)</script>`);
     } else if (path === '/check/verify') res.writeHead(req.headers.origin === 'https://www.example.org' && req.headers.referer === 'https://www.example.org/check' ? 200 : 403).end();
-    else if (host === 'www.example.org' && path === '/check') res.writeHead(200, { 'content-type': 'text/html' }).end('<!doctype html><title>Passed</title>');
+    else if (host === 'www.example.org' && path === '/check') res.writeHead(200, { 'content-type': 'text/html' }).end('<!doctype html><title>Passed</title><img src="/check/never">');
+    // (A picture of the page's that never comes, so the page never ends loading.)
+    else if (path === '/check/never') return;
     else if (host === 'www.example.org' && path === '/reader') res.writeHead(200, { 'content-type': 'text/html' }).end(page);
     else if (host === 'www.example.org' && (path === '/sign-in' || path === '/sign-in?visit')) {
       // Signing in sets a member's cookie for 30 days, or, asked with ?visit, gives the visitor's own a member's value (kept
