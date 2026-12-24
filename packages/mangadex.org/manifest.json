@@ -158,19 +158,51 @@
     "sorts": [
       "latest",
       {
+        "id": "latest-last",
+        "name": "Oldest upload"
+      },
+      {
         "id": "relevance",
         "name": "Best match"
       },
       "popular",
+      {
+        "id": "popular-last",
+        "name": "Fewest follows"
+      },
+      {
+        "id": "rated",
+        "name": "Highest rated"
+      },
+      {
+        "id": "rated-last",
+        "name": "Lowest rated"
+      },
       "new",
       {
+        "id": "new-last",
+        "name": "Oldest added"
+      },
+      {
         "id": "title",
-        "name": "Title"
+        "name": "Title, A to Z"
+      },
+      {
+        "id": "title-desc",
+        "name": "Title, Z to A"
       },
       {
         "id": "year",
-        "name": "Year"
+        "name": "Year, newest first"
+      },
+      {
+        "id": "year-last",
+        "name": "Year, oldest first"
       }
+    ],
+    "people": [
+      "story",
+      "art"
     ]
   },
   "filters": [
@@ -219,6 +251,90 @@
           "name": "Pornographic"
         }
       ]
+    },
+    {
+      "id": "demographic",
+      "name": "Demographic",
+      "kind": "many",
+      "options": [
+        {
+          "id": "shounen",
+          "name": "Shounen"
+        },
+        {
+          "id": "shoujo",
+          "name": "Shoujo"
+        },
+        {
+          "id": "seinen",
+          "name": "Seinen"
+        },
+        {
+          "id": "josei",
+          "name": "Josei"
+        },
+        {
+          "id": "none",
+          "name": "None"
+        }
+      ]
+    },
+    {
+      "id": "original",
+      "name": "Original language",
+      "kind": "many",
+      "options": [
+        {
+          "id": "ja",
+          "name": "Japanese"
+        },
+        {
+          "id": "ko",
+          "name": "Korean"
+        },
+        {
+          "id": "zh",
+          "name": "Chinese"
+        },
+        {
+          "id": "en",
+          "name": "English"
+        },
+        {
+          "id": "fr",
+          "name": "French"
+        },
+        {
+          "id": "es",
+          "name": "Spanish"
+        },
+        {
+          "id": "de",
+          "name": "German"
+        },
+        {
+          "id": "id",
+          "name": "Indonesian"
+        },
+        {
+          "id": "th",
+          "name": "Thai"
+        },
+        {
+          "id": "vi",
+          "name": "Vietnamese"
+        }
+      ]
+    },
+    {
+      "id": "year",
+      "name": "Year",
+      "kind": "text"
+    },
+    {
+      "id": "exclude",
+      "name": "Leave out tags (by commas)",
+      "kind": "text"
     }
   ],
   "details": "inline",

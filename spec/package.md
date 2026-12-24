@@ -14,8 +14,25 @@ One folder, `packages/<id>/`, written by an author:
 | `page.ts` | Functions that run inside the site's own page ([requests.md](requests.md), Site pages) | only for a source that declares `pages` with `run` |
 | `capture.ts` | What the site's own pages show, as a person browses them ([capture.md](capture.md)) | wherever the site has a reader or lists worth reading |
 | `cases/` | The source's own cases ([tester.md](tester.md)) | always |
+| `options.json` | Every order and filter the site's own search and lists offer, each by what the source has of it (below) | always |
 | `NOTES.md` | What was learned about the site: the references read, with their addresses, and what's odd | always |
 | `live.json` | The record of the last run against the real site ([tester.md](tester.md)) | before its first release |
+
+**`options.json`** is for `check` alone, and isn't published. It's written from the site's own search
+page and lists, opened and read, not from its API's documentation, which often takes fewer:
+
+```json
+{
+  "seen": ["https://example.org/search"],
+  "orders": { "Most viewed": "popular", "Random": { "left": "it has no parts that move on" } },
+  "filters": { "Genres": "genre", "Author": "people", "Uploader": { "left": "why" } },
+  "lists": { "featured": "why the site's search can't be in this list's order" }
+}
+```
+
+Each is named as the site names it, with the id of the manifest's sort or filter (or `tags`,
+`people`, `languages` of its `search`, or `setting:<id>`). `lists` is for a list that isn't an order
+of the search too. `check` fails what's missing on either side (S3.4).
 
 **Code is written in TypeScript,** against the library's own types: the model, the manifest and
 the handles are the same declarations the library reads answers with. So a source that answers

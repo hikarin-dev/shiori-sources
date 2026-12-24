@@ -1,7 +1,8 @@
-// koakuma.moe: Koakuma's galleries, one work each. Its lists and its search are the site's own documented API
+// koakuma.moe: Koakuma's galleries, one work each. Its lists are the site's own documented API
 // (`/api/v1/openapi.yaml`), which gives a signed-out request a gallery's title, cover, category, language and pages;
-// its tags, people and pages' thumbnails are on the gallery's own page (`/g/{id}`), and its pictures' addresses in
-// the reader (`/g/{id}/read/1`).
+// its search is the site's own search page (`/browse`), which has every order and filter where the API takes words in
+// two orders alone; its tags, people and pages' thumbnails are on the gallery's own page (`/g/{id}`), and its pictures'
+// addresses in the reader (`/g/{id}/read/1`).
 import {
   absolute, all, attr, category, compact, defineSource, fail, filled, first, keptPage, languageCode, namespaced, parse, people, seconds, text,
   type Derived, type How, type Item, type Json, type Page, type Part, type Read, type Tag, type TagKind,
@@ -17,6 +18,13 @@ const BITS: Record<string, number> = { manga: 1, doujinshi: 2, artistcg: 4, nonh
 const KINDS = ['doujinshi', 'manga', 'artist cg', 'cosplay'];
 // The popular lists' windows (`filter[window]`), by the lists' ids.
 const WINDOWS: Record<string, string> = { popular: 'week', 'popular-day': 'day', 'popular-month': 'month', 'popular-halfyear': 'halfyear', 'popular-year': 'year' };
+// The search page's orders (`sort`), by the search's.
+const ORDERS: Record<string, string> = {
+  relevance: 'best', latest: 'newest', oldest: 'oldest', views: 'views', favourites: 'favorites', rated: 'rating', pages: 'pages', title: 'title', 'title-desc': 'title-desc',
+};
+// The site's three collections, each a bit of `part`; and what its search page shows alone (`only`) or hides (`hide`).
+const COLLECTIONS: Record<string, number> = { koharu: 1, sukebe: 2, koakuma: 4 };
+const ONLY: Record<string, string> = { expunged: 'expunged', removed: 'source_removed', torrent: 'torrent' };
 // The model's kinds of tag as the site's namespaces, for a search.
 const SEARCHED: Partial<Record<TagKind, string>> = {
   tag: 'tag', 'tag:female': 'female', 'tag:male': 'male', 'tag:mixed': 'mixed', parody: 'parody', character: 'character', group: 'group', cosplayer: 'cosplayer', other: 'other',
@@ -60,7 +68,19 @@ function cardOf(entry: unknown): Item[] {
   })];
 }
 
-/** A gallery's page read: what this source keeps of it, and its pages' thumbnails, which aren't kept. */
+/** One gallery of the search page's as a card. */
+function foundOf(card: Element): Item[] {
+  const link = first(card, 'h2 a[href^="/g/"]'), ref = idIn(attr(link, 'href')), title = text(link?.textContent);
+  if (!ref || !title) return [];
+  const pages = whole(all(card, 'span').map((el) => /^([\d,]+) pages?$/.exec(text(el.textContent) ?? '')?.[1]).find(Boolean)?.replace(/,/g, ''));
+  return [compact<Item>({
+    ref, title, cover: absolute(attr(first(card, 'figure img'), 'src'), HOME),
+    category: category(text(first(card, 'a[href^="/categories/"]')?.textContent), KINDS),
+    posted: seconds(attr(first(card, 'time[datetime]'), 'datetime')), counts: pages ? { pages } : undefined,
+  })];
+}
+
+/** A gallery's page read: what this source keeps of it, and the thumbnails on it (a part of its pages'), which aren't kept. */
 function galleryOf(ref: string, html: string): { kept: Obj; thumbs: { page: number; picture: string }[] } {
   const doc = parse(html), head = first(doc, '#gallery-head');
   const title = text(first(doc, '#gallery-title')?.textContent);
@@ -100,21 +120,44 @@ function wordsOf(query: string, how?: How): string {
 const refOf = (ref: string) => (/^\d+$/.test(ref) ? ref : fail('not-found', 'a gallery\'s ref is its number'));
 
 export default defineSource((h) => {
-  /** One part of the API's galleries. */
+  const chosen = (how: How | undefined, id: string): string[] => { const v = how?.filters?.[id]; return Array.isArray(v) ? v.map(String) : []; };
+  const bitsOf = (ids: string[], bits: Record<string, number>) => ids.reduce((sum, id) => sum | (bits[id] ?? 0), 0);
+  // (`none`: a gallery with no text, which has a code of its own there.)
+  const languagesOf = (how?: How) => [...(how?.language ? [how.language] : []), ...chosen(how, 'language').map((l) => (l === 'none' ? 'zxx' : l))].join(',');
+  const partOf = (next: Json) => (typeof next === 'number' && Number.isInteger(next) && next > 1 ? next : 1);
+
+  /** One part of a list: the API's galleries. */
   const galleries = async (params: Record<string, string>, next: Json, how?: How): Promise<Part<Item>> => {
-    const page = typeof next === 'number' && Number.isInteger(next) && next > 1 ? next : 1, url = new URL(API);
+    const page = partOf(next), url = new URL(API);
     for (const [name, value] of Object.entries(params)) url.searchParams.set(name, value);
-    const chosen = how?.filters?.category;
-    const bits = (Array.isArray(chosen) ? chosen : []).reduce((sum: number, c) => sum | (BITS[String(c)] ?? 0), 0);
-    if (bits) url.searchParams.set('filter[cat]', String(bits));
-    const language = how?.language ?? how?.filters?.language;
-    if (typeof language === 'string' && language !== 'any') url.searchParams.set('filter[lang]', language);
+    const cat = bitsOf(chosen(how, 'category'), BITS), part = bitsOf(chosen(how, 'collection'), COLLECTIONS), lang = languagesOf(how);
+    if (cat) url.searchParams.set('filter[cat]', String(cat));
+    if (part) url.searchParams.set('filter[part]', String(part));
+    if (lang) url.searchParams.set('filter[lang]', lang);
     url.searchParams.set('page[number]', String(page));
     url.searchParams.set('page[size]', String(PART));
     const { json } = await h.fetch(url.href, { as: 'json', headers: { accept: 'application/vnd.api+json' } });
     if (!isObj(json) || !Array.isArray(json.data)) return fail('changed', 'the API\'s list has no galleries');
     const total = isObj(json.meta) && isObj(json.meta.page) ? whole(json.meta.page.total) ?? 0 : 0;
     return { items: json.data.flatMap(cardOf), next: page * PART < total && page < LAST ? page + 1 : null };
+  };
+  /** One part of a search: the site's own search page, asked as its form asks. */
+  const found = async (query: string, next: Json, how?: How): Promise<Part<Item>> => {
+    const page = partOf(next), url = new URL(`${HOME}/browse`), words = wordsOf(query, how);
+    const cat = bitsOf(chosen(how, 'category'), BITS), part = bitsOf(chosen(how, 'collection'), COLLECTIONS), lang = languagesOf(how);
+    url.searchParams.set('q', words);
+    // (With no words nothing matches better than another: the site's own order is the newest.)
+    url.searchParams.set('sort', ORDERS[how?.sort === 'relevance' && !words ? 'latest' : how?.sort ?? (words ? 'relevance' : 'latest')] ?? 'newest');
+    if (cat) url.searchParams.set('cat', String(cat));
+    if (part) url.searchParams.set('part', String(part));
+    if (lang) url.searchParams.set('lang', lang);
+    for (const id of chosen(how, 'only')) if (ONLY[id]) url.searchParams.append('only', ONLY[id]);
+    for (const id of chosen(how, 'hide')) url.searchParams.append('hide', id);
+    if (page > 1) url.searchParams.set('page', String(page));
+    const doc = parse((await h.fetch(url.href)).text ?? ''), cards = all(doc, 'article[data-gallery-card]');
+    // (Its page for nothing found has its search still, and no gallery.)
+    if (!cards.length && !first(doc, 'form[action="/browse"]')) return fail('changed', 'the search page isn\'t as expected');
+    return { items: cards.flatMap(foundOf), next: cards.length && first(doc, 'a[rel~="next"][href*="page="]') ? page + 1 : null };
   };
   /** A gallery's page, kept a while: its card, the gallery opened and its thumbnails ask it once. A gallery the site hasn't
    *  is its 404. */
@@ -123,15 +166,12 @@ export default defineSource((h) => {
   return {
     list: async (kind, next, how) =>
       galleries(WINDOWS[kind] ? { sort: '-popularity', 'filter[window]': WINDOWS[kind] } : { sort: '-published_at' }, next, how),
-    search: async (query, next, how) => {
-      const words = wordsOf(query, how);
-      return galleries({ ...(words ? { 'filter[q]': words } : {}), ...(how?.sort === 'latest' || !words ? { sort: '-published_at' } : {}) }, next, how);
-    },
+    search: async (query, next, how) => found(query, next, how),
 
-    // The API gives a signed-out request no tags: they're on each card's own page.
+    // No list says a gallery's tags, nor the search page its language: they're on each card's own page.
     detailsOf: (cards) => filled(cards, async ({ ref }) => {
-      const { people: by, tags, altTitles } = derivedOf((await gallery(ref)).kept);
-      return compact({ people: by, tags, altTitles });
+      const { people: by, tags, altTitles, language } = derivedOf((await gallery(ref)).kept);
+      return compact({ people: by, tags, altTitles, language });
     }),
 
     item: async (ref) => {
@@ -149,7 +189,12 @@ export default defineSource((h) => {
       return pages.length ? pages : fail('changed', 'the reader lists no page');
     },
 
-    thumbs: async (ref) => ({ items: (await gallery(ref)).thumbs, next: null }),
+    // A gallery's page shows its first pages' thumbnails (24), and each further page of it the next ones.
+    thumbs: async (ref, next) => {
+      const page = partOf(next);
+      const { kept, thumbs } = page === 1 ? await gallery(ref) : galleryOf(ref, (await h.fetch(`${HOME}/g/${refOf(ref)}?page=${page}`)).text ?? '');
+      return { items: thumbs, next: thumbs.length && thumbs.at(-1)!.page < (whole(kept.pages) ?? 0) ? page + 1 : null };
+    },
 
     derive: (had) => {
       if (!isObj(had)) return null;

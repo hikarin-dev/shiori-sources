@@ -1,0 +1,18 @@
+{
+  "call": "search",
+  "args": [
+    "pokemon",
+    null,
+    {
+      "filters": {
+        "torrent": true,
+        "pages-most": "60"
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [],
+  "gives": "search-torrent.answer.json"
+}

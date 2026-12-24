@@ -24,7 +24,7 @@ const LINKS: Record<string, string> = { mal: 'MyAnimeList', al: 'AniList', mu: '
 const ORDERS: Record<string, [string, 'asc' | 'desc']> = {
   relevance: ['relevance', 'desc'], latest: ['chapter_updated_at', 'desc'], popular: ['views_30d', 'desc'],
   'popular-week': ['views_7d', 'desc'], 'popular-all': ['views_total', 'desc'], trending: ['trending', 'desc'],
-  new: ['created_at', 'desc'], rated: ['score', 'desc'], followed: ['follows_total', 'desc'], title: ['title', 'asc'],
+  new: ['created_at', 'desc'], rated: ['score', 'desc'], rank: ['rank', 'asc'], followed: ['follows_total', 'desc'], title: ['title', 'asc'],
   year: ['year', 'desc'],
 };
 const LISTS = new Set(['latest', 'popular', 'popular-week', 'popular-all', 'trending', 'new']);
@@ -330,6 +330,9 @@ export default defineSource((h) => {
     const year = num(how?.filters?.year), least = num(how?.filters?.chapters);
     if (year && Number.isInteger(year)) params.year_from = year;
     if (least && Number.isInteger(least)) params.min_chap = least;
+    const until = num(how?.filters?.['year-to']), most = num(how?.filters?.['chapters-most']);
+    if (until && Number.isInteger(until)) params.year_to = until;
+    if (most && Number.isInteger(most)) params.max_chap = most;
     for (const t of how?.tags ?? []) {
       const name = optionId(t.name);
       const id = t.kind === 'genre' || t.kind === 'format' ? ALL_GENRES[name] : t.kind === 'theme' ? THEMES[name]
@@ -342,9 +345,10 @@ export default defineSource((h) => {
       if (id === undefined) return { items: [], next: null };
       add(p.role === 'art' ? 'artists' : 'authors', id);
     }
-    // As the site's own page asks: every genre chosen, not any.
-    if (asList(params.genres_in).length > 1 || asList(params.genres_ex).length) params.genres_mode = 'and';
-    if (asList(params.theme_ids).length > 1) params.theme_mode = 'and';
+    // As the site's own page asks: every genre and theme chosen, or any of them where the person says so.
+    const mode = how?.filters?.any === true ? 'or' : 'and';
+    if (asList(params.genres_in).length > 1 || asList(params.genres_ex).length) params.genres_mode = mode;
+    if (asList(params.theme_ids).length > 1) params.theme_mode = mode;
     // (Relevance ranks words: with none, the site's own order is the latest.)
     const sort = how?.sort && ORDERS[how.sort] ? how.sort : kind ?? (words ? 'relevance' : 'latest');
     const order = ORDERS[sort === 'relevance' && !words ? 'latest' : sort]!;

@@ -1,0 +1,27 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "filters": {
+        "genre": [
+          "action",
+          "bl"
+        ],
+        "any": true
+      },
+      "sort": "rated"
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "needs": [
+    "check"
+  ],
+  "asks": [
+    "get-www-toongod-org-835c0ab2"
+  ],
+  "gives": "search-any.answer.json"
+}

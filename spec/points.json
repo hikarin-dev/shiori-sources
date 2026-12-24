@@ -38,7 +38,7 @@
     {"id":"S3.7","of":"source","owed":"required","proof":["tester","case"],"words":"A title's page"},
     {"id":"S3.8","of":"source","owed":"series","proof":["tester"],"words":"A series' chapters come at once"},
     {"id":"S3.9","of":"source","owed":"required","proof":["tester"],"words":"Pages"},
-    {"id":"S3.10","of":"source","owed":"where","proof":["case"],"words":"Page thumbnails"},
+    {"id":"S3.10","of":"source","owed":"where","proof":["tester","case"],"words":"Page thumbnails"},
     {"id":"S3.11","of":"source","owed":"where","proof":["case"],"words":"Download as one file"},
     {"id":"S3.12","of":"source","owed":"required","proof":["tester"],"words":"Links and ids need no request"},
     {"id":"S3.13","of":"source","owed":"required","proof":["tester"],"words":"It asks the site for no more than it needs"},

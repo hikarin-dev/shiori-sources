@@ -52,7 +52,7 @@ const NOTES = `# sample
 function make(files: Record<string, string | null> = {}, at = 'packages/sample', more: Record<string, string> = {}): string {
   const root = mkdtempSync(join(tmpdir(), 'lint-'));
   roots.push(root);
-  const all: Record<string, string | null> = { 'manifest.json': manifest(), 'source.ts': source(), 'NOTES.md': NOTES, 'cases/': '', ...files };
+  const all: Record<string, string | null> = { 'manifest.json': manifest(), 'source.ts': source(), 'options.json': '{}', 'NOTES.md': NOTES, 'cases/': '', ...files };
   for (const [name, text] of Object.entries(all)) {
     if (text === null) continue;
     const file = join(root, at, name);
@@ -76,8 +76,8 @@ test('S1.2 a file the spec does not name is a finding, and so is a capture.ts wi
 });
 
 test('S1.2 a package lacking its manifest, its source, its cases or its notes is a finding for each', () => {
-  const found = lintPackage(make({ 'manifest.json': null, 'source.ts': null, 'cases/': null, 'NOTES.md': null }));
-  assert.deepEqual(of(found, 'S1.2').map((f) => f.file).sort(), ['NOTES.md', 'cases/', 'manifest.json', 'source.ts']);
+  const found = lintPackage(make({ 'manifest.json': null, 'source.ts': null, 'cases/': null, 'options.json': null, 'NOTES.md': null }));
+  assert.deepEqual(of(found, 'S1.2').map((f) => f.file).sort(), ['NOTES.md', 'cases/', 'manifest.json', 'options.json', 'source.ts']);
   assert.equal(of(found, 'S1.5').length, 1);
   assert.match(of(lintPackage(make({ 'cases/': null, cases: '' })), 'S1.2')[0]!.says, /is a folder/);
 });
@@ -231,9 +231,9 @@ const FAMILY = JSON.stringify({ spec: '1.0', kind: 'works', adult: false, langua
 const SITE = JSON.stringify({ id: 'sample', name: 'Sample', home: 'https://example.org/', hosts: ['example.org'], family: 'kin', site: { path: '/list' } });
 
 test('S1.2 a family\'s folder holds family.json, its source and its cases', () => {
-  const dir = make({ 'manifest.json': null, 'family.json': FAMILY, 'NOTES.md': '# kin\n\n## References\n\n- Its docs: https://example.org/docs\n' }, 'families/kin');
+  const dir = make({ 'manifest.json': null, 'options.json': null, 'family.json': FAMILY, 'NOTES.md': '# kin\n\n## References\n\n- Its docs: https://example.org/docs\n' }, 'families/kin');
   assert.deepEqual(lintPackage(dir), []);
-  const bare = make({ 'manifest.json': null, 'family.json': FAMILY, 'NOTES.md': null, 'source.ts': null, 'live.json': '{}' }, 'families/kin');
+  const bare = make({ 'manifest.json': null, 'options.json': null, 'family.json': FAMILY, 'NOTES.md': null, 'source.ts': null, 'live.json': '{}' }, 'families/kin');
   assert.deepEqual(lintPackage(bare).map((f) => `${f.point} ${f.file}`).sort(), ['S1.2 live.json', 'S1.2 source.ts']);
 });
 

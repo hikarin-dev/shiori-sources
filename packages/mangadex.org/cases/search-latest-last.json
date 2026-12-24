@@ -1,0 +1,22 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "sort": "latest-last",
+      "filters": {
+        "demographic": [
+          "josei"
+        ]
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-api-mangadex-org-manga-0748a29a"
+  ],
+  "gives": "search-latest-last.answer.json"
+}

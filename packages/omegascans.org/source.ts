@@ -13,6 +13,7 @@ const SLUG = /^[a-z0-9][a-z0-9-]*$/;
 // The orders of a list or a search: the site's `orderBy` and its direction.
 const ORDERS: Record<string, [string, 'asc' | 'desc']> = {
   popular: ['total_views', 'desc'], latest: ['latest', 'desc'], new: ['created_at', 'desc'], title: ['title', 'asc'],
+  'popular-last': ['total_views', 'asc'], 'latest-last': ['latest', 'asc'], 'new-last': ['created_at', 'asc'], 'title-desc': ['title', 'desc'],
 };
 const LISTS = new Set(['latest', 'popular', 'new']);
 // The `status` filter's options, as the site's own values.

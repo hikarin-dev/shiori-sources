@@ -1,0 +1,17 @@
+{
+  "call": "search",
+  "args": [
+    "spy",
+    null,
+    {
+      "sort": "rated-last"
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-api-mangadex-org-manga-2a5a51c2"
+  ],
+  "gives": "search-rated-last.answer.json"
+}

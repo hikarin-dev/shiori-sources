@@ -1,0 +1,17 @@
+{
+  "call": "thumbs",
+  "args": [
+    "83310",
+    2
+  ],
+  "proves": [
+    "S3.10"
+  ],
+  "needs": [
+    "check"
+  ],
+  "asks": [
+    "get-koakuma-moe-g-83310-5c95dc21"
+  ],
+  "gives": "thumbs-2.answer.json"
+}

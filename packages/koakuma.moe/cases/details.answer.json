@@ -27,7 +27,8 @@
         "kind": "tag:male",
         "name": "yaoi"
       }
-    ]
+    ],
+    "language": "ja"
   },
   {
     "ref": "83310",
@@ -90,6 +91,7 @@
         "kind": "tag:mixed",
         "name": "group"
       }
-    ]
+    ],
+    "language": "ja"
   }
 ]

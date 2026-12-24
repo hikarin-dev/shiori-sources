@@ -19,7 +19,8 @@
     "check"
   ],
   "asks": [
-    "get-koakuma-moe-api-v1-galleries-32459c16"
+    "get-koakuma-moe-browse-e7fa438e",
+    "get-koakuma-moe-browse-8ed7d28f"
   ],
   "gives": "search-artist.answer.json"
 }

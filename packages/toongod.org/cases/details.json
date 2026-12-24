@@ -1,0 +1,26 @@
+{
+  "call": "detailsOf",
+  "args": [
+    [
+      {
+        "ref": "infinite-mage",
+        "title": "x"
+      },
+      {
+        "ref": "secret-class-manhwa-aa0bbc",
+        "title": "x"
+      }
+    ]
+  ],
+  "proves": [
+    "S3.6"
+  ],
+  "needs": [
+    "check"
+  ],
+  "asks": [
+    "get-www-toongod-org-webtoon-infinite-mage-d3181902",
+    "get-www-toongod-org-webtoon-secret-class-manhwa-aa0bbc-2b77c14f"
+  ],
+  "gives": "details.answer.json"
+}

@@ -1,0 +1,22 @@
+{
+  "seen": [
+    "https://nhentai.net/search/?q=",
+    "https://nhentai.net/info/"
+  ],
+  "orders": {
+    "Recent": "latest",
+    "Popular today": "popular",
+    "Popular week": "popular-week",
+    "Popular month": "popular-month",
+    "Popular all time": "popular-all"
+  },
+  "filters": {
+    "tag:, parody:, character:, group:": "tags",
+    "artist:": "people",
+    "language:": "language",
+    "language: (one)": "languages",
+    "category:": "category",
+    "pages:": "pages",
+    "-word": "not"
+  }
+}

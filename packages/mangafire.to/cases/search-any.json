@@ -1,0 +1,27 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "filters": {
+        "genre": [
+          "romance",
+          "horror"
+        ],
+        "any": true,
+        "year": "2015",
+        "year-to": "2018",
+        "chapters-most": "40"
+      },
+      "sort": "followed"
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "page-site-get-58dc3230"
+  ],
+  "gives": "search-any.answer.json"
+}

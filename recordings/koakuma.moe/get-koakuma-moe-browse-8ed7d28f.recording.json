@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://koakuma.moe/browse?q=artist:%22punk$%22&sort=best",
+    "headers": {
+      "referer": "https://koakuma.moe/",
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://koakuma.moe/browse?q=artist:%22punk$%22&sort=best",
+    "headers": {
+      "content-type": "text/html; charset=utf-8",
+      "content-length": "141468"
+    },
+    "body": "get-koakuma-moe-browse-8ed7d28f.html"
+  },
+  "at": "2026-12-24T09:06:29.652Z"
+}

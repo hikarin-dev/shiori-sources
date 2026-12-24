@@ -1,7 +1,7 @@
 {
   "call": "thumbs",
   "args": [
-    "75394",
+    "83310",
     null
   ],
   "proves": [
@@ -11,7 +11,7 @@
     "check"
   ],
   "asks": [
-    "get-koakuma-moe-g-75394-b42bb6d7"
+    "get-koakuma-moe-g-83310-0ee31fb3"
   ],
   "gives": "thumbs.answer.json"
 }

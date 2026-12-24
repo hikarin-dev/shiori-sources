@@ -1,0 +1,23 @@
+{
+  "seen": [
+    "https://www.toongod.org/?s=&post_type=wp-manga"
+  ],
+  "orders": {
+    "Relevance": "relevance",
+    "Latest": "latest",
+    "A-Z": "title",
+    "Rating": "rated",
+    "Trending": "trending",
+    "Most Views": "popular",
+    "New": "new"
+  },
+  "filters": {
+    "Genres": "genre",
+    "Status": "status",
+    "Adult content": "content",
+    "Year of Released": "year",
+    "Author, Artist": "people",
+    "A genre's own link": "tags",
+    "Genres condition (OR / AND)": "any"
+  }
+}

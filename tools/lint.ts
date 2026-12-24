@@ -434,7 +434,7 @@ export function lintPackage(dir: string): LintFinding[] {
       'manifest.json': 'a family holds family.json; each of its sites is a package with its own manifest.json',
       'site.ts': 'site.ts is a site\'s own, in its package', 'live.json': 'live.json is a site\'s own: a family\'s pass proves nothing about a site' }
     : {
-      'manifest.json': { needed: true }, 'NOTES.md': { needed: true }, 'live.json': { needed: false }, 'bench.json': { needed: false },
+      'manifest.json': { needed: true }, 'NOTES.md': { needed: true }, 'options.json': { needed: true }, 'live.json': { needed: false }, 'bench.json': { needed: false },
       'cases': { needed: !family, dir: true },
       'source.ts': family ? `a site of a family has no source.ts of its own: the family's code is in families/${family}/` : { needed: true },
       'site.ts': family ? { needed: false } : 'site.ts is for a site of a family',
@@ -475,7 +475,7 @@ export function lintPackage(dir: string): LintFinding[] {
   }
 
   // What the scaffold left to fill.
-  for (const name of [manifestFile, 'source.ts', 'site.ts', 'page.ts', 'capture.ts', 'NOTES.md']) {
+  for (const name of [manifestFile, 'source.ts', 'site.ts', 'page.ts', 'capture.ts', 'options.json', 'NOTES.md']) {
     if (!has(name)) continue;
     const lines = readFileSync(join(dir, name), 'utf8').split('\n');
     const left = lines.filter((l) => l.includes(PLACEHOLDER)).length;

@@ -1,0 +1,26 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "sort": "oldest",
+      "filters": {
+        "only": [
+          "expunged"
+        ]
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "needs": [
+    "check"
+  ],
+  "asks": [
+    "get-koakuma-moe-browse-654a30ee",
+    "get-koakuma-moe-browse-f40e29ca"
+  ],
+  "gives": "search-oldest.answer.json"
+}

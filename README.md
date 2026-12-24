@@ -3,6 +3,9 @@
 Every source Shiori reads from lives here as a package, with the spec they're written
 against and the tools that test and pack them. Nothing here ships inside the public app.
 
+The spec, the calls it gives a source, the helpers, the tools and the guide are together the **Shiori
+Source SDK**. What runs a source, in Shiori Desktop and in the browser extension, is the **runtime**.
+
 ## Installing them
 
 In Shiori Desktop, or in the Shiori web app with the browser extension, open **Settings → Extension →

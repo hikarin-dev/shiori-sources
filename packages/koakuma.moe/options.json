@@ -1,0 +1,35 @@
+{
+  "seen": [
+    "https://koakuma.moe/browse?q=",
+    "https://koakuma.moe/api/v1/openapi.yaml"
+  ],
+  "orders": {
+    "Best match": "relevance",
+    "Newest": "latest",
+    "Oldest": "oldest",
+    "Most viewed": "views",
+    "Most favorited": "favourites",
+    "Top rated": "rated",
+    "Page count": "pages",
+    "Title A-Z": "title",
+    "Title Z-A": "title-desc"
+  },
+  "filters": {
+    "Categories": "category",
+    "Languages": "language",
+    "Collections": "collection",
+    "Only show": "only",
+    "Hide": "hide",
+    "Search words with a tag's namespace": "tags",
+    "artist:": "people",
+    "-tag": "exclude",
+    "lang (one)": "languages"
+  },
+  "lists": {
+    "popular": "the API ranks its windows of popularity itself and takes no words with them, and the search page has no such order",
+    "popular-day": "the API ranks its windows of popularity itself and takes no words with them, and the search page has no such order",
+    "popular-month": "the API ranks its windows of popularity itself and takes no words with them, and the search page has no such order",
+    "popular-halfyear": "the API ranks its windows of popularity itself and takes no words with them, and the search page has no such order",
+    "popular-year": "the API ranks its windows of popularity itself and takes no words with them, and the search page has no such order"
+  }
+}

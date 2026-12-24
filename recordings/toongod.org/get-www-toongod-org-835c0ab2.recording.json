@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://www.toongod.org/?s=&post_type=wp-manga&genre%5B%5D=action&genre%5B%5D=bl&m_orderby=rating",
+    "headers": {
+      "referer": "https://www.toongod.org/",
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://www.toongod.org/?s=&post_type=wp-manga&genre%5B%5D=action&genre%5B%5D=bl&m_orderby=rating",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "194431"
+    },
+    "body": "get-www-toongod-org-835c0ab2.html"
+  },
+  "at": "2026-12-24T09:10:47.277Z"
+}

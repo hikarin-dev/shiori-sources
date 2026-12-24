@@ -111,5 +111,25 @@
       "reason": "Today's galleries keep one form of ref only: the gallery's id (gid) as a string. No older form is found.",
       "evidence": ".work/compatibility.md (Lasting ref: \"No older forms found\")"
     }
-  }
+  },
+  "lists": [
+    "latest",
+    "popular",
+    {
+      "id": "popular-day",
+      "name": "Popular yesterday"
+    },
+    {
+      "id": "popular-month",
+      "name": "Popular this month"
+    },
+    {
+      "id": "popular-year",
+      "name": "Popular this year"
+    },
+    {
+      "id": "popular-all",
+      "name": "Popular of all time"
+    }
+  ]
 }

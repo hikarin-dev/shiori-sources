@@ -1,0 +1,27 @@
+{
+  "call": "search",
+  "args": [
+    "bunny",
+    null,
+    {
+      "sort": "views",
+      "filters": {
+        "language": [
+          "en",
+          "none"
+        ]
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "needs": [
+    "check"
+  ],
+  "asks": [
+    "get-koakuma-moe-browse-824b1e4d",
+    "get-koakuma-moe-browse-90cc11c1"
+  ],
+  "gives": "search-views.answer.json"
+}

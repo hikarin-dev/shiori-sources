@@ -177,8 +177,24 @@
       ]
     },
     {
+      "id": "pages-most",
+      "name": "At most pages",
+      "kind": "text",
+      "on": [
+        "search"
+      ]
+    },
+    {
       "id": "expunged",
       "name": "Show expunged galleries",
+      "kind": "toggle",
+      "on": [
+        "search"
+      ]
+    },
+    {
+      "id": "torrent",
+      "name": "Only with a torrent",
       "kind": "toggle",
       "on": [
         "search"

@@ -155,6 +155,10 @@
         "name": "Highest rated"
       },
       {
+        "id": "rank",
+        "name": "Rank"
+      },
+      {
         "id": "followed",
         "name": "Most followed"
       },
@@ -651,6 +655,11 @@
       ]
     },
     {
+      "id": "any",
+      "name": "Any of the genres and themes, not all",
+      "kind": "toggle"
+    },
+    {
       "id": "demographic",
       "name": "Demographic",
       "kind": "many",
@@ -756,8 +765,18 @@
       "kind": "text"
     },
     {
+      "id": "year-to",
+      "name": "To year",
+      "kind": "text"
+    },
+    {
       "id": "chapters",
       "name": "At least chapters",
+      "kind": "text"
+    },
+    {
+      "id": "chapters-most",
+      "name": "At most chapters",
       "kind": "text"
     }
   ],

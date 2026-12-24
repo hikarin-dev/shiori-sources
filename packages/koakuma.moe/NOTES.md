@@ -27,6 +27,10 @@ What was learned about the site while writing this source (2026-12-21 to 2026-12
   only those of the namespaces female, male, mixed, other, tag and location, and only those the member follows until they set another
   choice on the site; an artist or a group only where followed, a parody or a character never. There is no request for several
   galleries by their numbers. So the gallery's own page is asked still.
+- **A search reads the site's own search page** (`/browse?q=`), not the API: the page takes nine orders and its categories,
+  languages, collections and "only show" with any words, where the API takes few of them and no popularity with words (2026-12-24).
+  The lists stay the API's.
+- **A gallery's page shows its first 24 thumbnails**, and the rest at `?page={n}`, 24 a page: `thumbs` goes on by them.
 - **Popular** is a list for each of the API's windows (`filter[window]`), this week's the site's own first.
 - **A gallery's language** in the API is a flag's code (`jp`), not a language's: its name is read.
 - **A gallery replaced by a newer version** links the older one ("Previous version"); one merged into another answers 301 with

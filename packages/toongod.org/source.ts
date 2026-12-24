@@ -3,7 +3,7 @@
 // chapter list, and a chapter's page with its pictures' addresses. The site shows Cloudflare's check first, which a real
 // page of a browser passes by itself (the manifest's `site` page).
 import {
-  absolute, all, attr, chapterNumber, compact, defineSource, fail, first, mergePeople, parse, people, plain, seconds, status as statusOf, tag, text,
+  absolute, all, attr, chapterNumber, compact, defineSource, fail, filled, first, keptPage, mergePeople, parse, people, plain, seconds, status as statusOf, tag, text,
   type Category, type Chapter, type Derived, type How, type Item, type Json, type Part,
 } from '../../lib/index.ts';
 
@@ -169,7 +169,7 @@ export default defineSource((h) => {
     const q = new URLSearchParams({ s: text(query) ?? '', post_type: 'wp-manga' });
     for (const g of genres) q.append('genre[]', g);
     // (Every one of them, not any.)
-    if (genres.size > 1) q.set('op', '1');
+    if (genres.size > 1 && how?.filters?.any !== true) q.set('op', '1');
     for (const { name, role } of asked) q.set(role === 'art' ? 'artist' : 'author', name);
     if (str(filters.year)) q.set('release', str(filters.year)!);
     if (filters.content === 'none') q.set('adult', '0'); else if (filters.content === 'only') q.set('adult', '1');
@@ -183,6 +183,22 @@ export default defineSource((h) => {
     return { items: cards.map(cardOf).filter((c): c is Item => c !== undefined), next: cards.length && first(doc, 'a.nextpostslink') ? n + 1 : null };
   };
 
+  /** A series' page, at the slug the site has it at now, kept a while: its card, the series opened and a chapter's ask it once. */
+  const opened = keptPage(h, 't', async (asked: string): Promise<{ series: Series; chapters: Chapter[] }> => {
+    const { at, doc } = await page(`${HOME}/webtoon/${await slugNow(asked)}/`), title = text(first(doc, '.post-title h1')?.textContent), slug = at?.series;
+    await movedTo(asked, slug);
+    if (!title || !slug) return fail('changed', 'a series has no title');
+    // ("15 minutes ago" is counted back from the hour: a new chapter's time stays as it was when it's read again.)
+    const now = Math.floor(Date.now() / 3_600_000) * 3600;
+    // The site lists the newest first: the roster reads from the first.
+    const chapters = all(doc, 'li.wp-manga-chapter').map((row) => chapterOf(row, slug, slug, now)).filter((c): c is Chapter => c !== undefined).reverse();
+    const series = compact<Series>({
+      ...seriesOf(first(doc, '.profile-manga') ?? doc, slug, title), cover: absolute(attr(first(doc, 'meta[property="og:image"]'), 'content'), HOME),
+      description: description(doc, slug), chapters: chapters.length || undefined,
+    });
+    return { series, chapters };
+  });
+
   return {
     list: async (kind, next, how?: How) => (kind in ORDERS ? browse('', how, kind, next) : fail('changed', `there is no list "${kind}"`)),
     search: async (query, next, how?: How) => browse(query, how, undefined, next),
@@ -190,21 +206,17 @@ export default defineSource((h) => {
     item: async (ref, kept) => {
       const asked = seriesIn(ref), saved = isObj(kept) ? str(kept.titleKey) : undefined;
       if (!SLUG.test(asked)) return fail('not-found', 'not a series\' slug');
-      const { at, doc } = await page(`${HOME}/webtoon/${await slugNow(asked)}/`), title = text(first(doc, '.post-title h1')?.textContent), slug = at?.series;
-      await movedTo(asked, slug);
-      // Its ref is the slug the site has it at now; a saved one keeps the slug it was saved under.
-      const key = saved && SLUG.test(saved) ? saved : slug;
-      if (!title || !slug || !key) return fail('changed', 'a series has no title');
-      // ("15 minutes ago" is counted back from the hour: a new chapter's time stays as it was when it's read again.)
-      const now = Math.floor(Date.now() / 3_600_000) * 3600;
-      // The site lists the newest first: the roster reads from the first.
-      const chapters = all(doc, 'li.wp-manga-chapter').map((row) => chapterOf(row, slug, key, now)).filter((c): c is Chapter => c !== undefined).reverse();
-      const series = compact<Series>({
-        ...seriesOf(first(doc, '.profile-manga') ?? doc, key, title), cover: absolute(attr(first(doc, 'meta[property="og:image"]'), 'content'), HOME),
-        description: description(doc, slug), chapters: chapters.length || undefined,
-      });
-      return compact<Item>({ ...derivedOf(series), chapters, extra: keptOf(series) } as Item);
+      const { series: said, chapters } = await opened(asked);
+      // Its ref is the slug the site has it at now; a saved one keeps the slug it was saved under, its chapters' too.
+      const slug = said.key!, key = saved && SLUG.test(saved) ? saved : slug, series = { ...said, key };
+      return compact<Item>({ ...derivedOf(series), chapters: chapters.map((c) => ({ ...c, ref: `${key}${c.ref.slice(slug.length)}` })), extra: keptOf(series) } as Item);
     },
+
+    // Its type (manhwa, manhua, manga), and how many chapters it really has, are on a series' own page alone.
+    detailsOf: (cards) => filled(cards, async ({ ref }) => {
+      const { category, direction, counts } = derivedOf((await opened(ref)).series);
+      return compact({ category, direction, counts });
+    }),
 
     pages: async (ref) => {
       const [series, chapter] = ref.split('~');

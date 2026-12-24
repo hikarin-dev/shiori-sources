@@ -29,10 +29,11 @@ Read from this source's recordings (`recordings/toongod.org`).
     it never cleared (2026-12-24).
 - **Every list is the search page with no words.** It holds the same series in the same order as the site's own list pages
   (`/webtoon/?m_orderby=latest`, asked once to compare: 118 parts of 18 in both), and gives each one's other names, people,
-  genres, status and year besides. So a card's details cost no request (`details: inline`).
-  Its count of chapters is the number of the newest one the card names, whole.
+  genres, status and year besides, but not its type (Manga, Manhwa, Manhua: the series' own page alone says it) nor how many
+  chapters it has. So each card's series page is asked for the two (`details: each`; the owner, 2026-12-24); until it comes, the
+  count is the number of the newest chapter the card names, whole.
 - **Several genres** are asked together with `op=1`, the site's "having all selected genres": a second genre narrows a list.
-  Its own default is any of them.
+  Its own default is any of them, a filter here (`any`).
 - **Covers.** A list's picture is a small copy that says its size in its name (`-193x278`); the file without it is the full
   one, the same address the series' own page gives (`og:image`).
 - **The summary** stands among paragraphs the site writes for search engines, after a heading of its own and before a

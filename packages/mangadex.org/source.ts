@@ -18,10 +18,12 @@ const MOST = 10000;        // the API refuses an offset and a limit past this to
 const AT_HOME_SECONDS = 300;   // a node's base address is reused this long, as the reference does
 const ORDERS: Record<string, [string, string]> = {
   relevance: ['order[relevance]', 'desc'],
-  popular: ['order[followedCount]', 'desc'],
-  new: ['order[createdAt]', 'desc'],
-  title: ['order[title]', 'asc'],
-  year: ['order[year]', 'desc'],
+  latest: ['order[latestUploadedChapter]', 'desc'], 'latest-last': ['order[latestUploadedChapter]', 'asc'],
+  popular: ['order[followedCount]', 'desc'], 'popular-last': ['order[followedCount]', 'asc'],
+  rated: ['order[rating]', 'desc'], 'rated-last': ['order[rating]', 'asc'],
+  new: ['order[createdAt]', 'desc'], 'new-last': ['order[createdAt]', 'asc'],
+  title: ['order[title]', 'asc'], 'title-desc': ['order[title]', 'desc'],
+  year: ['order[year]', 'desc'], 'year-last': ['order[year]', 'asc'],
 };
 const LISTS: Record<string, [string, string]> = {
   latest: ['order[latestUploadedChapter]', 'desc'],
@@ -258,6 +260,17 @@ export default defineSource((h) => {
     return ids;
   };
 
+  // A person's id by their name, kept a day.
+  const personId = async (name: string): Promise<string | undefined> => {
+    const wanted = name.trim().toLowerCase(), key = `person:${wanted}`, had = await h.cache.get(key);
+    if (typeof had === 'string') return had;
+    const { body } = await json(address('/author', [['name', name.trim()], ['limit', 100]]));
+    const found = asList(body.data).filter(isObj).find((p) => isObj(p.attributes) && str(p.attributes.name)?.toLowerCase() === wanted);
+    if (typeof found?.id !== 'string') return undefined;
+    await h.cache.set(key, found.id, 86400);
+    return found.id;
+  };
+
   const manga = async (id: string): Promise<Manga | null> => {
     const { status: code, body } = await json(address(`/manga/${id}`, includes), [404]);
     return code === 404 ? null : mangaOf(body.data);
@@ -313,6 +326,16 @@ export default defineSource((h) => {
       if (q) params.push(['title', q]);
       for (const value of asList(how?.filters?.status)) params.push(['status[]', String(value)]);
       for (const value of asList(how?.filters?.rating)) params.push(['contentRating[]', String(value)]);
+      for (const value of asList(how?.filters?.demographic)) params.push(['publicationDemographic[]', String(value)]);
+      for (const value of asList(how?.filters?.original)) params.push(['originalLanguage[]', String(value)], ...(value === 'zh' ? [['originalLanguage[]', 'zh-hk']] as Params : []));
+      const year = /^\s*(\d{4})\s*$/.exec(String(how?.filters?.year ?? ''))?.[1];
+      if (year) params.push(['year', year]);
+      // (Its search takes people by id: each name's is asked for once.) A name the site doesn't have finds nothing.
+      for (const { name, role } of how?.people ?? []) {
+        const id = await personId(name);
+        if (!id) return { items: [], next: null };
+        params.push([role === 'art' ? 'artists[]' : 'authors[]', id]);
+      }
       const wanted = how?.tags ?? [];
       const demographics = wanted.filter((t) => t.kind === 'demographic');
       const others = wanted.filter((t) => t.kind !== 'demographic');
@@ -326,6 +349,9 @@ export default defineSource((h) => {
           params.push(['includedTags[]', id]);
         }
       }
+      // (A tag the site doesn't have is on none, so there is nothing of it to leave out.)
+      const out = String(how?.filters?.exclude ?? '').split(',').map((name) => name.trim().toLowerCase()).filter(Boolean);
+      if (out.length) { const ids = await tagIds(); for (const name of out) if (ids[name]) params.push(['excludedTags[]', ids[name]]); }
       params.push(...(await translated()));
       const order = how?.sort ? ORDERS[how.sort] : undefined;
       if (order) params.push(order);

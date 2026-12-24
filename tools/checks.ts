@@ -23,6 +23,9 @@ export interface Verdict { is: 'pass' | 'fail' | 'untested' | 'n/a'; why?: strin
 /** An option's id that names a window of time up to now. */
 const SPANS = /^(?:to)?(?:day|week|month|half-?year|year)s?$/;
 
+/** Thumbnails in one part past which a work is long enough to show the site doesn't split them. */
+const LONG = 60;
+
 /** What a lint finding is, as far as a verdict needs it. */
 export interface Linted { point: string; file: string; line?: number; says: string; review?: true }
 /**
@@ -46,6 +49,8 @@ export interface Evidence {
   /** The exchanges with site pages recorded, by name and when (`at`). */
   exchanges?: { name: string; at: string }[];
   lint: Linted[];
+  /** What the site offers, each by what the source has of it (`options.json`: calls.md, S3.4). Left out: there is none. */
+  offered?: Offered;
   /** The other packages' manifests, for what sources share. */
   others: Manifest[];
   live?: LiveRecord;
@@ -68,6 +73,36 @@ export interface Today {
 }
 export const todays = (): Record<string, Today> => (existsSync(join(ROOT, 'today.json')) ? JSON.parse(readFileSync(join(ROOT, 'today.json'), 'utf8')) as Record<string, Today> : {});
 const homeOf = (address: unknown) => (typeof address === 'string' ? URL.parse(address)?.hostname.replace(/^www\./, '') : undefined);
+
+/**
+ * `options.json`: every order and filter the site's own search and lists offer, by its name there. Each is a sort or a
+ * filter of the manifest by its id (a filter may instead be the search's `tags`, `people` or `languages`, or a setting,
+ * `setting:languages`), or says why it is left out. `lists`: why a list isn't an order of the search too.
+ */
+export interface Offered {
+  seen: string[];
+  orders: Record<string, string | { left: string }>;
+  filters: Record<string, string | { left: string }>;
+  lists?: Record<string, string>;
+}
+/** What of `options.json` doesn't hold against the manifest, or null. */
+function optionsFault(offered: Offered | undefined, manifest: Manifest): string | null {
+  if (!offered) return 'there is no options.json: it lists every order and filter the site\'s own search and lists offer (calls.md, S3.4)';
+  const idOf = (one: string | { id: string }) => (typeof one === 'string' ? one : one.id);
+  const lists = manifest.lists.map(idOf), sorts = (manifest.search?.sorts ?? []).map(idOf), filters = (manifest.filters ?? []).map((f) => f.id);
+  const elsewhere = [...(['tags', 'people', 'languages'] as const).filter((k) => manifest.search?.[k]?.length), ...(manifest.settings ?? []).map((s) => `setting:${s.id}`)];
+  if (!offered.seen?.length || !offered.seen.every((at) => URL.parse(at)?.protocol === 'https:')) return 'options.json: `seen` names no page of the site it was read from';
+  for (const [kind, has] of [['orders', sorts.length ? sorts : lists], ['filters', [...filters, ...elsewhere]]] as const) {
+    const said = offered[kind];
+    if (!said) return `options.json has no \`${kind}\``;
+    const lost = Object.entries(said).find(([, as]) => (typeof as === 'string' ? !has.includes(as) : !as.left?.trim()));
+    if (lost) return `options.json: the site's ${kind === 'orders' ? 'order' : 'filter'} "${lost[0]}" ${typeof lost[1] === 'string' ? `is "${lost[1]}", which the manifest doesn't have` : 'is left out with no reason'}`;
+    const unsaid = (kind === 'orders' ? sorts : filters).find((id) => !Object.values(said).includes(id));
+    if (unsaid) return `options.json: the manifest's "${unsaid}" is none of the site's ${kind} it names`;
+  }
+  const apart = manifest.search && lists.find((id) => !sorts.includes(id) && !offered.lists?.[id]?.trim());
+  return apart ? `the list "${apart}" isn't an order of the search: make it one, or say in options.json (\`lists\`) why the site's search can't be in that order` : null;
+}
 
 export const points = (): Point[] => (JSON.parse(readFileSync(join(ROOT, 'spec/points.json'), 'utf8')) as { points: Point[] }).points;
 
@@ -129,7 +164,7 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
   };
 
   // What an item says that Browse shows on a card, and no card says.
-  const ON_CARDS = ['tags', 'people', 'counts.pages', 'counts.chapters'];
+  const ON_CARDS = ['tags', 'people', 'category', 'language', 'counts.pages', 'counts.chapters'];
   const saidBy = (...calls: string[]) => new Set(of(...calls).flatMap(({ c, r }) => (c.call === 'item' ? [r.value] : c.call === 'detailsOf' ? r.value as Json[] : (r.value as { items: Json[] }).items)).flatMap((one) => [...givenBy(one as unknown as Item)]));
   const bareCards = () => { const cards = saidBy('list', 'search', 'detailsOf'), own = saidBy('item'); return ON_CARDS.filter((name) => own.has(name) && !cards.has(name)); };
   // A point marked not applicable that the package itself shows the site has: what says so.
@@ -239,7 +274,7 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
     'S3.4': () => {
       const spans = (f: { options?: (string | { id: string })[] }) => (f.options ?? []).map((o) => (typeof o === 'string' ? o : o.id)).filter((id) => SPANS.test(id));
       const window = manifest.filters?.find((f) => spans(f).length > 1);
-      return window ? failed(`the filter "${window.id}" is a window of time (${spans(window).join(', ')}): each is a list of its own, and an order of the search where that takes it`) : pass;
+      return window ? failed(`the filter "${window.id}" is a window of time (${spans(window).join(', ')}): each is a list of its own, and an order of the search where that takes it`) : ((fault) => (fault ? failed(fault) : pass))(optionsFault(e.offered, manifest));
     },
     'S3.6': () => {
       const bare = bareCards();
@@ -263,6 +298,20 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       const paged = of('pages');
       if (!paged.length) return none('no case answers a page list yet');
       return each(paged, '', ({ c, r }) => { const count = said.get(String(c.args[0])); return count !== undefined && count !== (r.value as unknown[]).length ? `${c.name} gives ${(r.value as unknown[]).length} pages where the item says ${count}` : null; });
+    },
+    'S3.10': () => {
+      const said = new Map<string, number>();
+      for (const item of items) if (item.counts?.pages !== undefined) said.set(item.ref, item.counts.pages);
+      for (const ch of chapters) if (ch.pages !== undefined) said.set(ch.ref, ch.pages);
+      const parts = of('thumbs').map(({ c, r }) => ({ c, ...(r.value as unknown as { items: { page: number }[]; next: Json }) }));
+      if (!parts.length) return none('no case answers thumbnails yet');
+      for (const { c, items: got, next } of parts) {
+        const count = said.get(String(c.args[0])), last = Math.max(0, ...got.map((t) => t.page));
+        if (next === null && count !== undefined && last < count) return failed(`${c.name} ends at page ${last} of ${count}: \`thumbs\` goes on by \`next\` to the last page's`);
+      }
+      // (A site shows the first of a long work's thumbnails and the rest on further pages: a short one can't tell.)
+      return parts.some(({ c, items: got }) => (c.args[1] ?? null) !== null || got.length > LONG) ? pass
+        : none(`no case shows a long work's thumbnails to the end: two parts of one, or more than ${LONG} in one part`);
     },
     'S3.12': () => each(out.ran, 'no case yet', (r) => (r.derived?.asked.length ? `${r.name}: derive made ${r.derived.asked.length} request(s)` : r.refs.find((ref) => !ref.ref && ref.error)?.error)),
     'S3.13': () => each(done, 'no case yet', ({ c, faults }) => { const fault = faults.find((f) => f.includes('recorded') || f.includes('recording(s)')); return fault ? `${c.name}: ${fault}` : null; }),

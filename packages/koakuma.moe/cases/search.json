@@ -14,7 +14,7 @@
     "check"
   ],
   "asks": [
-    "get-koakuma-moe-api-v1-galleries-a93214e7"
+    "get-koakuma-moe-browse-b05cc4df"
   ],
   "gives": "search.answer.json"
 }

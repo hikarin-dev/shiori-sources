@@ -40,11 +40,27 @@
     ],
     "sorts": [
       "popular",
+      {
+        "id": "popular-last",
+        "name": "Least viewed"
+      },
       "latest",
+      {
+        "id": "latest-last",
+        "name": "Least recently updated"
+      },
       "new",
+      {
+        "id": "new-last",
+        "name": "Oldest added"
+      },
       {
         "id": "title",
         "name": "Title, A to Z"
+      },
+      {
+        "id": "title-desc",
+        "name": "Title, Z to A"
       }
     ]
   },

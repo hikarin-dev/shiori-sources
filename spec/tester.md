@@ -227,7 +227,9 @@ of the points beside it.
 | `extra` is within its size, `derive(extra)` of each item answers that item with no request, and no case expects derive to fail | S2.10, S2.11, S3.12 |
 | A list's parts move on: no item twice, and the last `next` is `null` | S3.1 |
 | A window of time (today, this week) is a list or an order, never a filter | S3.4 |
-| The tags, people and counts an item says are on a card too, and `details` says `apart` or `each` by what they cost | S3.6 |
+| `options.json` and the manifest name the same orders and filters, each left out has its reason, and each list is an order of the search or says why not | S3.4 |
+| Thumbnails go on to the last page the item says, shown by a long work | S3.10 |
+| The tags, people, counts, category and language an item says are on a card too, and `details` says `apart` or `each` by what they cost | S3.6 |
 | A ref a list gave opens as an item, wherever a case has both | S3.2 |
 | A series' roster took no request a chapter | S3.8 |
 | A work's page count is the number of entries `pages` gave | S3.9 |

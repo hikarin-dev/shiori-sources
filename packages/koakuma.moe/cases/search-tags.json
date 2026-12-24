@@ -28,7 +28,8 @@
     "check"
   ],
   "asks": [
-    "get-koakuma-moe-api-v1-galleries-77a76306"
+    "get-koakuma-moe-browse-9126b4fd",
+    "get-koakuma-moe-browse-c6899543"
   ],
   "gives": "search-tags.answer.json"
 }

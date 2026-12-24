@@ -92,6 +92,10 @@ Points:
 - **S3.4** Filters and orders, where the site serves them in the list's or the search's own
   request. A list's window of time (popular today, this week, this year) is an order, never a
   filter: each is a list of its own (`popular-week`), and an order of the search where that takes it.
+  **Everything the site offers, together:** a person who searches by a word or a tag has every
+  order and filter the site gives such a search. Where its API takes fewer than its own search page,
+  the search reads the page. `options.json` lists what the site offers ([package.md](package.md)):
+  each order and filter by its name there, with the manifest's id for it or why it's left out.
 - **S3.5** Tags, people and a language in the search, where the site's search finds by them in
   its own request. A site that finds by a tag's id may first fetch its list of tags, once, and
   keep it (S4.6).
@@ -111,7 +115,7 @@ manifest says how they're come by:
 - **S3.6** Details on cards, where the list's answer carries them (`inline`) or the site serves
   them at requests of their own (`apart`, or `each` where that is a request a card: a grid whose
   details come all at once after half a minute shows nothing meanwhile). Of what an item says, its tags, its people and its count
-  of pages or chapters are on the cards too: where the list lacks one, `detailsOf` gives it. A list
+  of pages or chapters, its category and its language are on the cards too: where the list lacks one, `detailsOf` gives it. A list
   that names only a series' newest chapter gives that chapter's number, whole, as
   `counts.chapters`. It is never `n/a` while an item says any of these.
 
@@ -161,7 +165,9 @@ Points:
 Points:
 
 - **S3.9** `pages` gives one entry per page. Where the item says a page count, it's that many.
-- **S3.10** Page thumbnails, where the site serves them, a work's and a chapter's.
+- **S3.10** Page thumbnails, where the site serves them, a work's and a chapter's: **all of
+  them**. A site shows a long work's first thumbnails and the rest on further pages, so `thumbs` goes on
+  by `next` until the last page's. A case proves it with a long work.
 - **S3.11** A whole-work archive, where the site offers one.
 
 ### The plain functions

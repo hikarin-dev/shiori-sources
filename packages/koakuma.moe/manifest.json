@@ -13,7 +13,13 @@
     "fr",
     "it",
     "ko",
-    "pt"
+    "pt",
+    "ru",
+    "es",
+    "th",
+    "de",
+    "id",
+    "uk"
   ],
   "hosts": [
     {
@@ -83,8 +89,8 @@
   },
   "buckets": [
     {
-      "match": "koakuma.moe/api/v1/galleries",
-      "path": "/api/v1/galleries?filter[q]={q}",
+      "match": "koakuma.moe/browse",
+      "path": "/browse?q={q}",
       "interval": 5000,
       "basis": {
         "from": "published",
@@ -161,14 +167,48 @@
       "fr",
       "it",
       "ko",
-      "pt"
+      "pt",
+      "ru",
+      "es",
+      "th",
+      "de",
+      "id",
+      "uk"
     ],
     "sorts": [
       {
         "id": "relevance",
         "name": "Best match"
       },
-      "latest"
+      "latest",
+      {
+        "id": "oldest",
+        "name": "Oldest"
+      },
+      {
+        "id": "views",
+        "name": "Most viewed"
+      },
+      {
+        "id": "favourites",
+        "name": "Most favourited"
+      },
+      {
+        "id": "rated",
+        "name": "Top rated"
+      },
+      {
+        "id": "pages",
+        "name": "Page count"
+      },
+      {
+        "id": "title",
+        "name": "Title, A to Z"
+      },
+      {
+        "id": "title-desc",
+        "name": "Title, Z to A"
+      }
     ]
   },
   "filters": [
@@ -210,8 +250,8 @@
     },
     {
       "id": "language",
-      "name": "Language",
-      "kind": "one",
+      "name": "Languages",
+      "kind": "many",
       "on": [
         "latest",
         "popular",
@@ -222,10 +262,6 @@
         "search"
       ],
       "options": [
-        {
-          "id": "any",
-          "name": "Any"
-        },
         {
           "id": "en",
           "name": "English"
@@ -253,6 +289,102 @@
         {
           "id": "pt",
           "name": "Portuguese"
+        },
+        {
+          "id": "ru",
+          "name": "Russian"
+        },
+        {
+          "id": "es",
+          "name": "Spanish"
+        },
+        {
+          "id": "th",
+          "name": "Thai"
+        },
+        {
+          "id": "de",
+          "name": "German"
+        },
+        {
+          "id": "id",
+          "name": "Indonesian"
+        },
+        {
+          "id": "uk",
+          "name": "Ukrainian"
+        },
+        {
+          "id": "none",
+          "name": "No text"
+        }
+      ]
+    },
+    {
+      "id": "collection",
+      "name": "Collections",
+      "kind": "many",
+      "on": [
+        "latest",
+        "popular",
+        "popular-day",
+        "popular-month",
+        "popular-halfyear",
+        "popular-year",
+        "search"
+      ],
+      "options": [
+        {
+          "id": "koharu",
+          "name": "Koharu"
+        },
+        {
+          "id": "sukebe",
+          "name": "Sukebe"
+        },
+        {
+          "id": "koakuma",
+          "name": "Koakuma"
+        }
+      ]
+    },
+    {
+      "id": "only",
+      "name": "Only show",
+      "kind": "many",
+      "on": [
+        "search"
+      ],
+      "options": [
+        {
+          "id": "expunged",
+          "name": "Expunged"
+        },
+        {
+          "id": "removed",
+          "name": "Removed from source"
+        },
+        {
+          "id": "torrent",
+          "name": "With a torrent"
+        }
+      ]
+    },
+    {
+      "id": "hide",
+      "name": "Hide",
+      "kind": "many",
+      "on": [
+        "search"
+      ],
+      "options": [
+        {
+          "id": "duplicates",
+          "name": "Duplicates"
+        },
+        {
+          "id": "rough",
+          "name": "Rough or machine translations"
         }
       ]
     },

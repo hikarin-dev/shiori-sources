@@ -70,6 +70,7 @@ Read from this source's recordings (`recordings/omegascans.org`).
 - **Tags.** The site's comics page filters by five tags (Drama, Harem, Romance, Fantasy, MILF), the same
   five `GET /tags` answers; a series carries others besides (Revenge, Humiliation, Possession), which nothing
   filters by. A typed tag outside the five finds nothing.
+- **Every order goes both ways** (`order=asc`, `desc`), as the site's comics page has them, each with the status and the tags.
 - **`adult` is ignored.** `adult=false` answered exactly what `adult=true` did, the same series in the same order
   (`/query?…orderBy=total_views…&adult=false`, recorded beside `popular-1`'s). The references' account of it
   (adult titles alone, all-ages ones alone) is of the API's earlier version, so there is no content filter: the

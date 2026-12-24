@@ -1,0 +1,20 @@
+{
+  "call": "search",
+  "args": [
+    "bunny",
+    null,
+    {
+      "sort": "title-desc"
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "needs": [
+    "check"
+  ],
+  "asks": [
+    "get-koakuma-moe-browse-a06df43f"
+  ],
+  "gives": "search-title-desc.answer.json"
+}

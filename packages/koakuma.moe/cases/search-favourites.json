@@ -1,0 +1,25 @@
+{
+  "call": "search",
+  "args": [
+    "bunny",
+    null,
+    {
+      "sort": "favourites",
+      "filters": {
+        "collection": [
+          "koharu"
+        ]
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "needs": [
+    "check"
+  ],
+  "asks": [
+    "get-koakuma-moe-browse-a46b7a9d"
+  ],
+  "gives": "search-favourites.answer.json"
+}

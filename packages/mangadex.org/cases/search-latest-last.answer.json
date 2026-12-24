@@ -1,0 +1,1267 @@
+{
+  "items": [
+    {
+      "ref": "7f9915f2-3c98-4eb6-ac6f-f0bb489c8cb7",
+      "title": {
+        "ja-Latn": "Eternal Arcadia - Kuuzoku Roman!",
+        "en": "Skies of Arcadia - Romance of the Air Pirates!",
+        "ja": "エターナルアルカディア 空賊浪漫！"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Eternal Arcadia - Air Pirate Romanticism!"
+        },
+        {
+          "lang": "en",
+          "text": "Eternal Arcadia: Air Pirate Romance!"
+        }
+      ],
+      "description": {
+        "en": "A one-volume anthology of one-shots based on the RPG Skies of Arcadia, all created by various manga authors."
+      },
+      "cover": "https://uploads.mangadex.org/covers/7f9915f2-3c98-4eb6-ac6f-f0bb489c8cb7/b23e4bf9-d2ea-4190-9283-1e52fd110294.jpg",
+      "people": [
+        {
+          "name": "Masui Takeware",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Umekawa Kazumi",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Nakajima Hatsumi",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Hiura R",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Ishimoto Lisa",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Ayaki Sooto",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Mawatari Takemaru",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Wata Ruh",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Kawachi Izumi (河内和泉)",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Murasaki Shun",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Takatou Sachi",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "thriller"
+        },
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "format",
+          "name": "anthology"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2001
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "94f85fd7-e6cf-498c-844d-3fbd55a81331",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "eb067519-44c0-45fc-ac12-50e0762d03a3",
+      "title": {
+        "ja-Latn": "Hana wa Nisemono",
+        "ja": "花はニセモノ"
+      },
+      "description": {
+        "en": "Mori and Ayumu are a homosexual couple in college in a happy relationship. However, after Ayumu prays at a shrine for them to always be together, the shrine's deity intervenes by turning him into a girl, and now everyone except for them think Ayumu has always been a girl."
+      },
+      "cover": "https://uploads.mangadex.org/covers/eb067519-44c0-45fc-ac12-50e0762d03a3/23a42e0b-f38d-4ae9-82dc-244bff44e60d.jpg",
+      "people": [
+        {
+          "name": "Sengoku Hiroko",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "genderswap"
+        },
+        {
+          "kind": "genre",
+          "name": "boys' love"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2015
+      },
+      "original": "ja"
+    },
+    {
+      "ref": "beb25ef5-a947-423c-948c-2a43c038f3b4",
+      "title": {
+        "en": "Seaside Return"
+      },
+      "description": {
+        "en": "Seven years after graduating from high school leaving the boring northern fishing village she grew up in for a career in the bright lights and fast pace of Tokyo, Miyo comes back and finds things much as she left them. Coming home again is never easy, but it's the place you can always return."
+      },
+      "cover": "https://uploads.mangadex.org/covers/beb25ef5-a947-423c-948c-2a43c038f3b4/2d7ed84d-5ed5-46d3-98d1-beba5f1f28e4.jpg",
+      "people": [
+        {
+          "name": "Saki Setouichi",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2016
+      },
+      "original": "ja"
+    },
+    {
+      "ref": "b63c4dad-1c67-4616-b4c1-73b2e6a7eb2e",
+      "title": {
+        "en": "Ashita mo Sekai wa Itsumo Doori",
+        "ja-Latn": "Ashita mo Sekai wa Itsumodoori",
+        "tr": "Dünya Yarın da Her Zamanki Gibi Olacak",
+        "ja": "明日も世界はいつも通り"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "The World Will Be the Same Again Tomorrow"
+        }
+      ],
+      "description": {
+        "en": "A high school girl is bored with her everyday life."
+      },
+      "cover": "https://uploads.mangadex.org/covers/b63c4dad-1c67-4616-b4c1-73b2e6a7eb2e/e1bbbef3-2736-42d3-9b90-e430d1b952a1.jpg",
+      "people": [
+        {
+          "name": "Nanase Yuugo",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "original": "ja"
+    },
+    {
+      "ref": "2c4f6295-c63f-468d-a8fb-db88d226522c",
+      "title": {
+        "en": "Shirube no Michi",
+        "ja": "知る辺の道"
+      },
+      "description": {
+        "en": "A collection of six short stories originally published in various josei, shoujo, and seinen magazines. Chapters 1-2 are related; the rest are standalone.\n\nChapter 1 (Shirube no Michi): Mao lives a complex life, she attracts spirits and she constantly has to keep her father from losing his soul! One day she meets a man who says he is a 'guide' for souls that are lost and it turns out he had come for her father! Being motherless, losing her father would mean that Mao would be sent to live with her relatives, but when all hope seems lost the 'guide' proposes a deal that will allow Mao to keep her father temporarily…\n\nChapter 2 (Illusion Orangery): Mao is still working for the mysterious spirit guide, but on the day he warns her to \"beware of the invitation\", the smell of citrus fruits lingering in the air accompanies our young psychic on an odd game of hide-and-seek in a haunted house.\n\nChapter 3 (Heaven's Fairy): Shinobu's plans for the summer are ruined when her mother sends her off to her grandparents' countryside home. Bored and friendless, she prepares herself for a long, dreary holiday – but soon discovers that she has something in common with her grandfather – something quite magical…literally!\n\nStory 4, Foxfire (josei): An adopted girl comes to terms with her family.\n\nStory 5, Box (seinen): An abused girl loses her mother.\n\nStory 6, Angel's Ladder (shoujo): The story of the relationship of two sisters – one sickly and abusive, and the other struggling to cope with her."
+      },
+      "cover": "https://uploads.mangadex.org/covers/2c4f6295-c63f-468d-a8fb-db88d226522c/1704b22d-f494-4c12-a1fb-8591304abc46.jpg",
+      "people": [
+        {
+          "name": "Konno Kita",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "original": "ja"
+    },
+    {
+      "ref": "12d39e07-03a2-4063-b5ed-6f6f736a7c4b",
+      "title": {
+        "en": "Inai Boku wa Hotarumachi ni Iru",
+        "ja": "いないボクは蛍町にいる"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "I Don't Exist in this Firefly City"
+        }
+      ],
+      "description": {
+        "en": "Despondent over the death of his best friend Takuya, Takeru wishes on a shooting star to meet his friend just one more time. A glimmer of light leads him to an ancient tree stump with a giant hole in it, a hole that impossibly leads to an entire city. It's the same city as his, the same people and places, but with two key differences: Takuya is still alive there, and Takeru isn't.\nA 2-volume series."
+      },
+      "cover": "https://uploads.mangadex.org/covers/12d39e07-03a2-4063-b5ed-6f6f736a7c4b/5d3a1482-e850-4d4f-a5ab-a1b48114be05.jpg",
+      "people": [
+        {
+          "name": "Tanaka Miho",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2013
+      },
+      "original": "ja"
+    },
+    {
+      "ref": "99127ba3-1e4d-47f5-96cd-607e8f17f0ae",
+      "title": {
+        "en": "[zion]",
+        "ja": "[ザイオン]",
+        "ru": "[Сион]",
+        "zh-Hans": "[裁定者]"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "[Zion]"
+        }
+      ],
+      "description": {
+        "en": "Judges are the messengers of the Central Government, sent out to punish delinquent cities. They have the ability to control programmed \"seeds\", causing explosive growth. After a disease breaks out among the \"Children of Babel\", those Judges who're given power through Central's research, Central requires the data of a natural Judge like Sion. However, Central is also interested in the legend of the \"Heavenly City\", which Sion is named after; what could their true purpose be?"
+      },
+      "cover": "https://uploads.mangadex.org/covers/99127ba3-1e4d-47f5-96cd-607e8f17f0ae/0aced10e-1e06-4df3-9159-f3680ec2365a.jpg",
+      "people": [
+        {
+          "name": "Kayase Shiki",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2005
+      },
+      "original": "ja"
+    },
+    {
+      "ref": "18d15342-e478-4073-9e13-175af4c182a1",
+      "title": {
+        "en": "Shikou Shounen",
+        "ja": "思考少年"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Thought Boy"
+        }
+      ],
+      "description": {
+        "en": "A series of loosely-connected vignettes, each lead to the next by a stray thought. A young hit-man chased from his home; a dropped key to a bloody room; a meat-locker to hide a corpse; the watchful eyes of crows; a criminal's chance at salvation; the sight of music in the air. Where will this story take you, and in what place will it end?"
+      },
+      "cover": "https://uploads.mangadex.org/covers/18d15342-e478-4073-9e13-175af4c182a1/41ce1f6c-406a-4237-bea7-0430cf0c8626.jpg",
+      "people": [
+        {
+          "name": "Fujiwara Kaoru",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 1994
+      },
+      "original": "ja"
+    },
+    {
+      "ref": "c557bee8-0eca-44f8-8983-868a9b842c77",
+      "title": {
+        "en": "Amnesia Later - New World"
+      },
+      "description": {
+        "en": "The heroine wakes up on the morning of August 1 and discovers she has absolutely no memories of the past. A boy appears before her, and he introduces himself as a \"spirit\" named Orion. The heroine struggles to regain her memories under the guidance of Orion. She then receives a phone call, but she does not recognize the name on her mobile phone screen. She meets her apparent \"boyfriend,\" despite not knowing his face.\n\nEspañol\nLa heroína se despierta en la mañana del 1 de agosto y descubre que no tiene ningún recuerdo del pasado. Un niño aparece ante ella, y se presenta como un \"espíritu\" llamado Orión. La heroína lucha por recuperar sus recuerdos bajo la guía de Orión. Entonces recibe una llamada telefónica, pero no reconoce el nombre en la pantalla de su teléfono móvil. Se encuentra con su aparente \"amigo\", a pesar de no conocer su rostro."
+      },
+      "cover": "https://uploads.mangadex.org/covers/c557bee8-0eca-44f8-8983-868a9b842c77/d93c9656-5c11-4c21-8ad1-4f5b323a4482.jpg",
+      "people": [
+        {
+          "name": "Otomate",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Kitazawa Kyou",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "theme",
+          "name": "reverse harem"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2017
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "db58a68b-78c5-4a15-a3d8-fb8d94bc8f19",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "148a1b72-64e9-4459-b0a2-d40f45cace24",
+      "title": {
+        "ja-Latn": "+C: Sword and Cornett Appendix",
+        "en": "+C (Plus-si): Sword and Cornett Appendix",
+        "ja": "プラスシー: Sword and Cornett Appendix",
+        "ru": "Плюс-Си: Меч и Корнет Дополнение"
+      },
+      "description": {
+        "en": "A collection of side stories for +C: Sword and Cornett."
+      },
+      "cover": "https://uploads.mangadex.org/covers/148a1b72-64e9-4459-b0a2-d40f45cace24/43f62f6c-d94a-48ec-aa2d-aa10c0c413ea.jpg",
+      "people": [
+        {
+          "name": "Yugyoji Tama",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "historical"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2014
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "6a885c00-c135-485c-9635-379619e917a6",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "6b08c5dd-9801-4e58-8e65-f15b91c7223a",
+      "title": {
+        "en": "A Fish Came"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Saenseon-i wass-eoyo"
+        },
+        {
+          "lang": "en",
+          "text": "Появление Рыбки"
+        },
+        {
+          "lang": "en",
+          "text": "생선이 왔어요"
+        }
+      ],
+      "description": {
+        "en": "You are already a fish in my fish bowl. I am originally a fish."
+      },
+      "cover": "https://uploads.mangadex.org/covers/6b08c5dd-9801-4e58-8e65-f15b91c7223a/7537ae88-9b43-437a-a695-f5adf840bc6b.jpg",
+      "people": [
+        {
+          "name": "Yang Baek",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Lee Hyun Do",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "original": "ko",
+      "direction": "vertical"
+    },
+    {
+      "ref": "171fec2d-2b47-4871-b90a-b2644995dedb",
+      "title": {
+        "en": "My Rosy Honey",
+        "ja-Latn": "Barairo My Honey",
+        "ru": "Мой милый Барейро",
+        "zh-Hans": "蔷薇色my honey",
+        "ko": "장미빛 my 허니",
+        "ja": "薔薇色myハニー",
+        "th": "La vie d'amour My Honey สีชมพู"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "My Lovely Honey"
+        },
+        {
+          "lang": "en",
+          "text": "My Rose Colored Honey"
+        }
+      ],
+      "description": {
+        "en": "From Aerandria Scans: At first, she might seem just a cute girl, pretty like a doll, but as soon as she opens her mouth, it becomes clear that she’s a really shrewd and independent girl! Her name is Koume and she has a “date with destiny!” She meets one very cool “tiger-master” and one very hot “tiger-tamer” and they are both handsome young men… But what is the truth about them?"
+      },
+      "cover": "https://uploads.mangadex.org/covers/171fec2d-2b47-4871-b90a-b2644995dedb/a0b9ad4d-268c-46c2-8232-eb458eabff70.png",
+      "people": [
+        {
+          "name": "Ohmi Tomu",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2005
+      },
+      "original": "ja"
+    },
+    {
+      "ref": "6413f0ab-a5eb-4bb0-bf43-29beb51a9c8c",
+      "title": {
+        "en": "Erotic Fairy Tales - Sweet Going... Torn Between Two Lovers",
+        "ja": "えろ◆めるへん ゴーインに甘く…ふたりの愛人から責められて",
+        "ja-Latn": "Ero Meruhen - Goin ni Amaku... Futari no Kare Kara Semerarete"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Erotic Fairy Tales: Sweet Going... Torn Between Two Lovers"
+        },
+        {
+          "lang": "ja",
+          "text": "えろ♥めるへん ゴーインに甘く…ふたりの愛人から責められて"
+        }
+      ],
+      "description": {
+        "en": "Lady Grey and Lize have known each other since childhood. Lately, Lady Grey has started to feel things have gone stale between them. Wishing to feel excited and extravagant in a relationship she wakes up to a blessing… or is it a curse?\n\nPart of the *Erotic Fairy Tales* series."
+      },
+      "cover": "https://uploads.mangadex.org/covers/6413f0ab-a5eb-4bb0-bf43-29beb51a9c8c/03087cf9-164c-472f-8771-c123581e919c.jpg",
+      "people": [
+        {
+          "name": "Aoyama Risa",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "erotica",
+      "status": "completed",
+      "years": {
+        "start": 2013
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "0e808eb1-b04a-482a-9c83-9b48bf6217a6",
+          "relation": "other"
+        },
+        {
+          "ref": "65c6630c-2ee1-4228-874c-95e33bd0598a",
+          "relation": "other"
+        },
+        {
+          "ref": "65c6630c-2ee1-4228-874c-95e33bd0598a",
+          "relation": "other"
+        },
+        {
+          "ref": "7aa34763-c293-4a4d-982b-35d342aae38b",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "f981d2b1-1f56-47df-af1a-2c3db7f9e42b",
+      "title": {
+        "en": "Yukionna Gensou - Michiyuki Hen",
+        "ja-Latn": "Yukionna Gensou - Michiyuki-hen",
+        "ja": "雪女幻想 みちゆき篇"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Snow Illusion (French)"
+        },
+        {
+          "lang": "en",
+          "text": "Snow Woman Fantasy: Chronicles of Michiyuki"
+        }
+      ],
+      "description": {
+        "en": "Nobody in the town knows where Yuki comes from, but everyone agrees she's a good wife—loving, pretty, and meek. But things aren't always what they seem. Who is Yuki really, and why is her body always so, so cold?\n\nLinks:\nAuthor's Twitter: @icori_a"
+      },
+      "cover": "https://uploads.mangadex.org/covers/f981d2b1-1f56-47df-af1a-2c3db7f9e42b/e6a69b32-f2cf-4973-9c25-a73cf733f284.jpg",
+      "people": [
+        {
+          "name": "Ando Icori",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "original": "ja",
+      "related": [
+        {
+          "ref": "c67a9f77-36be-4b8f-b326-64a5841dc792",
+          "relation": "sequel"
+        }
+      ]
+    },
+    {
+      "ref": "f5d9ebc1-2271-413b-9500-b03ae1934f0c",
+      "title": {
+        "en": "Absorb; Ability"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Ability Absorb"
+        },
+        {
+          "lang": "en",
+          "text": "Absorb Ability"
+        },
+        {
+          "lang": "en",
+          "text": "Absorb: Ability"
+        },
+        {
+          "lang": "en",
+          "text": "Abuabi"
+        },
+        {
+          "lang": "en",
+          "text": "Поглощение способностей"
+        },
+        {
+          "lang": "en",
+          "text": "قدرة; الإمتصاص"
+        },
+        {
+          "lang": "en",
+          "text": "アブアビ"
+        },
+        {
+          "lang": "en",
+          "text": "魔女伦结婚大作战 (よねやませつこ)"
+        },
+        {
+          "lang": "en",
+          "text": "魔女倫結婚大作戰 (よねやませつこ)"
+        }
+      ],
+      "description": {
+        "en": "Japan is ravaged by a new form of influenza so lethal, that only one person out of a hundred thousand can survive an infection. What is this virus and what does it do? Why is there no cure, even after five years?\n\nKazuma, a man able to withstand the infection of the unknown virus, \"Cherubim [kerubimu],\" has obtained the power to save his twin sister from facing the influenza! While Kazuma saves other people's suffering by using his new power, he will also encounter many surprising and painful things… A serious and comedic story of new abilities begins!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/f5d9ebc1-2271-413b-9500-b03ae1934f0c/abec3f95-3be5-4c21-910d-aac0f269410f.jpg",
+      "people": [
+        {
+          "name": "Yoneyama Setsuko",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "original": "ja"
+    },
+    {
+      "ref": "430a75be-281c-4a0e-9537-14db352cad92",
+      "title": {
+        "en": "Sasagerareta Yoru no Otome",
+        "ja": "ささげられた夜の乙女"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Arabian Pearl"
+        }
+      ],
+      "description": {
+        "en": "The guest of a foreign prince, Robert St. Claire is given a beautiful slave for his pleasure. Unusual customs aside, he finds himself in a terrible dilemma. Not only is she English, but the daughter of a friend. In order to rescue her from captivity, he must use her like a harem girl in every way possible…\n\nLady Syria Davenport has been abducted, sold into slavery, and now finds herself in the bed of an Infidel lord. If she gives him erotic pleasure with subservient eagerness, there is a glimmer of hope in her future. Anxious to escape, she finds that perhaps sexual servitude isn't the prison she once imagined. Besides, every time she gives her lover satisfaction, she receives a rare and valuable pearl as a reward.\n\nAn English lord and a lovely slave find that circumstance and fate have a hand in granting those rare Arabian Pearls…"
+      },
+      "cover": "https://uploads.mangadex.org/covers/430a75be-281c-4a0e-9537-14db352cad92/7119ec6c-f501-4db3-bd91-0ea0b4631f39.png",
+      "people": [
+        {
+          "name": "Emma Wildes",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Natsuo Kou",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "historical"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "erotica",
+      "status": "completed",
+      "years": {
+        "start": 2013
+      },
+      "original": "ja"
+    },
+    {
+      "ref": "d070b3f4-edb5-4064-bdcc-f70269e122e7",
+      "title": {
+        "en": "Battle Rabbits",
+        "ru": "Боевые Кролики",
+        "ja": "バトラビッツ",
+        "zh-Hans": "战斗兔",
+        "zh-Hant": "戰鬥兔",
+        "ko": "배틀래빗츠"
+      },
+      "description": {
+        "en": "Kokuryuu Kaguya was only a little boy when he witnessed his father murdered by demons. He spent years trying to convince people about what he witnessed, but was dismissed as a traumatized child with an over-active imagination. Now a teenager, Kaguya still remembers what happened.\n\nOne day, Kaguya is struck by a mysterious light and meets a young girl named Mao—a skillful warrior wearing bunny ears—who rescues him from a demons' attack, then demands to know what planet he's from! Kaguya finds himself inducted into a secret organization of other-worldly individuals whose goal is to defend Earth from monstrous invaders. Reborn as a Battle Rabbit, strange powers awaken within Kaguya which allow him to fight these creatures and seek vengeance for his father's death."
+      },
+      "cover": "https://uploads.mangadex.org/covers/d070b3f4-edb5-4064-bdcc-f70269e122e7/a1e61137-0514-4918-b230-b68f400260c2.jpg",
+      "people": [
+        {
+          "name": "Amemiya Yuki",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Ichihara Yukino",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "theme",
+          "name": "time travel"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "aliens"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2015
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "16fea29f-2511-47e0-bdc5-cf73e08c7143",
+          "relation": "other"
+        },
+        {
+          "ref": "2d90be74-250d-434d-9bd2-e0fec1adefa2",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "48eba9eb-7ac6-492c-9e45-fa91ef9708da",
+      "title": {
+        "en": "Ai Daro"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Love Star"
+        },
+        {
+          "lang": "en",
+          "text": "Real Love"
+        },
+        {
+          "lang": "en",
+          "text": "愛だろ"
+        }
+      ],
+      "description": {
+        "en": "Can happiness be found in the delicate balance between passion and love? Twins Shun and Shu have had no luck in love. However, a chance encounter reunites former lovers Shu and Naomichi after their breakup of three years ago. While the two had a budding relationship in the past, things fell apart and they went their separate ways. Now, fate brings them back together once again. Could it be that relationship that they once shared in the past is what they have been looking for all along? Can they both find the meaning of real love?\n\nIncludes story, 2 chapters long, called *Love Star*."
+      },
+      "cover": "https://uploads.mangadex.org/covers/48eba9eb-7ac6-492c-9e45-fa91ef9708da/7d384905-c08d-4a81-9b49-6f8775a75ab7.jpg",
+      "people": [
+        {
+          "name": "Oda Mitsuki",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "erotica",
+      "status": "completed",
+      "original": "ja"
+    },
+    {
+      "ref": "f0d010f1-f8cc-4f81-b332-e3d86d207e75",
+      "title": {
+        "en": "Mato-chan",
+        "ja": "まとちゃん"
+      },
+      "description": {
+        "en": "Mato-chan is a 3rd grade elementary school girl that likes bugs sooo much. Take a look at Mato-chan and friends' daily life!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/f0d010f1-f8cc-4f81-b332-e3d86d207e75/1c505947-5543-432b-a8b6-35622ee5d30e.jpg",
+      "people": [
+        {
+          "name": "Yuuki Shinichi",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "format",
+          "name": "4-koma"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2004
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "1efbf595-725a-4b47-b5df-5bccab14fcb1",
+          "relation": "sequel"
+        }
+      ]
+    },
+    {
+      "ref": "a9b8c5ae-b534-45a9-9ef1-bdec077cce70",
+      "title": {
+        "en": "Saihate no Ao",
+        "ja": "最果てのアオ"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "The Deepest Blue"
+        }
+      ],
+      "description": {
+        "en": "After losing his memories in a traffic accident 3 years ago, Haru is now living with Kiriyuu, his saviour and legal guardian. But after a school trip where he and his friends wander in an ancient lab, Haru discovers that there might be more to his lost memories than he thought."
+      },
+      "cover": "https://uploads.mangadex.org/covers/a9b8c5ae-b534-45a9-9ef1-bdec077cce70/060162d6-393e-436a-9285-36a40dca4c04.jpg",
+      "people": [
+        {
+          "name": "Fuyume Saya",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2014
+      },
+      "original": "ja"
+    }
+  ],
+  "next": 20
+}

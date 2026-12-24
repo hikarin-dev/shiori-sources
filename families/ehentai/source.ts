@@ -24,6 +24,9 @@ const ALL_BITS = 1023;
 const STARS: Record<string, number> = { two: 2, three: 3, four: 4, five: 5 };
 // The fewest pages, as the search's `f_spf`.
 const FEWEST: Record<string, number> = { 'min-20': 20, 'min-50': 50, 'min-100': 100, 'min-200': 200 };
+// The toplists' numbers (`tl`), by the lists' ids, and how many parts of 50 the site shows of one.
+const TOPLISTS: Record<string, number> = { 'popular-day': 15, 'popular-month': 13, 'popular-year': 12, 'popular-all': 11 };
+const TOPLIST_PARTS = 200;
 // The site's languages, by the model's codes, as its `language:` tags name them.
 const LANGUAGES: Record<string, string> = {
   ja: 'japanese', en: 'english', zh: 'chinese', ko: 'korean', nl: 'dutch', fr: 'french', de: 'german', hu: 'hungarian',
@@ -233,6 +236,11 @@ export default defineSource((h, site) => {
     list: async (kind, next) => {
       if (kind === 'latest') return results(paged(new URL(`${home}/`), next));
       if (kind === 'popular') return results(`${home}/popular`);
+      if (TOPLISTS[kind]) {
+        const p = typeof next === 'number' && next > 0 ? next : 0;
+        const part = await results(`${home}/toplist.php?tl=${TOPLISTS[kind]}${p ? `&p=${p}` : ''}`);
+        return { items: part.items, next: part.items.length && p + 1 < TOPLIST_PARTS ? p + 1 : null };
+      }
       return fail('changed', `there is no list "${kind}"`);
     },
 
@@ -247,8 +255,11 @@ export default defineSource((h, site) => {
       if (stars) { url.searchParams.set('f_srdd', String(stars)); url.searchParams.set('f_sr', 'on'); }
       const fewest = FEWEST[String(how?.filters?.pages ?? '')];
       if (fewest) url.searchParams.set('f_spf', String(fewest));
+      const most = /^\s*(\d{1,4})\s*$/.exec(String(how?.filters?.['pages-most'] ?? ''))?.[1];
+      if (most) url.searchParams.set('f_spt', most);
       if (how?.filters?.expunged === true) url.searchParams.set('f_sh', 'on');
-      if (fewest || how?.filters?.expunged === true) url.searchParams.set('advsearch', '1');
+      if (how?.filters?.torrent === true) url.searchParams.set('f_sto', 'on');
+      if (fewest || most || how?.filters?.expunged === true || how?.filters?.torrent === true) url.searchParams.set('advsearch', '1');
       return results(paged(url, next));
     },
 

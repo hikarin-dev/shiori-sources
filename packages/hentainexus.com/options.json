@@ -1,0 +1,19 @@
+{
+  "seen": [
+    "https://hentainexus.com/",
+    "https://hentainexus.com/favorites"
+  ],
+  "orders": {
+    "Newest": "latest",
+    "sort:popular": "popular"
+  },
+  "filters": {
+    "tag:, magazine:, publisher:, event:, circle:, parody:": "tags",
+    "artist:": "people",
+    "pages:": "pages",
+    "-word": "not"
+  },
+  "lists": {
+    "favourites": "the list of the most favourited is a page of its own, and the search has no such order"
+  }
+}

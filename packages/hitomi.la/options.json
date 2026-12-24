@@ -1,0 +1,24 @@
+{
+  "seen": [
+    "https://hitomi.la/search.html"
+  ],
+  "orders": {
+    "Date Added": "latest",
+    "Date Published": "published",
+    "Popular: Today": "popular",
+    "Popular: Week": "popular-week",
+    "Popular: Month": "popular-month",
+    "Popular: Year": "popular-year",
+    "Random": {
+      "left": "it has no parts that move on: each asking is another order"
+    }
+  },
+  "filters": {
+    "type:": "category",
+    "language:": "language",
+    "artist:": "people",
+    "tag:, female:, male:, series:, character:, group:": "tags",
+    "-tag": "exclude",
+    "language of the page": "languages"
+  }
+}

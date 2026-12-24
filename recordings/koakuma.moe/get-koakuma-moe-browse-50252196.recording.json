@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://koakuma.moe/browse?q=bunny&sort=rating&hide=rough&hide=duplicates",
+    "headers": {
+      "referer": "https://koakuma.moe/",
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 302,
+    "url": "https://koakuma.moe/browse?q=bunny&sort=rating&hide=rough&hide=duplicates",
+    "headers": {
+      "content-length": "0",
+      "location": "https://koakuma.moe/browse?hide=duplicates,rough&q=bunny&sort=rating"
+    },
+    "body": "get-koakuma-moe-browse-50252196.bin"
+  },
+  "at": "2026-12-24T09:06:54.721Z"
+}

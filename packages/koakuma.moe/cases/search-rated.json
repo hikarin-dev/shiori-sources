@@ -1,0 +1,27 @@
+{
+  "call": "search",
+  "args": [
+    "bunny",
+    null,
+    {
+      "sort": "rated",
+      "filters": {
+        "hide": [
+          "rough",
+          "duplicates"
+        ]
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "needs": [
+    "check"
+  ],
+  "asks": [
+    "get-koakuma-moe-browse-50252196",
+    "get-koakuma-moe-browse-5c5f48fb"
+  ],
+  "gives": "search-rated.answer.json"
+}

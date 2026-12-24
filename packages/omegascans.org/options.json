@@ -1,0 +1,20 @@
+{
+  "seen": [
+    "https://omegascans.org/comics"
+  ],
+  "orders": {
+    "Total views, descending": "popular",
+    "Total views, ascending": "popular-last",
+    "Latest, descending": "latest",
+    "Latest, ascending": "latest-last",
+    "Created at, descending": "new",
+    "Created at, ascending": "new-last",
+    "Title, ascending": "title",
+    "Title, descending": "title-desc"
+  },
+  "filters": {
+    "Status": "status",
+    "Tags": "genre",
+    "A tag's own link": "tags"
+  }
+}

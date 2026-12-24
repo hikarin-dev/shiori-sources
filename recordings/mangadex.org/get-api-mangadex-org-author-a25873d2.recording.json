@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://api.mangadex.org/author?name=Endou+Tatsuya&limit=100",
+    "headers": {
+      "user-agent": "<client>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://api.mangadex.org/author?name=Endou+Tatsuya&limit=100",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "2165"
+    },
+    "body": "get-api-mangadex-org-author-a25873d2.json"
+  },
+  "at": "2026-12-24T09:10:09.540Z"
+}

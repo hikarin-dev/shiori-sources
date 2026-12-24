@@ -1,0 +1,17 @@
+{
+  "call": "search",
+  "args": [
+    "wife",
+    null,
+    {
+      "sort": "new-last"
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-api-omegascans-org-query-03f0d331"
+  ],
+  "gives": "search-new-last.answer.json"
+}

@@ -1,0 +1,16 @@
+{
+  "call": "list",
+  "args": [
+    "popular-day",
+    null
+  ],
+  "proves": [
+    "S3.1"
+  ],
+  "asks": [
+    "get-e-hentai-org-toplist-php-d6f84b9f",
+    "post-api-e-hentai-org-api-php-aa03ea2a",
+    "post-api-e-hentai-org-api-php-841357a1"
+  ],
+  "gives": "toplist.answer.json"
+}

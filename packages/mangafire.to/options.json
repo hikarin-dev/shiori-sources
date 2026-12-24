@@ -1,0 +1,37 @@
+{
+  "seen": [
+    "https://mangafire.to/browse"
+  ],
+  "orders": {
+    "Best match": "relevance",
+    "Recently updated": "latest",
+    "Recently added": "new",
+    "Title": "title",
+    "Year (newest)": "year",
+    "Highest rated": "rated",
+    "Trending": "trending",
+    "Most viewed (7 days)": "popular-week",
+    "Most viewed (30 days)": "popular",
+    "Most viewed (all time)": "popular-all",
+    "Most followed": "followed",
+    "Rank": "rank"
+  },
+  "filters": {
+    "Content rating": "rating",
+    "Genres (include)": "genre",
+    "Genres (exclude)": "not-genre",
+    "Genres AND / OR": "any",
+    "Themes": "theme",
+    "Demographics": "demographic",
+    "Type": "type",
+    "Status": "status",
+    "Languages": "languages",
+    "Languages of the person": "setting:languages",
+    "Author, Artist": "people",
+    "Release year (from)": "year",
+    "Release year (to)": "year-to",
+    "Chapters (min)": "chapters",
+    "Chapters (max)": "chapters-most",
+    "Tag links": "tags"
+  }
+}

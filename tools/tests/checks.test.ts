@@ -368,3 +368,36 @@ test('S3.15 every case that asks the site needs a verdict against it of its own,
   e.exchanges = [{ name: 'page-reader-x', at: '2026-03-06T00:00:00.000Z' }];
   assert.deepEqual(s315(record(all))[1], ['item']);
 });
+
+test('S3.4 every order and filter the site offers is had or left out with a reason, and a list is an order of the search too', async () => {
+  const m: Manifest = { ...manifest, lists: ['popular', 'latest'], search: { sorts: ['popular'], tags: ['genre'] }, filters: [{ id: 'status', name: 'Status', kind: 'one', options: ['ongoing'] }] } as unknown as Manifest;
+  const e = await evidence([], m);
+  const says = (offered: Evidence['offered']) => { const v = verdicts({ ...e, ...(offered ? { offered } : {}) })['S3.4']!; return `${v.is}: ${v.why}`; };
+  const seen = ['https://example.org/search'], whole = { seen, orders: { 'Most viewed': 'popular' }, filters: { Status: 'status', Genres: 'tags' }, lists: { latest: 'its search has no such order' } };
+  assert.match(says(undefined), /fail: there is no options\.json/);
+  assert.match(says({ ...whole, orders: { ...whole.orders, Oldest: 'oldest' } }), /order "Oldest" is "oldest", which the manifest doesn't have/);
+  assert.match(says({ ...whole, orders: { ...whole.orders, Oldest: { left: ' ' } } }), /"Oldest" is left out with no reason/);
+  assert.match(says({ ...whole, filters: { Genres: 'tags' } }), /the manifest's "status" is none of the site's filters/);
+  assert.match(says({ seen, orders: whole.orders, filters: whole.filters }), /the list "latest" isn't an order of the search/);
+  assert.match(says({ ...whole, seen: [] }), /names no page of the site/);
+  assert.match(says({ ...whole, orders: { ...whole.orders, Random: { left: 'it has no parts' } } }), /^untested/, 'what holds still waits for its cases');
+});
+
+test('S3.10 thumbnails go on to the last page the item says, and a short work proves nothing', async () => {
+  const e = await evidence();
+  const shown = (from: number, to: number, next: Json) => ({ items: Array.from({ length: to - from + 1 }, (_, i) => ({ page: from + i, image: { url: 'https://a.cdn.example.net/t.jpg' } })), next });
+  const says = (count: number, parts: [Json, unknown][]) => {
+    const cs: Case[] = parts.map(([after], i) => ({ name: `thumbs-${i + 1}`, call: 'thumbs', args: ['a1', after], asks: cases[0]!.asks, gives: 'x', proves: ['S3.10'] }));
+    const ran = [...e.out.ran.map((r) => (r.name === 'item' && r.value ? { ...r, value: { ...(r.value as object), counts: { pages: count } } as unknown as Json } : r)),
+      ...parts.map(([, value], i) => ({ ...e.out.ran[0]!, name: `thumbs-${i + 1}`, value: value as Json }))];
+    const answers = new Map([...e.answers, ...parts.map(([, value], i) => [`thumbs-${i + 1}`, value as Json] as [string, Json])]);
+    for (const r of ran) r.again = { ...r.again, value: r.value! };
+    for (const r of ran) if (r.name === 'item') answers.set('item', r.value!);
+    const v = verdicts({ ...e, answers, pkg: { ...e.pkg, cases: [...e.pkg.cases, ...cs] }, out: { ...e.out, ran } })['S3.10']!;
+    return `${v.is}: ${v.why ?? ''}`;
+  };
+  assert.match(says(43, [[null, shown(1, 24, null)]]), /fail: thumbs-1 ends at page 24 of 43/);
+  assert.match(says(7, [[null, shown(1, 7, null)]]), /untested: no case shows a long work's/);
+  assert.doesNotMatch(says(43, [[null, shown(1, 24, 2)], [2, shown(25, 43, null)]]), /ends at page|no case shows/);
+  assert.doesNotMatch(says(102, [[null, shown(1, 102, null)]]), /ends at page|no case shows/);
+});

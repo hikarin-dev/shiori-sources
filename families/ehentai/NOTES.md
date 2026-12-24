@@ -103,6 +103,7 @@ them (facts only, as the playbook allows).
   `temp:` a plain tag.
 - **Ratings.** Everything is for adults but the Non-H category, so each item says `pornographic` but those; Non-H and
   Private have no category in the model and are left out.
+- **The toplists** (`/toplist.php`, E-Hentai's alone: yesterday, a month, a year, all time; fifty a page) are lists there. Their rows
+  name no tags, which come of the API as the other lists' do.
 - **What isn't read.** The site's star rating and favourites (no scale the model fixes yet), related versions (the
-  API names an older version's id and token, but a related item carries no token to open it by), the toplists
-  (E-Hentai's alone), the archive (paid in GP), and the original files (a signed-in account's, by its own settings).
+  API names an older version's id and token, but a related item carries no token to open it by), the archive (paid in GP), and the original files (a signed-in account's, by its own settings).

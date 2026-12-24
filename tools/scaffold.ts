@@ -72,6 +72,13 @@ export default defineCapture(() => ({
 }));
 `;
 
+// Every order and filter the site's own search and lists offer, each by what the source has of it (spec/calls.md, S3.4).
+const OPTIONS = {
+  seen: [fill('the address of each page of the site its orders and filters were read from')],
+  orders: { [fill('an order, by its name on the site')]: fill('the id of the manifest\'s sort for it, or { "left": "why it is left out" }') },
+  filters: { [fill('a filter, by its name on the site')]: fill('the id of the manifest\'s filter for it, or { "left": "why it is left out" }') },
+};
+
 const NOTES = (id: string) => `# ${id}
 
 What was learned about the site while writing this source.
@@ -112,6 +119,7 @@ export function scaffold(root: string, id: string, o: { kind: 'works' | 'series'
   };
   mkdirSync(join(dir, 'cases'), { recursive: true });
   write('manifest.json', `${JSON.stringify(manifestOf(id, o.kind, family, o.family), null, 2)}\n`);
+  write('options.json', `${JSON.stringify(OPTIONS, null, 2)}\n`);
   if (!family) {
     write('source.ts', sourceOf(id, o.kind));
     write('capture.ts', captureOf(id));

@@ -1,0 +1,32 @@
+{
+  "seen": [
+    "https://mangadex.org/titles",
+    "https://api.mangadex.org/docs/redoc.html"
+  ],
+  "orders": {
+    "Best Match": "relevance",
+    "Latest Upload": "latest",
+    "Oldest Upload": "latest-last",
+    "Title Ascending": "title",
+    "Title Descending": "title-desc",
+    "Highest Rating": "rated",
+    "Lowest Rating": "rated-last",
+    "Most Follows": "popular",
+    "Fewest Follows": "popular-last",
+    "Recently Added": "new",
+    "Oldest Added": "new-last",
+    "Year Ascending": "year-last",
+    "Year Descending": "year"
+  },
+  "filters": {
+    "Filter tags (include)": "tags",
+    "Filter tags (exclude)": "exclude",
+    "Content Rating": "rating",
+    "Magazine Demographic": "demographic",
+    "Publication Status": "status",
+    "Original Languages": "original",
+    "Publication Year": "year",
+    "Has Translated Chapters": "setting:languages",
+    "Authors, Artists": "people"
+  }
+}

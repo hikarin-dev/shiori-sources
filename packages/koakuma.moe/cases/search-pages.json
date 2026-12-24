@@ -1,0 +1,25 @@
+{
+  "call": "search",
+  "args": [
+    "bunny",
+    null,
+    {
+      "sort": "pages",
+      "filters": {
+        "only": [
+          "torrent"
+        ]
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "needs": [
+    "check"
+  ],
+  "asks": [
+    "get-koakuma-moe-browse-a67f99d8"
+  ],
+  "gives": "search-pages.answer.json"
+}

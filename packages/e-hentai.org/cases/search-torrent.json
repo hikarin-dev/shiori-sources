@@ -1,0 +1,21 @@
+{
+  "call": "search",
+  "args": [
+    "pokemon",
+    null,
+    {
+      "filters": {
+        "torrent": true,
+        "pages-most": "60"
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-e-hentai-org-8a20c3b3",
+    "post-api-e-hentai-org-api-php-df2c6f61"
+  ],
+  "gives": "search-torrent.answer.json"
+}

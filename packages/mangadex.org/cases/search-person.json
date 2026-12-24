@@ -1,0 +1,24 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "people": [
+        {
+          "name": "Endou Tatsuya",
+          "role": "story"
+        }
+      ],
+      "sort": "rated"
+    }
+  ],
+  "proves": [
+    "S3.5"
+  ],
+  "asks": [
+    "get-api-mangadex-org-author-a25873d2",
+    "get-api-mangadex-org-manga-1d485abe"
+  ],
+  "gives": "search-person.answer.json"
+}

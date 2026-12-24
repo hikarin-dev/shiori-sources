@@ -1,0 +1,25 @@
+{
+  "call": "search",
+  "args": [
+    "bunny",
+    null,
+    {
+      "sort": "title",
+      "filters": {
+        "category": [
+          "manga"
+        ]
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "needs": [
+    "check"
+  ],
+  "asks": [
+    "get-koakuma-moe-browse-8621e84f"
+  ],
+  "gives": "search-title.answer.json"
+}

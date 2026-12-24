@@ -129,8 +129,11 @@ it. For a site people already have galleries from, it's the key those galleries 
 - `pace`, `buckets`, `shares`, with their basis and its evidence ([spec/traffic.md](spec/traffic.md)).
 - `lists`, `search`, `filters`, `refs`, `defaults`, `words`, `auth`: everything the site offers of
   each, not only what's easiest. Search by tag, person and language, every filter and every order
-  the site has are owed where one request serves them.
-- `details`: how Browse's cards come by their tags, people and page or chapter counts (S3.6):
+  the site has are owed where one request serves them, and all of them together: an order that goes
+  away once a word is typed is a fault, unless the site's own search is so.
+- **`options.json`**: open the site's own search page and lists, and write down every order and filter
+  they show ([spec/package.md](spec/package.md)). Its API often takes fewer: then the search reads the page.
+- `details`: how Browse's cards come by their tags, people, category, language and page or chapter counts (S3.6):
   `inline` where the list's answer has them, else `detailsOf`: `apart` where a few requests serve a whole part's
   cards, `each` where every card costs one (`"spec": "1.1"`). The page a card is read from is often the one its
   item and thumbnails are read from too: `keptPage` asks it once.
@@ -173,6 +176,7 @@ The cases a source needs, at the least:
 | with a `languages` setting: a series' chapters, choosing a language it lacks | it lists those it has |
 | details at requests of their own (`apart`, `each`): `detailsOf` with two cards or more | which of the two words is right |
 | a whole gallery as one file, page thumbnails, who is signed in: each the site has | `archive`, `thumbs`, `account` |
+| page thumbnails of a long work: the first part and the next, or all in one | every page has one |
 | something that isn't there | the call fails as `not-found` |
 | each thing the manifest declares beyond these | that it works |
 

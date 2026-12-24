@@ -1,0 +1,28 @@
+{
+  "seen": [
+    "https://exhentai.org/?advsearch=1"
+  ],
+  "orders": {
+    "Newest first": "latest",
+    "Popular": "popular"
+  },
+  "filters": {
+    "Categories": "category",
+    "Search words with a tag's namespace": "tags",
+    "artist:": "people",
+    "language:": "languages",
+    "-tag": "exclude",
+    "Show Expunged Galleries": "expunged",
+    "Require Gallery Torrent": "torrent",
+    "Pages between (from)": "pages",
+    "Pages between (to)": "pages-most",
+    "Minimum Rating": "rating",
+    "Disable custom filters for Language, Uploader, Tags": {
+      "left": "a signed-in person's own filters, set and lifted on the site"
+    }
+  },
+  "lists": {
+    "latest": "the site's search has one order, the newest first",
+    "popular": "the site's search has one order, the newest first"
+  }
+}

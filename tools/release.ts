@@ -103,6 +103,7 @@ export async function examine(id: string): Promise<Examined> {
   const seen = captureScriptOf(pkg.dir, pkg.family) === null ? null : await readSnapshots(pkg, pageCases);
   const evidence: Evidence = {
     ...(seen ? { pages: pageCases.map((c) => ({ case: c, ...(seen.has(c.name) ? { seen: seen.get(c.name)! } : {}) })) } : {}),
+    ...(existsSync(join(pkg.dir, 'options.json')) ? { offered: json(join(pkg.dir, 'options.json')) as NonNullable<Evidence['offered']> } : {}),
     pkg, out, answers, recordings, exchanges: readExchanges(pkg.recordings), lint, accepted: accepted(id), today: todays(),
     others: packageIds().filter((other) => other !== id).map((other) => readPackage(other).manifest),
     ...(record && liveIsCurrent ? { live: record } : {}),
@@ -136,10 +137,13 @@ const TEXTS = new Set(['title', 'description', 'names']);
 // An early-access lock ends by itself: a chapter whose time has come is free, and lacks nothing.
 const ended = (key: string, v: unknown) => key === 'lock' && isRecord(v) && v.kind === 'early' && typeof v.freeAt === 'number' && v.freeAt * 1000 <= Date.now();
 function shape(value: unknown): unknown {
-  if (Array.isArray(value)) return [value.map(shape).reduce((all: unknown, one) => (isRecord(all) && isRecord(one) ? { ...all, ...one } : one), undefined) ?? 'nothing'];
+  if (Array.isArray(value)) return [value.map(shape).reduce(both, undefined) ?? 'nothing'];
   if (isRecord(value)) return Object.fromEntries(Object.entries(value).filter(([key, v]) => key !== 'extra' && key !== 'sha256' && key !== 'size' && !ended(key, v)).map(([key, v]) => [key, TEXTS.has(key) && isRecord(v) ? 'texts' : shape(v)]));
   return value === null ? 'null' : typeof value;
 }
+// The fields two entries have between them, a field's own fields too.
+const both = (a: unknown, b: unknown): unknown => (isRecord(a) && isRecord(b) ? { ...a, ...Object.fromEntries(Object.entries(b).map(([key, v]) => [key, key in a ? both(a[key], v) : v])) }
+  : Array.isArray(a) && Array.isArray(b) ? [a[0] === 'nothing' ? b[0] : b[0] === 'nothing' ? a[0] : both(a[0], b[0])] : b);
 const isRecord = (value: unknown): value is Record<string, unknown> => typeof value === 'object' && value !== null && !Array.isArray(value);
 // What `was` has that `now` lacks, by path.
 function lacking(was: unknown, now: unknown, at = ''): string[] {

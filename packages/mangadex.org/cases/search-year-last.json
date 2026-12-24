@@ -1,0 +1,17 @@
+{
+  "call": "search",
+  "args": [
+    "spy",
+    null,
+    {
+      "sort": "year-last"
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-api-mangadex-org-manga-360d2473"
+  ],
+  "gives": "search-year-last.answer.json"
+}

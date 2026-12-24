@@ -1,0 +1,17 @@
+{
+  "call": "search",
+  "args": [
+    "spy",
+    null,
+    {
+      "sort": "title-desc"
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-api-mangadex-org-manga-1eff4929"
+  ],
+  "gives": "search-title-desc.answer.json"
+}

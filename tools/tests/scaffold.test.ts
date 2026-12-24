@@ -13,12 +13,12 @@ const roots: string[] = [];
 after(() => { for (const root of roots) rmSync(root, { recursive: true, force: true }); });
 const fresh = () => { const root = mkdtempSync(join(tmpdir(), 'scaffold-')); roots.push(root); return root; };
 
-test('S1.2 a scaffold writes the manifest, source.ts, capture.ts, an empty cases/ and NOTES.md, and nothing else', () => {
+test('S1.2 a scaffold writes the manifest, options.json, source.ts, capture.ts, an empty cases/ and NOTES.md, and nothing else', () => {
   const root = fresh();
   const written = scaffold(root, 'sample', { kind: 'series' });
-  assert.deepEqual(written, ['packages/sample/manifest.json', 'packages/sample/source.ts', 'packages/sample/capture.ts', 'packages/sample/cases/', 'packages/sample/NOTES.md']);
+  assert.deepEqual(written, ['packages/sample/manifest.json', 'packages/sample/options.json', 'packages/sample/source.ts', 'packages/sample/capture.ts', 'packages/sample/cases/', 'packages/sample/NOTES.md']);
   const dir = join(root, 'packages', 'sample');
-  assert.deepEqual(readdirSync(dir).sort(), ['NOTES.md', 'capture.ts', 'cases', 'manifest.json', 'source.ts']);
+  assert.deepEqual(readdirSync(dir).sort(), ['NOTES.md', 'capture.ts', 'cases', 'manifest.json', 'options.json', 'source.ts']);
   assert.deepEqual(readdirSync(join(dir, 'cases')), []);
   const manifest = JSON.parse(readFileSync(join(dir, 'manifest.json'), 'utf8'));
   assert.equal(manifest.id, 'sample');
@@ -65,7 +65,7 @@ test('S1.2 S1.5 a fresh scaffold fails the lint until it is filled in, and its c
   scaffold(root, 'sample', { kind: 'both' });
   const dir = join(root, 'packages', 'sample');
   const found = lintPackage(dir);
-  assert.deepEqual([...new Set(found.map((f) => `${f.point} ${f.file}`))].sort(), ['S1.2 capture.ts', 'S1.2 manifest.json', 'S1.2 source.ts', 'S1.5 NOTES.md']);
+  assert.deepEqual([...new Set(found.map((f) => `${f.point} ${f.file}`))].sort(), ['S1.2 capture.ts', 'S1.2 manifest.json', 'S1.2 options.json', 'S1.2 source.ts', 'S1.5 NOTES.md']);
   // The source's calls fail as `changed` until they're written: once their messages are, it's clean.
   const source = join(dir, 'source.ts');
   writeFileSync(source, readFileSync(source, 'utf8').replaceAll(`${PLACEHOLDER}: `, ''));
@@ -86,5 +86,5 @@ test('S10.1 a site of a family is scaffolded as a manifest naming its family, wi
   assert.equal(manifest.family, 'kin');
   assert.equal(manifest.kind, undefined, 'the family\'s kind is taken as it is');
   const found = lintPackage(join(root, 'packages', 'sample'));
-  assert.deepEqual([...new Set(found.map((f) => `${f.point} ${f.file}`))].sort(), ['S1.2 manifest.json', 'S1.5 NOTES.md']);
+  assert.deepEqual([...new Set(found.map((f) => `${f.point} ${f.file}`))].sort(), ['S1.2 manifest.json', 'S1.2 options.json', 'S1.5 NOTES.md']);
 });

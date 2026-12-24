@@ -1,0 +1,37 @@
+{
+  "seen": [
+    "https://e-hentai.org/?advsearch=1",
+    "https://e-hentai.org/toplist.php"
+  ],
+  "orders": {
+    "Newest first": "latest",
+    "Popular": "popular",
+    "Toplist, yesterday": "popular-day",
+    "Toplist, past month": "popular-month",
+    "Toplist, past year": "popular-year",
+    "Toplist, all time": "popular-all"
+  },
+  "filters": {
+    "Categories": "category",
+    "Search words with a tag's namespace": "tags",
+    "artist:": "people",
+    "language:": "languages",
+    "-tag": "exclude",
+    "Show Expunged Galleries": "expunged",
+    "Require Gallery Torrent": "torrent",
+    "Pages between (from)": "pages",
+    "Pages between (to)": "pages-most",
+    "Minimum Rating": "rating",
+    "Disable custom filters for Language, Uploader, Tags": {
+      "left": "a signed-in person's own filters, set and lifted on the site"
+    }
+  },
+  "lists": {
+    "latest": "the site's search has one order, the newest first",
+    "popular": "the site's search has one order, the newest first",
+    "popular-day": "the site's search has one order, the newest first",
+    "popular-month": "the site's search has one order, the newest first",
+    "popular-year": "the site's search has one order, the newest first",
+    "popular-all": "the site's search has one order, the newest first"
+  }
+}

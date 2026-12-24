@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://koakuma.moe/browse?cat=3&lang=ja&q=male:%22tomgirl$%22+-male:%22yaoi$%22&sort=best",
+    "headers": {
+      "referer": "https://koakuma.moe/",
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://koakuma.moe/browse?cat=3&lang=ja&q=male:%22tomgirl$%22+-male:%22yaoi$%22&sort=best",
+    "headers": {
+      "content-type": "text/html; charset=utf-8",
+      "content-length": "245502"
+    },
+    "body": "get-koakuma-moe-browse-c6899543.html"
+  },
+  "at": "2026-12-24T09:06:59.764Z"
+}

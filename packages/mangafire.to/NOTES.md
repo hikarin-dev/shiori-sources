@@ -125,9 +125,9 @@ source gives the same refs, character for character.
   by a person (an author for `story`, an artist for `art`), each name looked up by `/tags?keyword=` (one request,
   kept an hour), and by a language. A name the site doesn't have finds nothing. With no words, relevance is the
   latest order, as the site's page has it. Several genres or themes chosen are all required (`*_mode=and`), as the
-  site's page asks.
-- **Filters:** genres (and formats) chosen and left out, themes, demographic, type, status, content rating, a first
-  year and a least number of chapters. Their option ids are the names in lower case; the site's ids are in the
+  site's page asks; its switch to any of them is a filter (`any`).
+- **Filters:** genres (and formats) chosen and left out, themes, demographic, type, status, content rating, a first and a
+  last year, a least and a most number of chapters. The site's order by rank is an order too. Their option ids are the names in lower case; the site's ids are in the
   source.
 - **Not found** is a 404 with `{"message": "No query results for model [App\\Models\\Title] …"}`.
 - **The check.** The site may answer 403 `{"error":"captcha_required"}` (a shape-picking test) and set a

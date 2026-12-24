@@ -1,0 +1,14 @@
+{
+  "call": "thumbs",
+  "args": [
+    "4427215",
+    null
+  ],
+  "proves": [
+    "S3.10"
+  ],
+  "asks": [
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4427215-js-8b187a8e"
+  ],
+  "gives": "thumbs-long.answer.json"
+}

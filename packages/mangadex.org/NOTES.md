@@ -68,5 +68,7 @@ source key `mangadex.org`, which is this package's id (S9.1).
   this source was first recorded. The tester has sent none since: what it reported was of a stand-in. Whether
   the site takes the report as the source writes it is first seen from a host.
 - **Covers** are the original file at `uploads.mangadex.org/covers/{title}/{file}`.
+- **A search takes every order the site has** (thirteen, each way of seven) with every filter, all in one request; a person is
+  looked up by `GET /author?name=` first (one request more), and asked as author or artist by their id.
 - **What's left out:** the links to other sites (`attributes.links`), stats (they cost a request of their
   own), and the alternative "first volume" covers.

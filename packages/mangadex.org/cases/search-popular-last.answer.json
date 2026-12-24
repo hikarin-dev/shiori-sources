@@ -1,0 +1,955 @@
+{
+  "items": [
+    {
+      "ref": "a4e118e4-2c47-49b6-a92d-94c12ddc6222",
+      "title": {
+        "en": "Who doesn't want to own a Jing cat",
+        "zh-Hans": "谁不想拥有一只景咪呢"
+      },
+      "description": {
+        "en": "A doujinshi based on the Ash Echoes video game."
+      },
+      "cover": "https://uploads.mangadex.org/covers/a4e118e4-2c47-49b6-a92d-94c12ddc6222/6eee0e5e-e38b-41b4-9e94-114f3c28dc9e.jpg",
+      "people": [
+        {
+          "name": "Ji Chuan Liu (吉川流)",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "theme",
+          "name": "animals"
+        },
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "format",
+          "name": "doujinshi"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "doujinshi",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2024
+      },
+      "original": "zh-Hans",
+      "direction": "vertical"
+    },
+    {
+      "ref": "2004e2ea-43ad-4d09-8a62-06e52151b1f8",
+      "title": {
+        "zh-Latn": "Private Demon"
+      },
+      "description": {
+        "en": "Who, exactly, was the one talking to 'her'?",
+        "zh-Hans": "与“她”对话的，到底是谁？"
+      },
+      "cover": "https://uploads.mangadex.org/covers/2004e2ea-43ad-4d09-8a62-06e52151b1f8/38007b63-abdb-4f50-91c4-ce28ca409c19.jpg",
+      "people": [
+        {
+          "name": "无根森",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "thriller"
+        },
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "genre",
+          "name": "philosophical"
+        },
+        {
+          "kind": "genre",
+          "name": "horror"
+        }
+      ],
+      "category": "manhua",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2025
+      },
+      "original": "zh-Hans"
+    },
+    {
+      "ref": "dadf5700-b5d6-4181-83e5-e372a56c315c",
+      "title": {
+        "en": "The Purgatory Artist",
+        "zh-Hans": "炼狱艺术家"
+      },
+      "description": {
+        "en": "In the depths of endless darkness, he slowly opened his eyes, reborn from the silence of death. Countless ages had passed, and the world had changed beyond recognition. Humanity had been wiped out, and even their souls had been enslaved by the gods. This was a world consumed by death, where terrifying beasts lurked within the eternal night, and the remnants of countless ancient civilizations lay buried beneath the endless sands. In this forsaken world, only one human remained alive. And that human was him."
+      },
+      "cover": "https://uploads.mangadex.org/covers/dadf5700-b5d6-4181-83e5-e372a56c315c/0470965c-eeca-40ed-9d54-0083fd223980.png",
+      "people": [
+        {
+          "name": "山北@",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "zh-Hans"
+    },
+    {
+      "ref": "9d37dce0-370c-4cdc-a664-b92d6ecce381",
+      "title": {
+        "zh-Hans": "恋与社恐症",
+        "en": "Love and Social Anxiety"
+      },
+      "description": {
+        "en": "Not wanting to be bothered, Yu Xiaoyou, who suffers from social anxiety, is always mistaken for being aloof and cold. During a temporary reassignment, she meets Lin Yan, who is exceptionally skilled at social interactions. Though they are complete opposites, Yu finds herself relating to him in some ways…"
+      },
+      "cover": "https://uploads.mangadex.org/covers/9d37dce0-370c-4cdc-a664-b92d6ecce381/c032fa67-8a22-47b7-8921-1c9f0641671f.jpg",
+      "people": [
+        {
+          "name": "Luo Jie (罗婕)",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        }
+      ],
+      "category": "manhua",
+      "rating": "safe",
+      "status": "completed",
+      "original": "zh-Hans"
+    },
+    {
+      "ref": "f991aaaf-9c7e-440d-8609-1fa6cd938a4f",
+      "title": {
+        "zh-Latn": "STAND BY YOU!",
+        "zh-Hant": "STAND BY YOU!",
+        "en": "STAND BY YOU!"
+      },
+      "description": {
+        "en": "A kid who used to come by the tea shop all the time is now a rising table tennis star representing Taiwan!\n\nThe tea shop owner’s son fantasizes about using his childhood friend’s celebrity status to give their struggling shop a much-needed boost. But is it really that simple? After all, they haven’t been in touch for a long time…"
+      },
+      "cover": "https://uploads.mangadex.org/covers/f991aaaf-9c7e-440d-8609-1fa6cd938a4f/8b6b2b1a-8e3e-4e85-bb0a-1eb84b63ddf8.png",
+      "people": [
+        {
+          "name": "小黑炭",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "sports"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        }
+      ],
+      "category": "manhua",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2024
+      },
+      "original": "zh-Hant"
+    },
+    {
+      "ref": "d1ea677c-494e-410a-9f65-0c56388ea4ed",
+      "title": {
+        "zh-Latn": "Shīluò de Yǔyī",
+        "en": "The Lost Feathered Robe",
+        "zh-Hans": "失落的羽衣"
+      },
+      "description": {
+        "en": "A twisted love reminiscent of the Cowherd and the Weaver Girl!\nA fallen celestial maiden encounters a handsome woodcutter.\nA charming “prince” rescues her—supposedly just to win her heart…\nBut is that really all there is to it?\nWhat’s the meaning behind the villagers’ sly grins?\nAnd what’s going on with that locked cellar?\nA dark fairy tale about a celestial maiden searching for her feathered robe is about to unfold!",
+        "zh-Hans": "漫画简介: 【KK原创投稿计划】 牛郎织女式的诡谲爱恋!落难仙女遭遇帅气樵夫，白马王子出手相救只为得到她的芳心……真的只是如此吗？村民的嬉皮笑脸有什么深意？上锁的地窖又是怎么一回事？仙女寻找羽衣的暗黑童话即将展开！"
+      },
+      "cover": "https://uploads.mangadex.org/covers/d1ea677c-494e-410a-9f65-0c56388ea4ed/20911324-fed4-43d2-aa1b-80cc9a40aa0f.jpg",
+      "people": [
+        {
+          "name": "绯改",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "historical"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "category": "manhua",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "zh-Hans"
+    },
+    {
+      "ref": "1cb0a112-e56d-46e1-825d-cca91807c081",
+      "title": {
+        "zh-Latn": "Méiyǒu Fēi Zǒu De Niǎo",
+        "zh-Hans": "没有飞走的鸟",
+        "en": "The Bird That Didn't Fly Away"
+      },
+      "description": {
+        "en": "Two endings, two lives.",
+        "zh-Hans": "两种结局，两种人生"
+      },
+      "cover": "https://uploads.mangadex.org/covers/1cb0a112-e56d-46e1-825d-cca91807c081/1bc6ebb1-c0aa-4b8d-9994-becada58d9a3.png",
+      "people": [
+        {
+          "name": "一碗雨",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "genre",
+          "name": "philosophical"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        }
+      ],
+      "category": "manhua",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2026
+      },
+      "original": "zh-Hans"
+    },
+    {
+      "ref": "48d0b011-a4ad-4341-aa6c-d31eb1cf6f2c",
+      "title": {
+        "zh-Latn": "Huàjiā de Jiùshú",
+        "zh-Hans": "画家的救赎",
+        "en": "The Painter's Salvation"
+      },
+      "description": {
+        "en": "After years of chasing his dream of becoming an artist, Zhu Chengming finally decides to give it up. However, he soon discovers a difficult question: Is life after abandoning your passion truly as easy and relaxed as he imagined it would be?"
+      },
+      "cover": "https://uploads.mangadex.org/covers/48d0b011-a4ad-4341-aa6c-d31eb1cf6f2c/d3ba813f-5af5-4f47-954c-15eb53b2b86e.png",
+      "people": [
+        {
+          "name": "弯水条鱼",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhua",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2021
+      },
+      "original": "zh-Hans",
+      "direction": "vertical"
+    },
+    {
+      "ref": "ccecc650-f143-4683-a6e3-ad9aadddf8ee",
+      "title": {
+        "zh-Hant": "有問題的性轉",
+        "en": "A TS Situation with a little problem"
+      },
+      "cover": "https://uploads.mangadex.org/covers/ccecc650-f143-4683-a6e3-ad9aadddf8ee/cef0362e-a2d9-4b60-825f-45f8ae7cf9b9.png",
+      "people": [
+        {
+          "name": "Aling (阿零)",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "theme",
+          "name": "genderswap"
+        },
+        {
+          "kind": "format",
+          "name": "self-published"
+        },
+        {
+          "kind": "genre",
+          "name": "girls' love"
+        }
+      ],
+      "category": "manhua",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2026
+      },
+      "original": "zh-Hant"
+    },
+    {
+      "ref": "de606e15-162e-4ed6-af2f-9a55b9a3a1c7",
+      "title": {
+        "en": "Dream Master",
+        "zh-Hans": "梦境师"
+      },
+      "description": {
+        "en": "A strange illness known as Dream Syndrome is spreading through the city. Those afflicted fall into various dreams and cannot wake up. To save these patients, a new profession has quietly emerged, known as the Dream Masters."
+      },
+      "cover": "https://uploads.mangadex.org/covers/de606e15-162e-4ed6-af2f-9a55b9a3a1c7/60cd2072-d61e-4d7b-8f0d-ed14a22314f0.jpg",
+      "people": [
+        {
+          "name": "千秋叶",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "medical"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "zh-Hans",
+      "direction": "vertical"
+    },
+    {
+      "ref": "2a413ee1-3114-458e-baef-c46e7d4a125d",
+      "title": {
+        "en": "Xian Bai Er Up and Down"
+      },
+      "description": {
+        "en": "Random manga, used Xian Dan and Bai Hua to draw out some comedy scene."
+      },
+      "cover": "https://uploads.mangadex.org/covers/2a413ee1-3114-458e-baef-c46e7d4a125d/c1e538a5-5762-4b87-9fc2-6e3e6012e00f.jpg",
+      "people": [
+        {
+          "name": "介邦人",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "٩◔̯◔۶ Lazy (●• ̀ω•́ )✧",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        }
+      ],
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "original": "zh-Hans"
+    },
+    {
+      "ref": "eb326348-06cf-490d-b0bb-b2a4c8c8958a",
+      "title": {
+        "zh-Latn": "Wèiwán Dàixù",
+        "en": "Unfinished Narrative",
+        "zh-Hans": "未完待叙"
+      },
+      "description": {
+        "en": "I transmigrated into a novel I wrote and became the key supporting character who's supposed to drive the two leads together (as the female lead's best friend)! Instead, I make up my mind to become the biggest obstacle to their relationship. However, all of my plans were ruined by a mysterious transfer student. Do NPCs these days come with a built-in plot accuracy feature? On top of it all, my best friend has started shipping me with the male lead. Seriously girl, wake up — you are the female lead of this novel!",
+        "zh-Hans": "我穿进自己写的小说中，成为推动男女主感情发展的重要配角——女主的闺蜜，但我却决定摆烂到底，立志要成为男女主感情路上最大的绊脚石。然而，所有计划却被一个神秘的转校生打乱，难不成这届NPC还自带剧情修正功能？甚至我的闺蜜还磕起了我和男主的CP？！拜托姐妹你醒醒，你才是这本小说的女主角啊！"
+      },
+      "cover": "https://uploads.mangadex.org/covers/eb326348-06cf-490d-b0bb-b2a4c8c8958a/ef403649-602d-4ab8-9587-e2c9424bd0bf.jpg",
+      "people": [
+        {
+          "name": "Shi Zi",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Qing Shui",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Meng Meng",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "time travel"
+        },
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhua",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2025
+      },
+      "original": "zh-Hans",
+      "direction": "vertical"
+    },
+    {
+      "ref": "a5cb475f-aeca-4d8f-ae21-21ae0d717823",
+      "title": {
+        "en": "Manhua Yanjiu She",
+        "zh-Latn": "Mànhuà yánjiū shè",
+        "zh-Hans": "漫画研究社"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Manga Research Society"
+        }
+      ],
+      "description": {
+        "en": "AGuo and ZhuZhu are best friends. AGuo is a boy who looks a little like a girl and ZhuZhu usually tease him about it, attracting AGuo's angry retribution. ZhuZhu is also the president of the Manga Research Club and together with the other club members try to rope AGuo into doing irrational research."
+      },
+      "cover": "https://uploads.mangadex.org/covers/a5cb475f-aeca-4d8f-ae21-21ae0d717823/ec8eee5c-0f67-4cea-985d-2201cb927fd0.jpg",
+      "people": [
+        {
+          "name": "You Zhu",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "demographic",
+          "name": "shoujo"
+        }
+      ],
+      "category": "manhua",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2010
+      },
+      "original": "zh-Hans"
+    },
+    {
+      "ref": "3618c616-ea49-4d18-b1c6-05e31ac687ba",
+      "title": {
+        "en": "Miao miao 4koma",
+        "zh-Hans": "喵喵四格"
+      },
+      "cover": "https://uploads.mangadex.org/covers/3618c616-ea49-4d18-b1c6-05e31ac687ba/fe57f354-8cb9-4b8f-93b5-1bea54394081.jpg",
+      "people": [
+        {
+          "name": "妙笔生花",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "format",
+          "name": "4-koma"
+        }
+      ],
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "original": "zh-Hans"
+    },
+    {
+      "ref": "63ccd3c5-d4c4-48d3-b2b5-c636e6b2fe43",
+      "title": {
+        "en": "Yan Lu Guang Tao Pao"
+      },
+      "description": {
+        "en": "A-chun and Xiaobo have always been friends. But…why are they just friends?\n\nNot rated for older shoujo readers."
+      },
+      "cover": "https://uploads.mangadex.org/covers/63ccd3c5-d4c4-48d3-b2b5-c636e6b2fe43/0f55d7f8-5814-4199-91c4-23fda07da02e.jpg",
+      "people": [
+        {
+          "name": "Luo Luo",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Xu Lu",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "demographic",
+          "name": "shoujo"
+        }
+      ],
+      "category": "manhua",
+      "rating": "safe",
+      "status": "completed",
+      "original": "zh-Hans"
+    },
+    {
+      "ref": "8f1ba692-d662-419c-ab6e-0ba163c88bd2",
+      "title": {
+        "zh-Latn": "Dàxíng Cìhòu",
+        "zh-Hans": "大刑伺候",
+        "en": "Cruel Tortures of Ancient China"
+      },
+      "description": {
+        "en": "A blockbuster spoof of the Qing dynasty’s “Ten Cruel Punishments”! Hei Bei breaks down the shocking truth with comics-style storytelling—and then gives you the ultimate “laughter sentence,” laughing so hard it hurts.",
+        "zh-Hans": "此乃满清十大酷刑整蛊巨作，让黑背用漫画的手法告诉你满清十大酷刑的真相！接受一场笑得死去活来的“笑刑”伺候！"
+      },
+      "cover": "https://uploads.mangadex.org/covers/8f1ba692-d662-419c-ab6e-0ba163c88bd2/515e06e4-d2ed-4e84-bc3c-00c285977a59.jpg",
+      "people": [
+        {
+          "name": "Hei Bei",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "historical"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "tag",
+          "name": "sexual violence"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        }
+      ],
+      "category": "manhua",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2009
+      },
+      "original": "zh-Hans"
+    },
+    {
+      "ref": "a32f7c0a-3d5b-4d46-a95c-e1b02b92bd5e",
+      "title": {
+        "en": "Hetalia - Edible Aftermath (Doujinshi)",
+        "zh-Hant": "可食用後遺症",
+        "zh-Latn": "Kě Shíyòng Hòuyízhèng"
+      },
+      "description": {
+        "en": "Fanmade RusPrus comic by Double禾乃. Russia and Prussia are at war and reflect on their childhood selves and how much things have changed."
+      },
+      "cover": "https://uploads.mangadex.org/covers/a32f7c0a-3d5b-4d46-a95c-e1b02b92bd5e/f7ea45a0-95d6-4777-86f6-213f007f295e.png",
+      "people": [
+        {
+          "name": "Double禾乃",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "boys' love"
+        },
+        {
+          "kind": "theme",
+          "name": "military"
+        },
+        {
+          "kind": "format",
+          "name": "doujinshi"
+        }
+      ],
+      "category": "doujinshi",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2015
+      },
+      "original": "zh-Hant"
+    },
+    {
+      "ref": "4bc53cff-2ae3-48d9-8ffb-ed2fbbcc7dbc",
+      "title": {
+        "zh-Latn": "Mǒu Yuè Mǒu Rì",
+        "en": "A Certain Month, a Certain Day",
+        "zh-Hans": "某月某日"
+      },
+      "description": {
+        "en": "A birthday day for Wang An, an ordinary college student."
+      },
+      "cover": "https://uploads.mangadex.org/covers/4bc53cff-2ae3-48d9-8ffb-ed2fbbcc7dbc/37e00aa9-b431-47c1-b5fe-574de0303420.jpg",
+      "people": [
+        {
+          "name": "haiya",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        }
+      ],
+      "category": "manhua",
+      "rating": "safe",
+      "status": "completed",
+      "original": "zh-Hans"
+    },
+    {
+      "ref": "0758a8aa-4064-4582-8308-829728cc0fe8",
+      "title": {
+        "en": "Scallion and coriander without chilli",
+        "zh-Hans": "葱花香菜不加辣"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Scallion and coriander without spice"
+        }
+      ],
+      "description": {
+        "en": "Mama's male cat Coriander, the socially anxious princess cat, Scallion, and cunning Chili's daily life."
+      },
+      "cover": "https://uploads.mangadex.org/covers/0758a8aa-4064-4582-8308-829728cc0fe8/2c527bc8-88f0-4eee-bb8b-1b297cf2b35c.jpg",
+      "people": [
+        {
+          "name": "Xiao wu",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "葱香白球",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "animals"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "format",
+          "name": "anthology"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "original": "zh-Hans"
+    },
+    {
+      "ref": "8d202a43-78ba-4406-8a95-cb7cc0d0023d",
+      "title": {
+        "zh-Latn": "C Wèi Chéng Shén 3",
+        "zh-Hans": "C位成神3",
+        "en": "Idol is a God 3"
+      },
+      "altTitles": [
+        {
+          "lang": "zh-Latn",
+          "text": "C Wei Cheng Shen 3"
+        }
+      ],
+      "description": {
+        "en": "It's another idol competition!\nA new star will be born!\nWhen the show took the theme of choosing the new Ziwei Star, it caught the attention of the actual Ziwei Emperor in the heavenly courts, and he decides to descend to the mortal realm to enter the competition himself. Soon afterwards, who will become the next \"Ziwei Star\" is the talk of the town!\n\nIn this competition, it will be a three-way battle between the management's choice vs the people's choice vs the choice of heaven. A fierce battle for the coveted C spot is about to begin!\n\n(Source: Dongman, translated)\n\nNote: Season 3 is a new storyline featuring a new main character. Most platforms have Season 3 as a separate entry from seasons 1&2."
+      },
+      "cover": "https://uploads.mangadex.org/covers/8d202a43-78ba-4406-8a95-cb7cc0d0023d/a4c9a91c-81ce-48bc-9bcd-77fcc4d9d1bf.png",
+      "people": [
+        {
+          "name": "Bai Xiong",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Jihuo Culture (籍火文化)",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Bu Dui Huo Guo",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "original": "zh-Hans",
+      "direction": "vertical"
+    }
+  ],
+  "next": 20
+}

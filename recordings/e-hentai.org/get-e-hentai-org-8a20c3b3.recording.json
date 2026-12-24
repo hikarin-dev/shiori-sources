@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://e-hentai.org/?f_search=pokemon&f_spt=60&f_sto=on&advsearch=1",
+    "headers": {
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://e-hentai.org/?f_search=pokemon&f_spt=60&f_sto=on&advsearch=1",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "67832"
+    },
+    "body": "get-e-hentai-org-8a20c3b3.html"
+  },
+  "at": "2026-12-24T09:11:17.343Z"
+}

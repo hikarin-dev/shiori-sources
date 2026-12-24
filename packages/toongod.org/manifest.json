@@ -1,5 +1,5 @@
 {
-  "spec": "1.0",
+  "spec": "1.1",
   "id": "toongod.org",
   "name": "ToonGod",
   "home": "https://www.toongod.org",
@@ -258,6 +258,18 @@
       ]
     },
     {
+      "id": "any",
+      "name": "Any of the genres, not all",
+      "kind": "toggle",
+      "on": [
+        "search",
+        "latest",
+        "popular",
+        "trending",
+        "new"
+      ]
+    },
+    {
       "id": "status",
       "name": "Status",
       "kind": "many",
@@ -330,7 +342,7 @@
       ]
     }
   ],
-  "details": "inline",
+  "details": "each",
   "refs": {
     "item": {
       "link": "{home}/webtoon/{ref}/",

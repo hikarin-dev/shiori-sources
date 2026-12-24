@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://koakuma.moe/browse?q=&sort=oldest&only=expunged",
+    "headers": {
+      "referer": "https://koakuma.moe/",
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 302,
+    "url": "https://koakuma.moe/browse?q=&sort=oldest&only=expunged",
+    "headers": {
+      "content-length": "0",
+      "location": "https://koakuma.moe/browse?only=expunged&sort=oldest"
+    },
+    "body": "get-koakuma-moe-browse-654a30ee.bin"
+  },
+  "at": "2026-12-24T09:11:22.812Z"
+}

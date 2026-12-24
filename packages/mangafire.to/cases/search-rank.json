@@ -1,0 +1,17 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "sort": "rank"
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "page-site-get-2a6ff5f1"
+  ],
+  "gives": "search-rank.answer.json"
+}

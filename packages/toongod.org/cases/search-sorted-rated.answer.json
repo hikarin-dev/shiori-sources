@@ -1,0 +1,946 @@
+{
+  "items": [
+    {
+      "ref": "the-greatest-estate-developer-baaabc",
+      "title": "The Greatest Estate Developer",
+      "altTitles": [
+        {
+          "text": "The Greatest Estate Designer"
+        },
+        {
+          "text": "The World's Best Engineer"
+        },
+        {
+          "text": "역대급 영지 설계사"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/01/The-Greatest-Estate-Developer.jpg",
+      "people": [
+        {
+          "name": "BK_Moon",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Lee Hyunmin",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Kim Hyunsoo",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2022
+      },
+      "counts": {
+        "chapters": 223
+      },
+      "stats": {
+        "score": 4.9
+      }
+    },
+    {
+      "ref": "omniscient-readers-viewpoint-manhwa",
+      "title": "Omniscient Reader’s Viewpoint",
+      "altTitles": [
+        {
+          "text": "전독시"
+        },
+        {
+          "text": "전지적 독자 시점"
+        },
+        {
+          "text": "全知读者"
+        },
+        {
+          "text": "全知读者视角"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2020/09/Omniscient-Readers-Viewpoint.jpg",
+      "people": [
+        {
+          "name": "Sing Shong",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Redice Studio",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Sleepy-C",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2020
+      },
+      "counts": {
+        "chapters": 319
+      },
+      "stats": {
+        "score": 4.8
+      }
+    },
+    {
+      "ref": "eternally-regressing-knight",
+      "title": "Eternally Regressing Knight",
+      "cover": "https://www.toongod.org/wp-content/uploads/2024/05/Eternally-Regressing-Knight.jpg",
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "counts": {
+        "chapters": 112
+      },
+      "stats": {
+        "score": 4.8
+      }
+    },
+    {
+      "ref": "pick-me-up",
+      "title": "Pick Me Up",
+      "altTitles": [
+        {
+          "text": "Infinite Gacha"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2022/12/Pick-Me-Up.jpg",
+      "people": [
+        {
+          "name": "Cho Wooneh",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Hermode",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "3B2S",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Redice Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2022
+      },
+      "counts": {
+        "chapters": 232
+      },
+      "stats": {
+        "score": 4.8
+      }
+    },
+    {
+      "ref": "star-embracing-swordmaster",
+      "title": "Star-Embracing Swordmaster",
+      "altTitles": [
+        {
+          "text": "Star-fostered Swordmaster"
+        },
+        {
+          "text": "별을 품은 소드마스터"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/09/Star-Embracing-Swordmaster.jpg",
+      "people": [
+        {
+          "name": "Hong Dae-Wui",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Q10",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Juno",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "counts": {
+        "chapters": 148
+      },
+      "stats": {
+        "score": 4.8
+      }
+    },
+    {
+      "ref": "myst-might-mayhem",
+      "title": "Myst, Might, Mayhem",
+      "cover": "https://www.toongod.org/wp-content/uploads/2024/03/Myst-Might-Mayhem.jpg",
+      "people": [
+        {
+          "name": "Hanjoong Wolya",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Redice Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "martial arts"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "counts": {
+        "chapters": 130
+      },
+      "stats": {
+        "score": 4.8
+      }
+    },
+    {
+      "ref": "legend-of-the-northern-blade-manhwa-bfabbb",
+      "title": "Legend of the Northern Blade",
+      "altTitles": [
+        {
+          "text": "북검전기"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2020/09/Legend-of-the-Northern-Blade.jpg",
+      "people": [
+        {
+          "name": "Hae-Min",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Woo-Gak",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "counts": {
+        "chapters": 202
+      },
+      "stats": {
+        "score": 4.8
+      }
+    },
+    {
+      "ref": "raising-villains-the-right-way",
+      "title": "Raising Villains the Right Way",
+      "cover": "https://www.toongod.org/wp-content/uploads/2025/10/Raising-Villains-the-Right-Way.jpg",
+      "people": [
+        {
+          "name": "LICO",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 66
+      },
+      "stats": {
+        "score": 4.8
+      }
+    },
+    {
+      "ref": "solo-leveling",
+      "title": "Solo Leveling",
+      "altTitles": [
+        {
+          "text": "I Alone Level Up"
+        },
+        {
+          "text": "I Level Up Alone"
+        },
+        {
+          "text": "Na Honjaman Lebel-eob"
+        },
+        {
+          "text": "Only I Level Up"
+        },
+        {
+          "text": "Solo Levelling"
+        },
+        {
+          "text": "Поднятие уровня в одиночку"
+        },
+        {
+          "text": "나 혼자만 레벨업"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2020/09/Solo-Leveling-2.jpg",
+      "people": [
+        {
+          "name": "Chugong",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "GEE So-Lyung",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Redice Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "counts": {
+        "chapters": 200
+      },
+      "stats": {
+        "score": 4.8
+      }
+    },
+    {
+      "ref": "the-divine-demons-grand-ascension",
+      "title": "The Divine Demon’s Grand Ascension",
+      "cover": "https://www.toongod.org/wp-content/uploads/2026/01/The-Divine-Demons-Grand-Ascension.jpg",
+      "people": [
+        {
+          "name": "Eun Geom",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "NEXT LEVEL Studio",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "martial arts"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 78
+      },
+      "stats": {
+        "score": 4.7
+      }
+    },
+    {
+      "ref": "revenge-of-the-iron-blooded-sword-hound",
+      "title": "Revenge of the Iron-Blooded Sword Hound",
+      "altTitles": [
+        {
+          "text": "철혈검가 사냥개의 회귀"
+        },
+        {
+          "text": "Revenge of the Sword Clan's Hound"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/04/Revenge-of-the-Iron-Blooded-Sword-Hound.jpg",
+      "people": [
+        {
+          "name": "I Stepped On Lego",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Reduce Studio",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Seol Ahrang",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "martial arts"
+        },
+        {
+          "kind": "genre",
+          "name": "supernatural"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "counts": {
+        "chapters": 190
+      },
+      "stats": {
+        "score": 4.7
+      }
+    },
+    {
+      "ref": "nano-machine",
+      "title": "Nano Machine",
+      "altTitles": [
+        {
+          "text": "Nano Mashin"
+        },
+        {
+          "text": "喇勞 魔神"
+        },
+        {
+          "text": "奈米魔神"
+        },
+        {
+          "text": "나노마신"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2020/10/nano-machine-manhwa-free-toongod-com.jpg",
+      "people": [
+        {
+          "name": "Han-Joong-Wueol-Ya",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Guem-Gang-Bul-Gae",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2020
+      },
+      "counts": {
+        "chapters": 343
+      },
+      "stats": {
+        "score": 4.7
+      }
+    },
+    {
+      "ref": "manager-please-scold-me-beaabc",
+      "title": "Manager, Please Scold Me",
+      "altTitles": [
+        {
+          "text": "과장님, 혼나주세요"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2022/11/Manager-Please-Scold-Me.jpg",
+      "people": [
+        {
+          "name": "Abio4",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Bolp",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "mature"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        }
+      ],
+      "status": "completed",
+      "years": {
+        "start": 2022
+      },
+      "counts": {
+        "chapters": 40
+      },
+      "stats": {
+        "score": 4.7
+      }
+    },
+    {
+      "ref": "love-quest",
+      "title": "Love Quest",
+      "altTitles": [
+        {
+          "text": "돈놀이"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2026/03/Love-Quest.jpg",
+      "people": [
+        {
+          "name": "QRQ",
+          "roles": [
+            "author",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "counts": {
+        "chapters": 45
+      },
+      "stats": {
+        "score": 4.7
+      }
+    },
+    {
+      "ref": "mercenary-enrollment-manhwa-beaabc",
+      "title": "Mercenary Enrollment",
+      "altTitles": [
+        {
+          "text": "입학용병"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2020/11/Mercenary-Enrollment-Manhwa-ToonGod.jpg",
+      "people": [
+        {
+          "name": "YC",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "Rakhyun",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "school life"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2020
+      },
+      "counts": {
+        "chapters": 280
+      },
+      "stats": {
+        "score": 4.7
+      }
+    },
+    {
+      "ref": "the-extras-academy-survival-guide",
+      "title": "The Extra’s Academy Survival Guide",
+      "altTitles": [
+        {
+          "text": "Extra’s Academy Survival Guide"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/12/The-Extras-Academy-Survival-Guide.jpg",
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "supernatural"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "counts": {
+        "chapters": 137
+      },
+      "stats": {
+        "score": 4.7
+      }
+    },
+    {
+      "ref": "swordmasters-youngest-son-beaabc",
+      "title": "Swordmaster’s Youngest Son",
+      "altTitles": [
+        {
+          "text": "검술명가 막내아들"
+        },
+        {
+          "text": "The Youngest Son of a Renowned Family of Swordsmen"
+        },
+        {
+          "text": "Youngest Son of the Renowned Swordsmanship Clan"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2022/04/Swordmasters-Youngest-Son.jpg",
+      "people": [
+        {
+          "name": "Emperor Penguin",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "whynotme",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2022
+      },
+      "counts": {
+        "chapters": 225
+      },
+      "stats": {
+        "score": 4.7
+      }
+    },
+    {
+      "ref": "killer-pietro",
+      "title": "Killer Pietro",
+      "altTitles": [
+        {
+          "text": "Killer Peter"
+        }
+      ],
+      "cover": "https://www.toongod.org/wp-content/uploads/2023/09/Killer-Pietro.jpg",
+      "people": [
+        {
+          "name": "김정현",
+          "roles": [
+            "author"
+          ]
+        },
+        {
+          "name": "임리나",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        }
+      ],
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "counts": {
+        "chapters": 162
+      },
+      "stats": {
+        "score": 4.7
+      }
+    }
+  ],
+  "next": 2
+}
