@@ -17,6 +17,7 @@ The family's, listed in full in `families/ehentai/NOTES.md`:
 
 ## This site
 
+- **Uploaders' names stay in the recordings:** the API says a gallery's (`uploader`), and a gallery keeps it with the rest of its entry.
 - **Signed in only.** ExHentai answers an empty page to anyone it doesn't let in (JHenTai's "sad panda"): the
   `sign-in` sign. The account must have access to ExHentai.
 - **No `account`: the site names the account only on its forums, behind a check** (S7.2 `n/a`). Kotatsu reads the

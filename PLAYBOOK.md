@@ -56,7 +56,8 @@ waits for that one to end, it doesn't remove the hold.
   every signed-out call first, then stop once and ask the owner to run `npm run sources --
   sign-in <id>`. Once they have, `record` and `live` run signed in.
   - A case that needs a sign-in says `"signedIn": true`. Until the owner has signed in it isn't
-    asked, and `check` says it waits for them. For a key, only such a case is handed the key.
+    asked, and `check` says it waits for them. Where the site shows nothing signed out, every case that asks it
+    says so but the one that proves S7.4. For a key, only such a case is handed the key.
   - A sign-in is `window` unless the owner has seen the site's own sign-in page fail in Shiori
     Desktop's window (its check loops or refuses there). Only then is it `cookies`, naming the
     cookies to paste from published references, with what was seen in the package's notes

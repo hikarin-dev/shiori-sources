@@ -532,6 +532,13 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
 }
 
 /**
+ * The cases of a source that shows nothing without a sign-in (`auth.unlocks` has `all`) that run signed out: only one that
+ * proves it says a sign-in is needed (S7.4) does. Another records the site's refusal in place of its answer.
+ */
+export const signedOutCases = (manifest: Manifest, cases: Case[]): string[] => (manifest.auth?.unlocks.includes('all')
+  ? cases.filter((c) => !['derive', 'link', 'reads', 'shortId', 'moved'].includes(c.call) && !c.signedIn && !c.proves?.includes('S7.4')).map((c) => c.name) : []);
+
+/**
  * The cases that ask the site and have no verdict against it of their own since they were recorded: not asked in the
  * live run (a case added after it, or one that runs signed in left out while the owner wasn't), or recorded again after
  * their verdict. A case asks the site where it lists what it asks (`asks`); one that asks nothing (derive) needs no run.

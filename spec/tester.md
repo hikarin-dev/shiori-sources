@@ -162,7 +162,9 @@ interface Case {
     the model) leaves the case as it was, and the recorder says so. Where a site's answer truly
     is what the source can't read, its author writes `throws` by hand.
   - A picture in an answer is compared by its type, its size and the hash of its bytes.
-- **A case that needs the person signed in says `signedIn`.** It's recorded and asked live only
+- **A case that needs the person signed in says `signedIn`.** Where the site shows nothing without a
+  sign-in (`auth.unlocks` has `all`) every case that asks it does, but the one that proves S7.4: `check`
+  fails another. It's recorded and asked live only
   once the owner has signed in: for a key, the runner hands the key to such a case and to no
   other; for a sign-in in a window, the runner's session holds what the window set. With no key
   kept, or no session, `record` and `live` leave it out ("NOT ASKED": the owner hasn't signed in

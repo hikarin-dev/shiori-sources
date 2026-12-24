@@ -4,7 +4,7 @@ import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { bootScript, sourceScript } from '../build.ts';
-import { owedLive, verdicts, waiting, type Evidence, type LiveRecord } from '../checks.ts';
+import { owedLive, signedOutCases, verdicts, waiting, type Evidence, type LiveRecord } from '../checks.ts';
 import type { Json, Manifest } from '../host.ts';
 import { reportOf } from '../release.ts';
 import { nameOf, siteValues } from '../store.ts';
@@ -304,6 +304,14 @@ test('a case that runs signed in and was never recorded waits for the owner: the
   assert.match(verdicts(e)['S7.2']!.why!, /^waits for the owner to sign in: account/);
   e.pkg.cases = [...e.pkg.cases.filter((c) => c !== waits), { ...waits, asks: [], throws: 'sign-in' }];
   assert.equal(verdicts(e)['S7.2']!.why, 'no case is offered as its proof (`proves`)', 'once recorded it runs as any case (here it never ran)');
+});
+
+test('where a site shows nothing without a sign-in, a case that asks it signed out is named, but the one that proves a sign-in is needed', () => {
+  const one = (name: string, more: Partial<Case> = {}): Case => ({ name, call: 'search', args: ['x'], asks: ['r'], ...more });
+  const cases = [one('in', { signedIn: true }), one('out', { throws: 'sign-in', proves: ['S3.4'] }), one('asked-out', { throws: 'sign-in', proves: ['S7.4'] }), one('kept', { call: 'derive', asks: [] })];
+  const auth = { kind: 'cookies', page: 'https://example.org/login', cookies: ['example.org'], asks: ['id'] };
+  assert.deepEqual(signedOutCases({ ...manifest, auth: { ...auth, unlocks: ['all'] } } as Manifest, cases), ['out']);
+  assert.deepEqual(signedOutCases({ ...manifest, auth: { ...auth, unlocks: ['original'] } } as Manifest, cases), []);
 });
 
 test('a case that needs a host whose site pages pass the site\'s check, never recorded, waits for that host: the points it proves are untested, and say so', async () => {

@@ -13,6 +13,10 @@
   "proves": [
     "S3.4"
   ],
-  "asks": [],
+  "asks": [
+    "get-exhentai-org-067674b0",
+    "post-exhentai-org-api-php-28a0b770"
+  ],
+  "signedIn": true,
   "gives": "search-torrent.answer.json"
 }

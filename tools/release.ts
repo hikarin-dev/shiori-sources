@@ -8,7 +8,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 
 import { join, relative } from 'node:path';
 import { ROOT, bootScript, captureScriptOf, pageScriptOf, sourceScript } from './build.ts';
 import { stable } from './cases.ts';
-import { owedLive, points, todays, verdicts, waiting, type Evidence, type LiveRecord, type Linted, type Verdict } from './checks.ts';
+import { owedLive, points, signedOutCases, todays, verdicts, waiting, type Evidence, type LiveRecord, type Linted, type Verdict } from './checks.ts';
 import { SPEC, manifestFaults, needsOf, nextVersion, type CallName, type Index, type IndexEntry, type Json, type Manifest, type Published } from './host.ts';
 import { lintSite, siteReplaces } from './lint.ts';
 import { readPageCases, readSnapshots } from './pages.ts';
@@ -79,7 +79,7 @@ const accepted = (id: string): string[] => (existsSync(join(ROOT, 'accepted.json
  * for the author to read before a commit (they hold up no release).
  * `elsewhere`: the cases that need what Shiori Desktop's runner can't give (`needs`) and wait for the runner of a host
  * that can: to be recorded, or asked against the site (they're never in `owedLive`). `needless`: the cases that name a
- * need the manifest doesn't have, each said.
+ * need the manifest doesn't have, and those that run signed out where the site shows nothing so, each said.
  */
 export interface Examined {
   pkg: Package; evidence: Evidence; all: Record<string, Verdict>; waits: string[]; signedOut: string[]; away: string[]; owedLive: string[];
@@ -113,7 +113,8 @@ export async function examine(id: string): Promise<Examined> {
   const gives = givesHere(pkg.manifest);
   const elsewhere = pkg.cases.filter((c) => neededElsewhere(c, gives).length && (waitsForHost(c, gives) || owed.includes(c.name) || !evidence.live)).map((c) => c.name);
   const needs = needsOf(pkg.manifest) as string[];
-  const needless = pkg.cases.flatMap((c) => (c.needs ?? []).filter((need) => !needs.includes(need)).map((need) => `${c.name} needs "${need}", which its manifest doesn't (${need === 'check' ? 'no site page says `check`' : 'nothing in it needs that'})`));
+  const needless = [...pkg.cases.flatMap((c) => (c.needs ?? []).filter((need) => !needs.includes(need)).map((need) => `${c.name} needs "${need}", which its manifest doesn't (${need === 'check' ? 'no site page says `check`' : 'nothing in it needs that'})`)),
+    ...signedOutCases(pkg.manifest, pkg.cases).map((name) => `${name} runs signed out, and the site shows nothing without a sign-in: it says "signedIn": true (tester.md, Cases)`)];
   return {
     pkg, evidence, all, waits: waiting(evidence, all), signedOut: pkg.cases.filter(waitsForOwner).map((c) => c.name), away,
     owedLive: owed.filter((name) => !elsewhere.includes(name)), elsewhere, needless, unused: unusedRecordings(pkg.recordings, pkg.cases).map((one) => one.name),

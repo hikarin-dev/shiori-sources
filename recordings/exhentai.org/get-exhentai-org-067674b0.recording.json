@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://exhentai.org/?f_search=pokemon&f_spt=60&f_sto=on&advsearch=1",
+    "headers": {
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://exhentai.org/?f_search=pokemon&f_spt=60&f_sto=on&advsearch=1",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "38152"
+    },
+    "body": "get-exhentai-org-067674b0.html"
+  },
+  "at": "2026-12-24T11:37:05.518Z",
+  "signedIn": true
+}
