@@ -1,0 +1,24 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "people": [
+        {
+          "name": "Endou Tatsuya",
+          "role": "art"
+        }
+      ],
+      "sort": "rated"
+    }
+  ],
+  "proves": [
+    "S3.5"
+  ],
+  "asks": [
+    "get-api-mangadex-org-author-a25873d2",
+    "get-api-mangadex-org-manga-893f5690"
+  ],
+  "gives": "search-artist.answer.json"
+}

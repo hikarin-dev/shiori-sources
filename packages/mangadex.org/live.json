@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-24T09:22:28.545Z",
+  "at": "2026-12-24T09:52:59.828Z",
   "sourceHash": "34a531cac852ea4906f1bbf9675386a42a939539d4b1e9b19e211590b3e97ab0",
-  "requests": 38,
+  "requests": 40,
   "hosts": [
     "api.mangadex.org",
     "cmdxd98sb0x3yprd.mangadex.network",
@@ -44,7 +44,8 @@
     "search-title-desc": "same",
     "search-title": "same",
     "search-year-last": "same",
-    "search-year": "same"
+    "search-year": "same",
+    "search-artist": "same"
   },
   "asked": {
     "chapters-chosen-language": "2026-12-24T09:22:28.545Z",
@@ -83,7 +84,8 @@
     "search-title-desc": "2026-12-24T09:22:28.545Z",
     "search-title": "2026-12-24T09:22:28.545Z",
     "search-year-last": "2026-12-24T09:22:28.545Z",
-    "search-year": "2026-12-24T09:22:28.545Z"
+    "search-year": "2026-12-24T09:22:28.545Z",
+    "search-artist": "2026-12-24T09:52:59.828Z"
   },
   "points": {
     "S3.15": "pass",

@@ -1,0 +1,495 @@
+{
+  "items": [
+    {
+      "ref": "6b958848-c885-4735-9201-12ee77abcb3c",
+      "title": {
+        "ja-Latn": "SPY×FAMILY",
+        "ja": "スパイ ファミリー",
+        "zh-Hans": "间谍过家家",
+        "zh-Hant": "間諜過家家",
+        "ar": "جاسوس x عائله",
+        "cs": "Špión x Rodina",
+        "ka": "ჯაშუში×ოჯახი",
+        "de": "Spy x Family",
+        "hi": "जासूस X परिवार",
+        "kk": "Тыңшы × Отбасы",
+        "lt": "ŠNIPO×ŠEIMA",
+        "mn": "ТАГНУУЛУ × ГЭР БҮЛ",
+        "ne": "जासूस×परिवार",
+        "fa": "جاسوس × خانواده",
+        "pl": "SZPIEG X RODZINA",
+        "pt-BR": "SPY×FAMILY",
+        "ru": "Семья шпиона",
+        "tr": "CASUS × AİLE",
+        "uk": "Сім'я × шпигуна",
+        "vi": "Gia Đình Điệp Viên",
+        "en": "SPY×FAMILY"
+      },
+      "altTitles": [
+        {
+          "lang": "zh-Hant",
+          "text": "間諜家家酒"
+        },
+        {
+          "lang": "hi",
+          "text": "स्पाई×फैमिली"
+        }
+      ],
+      "description": {
+        "ar": "أمضى الجاسوس الخبير المسمى <الشفق> أيامه في مهام سرية ، وكل ذلك من أجل تحقيق عالم أفضل. لكن في يوم من الأيام ، حصل على أمر جديد صعب للغاية من القيادة. من أجل مهمته ، يجب عليه تكوين أسرة مؤقتة وبدء حياة جديدة؟!",
+        "en": "The master spy codenamed <Twilight> has spent most of his life on undercover missions, all for the dream of a better world. Yet one day he receives a particularly difficult order from command. For his mission, he must form a temporary family and start a new life!?",
+        "es": "El hábil espía Tasogare se dedicaba diariamente a cumplir misiones especiales por un mundo mejor. Un día recibe un complicado desafío... Su deber es crear una familia falsa y comenzar una nueva vida para poder cumplir la misión, ¿¡pero...!? ¡¡Un Espía × Acción × Comedia de una familia peculiarl!!",
+        "id": "“Twilight,” seorang mata-mata yang hebat, setiap hari menjalankan misi rahasia untuk menciptakan dunia yang lebih baik. Suatu hari, dia mendapatkan perintah baru yang sangat sulit. Demi misi itu, dia harus memiliki keluarga sementara dan memulai hidup baru sebagai seorang ayah! Mata-mata x Aksi x Komedi keluarga istimewa!",
+        "it": "Twilight, una delle migliori spie al mondo, ha trascorso la vita ad affrontare missioni sotto copertura per rendere il mondo un posto migliore. Un giorno però riceve un compito particolarmente difficile: dovrà formare una famiglia temporanea e iniziare una nuova vita!",
+        "ja": "名門校潜入のために「家族」を作れと命じられた凄腕スパイの〈黄昏〉。だが、彼が出会った“娘”は心を読む超能力者！“妻”は暗殺者で！？",
+        "kk": "Мастер тыңшының кодтық аты<Twilight> өмірін жақсырақ әлем туралы арман үшін жасырын миссияларда өткізді. Бірақ бір күні ол командадан ерекше қиын жаңа бұйрық алады. Миссиясы үшін ол уақытша отбасын құрып, жаңа өмір бастауы керек пе?! Бірегей отбасы туралы тыңшылық/экшн/комедия!",
+        "pl": "Wyśmienity szpieg, Zmierzch, poświęcił się wykonywaniu tajnych misji z powodu marzeń o lepszym świecie. Ale pewnego dnia otrzymuje bardzo trudne do wykonania zadanie. Aby osiągnąć cel misji, musi założyć tymczasową rodzinę i prowadzić życie najzwyczajniejszego w świecie ojca!\nOto opowieść o jedynej w swoim rodzaju rodzinie!",
+        "ru": "Мастерский шпион с кодовым именем <Сумрак> проводит свои дни в закулисных миссиях, всё ради мечты о лучшем мире. Но однажды он получает особенно сложное новое указание от командования. Для этой миссии он обязательно должен завести фиктивную семью и начать новую жизнь! Шпионская экшен-комедия об единственной в своём роде семье!\n\nХитроумный шпион по прозвищу «Сумрак» изо дня в день выполнял секретные миссии, чтобы сделать мир лучше. Однажды он получил очередное трудное задание — ради миссии ему предстоит… обзавестись временной семьёй и начать новую жизнь?! Вас ждёт яркая смесь из шпионского боевика и необычной семейной комедии!",
+        "th": "สุดยอดสปาย \"สนธยา\" ได้ปฏิบัติการสอดแนมทุกๆวันเพื่อโลกที่ดีกว่า แต่แล้ววันนึงเขาก็ได้รับภารกิจสุดหิน... เพื่อการนั้นเขาจึงได้สร้างครอบครัวปลอมๆและเริ่มชีวิตใหม่!? สปาย x แอคชั่น x คอเมดี้ครอบครัวสุดแนว!",
+        "uk": "Холоднокровний і геніальний шпигун з кодовим ім'ям «Сутінь» завжди виконував свою роботу чітко і без зайвого шуму. Свою професію він обрав, плекаючи мрії про кращий світ. Він звик до надзвичайно складних завдань, важливість яких мала найвищий рівень, виконуючи які, він наражав своє життя на небезпеку. Але цього разу… Йому була надіслана інформація про нову місію, для успішного виконання якої «Сутінь» повинен завести сім'ю та вдавати відповідального та люблячого батька на ім'я Лоід Фолджер. Так він «удочирив» дівчинку на ім'я Аня. Дівчинка відразу входить у роль «дочки» і радіє кожній миті, яку проводить з новим «батьком». Тепер є тато та донька, але, як же мама? Нею стане неповторна наймана вбивця на ім'я Юрі Бріар (позивний - \"Принцеса шипів\").\nМанґа розкриє всі тонкощі та незвичайний життєвий шлях нової «сім'ї», в якій кожен легко може виконати найскладніше завдання, або усунути ціль, але чи зможуть вони виконувати ролі «мами», «тата» та «доньки»?",
+        "vi": "Mỗi người đều có một phần bí mật của mình mà họ không thể cho ai khác biết. Vào thời điểm mà tất cả các quốc gia trên thế giới đang tham gia vào một cuộc chiến tranh thông tin khốc liệt xảy ra sau những cánh cửa đóng kín, Ostania và Westalis đã ở trong tình trạng chiến tranh lạnh với nhau trong nhiều thập kỷ. Bộ phận Tập trung vào phía Đông của Dịch vụ Tình báo Westalis (WISE) cử điệp viên tài năng nhất của họ, \"Twilight\", theo mật vụ tối mật để điều tra các chuyển động của Donovan Desmond, chủ tịch Đảng Thống nhất Quốc gia của Ostania, người đang đe dọa các nỗ lực hòa bình giữa hai quốc gia. Nhiệm vụ này được gọi là \"Chiến dịch Strix\". Nó bao gồm \"tập hợp một gia đình trong một tuần để xâm nhập vào các cuộc tụ họp xã hội được tổ chức bởi ngôi trường ưu tú mà con trai Desmond theo học. \"Twilight\" lấy nhân dạng của bác sĩ tâm thần Loid Forger và bắt đầu tìm kiếm các thành viên trong gia đình. Nhưng Anya, cô con gái mà anh nhận nuôi, hóa ra lại có khả năng đọc được suy nghĩ của mọi người, trong khi vợ anh Yor lại là một sát thủ! Vì lợi ích riêng mỗi người đều giữ kín những bí mật này, họ bắt đầu sống cùng nhau và không để lộ danh tính thật của mình với nhau. Hòa bình thế giới giờ đây nằm trong tay của gia đình mới này khi họ dấn thân vào một cuộc phiêu lưu đầy bất ngờ.",
+        "pt-BR": "O brilhante espião \"Twilight\" se dedicava diariamente a cumprir missões secretas por um mundo melhor. Porém, um dia, ele recebeu uma nova tarefa bastante complicada... Para cumprir a sua missão, ele deve formar uma família temporária e começar uma nova vida, mas...?! Uma história de Espiões × Ação × Comédia de uma família bem peculiar![ 1° TEMP.(parte 1 e 2) DO ANIME ADAPTOU ATÉ: Vol. 7, Cap 38. ][ 2° TEMP.(parte 1 e 2) DO ANIME ADAPTOU ATÉ: Vol. 9, Cap.58. ]",
+        "zh-Hant": "技藝高超的間諜<黃昏>，為了更加美好的世界,每天從事著諜報任務。有一天，司令下達了新的難題——…。為了完成任務，所臨時組建的家庭，所展開的新生活，但是！？間諜×打鬥×與眾不同的家族喜劇現在開始！！"
+      },
+      "cover": "https://uploads.mangadex.org/covers/6b958848-c885-4735-9201-12ee77abcb3c/165260a4-6d0e-4164-966a-b7412a5b8a15.jpg",
+      "people": [
+        {
+          "name": "Endou Tatsuya",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "animals"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "martial arts"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "theme",
+          "name": "police"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "004ae1de-8a05-494b-b8ff-2f3e0ef4ea89",
+          "relation": "other"
+        },
+        {
+          "ref": "0eaaecb5-8a8f-46f5-b7b3-293b7aeb9b49",
+          "relation": "other"
+        },
+        {
+          "ref": "0ffc192d-fa0e-414e-a3c4-bc3eb9dd2d15",
+          "relation": "other"
+        },
+        {
+          "ref": "20879317-6acd-480a-8e54-86f160ef32c5",
+          "relation": "other"
+        },
+        {
+          "ref": "326a6ed7-383b-44f7-ac76-5a607bdee11e",
+          "relation": "other"
+        },
+        {
+          "ref": "41a0cb7f-3c25-4b40-89b9-ca68447c2ad3",
+          "relation": "other"
+        },
+        {
+          "ref": "6feb755d-34a4-4bd4-a642-652977db4552",
+          "relation": "other"
+        },
+        {
+          "ref": "76eb5273-5869-4f5a-8b43-853f55efd6cd",
+          "relation": "other"
+        },
+        {
+          "ref": "9c414cc0-9e4e-412c-872c-eb8fe00b3e41",
+          "relation": "other"
+        },
+        {
+          "ref": "af0d84bf-9751-4412-9ae5-3d9e76691163",
+          "relation": "other"
+        },
+        {
+          "ref": "e45950fb-5e0f-4fd2-b1af-7380c7f8b735",
+          "relation": "other"
+        },
+        {
+          "ref": "f76a2f73-6f9c-4c23-85f1-4a59505615f4",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "efd50f80-4d61-4ba6-a788-daeb90f4843e",
+      "title": {
+        "en": "Ishi ni Usubeni, Tetsu ni Hoshi",
+        "fr": "Cœur de pierre, étoile de fer",
+        "es-419": "Un carmesi claro para la de piedra, una estrella para el de hierro",
+        "ja": "石に薄紅、鉄に星",
+        "uk": "Рожеве серце в камені, сяюча зірка в залізі"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "A Pink Heart Inside Stone, and a Shining Star Inside Steel"
+        },
+        {
+          "lang": "en",
+          "text": "Rose in Rock, Star in Steel"
+        }
+      ],
+      "description": {
+        "en": "The daughter of a Medusa met a man whose blood is iron-",
+        "es": "La hija de Medusa conoció a un hombre con sangre de hierro.",
+        "fr": "Gath s'est bâti la réputation d'être le guerrier le plus puissant du pays en raison de sa résistance naturelle au poison mortel produit par les bêtes magiques, ce qui lui a valu le surnom de \"Gath au sang de fer\". Un jour, lors d'une mission d'assujettissement visant des bêtes magiques, Gath rencontre une jeune méduse qui s'attache instantanément à lui en raison de la résistance de Gath à ses attaques pétrifiantes. Gath décidera de la ramener chez lui dans la capitale...",
+        "uk": "Ґат заслужив репутацію найсильнішого воїна в країні завдяки своїй природній стійкості до смертельної отрути, яку виробляють магічні істоти, за що отримав прізвисько «залізно-кровний Ґат». Одного разу, виконуючи місію, Ґат зустрічає молоду медузу, яка миттєво прив’язується до нього через його опір скам’янілим атакам."
+      },
+      "cover": "https://uploads.mangadex.org/covers/efd50f80-4d61-4ba6-a788-daeb90f4843e/34e6cfef-d489-4e07-af63-7633783db23f.png",
+      "people": [
+        {
+          "name": "Endou Tatsuya",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "military"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "monster girls"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2017
+      },
+      "original": "ja"
+    },
+    {
+      "ref": "bf3632ec-b1c7-45f8-a479-f6ff7627d120",
+      "title": {
+        "ja-Latn": "Rengoku no Ashe",
+        "en": "Ashe of Purgatory",
+        "es": "El purgatorio de Ashe",
+        "pt": "O purgatório de Ashe",
+        "ru": "Эш из Чистилища",
+        "zh-Hans": "炼狱的阿西娅",
+        "ja": "煉獄のアーシェ",
+        "zh-Hant": "煉獄的阿西婭",
+        "he": "אשה בלהבות המצרף"
+      },
+      "description": {
+        "en": "In an age where the Church is the law and witch hunting is rampant, Bell, a sword-toting monk, visits a town called Brokken Brook. There, he meets a nurse-in-training named Ashe who helps him treat his wound. But little did he know, just when he started to get to know her better, who she really is."
+      },
+      "cover": "https://uploads.mangadex.org/covers/bf3632ec-b1c7-45f8-a479-f6ff7627d120/63195d6b-ff51-4510-8408-5437ec9a11fc.jpg",
+      "people": [
+        {
+          "name": "Endou Tatsuya",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2014
+      },
+      "original": "ja"
+    },
+    {
+      "ref": "8ff5119a-1bd4-4f07-a34c-5a891356e009",
+      "title": {
+        "en": "I Spy",
+        "ja": "アイスパイ"
+      },
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "Ai Supai"
+        }
+      ],
+      "description": {
+        "en": "The one-shot was originally published in the February 2018 issue of Jump SQ on February 2, 2018. The one-shot was later reprinted in Shōnen Jump+ on November 29, 2021, in place of a normal SPY x FAMILY chapter, with extra content describing its connection to the manga series."
+      },
+      "cover": "https://uploads.mangadex.org/covers/8ff5119a-1bd4-4f07-a34c-5a891356e009/cb06bf09-f9b8-4f7e-b8c2-cc95b3f6bcd5.jpg",
+      "people": [
+        {
+          "name": "Endou Tatsuya",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "original": "ja"
+    },
+    {
+      "ref": "2e43b052-2cae-44e3-b919-be64f3408c65",
+      "title": {
+        "en": "Blade of the Moon Princess",
+        "ja": "げっかびじん",
+        "ja-Latn": "Gekka Bijin"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Moon Flower Beauty"
+        },
+        {
+          "lang": "ja",
+          "text": "月华美刃"
+        },
+        {
+          "lang": "ja",
+          "text": "月華美刃"
+        }
+      ],
+      "description": {
+        "en": "Based on the early Japanese folktale Taketori Monogatari, this is a story about a Princess exiled from the moon and her story on Earth.\n\nOn the dark side of the moon exists a highly advanced civilization divided into two clans, the Takenouchi family and the Umenouchi family. Takenouchi Kaguya is the daughter of Takenouchi Fumiya, the acting queen of the clan. Kaguya is the next in line for the position for queen but she refuses to be obedient and wants to enjoy life. The bratty Kaguya despises her mother and the people around her for being so strict and often wishes she was never born as a princess.\n\nQueen Fumiya has been severely ill for many years now, but has kept it from her daughter in order to protect her but her condition has worsened. The Umenouchi family takes this opportunity to start a coup and takes over the government. Knowing that she is not able to ensure her daughter’s safety on the moon, Fumiya sends Kaguya to Earth with the powerful katana that symbolizes her ownership of the moon. Without the sword, the Umenouchi family cannot usurp control of the moon. Kaguya is forced to mature and become stronger in order to take back what was once her mother’s!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/2e43b052-2cae-44e3-b919-be64f3408c65/c85bfbcb-c785-4556-b579-a69b80c4a2a2.png",
+      "people": [
+        {
+          "name": "Endou Tatsuya",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "original": "ja",
+      "related": [
+        {
+          "ref": "a1cacd80-fae8-41e9-9a6d-f2f1988353ab",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "fba5dacb-e34f-45e8-9606-f6f8e40fe4a2",
+      "title": {
+        "en": "Tista",
+        "ja": "ティスタ"
+      },
+      "description": {
+        "en": "The series is set in New York City, and the main character is a young girl named Tista. In the day, she is a shy, introvert, church-going student whose ambition in life is to become a teacher. At night, she assassinates criminals as her alter-ego, Sister Militia. A special feature of her eyes give her the ability to spot a target from miles away, be it moving or stationary. Once she's spotted her target, it's one-shot one-kill. Why is Tista killing for the church? What happened to her father? How did she get those eyes?"
+      },
+      "cover": "https://uploads.mangadex.org/covers/fba5dacb-e34f-45e8-9606-f6f8e40fe4a2/e14e75e1-fe62-4f3b-8aa5-db26d760c856.jpg",
+      "people": [
+        {
+          "name": "Endou Tatsuya",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2007
+      },
+      "original": "ja"
+    }
+  ],
+  "next": null
+}

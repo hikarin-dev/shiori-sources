@@ -1,0 +1,16 @@
+{
+  "call": "list",
+  "args": [
+    "popular-year",
+    null
+  ],
+  "proves": [
+    "S3.1"
+  ],
+  "asks": [
+    "get-e-hentai-org-toplist-php-142b0d8f",
+    "post-api-e-hentai-org-api-php-76b45b46",
+    "post-api-e-hentai-org-api-php-be45eb57"
+  ],
+  "gives": "toplist-year.answer.json"
+}

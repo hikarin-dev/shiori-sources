@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-24T09:23:49.643Z",
+  "at": "2026-12-24T09:53:11.350Z",
   "sourceHash": "6f0cc3fe06b03126027f3dd1c80bd0c655cebee086a44738b6ef81ad20be7003",
-  "requests": 35,
+  "requests": 44,
   "hosts": [
     "api.e-hentai.org",
     "e-hentai.org",
@@ -32,7 +32,10 @@
     "thumbs": "same",
     "thumbs-2": "same",
     "toplist": "same",
-    "toplist-2": "same"
+    "toplist-2": "same",
+    "toplist-all": "same",
+    "toplist-month": "same",
+    "toplist-year": "same"
   },
   "asked": {
     "derive-no-id": "2026-12-24T09:23:49.643Z",
@@ -59,7 +62,10 @@
     "thumbs": "2026-12-24T09:23:49.643Z",
     "thumbs-2": "2026-12-24T09:23:49.643Z",
     "toplist": "2026-12-24T09:23:49.643Z",
-    "toplist-2": "2026-12-24T09:23:49.643Z"
+    "toplist-2": "2026-12-24T09:23:49.643Z",
+    "toplist-all": "2026-12-24T09:53:11.350Z",
+    "toplist-month": "2026-12-24T09:53:11.350Z",
+    "toplist-year": "2026-12-24T09:53:11.350Z"
   },
   "points": {
     "S3.15": "pass",

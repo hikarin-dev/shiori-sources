@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://api.e-hentai.org/api.php",
+    "body": "{\"method\":\"gdata\",\"gidlist\":[[4396309,\"ed05767e4e\"],[4358216,\"7dc68e273c\"],[4382752,\"ee0cd2d886\"],[4412011,\"bae35cc5b6\"],[4376624,\"00664fad57\"],[4376144,\"30c3495dbc\"],[4392213,\"93a7a33f9d\"],[4230751,\"7a239355bc\"],[4363510,\"9d00ef17e5\"],[4331869,\"fb1216526d\"],[4370659,\"bd0b21ac78\"],[4357343,\"2f4b542c04\"],[4355625,\"179f09d4da\"],[4375049,\"2cd0e92d25\"],[4308923,\"1eed93e8f8\"],[4406317,\"1a273db718\"],[4351337,\"53746a5166\"],[4360774,\"1e1aa799fe\"],[4391368,\"ddbfa26c52\"],[4371069,\"ae12d204ce\"],[4385795,\"8ba33c90fb\"],[4404551,\"88d09bcdfc\"],[4410408,\"9866437438\"],[4398039,\"922ee510c0\"],[4351383,\"376c552fbf\"]],\"namespace\":1}",
+    "headers": {
+      "content-type": "application/json"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://api.e-hentai.org/api.php",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "45082"
+    },
+    "body": "post-api-e-hentai-org-api-php-7f2c7e64.html"
+  },
+  "at": "2026-12-24T09:52:45.354Z"
+}
