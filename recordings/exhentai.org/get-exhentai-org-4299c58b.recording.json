@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://exhentai.org/?f_search=parody%3A%22pokemon%24%22+-female%3A%22ahegao%24%22+-%22full+color%24%22&f_spf=100&f_sh=on&advsearch=1",
+    "headers": {
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://exhentai.org/?f_search=parody%3A%22pokemon%24%22+-female%3A%22ahegao%24%22+-%22full+color%24%22&f_spf=100&f_sh=on&advsearch=1",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "37300"
+    },
+    "body": "get-exhentai-org-4299c58b.html"
+  },
+  "at": "2026-12-24T03:55:38.578Z",
+  "signedIn": true
+}

@@ -177,14 +177,17 @@ async function host({ manifest, allowed, reached, call, gone, close }: { manifes
     async look(url, read) {
       const passes = manifest.pages?.find((p) => p.earns === 'session');
       if (passes && await checked(url)) await made.pass(passes.name);
-      const id = await framed(url);
+      // (A page of its own, shown nowhere, and not framed as a check's page is: a site may refuse to be.)
+      const { targetId } = await call<{ targetId: string }>('Target.createTarget', { url: 'about:blank', hidden: true });
       try {
-        for (const until = Date.now() + 30_000; Date.now() < until && !await said(`loads(${id})`); await wait(200));
-        const session = await attach(await found('frame of the site\'s', (t) => t.type === 'iframe' && new URL(t.url).hostname === new URL(url).hostname));
+        const session = await attach({ targetId } as Target);
+        await call('Emulation.setDeviceMetricsOverride', { width: 1280, height: 1600, deviceScaleFactor: 1, mobile: false }, session);
+        await call('Page.navigate', { url }, session);
+        for (const until = Date.now() + 30_000; Date.now() < until && await run(session, 'document.readyState').catch(() => '') !== 'complete'; await wait(200));
         const { frameTree } = await call<{ frameTree: { frame: { id: string } } }>('Page.getFrameTree', {}, session);
         const { executionContextId } = await call<{ executionContextId: number }>('Page.createIsolatedWorld', { frameId: frameTree.frame.id }, session);
         return await read((code) => run(session, code, executionContextId));
-      } finally { await counted(said(`close(${id})`)); }
+      } finally { await counted(call('Target.closeTarget', { targetId })); }
     },
     async show(url) {
       const { targetId } = await call<{ targetId: string }>('Target.createTarget', { url, newWindow: true });

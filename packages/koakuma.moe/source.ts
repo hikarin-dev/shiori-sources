@@ -34,7 +34,7 @@ function derivedOf(k: Obj): Derived {
     const said = str(one), name = said?.slice(said.indexOf(':') + 1);
     if (!said || !name) continue;
     if (said.startsWith('artist:')) artists.push(name);
-    else if (!/^(?:language|uploader):/.test(said)) { const t = namespaced(said); if (t) tags.push(t); }
+    else if (!said.startsWith('language:')) { const t = namespaced(said); if (t) tags.push(t); }
   }
   const pages = whole(k.pages), title = str(k.title), other = str(k.alt);
   return compact<Derived>({
@@ -64,7 +64,7 @@ function galleryOf(ref: string, html: string): { kept: Obj; thumbs: { page: numb
   const doc = parse(html), head = first(doc, '#gallery-head');
   const title = text(first(doc, '#gallery-title')?.textContent);
   if (!title || !head) return fail('changed', 'a gallery\'s page has no title');
-  const tags = all(doc, '#gallery-tags ul[data-namespace] a[title]').flatMap((a) => text(attr(a, 'title')) ?? []);
+  const tags = all(doc, '#gallery-tags ul[data-namespace] a[title]').flatMap((a) => text(attr(a, 'title')) ?? []).filter((t) => !t.startsWith('uploader:'));
   const thumbs = all(doc, `a[href^="/g/${ref}/read/"] figure img`).flatMap((img) => {
     const page = whole(/\/read\/(\d+)$/.exec(attr(img.closest('a'), 'href') ?? '')?.[1]), picture = absolute(attr(img, 'src'), HOME);
     return page && picture && text(first(img.closest('a')!, 'figcaption')?.textContent) ? [{ page, picture }] : [];
@@ -84,7 +84,7 @@ function galleryOf(ref: string, html: string): { kept: Obj; thumbs: { page: numb
 
 /** The search's words: the query, then each tag and person in the site's syntax (`female:"glasses"`), then tags left out. */
 function wordsOf(query: string, how?: How): string {
-  const quoted = (space: string, name: string) => `${space}:"${name.replace(/"/g, '')}"`;
+  const quoted = (space: string, name: string) => `${space}:"${name.replace(/["$]/g, '')}$"`;
   const terms = [text(query) ?? ''];
   for (const t of how?.tags ?? []) { const space = SEARCHED[t.kind], name = text(t.name); if (space && name) terms.push(quoted(space, name)); }
   for (const p of how?.people ?? []) { const name = text(p.name); if (p.role === 'art' && name) terms.push(quoted('artist', name)); }

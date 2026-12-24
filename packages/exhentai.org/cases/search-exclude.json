@@ -1,0 +1,30 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "tags": [
+        {
+          "kind": "parody",
+          "name": "pokemon"
+        }
+      ],
+      "filters": {
+        "pages": "min-100",
+        "expunged": true,
+        "exclude": "female:ahegao, full color"
+      }
+    }
+  ],
+  "proves": [
+    "S3.4",
+    "S3.5"
+  ],
+  "signedIn": true,
+  "asks": [
+    "get-exhentai-org-4299c58b",
+    "post-exhentai-org-api-php-2df34aef"
+  ],
+  "gives": "search-exclude.answer.json"
+}

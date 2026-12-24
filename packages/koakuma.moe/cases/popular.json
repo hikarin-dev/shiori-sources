@@ -13,5 +13,15 @@
       }
     }
   ],
-  "asks": []
+  "proves": [
+    "S3.1",
+    "S3.4"
+  ],
+  "needs": [
+    "check"
+  ],
+  "asks": [
+    "get-koakuma-moe-api-v1-galleries-aa470e1d"
+  ],
+  "gives": "popular.answer.json"
 }

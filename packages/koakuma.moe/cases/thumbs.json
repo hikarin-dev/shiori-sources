@@ -4,6 +4,12 @@
     "75394",
     null
   ],
+  "proves": [
+    "S3.10"
+  ],
+  "needs": [
+    "check"
+  ],
   "asks": [
     "get-koakuma-moe-g-75394-b42bb6d7"
   ],

@@ -24,5 +24,11 @@
     "S3.4",
     "S3.5"
   ],
-  "asks": []
+  "needs": [
+    "check"
+  ],
+  "asks": [
+    "get-koakuma-moe-api-v1-galleries-77a76306"
+  ],
+  "gives": "search-tags.answer.json"
 }

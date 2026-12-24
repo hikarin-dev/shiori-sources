@@ -1,0 +1,17 @@
+{
+  "call": "search",
+  "args": [
+    "zzqxjvkwpbfghzzqx",
+    null
+  ],
+  "proves": [
+    "S3.3"
+  ],
+  "needs": [
+    "check"
+  ],
+  "asks": [
+    "get-koakuma-moe-api-v1-galleries-ce523cb7"
+  ],
+  "gives": "search-none.answer.json"
+}

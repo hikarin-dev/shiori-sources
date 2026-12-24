@@ -91,3 +91,11 @@ test('in a page\'s markup a value is found as markup escapes it too, and its sta
   assert.equal(mine.scrub(page, true, false, true), '<span>&lt;account&gt;</span><a title="&lt;account&gt;" href="/u/%3Caccount%3E">');
   assert.equal(mine.scrub('{"name":"Made & Up"}', true), `{"name":"${ACCOUNT}"}`, 'JSON as before');
 });
+
+test('a form\'s proof of its session stands in on any page, signed in or not, by its hash, and goes out as itself', () => {
+  const mine = personal();
+  const page = '<meta name="csrf-token" content="made-up_proof-1234"><input type="hidden" name="_csrf" value="made-up_proof-1234"><input name="q" value="a long enough search">';
+  const out = mine.scrub(page, false, false, true);
+  assert.match(out, /^<meta name="csrf-token" content="(csrf-[0-9a-f]{8})"><input type="hidden" name="_csrf" value="\1"><input name="q" value="a long enough search">$/);
+  assert.equal(mine.unscrub(out), page);
+});

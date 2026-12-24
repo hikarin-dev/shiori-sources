@@ -1,3 +1,15 @@
 {
-  "address": "https://nhentai.net/g/705079/3/"
+  "address": "https://nhentai.net/g/705079/3/",
+  "gives": {
+    "open": {
+      "ref": "705079"
+    },
+    "pages": [
+      {
+        "n": 3,
+        "file": "https://i2.nhentai.net/galleries/4397654/3.webp"
+      }
+    ],
+    "listed": null
+  }
 }

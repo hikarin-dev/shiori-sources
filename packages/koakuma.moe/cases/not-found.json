@@ -1,0 +1,13 @@
+{
+  "call": "item",
+  "args": [
+    "999999999"
+  ],
+  "needs": [
+    "check"
+  ],
+  "asks": [
+    "get-koakuma-moe-g-999999999-fcf35378"
+  ],
+  "throws": "not-found"
+}

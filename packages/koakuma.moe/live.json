@@ -1,0 +1,56 @@
+{
+  "at": "2026-12-24T03:54:44.434Z",
+  "sourceHash": "47aa5da2c160378f8ed81f4a771083f25c9160a3e67c134f7a4e4cbe10f1b581",
+  "requests": 16,
+  "hosts": [
+    "koakuma.moe",
+    "s1.ibarakasen.org"
+  ],
+  "cases": {
+    "details-artist": "same",
+    "details": "same",
+    "item-artist": "same",
+    "item-old-link": "same",
+    "item": "same",
+    "latest-1": "same",
+    "latest-2": "same",
+    "latest-last": "same",
+    "link": "same",
+    "not-found": "same",
+    "page": "same",
+    "pages": "same",
+    "popular": "same",
+    "reads-reader": "same",
+    "search-artist": "same",
+    "search-none": "same",
+    "search-tags": "same",
+    "search": "same",
+    "thumbs": "same"
+  },
+  "asked": {
+    "details-artist": "2026-12-24T03:54:44.434Z",
+    "details": "2026-12-24T03:54:44.434Z",
+    "item-artist": "2026-12-24T03:54:44.434Z",
+    "item-old-link": "2026-12-24T03:54:44.434Z",
+    "item": "2026-12-24T03:54:44.434Z",
+    "latest-1": "2026-12-24T03:54:44.434Z",
+    "latest-2": "2026-12-24T03:54:44.434Z",
+    "latest-last": "2026-12-24T03:54:44.434Z",
+    "link": "2026-12-24T03:54:44.434Z",
+    "not-found": "2026-12-24T03:54:44.434Z",
+    "page": "2026-12-24T03:54:44.434Z",
+    "pages": "2026-12-24T03:54:44.434Z",
+    "popular": "2026-12-24T03:54:44.434Z",
+    "reads-reader": "2026-12-24T03:54:44.434Z",
+    "search-artist": "2026-12-24T03:54:44.434Z",
+    "search-none": "2026-12-24T03:54:44.434Z",
+    "search-tags": "2026-12-24T03:54:44.434Z",
+    "search": "2026-12-24T03:54:44.434Z",
+    "thumbs": "2026-12-24T03:54:44.434Z"
+  },
+  "points": {
+    "S3.15": "pass",
+    "S1.10": "pass",
+    "S4.3": "pass"
+  }
+}

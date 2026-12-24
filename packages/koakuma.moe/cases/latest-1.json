@@ -7,5 +7,11 @@
   "proves": [
     "S3.1"
   ],
-  "asks": []
+  "needs": [
+    "check"
+  ],
+  "asks": [
+    "get-koakuma-moe-api-v1-galleries-95e9f89e"
+  ],
+  "gives": "latest-1.answer.json"
 }

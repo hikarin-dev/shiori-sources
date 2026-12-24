@@ -3,6 +3,12 @@
   "args": [
     "75394"
   ],
+  "proves": [
+    "S3.7"
+  ],
+  "needs": [
+    "check"
+  ],
   "asks": [
     "get-koakuma-moe-g-75394-b42bb6d7"
   ],

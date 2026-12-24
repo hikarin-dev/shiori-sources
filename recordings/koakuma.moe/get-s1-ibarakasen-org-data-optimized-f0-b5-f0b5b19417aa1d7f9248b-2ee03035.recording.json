@@ -1,0 +1,26 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://s1.ibarakasen.org/data/optimized/f0/b5/f0b5b19417aa1d7f9248b4f2cced3342f3eaafb51dbb1f814263bbe9a4537263-3c002b39f60944b0.webp",
+    "headers": {
+      "referer": "https://koakuma.moe/"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://s1.ibarakasen.org/data/optimized/f0/b5/f0b5b19417aa1d7f9248b4f2cced3342f3eaafb51dbb1f814263bbe9a4537263-3c002b39f60944b0.webp",
+    "headers": {
+      "content-type": "image/webp",
+      "content-length": "30",
+      "last-modified": "Mon, 14 Dec 2026 20:59:05 GMT"
+    },
+    "picture": {
+      "type": "image/webp",
+      "size": 30,
+      "sha256": "b6700a0340e537f8152d3f247305c1151a57ee41d6815d3c95c5bf6b9779f68a",
+      "width": 1075,
+      "height": 1518
+    }
+  },
+  "at": "2026-12-24T03:52:47.818Z"
+}

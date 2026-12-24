@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://koakuma.moe/api/v1/galleries?filter%5Bq%5D=male%3A%22tomgirl%24%22+-male%3A%22yaoi%24%22&filter%5Bcat%5D=3&filter%5Blang%5D=ja&page%5Bnumber%5D=1&page%5Bsize%5D=24",
+    "headers": {
+      "accept": "application/vnd.api+json",
+      "referer": "https://koakuma.moe/",
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://koakuma.moe/api/v1/galleries?filter%5Bq%5D=male%3A%22tomgirl%24%22+-male%3A%22yaoi%24%22&filter%5Bcat%5D=3&filter%5Blang%5D=ja&page%5Bnumber%5D=1&page%5Bsize%5D=24",
+    "headers": {
+      "content-type": "application/vnd.api+json",
+      "content-length": "26394"
+    },
+    "body": "get-koakuma-moe-api-v1-galleries-77a76306.json"
+  },
+  "at": "2026-12-24T03:52:59.403Z"
+}

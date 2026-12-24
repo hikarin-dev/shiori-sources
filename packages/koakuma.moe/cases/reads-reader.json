@@ -3,6 +3,9 @@
   "args": [
     "https://koakuma.moe/g/75394/read/3"
   ],
+  "proves": [
+    "S1.15"
+  ],
   "asks": [],
   "gives": "reads-reader.answer.json"
 }

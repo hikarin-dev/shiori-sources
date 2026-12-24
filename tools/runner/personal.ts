@@ -65,6 +65,8 @@ const PARAM = new RegExp(`((?:[?&;]|\\\\u0026|&amp;)(?:${SECRET.join('|')})=)([^
 // A script's `var name = "value"` (let, const), or `name: "value"` with the name quoted or not; group 1 is the name, 3 the value.
 const NAMED = `(?<![\\w$-])(?:var|let|const)\\s+(${SCRIPTED.join('|')})\\s*=\\s*|(?<![\\w$-])["']?(${SCRIPTED.join('|')})["']?\\s*:\\s*`;
 const SCRIPT = new RegExp(`((?:${NAMED})(["']))([A-Za-z0-9+/=_.~-]{8,})(?=\\4)`, 'gi');
+// A form's own proof of the session it was made for (CSRF): "name" first, then its value, as pages write it.
+const FORM = /(\bname="[^"]*(?:csrf|xsrf|authenticity)[^"]*"[^<>]*?\b(?:content|value)=")([^"]{8,})(?=")/gi;
 
 export function personal(session: string[] = []): Personal {
   // What is the owner's, and what stands in for it.
@@ -123,13 +125,14 @@ export function personal(session: string[] = []): Personal {
     scrub(text, signed, bytes = false, html = false) {
       let out = [...passes].reduce((acc, [real, stand]) => acc.split(real).join(stand), text);
       out = forms(bytes, html).reduce((acc, [real, stand]) => acc.replace(alone(real), () => stand), out);
+      const standIn = (name: string, value: string, of = hashed) => {
+        if (secrets.has(value)) return value;
+        const stand = of(name, value);
+        secrets.set(stand, value);
+        return stand;
+      };
+      if (html) out = out.replace(FORM, (_all, at: string, value: string) => at + standIn('csrf', value));
       if (signed) {
-        const standIn = (name: string, value: string, of = hashed) => {
-          if (secrets.has(value)) return value;
-          const stand = of(name, value);
-          secrets.set(stand, value);
-          return stand;
-        };
         out = out.replace(PARAM, (_all, at: string, value: string) => at + standIn(at.replace(/^.*?([a-z_]+)=$/i, '$1'), value));
         out = out.replace(SCRIPT, (_all, at: string, declared: string | undefined, keyed: string | undefined, _quote: string, value: string) => at + standIn(declared ?? keyed!, value, named));
       }

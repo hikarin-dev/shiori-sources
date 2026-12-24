@@ -1,0 +1,10 @@
+{
+  "call": "page",
+  "args": [
+    "https://s1.ibarakasen.org/data/optimized/f0/b5/f0b5b19417aa1d7f9248b4f2cced3342f3eaafb51dbb1f814263bbe9a4537263-3c002b39f60944b0.webp"
+  ],
+  "asks": [
+    "get-s1-ibarakasen-org-data-optimized-f0-b5-f0b5b19417aa1d7f9248b-2ee03035"
+  ],
+  "gives": "page.answer.json"
+}

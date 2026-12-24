@@ -3,6 +3,9 @@
   "args": [
     "75394"
   ],
+  "proves": [
+    "S1.15"
+  ],
   "asks": [],
   "gives": "link.answer.json"
 }

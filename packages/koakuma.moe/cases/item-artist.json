@@ -1,0 +1,16 @@
+{
+  "call": "item",
+  "args": [
+    "83310"
+  ],
+  "proves": [
+    "S3.7"
+  ],
+  "needs": [
+    "check"
+  ],
+  "asks": [
+    "get-koakuma-moe-g-83310-0ee31fb3"
+  ],
+  "gives": "item-artist.answer.json"
+}

@@ -1,0 +1,17 @@
+{
+  "call": "list",
+  "args": [
+    "latest",
+    3658
+  ],
+  "proves": [
+    "S3.1"
+  ],
+  "needs": [
+    "check"
+  ],
+  "asks": [
+    "get-koakuma-moe-api-v1-galleries-3555682d"
+  ],
+  "gives": "latest-last.answer.json"
+}

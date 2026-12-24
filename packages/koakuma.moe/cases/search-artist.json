@@ -1,0 +1,25 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "people": [
+        {
+          "role": "art",
+          "name": "punk"
+        }
+      ]
+    }
+  ],
+  "proves": [
+    "S3.5"
+  ],
+  "needs": [
+    "check"
+  ],
+  "asks": [
+    "get-koakuma-moe-api-v1-galleries-32459c16"
+  ],
+  "gives": "search-artist.answer.json"
+}

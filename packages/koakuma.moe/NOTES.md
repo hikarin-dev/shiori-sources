@@ -28,3 +28,12 @@ What was learned about the site while writing this source (2026-12-21 to 2026-12
   the other's address.
 - **The site took over from two older ones** (`niyaniya.moe`, `hdoujin.org`). An older address of theirs (`/g/{id}/{key}`) answered 404
   here, so galleries kept from them keep their own source.
+- **A search is limited where it arrives**: once every 3 seconds, and the first request of a session is slower to arrive than the next,
+  so 3 and 3.5 seconds between two were refused (429). The bucket keeps 5.
+- **A tag is found by its beginning** (`female:"glass"`), and by its exact name alone with `$` at its end, inside the quotes: outside
+  them the site answers 400. A tag pressed is asked with it. The site's own list of its search's words is in each of its pages
+  (`#site-search-keywords`).
+- **The Download page packs its file in the browser**, page by page: there is no file to fetch.
+- **The reader** lays out every page at once, each `alt="Page {n}"`, with an empty drawing for `src` till its turn comes.
+- **Its pages refuse to be framed** (`frame-ancestors`), but for its check's.
+- Uploaders' names and ids were cleared from the recordings by hand; the source keeps none.

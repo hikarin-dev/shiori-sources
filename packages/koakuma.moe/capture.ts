@@ -1,11 +1,12 @@
-// capture.ts — what Koakuma's own pages show: the reader, one page an address (/g/{id}/read/{n}), and the lists' cards.
+// capture.ts — what Koakuma's own pages show: the reader (/g/{id}/read/{n}), every page's picture named by its number
+// and holding an empty drawing till its turn to load comes, and the lists' cards.
 import { defineCapture } from '../../lib/index.ts';
 
 export default defineCapture((at) => ({
   pictures: 'main img',
   page: (img) => {
-    const n = /^\/g\/\d+\/read\/(\d+)$/.exec(location.pathname)?.[1];
-    return n && !img.closest('[data-reader-preview]') ? Number(n) : null;
+    const n = /^Page (\d+)$/.exec(img.alt)?.[1];
+    return n && /^https:/.test(img.src) ? { n: Number(n), file: img.src } : null;
   },
   listed: () => {
     if (at.reads(location.href)) return null;

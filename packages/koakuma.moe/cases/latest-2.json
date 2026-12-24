@@ -4,5 +4,14 @@
     "latest",
     2
   ],
-  "asks": []
+  "proves": [
+    "S3.1"
+  ],
+  "needs": [
+    "check"
+  ],
+  "asks": [
+    "get-koakuma-moe-api-v1-galleries-8beb1315"
+  ],
+  "gives": "latest-2.answer.json"
 }
