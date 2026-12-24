@@ -131,7 +131,10 @@ it. For a site people already have galleries from, it's the key those galleries 
   each, not only what's easiest. Search by tag, person and language, every filter and every order
   the site has are owed where one request serves them.
 - `details`: how Browse's cards come by their tags, people and page or chapter counts (S3.6):
-  `inline` where the list's answer has them, else `apart` with `detailsOf`.
+  `inline` where the list's answer has them, else `detailsOf`: `apart` where a few requests serve a whole part's
+  cards, `each` where every card costs one (`"spec": "1.1"`). The page a card is read from is often the one its
+  item and thumbnails are read from too: `keptPage` asks it once.
+- A window of time over a popular list (today, this week, this year) is a list of its own, never a filter (S3.4).
 - `settings`: what the person may choose. A site that keeps one series in many languages has
   `languages` (S2.5).
 - `pages`, where a call reads through a page of the site ([spec/package.md](spec/package.md), Site pages).
@@ -168,6 +171,7 @@ The cases a source needs, at the least:
 | one page's picture, and one cover's | pictures as served |
 | a card's tags, people and counts, from the list itself or `detailsOf` | details on cards |
 | with a `languages` setting: a series' chapters, choosing a language it lacks | it lists those it has |
+| details at requests of their own (`apart`, `each`): `detailsOf` with two cards or more | which of the two words is right |
 | a whole gallery as one file, page thumbnails, who is signed in: each the site has | `archive`, `thumbs`, `account` |
 | something that isn't there | the call fails as `not-found` |
 | each thing the manifest declares beyond these | that it works |

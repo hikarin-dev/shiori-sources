@@ -80,7 +80,8 @@ A source answers `pages` and pictures. Everything around them is here.
   ahead. One that can't be had, or isn't the whole work, is left for the pages one by one.
 - **L5.5 A locked chapter is never asked for.**
 - **L5.6 Details that cost a request a card** are asked after the cards are shown, and filled in
-  where the cards are.
+  where the cards are. With `details: 'each'` they are asked a card at a time, a few at once, in the
+  cards' order: each shows as soon as it comes, and those of cards no longer shown aren't asked.
 - **L5.7 A job's progress is told by pages.** The pages already stored count from the start, so
   a download taken up again shows where it stands. A series is measured by its pages, never by
   its chapters: a chapter that hasn't said its count is guessed from the ones that have, and the

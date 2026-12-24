@@ -1,11 +1,10 @@
 {
   "call": "list",
   "args": [
-    "popular",
+    "popular-month",
     null,
     {
       "filters": {
-        "period": "month",
         "category": [
           "doujinshi"
         ],

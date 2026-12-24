@@ -2,7 +2,7 @@
 // and its search (`/?q=`), the popular page, a gallery's page (`/view/{id}`) and its reader (`/read/{id}`), whose
 // page list the reader's script carries encoded (decoded here: see `readerList`).
 import {
-  absolute, all, attr, compact, defineSource, fail, filled, first, parse, plain, seconds, tag, text,
+  absolute, all, attr, compact, defineSource, fail, filled, first, keptPage, parse, plain, seconds, tag, text,
   type Derived, type How, type Item, type Json, type Page, type Part, type Read, type Tag, type TagKind,
 } from '../../lib/index.ts';
 
@@ -180,8 +180,9 @@ export default defineSource((h) => {
     return partOf(answer.text ?? '', page);
   };
 
-  /** A gallery's page, read. A gallery the site hasn't is its 404. */
-  const gallery = async (ref: string) => galleryOf(ref, (await h.fetch(`${HOME}/view/${refOf(ref)}`)).text ?? '');
+  /** A gallery's page, read, and kept a while: its card, the gallery opened and its thumbnails ask it once. A gallery the
+   *  site hasn't is its 404. */
+  const gallery = keptPage(h, 'g', async (ref) => galleryOf(ref, (await h.fetch(`${HOME}/view/${refOf(ref)}`)).text ?? ''));
 
   return {
     list: async (kind, next, how) => {

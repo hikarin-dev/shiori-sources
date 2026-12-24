@@ -3,7 +3,7 @@
 // its tags, people and pages' thumbnails are on the gallery's own page (`/g/{id}`), and its pictures' addresses in
 // the reader (`/g/{id}/read/1`).
 import {
-  absolute, all, attr, category, compact, defineSource, fail, filled, first, languageCode, namespaced, parse, people, seconds, text,
+  absolute, all, attr, category, compact, defineSource, fail, filled, first, keptPage, languageCode, namespaced, parse, people, seconds, text,
   type Derived, type How, type Item, type Json, type Page, type Part, type Read, type Tag, type TagKind,
 } from '../../lib/index.ts';
 
@@ -15,7 +15,8 @@ const LAST = 10_000;            // the API's last page
 // A category's bit in `filter[cat]`, by the filter's options; and the model's words for them.
 const BITS: Record<string, number> = { manga: 1, doujinshi: 2, artistcg: 4, nonh: 8, cosplay: 16 };
 const KINDS = ['doujinshi', 'manga', 'artist cg', 'cosplay'];
-const WINDOWS = ['day', 'week', 'month', 'halfyear', 'year'];
+// The popular lists' windows (`filter[window]`), by the lists' ids.
+const WINDOWS: Record<string, string> = { popular: 'week', 'popular-day': 'day', 'popular-month': 'month', 'popular-halfyear': 'halfyear', 'popular-year': 'year' };
 // The model's kinds of tag as the site's namespaces, for a search.
 const SEARCHED: Partial<Record<TagKind, string>> = {
   tag: 'tag', 'tag:female': 'female', 'tag:male': 'male', 'tag:mixed': 'mixed', parody: 'parody', character: 'character', group: 'group', cosplayer: 'cosplayer', other: 'other',
@@ -115,14 +116,13 @@ export default defineSource((h) => {
     const total = isObj(json.meta) && isObj(json.meta.page) ? whole(json.meta.page.total) ?? 0 : 0;
     return { items: json.data.flatMap(cardOf), next: page * PART < total && page < LAST ? page + 1 : null };
   };
-  /** A gallery's page. A gallery the site hasn't is its 404. */
-  const gallery = async (ref: string) => galleryOf(ref, (await h.fetch(`${HOME}/g/${refOf(ref)}`)).text ?? '');
+  /** A gallery's page, kept a while: its card, the gallery opened and its thumbnails ask it once. A gallery the site hasn't
+   *  is its 404. */
+  const gallery = keptPage(h, 'g', async (ref) => galleryOf(ref, (await h.fetch(`${HOME}/g/${refOf(ref)}`)).text ?? ''));
 
   return {
-    list: async (kind, next, how) => {
-      const over = String(how?.filters?.period ?? '');
-      return galleries(kind === 'popular' ? { sort: '-popularity', 'filter[window]': WINDOWS.includes(over) ? over : 'week' } : { sort: '-published_at' }, next, how);
-    },
+    list: async (kind, next, how) =>
+      galleries(WINDOWS[kind] ? { sort: '-popularity', 'filter[window]': WINDOWS[kind] } : { sort: '-published_at' }, next, how),
     search: async (query, next, how) => {
       const words = wordsOf(query, how);
       return galleries({ ...(words ? { 'filter[q]': words } : {}), ...(how?.sort === 'latest' || !words ? { sort: '-published_at' } : {}) }, next, how);

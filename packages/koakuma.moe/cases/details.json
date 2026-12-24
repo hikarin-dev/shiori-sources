@@ -5,6 +5,10 @@
       {
         "ref": "75394",
         "title": "x"
+      },
+      {
+        "ref": "83310",
+        "title": "x"
       }
     ]
   ],
@@ -15,7 +19,8 @@
     "check"
   ],
   "asks": [
-    "get-koakuma-moe-g-75394-b42bb6d7"
+    "get-koakuma-moe-g-75394-b42bb6d7",
+    "get-koakuma-moe-g-83310-0ee31fb3"
   ],
   "gives": "details.answer.json"
 }

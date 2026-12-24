@@ -1,0 +1,47 @@
+{
+  "call": "list",
+  "args": [
+    "popular-month",
+    null,
+    {
+      "filters": {
+        "language": "english",
+        "category": "doujinshi"
+      }
+    }
+  ],
+  "proves": [
+    "S3.1",
+    "S3.4",
+    "S3.6"
+  ],
+  "asks": [
+    "get-ltn-gold-usergeneratedcontent-net-type-popular-month-doujins-f6c229a0",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3722749-js-bca03196",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4370617-js-a7d2a292",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4378493-js-f61fe95c",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4384964-js-6a7a0b18",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4320513-js-881f31a7",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4356502-js-3d9c1fe8",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4364554-js-ad41f6c9",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4408009-js-873f5f1f",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4401621-js-9fcf5b84",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4375546-js-fbe33bb1",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4408856-js-453805d8",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4395637-js-f607dc65",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4367273-js-ce8d7261",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4371888-js-e6b3d79f",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4381850-js-df2ce2af",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4375472-js-24e8501b",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4369515-js-e7ef716f",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4381084-js-9d913a99",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4373053-js-b6911922",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4381210-js-a536ab44",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4358179-js-2572a710",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4352253-js-c5b490fc",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4342146-js-091d1a21",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4372672-js-18f49139",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4398443-js-e603604d"
+  ],
+  "gives": "popular-month-1.answer.json"
+}

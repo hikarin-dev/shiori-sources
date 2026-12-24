@@ -6,6 +6,7 @@ export * from './define.ts';
 export * from './absent.ts';
 export * from './cards.ts';
 export * from './html.ts';
+export * from './kept.ts';
 export * from './dates.ts';
 export * from './languages.ts';
 export * from './numbers.ts';

@@ -92,7 +92,8 @@ original (`.jpg` or `.png`), as today.
   that would end them; whether the site stops honouring an old one isn't known, so the pages are plain addresses
   and `pages` hands out fresh ones each time it's asked.
 - **Cards** carry a title and a cover (the first page's thumbnail) and nothing more. Their tags, people, page count
-  and date are asked a gallery a card (`/view/{id}`), so `details` is `apart` (the owner, 2026-12-22).
+  and date are asked a gallery a card (`/view/{id}`), so `details` is `each` (the owner, 2026-12-22). A gallery's page is kept ten minutes: its card, the
+  gallery opened and its thumbnails are one request.
 - **Lists.** `latest` is the front page (the order the site adds galleries in, which isn't the galleries'
   numbers: an older gallery listed again comes first). `popular` is the "Popular" page (`/explore/hot`): one page
   of 30, no next. "Most favourited" is the search ordered `sort:popular`, with no words. The pages filter and tags

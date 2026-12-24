@@ -22,7 +22,12 @@ What was learned about the site while writing this source (2026-12-21 to 2026-12
   session, so the source declares a page of the site that earns it. An 18+ page (a form posted to `/age`), and in the reader a check
   once a day (a form posted to `/clearance`): a person passes those two, on the site, and the source says so.
 - **The API gives no tags signed out**, and no address of a page's picture. A card's tags and people come of the gallery's own page,
-  each card its own request (`details: apart`), and the pictures of the reader.
+  each card its own request (`details: each`), and the pictures of the reader.
+- **An API key wouldn't do instead** (read in its description, 2026-12-24): a member's key brings a list's tags in the list's own answer, but
+  only those of the namespaces female, male, mixed, other, tag and location, and only those the member follows until they set another
+  choice on the site; an artist or a group only where followed, a parody or a character never. There is no request for several
+  galleries by their numbers. So the gallery's own page is asked still.
+- **Popular** is a list for each of the API's windows (`filter[window]`), this week's the site's own first.
 - **A gallery's language** in the API is a flag's code (`jp`), not a language's: its name is read.
 - **A gallery replaced by a newer version** links the older one ("Previous version"); one merged into another answers 301 with
   the other's address.

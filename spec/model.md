@@ -57,6 +57,7 @@ interface Chapter {
   pages?: number;                            // where the list itself says
   lock?: { kind: LockKind; freeAt?: Seconds };
   thumbnail?: Picture;
+  thumbs?: boolean;                          // its pages have thumbnails (`thumbs` by its ref: calls.md)
   extra?: Json;
 }
 

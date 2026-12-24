@@ -20,6 +20,9 @@ import { PICTURE_AWAY, declaredHeaders, hostWait, neededElsewhere, picturesAway,
 
 export interface Point { id: string; of: 'source' | 'library' | 'host'; owed?: 'required' | 'where' | 'series' | 'works' | 'existing' | 'family'; proof: string[]; words: string }
 export interface Verdict { is: 'pass' | 'fail' | 'untested' | 'n/a'; why?: string; evidence?: string }
+/** An option's id that names a window of time up to now. */
+const SPANS = /^(?:to)?(?:day|week|month|half-?year|year)s?$/;
+
 /** What a lint finding is, as far as a verdict needs it. */
 export interface Linted { point: string; file: string; line?: number; says: string; review?: true }
 /**
@@ -233,9 +236,24 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       const opened = done.filter(({ c }) => c.call === 'item' && listed.has(String(c.args[0])));
       return each(opened, 'no case opens a ref a list gave', ({ c, r }) => (r.error ? `${c.name}: a ref a list gave fails as "${r.error.code}"` : null));
     },
+    'S3.4': () => {
+      const spans = (f: { options?: (string | { id: string })[] }) => (f.options ?? []).map((o) => (typeof o === 'string' ? o : o.id)).filter((id) => SPANS.test(id));
+      const window = manifest.filters?.find((f) => spans(f).length > 1);
+      return window ? failed(`the filter "${window.id}" is a window of time (${spans(window).join(', ')}): each is a list of its own, and an order of the search where that takes it`) : pass;
+    },
     'S3.6': () => {
       const bare = bareCards();
-      return bare.length ? failed(`an item says ${bare.join(', ')}, and no card does: a card gives them in the list's own answer (\`details: inline\`), or by \`detailsOf\` (\`apart\`)`) : pass;
+      if (bare.length) return failed(`an item says ${bare.join(', ')}, and no card does: a card gives them in the list's own answer (\`details: inline\`), or by \`detailsOf\` (\`apart\`, \`each\`)`);
+      // (How many requests the cards of one call cost says which of the two words is the manifest's.)
+      const several = of('detailsOf').filter(({ c }) => c.asks && (c.args[0] as unknown as Item[]).length > 1);
+      if (manifest.details === 'apart' || manifest.details === 'each') {
+        if (!several.length) return failed('no case asks `detailsOf` of two cards or more: what they cost says whether `details` is `apart` or `each`');
+        const cardsOf = (c: Case) => (c.args[0] as unknown as Item[]).length;
+        const dear = several.find(({ c }) => c.asks!.length >= cardsOf(c));
+        if (dear && manifest.details === 'apart') return failed(`${dear.c.name}: \`detailsOf\` took ${dear.c.asks!.length} requests for ${cardsOf(dear.c)} cards, so \`details\` is \`each\``);
+        if (!dear && manifest.details === 'each') return failed('`detailsOf` takes fewer requests than it has cards, so `details` is `apart`');
+      }
+      return pass;
     },
     'S3.8': () => each(rosters.filter(({ chapters: list }) => list.length >= 3), 'no case answers a list of three chapters or more', ({ chapters: list, asked, name }) => (asked >= list.length ? `${name} took ${asked} requests for ${list.length} chapters` : null)),
     'S3.9': () => {

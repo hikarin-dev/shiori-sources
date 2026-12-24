@@ -1,5 +1,5 @@
 {
-  "spec": "1.0",
+  "spec": "1.1",
   "id": "omegascans.org",
   "name": "Omega Scans",
   "home": "https://omegascans.org",
@@ -116,7 +116,7 @@
       ]
     }
   ],
-  "details": "apart",
+  "details": "each",
   "refs": {
     "item": {
       "link": "{home}/series/{ref}",

@@ -18,7 +18,6 @@ const NODE_BYTES = 464;          // one node of the word index, as the reference
 const MOST_KEPT = 120_000;       // `extra` stays within its 128 KB
 const KINDS = ['doujinshi', 'manga', 'artist cg', 'game cg', 'image set', 'anime'];
 const TYPES = ['doujinshi', 'manga', 'artistcg', 'gamecg', 'imageset', 'anime'];   // the same, as the site's lists name them
-const PERIODS = ['today', 'week', 'month', 'year'];
 const HASH = /^[0-9a-f]{64}$/;
 // A tag's kind as the site's namespace for its list (`{area}/{tag}-{language}.nozomi`).
 const AREAS: Partial<Record<Tag['kind'], [area: string, prefix: string]>> = {
@@ -343,8 +342,8 @@ export default defineSource((h) => {
 
   return {
     list: async (kind, next, how) => {
-      const order = kind === 'popular' ? ['popular', chosen(how, 'period', (v) => PERIODS.includes(v)) ?? PERIODS[0]!] as const : ORDERS[kind];
-      if (!order || !['latest', 'published', 'popular'].includes(kind)) return fail('changed', `there is no list "${kind}"`);
+      const order = ORDERS[kind];
+      if (!order) return fail('changed', `there is no list "${kind}"`);
       const language = languageOf(how), type = typeOf(how);
       return listPart(type ? nozomi('type', type, language, order) : nozomi(null, 'index', language, order), next);
     },

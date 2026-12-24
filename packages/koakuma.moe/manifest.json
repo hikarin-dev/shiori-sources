@@ -1,5 +1,5 @@
 {
-  "spec": "1.0",
+  "spec": "1.1",
   "id": "koakuma.moe",
   "name": "Koakuma",
   "home": "https://koakuma.moe",
@@ -94,7 +94,26 @@
   ],
   "lists": [
     "latest",
-    "popular"
+    {
+      "id": "popular",
+      "name": "Popular this week"
+    },
+    {
+      "id": "popular-day",
+      "name": "Popular today"
+    },
+    {
+      "id": "popular-month",
+      "name": "Popular this month"
+    },
+    {
+      "id": "popular-halfyear",
+      "name": "Popular in the last six months"
+    },
+    {
+      "id": "popular-year",
+      "name": "Popular this year"
+    }
   ],
   "refs": {
     "item": {
@@ -154,42 +173,16 @@
   },
   "filters": [
     {
-      "id": "period",
-      "name": "Popular in",
-      "kind": "one",
-      "on": [
-        "popular"
-      ],
-      "options": [
-        {
-          "id": "week",
-          "name": "This week"
-        },
-        {
-          "id": "day",
-          "name": "Today"
-        },
-        {
-          "id": "month",
-          "name": "This month"
-        },
-        {
-          "id": "halfyear",
-          "name": "Six months"
-        },
-        {
-          "id": "year",
-          "name": "This year"
-        }
-      ]
-    },
-    {
       "id": "category",
       "name": "Categories",
       "kind": "many",
       "on": [
         "latest",
         "popular",
+        "popular-day",
+        "popular-month",
+        "popular-halfyear",
+        "popular-year",
         "search"
       ],
       "options": [
@@ -222,6 +215,10 @@
       "on": [
         "latest",
         "popular",
+        "popular-day",
+        "popular-month",
+        "popular-halfyear",
+        "popular-year",
         "search"
       ],
       "options": [
@@ -268,7 +265,7 @@
       ]
     }
   ],
-  "details": "apart",
+  "details": "each",
   "defaults": {
     "rating": "pornographic"
   },

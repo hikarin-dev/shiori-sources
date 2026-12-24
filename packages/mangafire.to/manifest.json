@@ -1,5 +1,5 @@
 {
-  "spec": "1.0",
+  "spec": "1.1",
   "id": "mangafire.to",
   "name": "MangaFire",
   "home": "https://mangafire.to",
@@ -761,7 +761,7 @@
       "kind": "text"
     }
   ],
-  "details": "apart",
+  "details": "each",
   "refs": {
     "item": {},
     "chapter": {

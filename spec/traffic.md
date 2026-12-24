@@ -105,11 +105,10 @@ Points:
   has the whole budget.
 - **L2.5 What the person waits for goes first.** Inside one budget:
   1. the open reader's read-ahead;
-  2. what the person just asked of Browse: a list's part, a search, an item, and its cards'
-     covers;
+  2. what the person just asked of Browse: a list's part, a search, an item, its page
+     thumbnails, and its cards' covers;
   3. downloads, and a series' missing page counts nearest the chapter being read;
-  4. Browse's extras: details that cost a request a card, page thumbnails, and the rest of a
-     series' page counts.
+  4. Browse's extras: details that cost a request a card, and the rest of a series' page counts.
 - **L2.6 A throttle slows everything.** A `throttled` answer holds every request to the source
   until the time it names, never sooner, and 30 seconds where it names none. The pace is then
   halved, and it steps back toward the declared pace after every 20 answers in a row with no

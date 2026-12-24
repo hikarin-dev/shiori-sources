@@ -1,0 +1,26 @@
+{
+  "call": "list",
+  "args": [
+    "popular-halfyear",
+    null,
+    {
+      "filters": {
+        "category": [
+          "doujinshi"
+        ],
+        "language": "en"
+      }
+    }
+  ],
+  "proves": [
+    "S3.1",
+    "S3.4"
+  ],
+  "needs": [
+    "check"
+  ],
+  "asks": [
+    "get-koakuma-moe-api-v1-galleries-e438889a"
+  ],
+  "gives": "popular-halfyear-1.answer.json"
+}

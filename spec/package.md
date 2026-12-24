@@ -95,7 +95,7 @@ interface Manifest {
   lists: List[];
   search?: Search;
   filters?: Filter[];
-  details?: 'inline' | 'apart';    // 'inline' too where each card costs a request of its own
+  details?: 'inline' | 'apart' | 'each';   // how a card's details come (calls.md); 'each' from spec 1.1 on
   refs: { item: RefRule; chapter?: RefRule };
   defaults?: Defaults;
   words?: Words;                   // the categories and ratings it adds to the app's own

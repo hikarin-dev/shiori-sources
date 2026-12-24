@@ -1,0 +1,26 @@
+{
+  "call": "list",
+  "args": [
+    "popular-day",
+    null,
+    {
+      "filters": {
+        "category": [
+          "doujinshi"
+        ],
+        "language": "en"
+      }
+    }
+  ],
+  "proves": [
+    "S3.1",
+    "S3.4"
+  ],
+  "needs": [
+    "check"
+  ],
+  "asks": [
+    "get-koakuma-moe-api-v1-galleries-d4ca9990"
+  ],
+  "gives": "popular-day-1.answer.json"
+}

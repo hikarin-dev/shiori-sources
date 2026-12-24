@@ -1,5 +1,5 @@
 // cards.ts — a list's cards filled in from their items' own pages, for a site whose lists say little (`detailsOf`,
-// with `details: 'apart'`).
+// with `details: 'each'`).
 import type { Card } from './host.ts';
 
 /**

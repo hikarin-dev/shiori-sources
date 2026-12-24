@@ -208,7 +208,7 @@ test('S3.6 what an item says of its tags, people and counts a card says too; a p
   const now = () => { for (const name of ['list-1', 'item']) ran(name).again.value = ran(name).value!; e.answers.set('list-1', ran('list-1').value!); e.answers.set('item', ran('item').value!); return verdicts(e)['S3.6']!; };
   assert.equal(now().is, 'pass', 'an item with none of them asks nothing of its cards');
   Object.assign(item, { tags: [{ kind: 'genre', name: 'Drama' }], counts: { chapters: 3 }, stats: { score: 4 } });
-  assert.deepEqual([now().is, now().why], ['fail', 'an item says tags, counts.chapters, and no card does: a card gives them in the list\'s own answer (`details: inline`), or by `detailsOf` (`apart`)']);
+  assert.deepEqual([now().is, now().why], ['fail', 'an item says tags, counts.chapters, and no card does: a card gives them in the list\'s own answer (`details: inline`), or by `detailsOf` (`apart`, `each`)']);
   card.counts = { chapters: 3 };
   assert.match(now().why!, /^an item says tags, and no card/);
   e.pkg.manifest = { ...manifest, na: { 'S3.6': { reason: 'made up', evidence: 'none' } } };
@@ -217,6 +217,35 @@ test('S3.6 what an item says of its tags, people and counts a card says too; a p
   assert.deepEqual([now().is, now().why], ['fail', 'it is marked not applicable, and the manifest declares `details` or a card carries them']);
   e.pkg.manifest = { ...manifest, search: {}, na: { 'S3.3': { reason: 'made up', evidence: 'none' } } };
   assert.deepEqual([now(), verdicts(e)['S3.3']!.why], [{ is: 'pass' }, 'it is marked not applicable, and the manifest declares `search`']);
+});
+
+test('S3.4 a window of time over a list is a list of its own, not a filter', async () => {
+  const e = await evidence();
+  const filter = (options: string[]) => ({ id: 'period', name: 'Popular in', kind: 'one' as const, on: ['popular'], options });
+  e.pkg.manifest = { ...manifest, filters: [filter(['today', 'week', 'year'])] };
+  assert.equal(verdicts(e)['S3.4']!.why, 'the filter "period" is a window of time (today, week, year): each is a list of its own, and an order of the search where that takes it');
+  e.pkg.manifest = { ...manifest, filters: [filter(['mon', 'tue', 'sun'])] };
+  assert.doesNotMatch(verdicts(e)['S3.4']!.why ?? '', /window/, 'a weekday is none');
+});
+
+test('S3.6 what a part\'s cards cost says which word the manifest gives them', async () => {
+  const e = await evidence();
+  const list = e.out.ran.find((r) => r.name === 'list-1')!, cards = (list.value as { items: Json[] }).items.slice(0, 2);
+  assert.equal(cards.length, 2);
+  const ran = { ...list, name: 'details', value: cards, asked: [] as typeof list.asked, again: { ...list.again, value: cards, asked: [] as typeof list.asked } };
+  e.out.ran.push(ran);
+  e.answers = new Map([...e.answers, ['details', cards]]);
+  const details = { name: 'details', call: 'detailsOf' as const, args: [cards], asks: [] as string[], proves: ['S3.6'], gives: 'details.answer.json' };
+  const now = (word: 'apart' | 'each', asked: number, given = [...cases, details]) => {
+    e.pkg.manifest = { ...manifest, details: word }; e.pkg.cases = given as typeof cases;
+    details.asks = Array.from({ length: asked }, (_, i) => `asked-${i}`);
+    return verdicts(e)['S3.6']!.why ?? '';
+  };
+  assert.match(now('apart', 2), /took 2 requests for 2 cards, so `details` is `each`/);
+  assert.match(now('each', 1), /fewer requests than it has cards, so `details` is `apart`/);
+  assert.doesNotMatch(now('apart', 1), /so `details` is/);
+  assert.doesNotMatch(now('each', 2), /so `details` is/);
+  assert.match(now('each', 2, cases), /no case asks `detailsOf` of two cards or more/);
 });
 
 test('S2.5 a series with no chapter in the languages chosen lists those it has: a source of chosen languages proves it by a case', async () => {

@@ -110,7 +110,7 @@ source gives the same refs, character for character.
   `mfcdn1.xyz` too before), so the pages' host is `*.mfcdn#.xyz`.
 - **Covers:** a card takes the poster at the size the site's own cards show (`medium`, 300px wide), an item the
   full one (`large`).
-- **Cards' details are `apart`.** A list gives `type`, `status`, `content_rating`, `year`, `rank` and `rated_avg`, but
+- **Cards' details are `each`.** A list gives `type`, `status`, `content_rating`, `year`, `rank` and `rated_avg`, but
   no tags or people: those are asked a title a card (`/titles/{hid}`), as today's source does. A title of `type`
   `other` has no category. `latest_chapter` is the newest chapter's number, not a count; whole, it stands for the
   chapter count on a card, as the site's own cards and today's source show it (the owner, 2026-12-22: cards as

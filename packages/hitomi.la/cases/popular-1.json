@@ -1,0 +1,38 @@
+{
+  "call": "list",
+  "args": [
+    "popular",
+    null,
+    {
+      "filters": {
+        "language": "english",
+        "category": "doujinshi"
+      }
+    }
+  ],
+  "proves": [
+    "S3.1",
+    "S3.4",
+    "S3.6"
+  ],
+  "asks": [
+    "get-ltn-gold-usergeneratedcontent-net-type-popular-today-doujins-0766c1c8",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4427215-js-8b187a8e",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4425454-js-63a6e27d",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4390819-js-998daa30",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4370617-js-a7d2a292",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4342651-js-443e56c0",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4234967-js-da1a0b5d",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4153488-js-a5ccd01f",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4096696-js-e316f4f5",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4012848-js-260e4787",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3591319-js-8649ddf8",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3230842-js-da2aedae",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3140893-js-0a6d276d",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3040707-js-5a12f404",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-2785480-js-868436f6",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-2112567-js-aa88a40d",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-2073858-js-fa317263"
+  ],
+  "gives": "popular-1.answer.json"
+}

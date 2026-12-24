@@ -36,13 +36,13 @@ is asynchronous bar the four at the end.
 |---|---|---|
 | `list(kind, next, how?)` | `{ items: Card[], next }` | required |
 | `search(query, next, how?)` | `{ items: Card[], next }` | where the site has a search |
-| `detailsOf(cards)` | `Card[]`, in the same order | with `details: 'apart'` |
+| `detailsOf(cards)` | `Card[]`, in the same order | with `details: 'apart'` or `'each'` |
 | `item(ref, kept?)` | `Item` | required |
 | `chapters(ref, next, kept?)` | `{ items: Chapter[], next }` | a series whose `item` doesn't carry them |
 | `pages(ref, kept?)` | `Page[]` | required |
 | `page(picture)` | `PictureAnswer` | where a page isn't a plain address |
 | `cover(picture)` | `PictureAnswer` | where a cover or thumbnail isn't a plain address |
-| `thumbs(ref, next, kept?)` | `{ items: Thumb[], next }` | where the site serves a work's page thumbnails |
+| `thumbs(ref, next, kept?)` | `{ items: Thumb[], next }` | where the site serves a work's or a chapter's page thumbnails |
 | `archive(ref, kept?)` | `{ url: Address }` | where the site offers a work as one file |
 | `account()` | `{ name: string }` or `null` | with `auth`, where the site says whose account it is (for a key, whose key); left out where it names none |
 | `derive(kept)` | `Item` as far as `kept` holds it, or `null` ([model.md](model.md), Kept) | required |
@@ -90,7 +90,8 @@ Points:
 - **S3.2** A ref a list or a search gives opens as an item.
 - **S3.3** Search, where the site has one.
 - **S3.4** Filters and orders, where the site serves them in the list's or the search's own
-  request.
+  request. A list's window of time (popular today, this week, this year) is an order, never a
+  filter: each is a list of its own (`popular-week`), and an order of the search where that takes it.
 - **S3.5** Tags, people and a language in the search, where the site's search finds by them in
   its own request. A site that finds by a tag's id may first fetch its list of tags, once, and
   keep it (S4.6).
@@ -104,10 +105,12 @@ manifest says how they're come by:
 |---|---|
 | left out | The list's answer carries none |
 | `inline` | The list's own answer carries them. Never a request more for them |
-| `apart` | They cost requests of their own: a request a card, or a few for the part's cards together (names the list gives by id, looked up at once). The library shows the cards first, then asks `detailsOf` with the part's cards and fills them in, behind everything else on the source ([traffic.md](traffic.md)) |
+| `apart` | They cost a few requests for the part's cards together (names the list gives by id, looked up at once). The library shows the cards first, then asks `detailsOf` with the part's cards and fills them in, behind everything else on the source ([traffic.md](traffic.md)) |
+| `each` | They cost a request a card or more: each card's own page. The library asks `detailsOf` with one card at a time, and each card shows its own as soon as they come. A host reads this word from spec 1.1 on, so the manifest's `spec` is `1.1` |
 
 - **S3.6** Details on cards, where the list's answer carries them (`inline`) or the site serves
-  them at requests of their own (`apart`). Of what an item says, its tags, its people and its count
+  them at requests of their own (`apart`, or `each` where that is a request a card: a grid whose
+  details come all at once after half a minute shows nothing meanwhile). Of what an item says, its tags, its people and its count
   of pages or chapters are on the cards too: where the list lacks one, `detailsOf` gives it. A list
   that names only a series' newest chapter gives that chapter's number, whole, as
   `counts.chapters`. It is never `n/a` while an item says any of these.
@@ -147,7 +150,9 @@ Points:
   `page`, on the status that says so, it drops what it cached, asks again once, and tries once
   more. Both requests take their turn at the gate like any other.
 - `thumbs` answers a part of a work's page thumbnails, a part being what one request of the site
-  gives. A thumbnail may be a piece of a sheet that holds several, and the library cuts it out.
+  gives; a chapter's the same way, by its ref, where the site has them (the chapter says `thumbs`).
+  They open under its row in a series' list. A chapter that says none shows those of its pages the
+  library holds. A thumbnail may be a piece of a sheet that holds several, and the library cuts it out.
 - `archive` answers the address of one file holding the whole work. The library fetches it with
   progress, within a size limit, and reads its pictures out of it as the pages, in the order of
   their names; anything else in it is skipped ([host.md](host.md), L5.4). The source makes
@@ -156,7 +161,7 @@ Points:
 Points:
 
 - **S3.9** `pages` gives one entry per page. Where the item says a page count, it's that many.
-- **S3.10** Page thumbnails, where the site serves them.
+- **S3.10** Page thumbnails, where the site serves them, a work's and a chapter's.
 - **S3.11** A whole-work archive, where the site offers one.
 
 ### The plain functions

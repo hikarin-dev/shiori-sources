@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://ltn.gold-usergeneratedcontent.net/galleries/3756912.js",
+    "headers": {
+      "referer": "https://hitomi.la/"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://ltn.gold-usergeneratedcontent.net/galleries/3756912.js",
+    "headers": {
+      "content-type": "application/javascript; charset=UTF-8",
+      "content-length": "2543",
+      "last-modified": "Tue, 24 Nov 2026 01:23:16 GMT"
+    },
+    "body": "get-ltn-gold-usergeneratedcontent-net-galleries-3756912-js-09bd20ea.js"
+  },
+  "at": "2026-12-24T06:57:44.204Z"
+}

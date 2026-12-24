@@ -1,11 +1,10 @@
 {
   "call": "list",
   "args": [
-    "popular",
+    "popular-week",
     null,
     {
       "filters": {
-        "period": "week",
         "language": "english",
         "category": "doujinshi"
       }
