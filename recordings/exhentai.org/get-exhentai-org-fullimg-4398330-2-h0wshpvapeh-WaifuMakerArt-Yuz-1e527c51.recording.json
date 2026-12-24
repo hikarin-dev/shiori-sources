@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://exhentai.org/fullimg/4398330/2/h0wshpvapeh/WaifuMakerArt_Yuzu_x_Ichigo_Set_1_Request_Patreon_2.jpg",
+    "headers": {
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 302,
+    "url": "https://exhentai.org/fullimg/4398330/2/h0wshpvapeh/pass-bc910d93",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "0",
+      "location": "https://flguvgs.lfqhszcuuxig.hath.network/h/pass-d08ed21d/keystamp=1798132500-8b952c4d07;fileindex=287023045;xres=org/pass-bc910d93"
+    },
+    "body": "get-exhentai-org-fullimg-4398330-2-h0wshpvapeh-WaifuMakerArt-Yuz-1e527c51.html"
+  },
+  "at": "2026-12-24T17:08:07.680Z",
+  "signedIn": true
+}

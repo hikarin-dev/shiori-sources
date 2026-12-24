@@ -1,0 +1,28 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://cmdxd98sb0x3yprd.mangadex.network/data-saver/849497972bb711b5e828d5d2381930c8/1-95c17303361ee732c5af119fd0a665921399930da5684fdc794774d07d63c1c7.jpg",
+    "headers": {
+      "referer": "https://mangadex.org/",
+      "origin": "https://mangadex.org",
+      "user-agent": "<client>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://cmdxd98sb0x3yprd.mangadex.network/data-saver/849497972bb711b5e828d5d2381930c8/1-95c17303361ee732c5af119fd0a665921399930da5684fdc794774d07d63c1c7.jpg",
+    "headers": {
+      "content-type": "image/jpeg",
+      "content-length": "23",
+      "last-modified": "Sat, 18 Oct 2025 06:48:51 GMT"
+    },
+    "picture": {
+      "type": "image/jpeg",
+      "size": 23,
+      "sha256": "4d35dff57bd623cc289dd11dbd92dbc5d54d4b9a0f8503405a78f76d77006a93",
+      "width": 1038,
+      "height": 200
+    }
+  },
+  "at": "2026-12-24T17:12:19.591Z"
+}

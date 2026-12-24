@@ -106,4 +106,9 @@ them (facts only, as the playbook allows).
 - **The toplists** (`/toplist.php`, E-Hentai's alone: yesterday, a month, a year, all time; fifty a page) are lists there. Their rows
   name no tags, which come of the API as the other lists' do.
 - **What isn't read.** The site's star rating and favourites (no scale the model fixes yet), related versions (the
-  API names an older version's id and token, but a related item carries no token to open it by), the archive (paid in GP), and the original files (a signed-in account's, by its own settings).
+  API names an older version's id and token, but a related item carries no token to open it by), the archive (paid in GP).
+- **Originals.** A page whose picture is a smaller copy links the file as uploaded (`/fullimg/{gid}/{n}/{key}/{name}`,
+  "Download original"), whose answer sends on to a server's address. The key is of that one view of the page: an older one
+  answers "Invalid token", so the page is asked first each time, as for its own picture. It is a signed-in account's and
+  counts against its limits, so ExHentai alone offers it (`site.originals`, the setting `quality`), the page's own picture
+  the default. A page with no such link shows the file as uploaded already.

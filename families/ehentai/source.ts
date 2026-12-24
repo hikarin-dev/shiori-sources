@@ -126,15 +126,17 @@ function thumbOf(style: string | undefined, home: string): Json | undefined {
   return w && h && h > 1 && at ? { picture, x, y, w, h: h - 1 } : picture;
 }
 
-/** The address of the picture a page's viewer shows, and the key that asks the viewer for another server. */
-function viewerOf(html: string | undefined): { src: string; reload?: string } {
+/** The address of the picture a page's viewer shows, the key that asks the viewer for another server, and the file as
+ * uploaded where the picture shown is a smaller copy of it. */
+function viewerOf(html: string | undefined): { src: string; reload?: string; original?: string } {
   const doc = parse(html ?? '');
   const src = attr(first(doc, '#img'), 'src');
   if (!src) return fail('changed', 'a page\'s viewer shows no picture');
   // The site shows this picture in place of a page when the visitor's allowance of pictures is used up.
   if (/\/509\.(?:gif|png|webp)$/.test(src)) return fail('quota', 'the allowance of pictures is used up');
   const reload = /nl\('([^']+)'\)/.exec(attr(first(doc, '#loadfail'), 'onclick') ?? '')?.[1];
-  return { src, ...(reload ? { reload } : {}) };
+  const original = attr(first(doc, 'a[href*="/fullimg/"]'), 'href');
+  return { src, ...(reload ? { reload } : {}), ...(original ? { original } : {}) };
 }
 
 export default defineSource((h, site) => {
@@ -276,12 +278,15 @@ export default defineSource((h, site) => {
       const links = [...firstSheet.links];
       for (let p = 1; p < firstSheet.pages; p++) links.push(...(await sheet(ref, token, p)).links);
       if (links.some((l, i) => l.n !== i + 1)) return fail('changed', 'a gallery\'s pages aren\'t numbered in order');
-      return links.map((l): Page => ({ picture: { g: ref, s: l.s, n: l.n } }));
+      // (Only a site whose manifest offers the choice is asked for originals: they are a signed-in account's.)
+      const full = site?.originals === true && await h.setting('quality') === 'original';
+      return links.map((l): Page => ({ picture: { g: ref, s: l.s, n: l.n, ...(full ? { full } : {}) } }));
     },
 
     page: async (picture): Promise<PictureAnswer> => {
       const at = viewer(picture);
       const shown = viewerOf((await h.fetch(at)).text);
+      if (isObj(picture) && picture.full === true && shown.original) return h.picture(shown.original);
       try {
         return await h.picture(shown.src);
       } catch (thrown) {

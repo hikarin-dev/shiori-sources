@@ -33,6 +33,10 @@
     "popular-year": "the API ranks its windows of popularity itself and takes no words with them, and the search page has no such order"
   },
   "versions": "item",
+  "quality": {
+    "Original": "original",
+    "Optimized": "optimized"
+  },
   "api": {
     "docs": [
       "https://koakuma.moe/api/docs",

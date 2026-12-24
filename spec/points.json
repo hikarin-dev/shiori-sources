@@ -60,6 +60,7 @@
     {"id":"S6.1","of":"source","owed":"required","proof":["tester"],"words":"Pictures are kept as the site serves them"},
     {"id":"S6.2","of":"source","owed":"where","proof":["tester"],"words":"Scrambled pictures are put back exactly"},
     {"id":"S6.3","of":"source","owed":"required","proof":["tester"],"words":"It never picks JXL"},
+    {"id":"S6.4","of":"source","owed":"required","proof":["tester"],"words":"Every quality the site gives its pictures in is offered"},
     {"id":"S7.1","of":"source","owed":"where","proof":["schema"],"words":"Signing in is offered only for what it unlocks"},
     {"id":"S7.2","of":"source","owed":"where","proof":["case"],"words":"It says who is signed in"},
     {"id":"S7.3","of":"source","owed":"required","proof":["lint"],"words":"It never handles a password, a cookie or a key"},

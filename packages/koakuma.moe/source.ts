@@ -219,8 +219,16 @@ export default defineSource((h) => {
       return { ...(derivedOf(kept) as Item), extra: kept as Json };
     },
 
-    // The reader names every page's picture on any of its pages.
+    // The reader names every page's picture on any of its pages, in the site's lighter copies; the files as uploaded are
+    // named by the gallery's download page, all of them at once too.
     pages: async (ref) => {
+      if (await h.setting('quality') === 'original') {
+        const said = first(parse((await h.fetch(`${HOME}/g/${refOf(ref)}/download`)).text ?? ''), '#download-data')?.textContent;
+        let data: unknown;
+        try { data = JSON.parse(said ?? ''); } catch { return fail('changed', 'the download page names no files'); }
+        const files = (isObj(data) && Array.isArray(data.pages) ? data.pages : []).map((p: unknown) => (isObj(p) && isObj(p.original) ? absolute(str(p.original.url), HOME) : undefined));
+        return files.length && files.every((f) => f !== undefined) ? files.map((picture) => ({ picture })) : fail('changed', 'the download page names no original for a page');
+      }
       const doc = parse((await h.fetch(`${HOME}/g/${refOf(ref)}/read/1`)).text ?? '');
       const pages = all(doc, 'a[data-reader-preview][data-src]').flatMap((a): Page[] => {
         const picture = absolute(attr(a, 'data-src'), HOME);

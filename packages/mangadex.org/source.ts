@@ -59,7 +59,7 @@ interface Manga {
   related?: { id: string; related: string }[];
   languages?: string[];
 }
-interface AtHome { base: string; hash: string; data: string[] }
+interface AtHome { base: string; hash: string; data: string[]; saver: string[] }
 
 const isObj = (v: unknown): v is Obj => typeof v === 'object' && v !== null && !Array.isArray(v);
 const asList = (v: unknown): unknown[] => (Array.isArray(v) ? v : []);
@@ -294,17 +294,19 @@ export default defineSource((h) => {
     if (isObj(had)) return had as unknown as AtHome;
     const { body } = await json(address(`/at-home/server/${chapter}`));
     const ch = isObj(body.chapter) ? body.chapter : {};
-    const base = str(body.baseUrl), hash = str(ch.hash), data = asList(ch.data).filter((f): f is string => typeof f === 'string');
+    const base = str(body.baseUrl), hash = str(ch.hash), files = (list: unknown) => asList(list).filter((f): f is string => typeof f === 'string');
+    const data = files(ch.data), saver = files(ch.dataSaver);
     if (!base || !hash) return fail('changed', 'the API names no server for the chapter');
     if (!data.length) return fail('not-found', 'the chapter has no pages here');
-    const value: AtHome = { base: base.replace(/\/+$/, ''), hash, data };
+    const value: AtHome = { base: base.replace(/\/+$/, ''), hash, data, saver };
     await h.cache.set(key, value as unknown as Json, AT_HOME_SECONDS);
     return value;
   };
   // One page from a node, reported to the delivery network as it asks of every picture from a node of its own.
   const fetchPage = async (at: AtHome, file: string): Promise<PictureAnswer> => {
-    if (!at.data.includes(file)) return fail('changed', 'the chapter no longer has this page');
-    const url = `${at.base}/data/${at.hash}/${file}`;
+    const folder = at.data.includes(file) ? 'data' : at.saver.includes(file) ? 'data-saver' : null;
+    if (!folder) return fail('changed', 'the chapter no longer has this page');
+    const url = `${at.base}/${folder}/${at.hash}/${file}`;
     const reported = !new URL(url).hostname.endsWith('mangadex.org');
     const started = Date.now();
     try {
@@ -407,7 +409,9 @@ export default defineSource((h) => {
       const chapter = ref.toLowerCase();
       if (!UUID.test(chapter)) return fail('not-found', 'a chapter\'s id is a UUID');
       const at = await atHome(chapter, true);
-      return at.data.map((file) => ({ picture: { chapter, file } }));
+      // (A chapter with no lighter copies is had as uploaded.)
+      const files = await h.setting('quality') === 'data-saver' && at.saver.length === at.data.length ? at.saver : at.data;
+      return files.map((file) => ({ picture: { chapter, file } }));
     },
 
     page: async (picture) => {

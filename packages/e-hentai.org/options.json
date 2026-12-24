@@ -37,6 +37,14 @@
   "versions": {
     "left": "a gallery's page links only its own older and newer uploads (`parent_gid`, `current_gid`: the same gallery, revised), never another translation of it"
   },
+  "quality": {
+    "Resampled (the picture a page shows)": {
+      "left": "the one a visitor is given, so there is nothing to choose"
+    },
+    "Download original (`fullimg`)": {
+      "left": "it wants an account, and this source has no sign-in: the site's other home, a source of its own, has it"
+    }
+  },
   "api": {
     "docs": [
       "https://ehwiki.org/wiki/API"

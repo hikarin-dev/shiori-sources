@@ -386,6 +386,22 @@
   ],
   "settings": [
     {
+      "id": "quality",
+      "name": "Picture quality",
+      "kind": "one",
+      "options": [
+        {
+          "id": "original",
+          "name": "Original"
+        },
+        {
+          "id": "data-saver",
+          "name": "Data saver"
+        }
+      ],
+      "default": "original"
+    },
+    {
       "id": "languages",
       "name": "Chapter languages",
       "kind": "many",

@@ -45,7 +45,7 @@ test('the release job\'s packing: a package under its version with the index bes
     const published = JSON.parse(readFileSync(join(at, 'manifest.json'), 'utf8')) as Published;
     assert.deepEqual([published.id, published.version, published.sourceHash, [...published.calls].sort()], ['example', '1', 'the-hash', ['derive', 'item', 'list', 'page', 'pages']]);
     const report = JSON.parse(readFileSync(join(at, 'report.json'), 'utf8')) as { id: string; version: string; points: Record<string, { is: string }> };
-    assert.deepEqual([report.id, report.version, Object.keys(report.points).length], ['example', '1', 79]);
+    assert.deepEqual([report.id, report.version, Object.keys(report.points).length], ['example', '1', 80]);
     const entry = index.packages[0]!;
     assert.deepEqual([entry.id, entry.version, entry.path, entry.hosts], ['example', '1', 'packages/example/1/', ['example.org', 'api.example.org', '*.cdn.example.net']]);
     for (const [name, hash] of Object.entries(entry.files)) assert.equal(sha(readFileSync(join(at, name), 'utf8')), hash, `${name} is the file the index names`);

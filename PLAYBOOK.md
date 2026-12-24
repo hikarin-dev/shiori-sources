@@ -119,6 +119,12 @@ translated, whole, and look for "other versions", "translations", "other languag
 choice of language or group. The library lists them under the title, so what the site links and a source leaves out
 is missed at once. `options.json`'s `versions` says which call tells them, or what was opened to know there are none.
 
+**The qualities a page's picture comes in are looked for every time** (S6.4). Open the reader and its settings, a
+work's download page or button, and what the API says of a page: "original", "full size", "optimized", "data saver",
+"resampled", two addresses for one page. See whose each is (a visitor's, an account's), and which the site's own reader
+shows a person who chose nothing: that is the default. Each is an option of the setting `quality`, and `options.json`'s
+`quality` names them, or says what was opened to know there is one alone.
+
 A request named in one place and not in another is looked up, never guessed absent: "there is none" says what was read.
 
 - **Take facts, not code:** addresses, parameters, limits, quirks. Copy nothing and translate
@@ -192,6 +198,7 @@ The cases a source needs, at the least:
 | a search, with a filter and an order where the site has them | search, filters, orders |
 | an item, by each kind of ref it's reached by | the item, its lasting ref |
 | a title with other versions the site links | each is told, with its language |
+| with a `quality` setting: the `pages` case again, choosing each quality but the default | other pictures than the default's |
 | a series' chapters | the whole roster in the list's own requests, the first chapter first (many sites list the last first) |
 | a work's or a chapter's pages | one entry per page |
 | one page's picture, and one cover's | pictures as served |

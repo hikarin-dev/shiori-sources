@@ -7,7 +7,8 @@
   "family": "ehentai",
   "site": {
     "home": "https://exhentai.org",
-    "api": "https://exhentai.org/api.php"
+    "api": "https://exhentai.org/api.php",
+    "originals": true
   },
   "hosts": [
     { "host": "exhentai.org", "session": true },
@@ -40,6 +41,24 @@
     "cookies": ["exhentai.org"],
     "asks": ["ipb_member_id", "ipb_pass_hash", "igneous"]
   },
+  "settings": [
+    {
+      "id": "quality",
+      "name": "Picture quality",
+      "kind": "one",
+      "options": [
+        {
+          "id": "original",
+          "name": "Original"
+        },
+        {
+          "id": "resampled",
+          "name": "Resampled"
+        }
+      ],
+      "default": "resampled"
+    }
+  ],
   "continuity": { "pageKey": "exhentai://{ref}/{n}.{ext}" },
   "na": {
     "S2.7": {

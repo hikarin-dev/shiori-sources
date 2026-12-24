@@ -1,0 +1,16 @@
+{
+  "call": "pages",
+  "args": [
+    "75394"
+  ],
+  "needs": [
+    "check"
+  ],
+  "settings": {
+    "quality": "original"
+  },
+  "asks": [
+    "get-koakuma-moe-g-75394-download-9deaedc3"
+  ],
+  "gives": "pages-original.answer.json"
+}

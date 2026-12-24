@@ -28,6 +28,13 @@
   "versions": {
     "left": "a gallery's page links only its own older and newer uploads (`parent_gid`, `current_gid`: the same gallery, revised), never another translation of it"
   },
+  "quality": {
+    "Resampled (the picture a page shows)": "resampled",
+    "Download original (`fullimg`)": "original",
+    "Original, from the archiver": {
+      "left": "it is paid in the account's GP, and the page's own link gives the same file"
+    }
+  },
   "api": {
     "docs": [
       "https://ehwiki.org/wiki/API"

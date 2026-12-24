@@ -29,6 +29,7 @@ fewer. Its `api` is written from that documentation, read whole:
   "filters": { "Genres": "genre", "Author": "people", "Uploader": { "left": "why" } },
   "lists": { "featured": "why the site's search can't be in this list's order" },
   "versions": "item",
+  "quality": { "Original": "original", "Optimized": "optimized" },
   "api": {
     "docs": ["https://example.org/api/docs"],
     "requests": {
@@ -51,6 +52,10 @@ of the search too. `check` fails what's missing on either side (S3.4).
 `versions` is how the site gives a title's other versions (S2.12), by the call that tells them: `item` where each is
 a work of its own the title's page links, `chapters` where a series' chapters come in several languages or by several
 groups. `{ "left": … }` says what was opened to know it has none.
+
+`quality` is each quality the site gives its pictures in (S6.4), by its name there, with the option of the setting
+`quality` that is it, or `{ "left": … }`. For a site with one alone, the whole is `{ "left": … }`: what was opened to
+know it (the reader and its settings, a gallery's download page, the API).
 
 `api` is what the site's API can do for a source (S3.16):
 

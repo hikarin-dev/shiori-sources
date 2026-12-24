@@ -22,6 +22,9 @@
   "versions": {
     "left": "a gallery's page and the API join it to no other version: each translation is an upload of its own, and `related` is galleries like it"
   },
+  "quality": {
+    "left": "the API names one file a page, the one uploaded, beside its thumbnail"
+  },
   "api": {
     "docs": [
       "https://nhentai.net/api/v2/docs",

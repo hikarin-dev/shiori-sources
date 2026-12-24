@@ -30,6 +30,10 @@
     "Authors, Artists": "people"
   },
   "versions": "chapters",
+  "quality": {
+    "Original (`data`)": "original",
+    "Data saver (`data-saver`)": "data-saver"
+  },
   "api": {
     "docs": [
       "https://api.mangadex.org/docs/",

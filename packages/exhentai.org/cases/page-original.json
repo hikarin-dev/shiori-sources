@@ -1,0 +1,18 @@
+{
+  "call": "page",
+  "args": [
+    {
+      "g": "4398330",
+      "s": "f96f0b67dd",
+      "n": 2,
+      "full": true
+    }
+  ],
+  "signedIn": true,
+  "asks": [
+    "get-exhentai-org-s-f96f0b67dd-4398330-2-98b89eaa",
+    "get-exhentai-org-fullimg-4398330-2-h0wshpvapeh-WaifuMakerArt-Yuz-1e527c51",
+    "get-flguvgs-lfqhszcuuxig-hath-network-h-pass-d08ed21d-keystamp-1-9cc953d1"
+  ],
+  "gives": "page-original.answer.json"
+}

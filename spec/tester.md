@@ -245,6 +245,7 @@ of the points beside it.
 | No call waited, and none asked again by itself more than once | S4.4 |
 | A picture a call answers is the recording's, byte for byte, unless it was arranged, and none is JXL | S6.1, S6.3 |
 | An unscrambled picture is its stand-in's original, pixel for pixel | S6.2 |
+| `options.json` names each quality the site gives its pictures in: each is an option of the setting `quality`, or left out for a reason. A `pages` case that chooses each but the default answers other pictures than the default's | S6.4 |
 | The requests' times, on the tester's clock, keep to the pace and the buckets | S8.2 |
 | Two packages whose hosts overlap name the same `shares` | S8.4 |
 | Its id is the key today's galleries carry, its chapter refs are of the form today's are kept under, and the key it makes for a stored page is that page's (`today.json`) | S9.1, S9.2, S9.4 |

@@ -86,6 +86,8 @@ export interface Offered {
   lists?: Record<string, string>;
   /** The call that tells a title's other versions (model.md, S2.12), or why there is none. */
   versions?: 'item' | 'chapters' | { left: string };
+  /** Each quality the site gives its pictures in, by its name there (requests.md, S6.4), or why there is one alone. */
+  quality?: { left: string } | Record<string, string | { left: string }>;
   api?: Api;
 }
 /**
@@ -335,6 +337,31 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       if (by === 'item') return told.length ? pass : none('no `item` case answers a title with another version (`related`, a `translation`)');
       if (told.length) return failed(`options.json: \`versions\` is ${by === 'chapters' ? '`chapters`' : 'left out'}, and an item answers "${told[0]!.ref}" as its translation`);
       if (by === 'chapters') return chapters.some((ch) => ch.language) ? pass : none('no case answers a chapter with its `language`');
+      return pass;
+    },
+    'S6.4': () => {
+      const by = e.offered?.quality, setting = manifest.settings?.find((s) => s.id === 'quality');
+      const alone = typeof by?.left === 'string';
+      if (!by || !Object.keys(by).length || (alone && !(by.left as string).trim())) return failed('options.json has no `quality`: each quality the site gives its pictures in, by its name there, or what was opened to know there is one alone');
+      if (alone) return setting ? failed('options.json: `quality` is left out, and the manifest has the setting') : pass;
+      const said = Object.entries(by), unsaid = said.find(([, to]) => (typeof to === 'string' ? !to : !to?.left?.trim()));
+      if (unsaid) return failed(`options.json: the quality "${unsaid[0]}" is neither an option of the setting \`quality\` nor left out for a reason`);
+      const named = said.flatMap(([, to]) => (typeof to === 'string' ? [to] : []));
+      if (!setting) return !named.length ? pass : failed(`the site gives ${named.join(', ')}, and the manifest has no setting \`quality\``);
+      const ids = (setting.options ?? []).map((o) => (typeof o === 'string' ? o : o.id));
+      if (setting.kind !== 'one' || ids.length < 2 || !ids.includes(setting.default as string)) return failed('the setting `quality` is of the kind `one`, with two options or more, its default the one the site\'s reader shows');
+      const odd = [...named.filter((id) => !ids.includes(id)), ...ids.filter((id) => !named.includes(id))][0];
+      if (odd) return failed(`"${odd}" is ${ids.includes(odd) ? 'an option of `quality` options.json doesn\'t name' : 'no option of the setting `quality`'}`);
+      // Each chosen answers other pictures than the reader's, of the same work.
+      const listed = done.filter(({ c, r }) => c.call === 'pages' && !r.error).map(({ c, r }) => ({ c, of: JSON.stringify(c.args[0]), chosen: String(c.settings?.quality ?? setting.default), pages: r.value as unknown as Json[] }));
+      for (const id of ids.filter((i) => i !== setting.default)) {
+        const its = listed.find((l) => l.chosen === id && listed.some((d) => d.chosen === setting.default && d.of === l.of));
+        if (!its) return none(`no \`pages\` case chooses the quality "${id}" of a work another case lists as it stands (\`settings\`)`);
+        const plain = listed.find((d) => d.chosen === setting.default && d.of === its.of)!;
+        if (plain.pages.length !== its.pages.length) return failed(`${its.c.name} lists ${its.pages.length} pages, and ${plain.c.name} ${plain.pages.length} of the same work`);
+        const same = its.pages.findIndex((p, i) => JSON.stringify(p) === JSON.stringify(plain.pages[i]));
+        if (same >= 0) return failed(`${its.c.name} answers page ${same + 1} as ${plain.c.name} does: the quality "${id}" is the same picture`);
+      }
       return pass;
     },
     'S3.16': () => ((fault) => (fault ? failed(fault) : pass))(apiFault(e.offered?.api, manifest, has)),

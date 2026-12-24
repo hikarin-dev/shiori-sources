@@ -245,7 +245,7 @@ The lint lists what looks carried (long tables of constants, text that looks lik
 ## Pictures
 
 - **S6.1** A picture is stored as the site served it, never encoded again, and it's the site's
-  full-quality file wherever the site serves a reduced one too.
+  full-quality file wherever the site serves a reduced one too, but where the person has the choice (S6.4).
 - **S6.2** A scrambled picture is put back with `h.arrange` and comes out the same picture,
   pixel for pixel.
 - **S6.3** Where the site offers a picture in several formats, the source never picks JXL. A page
@@ -253,8 +253,19 @@ The lint lists what looks carried (long tables of constants, text that looks lik
   read-ahead.
 
 A picture's type is read from its bytes, never from its address or the header the site sent
-(L4.1). AVIF is stored as served. What the person may choose between (the original or a lighter
-file) is one of the source's `settings`, with the best as its default.
+(L4.1). AVIF is stored as served.
+
+- **S6.4** Where the site gives its pictures in more than one quality (the file as uploaded and a lighter
+  copy, in its reader, on a download page, in its API or to an account), the source offers them all by a
+  setting `quality` of the kind `one`: an option each, the best first, its default the one the site's own
+  reader shows. `pages` answers in the quality `h.setting('quality')` says. A quality given only to an
+  account the source can sign in to counts; one that no account of its can be sure to have is left out,
+  and said to be.
+
+The library asks which at each download, until the person has it remember one, and the source's settings
+say "Always ask" till then. What is read without a download comes in the reader's. A gallery is kept in
+one quality at a time, so the library may ask `pages` in either, whatever the person chose: a page's value
+carries what `page()` needs to fetch it in the quality it was listed in.
 
 ## Accounts
 
@@ -388,7 +399,7 @@ the source reads it with `h.setting`. A choice changed takes hold at the source'
 the library kept of its answers is let go. A key entered (`secret`) is never shown again, only that
 there is one, and it can be replaced or removed there.
 
-One default is the library's: a setting `languages` of the kind `many`, never touched, stands at none
+Two settings are the library's own to draw: `quality` (S6.4), and `languages`. A setting `languages` of the kind `many`, never touched, stands at none
 chosen, which is every language (S2.5). The app's own language says only which comes first.
 
 - **S7.5** Everything the person can choose about a source is a declared setting, each with a

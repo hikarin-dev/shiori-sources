@@ -59,7 +59,7 @@ test('one verdict per point of the spec: what the cases prove passes, what nothi
   assert.match(all['S1.8']!.why!, /in `gives` and filled by no case: cover/);
   assert.deepEqual([is('S3.9'), is('S6.1'), is('S3.15'), is('S1.10')], ['untested', 'untested', 'untested', 'untested'], 'S1.10 also needs a run against the site');
   assert.deepEqual([is('S9.1'), is('S10.1'), all['S9.1']!.why], ['n/a', 'n/a', 'no one has galleries from it yet']);
-  assert.equal(Object.keys(all).length, 79, 'every point a source owes has a verdict');
+  assert.equal(Object.keys(all).length, 80, 'every point a source owes has a verdict');
   assert.deepEqual(waiting(e, all), []);
 });
 
@@ -428,6 +428,31 @@ test('S2.12 how the site gives a title\'s other versions is said, and proved by 
   assert.match(says('item'), /^untested/);
   assert.match(says('item', [other]), /^fail: the version "b2" .* doesn't say its `language`/);
   assert.match(says('item', [{ ...other, language: 'en' }]), /^pass/);
+});
+
+test('S6.4 every quality the site gives its pictures in is said and offered, and proved by a case that lists the same pages in each', async () => {
+  const e = await evidence();
+  const setting = { id: 'quality', name: 'Picture quality', kind: 'one', options: [{ id: 'original', name: 'Original' }, { id: 'light', name: 'Light' }], default: 'light' };
+  const pagesIn = (name: string, size: string) => ({ ...e.out.ran[0]!, name, value: [1, 2].map((n) => ({ picture: `https://example.org/${size}/${n}.png` })) as unknown as Json });
+  const listed = { call: 'pages' as const, args: ['a1'], asks: [], gives: 'x' };
+  const says = (quality: unknown, { settings, chosen }: { settings?: unknown[]; chosen?: string } = {}) => {
+    const cases = [...e.pkg.cases, { ...listed, name: 'pages' }, ...(chosen ? [{ ...listed, name: 'pages-original', settings: { quality: 'original' } }] : [])];
+    const v = verdicts({ ...e, pkg: { ...e.pkg, cases, manifest: { ...e.pkg.manifest, ...(settings ? { settings } : {}) } as Manifest },
+      out: { ...e.out, ran: [...e.out.ran, pagesIn('pages', 'light'), ...(chosen ? [pagesIn('pages-original', chosen)] : [])] },
+      offered: { seen: ['https://example.org/search'], orders: {}, filters: {}, ...(quality ? { quality } : {}) } as Evidence['offered'] })['S6.4']!;
+    return `${v.is}: ${v.why}`;
+  };
+  const both = { Original: 'original', Light: 'light' };
+  assert.match(says(undefined), /^fail: options\.json has no `quality`/);
+  assert.match(says({ left: 'its reader names one picture a page' }), /^pass/);
+  assert.match(says({ left: 'one' }, { settings: [setting] }), /^fail: .*the manifest has the setting/);
+  assert.match(says({ Original: { left: 'an account\'s, and there is no sign-in here' }, Light: { left: 'the one a visitor is given' } }), /^pass/);
+  assert.match(says(both), /^fail: .*no setting `quality`/);
+  assert.match(says({ Light: 'light' }, { settings: [setting] }), /^fail: "original" is an option/);
+  assert.match(says(both, { settings: [{ ...setting, default: undefined }] }), /^fail: .*its default the one the site's reader shows/);
+  assert.match(says(both, { settings: [setting] }), /^untested: .*"original"/);
+  assert.match(says(both, { settings: [setting], chosen: 'light' }), /^fail: .*is the same picture/);
+  assert.match(says(both, { settings: [setting], chosen: 'original' }), /^pass/);
 });
 
 test('S3.16 what the site\'s API offers is said: every request, several items at once, a whole file, a key; and none it has goes unused', async () => {

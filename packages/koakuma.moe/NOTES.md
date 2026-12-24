@@ -45,7 +45,9 @@ What was learned about the site while writing this source (2026-12-21 to 2026-12
 - **A tag is found by its beginning** (`female:"glass"`), and by its exact name alone with `$` at its end, inside the quotes: outside
   them the site answers 400. A tag pressed is asked with it. The site's own list of its search's words is in each of its pages
   (`#site-search-keywords`).
-- **The Download page packs its file in the browser**, page by page: there is no file to fetch.
+- **The Download page packs its file in the browser**, page by page: there is no file to fetch. It names every page's
+  file twice in `#download-data`, `original` as uploaded and `optimized`, a visitor's too: the setting `quality`. The
+  reader shows Optimized unless a person changes it, so that is the default, and is read from the reader's page as before.
 - **The reader** lays out every page at once, each `alt="Page {n}"`, with an empty drawing for `src` till its turn comes.
 - **Its pages refuse to be framed** (`frame-ancestors`), but for its check's.
 - Uploaders' names and ids were cleared from the recordings by hand; the source keeps none.

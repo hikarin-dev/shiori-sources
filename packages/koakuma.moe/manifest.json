@@ -399,6 +399,24 @@
     }
   ],
   "details": "apart",
+  "settings": [
+    {
+      "id": "quality",
+      "name": "Picture quality",
+      "kind": "one",
+      "options": [
+        {
+          "id": "original",
+          "name": "Original"
+        },
+        {
+          "id": "optimized",
+          "name": "Optimized"
+        }
+      ],
+      "default": "optimized"
+    }
+  ],
   "defaults": {
     "rating": "pornographic"
   },

@@ -35,6 +35,9 @@
     "Tag links": "tags"
   },
   "versions": "chapters",
+  "quality": {
+    "left": "a chapter's list of pages names one picture a page, and no other copy of it"
+  },
   "api": {
     "docs": {
       "left": "none: the site names no API for others (its footer has App, Request, Contact); the requests were read from its own client's script (2026-12-24)"

@@ -48,6 +48,8 @@ source key `mangadex.org`, which is this package's id (S9.1).
   then as a chapter.
 - **A chapter's address doesn't name its series.** `reads` answers the chapter's id as the ref to open, with
   `{ kind: 'chapter' }` kept, and `item` finds the series from the chapter (one request more).
+- **Two qualities**, both in one answer of `/at-home/server`: `data`, the files as uploaded, which the site's reader
+  shows, and `dataSaver`, lighter copies under `/data-saver/` with names of their own (the setting `quality`).
 - **Pages are on MangaDex@Home nodes** whose base address is handed out per chapter by `/at-home/server`, is
   good for a while (kept 5 minutes in `h.cache`, the reference's span) and can sit on any port. A page is
   `{ chapter, file }`; `page` asks for the base address, fetches the original (`data`), on a refusal asks for a
