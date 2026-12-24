@@ -1,11 +1,11 @@
 {
   "format": 1,
   "spec": "1",
-  "made": "2026-12-24T07:16:33.834Z",
+  "made": "2026-12-24T10:19:57.415Z",
   "packages": [
     {
       "id": "e-hentai.org",
-      "version": "1.2",
+      "version": "1.3",
       "spec": "1.0",
       "name": "E-Hentai",
       "icon": "https://e-hentai.org/favicon.ico",
@@ -35,12 +35,12 @@
         "*.hath.network:*"
       ],
       "needs": [],
-      "path": "packages/e-hentai.org/1.2/",
+      "path": "packages/e-hentai.org/1.3/",
       "files": {
-        "manifest.json": "dd057e5d5248a95403220004b5b6266984a4a82384468a5b3d43eba35dd81156",
-        "source.js": "4a7358a354e818a461cdbb478ea6ce4ccadd1f1edd0bee31d261d40882f207d6",
-        "capture.js": "fbd0aeb813fdfdbf7033ad975b25f37ff6768f334c30a9bdf05bb8fccce9b8a7",
-        "report.json": "93c914376cf0e4b839c515c047a12c6b8a0e4edacda52b96c96539aef54d5c5b"
+        "manifest.json": "94481b6054523ac0ffddec3f664c0d42ebdcbd5256a5bac934bddccd400d7e2a",
+        "source.js": "a60cbd392c712e8a4bc0c1c762709350e46944c62b033a1a62ea2958faf461de",
+        "capture.js": "ad8acece44f97fee26646c91dc9675d88805fe4e510b14004765053e2503367c",
+        "report.json": "40a264b2efbfa63ca31c14c9defc0b9ea10ab42830654ef701e16eb181b0334d"
       }
     },
     {
@@ -178,7 +178,7 @@
     },
     {
       "id": "koakuma.moe",
-      "version": "1.1",
+      "version": "1.2",
       "spec": "1.1",
       "name": "Koakuma",
       "icon": "https://koakuma.moe/favicon.ico",
@@ -191,7 +191,13 @@
         "fr",
         "it",
         "ko",
-        "pt"
+        "pt",
+        "ru",
+        "es",
+        "th",
+        "de",
+        "id",
+        "uk"
       ],
       "hosts": [
         "koakuma.moe",
@@ -201,17 +207,17 @@
         "page",
         "check"
       ],
-      "path": "packages/koakuma.moe/1.1/",
+      "path": "packages/koakuma.moe/1.2/",
       "files": {
-        "manifest.json": "93d43c297d586d6324a5f6e075c36aedfefe74b7bf39ebb3c58446ba942c9505",
-        "source.js": "ceb98497f29fa9e6026d43231e7885db17fa8c957bb7a50a3c950a178da66ae7",
-        "capture.js": "3a235c766b6ce950526416a80c255f04a57a98cc1addb58003363da84feb2d19",
-        "report.json": "4e0d05d3a3c1e5e75f83ae11a0bca0d6cba417455dcc02d5d3974471b46f5a48"
+        "manifest.json": "e5a71a224b102972e7d45baba6fda72a26decd336e3d5251fab2f6181ec7be50",
+        "source.js": "d8e8d2e426e5a2b537fba9a11b3613abc825dc20975531ba16d54532c14bbf5e",
+        "capture.js": "772490efe8ec70ab821b07d9efad3cc2f370f91576aed36841a7988b89a6c447",
+        "report.json": "ddc4480075e947c094f3933e50ccded1f6b5588aa7ffc511d8f1d12bb064380d"
       }
     },
     {
       "id": "mangadex.org",
-      "version": "1.2",
+      "version": "1.3",
       "spec": "1.0",
       "name": "MangaDex",
       "icon": "https://mangadex.org/edge/challenge-assets/favicon.svg",
@@ -288,17 +294,17 @@
         "*.mangadex.network:*"
       ],
       "needs": [],
-      "path": "packages/mangadex.org/1.2/",
+      "path": "packages/mangadex.org/1.3/",
       "files": {
-        "manifest.json": "b74bb7305982c9112ae9c863f8eb3873d0606d179de69cdcf514bb83ceb1a0e2",
-        "source.js": "a1687187ef8e75dda34525a7c398003719c7d7255ec392e39c5f03bb91e74f0b",
-        "capture.js": "fef5bc84b56289a54748e9e2d29f743fa862c2c2997e4db53edf1e5b7c9b4555",
-        "report.json": "4b960f3a5e2b70693ad1153412f2310cab15cf68faf13fc39ad9f9d1fcc4f8af"
+        "manifest.json": "2daec21d57e1e7ae13371f51c7a8b4437ba1c1b2442a753a9c7705ceb6f241e2",
+        "source.js": "92c744f6893d04f6944084461eb9c3a8b25be1fb7042a7a10bf96ebe798c0ad1",
+        "capture.js": "e365525912b4239e1bca45639716b120ffa0e02cdbe39b84eeb6231873ab93a2",
+        "report.json": "bc17681690d7b2af320587039c60722274685ee156c5ba1cb6944ae1659741d3"
       }
     },
     {
       "id": "mangafire.to",
-      "version": "1.3",
+      "version": "1.4",
       "spec": "1.1",
       "name": "MangaFire",
       "icon": "https://mangafire.to/images/icons/favicon.svg",
@@ -321,13 +327,13 @@
       "needs": [
         "page"
       ],
-      "path": "packages/mangafire.to/1.3/",
+      "path": "packages/mangafire.to/1.4/",
       "files": {
-        "manifest.json": "8319a104b54519a08a42f137ba7bd488e367a7c87aa855fdfa661c8bf93dc65c",
-        "source.js": "5b7c5000dcce6e333f04f760b9c199a33b18c2dfeb14711deaca7b8e8193a2d0",
+        "manifest.json": "f036ecd8d22e41b2cc30cadee1b8c4ae2cf7d53ba723bc731f48b2c220914912",
+        "source.js": "3ea226ca331ce69127be80732587b534fd2568e8204eafbda6da6bb7bc5066bf",
         "page.js": "abcaadbb109b4300196a1977372a4383013b34db0abcac672dee3e338fe9e2e5",
-        "capture.js": "0da0e0de19f05b44423729e70528d196e4123bbf8000b9fa77437ebc4b5fb693",
-        "report.json": "a7e65f477ffc960421d3ba6b89206507b460b8abd271dd5770beb144cd72ffaf"
+        "capture.js": "7a87619c41dd31745d679d4f7ed76a3936f8b391b0fdf2d786ab5f8c6b70912a",
+        "report.json": "6923e5d7051d08136f6fdaef5f90f12a2a4c2904b1601e04914d5d61ab349624"
       }
     },
     {
@@ -359,7 +365,7 @@
     },
     {
       "id": "omegascans.org",
-      "version": "1.3",
+      "version": "1.4",
       "spec": "1.1",
       "name": "Omega Scans",
       "icon": "https://omegascans.org/favicon.ico",
@@ -374,18 +380,18 @@
         "media.omegascans.org"
       ],
       "needs": [],
-      "path": "packages/omegascans.org/1.3/",
+      "path": "packages/omegascans.org/1.4/",
       "files": {
-        "manifest.json": "8cdd9df1e26a3047430652cf9eed24241f83c8c5b936a27182db6a2757e5c2b2",
-        "source.js": "a736ded327e1a9f126b34ccf501f96de42712b62053fd37de3265151029347ca",
-        "capture.js": "36eea57704a96aa5ccf12a40bfe2522ba1fe093bc99de2bbb915a16143b454b6",
-        "report.json": "222a61dff5bdd430b4ad091505627107a794359ec9e0e75568fefc0d5d68478c"
+        "manifest.json": "26008994a2188d94558297a63521e3aefa775a6c3a29641c51972c64ccedd19f",
+        "source.js": "1df6ab9e295dfe04b34dc541ff37b6a75ee8c510a5d7799212c4c9014647b956",
+        "capture.js": "8bb0dff0db12a0c3cb42fe36c18f0d409632c57bfd5cd47f78114e0e0a8ec76b",
+        "report.json": "b930f7827a84f9acb3029d1c976f2dbf2d96d42e1750d3eefb8a94bdc49606cc"
       }
     },
     {
       "id": "toongod.org",
-      "version": "1.1",
-      "spec": "1.0",
+      "version": "1.2",
+      "spec": "1.1",
       "name": "ToonGod",
       "icon": "https://www.toongod.org/favicon.ico",
       "kind": "series",
@@ -401,12 +407,12 @@
         "page",
         "check"
       ],
-      "path": "packages/toongod.org/1.1/",
+      "path": "packages/toongod.org/1.2/",
       "files": {
-        "manifest.json": "8d71b6fd02b164d65067694ce55f02d3e2aaee7973d24fdabe73a8106064d640",
-        "source.js": "6301c43b793642aa66ccfc4b7743dbde2ab00e9585e8b69e4f1ebe4b4f87e661",
-        "capture.js": "f733117c97175231f67b8ba48178a348408c7037a4fce1117b26640abf61bd9b",
-        "report.json": "1b9d40bf770fcf5565059243bdad8f83e28d5c0101887c5f565e4c06e7636fa1"
+        "manifest.json": "4339cfc315b46d7a302bdc61b48b5de32f742832962113073e8469fe62752862",
+        "source.js": "a516766c00d4f9bc3b144bd0b5aa401e38d0576bc82997a29ab70c60b40e5a50",
+        "capture.js": "ad32cbefd2de966027046f44a9ab99737ff6aad126f5045cf870a535812c07ee",
+        "report.json": "88dd5deb26844e52b1838c3ed02ea7dc21dd47cce018fdb59e9bfba93185333e"
       }
     }
   ]

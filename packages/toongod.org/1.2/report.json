@@ -1,0 +1,291 @@
+{
+  "spec": "1.1",
+  "id": "toongod.org",
+  "version": "1.2",
+  "made": "2026-12-24T09:52:14.842Z",
+  "mode": "replay",
+  "points": {
+    "S1.1": {
+      "is": "pass"
+    },
+    "S1.2": {
+      "is": "pass"
+    },
+    "S1.3": {
+      "is": "pass"
+    },
+    "S1.4": {
+      "is": "pass"
+    },
+    "S1.5": {
+      "is": "pass"
+    },
+    "S1.6": {
+      "is": "pass"
+    },
+    "S1.7": {
+      "is": "pass"
+    },
+    "S1.8": {
+      "is": "pass"
+    },
+    "S1.9": {
+      "is": "pass"
+    },
+    "S1.10": {
+      "is": "pass"
+    },
+    "S1.11": {
+      "is": "pass"
+    },
+    "S1.12": {
+      "is": "pass"
+    },
+    "S1.13": {
+      "is": "pass"
+    },
+    "S1.14": {
+      "is": "pass"
+    },
+    "S1.15": {
+      "is": "pass"
+    },
+    "S1.16": {
+      "is": "pass"
+    },
+    "S1.17": {
+      "is": "pass"
+    },
+    "S2.1": {
+      "is": "pass"
+    },
+    "S2.2": {
+      "is": "pass"
+    },
+    "S2.3": {
+      "is": "pass"
+    },
+    "S2.4": {
+      "is": "pass"
+    },
+    "S2.5": {
+      "is": "pass"
+    },
+    "S2.6": {
+      "is": "pass"
+    },
+    "S2.7": {
+      "is": "n/a",
+      "why": "The site releases no volumes: a series is one list of chapters.",
+      "evidence": "https://www.toongod.org/webtoon/infinite-mage/ (recorded): its chapter list is `version-chap no-volumn`, one list with no volume heading"
+    },
+    "S2.8": {
+      "is": "n/a",
+      "why": "The site locks no chapter: every chapter it lists has its address and is read free, signed out.",
+      "evidence": "https://www.toongod.org/webtoon/infinite-mage/ (recorded): every row of the chapter list is a plain link, none premium or locked"
+    },
+    "S2.9": {
+      "is": "n/a",
+      "why": "The site lists no chapter before it is out: each has the date it was posted, or how long ago, and none a later one.",
+      "evidence": "https://www.toongod.org/webtoon/infinite-mage/ (recorded): 201 rows, none dated after the time it was asked"
+    },
+    "S2.10": {
+      "is": "pass"
+    },
+    "S2.11": {
+      "is": "pass"
+    },
+    "S3.1": {
+      "is": "pass"
+    },
+    "S3.2": {
+      "is": "pass"
+    },
+    "S3.3": {
+      "is": "pass"
+    },
+    "S3.4": {
+      "is": "pass"
+    },
+    "S3.5": {
+      "is": "pass"
+    },
+    "S3.6": {
+      "is": "pass"
+    },
+    "S3.7": {
+      "is": "pass"
+    },
+    "S3.8": {
+      "is": "pass"
+    },
+    "S3.9": {
+      "is": "pass"
+    },
+    "S3.10": {
+      "is": "n/a",
+      "why": "The site serves no thumbnails of a chapter's pages: a chapter's page holds its full pictures alone.",
+      "evidence": "https://www.toongod.org/webtoon/infinite-mage/chapter-2/ (recorded): `img.wp-manga-chapter-img`, one address each"
+    },
+    "S3.11": {
+      "is": "n/a",
+      "why": "The site offers no chapter as one file: pages are fetched one by one.",
+      "evidence": "https://www.toongod.org/webtoon/infinite-mage/chapter-2/ (recorded): pictures and nothing to download"
+    },
+    "S3.12": {
+      "is": "pass"
+    },
+    "S3.13": {
+      "is": "pass"
+    },
+    "S3.14": {
+      "is": "pass"
+    },
+    "S3.15": {
+      "is": "pass"
+    },
+    "S4.1": {
+      "is": "pass"
+    },
+    "S4.2": {
+      "is": "pass"
+    },
+    "S4.3": {
+      "is": "pass"
+    },
+    "S4.4": {
+      "is": "pass"
+    },
+    "S4.5": {
+      "is": "pass"
+    },
+    "S4.6": {
+      "is": "n/a",
+      "why": "The site ships no rules a source must fetch: every address is in its own pages as it stands.",
+      "evidence": "https://www.toongod.org/webtoon/infinite-mage/ (recorded) and https://www.toongod.org/webtoon/infinite-mage/chapter-2/ (recorded)"
+    },
+    "S4.7": {
+      "is": "pass"
+    },
+    "S5.1": {
+      "is": "n/a",
+      "why": "No page script: the one site page the source declares is opened to earn the pass of the site's check, and runs nothing.",
+      "evidence": "The manifest's `pages` (`earns: session`), and every recording here (plain requests)"
+    },
+    "S5.2": {
+      "is": "pass"
+    },
+    "S5.3": {
+      "is": "n/a",
+      "why": "No page script: the one site page the source declares earns the pass of the site's check, and nothing is asked of it.",
+      "evidence": "The manifest's `pages` (`earns: session`), and every recording here (plain requests)"
+    },
+    "S5.4": {
+      "is": "n/a",
+      "why": "No page script: the one site page the source declares earns the pass of the site's check, and runs nothing.",
+      "evidence": "The manifest's `pages` (`earns: session`), and every recording here (plain requests)"
+    },
+    "S6.1": {
+      "is": "pass"
+    },
+    "S6.2": {
+      "is": "n/a",
+      "why": "Pages are served as plain pictures, nothing scrambled.",
+      "evidence": "https://www.toongod.org/webtoon/infinite-mage/chapter-2/ (recorded) and its first picture (recorded); https://github.com/keiyoushi/extensions-source/blob/main/lib-multisrc/madara/src/eu/kanade/tachiyomi/multisrc/madara/MadaraBase.kt (pages fetched as they are)"
+    },
+    "S6.3": {
+      "is": "pass"
+    },
+    "S7.1": {
+      "is": "pass"
+    },
+    "S7.2": {
+      "is": "n/a",
+      "why": "No sign-in: every series and every chapter is read signed out. An account adds bookmarks and ratings, which the app does not use.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/main/lib-multisrc/madara/src/eu/kanade/tachiyomi/multisrc/madara/MadaraBase.kt (reads everything signed out), and every case here was recorded signed out"
+    },
+    "S7.3": {
+      "is": "pass"
+    },
+    "S7.4": {
+      "is": "n/a",
+      "why": "No sign-in: nothing the source reads needs one.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/main/lib-multisrc/madara/src/eu/kanade/tachiyomi/multisrc/madara/MadaraBase.kt (reads everything signed out), and every case here was recorded signed out"
+    },
+    "S7.5": {
+      "is": "pass"
+    },
+    "S8.1": {
+      "is": "pass"
+    },
+    "S8.2": {
+      "is": "pass"
+    },
+    "S8.3": {
+      "is": "pass"
+    },
+    "S8.4": {
+      "is": "pass"
+    },
+    "S9.1": {
+      "is": "pass"
+    },
+    "S9.2": {
+      "is": "pass"
+    },
+    "S9.3": {
+      "is": "n/a",
+      "why": "There is one form of ref: a series' slug, and `{series}~{chapter}` for a chapter's, since the site's first galleries.",
+      "evidence": "The site's entry in today.json (its `chapter`), and the addresses the site has always had (/webtoon/{series}/{chapter}/)"
+    },
+    "S9.4": {
+      "is": "pass"
+    },
+    "S9.5": {
+      "is": "pass"
+    },
+    "S9.6": {
+      "is": "pass"
+    },
+    "S10.1": {
+      "is": "n/a",
+      "why": "not a site of a family"
+    },
+    "S10.2": {
+      "is": "n/a",
+      "why": "not a site of a family"
+    },
+    "S10.3": {
+      "is": "n/a",
+      "why": "not a site of a family"
+    },
+    "S11.1": {
+      "is": "pass"
+    },
+    "S11.2": {
+      "is": "pass"
+    }
+  },
+  "gives": [
+    "altTitles",
+    "description",
+    "cover",
+    "people",
+    "tags",
+    "category",
+    "rating",
+    "status",
+    "years",
+    "direction",
+    "counts.chapters",
+    "stats.score",
+    "chapters",
+    "chapter.number",
+    "chapter.title",
+    "chapter.posted"
+  ],
+  "live": {
+    "at": "2026-12-24T09:20:46.348Z",
+    "current": true
+  }
+}
