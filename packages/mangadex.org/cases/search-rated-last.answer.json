@@ -1,6 +1,74 @@
 {
   "items": [
     {
+      "ref": "e6b85f12-ac8c-4803-b063-00694f87041d",
+      "title": {
+        "en": "Female Secret Agent",
+        "fr": "Agent Secret Féminin",
+        "zh-Hans": "女特工升职记"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Female Spy"
+        }
+      ],
+      "description": {
+        "en": "Qin Fei is an ace agent in a special school. She was betrayed by her partner and lover when she was performing a mission in the Bermuda Triangle. She fell into the sea from the boat and into a crack of time and space, meeting a vampire on first day. The battle of a modern female agent against the ancient \"old Draculas\" in full swing."
+      },
+      "cover": "https://uploads.mangadex.org/covers/e6b85f12-ac8c-4803-b063-00694f87041d/1c312600-1274-46d8-a81c-1e76cf3c71b8.jpg",
+      "people": [
+        {
+          "name": "Ba Zhua Yu Tiao Zao",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "theme",
+          "name": "vampires"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        },
+        {
+          "kind": "demographic",
+          "name": "shoujo"
+        }
+      ],
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "original": "zh-Hans",
+      "languages": [
+        "fr"
+      ]
+    },
+    {
       "ref": "6283716b-ce86-4905-b037-720489f750aa",
       "title": {
         "en": "Spy Game A.D. 1600",
@@ -69,7 +137,11 @@
       "years": {
         "start": 2022
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "pt-BR",
+        "en"
+      ]
     },
     {
       "ref": "50aa2f56-64dc-405d-8852-2c5febc4df7c",
@@ -149,7 +221,10 @@
       "category": "manga",
       "rating": "safe",
       "status": "completed",
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "en"
+      ]
     },
     {
       "ref": "ce5f34bf-385f-46f9-a04a-c3869715626d",
@@ -221,6 +296,12 @@
         "start": 2018
       },
       "original": "ja",
+      "languages": [
+        "ko",
+        "es-419",
+        "en",
+        "ru"
+      ],
       "related": [
         {
           "ref": "fdde691d-f8fe-494d-987e-9134cfdef314",
@@ -299,6 +380,10 @@
         "start": 2022
       },
       "original": "ko",
+      "languages": [
+        "en",
+        "pt-BR"
+      ],
       "direction": "vertical"
     },
     {
@@ -363,6 +448,102 @@
         "start": 2019
       },
       "original": "ko",
+      "languages": [
+        "en"
+      ],
+      "direction": "vertical"
+    },
+    {
+      "ref": "c9179617-e493-463d-9672-c162bfacccbc",
+      "title": {
+        "en": "Such a Cute Spy",
+        "ru": "Моя крошка-шпион!",
+        "ko": "이렇게 귀여운 간첩"
+      },
+      "altTitles": [
+        {
+          "text": "Ireoke Gwiyeoun Gancheop"
+        },
+        {
+          "lang": "ko",
+          "text": "이렇게 귀여운 간첩은 어디에 신고하나요?"
+        }
+      ],
+      "description": {
+        "en": "North Korean spy Anna Rhee must seduce the South Korean math genius Donggu Park and return with him to North Korea!\n\nOfficial Korean (Lezhin)\n\nNote: Life of Ruin is a pen name of Lee Hyunmin",
+        "fr": "Un espion nord-coréen s'est infiltré en Corée du Sud pour retrouver le génie des mathématiques Donggu Park! Sa mission? Séduisez Donggu Park et ramenez-le en Corée du Nord!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/c9179617-e493-463d-9672-c162bfacccbc/e4f9252f-96f7-4b15-bda0-80ef75823d71.png",
+      "people": [
+        {
+          "name": "Lee Hyunmin (이현민)",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "JQ",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "YEO Kanghyun (여강현)",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "harem"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2017
+      },
+      "original": "ko",
+      "languages": [
+        "ru",
+        "fr",
+        "id"
+      ],
       "direction": "vertical"
     },
     {
@@ -409,6 +590,9 @@
         "start": 2009
       },
       "original": "ja",
+      "languages": [
+        "en"
+      ],
       "related": [
         {
           "ref": "ecd8da01-f569-4f04-b8f7-72c576457865",
@@ -500,6 +684,13 @@
         "start": 2020
       },
       "original": "ja",
+      "languages": [
+        "id",
+        "es-419",
+        "pt-BR",
+        "vi",
+        "en"
+      ],
       "related": [
         {
           "ref": "c93bef69-d5ca-4df1-ae0f-b8bf1bce4c38",
@@ -557,6 +748,9 @@
         "start": 2025
       },
       "original": "ko",
+      "languages": [
+        "en"
+      ],
       "direction": "vertical"
     },
     {
@@ -632,7 +826,151 @@
       "years": {
         "start": 2020
       },
+      "original": "ja",
+      "languages": [
+        "vi",
+        "ar",
+        "en"
+      ]
+    },
+    {
+      "ref": "87ec1d27-c219-475e-a7dd-f6acc6939cd5",
+      "title": {
+        "ja-Latn": "Reikoku Ouji ni Spy to Shite Yatowaremashita ga, Kekkon wo Semarareteimasu",
+        "ja": "冷酷王子にスパイとして雇われましたが、結婚を迫られています",
+        "en": "I Was Hired as a Spy by a Cold-Hearted Prince, but He's Pressuring Me to Marry Him"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Reikoku Ōji ni Supai to Shite Yatowaremashita ga, Kekkon o Semarareteimasu"
+        }
+      ],
+      "description": {
+        "en": "Arlette Lafon is suddenly dumped by her fiancé, Marcel Guilaman. Heartbroken, she reflects on her life and remembers the kind boy who once saved her when she was ten years old — a boy she never forgot. On the night of her engagement cancellation, she is approached by Prince Evrard l'Ange, the kingdom's second prince. Instead of offering sympathy, he gives her a shocking order: \"Work for me.\" What begins as employment soon develops into something much more complicated.",
+        "ja": "婚約者マルセル・ギラマンに突然婚約破棄されたアルレット・ラフォンは、自身の半生を振り返る。10歳の頃、名も知らぬ優しい少年に助けられて以来、彼を「憧れの少年」として密かに想い続けてきたアルレット。しかし15歳でマルセルと婚約したことを機に、その想いを胸にしまい、婚約者としてふさわしい女性になろうと努力を重ねてきた――にもかかわらず、婚約は一方的に破棄されてしまう。失意の夜、途方に暮れる彼女の前に現れたのは、王家の紋章を掲げる第2王子エヴラール・ラ・アンジュ。彼はアルレットに、思いもよらぬ言葉を告げるのだった。「俺のために働け」"
+      },
+      "cover": "https://uploads.mangadex.org/covers/87ec1d27-c219-475e-a7dd-f6acc6939cd5/a711c9f2-ca56-44fc-9ee6-47c0e53f808a.jpg",
+      "people": [
+        {
+          "name": "Yae (八重)",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Makochi (まこち)",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "demographic",
+          "name": "shoujo"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
       "original": "ja"
+    },
+    {
+      "ref": "55650452-4e12-4ea0-a844-ab6fa334be32",
+      "title": {
+        "ko-Latn": "Timjang-nim eun Sinhon i Pigonhada",
+        "ko": "팀장님은 신혼이 피곤하다",
+        "en": "I Spy A Married Life",
+        "zh-Hant": "組長新婚很疲憊",
+        "id": "Menjadi Pengantin Baru Itu Melelahkan",
+        "zh-Hans": "组长的新婚生活很疲惫"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "The Team Leader Is Tired of Newlyweds"
+        },
+        {
+          "lang": "en",
+          "text": "The Team Leader is Tired of Being a Newlywed"
+        }
+      ],
+      "description": {
+        "en": "What would you do if you were ordered to enter a fake marriage… with your crush? That's exactly what happened to Dodam, an agent working for the NSO, the most secretive government organization. Dodam's mission? To expose an industrial spy. But here's the twist: she has to go undercover as a newlywed with her boss and crush, Juwon Gi. Dodam is determined to accomplish her mission and win Juwon's favor along the way. Can she safely complete her mission? Or will her feelings jeopardize everything?",
+        "ko": "오늘로써 145일째, 그녀의 앳된 가슴에 불을 지른 남자가 있다. 존재만으로도 숨이 멎게 만드는 그이는 다름 아닌, 정부 산하 비밀수사기관 NSO의 특급 에이스 ‘기주원’. 동기들 사이에선 성격파탄자 취급받는 남자지만, 햇병아리 신입인 그녀 눈에는 화내는 얼굴조차 사랑스럽기만 하다. 그런 그녀에게 황금 같은 기회가 떨어졌다. 그이와 위장 부부가 되는 것도 모자라 동거까지 하게 되다니!\n목표는 뒷전, 사심만 가득한 이 비밀수사의 끝은 과연 어디일까?"
+      },
+      "cover": "https://uploads.mangadex.org/covers/55650452-4e12-4ea0-a844-ab6fa334be32/e77649e7-b8cd-40d9-be3e-3a02b6e8ee7e.jpg",
+      "people": [
+        {
+          "name": "Ganghada",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Jang Green (장그린)",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "crime"
+        },
+        {
+          "kind": "theme",
+          "name": "police"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2023
+      },
+      "original": "ko",
+      "languages": [
+        "es-419"
+      ],
+      "direction": "vertical"
     },
     {
       "ref": "fdde691d-f8fe-494d-987e-9134cfdef314",
@@ -702,12 +1040,113 @@
       "rating": "safe",
       "status": "ongoing",
       "original": "ja",
+      "languages": [
+        "en"
+      ],
       "related": [
         {
           "ref": "ce5f34bf-385f-46f9-a04a-c3869715626d",
           "relation": "other"
         }
       ]
+    },
+    {
+      "ref": "1a8eef34-182c-4444-80b5-ede978f72968",
+      "title": {
+        "en": "Objective: Marry the Enemy Empress",
+        "zh-Hans": "史上第一密探",
+        "zh-Latn": "Shǐshàng Dì Yī Mìtàn",
+        "vi": "Mai Phục Trăm Ngày, Ta Cưới Được Nữ Đế Nước Địch"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "The Number One Covert Investigator in History"
+        },
+        {
+          "lang": "vi",
+          "text": "Ẩn Núp Trăm Ngày, Ta Cưới Luôn Nữ Đế Nước Địch Làm Vợ"
+        },
+        {
+          "lang": "en",
+          "text": "The First Spy in History"
+        }
+      ],
+      "description": {
+        "en": "The psychiatric hospital exploded, Dean Yun Zhonghe transmigrated to another world, and 29 talented patients from the psychiatric hospital entered his brain, giving him 29 strange talents! Join the adventure of the great spy inside the enemy country! three years later… if I don’t get my identity back, I’ll become the emperor of the enemy country!",
+        "vi": "Bệnh viện tâm thần phát nổ, viện trưởng Vân Trung Hạc xuyên không đến một thế giới khác, và 29 bệnh nhân tài năng từ bệnh viện tâm thần đã tiến vào não ông, ban cho ông 29 năng lực kỳ lạ! Hãy cùng tham gia cuộc phiêu lưu của siêu gián điệp bên trong quốc gia kẻ địch! Ba năm sau... nếu ta không lấy lại thân phận, ta sẽ trở thành hoàng đế của quốc gia địch!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/1a8eef34-182c-4444-80b5-ede978f72968/737aa560-9e9c-4d47-b3f8-d06dd9b7327b.jpg",
+      "people": [
+        {
+          "name": "Yuewen Manhua (阅文漫画)",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "genre",
+          "name": "historical"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "martial arts"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2022
+      },
+      "original": "zh-Hans",
+      "languages": [
+        "vi"
+      ],
+      "direction": "vertical"
     },
     {
       "ref": "004ae1de-8a05-494b-b8ff-2f3e0ef4ea89",
@@ -755,12 +1194,100 @@
       "rating": "safe",
       "status": "completed",
       "original": "ja",
+      "languages": [
+        "ru",
+        "en"
+      ],
       "related": [
         {
           "ref": "6b958848-c885-4735-9201-12ee77abcb3c",
           "relation": "other"
         }
       ]
+    },
+    {
+      "ref": "e87e8609-49d4-467b-b680-2e66700b9f7e",
+      "title": {
+        "en": "I Am the 5-Year-Old Spy Who Kidnapped the Villain",
+        "ko": "악당을 납치한 5살 스파이입니다",
+        "ko-Latn": "Akdangeul Napchihan 5-sal Seupaiimnida",
+        "ru": "Я — пятилетняя шпионка, которая похитила злодея"
+      },
+      "altTitles": [
+        {
+          "lang": "ko",
+          "text": "악당을 납치한 5살 스파이 입니다"
+        },
+        {
+          "lang": "en",
+          "text": "I'm a 5-Year-Old Spy Who Kidnapped the Villain"
+        },
+        {
+          "lang": "ru",
+          "text": "Фальшивая дочь злодея: миссия пятилетней шпионки"
+        }
+      ],
+      "description": {
+        "en": "I lost my parents in childhood, and died from overwork, all because of the rotten adults around me. Then, when I opened my eyes again, I had possessed a character inside a novel.\n\nOf all people, a spy belonging to a family notorious for its cruelty, an extra who dies before the protagonist even appears. The mission assigned to me: become the fake daughter of the novel’s main villain, Duke Crost.\n\n“I can’t die again just following other people’s orders.” But I know this novel’s story inside and out, so...\n\n“I’ll betray Duke Poz and side with Duke Crost!”\n\n“I’ll find Duke Crost’s lost family and stop him from ever becoming a villain.”\n\n“And I’ll ask him to find me an ally who can protect me from Duke Poz.”\n\nOf course, flipping the original story won’t be easy by any means. But in this life, no matter what it takes, I will find happiness!",
+        "ko": "어린 시절 부모를 잃고, 되먹지 못한 어른들 탓에\n과로로 생을 마감한 나.\n\n그리고\n\n다시 눈을 떴을 때.\n나는 소설 속 인물에 빙의해있었다.\n\n하필이면, 잔혹하기로 유명한 가문의 스파이이자 주인공이 등장하기도 전에 죽는 엑스트라에.\n\n내게 주어진 임무는 소설 속 메인 빌런 '크로스트 공작'의 가짜 딸이 되는 것.\n\n\"이번 생도 남의 말만 따르다 죽을 순 없어.\"\n\n난 이 소설의 내용을 아주 잘 알고 있으니까..\n\n\"포즈 공작을 배신하고 크로스트 공작 편에 붙자!\"\n\n\"크로스트 공작의 잃어버린 가족을 찾아주고, 그가 악당이 되는 것을 막는 거야.\"\n\"그리고, 포즈 공작으로부터 날 보호해줄 조력자를 찾아달라고 부탁하자.\"\n\n물론, 원작을 뒤집는 일은 결코 쉽지 않겠지만,\n이번생에서만큼은 무슨 수를 써서라도 반드시 행복을 찾겠어!",
+        "ru": "Скончавшись от переутомления, я очнулась в теле героини романа. Но не в роли главной красавицы, а в теле шпионки, которой суждено умереть в самом начале истории. Чтобы выжить, мне нужно стать фальшивой дочерью главного злодея — герцога Кроста.\n\n«На этот раз я не позволю собой помыкать».\n\nЯ знаю этот сюжет до последней строчки. Я предам одних, спасу других и сделаю всё, чтобы этот путь вёл не к гибели, а к моему счастливому финалу. Переписать оригинал будет сложно, но я готова на всё ради своего счастья!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/e87e8609-49d4-467b-b680-2e66700b9f7e/250f20cd-4404-43e3-8b72-a3c0b829c984.jpg",
+      "people": [
+        {
+          "name": "badaC",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "금대 (geumdae)",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Palmju",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "original": "ko",
+      "direction": "vertical"
     },
     {
       "ref": "03c5eac0-c0d5-4e90-a98c-5f08ea81730b",
@@ -876,19 +1403,21 @@
       "years": {
         "start": 1967
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "en"
+      ]
     },
     {
-      "ref": "f76a2f73-6f9c-4c23-85f1-4a59505615f4",
+      "ref": "0ea5e262-acfa-4a1f-b311-d7a1d644e70a",
       "title": {
-        "en": "Spy x Family — Utatane Loid-san (Doujinshi)",
-        "ru": "Семья шпиона: Дремота Ллойда",
-        "ja": "うたた寝ロイドさん"
+        "en": "007 The Spy Who Loved Me",
+        "ja": "００７私を愛したスパイ"
       },
-      "cover": "https://uploads.mangadex.org/covers/f76a2f73-6f9c-4c23-85f1-4a59505615f4/bb4cfe6b-446b-4774-824d-48135986e4ad.png",
+      "cover": "https://uploads.mangadex.org/covers/0ea5e262-acfa-4a1f-b311-d7a1d644e70a/7f3e3a6a-d553-4d63-b7e2-a1e33dd39036.jpg",
       "people": [
         {
-          "name": "Takato Yuko",
+          "name": "Kazuhiko Kuzuhara",
           "roles": [
             "story",
             "art"
@@ -902,65 +1431,15 @@
         },
         {
           "kind": "genre",
-          "name": "comedy"
+          "name": "thriller"
+        },
+        {
+          "kind": "theme",
+          "name": "police"
         },
         {
           "kind": "format",
-          "name": "doujinshi"
-        },
-        {
-          "kind": "format",
-          "name": "web comic"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
-        }
-      ],
-      "category": "doujinshi",
-      "rating": "safe",
-      "status": "completed",
-      "original": "ja",
-      "related": [
-        {
-          "ref": "6b958848-c885-4735-9201-12ee77abcb3c",
-          "relation": "other"
-        }
-      ]
-    },
-    {
-      "ref": "a0e26e39-45ab-4f1c-95d8-fc2d3bcfd20c",
-      "title": {
-        "ja-Latn": "Hiru wa Baito Leader, Yoru wa Spy no Oji-san ga JK ni Utagawareru Hanashi",
-        "ja": "昼はバイトリーダー、夜はスパイのおじさんがJKに疑われる話",
-        "en": "A Story About a Part-Time Leader During the Day and Spy at Night, Suspected by a JK"
-      },
-      "description": {
-        "en": "It's a story about a part-time leader of a convenience store during the day and spy at night, suspected by the JK who works with him... or at least, that's what he mistakenly believes.",
-        "ja": "バイト先のJKは正体に気づいているのか！？それとも…？すれ違い？"
-      },
-      "cover": "https://uploads.mangadex.org/covers/a0e26e39-45ab-4f1c-95d8-fc2d3bcfd20c/52c9b709-e5cc-41e0-8db4-c8f512c83e27.png",
-      "people": [
-        {
-          "name": "Norishiro-chan",
-          "roles": [
-            "story",
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "name": "romance"
-        },
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "format",
-          "name": "web comic"
+          "name": "adaptation"
         },
         {
           "kind": "demographic",
@@ -971,43 +1450,39 @@
       "rating": "safe",
       "status": "completed",
       "years": {
-        "start": 2021
+        "start": 1978
       },
       "original": "ja",
       "related": [
         {
-          "ref": "daacf2f2-2747-48a5-90c1-e7d7756103e8",
+          "ref": "f00b732a-9f5d-4249-ac8e-235a2b807a3b",
           "relation": "other"
         }
       ]
     },
     {
-      "ref": "9774842c-6582-4727-9f4a-8b65587a1497",
+      "ref": "67ea1473-50b8-4d51-97c0-41a1165c86da",
       "title": {
-        "ko-Latn": "Cheopja ui Magyo Saenghwal",
-        "ko": "첩자의 마교생활",
-        "en": "The Spy Life in the Demonic Sect"
+        "ja-Latn": "Mittei no Watashi ga 5-ri no Ouji wo Mikata ni suru Made",
+        "ja": "密偵の私が5人の王子を味方にするまで",
+        "en": "How I, the Royal Spy, Won Over Five Princes",
+        "ru": "Пока на моей стороне пять принцев, я смогу отомстить"
       },
-      "altTitles": [
-        {
-          "lang": "en",
-          "text": "A Spy's Survival in the Demonic Cult"
-        }
-      ],
       "description": {
-        "en": "Iseo Jang, the Murim Alliance’s prodigy spy, has spent 14 years deep undercover in the Demon Sect, earning the ruthless title of “Rabid Dog” for his work as their counterintelligence agent. But his newest mission is his most absurd yet: make the Sect’s laziest, most notorious delinquent -- Wu Ma -- the next Cheonma. To pull it off, Iseo ditches his post and applies to be Wu Ma’s official aide. In a world of betrayal, martial arts, and political games, can even a talent like Iseo turn a hopeless young master into an heir?",
-        "ko": "마교에 잠입한 무림맹의 첩자, 장이서.\n그에게 처음이자 마지막 임무가 하달됐다.\n\n그것은… 망나니로 유명한 칠공자 마오를 소교주로 만들라는 것!\n천재적인 무재를 지녔지만 체질의 한계를 지닌 장이서와 재능은 출중하지만 어딘가 나사 빠진 마오의 만남에서 시작되는 사건들…!\n\n장이서와 마오는 마교의 천하에서 일인지하 만인지상(一人之下 萬人之上)의 자리에 오를 수 있을 것인가."
+        "en": "\"I love you, Marie—your unique ability is truly useful.\" Princess Marie of a small country possessed a supernatural power that allowed her to see people's favorability. However, her fiancé exploited this ability for his own gain, framing her for espionage and sentencing her to execution. As her body was being burned by flames, her desperate prayers were answered—on the day she visited the Linca Empire, Marie experienced a time rewind. \"This time, I'll protect my family and my country!\" Determined, Marie sets out to use her supernatural gift to win over the five princes of the empire. However, the princes—whom she intended to hold leverage over—ended up growing far more favorable toward her than she expected... A fresh take on otherworldly romance fantasy, portrayed with intelligence, beauty, and just a hint of humor!",
+        "ja": "「愛してるよマリ、君の異能は役に立つからね」\n小国の王女マリは、好感度が見える異能の持ち主だった。\nしかし、この能力を婚約者にいいように利用され、密偵の罪をなすりつけられ処刑されることに。\n炎に身体を焼かれる中、必死の祈りが通じ、マリはリンカ帝国を訪れた日に逆行転生。\n「今度こそ、家族も国も守ってみせる！」決意したマリは、異能を駆使し、帝国の5王子を味方につけるために行動を開始する！\nところが弱みを握るつもりだった王子たちの好感度が、予想以上に上がってしまい…？\n賢く、美しく、そしてちょっぴりユーモラスに描かれる、新感覚の異世界ロマンスファンタジー！",
+        "ru": "Мари, принцесса маленькой страны, обладает необычной способностью, позволяющей ей видеть процент симпатии к ней. Однако именно из-за этой силы её использовал бывший жених в своём грязном плане, а по его завершению просто избавился от неё. Пока ее тело охватило пламя, ее отчаянные молитвы были услышаны, и Мари перенеслась в тот день, когда она посетила Империю Линка."
       },
-      "cover": "https://uploads.mangadex.org/covers/9774842c-6582-4727-9f4a-8b65587a1497/56efcd18-6f1e-40b1-ace3-3b139bcf9a75.jpg",
+      "cover": "https://uploads.mangadex.org/covers/67ea1473-50b8-4d51-97c0-41a1165c86da/02150391-85ec-4448-bbae-af83989a8a31.png",
       "people": [
         {
-          "name": "eunho (대은호)",
+          "name": "mijinko",
           "roles": [
             "story"
           ]
         },
         {
-          "name": "DALGON",
+          "name": "SORAJIMA",
           "roles": [
             "art"
           ]
@@ -1015,20 +1490,16 @@
       ],
       "tags": [
         {
-          "kind": "genre",
-          "name": "action"
-        },
-        {
           "kind": "format",
           "name": "long strip"
         },
         {
-          "kind": "theme",
-          "name": "martial arts"
+          "kind": "genre",
+          "name": "romance"
         },
         {
           "kind": "genre",
-          "name": "wuxia"
+          "name": "comedy"
         },
         {
           "kind": "genre",
@@ -1037,215 +1508,6 @@
         {
           "kind": "genre",
           "name": "fantasy"
-        },
-        {
-          "kind": "format",
-          "name": "web comic"
-        },
-        {
-          "kind": "format",
-          "name": "full color"
-        }
-      ],
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2025
-      },
-      "original": "ko",
-      "direction": "vertical"
-    },
-    {
-      "ref": "b38797d3-450f-4962-ab37-c270d99b3af7",
-      "title": {
-        "en": "Everyone In The Sect Is A Spy Besides Me",
-        "zh-Hans": "宗门里除了我都是卧底",
-        "zh-Hant": "宗門裡除了我都是臥底"
-      },
-      "description": {
-        "en": "I am Chen Ning, who transmigrated his way into a top sect in ancient China. Before the old matriarch passed away, they handed their position over along with some good tidings: “Grand elder Cang Yue is a planted agent sent by the dynasty to monitor the sect.” “The second elder is the saintess of the celestial sea holy land. She’s been lying low inside the sect as a planted agent since she was young, and is ready to act on the celestial sea holy land’s behalf at any time.” “The magnificent master enforcer is a demon spy who’s already spilled innumerable sect secrets.” “The sect number one is a beast-eared lass: a saboteur stationed in the sect by the beastkin. She’s watched the patriarch position menacingly, preparing to seize it to promote the beast agenda.” “Even my bodyguard is granddaughter to the bandit god. She follows the bandit god’s orders by pilfering sect treasures. How sly!” In short… everyone in the sect besides me is a planted agent."
-      },
-      "cover": "https://uploads.mangadex.org/covers/b38797d3-450f-4962-ab37-c270d99b3af7/974a52a6-5c6a-4d2c-88cd-feb833700b24.jpg",
-      "people": [
-        {
-          "name": "中文在线",
-          "roles": [
-            "story"
-          ]
-        },
-        {
-          "name": "一只兔子啊",
-          "roles": [
-            "story"
-          ]
-        },
-        {
-          "name": "创易文化",
-          "roles": [
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "name": "historical"
-        },
-        {
-          "kind": "genre",
-          "name": "action"
-        },
-        {
-          "kind": "format",
-          "name": "long strip"
-        },
-        {
-          "kind": "genre",
-          "name": "romance"
-        },
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "theme",
-          "name": "martial arts"
-        },
-        {
-          "kind": "genre",
-          "name": "adventure"
-        },
-        {
-          "kind": "theme",
-          "name": "harem"
-        },
-        {
-          "kind": "genre",
-          "name": "wuxia"
-        },
-        {
-          "kind": "genre",
-          "name": "isekai"
-        },
-        {
-          "kind": "format",
-          "name": "full color"
-        }
-      ],
-      "category": "manhua",
-      "rating": "safe",
-      "status": "ongoing",
-      "original": "zh-Hans",
-      "direction": "vertical"
-    },
-    {
-      "ref": "95940960-764c-4e09-a294-e08d5dd2c386",
-      "title": {
-        "en": "I'm Not Spy",
-        "ko": "아임 낫 스파이"
-      },
-      "description": {
-        "en": "Mia’s dream was to become the perfect wife but when that dream was about to come true… she meets and swaps bodies with a SPY. Now Mia is trapped in a man’s body and on top of that he is the legendary Ice Cold SPY who has extraordinary powers!"
-      },
-      "cover": "https://uploads.mangadex.org/covers/95940960-764c-4e09-a294-e08d5dd2c386/44673b49-129a-4d5a-83b4-8d14fc14bee4.jpg",
-      "people": [
-        {
-          "name": "Kim Gi Hwa",
-          "roles": [
-            "story"
-          ]
-        },
-        {
-          "name": "Jang Yu Ra",
-          "roles": [
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "theme",
-          "name": "genderswap"
-        },
-        {
-          "kind": "format",
-          "name": "long strip"
-        },
-        {
-          "kind": "genre",
-          "name": "romance"
-        },
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
-        },
-        {
-          "kind": "theme",
-          "name": "supernatural"
-        },
-        {
-          "kind": "demographic",
-          "name": "shoujo"
-        }
-      ],
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2009
-      },
-      "original": "ko",
-      "direction": "vertical"
-    },
-    {
-      "ref": "c93bef69-d5ca-4df1-ae0f-b8bf1bce4c38",
-      "title": {
-        "en": "Spy Room 4-koma",
-        "vi": "Lớp học điệp viên 4-Koma",
-        "ja": "スパイ教室 4コマ",
-        "ja-Latn": "Spy Kyoushitsu 4-koma"
-      },
-      "altTitles": [
-        {
-          "lang": "en",
-          "text": "Spy Classroom 4-koma"
-        }
-      ],
-      "description": {
-        "en": "Spy Room 4-koma is a comedy/slice of life"
-      },
-      "cover": "https://uploads.mangadex.org/covers/c93bef69-d5ca-4df1-ae0f-b8bf1bce4c38/260bea03-1d2a-45a6-96a2-b736695e1c8f.jpg",
-      "people": [
-        {
-          "name": "Takemachi",
-          "roles": [
-            "story"
-          ]
-        },
-        {
-          "name": "Mokeo",
-          "roles": [
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "format",
-          "name": "4-koma"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
         },
         {
           "kind": "format",
@@ -1254,153 +1516,11 @@
       ],
       "category": "manga",
       "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2022
-      },
-      "original": "ja",
-      "related": [
-        {
-          "ref": "978b81a4-7abf-42c6-a3a9-a8d7392ee2de",
-          "relation": "other"
-        }
-      ]
-    },
-    {
-      "ref": "0ffc192d-fa0e-414e-a3c4-bc3eb9dd2d15",
-      "title": {
-        "ja-Latn": "Sweet Peanuts",
-        "ja": "すいーとぴーなっつ (SPY×FAMILY)"
-      },
-      "altTitles": [
-        {
-          "lang": "ja-Latn",
-          "text": "Sweet Peanuts (SPY×FAMILY)"
-        }
-      ],
-      "cover": "https://uploads.mangadex.org/covers/0ffc192d-fa0e-414e-a3c4-bc3eb9dd2d15/37a1981c-b9a8-443b-bbce-8a265ff45a9c.jpg",
-      "people": [
-        {
-          "name": "Naoka",
-          "roles": [
-            "story",
-            "art"
-          ]
-        },
-        {
-          "name": "Naohanabatake (Circle)",
-          "roles": [
-            "story",
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "format",
-          "name": "oneshot"
-        },
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "theme",
-          "name": "crossdressing"
-        },
-        {
-          "kind": "format",
-          "name": "doujinshi"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
-        }
-      ],
-      "category": "doujinshi",
-      "rating": "safe",
       "status": "completed",
       "years": {
-        "start": 2022
+        "start": 2023
       },
       "original": "ja",
-      "related": [
-        {
-          "ref": "6b958848-c885-4735-9201-12ee77abcb3c",
-          "relation": "other"
-        }
-      ]
-    },
-    {
-      "ref": "d56cf8a6-c544-4f43-b1e5-0e449bdaae92",
-      "title": {
-        "en": "Who's Spying?",
-        "zh-Hans": "请君入卦",
-        "ja": "救わせてください、陛下！"
-      },
-      "altTitles": [
-        {
-          "lang": "en",
-          "text": "Divine Intervention"
-        }
-      ],
-      "description": {
-        "en": "Yan Qinghe's greatest wish in his life was to seek the road and pursue longevity. However, at the beginning of the career as the emperor teacher, he was struck by thunder and become an actor. Yan Qinghe: Is the span a little too big? He also meet a movie star, he looks exactly the same like the emperor he knew, but he was surrounded by evil spirits and might die soon. Yan Qinghe decided to recommend himself: \"I can cure all kind diseases, understand?\""
-      },
-      "cover": "https://uploads.mangadex.org/covers/d56cf8a6-c544-4f43-b1e5-0e449bdaae92/790c93e8-46b9-442f-a586-1e309c49f83e.png",
-      "people": [
-        {
-          "name": "Jiang Fan",
-          "roles": [
-            "story",
-            "art"
-          ]
-        },
-        {
-          "name": "Fan Fan Comics (翻翻動漫)",
-          "roles": [
-            "story",
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "theme",
-          "name": "time travel"
-        },
-        {
-          "kind": "format",
-          "name": "long strip"
-        },
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "genre",
-          "name": "boys' love"
-        },
-        {
-          "kind": "genre",
-          "name": "drama"
-        },
-        {
-          "kind": "genre",
-          "name": "fantasy"
-        },
-        {
-          "kind": "format",
-          "name": "full color"
-        }
-      ],
-      "category": "manhua",
-      "rating": "suggestive",
-      "status": "ongoing",
-      "years": {
-        "start": 2021
-      },
-      "original": "zh-Hans",
       "direction": "vertical"
     }
   ],

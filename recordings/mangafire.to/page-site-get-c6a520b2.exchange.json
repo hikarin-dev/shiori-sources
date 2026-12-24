@@ -1,0 +1,609 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/titles",
+      "params": {
+        "types": [
+          "manga"
+        ],
+        "statuses": [
+          "finished"
+        ],
+        "order": {
+          "chapter_updated_at": "desc"
+        },
+        "page": 1,
+        "limit": 30
+      }
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": [
+          {
+            "chapter_updated_at": 1798121110,
+            "content_rating": "suggestive",
+            "id": "jz02n",
+            "latest_chapter": 6.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/bd/fbd9cc7f447c2af50d104dc39c0e9562.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/bd/fbd9cc7f447c2af50d104dc39c0e9562@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/bd/fbd9cc7f447c2af50d104dc39c0e9562@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 8,
+            "slug": "may-i-help-you",
+            "status": "finished",
+            "title": "May I help you?",
+            "type": "manga",
+            "url": "/title/jz02n-may-i-help-you",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798120203,
+            "content_rating": "safe",
+            "id": "v80j4",
+            "latest_chapter": 1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/0c/40cea3d08f5a1ee917a3b8485606b0be.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/0c/40cea3d08f5a1ee917a3b8485606b0be@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/0c/40cea3d08f5a1ee917a3b8485606b0be@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "dollhouse-no-ginji-san",
+            "status": "finished",
+            "title": "Dollhouse no Ginji-san",
+            "type": "manga",
+            "url": "/title/v80j4-dollhouse-no-ginji-san",
+            "year": 2024
+          },
+          {
+            "chapter_updated_at": 1798119010,
+            "content_rating": "suggestive",
+            "id": "1vwnw",
+            "latest_chapter": 1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/52/a527439ebce5153dd940b0cbf14c2587.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/52/a527439ebce5153dd940b0cbf14c2587@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/52/a527439ebce5153dd940b0cbf14c2587@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "oda-nobunaga",
+            "status": "finished",
+            "title": "Oda Nobunaga",
+            "type": "manga",
+            "url": "/title/1vwnw-oda-nobunaga",
+            "year": 1985
+          },
+          {
+            "chapter_updated_at": 1798117201,
+            "content_rating": "safe",
+            "id": "5vz89",
+            "latest_chapter": 4,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/4e/c4e1584e2dfe7844c3d9e3ab00e18cf9.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/4e/c4e1584e2dfe7844c3d9e3ab00e18cf9@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/4e/c4e1584e2dfe7844c3d9e3ab00e18cf9@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "melancholic-sugar-tail",
+            "status": "finished",
+            "title": "Melancholic Sugar Tail",
+            "type": "manga",
+            "url": "/title/5vz89-melancholic-sugar-tail",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798115709,
+            "content_rating": "safe",
+            "id": "lqln",
+            "latest_chapter": 25,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/57/257549a30f2403e5d00313628a38a916.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/57/257549a30f2403e5d00313628a38a916@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/57/257549a30f2403e5d00313628a38a916@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "chou-kakutou-densetsu-ashita-kagayake",
+            "status": "finished",
+            "title": "Super Combat Legend - Shine",
+            "type": "manga",
+            "url": "/title/lqln-chou-kakutou-densetsu-ashita-kagayake",
+            "year": 1996
+          },
+          {
+            "chapter_updated_at": 1798113600,
+            "content_rating": "safe",
+            "id": "vq4k6",
+            "latest_chapter": 25,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/82/c828d7f7843e73cac8ce37ea97cc73f6.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/82/c828d7f7843e73cac8ce37ea97cc73f6@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/82/c828d7f7843e73cac8ce37ea97cc73f6@100.webp"
+            },
+            "rank": 7363,
+            "rated_avg": 9.41,
+            "slug": "the-tomorrow-i-want-to-see-with-kako-a-time-loop-romantic-comedy",
+            "status": "finished",
+            "title": "The Tomorrow I Want to See with Kako: A Time-Loop Romantic Comedy",
+            "type": "manga",
+            "url": "/title/vq4k6-the-tomorrow-i-want-to-see-with-kako-a-time-loop-romantic-comedy",
+            "year": 2024
+          },
+          {
+            "chapter_updated_at": 1798113039,
+            "content_rating": "safe",
+            "id": "ov068",
+            "latest_chapter": 5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/40/f407d2974b80f11b8c7362579d85622e.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/40/f407d2974b80f11b8c7362579d85622e@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/40/f407d2974b80f11b8c7362579d85622e@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "wolf-boyfriend-the-world-where-the-beast-reigns",
+            "status": "finished",
+            "title": "Wolf + Boyfriend - The World Where The Beast Reigns",
+            "type": "manga",
+            "url": "/title/ov068-wolf-boyfriend-the-world-where-the-beast-reigns",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1798113005,
+            "content_rating": "safe",
+            "id": "p8166",
+            "latest_chapter": 2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/20/720bd5d21d3840f0b025405f757195a4.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/20/720bd5d21d3840f0b025405f757195a4@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/20/720bd5d21d3840f0b025405f757195a4@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "kono-mahoushi-kikakugai-ni-tsuki-saikyou-party-kara-tsuihou-sareta-ga-nazeka-eiyuu-to-yobareteimasu-tadashi-honnin-wa-mujikaku",
+            "status": "finished",
+            "title": "Kono Mahoushi, Kikakugai ni Tsuki ~Saikyou Party Kara Tsuihou Sareta ga, Nazeka Eiyuu to Yobareteimasu~ ※Tadashi Honnin wa Mujikaku",
+            "type": "manga",
+            "url": "/title/p8166-kono-mahoushi-kikakugai-ni-tsuki-saikyou-party-kara-tsuihou-sareta-ga-nazeka-eiyuu-to-yobareteimasu-tadashi-honnin-wa-mujikaku",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798113002,
+            "content_rating": "pornographic",
+            "id": "n4068",
+            "latest_chapter": 2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/92/092e521358bcb546158efbd43e6622c9.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/92/092e521358bcb546158efbd43e6622c9@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/92/092e521358bcb546158efbd43e6622c9@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "saikai-osananajimi-no-dekiai-propose-10-toshikoshi-ni-jikkuri-shojo-wo-tsumaremashita",
+            "status": "finished",
+            "title": "Saikai Osananajimi no Dekiai Propose - 10 Toshikoshi ni Jikkuri Shojo wo Tsumaremashita",
+            "type": "manga",
+            "url": "/title/n4068-saikai-osananajimi-no-dekiai-propose-10-toshikoshi-ni-jikkuri-shojo-wo-tsumaremashita",
+            "year": 2024
+          },
+          {
+            "chapter_updated_at": 1798109408,
+            "content_rating": "pornographic",
+            "id": "l826n",
+            "latest_chapter": 2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/80/18080c7b86e691d06e0339e301905b68.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/80/18080c7b86e691d06e0339e301905b68@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/80/18080c7b86e691d06e0339e301905b68@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "otona-ni-natta-gitei-ni-ikenai-kankei-wo-semararete-imasu",
+            "status": "finished",
+            "title": "Otona ni Natta Gitei ni Ikenai Kankei wo Semararete Imasu",
+            "type": "manga",
+            "url": "/title/l826n-otona-ni-natta-gitei-ni-ikenai-kankei-wo-semararete-imasu",
+            "year": 2024
+          },
+          {
+            "chapter_updated_at": 1798109407,
+            "content_rating": "pornographic",
+            "id": "k2019",
+            "latest_chapter": 2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/9/41/94174dc4658206212946124145a48363.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/9/41/94174dc4658206212946124145a48363@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/9/41/94174dc4658206212946124145a48363@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "playboy-to-ai-heya-romance-iin-chou-no-go-houbi-dake-hoshii",
+            "status": "finished",
+            "title": "Playboy to Ai Heya Romance ~ Iin Chou no go Houbi Dake Hoshii",
+            "type": "manga",
+            "url": "/title/k2019-playboy-to-ai-heya-romance-iin-chou-no-go-houbi-dake-hoshii",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798109404,
+            "content_rating": "pornographic",
+            "id": "jz012",
+            "latest_chapter": 4,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/f7/7f7a18957a877e5b913b6920c2636c14.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/f7/7f7a18957a877e5b913b6920c2636c14@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/f7/7f7a18957a877e5b913b6920c2636c14@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "mamotte-daite-hanasanai-saikyou-osananajimi-no-teppeki-dekiai",
+            "status": "finished",
+            "title": "Mamotte Daite, Hanasanai ~Saikyou Osananajimi no Teppeki Dekiai~",
+            "type": "manga",
+            "url": "/title/jz012-mamotte-daite-hanasanai-saikyou-osananajimi-no-teppeki-dekiai",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798109402,
+            "content_rating": "pornographic",
+            "id": "9mq30",
+            "latest_chapter": 3,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/e/d2/ed2b4411da607e57ea536d95039ca004.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/e/d2/ed2b4411da607e57ea536d95039ca004@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/e/d2/ed2b4411da607e57ea536d95039ca004@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "megasametara-rival-no-geki-juu-ai-o-abitemashita",
+            "status": "finished",
+            "title": "Megasametara, Rival no Geki Juu Ai o Abitemashita",
+            "type": "manga",
+            "url": "/title/9mq30-megasametara-rival-no-geki-juu-ai-o-abitemashita",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798106400,
+            "content_rating": "erotica",
+            "id": "yvkpz",
+            "latest_chapter": 2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/e/a2/ea26b209fec81892b15440302bd98d55.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/e/a2/ea26b209fec81892b15440302bd98d55@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/e/a2/ea26b209fec81892b15440302bd98d55@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 4.5,
+            "slug": "revenge-hh",
+            "status": "finished",
+            "title": "Revenge H",
+            "type": "manga",
+            "url": "/title/yvkpz-revenge-hh",
+            "year": null
+          },
+          {
+            "chapter_updated_at": 1798106109,
+            "content_rating": "safe",
+            "id": "5w8wm",
+            "latest_chapter": 4,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/d9/0d97382ae210cfeadf99f114c7e6c390.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/d9/0d97382ae210cfeadf99f114c7e6c390@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/d9/0d97382ae210cfeadf99f114c7e6c390@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 4.5,
+            "slug": "fire-and-forget",
+            "status": "finished",
+            "title": "Fire and Forget",
+            "type": "manga",
+            "url": "/title/5w8wm-fire-and-forget",
+            "year": 1998
+          },
+          {
+            "chapter_updated_at": 1798105804,
+            "content_rating": "pornographic",
+            "id": "8lp3n",
+            "latest_chapter": 6,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/04/604116d025e207cfef36b8e6dfd0ac92.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/04/604116d025e207cfef36b8e6dfd0ac92@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/04/604116d025e207cfef36b8e6dfd0ac92@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "katadzuke-rarenai-kimi-e-no-omoi",
+            "status": "finished",
+            "title": "Katadzuke rarenai Kimi e no Omoi",
+            "type": "manga",
+            "url": "/title/8lp3n-katadzuke-rarenai-kimi-e-no-omoi",
+            "year": 2024
+          },
+          {
+            "chapter_updated_at": 1798105802,
+            "content_rating": "safe",
+            "id": "7ko3j",
+            "latest_chapter": 5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/dc/6dcd94bbd3308ed60dc5a9ce108804d8.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/dc/6dcd94bbd3308ed60dc5a9ce108804d8@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/dc/6dcd94bbd3308ed60dc5a9ce108804d8@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "mina-ga-osoreru-ano-hou-wa-watashi-no-saikou-no-danna-samadesu-anthology-comic",
+            "status": "finished",
+            "title": "Mina ga Osoreru Ano Hou wa, Watashi no Saikou no Danna-samadesu! Anthology Comic",
+            "type": "manga",
+            "url": "/title/7ko3j-mina-ga-osoreru-ano-hou-wa-watashi-no-saikou-no-danna-samadesu-anthology-comic",
+            "year": 2024
+          },
+          {
+            "chapter_updated_at": 1798102800,
+            "content_rating": "safe",
+            "id": "qq8nv",
+            "latest_chapter": 7,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/2c/42c6eac0dc12bb8eda8c2394c543266b.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/2c/42c6eac0dc12bb8eda8c2394c543266b@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/2c/42c6eac0dc12bb8eda8c2394c543266b@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9.42,
+            "slug": "im-a-late-20s-mob-salaryman-whos-terrible-with-womenbut-somehow-i-landed-a-girlfriend-whos-way-too-handsome",
+            "status": "finished",
+            "title": "My Girlfriend's So Much Cooler Than I Am",
+            "type": "manga",
+            "url": "/title/qq8nv-im-a-late-20s-mob-salaryman-whos-terrible-with-womenbut-somehow-i-landed-a-girlfriend-whos-way-too-handsome",
+            "year": null
+          },
+          {
+            "chapter_updated_at": 1798100431,
+            "content_rating": "suggestive",
+            "id": "pplv6",
+            "latest_chapter": 7,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/e9/de98fce6391f40e0190ee6a8f4531054.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/e9/de98fce6391f40e0190ee6a8f4531054@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/e9/de98fce6391f40e0190ee6a8f4531054@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 7,
+            "slug": "nami-no-shijima-no-horizontt",
+            "status": "finished",
+            "title": "Nami no Shijima no Horizont",
+            "type": "manga",
+            "url": "/title/pplv6-nami-no-shijima-no-horizontt",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1798100408,
+            "content_rating": "suggestive",
+            "id": "60714",
+            "latest_chapter": 16,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/4e/74e3db47fc2c576a133dd0b964b9a9bd.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/4e/74e3db47fc2c576a133dd0b964b9a9bd@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/4e/74e3db47fc2c576a133dd0b964b9a9bd@100.webp"
+            },
+            "rank": 8262,
+            "rated_avg": null,
+            "slug": "isekai-seifukuki-fuguu-shuzoku-tachi-no-saikyou-kokka",
+            "status": "finished",
+            "title": "The Conquest Record of Magic & Sword: The Mightiest Nation of the Unfavorable Species",
+            "type": "manga",
+            "url": "/title/60714-isekai-seifukuki-fuguu-shuzoku-tachi-no-saikyou-kokka",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1798095600,
+            "content_rating": "suggestive",
+            "id": "w6y16",
+            "latest_chapter": 11,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/e8/be83df24505b5bd6042b9c1d28d67267.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/e8/be83df24505b5bd6042b9c1d28d67267@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/e8/be83df24505b5bd6042b9c1d28d67267@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 1.71,
+            "slug": "high-school-yuri-manga",
+            "status": "finished",
+            "title": "High School Yuri Manga",
+            "type": "manga",
+            "url": "/title/w6y16-high-school-yuri-manga",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1798095310,
+            "content_rating": "safe",
+            "id": "x1433",
+            "latest_chapter": 14,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/3b/13b4b5e841aac814c5102e519440323b.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/3b/13b4b5e841aac814c5102e519440323b@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/3b/13b4b5e841aac814c5102e519440323b@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "lets-play-the-pokemon-card-game-xy",
+            "status": "finished",
+            "title": "Let's Play the Pokémon Card Game XY",
+            "type": "manga",
+            "url": "/title/x1433-lets-play-the-pokemon-card-game-xy",
+            "year": 2013
+          },
+          {
+            "chapter_updated_at": 1798095305,
+            "content_rating": "suggestive",
+            "id": "52wrj",
+            "latest_chapter": 49,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/e/0d/e0d04d0a2342be3c61353590fd264a99.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/e/0d/e0d04d0a2342be3c61353590fd264a99@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/e/0d/e0d04d0a2342be3c61353590fd264a99@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "viruka-san-vs",
+            "status": "finished",
+            "title": "Viruka-san VS",
+            "type": "manga",
+            "url": "/title/52wrj-viruka-san-vs",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1798092000,
+            "content_rating": "safe",
+            "id": "41vzk",
+            "latest_chapter": 13,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/a4/ca4e2e68dfe87ce9a507b55cdb327bc9.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/a4/ca4e2e68dfe87ce9a507b55cdb327bc9@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/a4/ca4e2e68dfe87ce9a507b55cdb327bc9@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "voices-beyond-the-smoke",
+            "status": "finished",
+            "title": "I Hear a Voice Through the Smoke",
+            "type": "manga",
+            "url": "/title/41vzk-voices-beyond-the-smoke",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1798091159,
+            "content_rating": "safe",
+            "id": "022wr",
+            "latest_chapter": 12,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/e/6b/e6b361e961e88d096aade39f42aeaba9.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/e/6b/e6b361e961e88d096aade39f42aeaba9@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/e/6b/e6b361e961e88d096aade39f42aeaba9@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 2,
+            "slug": "deltora-questt",
+            "status": "finished",
+            "title": "Deltora Quest",
+            "type": "manga",
+            "url": "/title/022wr-deltora-questt",
+            "year": 2005
+          },
+          {
+            "chapter_updated_at": 1798090808,
+            "content_rating": "safe",
+            "id": "6w60z",
+            "latest_chapter": 50.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/0e/20e0ef35ed1e618b58d8dea0dd8ee5b2.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/0e/20e0ef35ed1e618b58d8dea0dd8ee5b2@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/0e/20e0ef35ed1e618b58d8dea0dd8ee5b2@100.webp"
+            },
+            "rank": 5776,
+            "rated_avg": 7.52,
+            "slug": "miyu-chan-wa-zutto-tomodachi",
+            "status": "finished",
+            "title": "Miyu-chan Will Always Be Your Friend",
+            "type": "manga",
+            "url": "/title/6w60z-miyu-chan-wa-zutto-tomodachi",
+            "year": 2024
+          },
+          {
+            "chapter_updated_at": 1798088400,
+            "content_rating": "safe",
+            "id": "7o08",
+            "latest_chapter": 7,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/9/c7/9c7dd2e42aafd710b252dc59a0359969.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/9/c7/9c7dd2e42aafd710b252dc59a0359969@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/9/c7/9c7dd2e42aafd710b252dc59a0359969@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "manga-de-wakaru-denkii",
+            "status": "finished",
+            "title": "The Manga Guide To Electricity",
+            "type": "manga",
+            "url": "/title/7o08-manga-de-wakaru-denkii",
+            "year": 2006
+          },
+          {
+            "chapter_updated_at": 1798085112,
+            "content_rating": "safe",
+            "id": "z1l7w",
+            "latest_chapter": 18.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/6f/d6f05e798f9aaa9a24a18110e554c67e.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/6f/d6f05e798f9aaa9a24a18110e554c67e@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/6f/d6f05e798f9aaa9a24a18110e554c67e@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "judoss",
+            "status": "finished",
+            "title": "Judos",
+            "type": "manga",
+            "url": "/title/z1l7w-judoss",
+            "year": 2014
+          },
+          {
+            "chapter_updated_at": 1798084800,
+            "content_rating": "pornographic",
+            "id": "j2w13",
+            "latest_chapter": 11,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/cb/bcb4a10a935b5de21595cd6697bfc608.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/cb/bcb4a10a935b5de21595cd6697bfc608@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/cb/bcb4a10a935b5de21595cd6697bfc608@100.webp"
+            },
+            "rank": 7209,
+            "rated_avg": 4.5,
+            "slug": "taishou-yotogi-roman-kinyoubi-no-hanayome",
+            "status": "finished",
+            "title": "Taishou Yotogi Roman: Kinyoubi no Hanayome",
+            "type": "manga",
+            "url": "/title/j2w13-taishou-yotogi-roman-kinyoubi-no-hanayome",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1798083309,
+            "content_rating": "safe",
+            "id": "zlp9p",
+            "latest_chapter": 172,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/25/62531f0723aee41ab91c04f4eede53dc.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/25/62531f0723aee41ab91c04f4eede53dc@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/25/62531f0723aee41ab91c04f4eede53dc@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9,
+            "slug": "area-888",
+            "status": "finished",
+            "title": "Area 88",
+            "type": "manga",
+            "url": "/title/zlp9p-area-888",
+            "year": 1979
+          }
+        ],
+        "meta": {
+          "has_more": true,
+          "limit": 30,
+          "page": 1
+        }
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-24T15:06:19.199Z"
+}

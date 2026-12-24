@@ -39,8 +39,9 @@ source key `mangadex.org`, which is this package's id (S9.1).
 ## What's odd
 
 - **A series is every language at once.** MangaDex keeps one title with its chapters in many languages. The
-  source reads the person's chapter languages from a setting (`languages`, English by default, as the site's
-  own "chapter languages" choice), and lists, searches and rosters ask for those alone.
+  source reads the person's chapter languages from a setting (`languages`, as the site's own "chapter
+  languages" choice; none chosen, every one), and lists, searches and rosters ask for those alone. A title
+  says which it has (`availableTranslatedLanguages`).
 - **Two kinds of id look the same.** A title and a chapter are both UUIDs. Galleries people already have are
   mostly chapters (keyed by the chapter's UUID) and some titles. `item` takes either: what was kept says
   which (today's `sourceMetadata` carries `kind`, `mangaId`, `chapterId`), and a bare id is tried as a title,
@@ -70,5 +71,6 @@ source key `mangadex.org`, which is this package's id (S9.1).
 - **Covers** are the original file at `uploads.mangadex.org/covers/{title}/{file}`.
 - **A search takes every order the site has** (thirteen, each way of seven) with every filter, all in one request; a person is
   looked up by `GET /author?name=` first (one request more), and asked as author or artist by their id.
+- **Recordings:** the scanlation groups' `contactEmail` is emptied in them; the source doesn't read it.
 - **What's left out:** the links to other sites (`attributes.links`), stats (they cost a request of their
   own), and the alternative "first volume" covers.

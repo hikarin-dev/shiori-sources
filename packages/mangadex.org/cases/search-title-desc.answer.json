@@ -73,7 +73,12 @@
       "years": {
         "start": 2020
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "vi",
+        "ar",
+        "en"
+      ]
     },
     {
       "ref": "d56cf8a6-c544-4f43-b1e5-0e449bdaae92",
@@ -145,7 +150,209 @@
         "start": 2021
       },
       "original": "zh-Hans",
+      "languages": [
+        "en"
+      ],
       "direction": "vertical"
+    },
+    {
+      "ref": "77ef86f1-6631-493c-ba9a-e7c48f8e1d99",
+      "title": {
+        "en": "Totally Captivated - Totally Spying On Them (Doujinshi)"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Totally Captivated dj - Totally Opened the Secret Doors"
+        },
+        {
+          "lang": "en",
+          "text": "Totally Captivated dj - Totally Peeking Under the Sheets"
+        }
+      ],
+      "description": {
+        "en": "2-part doujinshi about Mookyul and Ewon."
+      },
+      "cover": "https://uploads.mangadex.org/covers/77ef86f1-6631-493c-ba9a-e7c48f8e1d99/32a72908-e794-4df5-81d6-a4f9dcb3e8b2.jpg",
+      "people": [
+        {
+          "name": "Yoo Ha Jin",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "boys' love"
+        },
+        {
+          "kind": "format",
+          "name": "doujinshi"
+        }
+      ],
+      "category": "doujinshi",
+      "rating": "safe",
+      "status": "completed",
+      "original": "ko",
+      "languages": [
+        "tr"
+      ],
+      "related": [
+        {
+          "ref": "92169605-52df-4fba-8f26-395cd3302a71",
+          "relation": "prequel"
+        },
+        {
+          "ref": "b0aa274d-ae11-4451-983e-9a272b6c9f55",
+          "relation": "sequel"
+        }
+      ]
+    },
+    {
+      "ref": "55650452-4e12-4ea0-a844-ab6fa334be32",
+      "title": {
+        "ko-Latn": "Timjang-nim eun Sinhon i Pigonhada",
+        "ko": "팀장님은 신혼이 피곤하다",
+        "en": "I Spy A Married Life",
+        "zh-Hant": "組長新婚很疲憊",
+        "id": "Menjadi Pengantin Baru Itu Melelahkan",
+        "zh-Hans": "组长的新婚生活很疲惫"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "The Team Leader Is Tired of Newlyweds"
+        },
+        {
+          "lang": "en",
+          "text": "The Team Leader is Tired of Being a Newlywed"
+        }
+      ],
+      "description": {
+        "en": "What would you do if you were ordered to enter a fake marriage… with your crush? That's exactly what happened to Dodam, an agent working for the NSO, the most secretive government organization. Dodam's mission? To expose an industrial spy. But here's the twist: she has to go undercover as a newlywed with her boss and crush, Juwon Gi. Dodam is determined to accomplish her mission and win Juwon's favor along the way. Can she safely complete her mission? Or will her feelings jeopardize everything?",
+        "ko": "오늘로써 145일째, 그녀의 앳된 가슴에 불을 지른 남자가 있다. 존재만으로도 숨이 멎게 만드는 그이는 다름 아닌, 정부 산하 비밀수사기관 NSO의 특급 에이스 ‘기주원’. 동기들 사이에선 성격파탄자 취급받는 남자지만, 햇병아리 신입인 그녀 눈에는 화내는 얼굴조차 사랑스럽기만 하다. 그런 그녀에게 황금 같은 기회가 떨어졌다. 그이와 위장 부부가 되는 것도 모자라 동거까지 하게 되다니!\n목표는 뒷전, 사심만 가득한 이 비밀수사의 끝은 과연 어디일까?"
+      },
+      "cover": "https://uploads.mangadex.org/covers/55650452-4e12-4ea0-a844-ab6fa334be32/e77649e7-b8cd-40d9-be3e-3a02b6e8ee7e.jpg",
+      "people": [
+        {
+          "name": "Ganghada",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Jang Green (장그린)",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "crime"
+        },
+        {
+          "kind": "theme",
+          "name": "police"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2023
+      },
+      "original": "ko",
+      "languages": [
+        "es-419"
+      ],
+      "direction": "vertical"
+    },
+    {
+      "ref": "c9287b74-b268-4ec8-86fc-3ded2d7f9206",
+      "title": {
+        "en": "The Spy School"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Spy High School"
+        },
+        {
+          "lang": "en",
+          "text": "间谍女高"
+        },
+        {
+          "lang": "en",
+          "text": "스파이 스쿨"
+        }
+      ],
+      "description": {
+        "en": "MC's father, the principal of a mysterious high school, had to let him take over his position for some reasons. So he was transferred to this high school for girls who trained spies. Can MC be able to resist the temptation from outside and shoulder the responsibility of rectifying the messy situation?"
+      },
+      "cover": "https://uploads.mangadex.org/covers/c9287b74-b268-4ec8-86fc-3ded2d7f9206/47094150-cc30-4c1b-8d10-6e8993159103.jpg",
+      "people": [
+        {
+          "name": "海步子",
+          "roles": [
+            "story"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhua",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "original": "zh-Hans"
     },
     {
       "ref": "c9195496-7842-4ed4-a251-84a839af55e4",
@@ -218,7 +425,97 @@
         "start": 2022
       },
       "original": "ko",
+      "languages": [
+        "en",
+        "pt-BR"
+      ],
       "direction": "vertical"
+    },
+    {
+      "ref": "fbf18d0c-9997-4600-a1c6-50d7f06dd8fc",
+      "title": {
+        "ja-Latn": "Tensei Aka-chan Katy wa Chouhou Katsudou Shiteimasu",
+        "ja": "転生赤ちゃんカティは諜報活動しています",
+        "en": "Reincarnated Baby Katy Is Doing Spy Work, and Seems to Be Dotingly Loved by Her Ruthless Father"
+      },
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "転生赤ちゃんカティは諜報活動しています そして鬼畜な父に溺愛されているようです"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Tensei Aka-chan Katy wa Chouhou Katsudou Shiteimasu: Soshite Kichiku na Chichi ni Dekiai Sareteiru you desu"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Tensei Akachan Kati wa Chouhou Katsudou Shite Imasu"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Tensei Akachan Kati wa Chouhou Katsudou Shite Imasu: Soshite Kichiku na Chichi ni Dekiai Sarete Iru You desu"
+        },
+        {
+          "lang": "en",
+          "text": "Reincarnated Baby Kati Is Spying and Seems to Be Doted on by Her Cruel Father"
+        }
+      ],
+      "description": {
+        "en": "Before she knew it, Kati had been reincarnated as a baby. While she is confused by her sudden reincarnation into another world, she is taken in by Edvard, a cool and talented young prime minister. She was happy to see her handsome dad, but it was revealed that she had memories of her previous life! After learning Kati's secret, Edvard gives the baby some tough training in order to be able to use Kati's knowledge and protect Kati herself. As she continues her special training thinking, \"This devil!\" Kati begins to work as Edvard's spy...?! Move at high speed and do intelligence activities while being loved as a cute baby!",
+        "ja": "気がつくと、赤ちゃんに転生していた女子高生のカティ。突然の異世界転生で困惑しているうちに、優秀だけど冷徹な若き宰相・エドヴァルドに引き取られることに。イケメン養父に喜んだのも束の間、彼に前世の記憶持ちだとバレてしまった！以来、なぜかエドヴァルドからは、赤ちゃんにはなかなかハードな特訓を叩き込まれる。「この鬼畜！」と思いつつも訓練に励んでいると、いつしかカティはエドヴァルドの諜報員として活躍し始めて――…!?"
+      },
+      "cover": "https://uploads.mangadex.org/covers/fbf18d0c-9997-4600-a1c6-50d7f06dd8fc/eac95c74-6f61-4d50-8225-6b427a40ea0e.jpg",
+      "people": [
+        {
+          "name": "Lemon Peel",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Ikura Daifuku",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "original": "ja"
     },
     {
       "ref": "03c5eac0-c0d5-4e90-a98c-5f08ea81730b",
@@ -334,7 +631,10 @@
       "years": {
         "start": 1967
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "en"
+      ]
     },
     {
       "ref": "0ffc192d-fa0e-414e-a3c4-bc3eb9dd2d15",
@@ -388,6 +688,230 @@
         }
       ],
       "category": "doujinshi",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2022
+      },
+      "original": "ja",
+      "languages": [
+        "vi",
+        "en"
+      ],
+      "related": [
+        {
+          "ref": "6b958848-c885-4735-9201-12ee77abcb3c",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "c9179617-e493-463d-9672-c162bfacccbc",
+      "title": {
+        "en": "Such a Cute Spy",
+        "ru": "Моя крошка-шпион!",
+        "ko": "이렇게 귀여운 간첩"
+      },
+      "altTitles": [
+        {
+          "text": "Ireoke Gwiyeoun Gancheop"
+        },
+        {
+          "lang": "ko",
+          "text": "이렇게 귀여운 간첩은 어디에 신고하나요?"
+        }
+      ],
+      "description": {
+        "en": "North Korean spy Anna Rhee must seduce the South Korean math genius Donggu Park and return with him to North Korea!\n\nOfficial Korean (Lezhin)\n\nNote: Life of Ruin is a pen name of Lee Hyunmin",
+        "fr": "Un espion nord-coréen s'est infiltré en Corée du Sud pour retrouver le génie des mathématiques Donggu Park! Sa mission? Séduisez Donggu Park et ramenez-le en Corée du Nord!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/c9179617-e493-463d-9672-c162bfacccbc/e4f9252f-96f7-4b15-bda0-80ef75823d71.png",
+      "people": [
+        {
+          "name": "Lee Hyunmin (이현민)",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "JQ",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "YEO Kanghyun (여강현)",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "harem"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2017
+      },
+      "original": "ko",
+      "languages": [
+        "ru",
+        "fr",
+        "id"
+      ],
+      "direction": "vertical"
+    },
+    {
+      "ref": "beaf0940-0ab2-4b9f-9fdf-2636f8085b9e",
+      "title": {
+        "en": "Spyro the Dragon"
+      },
+      "cover": "https://uploads.mangadex.org/covers/beaf0940-0ab2-4b9f-9fdf-2636f8085b9e/a2be846d-2fc0-442d-9012-b6eecc240750.jpg",
+      "people": [
+        {
+          "name": "Harukaze Santa",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "cancelled",
+      "years": {
+        "start": 2000
+      },
+      "original": "ja"
+    },
+    {
+      "ref": "e45950fb-5e0f-4fd2-b1af-7380c7f8b735",
+      "title": {
+        "en": "SPY×FAMILY: The Official Guide—Eyes Only",
+        "ja": "SPY×FAMILY 公式ファンブック EYES ONLY"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "SPY×FAMILY: EYES ONLY"
+        },
+        {
+          "lang": "en",
+          "text": "SPY X FAMILY: EYES ONLY -OFFICIAL DATABOOK-"
+        }
+      ],
+      "description": {
+        "en": "The intimate secrets of the Forger family are revealed in this ultimate behind-the-scenes guide! Packed with character details, never-before-seen illustrations, in-depth interviews with creator Tatsuya Endo, and much more, this is a must-have for fans and collectors alike.\n\nIncludes behind-the-scenes details covering the first nine volumes of the hit manga, as well as tribute illustrations from 16 artists, including Hajime Isayama (Attack on Titan), Yuji Kaku (Hell’s Paradise: Jigokuraku), and Kazue Kato (Blue Exorcist)!",
+        "es": "Todos los secretos de nuestros queridos personajes al descubierto, con un montón de detalles, curiosidades y cosas que pasan entre bambalinas entre misión y misión. Podremos disfrutar de ilustraciones inéditas, con páginas a color y un desplegable, así como una entrevista en profundidad con el autor Tatsuya Endo e información que cubre los primeros nueve tomos de la obra.\n\nTambién incluye ilustraciones tributo de otros autores, entre los que se incluyen Hajime Isayama, autor de “Ataque a los titanes” o Kazue Kato, autor de “Blue Exorcist”, ¡y muchas cosas más!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/e45950fb-5e0f-4fd2-b1af-7380c7f8b735/6d891af8-f298-4b30-b51a-ac7eb8135998.jpg",
+      "people": [
+        {
+          "name": "Endou Tatsuya",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "animals"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "martial arts"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "theme",
+          "name": "police"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        }
+      ],
+      "category": "manga",
       "rating": "safe",
       "status": "completed",
       "years": {
@@ -523,6 +1047,29 @@
         "start": 2019
       },
       "original": "ja",
+      "languages": [
+        "pt-BR",
+        "vi",
+        "ru",
+        "es-419",
+        "cs",
+        "tr",
+        "fr",
+        "en",
+        "es",
+        "it",
+        "ar",
+        "zh-Hant",
+        "kk",
+        "de",
+        "th",
+        "id",
+        "uk",
+        "hu",
+        "lt",
+        "hi",
+        "ne"
+      ],
       "related": [
         {
           "ref": "004ae1de-8a05-494b-b8ff-2f3e0ef4ea89",
@@ -575,6 +1122,83 @@
       ]
     },
     {
+      "ref": "efbd7ba4-c65b-49ca-873a-f8fcbdd8a7d3",
+      "title": {
+        "ja-Latn": "Spy x Family: Anya x Damian (OTP cut scene)",
+        "vi": "Spy x Family: Anya x Damian (OTP cut scene)"
+      },
+      "description": {
+        "vi": "SPY x FAMILY: Anya và Damian. Những cảnh cut của OTP AnDa trong manga."
+      },
+      "cover": "https://uploads.mangadex.org/covers/efbd7ba4-c65b-49ca-873a-f8fcbdd8a7d3/94229590-5f15-4f3c-8be2-006a1f40428c.jpg",
+      "people": [
+        {
+          "name": "Endou Tatsuya",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "animals"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "martial arts"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "theme",
+          "name": "police"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "original": "ja",
+      "languages": [
+        "vi"
+      ]
+    },
+    {
       "ref": "f76a2f73-6f9c-4c23-85f1-4a59505615f4",
       "title": {
         "en": "Spy x Family — Utatane Loid-san (Doujinshi)",
@@ -617,6 +1241,10 @@
       "rating": "safe",
       "status": "completed",
       "original": "ja",
+      "languages": [
+        "en",
+        "ru"
+      ],
       "related": [
         {
           "ref": "6b958848-c885-4735-9201-12ee77abcb3c",
@@ -670,6 +1298,10 @@
       "rating": "safe",
       "status": "completed",
       "original": "ja",
+      "languages": [
+        "ru",
+        "en"
+      ],
       "related": [
         {
           "ref": "6b958848-c885-4735-9201-12ee77abcb3c",
@@ -727,6 +1359,12 @@
       "rating": "safe",
       "status": "ongoing",
       "original": "ja",
+      "languages": [
+        "uk",
+        "id",
+        "pt-BR",
+        "en"
+      ],
       "related": [
         {
           "ref": "6b958848-c885-4735-9201-12ee77abcb3c",
@@ -791,6 +1429,10 @@
         "start": 2022
       },
       "original": "ja",
+      "languages": [
+        "vi",
+        "en"
+      ],
       "related": [
         {
           "ref": "978b81a4-7abf-42c6-a3a9-a8d7392ee2de",
@@ -799,22 +1441,22 @@
       ]
     },
     {
-      "ref": "978b81a4-7abf-42c6-a3a9-a8d7392ee2de",
+      "ref": "b1ab1881-ffa6-40bd-8645-d1b38e03ff33",
       "title": {
-        "ja-Latn": "Spy Kyoushitsu",
-        "ja": "スパイ教室",
-        "en": "Spy Classroom"
+        "ja-Latn": "Spy Kyoushitsu 3-bu: Bouga",
+        "ja": "スパイ教室 3部 忘我",
+        "en": "Spy Classroom 3rd Period - Forgetter"
       },
       "altTitles": [
         {
           "lang": "en",
-          "text": "Spy Room"
+          "text": "Spy Classroom Part 3: Bouga"
         }
       ],
       "description": {
-        "en": "In a world torn apart by war and ruled by intelligence, Lily-code name Flower Garden-is determined to become a master spy and help bring peace to the nation. So, when she’s offered to join an elite squad that takes on Impossible Missions with 90 percent mortality rates, she’s ecstatic…until she finds out that said “elite squad” is made up entirely of spy academy washouts, like her. But each and every one of them has the potential to change the world, and under the tutelage of master spy Klaus, it’s time for them to bloom!\n\nOfficial Light Novel Translation by Yen Press"
+        "en": "A clue from Forgetter’s mysterious past?!Thea—code name Dreamspeaker—is dead set on proving why she’s the team leader, but even with her powers, she can’t get through to everyone. So when a squad mission with Monika, Erna, and Annette ends in success and a miraculous run-in with a down-on-her-luck woman claiming to be Annette’s mother, Thea’s hopes are buoyed. Maybe some extracurricular adventures to help Forgetter recall her past will pay dividends for the team! Or maybe four young spies are in way over their heads…"
       },
-      "cover": "https://uploads.mangadex.org/covers/978b81a4-7abf-42c6-a3a9-a8d7392ee2de/cd358688-9b66-4dfb-aa40-ce309f636f67.jpg",
+      "cover": "https://uploads.mangadex.org/covers/b1ab1881-ffa6-40bd-8645-d1b38e03ff33/9b5eb6ed-bed5-449b-954a-d80b6b68eb79.jpg",
       "people": [
         {
           "name": "Takemachi",
@@ -836,10 +1478,6 @@
         },
         {
           "kind": "genre",
-          "name": "psychological"
-        },
-        {
-          "kind": "genre",
           "name": "comedy"
         },
         {
@@ -847,109 +1485,16 @@
           "name": "crime"
         },
         {
-          "kind": "theme",
-          "name": "mafia"
-        },
-        {
-          "kind": "theme",
-          "name": "military"
+          "kind": "genre",
+          "name": "drama"
         },
         {
           "kind": "genre",
           "name": "fantasy"
         },
         {
-          "kind": "theme",
-          "name": "delinquents"
-        },
-        {
-          "kind": "genre",
-          "name": "mystery"
-        },
-        {
           "kind": "format",
           "name": "adaptation"
-        },
-        {
-          "kind": "demographic",
-          "name": "shounen"
-        }
-      ],
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2020
-      },
-      "original": "ja",
-      "related": [
-        {
-          "ref": "c93bef69-d5ca-4df1-ae0f-b8bf1bce4c38",
-          "relation": "other"
-        },
-        {
-          "ref": "e6a09af6-78ef-4f9f-a572-e40c2be4cf12",
-          "relation": "sequel"
-        }
-      ]
-    },
-    {
-      "ref": "6283716b-ce86-4905-b037-720489f750aa",
-      "title": {
-        "en": "Spy Game A.D. 1600",
-        "ja": "スパイゲームA.D.1600",
-        "ja-Latn": "supai gе̄mu A.D.1600"
-      },
-      "description": {
-        "en": "A battle between modern-day spies and Edo Period shinobi begins!\n\"Predator\" is an intelligence agency organized in modern Japan.\nIchinami and Sankai, members of the organization, are ordered to retrieve a small nuclear weapon. However, during their mission, they're suddenly enveloped in a blinding light.\nThe next thing they know, they find themselves in a completely different landscape than the one they were in before. It's the Edo Period. The two of them had traveled back in time with a small core!\nThe person behind the time slip was Ieyasu Tokugawa. He was planning to conquer the world and obtain the small core. This is where the story begins.\nA battle between modern Japanese spies and a ninja army led by Ieyasu's vassal, Hattori Hanzo. Don't miss this covert battle that transcends time and space!\n(Source: Amazon Japan)",
-        "ja": "現代日本のスパイが江戸時代にタイムスリップ！\n核爆弾を巡って、徳川家康＆服部半蔵との熾烈な戦いが幕を開ける――。"
-      },
-      "cover": "https://uploads.mangadex.org/covers/6283716b-ce86-4905-b037-720489f750aa/413eba01-305a-445c-b86d-33609830befd.jpg",
-      "people": [
-        {
-          "name": "Kiyoshi Katoh",
-          "roles": [
-            "story",
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "name": "sci-fi"
-        },
-        {
-          "kind": "theme",
-          "name": "time travel"
-        },
-        {
-          "kind": "genre",
-          "name": "historical"
-        },
-        {
-          "kind": "genre",
-          "name": "action"
-        },
-        {
-          "kind": "theme",
-          "name": "ninja"
-        },
-        {
-          "kind": "genre",
-          "name": "crime"
-        },
-        {
-          "kind": "tag",
-          "name": "sexual violence"
-        },
-        {
-          "kind": "tag",
-          "name": "gore"
-        },
-        {
-          "kind": "genre",
-          "name": "drama"
         },
         {
           "kind": "demographic",
@@ -957,57 +1502,6 @@
         }
       ],
       "category": "manga",
-      "rating": "erotica",
-      "status": "completed",
-      "years": {
-        "start": 2022
-      },
-      "original": "ja"
-    },
-    {
-      "ref": "41a0cb7f-3c25-4b40-89b9-ca68447c2ad3",
-      "title": {
-        "ja-Latn": "Shishunki Bakuhatsu Damianya to Foojaa Fusai (Doujinshi)",
-        "ja": "思春期爆発ダミアニャとフォージャー夫妻",
-        "pt-BR": "Explosão adolescente Damianya e Mrs. Forger",
-        "en": "May There Be a Prom at Eden!"
-      },
-      "altTitles": [
-        {
-          "lang": "en",
-          "text": "SPY×FAMILY - Damian's and Anya's Teenage Glow-up and the Forger Couple (Doujinshi)"
-        }
-      ],
-      "description": {
-        "en": "As prom draws near, Damian embarks on his most perilous operation yet, asking Anya's parents for permission to take Anya with him to prom.",
-        "ja": "イーデンにプロムありますように！",
-        "pt-BR": "Que o Éden tenha um baile!"
-      },
-      "cover": "https://uploads.mangadex.org/covers/41a0cb7f-3c25-4b40-89b9-ca68447c2ad3/b69525d0-bfee-485d-a6bc-35e0aa664e76.jpg",
-      "people": [
-        {
-          "name": "Retona",
-          "roles": [
-            "story",
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "format",
-          "name": "oneshot"
-        },
-        {
-          "kind": "genre",
-          "name": "romance"
-        },
-        {
-          "kind": "format",
-          "name": "doujinshi"
-        }
-      ],
-      "category": "doujinshi",
       "rating": "safe",
       "status": "completed",
       "years": {
@@ -1016,40 +1510,37 @@
       "original": "ja",
       "related": [
         {
-          "ref": "6b958848-c885-4735-9201-12ee77abcb3c",
-          "relation": "other"
+          "ref": "e6a09af6-78ef-4f9f-a572-e40c2be4cf12",
+          "relation": "prequel"
         }
       ]
     },
     {
-      "ref": "a4e50325-1fa4-4906-a0a6-4ea4ee6c399f",
+      "ref": "e6a09af6-78ef-4f9f-a572-e40c2be4cf12",
       "title": {
-        "ja-Latn": "Shinigami Shoujo wa Kage kara Oshi wo Nagametai - Akuyaku ni TS Tensei Shita kedo, Kossori Gensaku Chara wo Kansatsu Shi ni Ikimasu!",
-        "ja": "死神少女は陰から推しを眺めたい ─悪役にTS転生したけど、こっそり原作キャラを観察しに行きます！─",
-        "en": "A Grim Reaper Girl Wants to Admire Her Faves from the Shadows: Reincarnated as a Female Villain, I will Spy on the Main Characters!",
-        "zh-Hans": "死神少女只想磕CP"
+        "ja-Latn": "Spy Kyoushitsu 2-bu: Mana Musume",
+        "ja": "スパイ教室 2部 愛娘",
+        "en": "Spy Classroom 2nd Period: Daughter Dearest"
       },
       "altTitles": [
         {
-          "lang": "ja-Latn",
-          "text": "Shinigami Shoujo wa Kage kara Oshi o Nagametai - Akuyaku ni TS Tensei Shita kedo, Kossori Gensaku Chara o Kansatsu Shi ni Ikimasu!"
+          "lang": "en",
+          "text": "Spy Classroom Part 2: Beloved Daughter"
         }
       ],
       "description": {
-        "en": "After dying alone in a hospital room in modern-day Japan, a man was reincarnated as Bloom, a girl from the manga \"Souls Light Nobly,\" known for its depressing plot twists. By wielding the power of the Grim Reaper, Bloom would eventually become captivated by death and choose to die voluntarily and yet...\n\n\"There's no way I, who've already died once, could be captivated by death.\"\n\nWith her experience of death allowing her to wield the powers of the Grim Reaper without risk, Bloom trembled with joy.\n\n\"With this power... I can admire my favorite OTP to my heart’s content!\"\n\nUnfazed by the Grim Reaper's confusion—Eh, what's an OTP...?",
-        "ja": "現代日本のとある病室で孤独に死んだ男は、鬱展開で有名な漫画「Souls light nobly」に登場する少女・ブルームとして転生した。ブルームというキャラクターは死神の力を操ることでやがて死に魅入られ、ついには自ら死を選ぶはずだが──。\n\n「一度死んだことのある俺が死に魅入られるわけがない」\n\n死を経験したことで、ノーリスクで死神の力を扱えることになったブルームは歓喜に震えた。\n\n「この力があれば――存分に推しカプを眺めることができる！！」\n\n（え、推しカプ……？)という死神の戸惑いをよそに、チート能力を活用したブルームの推しキャラ観察の日々が始まる！",
-        "zh-Hans": "现代日本某间病房内，一名男子孤独离世。\n然而他竟转生到了那部以“致郁”闻名的漫画《Souls light nobly》中，成为了少女布露姆。\n按原定命运，掌握死神之力的布露姆终将被死亡诱惑，亲手结束自己的生命——\n可这一次，剧本变了。\n“我已经死过一次了，不可能会被死亡诱惑”\n正是因为经历过死亡，让她得以无风险掌控这份力量。布露姆兴奋得浑身颤抖：\n“就用这死神的力量——尽情地观察我推的CP！！”\n（呃，她在说什么……？）\n在死神的懵逼注视下，布露姆利用外挂能力，开启了她的原作角色观察日记！"
+        "en": "With the killer virus successfully retrieved from the Galgad Empire, the girls are ready to go on even more missions! The only problem is…Klaus refuses to take them on any! Can these fledgling spies prove their skills once again and face the new evil lurking in the shadows…?"
       },
-      "cover": "https://uploads.mangadex.org/covers/a4e50325-1fa4-4906-a0a6-4ea4ee6c399f/8aadb944-d10a-4e81-9036-1fea4e1d4b3d.jpg",
+      "cover": "https://uploads.mangadex.org/covers/e6a09af6-78ef-4f9f-a572-e40c2be4cf12/2ce218cf-2b80-4250-b726-d2abbfcb7315.jpg",
       "people": [
         {
-          "name": "Kiyuu Hajitani",
+          "name": "Takemachi",
           "roles": [
             "story"
           ]
         },
         {
-          "name": "Tamaki Mitsune",
+          "name": "Benishake",
           "roles": [
             "art"
           ]
@@ -1057,12 +1548,8 @@
       ],
       "tags": [
         {
-          "kind": "theme",
-          "name": "reincarnation"
-        },
-        {
-          "kind": "theme",
-          "name": "genderswap"
+          "kind": "genre",
+          "name": "action"
         },
         {
           "kind": "genre",
@@ -1074,19 +1561,11 @@
         },
         {
           "kind": "genre",
-          "name": "adventure"
-        },
-        {
-          "kind": "theme",
-          "name": "magic"
+          "name": "crime"
         },
         {
           "kind": "genre",
-          "name": "girls' love"
-        },
-        {
-          "kind": "genre",
-          "name": "isekai"
+          "name": "drama"
         },
         {
           "kind": "genre",
@@ -1098,385 +1577,24 @@
         },
         {
           "kind": "demographic",
-          "name": "shounen"
-        }
-      ],
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2026
-      },
-      "original": "ja"
-    },
-    {
-      "ref": "ce5f34bf-385f-46f9-a04a-c3869715626d",
-      "title": {
-        "en": "Release The Spyce: The Secret Mission",
-        "ja": "RELEASE THE SPYCE ないしょのミション",
-        "ja-Latn": "Release the Spyce: Naisho no Mission"
-      },
-      "description": {
-        "en": "The series is about a girl named Momo who attends high school at the city of Sorasaki. However, she is secretly a member of Tsukikage, an intelligence agency that protects people. As a new member of the agency, she works alongside her colleagues including her senior Yuki and friends. Together, they work to establish peace in the city."
-      },
-      "cover": "https://uploads.mangadex.org/covers/ce5f34bf-385f-46f9-a04a-c3869715626d/ac720808-4c18-413c-94e3-448c75c4b8fc.jpg",
-      "people": [
-        {
-          "name": "Takahiro",
-          "roles": [
-            "story"
-          ]
-        },
-        {
-          "name": "Mitsuki Meia",
-          "roles": [
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "name": "sci-fi"
-        },
-        {
-          "kind": "genre",
-          "name": "action"
-        },
-        {
-          "kind": "theme",
-          "name": "ninja"
-        },
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "format",
-          "name": "anthology"
-        },
-        {
-          "kind": "genre",
-          "name": "drama"
-        },
-        {
-          "kind": "theme",
-          "name": "school life"
-        },
-        {
-          "kind": "genre",
-          "name": "fantasy"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
+          "name": "seinen"
         }
       ],
       "category": "manga",
       "rating": "safe",
       "status": "completed",
       "years": {
-        "start": 2018
+        "start": 2022
       },
       "original": "ja",
       "related": [
         {
-          "ref": "fdde691d-f8fe-494d-987e-9134cfdef314",
-          "relation": "other"
-        }
-      ]
-    },
-    {
-      "ref": "fdde691d-f8fe-494d-987e-9134cfdef314",
-      "title": {
-        "en": "Release the Spyce Secret Fragrance"
-      },
-      "description": {
-        "en": "Compilation of the 1 Komas in the Release the Spyce Secret Fragrance Game"
-      },
-      "cover": "https://uploads.mangadex.org/covers/fdde691d-f8fe-494d-987e-9134cfdef314/6af5ef2d-3406-4255-9175-878d3004ee0d.png",
-      "people": [
-        {
-          "name": "Someone Fill",
-          "roles": [
-            "story",
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "name": "action"
-        },
-        {
-          "kind": "genre",
-          "name": "romance"
-        },
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "genre",
-          "name": "adventure"
-        },
-        {
-          "kind": "theme",
-          "name": "harem"
-        },
-        {
-          "kind": "format",
-          "name": "4-koma"
-        },
-        {
-          "kind": "genre",
-          "name": "drama"
-        },
-        {
-          "kind": "theme",
-          "name": "school life"
-        },
-        {
-          "kind": "format",
-          "name": "web comic"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
-        },
-        {
-          "kind": "genre",
-          "name": "mystery"
-        }
-      ],
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "original": "ja",
-      "related": [
-        {
-          "ref": "ce5f34bf-385f-46f9-a04a-c3869715626d",
-          "relation": "other"
-        }
-      ]
-    },
-    {
-      "ref": "95fbe942-5e79-49dc-a4f0-7cd4547e0d3f",
-      "title": {
-        "en": "Ouji ga Aishita Spy",
-        "ja": "王子が愛したスパイ"
-      },
-      "description": {
-        "en": "Set a couple of years after the ending of Breakfast Club:\nHiroki and Miki have settled down in their respective career paths - now a successful programmer and a researcher - when Hiroki suddenly decides that he wants to open a detective agency with the help of Matsumoto and Iizuka. How will this self-proclaimed family business go?"
-      },
-      "cover": "https://uploads.mangadex.org/covers/95fbe942-5e79-49dc-a4f0-7cd4547e0d3f/d6d9724f-14bc-4244-906f-a21424a393fe.jpg",
-      "people": [
-        {
-          "name": "Takaido Akemi",
-          "roles": [
-            "story",
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "name": "romance"
-        },
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "genre",
-          "name": "boys' love"
-        },
-        {
-          "kind": "genre",
-          "name": "drama"
-        }
-      ],
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2009
-      },
-      "original": "ja",
-      "related": [
-        {
-          "ref": "ecd8da01-f569-4f04-b8f7-72c576457865",
+          "ref": "978b81a4-7abf-42c6-a3a9-a8d7392ee2de",
           "relation": "prequel"
-        }
-      ]
-    },
-    {
-      "ref": "95940960-764c-4e09-a294-e08d5dd2c386",
-      "title": {
-        "en": "I'm Not Spy",
-        "ko": "아임 낫 스파이"
-      },
-      "description": {
-        "en": "Mia’s dream was to become the perfect wife but when that dream was about to come true… she meets and swaps bodies with a SPY. Now Mia is trapped in a man’s body and on top of that he is the legendary Ice Cold SPY who has extraordinary powers!"
-      },
-      "cover": "https://uploads.mangadex.org/covers/95940960-764c-4e09-a294-e08d5dd2c386/44673b49-129a-4d5a-83b4-8d14fc14bee4.jpg",
-      "people": [
-        {
-          "name": "Kim Gi Hwa",
-          "roles": [
-            "story"
-          ]
         },
         {
-          "name": "Jang Yu Ra",
-          "roles": [
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "theme",
-          "name": "genderswap"
-        },
-        {
-          "kind": "format",
-          "name": "long strip"
-        },
-        {
-          "kind": "genre",
-          "name": "romance"
-        },
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
-        },
-        {
-          "kind": "theme",
-          "name": "supernatural"
-        },
-        {
-          "kind": "demographic",
-          "name": "shoujo"
-        }
-      ],
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2009
-      },
-      "original": "ko",
-      "direction": "vertical"
-    },
-    {
-      "ref": "8ff5119a-1bd4-4f07-a34c-5a891356e009",
-      "title": {
-        "en": "I Spy",
-        "ja": "アイスパイ"
-      },
-      "altTitles": [
-        {
-          "lang": "ja",
-          "text": "Ai Supai"
-        }
-      ],
-      "description": {
-        "en": "The one-shot was originally published in the February 2018 issue of Jump SQ on February 2, 2018. The one-shot was later reprinted in Shōnen Jump+ on November 29, 2021, in place of a normal SPY x FAMILY chapter, with extra content describing its connection to the manga series."
-      },
-      "cover": "https://uploads.mangadex.org/covers/8ff5119a-1bd4-4f07-a34c-5a891356e009/cb06bf09-f9b8-4f7e-b8c2-cc95b3f6bcd5.jpg",
-      "people": [
-        {
-          "name": "Endou Tatsuya",
-          "roles": [
-            "story",
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "format",
-          "name": "oneshot"
-        },
-        {
-          "kind": "genre",
-          "name": "action"
-        },
-        {
-          "kind": "genre",
-          "name": "romance"
-        },
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "demographic",
-          "name": "shounen"
-        }
-      ],
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "original": "ja"
-    },
-    {
-      "ref": "a0e26e39-45ab-4f1c-95d8-fc2d3bcfd20c",
-      "title": {
-        "ja-Latn": "Hiru wa Baito Leader, Yoru wa Spy no Oji-san ga JK ni Utagawareru Hanashi",
-        "ja": "昼はバイトリーダー、夜はスパイのおじさんがJKに疑われる話",
-        "en": "A Story About a Part-Time Leader During the Day and Spy at Night, Suspected by a JK"
-      },
-      "description": {
-        "en": "It's a story about a part-time leader of a convenience store during the day and spy at night, suspected by the JK who works with him... or at least, that's what he mistakenly believes.",
-        "ja": "バイト先のJKは正体に気づいているのか！？それとも…？すれ違い？"
-      },
-      "cover": "https://uploads.mangadex.org/covers/a0e26e39-45ab-4f1c-95d8-fc2d3bcfd20c/52c9b709-e5cc-41e0-8db4-c8f512c83e27.png",
-      "people": [
-        {
-          "name": "Norishiro-chan",
-          "roles": [
-            "story",
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "name": "romance"
-        },
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "format",
-          "name": "web comic"
-        },
-        {
-          "kind": "demographic",
-          "name": "shounen"
-        }
-      ],
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2021
-      },
-      "original": "ja",
-      "related": [
-        {
-          "ref": "daacf2f2-2747-48a5-90c1-e7d7756103e8",
-          "relation": "other"
+          "ref": "b1ab1881-ffa6-40bd-8645-d1b38e03ff33",
+          "relation": "sequel"
         }
       ]
     }

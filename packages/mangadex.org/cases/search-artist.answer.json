@@ -122,6 +122,29 @@
         "start": 2019
       },
       "original": "ja",
+      "languages": [
+        "pt-BR",
+        "vi",
+        "ru",
+        "es-419",
+        "cs",
+        "tr",
+        "fr",
+        "en",
+        "es",
+        "it",
+        "ar",
+        "zh-Hant",
+        "kk",
+        "de",
+        "th",
+        "id",
+        "uk",
+        "hu",
+        "lt",
+        "hi",
+        "ne"
+      ],
       "related": [
         {
           "ref": "004ae1de-8a05-494b-b8ff-2f3e0ef4ea89",
@@ -248,7 +271,17 @@
       "years": {
         "start": 2017
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "uk",
+        "vi",
+        "en",
+        "ru",
+        "th",
+        "fr",
+        "pt-BR",
+        "es-419"
+      ]
     },
     {
       "ref": "bf3632ec-b1c7-45f8-a479-f6ff7627d120",
@@ -320,7 +353,177 @@
       "years": {
         "start": 2014
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "tr",
+        "en",
+        "he",
+        "fr",
+        "zh-Hant",
+        "de",
+        "it",
+        "pt-BR",
+        "id"
+      ]
+    },
+    {
+      "ref": "76eb5273-5869-4f5a-8b43-853f55efd6cd",
+      "title": {
+        "en": "Spy × Family (Official Colored)",
+        "ja": "SPY×FAMILY カラー版"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Spy × Family - Digital Colored Comics"
+        },
+        {
+          "lang": "en",
+          "text": "Spy x Family (Official Colored)"
+        },
+        {
+          "lang": "en",
+          "text": "Spy x Family - Digital Colored Comics"
+        },
+        {
+          "lang": "ja",
+          "text": "SPY×FAMILY"
+        }
+      ],
+      "description": {
+        "en": "An action-packed comedy about a fake family that includes a spy, an assassin and a telepath!\n\nMaster spy Twilight is the best at what he does when it comes to going undercover on dangerous missions in the name of a better world. But when he receives the ultimate impossible assignment—get married and have a kid—he may finally be in over his head!",
+        "pt-BR": "O mestre espião de codinome \"Twilight\" passou seus dias em missões secretas, tudo pelo sonho de um mundo melhor. Mas um dia, ele recebe uma nova ordem particularmente difícil da central de comando. Para sua missão, ele deve formar uma família temporária e começar uma nova vida!?"
+      },
+      "cover": "https://uploads.mangadex.org/covers/76eb5273-5869-4f5a-8b43-853f55efd6cd/c6279b54-0830-4f3c-b8d7-b337c972ea14.jpg",
+      "people": [
+        {
+          "name": "Endou Tatsuya",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "format",
+          "name": "official colored"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2021
+      },
+      "original": "ja",
+      "languages": [
+        "pt-BR",
+        "tr"
+      ],
+      "related": [
+        {
+          "ref": "6b958848-c885-4735-9201-12ee77abcb3c",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "efbd7ba4-c65b-49ca-873a-f8fcbdd8a7d3",
+      "title": {
+        "ja-Latn": "Spy x Family: Anya x Damian (OTP cut scene)",
+        "vi": "Spy x Family: Anya x Damian (OTP cut scene)"
+      },
+      "description": {
+        "vi": "SPY x FAMILY: Anya và Damian. Những cảnh cut của OTP AnDa trong manga."
+      },
+      "cover": "https://uploads.mangadex.org/covers/efbd7ba4-c65b-49ca-873a-f8fcbdd8a7d3/94229590-5f15-4f3c-8be2-006a1f40428c.jpg",
+      "people": [
+        {
+          "name": "Endou Tatsuya",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "animals"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "martial arts"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "theme",
+          "name": "police"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "original": "ja",
+      "languages": [
+        "vi"
+      ]
     },
     {
       "ref": "8ff5119a-1bd4-4f07-a34c-5a891356e009",
@@ -372,7 +575,477 @@
       "category": "manga",
       "rating": "safe",
       "status": "completed",
+      "original": "ja",
+      "languages": [
+        "pt-BR",
+        "ru",
+        "es-419",
+        "id",
+        "en",
+        "th"
+      ]
+    },
+    {
+      "ref": "1ad1fffa-1c26-4f94-b77b-febb5b3efcde",
+      "title": {
+        "ja-Latn": "Shuueisha-ban: Gakushuu Manga: Sekai no Rekishi",
+        "ja": "集英社版 学習まんが 世界の歴史",
+        "en": "Shuueisha Edition: Educational Comic: World History",
+        "es": "Shueisha Manga Educacional: Historial Mundial"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Shueisha Educational Manga: World History"
+        }
+      ],
+      "description": {
+        "en": "History is a story.\nShuueisha Edition: Educational Comics make it fun and easy to understand!\nA definitive edition complying with the latest educational standards, this is the newest manga for learning history!\nContent:\nVolume 1: Orient and Mediterranean Civilizations: Egypt, Mesopotamia, Greece\nCover Illustration: Hara Yasuhisa\nComic: Kikuchi Akio\nScript: Kondou Takashi\nSupervision: Takai Keisuke\n\nVolume 2: Beginning of Chinese Civilization and the Chinese Empire: Yellow River Civilization to Tang Dynasty\nCover Illustration: Asada Hiroyuki\nComic: Azuma Sonoko\nScript: Akagi Takatoshi\nSupervision: Sugiyama Kiyohiko\n\nVolume 3: The Glory of the Great Roman Empire: Ancient Rome and Byzantium\nCover Illustration: Horikoshi Kouhei\nComic: Kondou Takashi\nScript: Kondou Takashi\nSupervision: Tanaka Hajime\n\nVolume 4: Islamic World and India: Rise and Fall of Dynasties and Religions:\nCover Illustration: Morimoto Kozueko\nComic: Yoshida Kenji\nScript: Higashi Taeko, Kazeno Ryouichi, Komae Ryou\nSupervision: Kouno Taisuke\n\nVolume 5: Development of Christianity and Europe: Medieval Europe\nCover Illustration: Tabata Yuuki\nComic: Kondou Takashi\nScript: Kondou Takashi\nSupervision: Katou Makoto\n\nVolume 6: Mongols and East Asia: Song dynasty to early Qing dynasty and Korea\nCover Illustration: Kuramochi Fusako\nComic: Aoki Tetsuo\nScript: Komae Ryou\nSupervision: Sugiyama Kiyohiko\n\nVolume 7: Renaissance and Reformation: Modern Europe\nCover Illustration: Demizu Posuka\nComic: Noma Yotarou\nScript: Ikuta Tadashi\nSupervision: Kimizuka Naotaka\n\nVolume 8: European Sovereign States: Absolute Monarchy and Enlightenment Despotism\nCover Illustration: Sakisaka Io\nComic: Ootsuki Belluno\nScript: Ikuta Tadashi, Ishikawa Kenji\nSupervision: Kimizuka Naotaka\n\nVolume 9: Industrial Revolution and American Independence: Beginning of Capitalism\nCover Illustration: Miyoshi Hikaru\nComic: Yasaka Takanori\nScript: Wada Natsuko\nSupervision: Kimizuka Naotaka\n\nVolume 10: French Revolution and the road to nation-state: Awakening of freedom, human rights, and independence\nCover Illustration: Araki Hirohiko\nComic: Toriru (Trill)\nScript: Takayama Chiaki\nSupervision: Kimizuka Naotaka\n\nVolume 11: Progress of Modernization and Imperialism: Powers and Colonial Expansion\nCover Illustration: Matsui Yuusei\nComic: Satta Naoto\nScript: Shibata Yoneo\nSupervision: Kimizuka Naotaka\n\nVolume 12: Opium War and Xinhai Revolution: From Late Qing Dynasty to Republic of China\nCover Illustration: Morita Masanori\nComic: Usui Tomomi\nScript: Komae Ryou\nSupervision: Sugiyama Kiyohiko\n\nVolume 13: WWI and Russian Revolution: From Total War to International Cooperation\nCover Illustration: Noda Satoru\nComic: Takeda Shuuji\nScript: Shibata Yoneo\nSupervision: Ookubo Akira\n\nVolume 14: Mass Political Participation and Great Depression: Prosperity and Turmoil during Interwar Period\nCover Illustration: Sakamoto Shin'ichi\nComic: Takeda Shuuji\nScript: Shibata Yoneo\nSupervision: Itabashi Takumi\n\nVolume 15: WWII and United Nations: Greatest Sacrifice in Human History\nCover Illustration: Endou Tatsuya\nComic: Juujou Aki\nScript: Shibata Yoneo\nSupervision: Miyashita Yuuichirou\n\nVolume 16: Cold War and East-West Conflict: Two Superpowers and a Third Force\nCover Illustration: Sakamoto Shin'ichi\nComic: Kagano Mihachi\nScript: Nabeta Yoshio\nSupervision: Hosoya Yuuichi\n\nVolume 17: A Multipolar World: Asia, Europe, Middle East and Africa\nCover Illustration: Yamazaki Mari\nComic: Sakaki Yuuka\nScript: Nabeta Yoshio\nSupervision: Hosoya Yuuichi\n\nVolume 18: Globalization Progress: 21st Century Challenges\nCover Illustration: Demizu Posuka\nComic: RICCA\nScript: Nabeta Yoshio\nSupervision: Ogawa Hiroyuki\n\nNote: This is the 3rd edition of *Shuueisha Edition: Educational Comic: World History*. It is preceded by the 1986 1st edition (16 volumes) and the 2002 2nd edition (20 volumes).\n\nAdditional Buy Links:\n- Amazon: 18-Volume Set",
+        "es": "La historia es un relato.\n¡Manga Shueisha la hace divertida y fácil de entender!\nUna edición definitiva que cumple con el último programa de estudios, ¡este es el manga más novedoso para aprender historia!\nContenido:\nVolumen 1: Oriente y Civilizaciones Mediterráneas: Egipto, Mesopotamia, Grecia\nPortada: Yasuhisa Hara\nIlustración: Akio Kikuchi\nHistoria: Takashi Kondo\nSupervisión: Keisuke Takai\n\nVolumen 2: Inicio de la civilización China y el Imperio Chino: Civilización del Río Amarillo a la Dinastía Tang\nPortada: Hiroyuki Asada\nArte: Sonoko Azuma\nHistoria: Takatoshi Akagi\nSupervisión: Kiyohiko Sugiyama\n\nVolumen 3: La gloria del Gran Imperio Romano: Antigua Roma y Bizancio\nPortada: Kouhei Horikoshi\nIlustración: Takashi Kondou\nHistoria: Takashi Kondou\nSupervisión: Hajime Tanaka\n\nVolumen 4: El mundo islámico y la India: Auge y declive de dinastías y religiones\nPortada: Kozueko Morimoto\nIlustración: Yoshida Kenji\nHistoria: Taeko Higashi, Ryouichi Kazeno, Ryou Komae\nSupervisión: Taisuke Kouno\n\nVolumen 5: Desarrollo del Cristianismo y Europa: Europa Medieval\nPortada: Yuki Tabata\nArte: Takashi Kondou\nHistoria: Takashi Kondou\nSupervisión: Makoto Katou\n\nVolumen 6: Los mongoles y Asia Oriental: Dinastía Song a principios de la dinastía Qing y Corea\nPortada: Fusako Kuramochi\nArte: Tetsuo Aoki\nHistoria: Ryou Komae\nSupervisión: Kiyohiko Sugiyama\n\nVolumen 7: Renacimiento y Reforma Protestante: Europa Moderna\nPortada: Posuka Demizu\nArte: Yotarou Noma\nHistoria: Tadashi Ikuta\nSupervisión: Naotaka Kimizuka\n\nVolumen 8: Estados soberanos europeos: Monarquía Absoluta y Despotismo Ilustrado\nPortada: Io Sakisaka\nArte: Ootsuki Belluno\nHistoria: Tadashi Ikuta, Kenji Ishikawa\nSupervisión: Naotaka Kimizuka\n\nVolumen 9: Revolución Industrial e Independencia Americana: Inicio del Capitalismo\nPortada: Hikaru Miyoshi\nIlustración: Takanori Yasaka\nHistoria: Wada Natsuko\nSupervisión: Naotaka Kimizuka\n\nVolumen 10: La Revolución Francesa y el camino hacia el Estado-nación: El despertar de la libertad, los derechos humanos y la independencia\nPortada: Hirohiko Araki\nArte: Toriru (Trill)\nHistoria: Chiaki Takayama\nSupervisión: Naotaka Kimizuka\n\nVolumen 11: El Progreso de la Modernización y el Imperialismo: Potencias y Expansión Colonial\nPortada: Yuusei Matsui\nArte: Naoto Satta\nHistoria: Yoneo Shibata\nSupervisión: Naotaka Kimizuka\n\nVolumen 12: La Guerra del Opio y Revolución Xinhai: De finales de la dinastía Qing a la República de China\nPortada: Masanori Morita\nIlustración: Tomomi Usui\nHistoria: Ryou Komae\nSupervisión: Kiyohiko Sugiyama\n\nVolumen 13: La Primera Guerra Mundial y la Revolución Rusa: De la guerra total a la cooperación internacional\nPortada: Satoru Noda\nArte: Shuji Takeda\nHistoria: Yoneo Shibata\nSupervisión: Akira Ookubo\n\nVolumen 14: Participación política de masas y la Gran Depresión: Prosperidad y agitación durante el periodo de entreguerras\nPortada: Shinichi Sakamoto\nArte: Shuji Takeda\nHistoria: Yoneo Shibata\nSupervisión: Takumi Itabashi\n\nVolumen 15: La Segunda Guerra Mundial y las Naciones Unidas: El mayor sacrificio en la historia de la humanidad\nPortada: Tatsuya Endo\nArte: Aki Jujou\nHistoria: Yoneo Shibata\nSupervisión: Yuichiro Miyashita\n\nVolumen 16: La Guerra Fría y Conflicto Este-Oeste: Dos superpotencias y una tercera fuerza\nPortada: Shinichi Sakamoto\nIlustración: Mihachi Kagano\nHistoria: Yoshio Nabeta\nSupervisión: Hosoya Yuuichi\n\nVolumen 17: Un mundo multipolar: Asia, Europa, Oriente Medio y África\nPortada: Mari Yamazaki\nArte: Yuuka Sakaki\nHistoria: Yoshio Nabeta\nSupervisión: Hosoya Yuuichi\n\nVolumen 18: El Progreso de la globalización: Retos del siglo XXI\nPortada: Pozuka Demisu\nArte: RICCA\nHistoria: Yoshio Nabeta\nSupervisión: Hiroyuki Ogawa",
+        "ja": "歴史(ヒストリー)は物語(ストーリー)。\n“まんがの集英社”だから、おもしろくてわかりやすい!\n最新の学習指導要領に対応した、どこよりも新しい歴史学習まんがの決定版!\n\n【各巻の内容】\n第1巻 オリエントと地中海の文明≪エジプト・メソポタミア・ギリシア≫\n第2巻 中国文明の始まりと中華帝国≪黄河文明から唐≫\n第3巻 巨大帝国ローマの栄光≪古代ローマ・ビザンツ≫\n第4巻 イスラーム世界とインド≪王朝の興亡と宗教≫\n第5巻 キリスト教とヨーロッパの発展≪中世ヨーロッパ≫\n第6巻 モンゴルと東アジア≪宋から清前期、朝鮮≫\n第7巻 ルネサンスと宗教改革≪近世ヨーロッパ≫\n第8巻 ヨーロッパの主権国家≪絶対王政と啓蒙専制君主≫\n第9巻 産業革命とアメリカの独立≪資本主義の始まり≫\n第10巻 フランス革命と国民国家への道≪自由、人権、独立への目覚め≫\n第11巻 近代化の進展と帝国主義≪列強と植民地の拡大≫\n第12巻 アヘン戦争と辛亥革命≪清後期から中華民国≫\n第13巻 第一次世界大戦とロシア革命≪総力戦から国際協調へ≫\n第14巻 大衆の政治参加と世界恐慌≪繁栄と動揺の戦間期≫\n第15巻 第二次世界大戦と国際連合≪人類史上最大の犠牲≫\n第16巻 冷戦と東西対立≪ふたつの超大国と第三勢力≫\n第17巻 多極化する世界≪アジア・ヨーロッパ・中東・アフリカ≫\n第18巻 進むグローバル化≪21世紀の課題≫"
+      },
+      "cover": "https://uploads.mangadex.org/covers/1ad1fffa-1c26-4f94-b77b-febb5b3efcde/009326fe-3fa8-42ed-a319-e9517730b638.jpg",
+      "people": [
+        {
+          "name": "Takatoshi Akagi",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Ryou Komae",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Yoshio Nabeta",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Wada Natsuko",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Kondou Takashi",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Taeko Higashi",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Ryouichi Kazeno",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Chiaki Takayama",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Ishikawa Kenji",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Nabeta Yoshio",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Ikuta Tadashi",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Yoneo Shibata",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Horikoshi Kouhei",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Akio Kikuchi",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Araki Hirohiko",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Tabata Yuuki",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Yamazaki Mari",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Juujou Aki",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Kikuchi Akio",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Usui Tomomi",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Yoshida Kenji",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Demizu Posuka",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Miyoshi Hikaru",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Sakisaka Io",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Kagano Mihachi",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Asada Hiroyuki",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Hara Yasuhisa",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Shuji Takeda",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Noma Yotarou",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Kuramochi Fusako",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Endou Tatsuya",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Noda Satoru",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Tetsuo Aoki",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "RICCA",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Sakaki Yuuka",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Matsui Yuusei",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Sakamoto Shinichi",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Morimoto Kozueko",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Morita Masanori",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Sonoko Azuma",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Ootsuki Beruno",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Naoto Satta",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Toriru (Trill)",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Yasaka Takanori",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "historical"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "format",
+          "name": "anthology"
+        },
+        {
+          "kind": "theme",
+          "name": "samurai"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "military"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2024
+      },
       "original": "ja"
+    },
+    {
+      "ref": "e45950fb-5e0f-4fd2-b1af-7380c7f8b735",
+      "title": {
+        "en": "SPY×FAMILY: The Official Guide—Eyes Only",
+        "ja": "SPY×FAMILY 公式ファンブック EYES ONLY"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "SPY×FAMILY: EYES ONLY"
+        },
+        {
+          "lang": "en",
+          "text": "SPY X FAMILY: EYES ONLY -OFFICIAL DATABOOK-"
+        }
+      ],
+      "description": {
+        "en": "The intimate secrets of the Forger family are revealed in this ultimate behind-the-scenes guide! Packed with character details, never-before-seen illustrations, in-depth interviews with creator Tatsuya Endo, and much more, this is a must-have for fans and collectors alike.\n\nIncludes behind-the-scenes details covering the first nine volumes of the hit manga, as well as tribute illustrations from 16 artists, including Hajime Isayama (Attack on Titan), Yuji Kaku (Hell’s Paradise: Jigokuraku), and Kazue Kato (Blue Exorcist)!",
+        "es": "Todos los secretos de nuestros queridos personajes al descubierto, con un montón de detalles, curiosidades y cosas que pasan entre bambalinas entre misión y misión. Podremos disfrutar de ilustraciones inéditas, con páginas a color y un desplegable, así como una entrevista en profundidad con el autor Tatsuya Endo e información que cubre los primeros nueve tomos de la obra.\n\nTambién incluye ilustraciones tributo de otros autores, entre los que se incluyen Hajime Isayama, autor de “Ataque a los titanes” o Kazue Kato, autor de “Blue Exorcist”, ¡y muchas cosas más!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/e45950fb-5e0f-4fd2-b1af-7380c7f8b735/6d891af8-f298-4b30-b51a-ac7eb8135998.jpg",
+      "people": [
+        {
+          "name": "Endou Tatsuya",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "animals"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "martial arts"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "theme",
+          "name": "police"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2022
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "6b958848-c885-4735-9201-12ee77abcb3c",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "a1cacd80-fae8-41e9-9a6d-f2f1988353ab",
+      "title": {
+        "en": "Shihou Yuugi",
+        "ja": "四方遊戯 遠藤達哉短編集"
+      },
+      "description": {
+        "en": "Collection of short stories:\n\n- Seibu Yuugi: In the ruins of a former civilization, crime has been on the rise. To combat it, the government instituted a bounty hunting system, like in the wild west. To prevent collateral damage, bounty hunters must attend a special school and receive a license. This story follows Ellena Fiscuff, a new student at the bounty hunter's school.\n- Gekka Bijin: Kaguya is forced to flee after the moon empire she is heir to is taken over. In her time down on Earth, will she be able to find a way to return to her rightful place?\n- Witch Craze: Witch hunters bearing blood-sucking swords hunt down witches and take their blood. An unusual man and woman traveling together come into a town that already has at least one witch, just before a group of hunters arrive to take her down.\n- PMG-0: Tania has been a member of the PMG, the \"musketeers\" that form a special police guard, from the time after the violent death of her father. She's not very disciplined, but she's a force to be reckoned with. In this story, PMG is trying to stop a group of armed robbers."
+      },
+      "cover": "https://uploads.mangadex.org/covers/a1cacd80-fae8-41e9-9a6d-f2f1988353ab/c3723659-641d-4d50-ae20-fce9980082f0.jpg",
+      "people": [
+        {
+          "name": "Endou Tatsuya",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "format",
+          "name": "anthology"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "original": "ja",
+      "related": [
+        {
+          "ref": "2e43b052-2cae-44e3-b919-be64f3408c65",
+          "relation": "other"
+        }
+      ]
     },
     {
       "ref": "2e43b052-2cae-44e3-b919-be64f3408c65",
@@ -438,6 +1111,10 @@
       "rating": "safe",
       "status": "completed",
       "original": "ja",
+      "languages": [
+        "en",
+        "es-419"
+      ],
       "related": [
         {
           "ref": "a1cacd80-fae8-41e9-9a6d-f2f1988353ab",
@@ -488,7 +1165,11 @@
       "years": {
         "start": 2007
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "pl",
+        "en"
+      ]
     }
   ],
   "next": null

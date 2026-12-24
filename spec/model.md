@@ -154,11 +154,17 @@ once a source that offers them is installed: the source declares the word in its
 ## Chapters
 
 - **S2.5** A series lists every chapter the site lists, each with a ref of its own, no ref twice.
-  Where a site keeps one series in many languages, the list is the chapters in the languages the
-  person chose, and all of them where they chose none. The choice is the source's setting
-  `languages`, of the kind `many`, its options the languages' codes. A series with no chapter in
-  the languages chosen lists the ones it has, never nothing, each saying its `language`. A case
+  Every release of a chapter is one, with its `language` and `groups`: the library shows them as the
+  series' versions. Where a site keeps one series in many languages, the list is the chapters in the
+  languages the person chose, and all of them where they chose none, as by default. The choice is the
+  source's setting `languages`, of the kind `many`, its options the codes its chapters say, in small
+  letters. The item says every language it has (`languages`): with none chosen the library asks for
+  the one the person reads first, lists the others, and asks for each as it is picked. A series with
+  no chapter in the languages chosen lists the ones it has, never nothing, each saying its `language`. A case
   shows it: `chapters` of such a series, with `settings` choosing a language it lacks.
+  - They come in the order they're read, the first chapter first, whichever end the site's own page starts from: reading
+    from the start, the next chapter and a download of the first go by this order, and the library turns it round for
+    the eye. A site that lists the last first is asked for the other order, else its parts are taken from the last.
 - **S2.6** `number` is the site's own chapter number as a number, decimals kept. Where the site
   gives none and the name plainly holds one, the helper reads it from the name. Else it's left
   out.

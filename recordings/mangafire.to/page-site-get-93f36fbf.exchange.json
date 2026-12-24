@@ -1,0 +1,603 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/titles",
+      "params": {
+        "order": {
+          "chapter_updated_at": "desc"
+        },
+        "page": 1,
+        "limit": 30
+      }
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": [
+          {
+            "chapter_updated_at": 1798124421,
+            "content_rating": "safe",
+            "id": "x8zlq",
+            "latest_chapter": 0,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/47/647e707591a60c50dbe08f5c7eeeb1c3.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/47/647e707591a60c50dbe08f5c7eeeb1c3@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/47/647e707591a60c50dbe08f5c7eeeb1c3@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "blue-archive-shh",
+            "status": "finished",
+            "title": "Blue Archive - shh…",
+            "type": "other",
+            "url": "/title/x8zlq-blue-archive-shh",
+            "year": 2024
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "safe",
+            "id": "w8k47",
+            "latest_chapter": 15,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/58/758e325c7fb5ae1278b80ac76c84200f.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/58/758e325c7fb5ae1278b80ac76c84200f@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/58/758e325c7fb5ae1278b80ac76c84200f@100.webp"
+            },
+            "rank": 5152,
+            "rated_avg": 9.5,
+            "slug": "i-left-my-cheating-husband-and-married-a-beast",
+            "status": "releasing",
+            "title": "I Left My Cheating Husband and Married a Beast",
+            "type": "manhwa",
+            "url": "/title/w8k47-i-left-my-cheating-husband-and-married-a-beast",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "erotica",
+            "id": "qv623",
+            "latest_chapter": 8,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/22/2227f6077d3916370aa040cfb1bff508.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/22/2227f6077d3916370aa040cfb1bff508@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/22/2227f6077d3916370aa040cfb1bff508@100.webp"
+            },
+            "rank": 9583,
+            "rated_avg": 10,
+            "slug": "twin-bind",
+            "status": "releasing",
+            "title": "Twin Bind",
+            "type": "manhwa",
+            "url": "/title/qv623-twin-bind",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "erotica",
+            "id": "k21wv",
+            "latest_chapter": 11,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/9/2e/92eed35b645bab0692671d21fde002a2.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/9/2e/92eed35b645bab0692671d21fde002a2@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/9/2e/92eed35b645bab0692671d21fde002a2@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "goyohan-bam-sa-akhan-bam",
+            "status": "releasing",
+            "title": "Silent Night, Wicked Night",
+            "type": "manhwa",
+            "url": "/title/k21wv-goyohan-bam-sa-akhan-bam",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "erotica",
+            "id": "6j3l7",
+            "latest_chapter": 7,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/25/d254bc136543b4b25dc6a1afadb8a693.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/25/d254bc136543b4b25dc6a1afadb8a693@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/25/d254bc136543b4b25dc6a1afadb8a693@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "nae-hayan-neukdae-neun-gwihada",
+            "status": "releasing",
+            "title": "My White Wolf is Precious",
+            "type": "manhwa",
+            "url": "/title/6j3l7-nae-hayan-neukdae-neun-gwihada",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "erotica",
+            "id": "w8k16",
+            "latest_chapter": 11,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/e/78/e787a97ba2c34993123f085012477eac.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/e/78/e787a97ba2c34993123f085012477eac@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/e/78/e787a97ba2c34993123f085012477eac@100.webp"
+            },
+            "rank": 7022,
+            "rated_avg": null,
+            "slug": "first-snow",
+            "status": "releasing",
+            "title": "First Snow",
+            "type": "manhwa",
+            "url": "/title/w8k16-first-snow",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "erotica",
+            "id": "l84zq",
+            "latest_chapter": 7,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/f0/df0668ea51ffbc0bcd12b326ed5d45b2.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/f0/df0668ea51ffbc0bcd12b326ed5d45b2@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/f0/df0668ea51ffbc0bcd12b326ed5d45b2@100.webp"
+            },
+            "rank": 9900,
+            "rated_avg": null,
+            "slug": "seonnyeo-wa-han-namja",
+            "status": "releasing",
+            "title": "The Fairy and a Man",
+            "type": "manhwa",
+            "url": "/title/l84zq-seonnyeo-wa-han-namja",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "safe",
+            "id": "k24pr",
+            "latest_chapter": 48,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/8f/f8fc6d69cc28bb4370563368ab9a4e35.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/8f/f8fc6d69cc28bb4370563368ab9a4e35@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/8f/f8fc6d69cc28bb4370563368ab9a4e35@100.webp"
+            },
+            "rank": 6436,
+            "rated_avg": null,
+            "slug": "wukong",
+            "status": "finished",
+            "title": "The Great Ape Soul (Westward Journey Series)",
+            "type": "manhua",
+            "url": "/title/k24pr-wukong",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "erotica",
+            "id": "mzy9p",
+            "latest_chapter": 13,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/d9/5d984b001ce0d1a2f7a1446faa582b20.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/d9/5d984b001ce0d1a2f7a1446faa582b20@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/d9/5d984b001ce0d1a2f7a1446faa582b20@100.webp"
+            },
+            "rank": 5118,
+            "rated_avg": 5.5,
+            "slug": "i-meant-to-seduce-the-madam",
+            "status": "releasing",
+            "title": "I Meant to Seduce the Madam",
+            "type": "manhwa",
+            "url": "/title/mzy9p-i-meant-to-seduce-the-madam",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "erotica",
+            "id": "l8y0m",
+            "latest_chapter": 16,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/a1/5a1d6f8bfdaa6fbeeb07f474173c2db2.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/a1/5a1d6f8bfdaa6fbeeb07f474173c2db2@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/a1/5a1d6f8bfdaa6fbeeb07f474173c2db2@100.webp"
+            },
+            "rank": 9801,
+            "rated_avg": null,
+            "slug": "can-a-stalker-be-recycled",
+            "status": "releasing",
+            "title": "Can a Stalker be Recycled?",
+            "type": "manhwa",
+            "url": "/title/l8y0m-can-a-stalker-be-recycled",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "safe",
+            "id": "0xxk9",
+            "latest_chapter": 5.1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/f9/ff9a628981a247fa7688b8e1d63c0c53.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/f9/ff9a628981a247fa7688b8e1d63c0c53@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/f9/ff9a628981a247fa7688b8e1d63c0c53@100.webp"
+            },
+            "rank": 8039,
+            "rated_avg": null,
+            "slug": "binbou-kazoku-no-chounan-wa-yagate-maou-ni-nariagaru",
+            "status": "releasing",
+            "title": "The Eldest Son of a Poor Family's Rise as the Wizard King",
+            "type": "manga",
+            "url": "/title/0xxk9-binbou-kazoku-no-chounan-wa-yagate-maou-ni-nariagaru",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "safe",
+            "id": "x81vq",
+            "latest_chapter": 3.2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/75/475cd61a4e397635109f47bac0f37ec1.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/75/475cd61a4e397635109f47bac0f37ec1@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/75/475cd61a4e397635109f47bac0f37ec1@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9,
+            "slug": "the-demon-lord-of-another-world-reincarnates-as-a-dungeon-streaming-girl-a-record-of-the-domination-stream-by-the-strongest-demon-lord-in-history",
+            "status": "releasing",
+            "title": "The Otherworld Maoh Reincarnated as a Dungeon Streamer Girl",
+            "type": "manga",
+            "url": "/title/x81vq-the-demon-lord-of-another-world-reincarnates-as-a-dungeon-streaming-girl-a-record-of-the-domination-stream-by-the-strongest-demon-lord-in-history",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "safe",
+            "id": "jl582",
+            "latest_chapter": 41,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/9b/69b17724bc9e55ef7c37a4952867e26c.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/9b/69b17724bc9e55ef7c37a4952867e26c@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/9b/69b17724bc9e55ef7c37a4952867e26c@100.webp"
+            },
+            "rank": 1188,
+            "rated_avg": 5.31,
+            "slug": "barbarian-from-the-middle-ages",
+            "status": "releasing",
+            "title": "The Barbarian from the Middle Ages",
+            "type": "manhwa",
+            "url": "/title/jl582-barbarian-from-the-middle-ages",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "erotica",
+            "id": "mo58v",
+            "latest_chapter": 14,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/e/3c/e3c8079d12cdb7dca3463faecd65ab31.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/e/3c/e3c8079d12cdb7dca3463faecd65ab31@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/e/3c/e3c8079d12cdb7dca3463faecd65ab31@100.webp"
+            },
+            "rank": 5591,
+            "rated_avg": 9.75,
+            "slug": "from-the-burnt-ashes",
+            "status": "releasing",
+            "title": "From the Burnt Ashes",
+            "type": "manhwa",
+            "url": "/title/mo58v-from-the-burnt-ashes",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "erotica",
+            "id": "mo63v",
+            "latest_chapter": 38,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/9f/59f988a7044f239008c1e5fd2c5add38.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/9f/59f988a7044f239008c1e5fd2c5add38@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/9f/59f988a7044f239008c1e5fd2c5add38@100.webp"
+            },
+            "rank": 4052,
+            "rated_avg": 8.56,
+            "slug": "lovezero",
+            "status": "releasing",
+            "title": "Amor:Zero",
+            "type": "manhwa",
+            "url": "/title/mo63v-lovezero",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "erotica",
+            "id": "z52zm",
+            "latest_chapter": 26,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/e0/6e04f1e1490ee16071660002a5f51145.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/e0/6e04f1e1490ee16071660002a5f51145@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/e0/6e04f1e1490ee16071660002a5f51145@100.webp"
+            },
+            "rank": 4732,
+            "rated_avg": 9.8,
+            "slug": "love-me-more",
+            "status": "releasing",
+            "title": "Love Me More",
+            "type": "manhwa",
+            "url": "/title/z52zm-love-me-more",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "pornographic",
+            "id": "xxo3v",
+            "latest_chapter": 32,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/8f/28fe4742619d5faf12209ae6981e594c.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/8f/28fe4742619d5faf12209ae6981e594c@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/8f/28fe4742619d5faf12209ae6981e594c@100.webp"
+            },
+            "rank": 2937,
+            "rated_avg": 8.53,
+            "slug": "roommate-i-dont-know-about",
+            "status": "releasing",
+            "title": "Live and Let Love",
+            "type": "manhwa",
+            "url": "/title/xxo3v-roommate-i-dont-know-about",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "suggestive",
+            "id": "momwx",
+            "latest_chapter": 97,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/17/c17e55c063827bbca9c1ebfa70802d2b.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/17/c17e55c063827bbca9c1ebfa70802d2b@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/17/c17e55c063827bbca9c1ebfa70802d2b@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "people-from-another-world",
+            "status": "releasing",
+            "title": "Ttan Sesang Ingannomdeul",
+            "type": "manhwa",
+            "url": "/title/momwx-people-from-another-world",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "pornographic",
+            "id": "x2ykq",
+            "latest_chapter": 48,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/4c/b4c4bfcf0e1517be43de45b494393564.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/4c/b4c4bfcf0e1517be43de45b494393564@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/4c/b4c4bfcf0e1517be43de45b494393564@100.webp"
+            },
+            "rank": 8468,
+            "rated_avg": 10,
+            "slug": "with-our-fingers-tightly-entwined",
+            "status": "releasing",
+            "title": "Lay Your Hand in Mine",
+            "type": "manhwa",
+            "url": "/title/x2ykq-with-our-fingers-tightly-entwined",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "erotica",
+            "id": "39oqr",
+            "latest_chapter": 42,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/ca/acad924a9ae6e64f6b437b2a5f9a276f.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/ca/acad924a9ae6e64f6b437b2a5f9a276f@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/ca/acad924a9ae6e64f6b437b2a5f9a276f@100.webp"
+            },
+            "rank": 5977,
+            "rated_avg": 9,
+            "slug": "to-you-who-will-ruin-me",
+            "status": "releasing",
+            "title": "To You Who Will Ruin Me",
+            "type": "manhwa",
+            "url": "/title/39oqr-to-you-who-will-ruin-me",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "safe",
+            "id": "m374x",
+            "latest_chapter": 22,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/e/e2/ee2e0643a8701820cd18c8e03fc8a561.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/e/e2/ee2e0643a8701820cd18c8e03fc8a561@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/e/e2/ee2e0643a8701820cd18c8e03fc8a561@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 7.8,
+            "slug": "kono-ai-wa-kokuou-heika-no-gomeirei-janai-ohitori-sama-kibou-no-reijou-desu-ga-funaka-na-kishi-ga-hanashitekuremasen",
+            "status": "releasing",
+            "title": "This Love Is Not a King's Command",
+            "type": "manga",
+            "url": "/title/m374x-kono-ai-wa-kokuou-heika-no-gomeirei-janai-ohitori-sama-kibou-no-reijou-desu-ga-funaka-na-kishi-ga-hanashitekuremasen",
+            "year": 2024
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "safe",
+            "id": "nk7v8",
+            "latest_chapter": 40,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/29/c29486b17243430062e8c30167d8f7e1.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/29/c29486b17243430062e8c30167d8f7e1@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/29/c29486b17243430062e8c30167d8f7e1@100.webp"
+            },
+            "rank": 5005,
+            "rated_avg": 9.63,
+            "slug": "tomb-raider-king-end-line",
+            "status": "releasing",
+            "title": "Tomb Raider King: End Line",
+            "type": "manhwa",
+            "url": "/title/nk7v8-tomb-raider-king-end-line",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "safe",
+            "id": "zk2rw",
+            "latest_chapter": 109,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/d1/0d1f11523c96e74c0534eb4175f6f62b.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/d1/0d1f11523c96e74c0534eb4175f6f62b@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/d1/0d1f11523c96e74c0534eb4175f6f62b@100.webp"
+            },
+            "rank": 2566,
+            "rated_avg": 9.67,
+            "slug": "i-think-ive-been-possessed-somewhere",
+            "status": "releasing",
+            "title": "I Think I've Been Possessed Somewhere",
+            "type": "manhwa",
+            "url": "/title/zk2rw-i-think-ive-been-possessed-somewhere",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "safe",
+            "id": "82lqy",
+            "latest_chapter": 93,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/29/229fb150d0e17c224378ebd7ba9ba3b6.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/29/229fb150d0e17c224378ebd7ba9ba3b6@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/29/229fb150d0e17c224378ebd7ba9ba3b6@100.webp"
+            },
+            "rank": 484,
+            "rated_avg": 9.53,
+            "slug": "the-male-lead-is-obsessed-with-my-health",
+            "status": "releasing",
+            "title": "Arelyn Is Sick and Tired",
+            "type": "manhwa",
+            "url": "/title/82lqy-the-male-lead-is-obsessed-with-my-health",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "safe",
+            "id": "30xr8",
+            "latest_chapter": 79,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/9/dd/9dd5c675614a61998e0bc882813d47e5.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/9/dd/9dd5c675614a61998e0bc882813d47e5@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/9/dd/9dd5c675614a61998e0bc882813d47e5@100.webp"
+            },
+            "rank": 148,
+            "rated_avg": 9.13,
+            "slug": "surviving-as-a-barbarian-in-a-fantasy-world",
+            "status": "releasing",
+            "title": "Barbarian's Adventure in a Fantasy World",
+            "type": "manhwa",
+            "url": "/title/30xr8-surviving-as-a-barbarian-in-a-fantasy-world",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "pornographic",
+            "id": "5w1lj",
+            "latest_chapter": 51,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/8e/f8eae4290a70a959650366870516ce8f.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/8e/f8eae4290a70a959650366870516ce8f@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/8e/f8eae4290a70a959650366870516ce8f@100.webp"
+            },
+            "rank": 2790,
+            "rated_avg": 8.2,
+            "slug": "incomplete-combustion",
+            "status": "releasing",
+            "title": "Incomplete Combustion",
+            "type": "manhwa",
+            "url": "/title/5w1lj-incomplete-combustion",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "pornographic",
+            "id": "0m0y5",
+            "latest_chapter": 60,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/e/6c/e6c71dda11821d23846903ebaa8aae92.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/e/6c/e6c71dda11821d23846903ebaa8aae92@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/e/6c/e6c71dda11821d23846903ebaa8aae92@100.webp"
+            },
+            "rank": 3000,
+            "rated_avg": 8.91,
+            "slug": "tale-of-a-villain",
+            "status": "releasing",
+            "title": "Tale of a Villain",
+            "type": "manhwa",
+            "url": "/title/0m0y5-tale-of-a-villain",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "safe",
+            "id": "82253",
+            "latest_chapter": 88,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/f7/6f78657c8ee755ab28d3176e51e25cc9.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/f7/6f78657c8ee755ab28d3176e51e25cc9@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/f7/6f78657c8ee755ab28d3176e51e25cc9@100.webp"
+            },
+            "rank": 169,
+            "rated_avg": 8.41,
+            "slug": "the-third-prince-of-the-fallen-kingdom-has-regressed",
+            "status": "releasing",
+            "title": "Regression of the Third Prince",
+            "type": "manhwa",
+            "url": "/title/82253-the-third-prince-of-the-fallen-kingdom-has-regressed",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "suggestive",
+            "id": "nkk2m",
+            "latest_chapter": 70,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/75/d75d8488d9b86b2eb1f9ff578762c793.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/75/d75d8488d9b86b2eb1f9ff578762c793@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/75/d75d8488d9b86b2eb1f9ff578762c793@100.webp"
+            },
+            "rank": 4965,
+            "rated_avg": 9.88,
+            "slug": "i-heard-that-both-of-our-empress-dowagers-have-something-together",
+            "status": "releasing",
+            "title": "I Heard That Both of Our Empress Dowagers Have Something Together?",
+            "type": "manhua",
+            "url": "/title/nkk2m-i-heard-that-both-of-our-empress-dowagers-have-something-together",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "safe",
+            "id": "j2n68",
+            "latest_chapter": 104,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/85/5853630e70d1ca63917569e3c2ce0ab8.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/85/5853630e70d1ca63917569e3c2ce0ab8@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/85/5853630e70d1ca63917569e3c2ce0ab8@100.webp"
+            },
+            "rank": 1428,
+            "rated_avg": 8.37,
+            "slug": "black-haze",
+            "status": "releasing",
+            "title": "Black Haze",
+            "type": "manhwa",
+            "url": "/title/j2n68-black-haze",
+            "year": 2025
+          }
+        ],
+        "meta": {
+          "has_more": true,
+          "limit": 30,
+          "page": 1
+        }
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-24T15:06:10.276Z"
+}

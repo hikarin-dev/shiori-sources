@@ -15,7 +15,7 @@
       },
       "stats": {
         "score": 9.63,
-        "rank": 82
+        "rank": 87
       }
     },
     {
@@ -33,7 +33,7 @@
       },
       "stats": {
         "score": 8.99,
-        "rank": 356
+        "rank": 341
       }
     },
     {
@@ -50,8 +50,8 @@
         "chapters": 187
       },
       "stats": {
-        "score": 9.42,
-        "rank": 49
+        "score": 9.43,
+        "rank": 50
       }
     },
     {
@@ -68,8 +68,8 @@
         "chapters": 132
       },
       "stats": {
-        "score": 9.45,
-        "rank": 278
+        "score": 9.46,
+        "rank": 280
       }
     },
     {
@@ -78,16 +78,16 @@
       "cover": "https://s.mfcdn.nl/images/poster/0/da/0daa3a422c91d0ffac157729cd268a02@300.webp",
       "category": "manhwa",
       "rating": "safe",
-      "status": "hiatus",
+      "status": "ongoing",
       "years": {
         "start": 2021
       },
       "counts": {
-        "chapters": 139
+        "chapters": 140
       },
       "stats": {
-        "score": 9.66,
-        "rank": 230
+        "score": 9.69,
+        "rank": 218
       }
     },
     {
@@ -105,7 +105,7 @@
       },
       "stats": {
         "score": 9.32,
-        "rank": 29
+        "rank": 35
       }
     },
     {
@@ -123,7 +123,7 @@
       },
       "stats": {
         "score": 9.59,
-        "rank": 77
+        "rank": 74
       }
     },
     {
@@ -141,7 +141,7 @@
       },
       "stats": {
         "score": 9.26,
-        "rank": 346
+        "rank": 318
       }
     },
     {
@@ -155,11 +155,11 @@
         "start": 2022
       },
       "counts": {
-        "chapters": 114
+        "chapters": 115
       },
       "stats": {
-        "score": 9.31,
-        "rank": 379
+        "score": 9.33,
+        "rank": 359
       }
     },
     {
@@ -177,7 +177,7 @@
       },
       "stats": {
         "score": 9.72,
-        "rank": 959
+        "rank": 942
       }
     },
     {
@@ -195,7 +195,7 @@
       },
       "stats": {
         "score": 9.46,
-        "rank": 680
+        "rank": 671
       }
     },
     {
@@ -209,11 +209,11 @@
         "start": 2022
       },
       "counts": {
-        "chapters": 138
+        "chapters": 139
       },
       "stats": {
         "score": 9.3,
-        "rank": 283
+        "rank": 272
       }
     },
     {
@@ -230,8 +230,8 @@
         "chapters": 102
       },
       "stats": {
-        "score": 9.21,
-        "rank": 1410
+        "score": 9.23,
+        "rank": 1464
       }
     },
     {
@@ -249,7 +249,7 @@
       },
       "stats": {
         "score": 9.31,
-        "rank": 613
+        "rank": 579
       }
     },
     {
@@ -267,7 +267,7 @@
       },
       "stats": {
         "score": 9.11,
-        "rank": 3993
+        "rank": 4091
       }
     },
     {
@@ -285,7 +285,7 @@
       },
       "stats": {
         "score": 9.3,
-        "rank": 1315
+        "rank": 1295
       }
     },
     {
@@ -303,7 +303,7 @@
       },
       "stats": {
         "score": 8.97,
-        "rank": 638
+        "rank": 639
       }
     },
     {
@@ -320,8 +320,8 @@
         "chapters": 253
       },
       "stats": {
-        "score": 8.69,
-        "rank": 27
+        "score": 8.67,
+        "rank": 34
       }
     },
     {
@@ -339,7 +339,7 @@
       },
       "stats": {
         "score": 9.51,
-        "rank": 1167
+        "rank": 1217
       }
     },
     {
@@ -356,8 +356,8 @@
         "chapters": 69
       },
       "stats": {
-        "score": 9.33,
-        "rank": 883
+        "score": 9.34,
+        "rank": 886
       }
     },
     {
@@ -375,7 +375,25 @@
       },
       "stats": {
         "score": 8.63,
-        "rank": 1295
+        "rank": 1272
+      }
+    },
+    {
+      "ref": "3p9x2",
+      "title": "Not Your Typical Reincarnation Story",
+      "cover": "https://s.mfcdn.nl/images/poster/b/cb/bcbb51984f7f3893de488ac7a9a198f9@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2023
+      },
+      "counts": {
+        "chapters": 116
+      },
+      "stats": {
+        "score": 9.03,
+        "rank": 259
       }
     },
     {
@@ -393,25 +411,7 @@
       },
       "stats": {
         "score": 8.45,
-        "rank": 1257
-      }
-    },
-    {
-      "ref": "3p9x2",
-      "title": "Not Your Typical Reincarnation Story",
-      "cover": "https://s.mfcdn.nl/images/poster/b/cb/bcbb51984f7f3893de488ac7a9a198f9@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2023
-      },
-      "counts": {
-        "chapters": 116
-      },
-      "stats": {
-        "score": 9,
-        "rank": 321
+        "rank": 1339
       }
     },
     {
@@ -429,7 +429,7 @@
       },
       "stats": {
         "score": 9.07,
-        "rank": 2659
+        "rank": 2680
       }
     },
     {
@@ -447,7 +447,7 @@
       },
       "stats": {
         "score": 8.04,
-        "rank": 1706
+        "rank": 1810
       }
     },
     {
@@ -465,7 +465,7 @@
       },
       "stats": {
         "score": 9.17,
-        "rank": 3357
+        "rank": 3393
       }
     },
     {
@@ -479,11 +479,11 @@
         "start": 2025
       },
       "counts": {
-        "chapters": 475
+        "chapters": 56
       },
       "stats": {
         "score": 9.33,
-        "rank": 1456
+        "rank": 1409
       }
     },
     {
@@ -497,29 +497,11 @@
         "start": 2021
       },
       "counts": {
-        "chapters": 50
+        "chapters": 51
       },
       "stats": {
-        "score": 9.63,
-        "rank": 731
-      }
-    },
-    {
-      "ref": "rly6y",
-      "title": "Within The Villainess",
-      "cover": "https://s.mfcdn.nl/images/poster/1/76/1768552b2347b2747ca9403e3b87ab59@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2021
-      },
-      "counts": {
-        "chapters": 28
-      },
-      "stats": {
-        "score": 9.59,
-        "rank": 2671
+        "score": 9.61,
+        "rank": 735
       }
     },
     {
@@ -536,8 +518,26 @@
         "chapters": 37
       },
       "stats": {
-        "score": 9.65,
-        "rank": 908
+        "score": 9.59,
+        "rank": 878
+      }
+    },
+    {
+      "ref": "rly6y",
+      "title": "Within The Villainess",
+      "cover": "https://s.mfcdn.nl/images/poster/1/76/1768552b2347b2747ca9403e3b87ab59@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2021
+      },
+      "counts": {
+        "chapters": 28
+      },
+      "stats": {
+        "score": 9.58,
+        "rank": 2776
       }
     }
   ],

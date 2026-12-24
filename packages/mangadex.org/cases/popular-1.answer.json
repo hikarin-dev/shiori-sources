@@ -193,6 +193,40 @@
         "start": 2018
       },
       "original": "ko",
+      "languages": [
+        "ka",
+        "ru",
+        "it",
+        "vi",
+        "en",
+        "hu",
+        "lt",
+        "tr",
+        "es-419",
+        "ms",
+        "id",
+        "pt-BR",
+        "hi",
+        "ro",
+        "he",
+        "fr",
+        "fa",
+        "ar",
+        "es",
+        "de",
+        "pl",
+        "nl",
+        "kk",
+        "cs",
+        "sv",
+        "ta",
+        "te",
+        "sr",
+        "fil",
+        "el",
+        "bn",
+        "my"
+      ],
       "direction": "vertical",
       "related": [
         {
@@ -322,6 +356,20 @@
         "start": 2018
       },
       "original": "ja",
+      "languages": [
+        "fr",
+        "en",
+        "vi",
+        "pt-BR",
+        "es-419",
+        "id",
+        "es",
+        "ru",
+        "fa",
+        "tr",
+        "hu",
+        "it"
+      ],
       "related": [
         {
           "ref": "199a4cdf-d807-4e3d-ae80-61e4fbc3c50e",
@@ -485,6 +533,26 @@
         "start": 2018
       },
       "original": "ja",
+      "languages": [
+        "hu",
+        "pl",
+        "uk",
+        "id",
+        "ru",
+        "vi",
+        "fr",
+        "zh-Hant",
+        "es-419",
+        "pt-BR",
+        "en",
+        "it",
+        "tr",
+        "ar",
+        "zh-Hans",
+        "et",
+        "de",
+        "fa"
+      ],
       "related": [
         {
           "ref": "4a9fb2f2-f1d7-455a-9250-fb8507745cd2",
@@ -616,6 +684,20 @@
         "start": 2019
       },
       "original": "ja",
+      "languages": [
+        "ru",
+        "es-419",
+        "pt-BR",
+        "id",
+        "pl",
+        "zh-Hant",
+        "en",
+        "fr",
+        "vi",
+        "tr",
+        "uk",
+        "jv"
+      ],
       "related": [
         {
           "ref": "140458f7-be02-424b-98ac-1aa0cd9f45f9",
@@ -657,7 +739,7 @@
       ],
       "description": {
         "bg": "Гътс, известен като Черният мечоносец, търси убежище от демоничните сили, привлечени към него и жена му заради демоничния белег по вратовете им, както и възмездие срещу човека, обрекъл го на съдбата на нечестива жертва. Разчитайки единствено на титаничната си сила, закалена през суровото детство сред наемници, на гигантски меч и на желязна протеза на лявата ръка, Гътс трябва да се бори с мрачната си съдба, докато същевременно се сражава с ярост, способна да го лиши от човешката му същност.",
-        "en": "Guts, known as the Black Swordsman, seeks sanctuary from the demonic forces attracted to him and his woman because of a demonic mark on their necks, and also vengeance against the man who branded him as an unholy sacrifice. Aided only by his titanic strength gained from a harsh childhood lived with mercenaries, a gigantic sword, and an iron prosthetic left hand, Guts must struggle against his bleak destiny, all the while fighting with a rage that might strip him of his humanity.\n\nWon the 6th Osamu Tezuka Cultural Prize Excellence Award in 2002.\n\nNote: Following Miura Kentarou's death in 2021, the series has been taken over by Kouji Mori, who supervises the series with art done by Studio Gaga.",
+        "en": "From Dark Horse:\nHis name is Guts, the Black Swordsman, a feared warrior spoken of only in whispers. Bearer of a gigantic sword, an iron hand, and the scars of countless battles and tortures, his flesh is also indelibly marked with The Brand, an unholy symbol that draws the forces of darkness to him and dooms him as their sacrifice. But Guts won't take his fate lying down; he'll cut a crimson swath of carnage through the ranks of the damned and anyone else foolish enough to oppose him! Accompanied by Puck the Elf, more an annoyance than a companion, Guts relentlessly follows a dark, bloodstained path that leads only to death or vengeance.\n\nWon the 6th Osamu Tezuka Cultural Prize Excellence Award in 2002.\n\nNote: Following Miura Kentarou's death in 2021, the series has been taken over by Kouji Mori, who supervises the series with art done by Studio Gaga.",
         "es": "Guts, conocido como el Espadachín Negro, busca refugio de las fuerzas demoníacas que se sienten atraídas por él y su mujer debido a una marca demoníaca en el cuello, además de vengarse del hombre que lo marcó como un sacrificio impío. Únicamente con la ayuda de su fuerza titánica, adquirida tras una dura infancia vivida con mercenarios, una espada gigantesca y una prótesis de hierro en la mano izquierda, Guts deberá luchar contra su sombrío destino, al tiempo que combate con una rabia que podría despojarle de su humanidad.",
         "id": "Berserk menceritakan perjalanan Guts, seorang pendekar pedang bayaran yang hidup penuh kekerasan di dunia gelap penuh perang, monster, dan pengkhianatan. Setelah bergabung dengan kelompok tentara Band of the Hawk yang dipimpin karismatik Griffith, hidup Guts berubah drastis. Persahabatan, ambisi, cinta, dan tragedi besar kemudian menyeretnya ke perjalanan balas dendam sekaligus perjuangan melawan takdir yang brutal.",
         "ja": "巨大な剣を背負い、鉄の義手をつけた剣士・ガッツ。彼の行くところ、血の雨が降り、死体の山が築かれる…！",
@@ -712,10 +794,6 @@
           "name": "psychological"
         },
         {
-          "kind": "theme",
-          "name": "survival"
-        },
-        {
           "kind": "genre",
           "name": "adventure"
         },
@@ -767,6 +845,28 @@
         "start": 1989
       },
       "original": "ja",
+      "languages": [
+        "fr",
+        "pt-BR",
+        "es-419",
+        "es",
+        "ar",
+        "uk",
+        "en",
+        "id",
+        "ru",
+        "tr",
+        "zh-Hant",
+        "it",
+        "ro",
+        "hu",
+        "pl",
+        "fa",
+        "bg",
+        "zh-Hans",
+        "el",
+        "hi"
+      ],
       "related": [
         {
           "ref": "163e2b98-ed3c-4350-ad56-fc8e21b7394c",
@@ -919,6 +1019,20 @@
         "start": 2015
       },
       "original": "ja",
+      "languages": [
+        "pt-BR",
+        "en",
+        "es-419",
+        "ru",
+        "uk",
+        "id",
+        "ar",
+        "vi",
+        "it",
+        "fr",
+        "hi",
+        "nl"
+      ],
       "related": [
         {
           "ref": "0d20230b-60de-4f02-b898-b477748ee667",
@@ -1097,6 +1211,40 @@
         "start": 2018
       },
       "original": "ja",
+      "languages": [
+        "fa",
+        "hu",
+        "cs",
+        "en",
+        "it",
+        "pt-BR",
+        "es-419",
+        "uk",
+        "vi",
+        "es",
+        "ru",
+        "pl",
+        "id",
+        "th",
+        "fi",
+        "kk",
+        "fr",
+        "zh-Hant",
+        "mn",
+        "ro",
+        "tr",
+        "bg",
+        "de",
+        "sr",
+        "ms",
+        "la",
+        "ar",
+        "hr",
+        "fil",
+        "el",
+        "ur",
+        "sv"
+      ],
       "related": [
         {
           "ref": "192b2c21-e762-4927-8261-dc96adf11b0c",
@@ -1246,6 +1394,23 @@
         "start": 2020
       },
       "original": "ja",
+      "languages": [
+        "pt-BR",
+        "es-419",
+        "tr",
+        "ar",
+        "vi",
+        "id",
+        "ru",
+        "en",
+        "it",
+        "cs",
+        "th",
+        "el",
+        "fr",
+        "uk",
+        "la"
+      ],
       "related": [
         {
           "ref": "03f3f742-e2da-4f3c-b057-0bb9da6757ee",
@@ -1428,7 +1593,18 @@
       "years": {
         "start": 2017
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "es-419",
+        "fr",
+        "vi",
+        "pt-BR",
+        "en",
+        "ru",
+        "zh-Hans",
+        "id",
+        "es"
+      ]
     },
     {
       "ref": "28c77530-dfa1-4b05-8ec3-998960ba24d4",
@@ -1558,6 +1734,19 @@
         "start": 2018
       },
       "original": "ja",
+      "languages": [
+        "it",
+        "pt-BR",
+        "ru",
+        "en",
+        "vi",
+        "es",
+        "th",
+        "es-419",
+        "id",
+        "fr",
+        "pl"
+      ],
       "related": [
         {
           "ref": "000b6cbb-f99a-4588-8afb-4bc6065bc2bf",
@@ -1615,7 +1804,7 @@
         "uk": "Ванпанчмен",
         "es": "El hombre de un solo golpe",
         "bn": "এক মুষ্ট্যাঘাত মনুষ্য",
-        "vi": "Nhất Quyền Nhân",
+        "vi": "Onepunch Man - Anh Hùng Saitama",
         "ur": "ون پنچ مین (ایک مکے والا آدمی)",
         "tr": "Tek Yumruk",
         "fa": "مرد تکمشتی",
@@ -1649,10 +1838,6 @@
         {
           "lang": "kk",
           "text": "Уанпанчмен"
-        },
-        {
-          "lang": "vi",
-          "text": "Đấm Phát Chết Luôn"
         },
         {
           "lang": "fa",
@@ -1730,6 +1915,30 @@
         "start": 2012
       },
       "original": "ja",
+      "languages": [
+        "es",
+        "es-419",
+        "tr",
+        "hu",
+        "zh-Hant",
+        "ru",
+        "ta",
+        "ar",
+        "he",
+        "it",
+        "id",
+        "uk",
+        "hi",
+        "pt-BR",
+        "pl",
+        "vi",
+        "ne",
+        "en",
+        "sr",
+        "fr",
+        "el",
+        "fa"
+      ],
       "related": [
         {
           "ref": "0cad2d89-a02d-455f-a027-74f52f81eb7f",
@@ -1946,6 +2155,21 @@
         "start": 2014
       },
       "original": "ja",
+      "languages": [
+        "pt-BR",
+        "en",
+        "it",
+        "vi",
+        "uk",
+        "pl",
+        "es-419",
+        "ru",
+        "tr",
+        "ar",
+        "id",
+        "fr",
+        "hu"
+      ],
       "related": [
         {
           "ref": "0cf4aafe-2093-417a-9303-8db8907f5210",
@@ -2193,6 +2417,29 @@
         "start": 2016
       },
       "original": "ja",
+      "languages": [
+        "pt-BR",
+        "id",
+        "vi",
+        "cs",
+        "es-419",
+        "ru",
+        "ar",
+        "fa",
+        "tr",
+        "en",
+        "fr",
+        "pl",
+        "mn",
+        "it",
+        "de",
+        "uk",
+        "ms",
+        "hi",
+        "fil",
+        "hu",
+        "nl"
+      ],
       "related": [
         {
           "ref": "09806089-7a7d-41c3-a9e6-0f53b43d64ef",
@@ -2352,7 +2599,19 @@
       "years": {
         "start": 2019
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "es-419",
+        "uk",
+        "vi",
+        "en",
+        "pt-BR",
+        "ru",
+        "fr",
+        "cs",
+        "id",
+        "tr"
+      ]
     },
     {
       "ref": "da88b8f1-0b6f-4e69-a07f-ec1c624b2aa7",
@@ -2468,6 +2727,16 @@
         "start": 2022
       },
       "original": "ja",
+      "languages": [
+        "es-419",
+        "it",
+        "pt-BR",
+        "en",
+        "id",
+        "vi",
+        "ar",
+        "fr"
+      ],
       "related": [
         {
           "ref": "4129ff9b-c278-43db-adc5-113ca63e0247",
@@ -2479,141 +2748,6 @@
         },
         {
           "ref": "9c255ac5-550d-4a52-9673-6162a32e2226",
-          "relation": "other"
-        }
-      ]
-    },
-    {
-      "ref": "d86cf65b-5f6c-437d-a0af-19a31f94ec55",
-      "title": {
-        "ja-Latn": "Ijiranaide, Nagatoro-san",
-        "id": "Jangan goda aku, Nagatoro",
-        "es-419": "No te burles de mi, Nagatoro",
-        "fr": "Arrête de me chauffer, Nagatoro",
-        "ru": "Не издевайся, Нагаторо",
-        "ja": "イジらないで、長瀞さん",
-        "ko": "괴롭히지 말아요, 나가토로 양",
-        "de": "Neck mich nicht, Nagatoro-san",
-        "zh-Hant": "不要欺負我，長瀞同學",
-        "th": "ยัยตัวแสบแอบน่ารัก นางาโทโระ",
-        "ar": "لا تلعبي معي يا آنسة ناغاتورو",
-        "it": "Non tormentarmi, Nagatoro!",
-        "fa": "اذیتم نکن، ناگاتورو سان",
-        "he": "אל תשתעשעי איתי, נאגאטורו",
-        "en": "Don't Toy With Me, Miss Nagatoro!",
-        "uk": "Не дражни мене, Нагаторо-сан",
-        "cs": "Nehraj si se mnou Nagatoro",
-        "es": "No me rayes, Nagatoro",
-        "pt-BR": "Não Mexa Comigo, Nagatoro",
-        "pl": "Nie drocz się ze mną, Nagatoro!",
-        "vi": "Đừng bắt nạt anh nữa, Nagatoro!!!",
-        "tr": "Uğraşma Benimle Nagatoro-san"
-      },
-      "altTitles": [
-        {
-          "lang": "es-419",
-          "text": "No me Molestes, Nagatoro-san"
-        },
-        {
-          "lang": "en",
-          "text": "Please Don't Bully Me, Nagatoro"
-        },
-        {
-          "lang": "vi",
-          "text": "Đừng chọc anh nữa mà, Nagatoro-san"
-        }
-      ],
-      "description": {
-        "en": "Naoto Hachiouji —our spineless— MC (Known also as \"Senpai\") is a second-year high school student and a loner who spends his afternoons at the Arts Club room. He attracts the attention of one of his schoolmates, a sadistic freshman girl named Nagatoro. However, in between the bullying and teasing, something else begins to blossom.\n\nA lovey-dovey(…?) story between a shy nerd and an S-Dere (Sadistic Tsundere) begins.\n\nLinks:\n\n- Alternative Official English - K Manga (U.S. Only)",
-        "es": "Naoto Hachioji está en segundo de bachillerato, es un chico tan tímido e introvertido como buen dibujante. Un día, mientras busca un sitio donde sentarse a dibujar en la biblioteca, se le caen las páginas del manga que hacía, justo al lado de un grupo de chicas que, al verlas, se ríen de él en su cara y se van… excepto una estudiante de primero, Hayase Nagatoro, que básicamente empieza a darle caña hasta hacerlo llorar.\n\nDesde entonces, Nagatoro y consecuentemente sus amigas, no van a parar de rayar a su “senpai” y molestarlo de todas las maneras posibles… Pero hay tres cosas a tener en cuenta: Nagatoro es especialmente tocanarices cuando están a solas, se molesta bastante si sus amigas se pasan con él, y en definitiva lo que ella busca es que su senpai salga de su burbuja autoimpuesta para que se divierta y conozca un poco el mundo que lo rodea… y quizás algo más…",
-        "ja": "憎たらしいけど愛おしい。苦しいのに傍にいたい。あなたの中の何かが目覚める、“Sデレ少女”の物語。",
-        "pl": "Naoto Hachiouji to nieśmiały chłopak, którego mało co przeraża tak, jak wredne dziewczyny. Nic więc dziwnego, że jego największym szkolnym koszmarem zostaje Nagatoro – koleżanka z niższego roku, która obrała go sobie za cel, regularnie serwując mu atrakcje z pogranicza wojskowej fali i końskich zalotów. Choć wydawać by się mogło, że szkolne życie chłopaka na zawsze pozostanie pasmem nieszczęść, nieoczekiwanie relacja tych dwojga zaczyna zmierzać w niespodziewanym kierunku…\n\n(źródło: Studio JG)",
-        "ru": "Нагаторо - переведённая ученица в старшей школе, которой нравится дразнить своего семпая. Но он всё стерпит. И пусть ему придётся пройти через все виды издевательств - он всё простит, потому что влюблён.",
-        "es-419": "A la estudiante de preparatoria Hayase Nagatoro le encanta pasar su tiempo libre haciendo una cosa, ¡y eso es molestar a su Senpai! Después de que Nagatoro y sus amigos se topan con los dibujos del aspirante a artista, disfrutan molestando sin piedad al tímido Senpai. Nagatoro decide continuar con su cruel juego y lo visita a diario para poder obligar a Senpai a hacer lo que le interese en ese momento, especialmente si eso lo hace sentir incómodo. Ligeramente interesado por Nagatoro y algo temeroso de ella, Senpai está constantemente involucrado en sus payasadas mientras sus intereses, pasatiempos, apariencia e incluso personalidad se usan en su contra mientras ella se entretiene a sus expensas. A medida que pasa el tiempo, Senpai se da cuenta de que no le desagrada la presencia de Nagatoro, y los dos desarrollan una amistad incómoda mientras uno soporta pacientemente las payasadas del otro.",
-        "pt-BR": "Nagatoro é uma menina de primeiro ano na escola que adora fazer bullying com seu Senpai. Mas ele aceita isso, mesmo depois de ter passado por todos os tipos de situações humilhantes e embaraçosas, porque ele está apaixonado por ela."
-      },
-      "cover": "https://uploads.mangadex.org/covers/d86cf65b-5f6c-437d-a0af-19a31f94ec55/5e4a4e0e-b2a6-4e7e-8e6e-169a8d26c7a8.jpg",
-      "people": [
-        {
-          "name": "774 (Nanashi)",
-          "roles": [
-            "story",
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "name": "romance"
-        },
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "genre",
-          "name": "sports"
-        },
-        {
-          "kind": "theme",
-          "name": "school life"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
-        },
-        {
-          "kind": "theme",
-          "name": "gyaru"
-        },
-        {
-          "kind": "demographic",
-          "name": "shounen"
-        }
-      ],
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "completed",
-      "years": {
-        "start": 2017
-      },
-      "original": "ja",
-      "related": [
-        {
-          "ref": "1cf13b4c-fa1c-4832-a4ce-969d10c37a65",
-          "relation": "other"
-        },
-        {
-          "ref": "2a4bc9ec-2d70-428a-8b46-27f6218ed267",
-          "relation": "other"
-        },
-        {
-          "ref": "546668d6-b91a-4c4f-8391-29f3e7e5bd86",
-          "relation": "other"
-        },
-        {
-          "ref": "9c4dbf10-10c3-496d-95d4-53b6bd8eccd7",
-          "relation": "other"
-        },
-        {
-          "ref": "b20ad1dc-23df-427d-bc64-00db3051cb19",
-          "relation": "other"
-        },
-        {
-          "ref": "b775fa6f-a72e-444c-b78b-a21c370490df",
-          "relation": "other"
-        },
-        {
-          "ref": "bd251d1a-0d27-454e-89c1-f2951fb03cee",
-          "relation": "other"
-        },
-        {
-          "ref": "df26bf01-110d-4b7c-9b7a-964ca39a784e",
-          "relation": "other"
-        },
-        {
-          "ref": "e7913068-ddf7-4aa4-9be6-35c204efb27a",
           "relation": "other"
         }
       ]
@@ -2722,7 +2856,171 @@
       "years": {
         "start": 2015
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "en",
+        "ru",
+        "es-419",
+        "id",
+        "fr",
+        "pt-BR",
+        "vi",
+        "es"
+      ]
+    },
+    {
+      "ref": "d86cf65b-5f6c-437d-a0af-19a31f94ec55",
+      "title": {
+        "ja-Latn": "Ijiranaide, Nagatoro-san",
+        "id": "Jangan goda aku, Nagatoro",
+        "es-419": "No te burles de mi, Nagatoro",
+        "fr": "Arrête de me chauffer, Nagatoro",
+        "ru": "Не издевайся, Нагаторо",
+        "ja": "イジらないで、長瀞さん",
+        "ko": "괴롭히지 말아요, 나가토로 양",
+        "de": "Neck mich nicht, Nagatoro-san",
+        "zh-Hant": "不要欺負我，長瀞同學",
+        "th": "ยัยตัวแสบแอบน่ารัก นางาโทโระ",
+        "ar": "لا تلعبي معي يا آنسة ناغاتورو",
+        "it": "Non tormentarmi, Nagatoro!",
+        "fa": "اذیتم نکن، ناگاتورو سان",
+        "he": "אל תשתעשעי איתי, נאגאטורו",
+        "en": "Don't Toy With Me, Miss Nagatoro!",
+        "uk": "Не дражни мене, Нагаторо-сан",
+        "cs": "Nehraj si se mnou Nagatoro",
+        "es": "No me rayes, Nagatoro",
+        "pt-BR": "Não Mexa Comigo, Nagatoro",
+        "pl": "Nie drocz się ze mną, Nagatoro!",
+        "vi": "Đừng bắt nạt anh nữa, Nagatoro!!!",
+        "tr": "Uğraşma Benimle Nagatoro-san"
+      },
+      "altTitles": [
+        {
+          "lang": "es-419",
+          "text": "No me Molestes, Nagatoro-san"
+        },
+        {
+          "lang": "en",
+          "text": "Please Don't Bully Me, Nagatoro"
+        },
+        {
+          "lang": "vi",
+          "text": "Đừng chọc anh nữa mà, Nagatoro-san"
+        }
+      ],
+      "description": {
+        "en": "Naoto Hachiouji —our spineless— MC (Known also as \"Senpai\") is a second-year high school student and a loner who spends his afternoons at the Arts Club room. He attracts the attention of one of his schoolmates, a sadistic freshman girl named Nagatoro. However, in between the bullying and teasing, something else begins to blossom.\n\nA lovey-dovey(…?) story between a shy nerd and an S-Dere (Sadistic Tsundere) begins.\n\nLinks:\n\n- Alternative Official English - K Manga (U.S. Only)",
+        "es": "Naoto Hachioji está en segundo de bachillerato, es un chico tan tímido e introvertido como buen dibujante. Un día, mientras busca un sitio donde sentarse a dibujar en la biblioteca, se le caen las páginas del manga que hacía, justo al lado de un grupo de chicas que, al verlas, se ríen de él en su cara y se van… excepto una estudiante de primero, Hayase Nagatoro, que básicamente empieza a darle caña hasta hacerlo llorar.\n\nDesde entonces, Nagatoro y consecuentemente sus amigas, no van a parar de rayar a su “senpai” y molestarlo de todas las maneras posibles… Pero hay tres cosas a tener en cuenta: Nagatoro es especialmente tocanarices cuando están a solas, se molesta bastante si sus amigas se pasan con él, y en definitiva lo que ella busca es que su senpai salga de su burbuja autoimpuesta para que se divierta y conozca un poco el mundo que lo rodea… y quizás algo más…",
+        "ja": "憎たらしいけど愛おしい。苦しいのに傍にいたい。あなたの中の何かが目覚める、“Sデレ少女”の物語。",
+        "pl": "Naoto Hachiouji to nieśmiały chłopak, którego mało co przeraża tak, jak wredne dziewczyny. Nic więc dziwnego, że jego największym szkolnym koszmarem zostaje Nagatoro – koleżanka z niższego roku, która obrała go sobie za cel, regularnie serwując mu atrakcje z pogranicza wojskowej fali i końskich zalotów. Choć wydawać by się mogło, że szkolne życie chłopaka na zawsze pozostanie pasmem nieszczęść, nieoczekiwanie relacja tych dwojga zaczyna zmierzać w niespodziewanym kierunku…\n\n(źródło: Studio JG)",
+        "ru": "Нагаторо - переведённая ученица в старшей школе, которой нравится дразнить своего семпая. Но он всё стерпит. И пусть ему придётся пройти через все виды издевательств - он всё простит, потому что влюблён.",
+        "es-419": "A la estudiante de preparatoria Hayase Nagatoro le encanta pasar su tiempo libre haciendo una cosa, ¡y eso es molestar a su Senpai! Después de que Nagatoro y sus amigos se topan con los dibujos del aspirante a artista, disfrutan molestando sin piedad al tímido Senpai. Nagatoro decide continuar con su cruel juego y lo visita a diario para poder obligar a Senpai a hacer lo que le interese en ese momento, especialmente si eso lo hace sentir incómodo. Ligeramente interesado por Nagatoro y algo temeroso de ella, Senpai está constantemente involucrado en sus payasadas mientras sus intereses, pasatiempos, apariencia e incluso personalidad se usan en su contra mientras ella se entretiene a sus expensas. A medida que pasa el tiempo, Senpai se da cuenta de que no le desagrada la presencia de Nagatoro, y los dos desarrollan una amistad incómoda mientras uno soporta pacientemente las payasadas del otro.",
+        "pt-BR": "Nagatoro é uma menina de primeiro ano na escola que adora fazer bullying com seu Senpai. Mas ele aceita isso, mesmo depois de ter passado por todos os tipos de situações humilhantes e embaraçosas, porque ele está apaixonado por ela."
+      },
+      "cover": "https://uploads.mangadex.org/covers/d86cf65b-5f6c-437d-a0af-19a31f94ec55/5e4a4e0e-b2a6-4e7e-8e6e-169a8d26c7a8.jpg",
+      "people": [
+        {
+          "name": "774 (Nanashi)",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "sports"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "gyaru"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2017
+      },
+      "original": "ja",
+      "languages": [
+        "id",
+        "ru",
+        "es-419",
+        "pt-BR",
+        "vi",
+        "fa",
+        "it",
+        "sr",
+        "en",
+        "cs",
+        "zh-Hans",
+        "tr",
+        "nl",
+        "uk",
+        "hu",
+        "es",
+        "pt"
+      ],
+      "related": [
+        {
+          "ref": "1cf13b4c-fa1c-4832-a4ce-969d10c37a65",
+          "relation": "other"
+        },
+        {
+          "ref": "2a4bc9ec-2d70-428a-8b46-27f6218ed267",
+          "relation": "other"
+        },
+        {
+          "ref": "546668d6-b91a-4c4f-8391-29f3e7e5bd86",
+          "relation": "other"
+        },
+        {
+          "ref": "9c4dbf10-10c3-496d-95d4-53b6bd8eccd7",
+          "relation": "other"
+        },
+        {
+          "ref": "b20ad1dc-23df-427d-bc64-00db3051cb19",
+          "relation": "other"
+        },
+        {
+          "ref": "b775fa6f-a72e-444c-b78b-a21c370490df",
+          "relation": "other"
+        },
+        {
+          "ref": "bd251d1a-0d27-454e-89c1-f2951fb03cee",
+          "relation": "other"
+        },
+        {
+          "ref": "df26bf01-110d-4b7c-9b7a-964ca39a784e",
+          "relation": "other"
+        },
+        {
+          "ref": "e7913068-ddf7-4aa4-9be6-35c204efb27a",
+          "relation": "other"
+        }
+      ]
     },
     {
       "ref": "eb2d1a45-d4e7-4e32-a171-b5b029c5b0cb",
@@ -2850,6 +3148,18 @@
         "start": 2015
       },
       "original": "ja",
+      "languages": [
+        "pt-BR",
+        "en",
+        "ru",
+        "pl",
+        "tr",
+        "fr",
+        "es-419",
+        "es",
+        "nl",
+        "it"
+      ],
       "related": [
         {
           "ref": "19e58e5a-4ecc-4f77-8b01-1ba7c615295d",
@@ -2958,71 +3268,61 @@
       "years": {
         "start": 2022
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "es-419",
+        "pt-BR",
+        "uk",
+        "en",
+        "tr",
+        "id",
+        "pt",
+        "fr",
+        "es",
+        "ru",
+        "cs",
+        "ar",
+        "sr",
+        "ca",
+        "pl",
+        "la",
+        "mn",
+        "he"
+      ]
     },
     {
-      "ref": "d7037b2a-874a-4360-8a7b-07f2899152fd",
+      "ref": "202718c6-525e-4cec-a469-c945548cacc3",
       "title": {
-        "ja-Latn": "Mairimashita! Iruma-kun",
-        "ja": "魔入りました！入間くん",
-        "en": "Welcome to Demon School! Iruma-kun",
-        "ko": "마에 들어갔습니다! 이루마 군",
-        "zh-Hans": "入间同学入魔了！",
-        "fr": "Iruma à l’école des démons",
-        "id": "Selamat datang di sekolah iblis! Iruma-kun",
-        "ne": "इरुमालाई डिमन स्कूलमा स्वागत छ!",
-        "pl": "Iruma w Szkole Demonów",
-        "ru": "Приди же в Мир Демонов, Ирума-кун!",
-        "es": "Iruma-kun en el instituto demoníaco",
-        "th": "อิรุมะคุง ผจญในแดนปิศาจ!",
-        "tr": "İşte Şeytan Geliyor! Iruma-kun",
-        "vi": "Vào Ma Giới Rồi Đấy! Iruma-kun",
-        "zh-Hant": "入間同學入魔了！",
-        "ar": "إيروما-كن في مدرسة الشياطين",
-        "fa": "به مدرسه شیاطین خوش اومدی ایروما!"
+        "ja-Latn": "Anta to Osananajimi tte dake demo Iya nanoni! ~Zekkou kara Hajimaru S-kyuu Bishoujo to no Gakuen Nariagari Seikatsu~",
+        "ja": "アンタと幼なじみってだけでもイヤなのに！～絶交から始まるS級美少女との学園成り上がり生活～",
+        "en": "I Hate That We're Childhood Friends!: My Rise to the Top of School Life with an S-Rank Beauty Begins After a Falling-Out",
+        "id": "Aku Benci Kita Berteman Sejak Kecil! — Kebangkitanku ke Puncak Kehidupan Sekolah dengan Si Cantik Berperingkat S Dimulai Setelah Perselisihan",
+        "vi": "Tôi Ghét Cái Việc Phải Làm Bạn Thuở Nhỏ Với Cậu! ~Hành Trình Vươn Lên Trong Học Đường Cùng Những Mỹ Nữ Hạng S Sau Khi Tuyệt Giao~"
       },
-      "altTitles": [
-        {
-          "lang": "tr",
-          "text": "Şeytan Okuluna Hoş Geldin, Iruma-kun"
-        },
-        {
-          "lang": "vi",
-          "text": "Iruma Giá Đáo"
-        }
-      ],
       "description": {
-        "en": "Hopeless pushover Iruma Suzuki has found himself in a devil of a predicament... His trashy parents have sold off his soul, and he now has to live and attend school in the Netherworld. But with his unique survival skills and doting demon grandfather’s support, Iruma will surely make it through this hellish experience. He'll just need to subjugate rival classmates, summon familiars, and more, all while never revealing that he's human... Easy as *aleph, bet, gimel*, right?",
-        "es": "Con una vida bastante desgraciada y unos padres vagos y avaros, Iruma es arrastrado al infierno contra su voluntad después de que estos lo vendan a un demonio. Pero para su sorpresa, la vida que le depara el inframundo es mucho mejor que la que tenía con su familia.\n\nBajo la tutela de su nuevo dueño, un poderoso, pero solitario demonio que sólo quería cumplir su anhelo de tener un nieto, empieza a asistir a un instituto del que este es director después de firmar cierto contrato con él.\n\nAhora, Iruma tiene que intentar adaptarse al mundo de los demonios mientras esconde su naturaleza humana y se enfrenta a los distintos desafíos que lo esperan en su nuevo instituto. ¡Su nueva vida demoníaca acaba de empezar!",
-        "ja": "両親の私欲で悪魔に売られた不憫な少年・入間くん。孫のいない悪魔に溺愛されて悪魔の学校に通うことになり！？",
-        "ru": "Четырнадцатилетний Судзуки Ирума только что был брошен и продан демону его безответственными родителями! Тем не менее, к своему удивлению, он оказывается теперь живет с демоном, как его приёмный внук. Затем он поступил в школу, где его дед — Салливан, работает в качестве директора. Так начинается необычайная школьная жизнь Ирумы-куна среди потусторонних, встречая много красочных лиц, принимая на себя сложные задачи, и сталкиваясь со своим истинным — я, когда он поднимается, чтобы стать кем-то великим. Уютная волшебная повседневность с случайным городским терроризмом.",
-        "tr": "On dört yaşındaki Iruma Suzuki hiçbir isteğe hayır diyemez. Sorumsuz ailesi, onları geçinmek için onu tehlikeli işlerden tehlikeli işlere koşturtur ve sonra bir gün onu bir iblise satarlar! Ancak iblis, Iruma'yı torunu olarak evlat edinmek isteyince çok şaşırır. Bu isteği reddedemeyen Iruma, büyük iblis Sullivan'ın torunu olur. Yeni sevecen iblis dedesi onu, Sullivan'ın tesadüfen müdürü olduğu İblis Okulu Babyls'e kaydettirir. Böylece Iruma-kun'un diğer dünyadakiler arasındaki sıra dışı okul hayatı başlar; birçok renkli iblisle tanışır, zorlu mücadelelere atılır ve büyük biri olmak için yükselirken gerçek benliğiyle yüzleşir.",
-        "vi": "Mairimashita! Iruma-kun là câu chuyện kể về cậu bé Suzuki Iruma, người đã bị bố mẹ mình kí khế ước bán cho ác ma để đổi lấy tiền tài và bình an. Cậu bé Iruma đáng thương từ lúc mới biết đi (1 tuổi) đã phải \"ra xã hội\" lăn lộn, buôn ba khắp nơi với hai vị phụ huynh \"tưng tửng\" cho đến ngày một Ác Ma đến rước cậu đến Ma giới theo khế ước. Tưởng chừng như sắp vào bụng quỷ thì vị Ác Ma già nua này đã khóc lóc yêu cầu cậu làm cháu trai ông ta, với bản tính lương thiện và tốt bụng đến cả bản thân mình cũng phải kinh ngạc, cậu bất đắc dĩ đã đồng ý lời đề nghị đó và nhập học trường Ác Ma theo ý ông ta. Chuyện gì sẽ xảy ra tiếp theo, mời các bạn theo dõi cuộc sống học đường đầy bất thường của Iruma-kun.",
-        "pt-BR": "Iruma Suzuki, de quatorze anos, não pode dizer não a nenhum pedido. Seus pais irresponsáveis o fazem trabalhar em empregos perigosos para sustentá-los, e então um dia eles o vendem para um demônio! Mas, para sua surpresa, o demônio quer adotar Iruma como seu neto?\n\nIncapaz de recusar seu pedido, Iruma torna-se neto do grande demônio Sullivan. Seu novo avô demônio amoroso o matricula na Demon School Babyls - onde Sullivan é coincidentemente o diretor. Assim começa a extraordinária vida escolar de Iruma-kun entre o outro mundo, encontrando muitos demônios coloridos, enfrentando desafios assustadores e enfrentando seu verdadeiro eu enquanto ele se torna alguém grande.\n\n[ 1° TEMP. DO ANIME ADAPTOU ATÉ: Vol. 7, Cap 44. ]\n[ 2° TEMP. DO ANIME ADAPTOU ATÉ: Vol. 11, Cap 94. ]\n[ 3° TEMP. DO ANIME ADAPTOU ATÉ: Vol. 17, metade do Cap 147.]"
+        "en": "Kazuma Suzuki was just your average high schooler—until his childhood friend, Rua Takayashiki, a beautiful, sharp-tongued girl who also happened to be the granddaughter of the school chairman and the nation's top idol, cut all ties with him using a line straight out of a drama. Forced into submission for years as her so-called childhood friend, Kazuma decides it's finally time for his first-ever rebellion. He's done playing lapdog. This time, he's taking back his freedom—and aiming for a normal school life. Escaping a powerful beauty like her is easier said than done...",
+        "fr": "Kazuma Suzuki était juste un lycéen ordinaire, jusqu’à ce que son amie d’enfance, Rua Takayashiki, une fille magnifique à la langue bien pendue, qui se trouve aussi être la petite-fille du président de l’école et la plus grande idole du pays, coupe tout contact avec lui en lançant une réplique digne d’un drama.\n\nForcé à se soumettre pendant des années sous le titre d’\"ami d’enfance\", Kazuma décide qu’il est enfin temps de se rebeller pour la première fois de sa vie. Il en a fini de jouer les toutous dociles. Cette fois, il reprend sa liberté — et vise une vie scolaire normale.\n\nMais échapper à une beauté aussi puissante qu’elle… est plus facile à dire qu’à faire.",
+        "id": "Kazuma Suzuki hanyalah siswa SMA biasa—sampai sahabat masa kecilnya, Rua Takayashiki, seorang gadis cantik berlidah tajam yang juga merupakan cucu dari kepala sekolah dan idola nasional, memutuskan semua hubungan dengannya menggunakan dialog yang diambil dari sebuah drama.\n\nDipaksa tunduk selama bertahun-tahun sebagai apa yang disebut sahabat masa kecilnya, Kazuma memutuskan bahwa inilah saatnya untuk pemberontakan pertamanya. Ia sudah selesai menjadi anjing piaraan. Kali ini, ia mengambil kembali kebebasannya—dan mengincar kehidupan sekolah yang normal.\n\nMelarikan diri dari wanita cantik yang kuat seperti dia lebih mudah diucapkan daripada dilakukan...",
+        "ja": "日本でもトップクラスの才能が集う通称“Ｓ級学園”に通う、自称どこにでもいる少年、鈴木和真は現役トップアイドルにして理事長の孫という名実ともに学園のトップに君臨する幼なじみの高慢性悪美少女、高屋敷瑠亜から「アンタと幼なじみってだけでもイヤなのにw」とクラスメイトの面前でバカにされ笑いものにされる。「ああ、俺もだよ」と瑠亜との絶縁を宣言した和真は今まで絶対服従を強いられてきた人生から脱却し、普通の学園生活を目指すことに。しかし和真は実は普通とは程遠い規格外のチート級能力の持ち主で本人の自覚もないまま学園のＳ級美少女たちからモテまくることに…！？",
+        "pl": "Kazuma Suzuki był po prostu przeciętnym licealistą - dopóki jego przyjaciółka z dzieciństwa, Rua Takayashiki, piękna dziewczyna o ostrym języku, która również była wnuczką przewodniczącego szkoły i najsławniejszą idolką w kraju, zerwała z nim wszelkie więzi przy użyciu kwestii wprost z dramatu. Zmuszony do uległości przez lata jako tak zwany przyjacel z dzieciństwa, Kazuma postanawia, że nadszedł czas na jego pierwszy w historii bunt. Skończy być jej sługusem. Odzyska swoją wolność i będzie dążył do normalnego życia szkolnego. Ale ucieczka od potężnej piękności, takiej jak ona, to coś co łatwiej powiedzieć niż zrobić...",
+        "vi": "Suzuki Kazuma, nhân vật chính bình thường, đã bị cô lập bởi Takayashiki Rua,một cô gái xinh đẹp nhưng hãm l*n, cháu cưng của hiệu trưởng trường và có quyền lực lẫn danh tiếng lớn như một thần tượng hàng đầu. Cho đến bây giờ, anh ta đã bị buộc phải ở vị trí vâng lời tuyệt đối với tư cách là một người bạn thời thơ ấu của Rua, nhưng lần đầu tiên trong đời, anh ta quyết định nổi dậy và nhắm đến cuộc đời bình yên cho bản thân mình…"
       },
-      "cover": "https://uploads.mangadex.org/covers/d7037b2a-874a-4360-8a7b-07f2899152fd/59ab55ed-a537-426e-b755-6337740df580.jpg",
+      "cover": "https://uploads.mangadex.org/covers/202718c6-525e-4cec-a469-c945548cacc3/ecfc917a-91ab-4d83-a020-72b4a2f95fe3.jpg",
       "people": [
         {
-          "name": "Nishi Osamu",
+          "name": "Yuuji Yuuji",
           "roles": [
-            "story",
+            "story"
+          ]
+        },
+        {
+          "name": "Touno Kiri",
+          "roles": [
             "art"
           ]
         }
       ],
       "tags": [
-        {
-          "kind": "theme",
-          "name": "monsters"
-        },
-        {
-          "kind": "genre",
-          "name": "action"
-        },
-        {
-          "kind": "theme",
-          "name": "demons"
-        },
         {
           "kind": "genre",
           "name": "romance"
@@ -3033,57 +3333,42 @@
         },
         {
           "kind": "theme",
-          "name": "crossdressing"
-        },
-        {
-          "kind": "theme",
-          "name": "magic"
+          "name": "harem"
         },
         {
           "kind": "genre",
-          "name": "isekai"
+          "name": "drama"
         },
         {
           "kind": "theme",
           "name": "school life"
         },
         {
-          "kind": "genre",
-          "name": "fantasy"
+          "kind": "format",
+          "name": "adaptation"
         },
         {
           "kind": "demographic",
-          "name": "shounen"
+          "name": "seinen"
         }
       ],
       "category": "manga",
-      "rating": "safe",
+      "rating": "suggestive",
       "status": "ongoing",
       "years": {
-        "start": 2017
+        "start": 2025
       },
       "original": "ja",
-      "related": [
-        {
-          "ref": "4a904949-da95-4d7d-8b39-9af045ccc25e",
-          "relation": "other"
-        },
-        {
-          "ref": "61526d2c-1a12-402e-9072-76d4a8010cbd",
-          "relation": "other"
-        },
-        {
-          "ref": "a2263632-9329-4e3d-95d5-ee9022128581",
-          "relation": "other"
-        },
-        {
-          "ref": "c8a49176-cf28-42e5-960e-8efd2d903323",
-          "relation": "other"
-        },
-        {
-          "ref": "ea47525d-99df-45b5-9103-dd853f49f8c3",
-          "relation": "other"
-        }
+      "languages": [
+        "en",
+        "zh-Hant",
+        "id",
+        "pt-BR",
+        "ar",
+        "pl",
+        "vi",
+        "fr",
+        "es-419"
       ]
     }
   ],

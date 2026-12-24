@@ -225,7 +225,8 @@ of the points beside it.
 | `reads(link(ref))` is `ref`, for every ref in every answer | S1.15 |
 | Every answer fits the model, with no empty value, no markup and no word outside its list | S2.1–S2.4 |
 | Chapter refs are unique, and volumes come after chapters | S2.5, S2.7 |
-| Where the person chooses `languages`, a series with no chapter in them lists those it has | S2.5 |
+| A series' chapters, and its volumes, run from the first to the last in each language | S2.5 |
+| Where the person chooses `languages`: none by default, every series says the ones it has, each language a chapter says is an option, and a series with no chapter in those chosen lists those it has | S2.5 |
 | `extra` is within its size, `derive(extra)` of each item answers that item with no request, and no case expects derive to fail | S2.10, S2.11, S3.12 |
 | A list's parts move on: no item twice, and the last `next` is `null` | S3.1 |
 | A window of time (today, this week) is a list or an order, never a filter | S3.4 |

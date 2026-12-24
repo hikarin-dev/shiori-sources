@@ -15,7 +15,7 @@
       },
       "stats": {
         "score": 9.83,
-        "rank": 1235
+        "rank": 1175
       }
     },
     {
@@ -33,7 +33,7 @@
       },
       "stats": {
         "score": 9.62,
-        "rank": 1364
+        "rank": 1407
       }
     },
     {
@@ -51,7 +51,7 @@
       },
       "stats": {
         "score": 9.67,
-        "rank": 3833
+        "rank": 3784
       }
     },
     {
@@ -69,7 +69,7 @@
       },
       "stats": {
         "score": 9.49,
-        "rank": 2768
+        "rank": 2850
       }
     },
     {
@@ -101,7 +101,7 @@
       },
       "stats": {
         "score": 10,
-        "rank": 7969
+        "rank": 8413
       }
     },
     {
@@ -173,6 +173,24 @@
       }
     },
     {
+      "ref": "opy",
+      "title": "Immortal Regis",
+      "cover": "https://s.mfcdn.nl/images/poster/f/b0/fb01bb151bdf5ebd61144844e24f0b5a@300.webp",
+      "category": "manhwa",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2006
+      },
+      "counts": {
+        "chapters": 44
+      },
+      "stats": {
+        "score": 10,
+        "rank": 0
+      }
+    },
+    {
       "ref": "rormo",
       "title": "DIE LOVE",
       "cover": "https://s.mfcdn.nl/images/poster/c/88/c88a6ff77df1981b40017cedf97b5986@300.webp",
@@ -202,24 +220,6 @@
       },
       "counts": {
         "chapters": 27
-      },
-      "stats": {
-        "score": 10,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "opy",
-      "title": "Immortal Regis",
-      "cover": "https://s.mfcdn.nl/images/poster/f/b0/fb01bb151bdf5ebd61144844e24f0b5a@300.webp",
-      "category": "manhwa",
-      "rating": "suggestive",
-      "status": "completed",
-      "years": {
-        "start": 2006
-      },
-      "counts": {
-        "chapters": 44
       },
       "stats": {
         "score": 10,
@@ -295,7 +295,7 @@
       },
       "stats": {
         "score": 9.14,
-        "rank": 6057
+        "rank": 6260
       }
     },
     {
@@ -313,7 +313,7 @@
       },
       "stats": {
         "score": 10,
-        "rank": 3527
+        "rank": 3760
       }
     },
     {
@@ -349,7 +349,7 @@
       },
       "stats": {
         "score": 9.06,
-        "rank": 1074
+        "rank": 1010
       }
     },
     {
@@ -367,7 +367,7 @@
       },
       "stats": {
         "score": 9.29,
-        "rank": 8005
+        "rank": 8202
       }
     },
     {
@@ -385,7 +385,7 @@
       },
       "stats": {
         "score": 9.06,
-        "rank": 1326
+        "rank": 1321
       }
     },
     {
@@ -421,7 +421,7 @@
       },
       "stats": {
         "score": 9.08,
-        "rank": 6662
+        "rank": 6554
       }
     },
     {
@@ -471,7 +471,7 @@
       },
       "stats": {
         "score": 10,
-        "rank": 0
+        "rank": 9987
       }
     },
     {
@@ -489,7 +489,7 @@
       },
       "stats": {
         "score": 10,
-        "rank": 5974
+        "rank": 5886
       }
     },
     {

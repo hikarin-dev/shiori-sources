@@ -149,6 +149,9 @@
         "start": 2001
       },
       "original": "ja",
+      "languages": [
+        "en"
+      ],
       "related": [
         {
           "ref": "94f85fd7-e6cf-498c-844d-3fbd55a81331",
@@ -207,7 +210,10 @@
       "years": {
         "start": 2015
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "en"
+      ]
     },
     {
       "ref": "beb25ef5-a947-423c-948c-2a43c038f3b4",
@@ -251,7 +257,10 @@
       "years": {
         "start": 2016
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "en"
+      ]
     },
     {
       "ref": "b63c4dad-1c67-4616-b4c1-73b2e6a7eb2e",
@@ -297,7 +306,11 @@
       "category": "manga",
       "rating": "safe",
       "status": "completed",
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "en",
+        "tr"
+      ]
     },
     {
       "ref": "2c4f6295-c63f-468d-a8fb-db88d226522c",
@@ -343,7 +356,10 @@
       "category": "manga",
       "rating": "safe",
       "status": "completed",
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "en"
+      ]
     },
     {
       "ref": "12d39e07-03a2-4063-b5ed-6f6f736a7c4b",
@@ -394,7 +410,10 @@
       "years": {
         "start": 2013
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "en"
+      ]
     },
     {
       "ref": "99127ba3-1e4d-47f5-96cd-607e8f17f0ae",
@@ -447,7 +466,10 @@
       "years": {
         "start": 2005
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "en"
+      ]
     },
     {
       "ref": "18d15342-e478-4073-9e13-175af4c182a1",
@@ -502,7 +524,10 @@
       "years": {
         "start": 1994
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "en"
+      ]
     },
     {
       "ref": "c557bee8-0eca-44f8-8983-868a9b842c77",
@@ -552,6 +577,9 @@
         "start": 2017
       },
       "original": "ja",
+      "languages": [
+        "en"
+      ],
       "related": [
         {
           "ref": "db58a68b-78c5-4a15-a3d8-fb8d94bc8f19",
@@ -617,6 +645,9 @@
         "start": 2014
       },
       "original": "ja",
+      "languages": [
+        "en"
+      ],
       "related": [
         {
           "ref": "6a885c00-c135-485c-9635-379619e917a6",
@@ -687,6 +718,9 @@
       "rating": "safe",
       "status": "completed",
       "original": "ko",
+      "languages": [
+        "en"
+      ],
       "direction": "vertical"
     },
     {
@@ -747,7 +781,10 @@
       "years": {
         "start": 2005
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "en"
+      ]
     },
     {
       "ref": "6413f0ab-a5eb-4bb0-bf43-29beb51a9c8c",
@@ -804,6 +841,9 @@
         "start": 2013
       },
       "original": "ja",
+      "languages": [
+        "en"
+      ],
       "related": [
         {
           "ref": "0e808eb1-b04a-482a-9c83-9b48bf6217a6",
@@ -875,6 +915,9 @@
       "rating": "safe",
       "status": "completed",
       "original": "ja",
+      "languages": [
+        "en"
+      ],
       "related": [
         {
           "ref": "c67a9f77-36be-4b8f-b326-64a5841dc792",
@@ -955,7 +998,10 @@
       "category": "manga",
       "rating": "safe",
       "status": "completed",
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "en"
+      ]
     },
     {
       "ref": "430a75be-281c-4a0e-9537-14db352cad92",
@@ -1011,7 +1057,10 @@
       "years": {
         "start": 2013
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "en"
+      ]
     },
     {
       "ref": "d070b3f4-edb5-4064-bdcc-f70269e122e7",
@@ -1086,6 +1135,9 @@
         "start": 2015
       },
       "original": "ja",
+      "languages": [
+        "en"
+      ],
       "related": [
         {
           "ref": "16fea29f-2511-47e0-bdc5-cf73e08c7143",
@@ -1150,7 +1202,10 @@
       "category": "manga",
       "rating": "erotica",
       "status": "completed",
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "en"
+      ]
     },
     {
       "ref": "f0d010f1-f8cc-4f81-b332-e3d86d207e75",
@@ -1196,6 +1251,9 @@
         "start": 2004
       },
       "original": "ja",
+      "languages": [
+        "en"
+      ],
       "related": [
         {
           "ref": "1efbf595-725a-4b47-b5df-5bccab14fcb1",
@@ -1260,7 +1318,10 @@
       "years": {
         "start": 2014
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "en"
+      ]
     }
   ],
   "next": 20

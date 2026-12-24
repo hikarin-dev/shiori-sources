@@ -790,6 +790,7 @@
     }
   },
   "gives": [
+    "languages",
     "altTitles",
     "description",
     "cover",
@@ -819,9 +820,7 @@
       "id": "languages",
       "name": "Languages",
       "kind": "many",
-      "default": [
-        "en"
-      ],
+      "default": [],
       "options": [
         {
           "id": "en",
@@ -832,7 +831,7 @@
           "name": "Spanish"
         },
         {
-          "id": "es-la",
+          "id": "es-419",
           "name": "Spanish (Latin America)"
         },
         {

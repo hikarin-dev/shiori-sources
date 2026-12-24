@@ -14,7 +14,7 @@
         "chapters": 353
       },
       "stats": {
-        "score": 9.17,
+        "score": 9.16,
         "rank": 1
       }
     },
@@ -32,7 +32,7 @@
         "chapters": 1202
       },
       "stats": {
-        "score": 9.68,
+        "score": 9.69,
         "rank": 2
       }
     },
@@ -50,7 +50,7 @@
         "chapters": 176
       },
       "stats": {
-        "score": 7.69,
+        "score": 7.67,
         "rank": 3
       }
     },
@@ -68,7 +68,7 @@
         "chapters": 372
       },
       "stats": {
-        "score": 9.57,
+        "score": 9.56,
         "rank": 4
       }
     },
@@ -101,10 +101,10 @@
         "start": 2020
       },
       "counts": {
-        "chapters": 320
+        "chapters": 321
       },
       "stats": {
-        "score": 9.76,
+        "score": 9.75,
         "rank": 6
       }
     },
@@ -122,7 +122,7 @@
         "chapters": 392
       },
       "stats": {
-        "score": 9.43,
+        "score": 9.42,
         "rank": 7
       }
     },
@@ -140,7 +140,7 @@
         "chapters": 323
       },
       "stats": {
-        "score": 8.54,
+        "score": 8.56,
         "rank": 8
       }
     },
@@ -176,7 +176,7 @@
         "chapters": 410
       },
       "stats": {
-        "score": 9.7,
+        "score": 9.69,
         "rank": 10
       }
     },
@@ -212,7 +212,7 @@
         "chapters": 124
       },
       "stats": {
-        "score": 9.65,
+        "score": 9.61,
         "rank": 12
       }
     },
@@ -227,7 +227,7 @@
         "start": 2022
       },
       "counts": {
-        "chapters": 232
+        "chapters": 233
       },
       "stats": {
         "score": 9.58,
@@ -245,7 +245,7 @@
         "start": 2018
       },
       "counts": {
-        "chapters": 431
+        "chapters": 432
       },
       "stats": {
         "score": 9.71,
@@ -263,11 +263,29 @@
         "start": 2022
       },
       "counts": {
-        "chapters": 194
+        "chapters": 195
       },
       "stats": {
         "score": 9.48,
         "rank": 15
+      }
+    },
+    {
+      "ref": "92lx",
+      "title": "Shangri-La Frontier: From Trash-Game Hunter to God-Tier Game Master!",
+      "cover": "https://s.mfcdn.nl/images/poster/3/e5/3e56049fe0b9c9cddaf354a3a01a4eed@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2020
+      },
+      "counts": {
+        "chapters": 291
+      },
+      "stats": {
+        "score": 9.74,
+        "rank": 17
       }
     },
     {
@@ -303,78 +321,7 @@
       },
       "stats": {
         "score": 9.45,
-        "rank": 17
-      }
-    },
-    {
-      "ref": "92lx",
-      "title": "Shangri-La Frontier: From Trash-Game Hunter to God-Tier Game Master!",
-      "cover": "https://s.mfcdn.nl/images/poster/3/e5/3e56049fe0b9c9cddaf354a3a01a4eed@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2020
-      },
-      "counts": {
-        "chapters": 290
-      },
-      "stats": {
-        "score": 9.75,
         "rank": 18
-      }
-    },
-    {
-      "ref": "kxozr",
-      "title": "God-Tier Assassin: I Am the Shadow",
-      "cover": "https://s.mfcdn.nl/images/poster/f/0a/f0ac4b1091307c5a1f12dddf0fffb31a@300.webp",
-      "category": "manhua",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2025
-      },
-      "counts": {
-        "chapters": 163
-      },
-      "stats": {
-        "score": 7.84,
-        "rank": 19
-      }
-    },
-    {
-      "ref": "m2y8v",
-      "title": "Nano Machine",
-      "cover": "https://s.mfcdn.nl/images/poster/2/8d/28d5396bf83d0850e9c7ec19ca424446@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2020
-      },
-      "counts": {
-        "chapters": 343
-      },
-      "stats": {
-        "score": 8.94,
-        "rank": 20
-      }
-    },
-    {
-      "ref": "42kvx",
-      "title": "My New Girlfriend Is Not Human?",
-      "cover": "https://s.mfcdn.nl/images/poster/9/9c/99c878b9b14ad5611805529c9a9cf3ec@300.webp",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2024
-      },
-      "counts": {
-        "chapters": 210
-      },
-      "stats": {
-        "score": 9.5,
-        "rank": 23
       }
     },
     {
@@ -391,8 +338,79 @@
         "chapters": 271
       },
       "stats": {
-        "score": 9.02,
+        "score": 8.99,
+        "rank": 19
+      }
+    },
+    {
+      "ref": "kxozr",
+      "title": "God-Tier Assassin: I Am the Shadow",
+      "cover": "https://s.mfcdn.nl/images/poster/f/0a/f0ac4b1091307c5a1f12dddf0fffb31a@300.webp",
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 165
+      },
+      "stats": {
+        "score": 7.79,
+        "rank": 20
+      }
+    },
+    {
+      "ref": "m2y8v",
+      "title": "Nano Machine",
+      "cover": "https://s.mfcdn.nl/images/poster/2/8d/28d5396bf83d0850e9c7ec19ca424446@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2020
+      },
+      "counts": {
+        "chapters": 343
+      },
+      "stats": {
+        "score": 8.93,
+        "rank": 21
+      }
+    },
+    {
+      "ref": "42kvx",
+      "title": "My New Girlfriend Is Not Human?",
+      "cover": "https://s.mfcdn.nl/images/poster/9/9c/99c878b9b14ad5611805529c9a9cf3ec@300.webp",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "counts": {
+        "chapters": 210
+      },
+      "stats": {
+        "score": 9.51,
         "rank": 22
+      }
+    },
+    {
+      "ref": "v92q7",
+      "title": "Kagurabachi",
+      "cover": "https://s.mfcdn.nl/images/poster/4/b9/4b913c760078246f88cc4a1de3a3da01@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "counts": {
+        "chapters": 143
+      },
+      "stats": {
+        "score": 9.64,
+        "rank": 24
       }
     },
     {
@@ -409,26 +427,8 @@
         "chapters": 594
       },
       "stats": {
-        "score": 9.44,
-        "rank": 21
-      }
-    },
-    {
-      "ref": "90vp0",
-      "title": "The Bastard of Swordborne",
-      "cover": "https://s.mfcdn.nl/images/poster/8/dc/8dc9a841ccd6e84b0c79182a9741532c@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "hiatus",
-      "years": {
-        "start": 2024
-      },
-      "counts": {
-        "chapters": 125
-      },
-      "stats": {
-        "score": 9.06,
-        "rank": 25
+        "score": 9.45,
+        "rank": 23
       }
     },
     {
@@ -446,24 +446,78 @@
       },
       "stats": {
         "score": 9.69,
+        "rank": 25
+      }
+    },
+    {
+      "ref": "90vp0",
+      "title": "The Bastard of Swordborne",
+      "cover": "https://s.mfcdn.nl/images/poster/8/dc/8dc9a841ccd6e84b0c79182a9741532c@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "hiatus",
+      "years": {
+        "start": 2024
+      },
+      "counts": {
+        "chapters": 125
+      },
+      "stats": {
+        "score": 9.07,
         "rank": 26
       }
     },
     {
-      "ref": "v92q7",
-      "title": "Kagurabachi",
-      "cover": "https://s.mfcdn.nl/images/poster/4/b9/4b913c760078246f88cc4a1de3a3da01@300.webp",
-      "category": "manga",
+      "ref": "418lo",
+      "title": "Infinite Evolution Starting from Zero",
+      "cover": "https://s.mfcdn.nl/images/poster/a/1c/a1cabad5610b82b7b954556915b31072@300.webp",
+      "category": "manhua",
       "rating": "safe",
       "status": "ongoing",
       "years": {
-        "start": 2023
+        "start": 2025
       },
       "counts": {
-        "chapters": 143
+        "chapters": 251
       },
       "stats": {
-        "score": 9.63,
+        "score": 6.62,
+        "rank": 27
+      }
+    },
+    {
+      "ref": "pj5p9",
+      "title": "Chained Soldier",
+      "cover": "https://s.mfcdn.nl/images/poster/2/d4/2d41ef78fb3212709ad86e769aea2449@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2019
+      },
+      "counts": {
+        "chapters": 189
+      },
+      "stats": {
+        "score": 9.38,
+        "rank": 30
+      }
+    },
+    {
+      "ref": "l33",
+      "title": "Naruto",
+      "cover": "https://s.mfcdn.nl/images/poster/b/4a/b4a08fca65ac3bcbd0fb8e69350b3d16@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 1999
+      },
+      "counts": {
+        "chapters": 700
+      },
+      "stats": {
+        "score": 9.5,
         "rank": 28
       }
     },
@@ -482,60 +536,6 @@
       },
       "stats": {
         "score": 9.43,
-        "rank": 24
-      }
-    },
-    {
-      "ref": "yq6vj",
-      "title": "The Remarried Empress",
-      "cover": "https://s.mfcdn.nl/images/poster/7/bf/7bf7b4c2cd1aba66351ba56fc129c8b6@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2019
-      },
-      "counts": {
-        "chapters": 253
-      },
-      "stats": {
-        "score": 8.69,
-        "rank": 27
-      }
-    },
-    {
-      "ref": "l33",
-      "title": "Naruto",
-      "cover": "https://s.mfcdn.nl/images/poster/b/4a/b4a08fca65ac3bcbd0fb8e69350b3d16@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 1999
-      },
-      "counts": {
-        "chapters": 700
-      },
-      "stats": {
-        "score": 9.5,
-        "rank": 30
-      }
-    },
-    {
-      "ref": "29rn4",
-      "title": "Firefly Wedding",
-      "cover": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@300.webp",
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "completed",
-      "years": {
-        "start": 2023
-      },
-      "counts": {
-        "chapters": 79
-      },
-      "stats": {
-        "score": 9.32,
         "rank": 29
       }
     }

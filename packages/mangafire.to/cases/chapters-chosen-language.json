@@ -10,13 +10,13 @@
   ],
   "settings": {
     "languages": [
-      "es-la"
+      "es-419"
     ]
   },
   "asks": [
     "page-site-get-99d4cb62",
-    "page-site-get-cbc8b606",
-    "page-site-get-b65583fa"
+    "page-site-get-70425df6",
+    "page-site-get-f7968951"
   ],
   "gives": "chapters-chosen-language.answer.json"
 }

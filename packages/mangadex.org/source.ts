@@ -34,6 +34,7 @@ const CODES: Record<string, string> = {
   zh: 'zh-Hans', 'zh-hk': 'zh-Hant', 'zh-ro': 'zh-Latn', 'ja-ro': 'ja-Latn', 'ko-ro': 'ko-Latn', 'pt-br': 'pt-BR',
   'es-la': 'es-419', tl: 'fil',
 };
+const SITE_CODES: Record<string, string> = Object.fromEntries(Object.entries(CODES).map(([site, code]) => [code.toLowerCase(), site]));
 const KINDS: Record<string, Tagged> = { genre: 'genre', theme: 'theme', format: 'format', content: 'tag' };
 type Tagged = 'genre' | 'theme' | 'format' | 'tag';
 
@@ -56,6 +57,7 @@ interface Manga {
   artists?: Person[];
   cover?: string;
   related?: { id: string; related: string }[];
+  languages?: string[];
 }
 interface AtHome { base: string; hash: string; data: string[] }
 
@@ -125,6 +127,7 @@ function mangaOf(entity: unknown): Manga {
     artists: named('artist'),
     cover: rels.filter((r) => r.type === 'cover_art').map((r) => (isObj(r.attributes) ? str(r.attributes.fileName) : undefined)).find(Boolean),
     related: rels.filter((r) => r.type === 'manga' && str(r.related)).map((r) => ({ id: String(r.id).toLowerCase(), related: String(r.related) })),
+    languages: asList(a.availableTranslatedLanguages).filter((l): l is string => typeof l === 'string'),
   });
 }
 
@@ -177,6 +180,7 @@ function derivedOf(m: Manga): Derived {
     original,
     direction: has('long strip') ? 'vertical' : undefined,
     related: asList(m.related).filter(isObj).map((r) => ({ ref: String(r.id), relation: r.related === 'prequel' || r.related === 'sequel' ? r.related : 'other' })),
+    languages: [...new Set(asList(m.languages).map(lang).filter((l) => l !== undefined))],
   });
 }
 
@@ -227,7 +231,7 @@ export default defineSource((h) => {
   };
   const languages = async (): Promise<string[]> => {
     const chosen = await h.setting('languages');
-    return Array.isArray(chosen) ? chosen.filter((l): l is string => typeof l === 'string') : [];
+    return Array.isArray(chosen) ? chosen.filter((l): l is string => typeof l === 'string').map((l) => SITE_CODES[l] ?? l) : [];
   };
   const includes: Params = [['includes[]', 'author'], ['includes[]', 'artist'], ['includes[]', 'cover_art']];
 

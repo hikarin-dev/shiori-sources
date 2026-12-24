@@ -361,6 +361,7 @@
     ]
   },
   "gives": [
+    "languages",
     "altTitles",
     "description",
     "cover",
@@ -388,9 +389,7 @@
       "id": "languages",
       "name": "Chapter languages",
       "kind": "many",
-      "default": [
-        "en"
-      ],
+      "default": [],
       "options": [
         {
           "id": "af",
@@ -433,11 +432,11 @@
           "name": "Catalan"
         },
         {
-          "id": "zh",
+          "id": "zh-hans",
           "name": "Chinese (Simplified)"
         },
         {
-          "id": "zh-hk",
+          "id": "zh-hant",
           "name": "Chinese (Traditional)"
         },
         {
@@ -473,7 +472,7 @@
           "name": "Estonian"
         },
         {
-          "id": "tl",
+          "id": "fil",
           "name": "Filipino"
         },
         {
@@ -593,7 +592,7 @@
           "name": "Slovak"
         },
         {
-          "id": "es-la",
+          "id": "es-419",
           "name": "Spanish (Latin America)"
         },
         {

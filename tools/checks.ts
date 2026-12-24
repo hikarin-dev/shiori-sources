@@ -258,7 +258,22 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
     'S2.1': () => noted('S2.1'), 'S2.2': () => noted('S2.2'), 'S2.3': () => noted('S2.3'), 'S2.4': () => noted('S2.4'),
     'S2.5': () => {
       const twice = each(rosters, 'no case answers a chapter list yet', ({ chapters: list, name }) => (new Set(list.map((ch) => ch.ref)).size === list.length ? null : `${name} gives a chapter's ref twice`));
+      // In the order they're read: numbers that fall more often than they rise start from the last. (Some fall: releases of
+      // a number, a season that counts again.)
+      const turned = each(rosters, '', ({ chapters: list, name }) => {
+        const runs = new Map<string, number[]>();
+        for (const ch of list) if (ch.number !== undefined) { const key = `${ch.language ?? ''} ${ch.kind ?? ''}`; runs.set(key, [...(runs.get(key) ?? []), ch.number]); }
+        const last = [...runs.values()].some((run) => run.reduce((sum, n, i) => (i ? sum + Math.sign(n - run[i - 1]!) : 0), 0) < 0);
+        return last ? `${name} lists the last chapter first: a series' chapters come in the order they're read` : null;
+      });
+      if (rosters.length && !('ok' in turned && turned.ok)) return turned;
       if (!('ok' in twice && twice.ok) || !manifest.settings?.some((s) => s.id === 'languages' && s.kind === 'many')) return twice;
+      const setting = manifest.settings.find((s) => s.id === 'languages')!, options = new Set((setting.options ?? []).map((o) => (typeof o === 'string' ? o : o.id).toLowerCase()));
+      if (Array.isArray(setting.default) && setting.default.length) return failed('its setting `languages` has a default: none chosen, which is every language, is where it stands');
+      const said = each(answered.filter(({ c }) => c.call === 'item' && !('throws' in c && c.throws)), '', ({ c, r }) => ((r.value as unknown as Item).languages?.length ? null : `${c.name} doesn't say the \`languages\` the series has`));
+      if (!('ok' in said && said.ok) && !('none' in said)) return said;
+      const unnamed = each(chapters.filter((ch) => ch.language !== undefined), '', (ch) => (options.has(ch.language!.toLowerCase()) ? null : `a chapter's language "${ch.language}" is no option of \`languages\``));
+      if (!('ok' in unnamed && unnamed.ok) && !('none' in unnamed)) return unnamed;
       // The languages are chosen: a series with no chapter in them lists those it has, at once or in the part after.
       let proved = false;
       for (const { c, r } of of('chapters')) {

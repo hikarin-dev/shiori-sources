@@ -155,7 +155,8 @@ it. For a site people already have galleries from, it's the key those galleries 
   item and thumbnails are read from too: `keptPage` asks it once.
 - A window of time over a popular list (today, this week, this year) is a list of its own, never a filter (S3.4).
 - `settings`: what the person may choose. A site that keeps one series in many languages has
-  `languages` (S2.5).
+  `languages` (S2.5): none chosen by default, and the item says which it has. Every release is listed, in every language: the
+  library shows them as versions, the person's own language first.
 - `pages`, where a call reads through a page of the site ([spec/package.md](spec/package.md), Site pages).
 - `gives`: the model's fields the source fills. The tester holds you to exactly these.
 
@@ -185,7 +186,7 @@ The cases a source needs, at the least:
 | a list or a search short enough to end | the last part answers `next: null` (a cursor near a long list's end is enough) |
 | a search, with a filter and an order where the site has them | search, filters, orders |
 | an item, by each kind of ref it's reached by | the item, its lasting ref |
-| a series' chapters | the whole roster in the list's own requests |
+| a series' chapters | the whole roster in the list's own requests, the first chapter first (many sites list the last first) |
 | a work's or a chapter's pages | one entry per page |
 | one page's picture, and one cover's | pictures as served |
 | a card's tags, people and counts, from the list itself or `detailsOf` | details on cards |

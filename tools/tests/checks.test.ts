@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { bootScript, sourceScript } from '../build.ts';
 import { owedLive, signedOutCases, verdicts, waiting, type Evidence, type LiveRecord } from '../checks.ts';
-import type { Json, Manifest } from '../host.ts';
+import type { Chapter, Json, Manifest } from '../host.ts';
 import { reportOf } from '../release.ts';
 import { nameOf, siteValues } from '../store.ts';
 import { withBrowser } from '../replay/run.ts';
@@ -248,8 +248,24 @@ test('S3.6 what a part\'s cards cost says which word the manifest gives them', a
   assert.match(now('each', 2, cases), /no case asks `detailsOf` of two cards or more/);
 });
 
+test('S2.5 chapters run from the first to the last in each language, its volumes too; releases of a number and a new season may step back', async () => {
+  const chapters = (numbers: number[], more: Partial<Chapter> = {}) => numbers.map((number) => ({ ref: `a1-${more.language ?? ''}${more.kind ?? ''}${number}-${Math.random()}`, number, ...more }));
+  const verdict = async (items: Json[]) => {
+    const e = await evidence();
+    const one = e.out.ran.find((r) => r.name === 'list-1')!, value = { items, next: null } as unknown as Json;
+    e.answers = new Map(e.answers).set('chapters', value);
+    e.pkg.cases = [...e.pkg.cases, { name: 'chapters', call: 'chapters', args: ['a1', null], asks: [], gives: 'x', proves: ['S2.5'] }];
+    e.out.ran = [...e.out.ran, { ...one, name: 'chapters', value, again: { ...one.again, value }, asked: [], refs: [], findings: [], exchanged: [], told: [] }];
+    return verdicts(e)['S2.5']!;
+  };
+  assert.match((await verdict(chapters([3, 2, 1]) as Json[])).why!, /^chapters lists the last chapter first/);
+  assert.match((await verdict([...chapters([1, 2, 3]), ...chapters([2, 1], { kind: 'volume' })] as Json[])).why!, /last chapter first/);
+  assert.equal((await verdict([...chapters([1, 2, 3], { language: 'en' }), ...chapters([1, 2], { language: 'fr' }), ...chapters([1, 2], { kind: 'volume' })] as Json[])).is, 'pass');
+  assert.equal((await verdict(chapters([1, 1.5, 2, 3, 1, 2, 3]) as Json[])).is, 'pass', 'a season that counts again');
+});
+
 test('S2.5 a series with no chapter in the languages chosen lists those it has: a source of chosen languages proves it by a case', async () => {
-  const languages = { id: 'languages', name: 'Languages', kind: 'many' as const, options: ['en', 'fr'], default: ['en'] };
+  const languages = { id: 'languages', name: 'Languages', kind: 'many' as const, options: ['en', 'fr'], default: [] as string[] };
   const e = await evidence([], { ...manifest, settings: [languages] });
   e.answers = new Map(e.answers);
   const list = (name: string, value: Json, chosen?: string[]) => {
@@ -259,7 +275,13 @@ test('S2.5 a series with no chapter in the languages chosen lists those it has: 
     e.out.ran = [...e.out.ran, { ...one, name, value, again: { ...one.again, value }, asked: [], refs: [], findings: [], exchanged: [], told: [] }];
     return verdicts(e)['S2.5']!;
   };
-  assert.match(list('chapters', { items: [{ ref: 'a1-1', number: 1, language: 'en' }], next: null }).why!, /^no case chooses `languages` a series has no chapter in/);
+  const one: Json = { items: [{ ref: 'a1-1', number: 1, language: 'en' }], next: null };
+  assert.match(list('chapters', one).why!, /doesn't say the `languages` the series has/);
+  assert.match(verdicts({ ...e, pkg: { ...e.pkg, manifest: { ...e.pkg.manifest, settings: [{ ...languages, default: ['en'] }] } } })['S2.5']!.why!, /has a default/);
+  for (const r of e.out.ran.filter((r) => e.pkg.cases.some((c) => c.name === r.name && c.call === 'item'))) { r.value = { ...(r.value as object), languages: ['en', 'fr'] } as unknown as Json; e.answers.set(r.name, r.value); }
+  assert.match(list('other', { items: [{ ref: 'a1-9', number: 1, language: 'de' }], next: null }).why!, /"de" is no option of `languages`/);
+  e.pkg.cases = e.pkg.cases.filter((c) => c.name !== 'other');
+  assert.match(list('chapters', one).why!, /^no case chooses `languages` a series has no chapter in/);
   assert.match(list('chosen', { items: [{ ref: 'a1-2', number: 1, language: 'fr' }], next: null }, ['fr']).why!, /^no case chooses `languages` a series has no chapter in/);
   assert.equal(list('other', { items: [{ ref: 'a1-1', number: 1, language: 'en' }], next: null }, ['fr']).is, 'pass');
   assert.match(list('none', { items: [], next: null }, ['fr']).why!, /^none lists nothing in the languages chosen \(fr\)/);

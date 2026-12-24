@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "ref": "1928a312-3062-4a5f-af6f-5fb84f12a06e",
+      "number": 1,
+      "volume": 1,
+      "posted": 1728216438,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 14
+    },
+    {
       "ref": "447e2291-2f7c-4674-a8ea-0fcc13e72238",
       "number": 1,
       "volume": 1,
@@ -10,6 +21,39 @@
       ],
       "language": "en",
       "pages": 14
+    },
+    {
+      "ref": "33a1071b-dcf6-4d00-9786-8bc98888c712",
+      "number": 1,
+      "volume": 1,
+      "posted": 1683046509,
+      "groups": [
+        "WindsOfManga"
+      ],
+      "language": "it",
+      "pages": 16
+    },
+    {
+      "ref": "f2d58d41-bf9f-4f5e-9d5a-094240cb0a24",
+      "number": 1,
+      "volume": 1,
+      "posted": 1560885098,
+      "groups": [
+        "KenshiScan"
+      ],
+      "language": "pt-BR",
+      "pages": 15
+    },
+    {
+      "ref": "c2bdf90a-414d-4e30-bbc2-1a90b2a36b9e",
+      "number": 1,
+      "volume": 1,
+      "posted": 1607112609,
+      "groups": [
+        "Hachiba learn english"
+      ],
+      "language": "fr",
+      "pages": 17
     },
     {
       "ref": "10b592f3-ab00-4367-869b-d3a487910d5f",
@@ -24,6 +68,29 @@
       "pages": 17
     },
     {
+      "ref": "76c4da1d-d771-45ec-a489-a4c76e5eb67e",
+      "number": 1,
+      "volume": 1,
+      "title": "Willkommen zurück, Onkel",
+      "posted": 1727152666,
+      "groups": [
+        "mit herzlichen Grüßen, die Kühe"
+      ],
+      "language": "de",
+      "pages": 14
+    },
+    {
+      "ref": "54b0cc5b-0aae-4a93-be7f-8e4ad25838e9",
+      "number": 1,
+      "volume": 1,
+      "posted": 1663852085,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 16
+    },
+    {
       "ref": "cc6c57ce-18f9-41e4-a6f5-30e39dcb2ecf",
       "number": 1,
       "volume": 1,
@@ -34,6 +101,28 @@
       ],
       "language": "en",
       "pages": 18
+    },
+    {
+      "ref": "f6a32745-e6da-4559-bbb4-1b7bcaf51f61",
+      "number": 1,
+      "volume": 1,
+      "posted": 1661105538,
+      "groups": [
+        "ParteLunam Team"
+      ],
+      "language": "uk",
+      "pages": 18
+    },
+    {
+      "ref": "57fb5a9a-c4c9-411b-9622-b17ce5014480",
+      "number": 1,
+      "volume": 1,
+      "posted": 1602692624,
+      "groups": [
+        "Growfall Scantale"
+      ],
+      "language": "ru",
+      "pages": 14
     },
     {
       "ref": "185253c9-5a83-4b3b-9a84-54df3b719692",
@@ -48,6 +137,17 @@
       "pages": 22
     },
     {
+      "ref": "7209deb9-804c-4b7c-be3d-80e42dc81d9c",
+      "number": 2,
+      "volume": 1,
+      "posted": 1560885192,
+      "groups": [
+        "KenshiScan"
+      ],
+      "language": "pt-BR",
+      "pages": 21
+    },
+    {
       "ref": "a8f61f92-cadb-4aba-b7b6-d36b05fa119e",
       "number": 2,
       "volume": 1,
@@ -57,6 +157,95 @@
       ],
       "language": "en",
       "pages": 20
+    },
+    {
+      "ref": "14db28ad-1426-4c6c-a686-1302dbc05643",
+      "number": 2,
+      "volume": 1,
+      "posted": 1683745138,
+      "groups": [
+        "WindsOfManga"
+      ],
+      "language": "it",
+      "pages": 21
+    },
+    {
+      "ref": "59852190-0268-46cb-9ffe-b777a9563a2d",
+      "number": 2,
+      "volume": 1,
+      "posted": 1607208346,
+      "groups": [
+        "Hachiba learn english"
+      ],
+      "language": "fr",
+      "pages": 22
+    },
+    {
+      "ref": "e76c39c1-a4ed-4b06-81e2-a0bff4855274",
+      "number": 2,
+      "volume": 1,
+      "posted": 1663852100,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 21
+    },
+    {
+      "ref": "37fb9ec2-1ecf-42a4-a014-d531ca89730f",
+      "number": 2,
+      "volume": 1,
+      "posted": 1728229947,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 20
+    },
+    {
+      "ref": "7cfb9085-f719-45c4-8be5-b1390e47c644",
+      "number": 2,
+      "volume": 1,
+      "posted": 1602845907,
+      "groups": [
+        "Growfall Scantale"
+      ],
+      "language": "ru",
+      "pages": 21
+    },
+    {
+      "ref": "b4126b60-557f-450c-acac-643e48baa10d",
+      "number": 2,
+      "volume": 1,
+      "posted": 1661870005,
+      "groups": [
+        "ParteLunam Team"
+      ],
+      "language": "uk",
+      "pages": 21
+    },
+    {
+      "ref": "9fcda73b-86d4-4e69-8f26-b403360ef93e",
+      "number": 2,
+      "volume": 1,
+      "title": "Ich weiß nicht, wie ich das erklären soll...",
+      "posted": 1727300954,
+      "groups": [
+        "mit herzlichen Grüßen, die Kühe"
+      ],
+      "language": "de",
+      "pages": 20
+    },
+    {
+      "ref": "7ca38af3-71fb-447b-aa4e-4b1d8400c857",
+      "number": 3,
+      "volume": 1,
+      "posted": 1602928172,
+      "groups": [
+        "Growfall Scantale"
+      ],
+      "language": "ru",
+      "pages": 21
     },
     {
       "ref": "9e85e68c-295c-4c17-a022-80293334aed2",
@@ -82,6 +271,92 @@
       "pages": 21
     },
     {
+      "ref": "846b0642-d328-4978-9e6b-5f9c22584ff9",
+      "number": 3,
+      "volume": 1,
+      "posted": 1728230171,
+      "language": "vi",
+      "pages": 21
+    },
+    {
+      "ref": "076417e0-4317-415a-ae7d-3f176abefe7a",
+      "number": 3,
+      "volume": 1,
+      "posted": 1684319215,
+      "groups": [
+        "WindsOfManga"
+      ],
+      "language": "it",
+      "pages": 22
+    },
+    {
+      "ref": "d13abe28-b2c2-4b09-ab26-96b2a365c5aa",
+      "number": 3,
+      "volume": 1,
+      "posted": 1663852125,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 22
+    },
+    {
+      "ref": "dcea7640-5054-47c6-b154-f61fff812a53",
+      "number": 3,
+      "volume": 1,
+      "posted": 1560885289,
+      "groups": [
+        "KenshiScan"
+      ],
+      "language": "pt-BR",
+      "pages": 22
+    },
+    {
+      "ref": "0e56fc91-6da8-47e3-abb0-a918c7b2c94a",
+      "number": 3,
+      "volume": 1,
+      "title": "In dem ich schockiert bin",
+      "posted": 1727574443,
+      "groups": [
+        "mit herzlichen Grüßen, die Kühe"
+      ],
+      "language": "de",
+      "pages": 21
+    },
+    {
+      "ref": "7738c63a-51a5-4252-b546-fe27972a0ad7",
+      "number": 3,
+      "volume": 1,
+      "posted": 1607208422,
+      "groups": [
+        "Hachiba learn english"
+      ],
+      "language": "fr",
+      "pages": 23
+    },
+    {
+      "ref": "0c57bfa0-c89d-4abc-8201-3457700e535c",
+      "number": 4,
+      "volume": 1,
+      "posted": 1663852146,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 23
+    },
+    {
+      "ref": "8f6ec5a9-2a90-4e11-9f6e-b1f709e7dcbe",
+      "number": 4,
+      "volume": 1,
+      "posted": 1603014894,
+      "groups": [
+        "Growfall Scantale"
+      ],
+      "language": "ru",
+      "pages": 21
+    },
+    {
       "ref": "b7bc5695-1feb-4db9-a5a7-65c0df5f726b",
       "number": 4,
       "volume": 1,
@@ -91,6 +366,58 @@
       ],
       "language": "en",
       "pages": 21
+    },
+    {
+      "ref": "b84ec9b1-b446-4b50-be9c-cd3a4e05d6e4",
+      "number": 4,
+      "volume": 1,
+      "posted": 1694962187,
+      "groups": [
+        "WindsOfManga"
+      ],
+      "language": "it",
+      "pages": 21
+    },
+    {
+      "ref": "ca1f3972-3e6f-412d-bd4b-eb9da2bc9560",
+      "number": 4,
+      "volume": 1,
+      "posted": 1728230196,
+      "language": "vi",
+      "pages": 21
+    },
+    {
+      "ref": "e3ff623a-b902-4f92-b11c-afb38b8e0361",
+      "number": 4,
+      "volume": 1,
+      "posted": 1607731811,
+      "groups": [
+        "Hachiba learn english"
+      ],
+      "language": "fr",
+      "pages": 21
+    },
+    {
+      "ref": "9eb90e8e-de72-45de-89b2-752f9c7c7260",
+      "number": 4,
+      "volume": 1,
+      "posted": 1560885635,
+      "groups": [
+        "KenshiScan"
+      ],
+      "language": "pt-BR",
+      "pages": 22
+    },
+    {
+      "ref": "1a9da58a-16d8-41f7-b618-e734f296ce7a",
+      "number": 5,
+      "volume": 1,
+      "posted": 1663852158,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 23
     },
     {
       "ref": "5d608bde-adcc-47bc-9889-36cf14aa1ca8",
@@ -104,6 +431,105 @@
       "pages": 22
     },
     {
+      "ref": "37a173f4-9eb9-43de-bf25-b42762715067",
+      "number": 5,
+      "volume": 1,
+      "posted": 1608149206,
+      "groups": [
+        "Hachiba learn english"
+      ],
+      "language": "fr",
+      "pages": 22
+    },
+    {
+      "ref": "db4d23c8-dd4f-4ac7-93f8-9088231b9f13",
+      "number": 5,
+      "volume": 1,
+      "posted": 1695909537,
+      "groups": [
+        "WindsOfManga"
+      ],
+      "language": "it",
+      "pages": 21
+    },
+    {
+      "ref": "d91cb0cf-841e-44a8-8738-16833687071c",
+      "number": 5,
+      "volume": 1,
+      "posted": 1603127781,
+      "groups": [
+        "Growfall Scantale"
+      ],
+      "language": "ru",
+      "pages": 21
+    },
+    {
+      "ref": "d9e231d5-5159-49f0-bf12-105d17ae1998",
+      "number": 5,
+      "volume": 1,
+      "posted": 1728230239,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 22
+    },
+    {
+      "ref": "4ce052d1-12c0-4c71-a537-60b791591ba9",
+      "number": 5,
+      "volume": 1,
+      "posted": 1560886036,
+      "groups": [
+        "KenshiScan"
+      ],
+      "language": "pt-BR",
+      "pages": 22
+    },
+    {
+      "ref": "3a4aa83c-3896-498f-a709-7d58a1b853f2",
+      "number": 6,
+      "volume": 1,
+      "posted": 1663852171,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 23
+    },
+    {
+      "ref": "9272eb9a-5960-4c89-801f-c56b8a03b581",
+      "number": 6,
+      "volume": 1,
+      "posted": 1728230263,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 21
+    },
+    {
+      "ref": "b9a08549-59c7-46f7-8e38-d8f9eea24d55",
+      "number": 6,
+      "volume": 1,
+      "posted": 1560886413,
+      "groups": [
+        "KenshiScan"
+      ],
+      "language": "pt-BR",
+      "pages": 22
+    },
+    {
+      "ref": "a9b1bf9d-811b-4f99-9359-bb0bd58f846c",
+      "number": 6,
+      "volume": 1,
+      "posted": 1696430392,
+      "groups": [
+        "WindsOfManga"
+      ],
+      "language": "it",
+      "pages": 21
+    },
+    {
       "ref": "d938f613-d17b-403e-a265-e5f0aeec1c01",
       "number": 6,
       "volume": 1,
@@ -113,6 +539,39 @@
       ],
       "language": "en",
       "pages": 21
+    },
+    {
+      "ref": "1fefac5c-4e3b-4660-9c02-182b0fe24d79",
+      "number": 6,
+      "volume": 1,
+      "posted": 1608169968,
+      "groups": [
+        "Hachiba learn english"
+      ],
+      "language": "fr",
+      "pages": 21
+    },
+    {
+      "ref": "c80ab958-6e05-4dd5-bd74-b10e7f7d8a54",
+      "number": 6,
+      "volume": 1,
+      "posted": 1603278622,
+      "groups": [
+        "Growfall Scantale"
+      ],
+      "language": "ru",
+      "pages": 21
+    },
+    {
+      "ref": "0fc896c7-647e-4c1a-a58f-75de624a1ef2",
+      "number": 7,
+      "volume": 1,
+      "posted": 1608217344,
+      "groups": [
+        "Hachiba learn english"
+      ],
+      "language": "fr",
+      "pages": 23
     },
     {
       "ref": "94295b3b-db06-4a8e-856a-b15e2c61b589",
@@ -126,6 +585,72 @@
       "pages": 22
     },
     {
+      "ref": "cfb55b8f-bc88-425d-8d41-d2fc67a0a67a",
+      "number": 7,
+      "volume": 1,
+      "posted": 1587763533,
+      "groups": [
+        "KenshiScan"
+      ],
+      "language": "pt-BR",
+      "pages": 24
+    },
+    {
+      "ref": "c310642a-d782-413b-9ba0-7ec3135783a5",
+      "number": 7,
+      "volume": 1,
+      "posted": 1603450017,
+      "groups": [
+        "Growfall Scantale"
+      ],
+      "language": "ru",
+      "pages": 23
+    },
+    {
+      "ref": "144ed121-1a2d-4516-a8e5-d1d65955433c",
+      "number": 7,
+      "volume": 1,
+      "posted": 1728230291,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 24
+    },
+    {
+      "ref": "05c095b1-13f7-4d33-bd80-2e482f8f31fe",
+      "number": 7,
+      "volume": 1,
+      "posted": 1663852184,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 26
+    },
+    {
+      "ref": "52c627f3-9651-4952-b907-10ae72e1219d",
+      "number": 7,
+      "volume": 1,
+      "posted": 1697901633,
+      "groups": [
+        "WindsOfManga"
+      ],
+      "language": "it",
+      "pages": 24
+    },
+    {
+      "ref": "9a9e9b5d-780b-4da5-987a-47f147dab601",
+      "number": 7.5,
+      "volume": 1,
+      "posted": 1603629283,
+      "groups": [
+        "Growfall Scantale"
+      ],
+      "language": "ru",
+      "pages": 9
+    },
+    {
       "ref": "b463223d-a449-40df-8cb1-72472c2a6b28",
       "number": 7.5,
       "volume": 1,
@@ -134,6 +659,61 @@
         "Striptease"
       ],
       "language": "en",
+      "pages": 10
+    },
+    {
+      "ref": "4631d8bf-81f6-4b89-9f59-73733dca519c",
+      "number": 7.5,
+      "volume": 1,
+      "posted": 1608217384,
+      "groups": [
+        "Hachiba learn english"
+      ],
+      "language": "fr",
+      "pages": 10
+    },
+    {
+      "ref": "9ed97007-dd56-435e-8ae0-240207c35b57",
+      "number": 7.5,
+      "volume": 1,
+      "posted": 1728230368,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 10
+    },
+    {
+      "ref": "4e63e99b-583a-4e35-b1eb-c7b560d2d272",
+      "number": 7.5,
+      "volume": 1,
+      "posted": 1663852202,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 10
+    },
+    {
+      "ref": "f5f217a1-56ca-41c7-8d0c-778de2206429",
+      "number": 7.5,
+      "volume": 1,
+      "posted": 1697901505,
+      "groups": [
+        "WindsOfManga"
+      ],
+      "language": "it",
+      "pages": 9
+    },
+    {
+      "ref": "b52cd8ea-f0e7-4353-8aeb-5cfe96424818",
+      "number": 7.5,
+      "volume": 1,
+      "posted": 1587763689,
+      "groups": [
+        "KenshiScan"
+      ],
+      "language": "pt-BR",
       "pages": 10
     },
     {
@@ -148,6 +728,72 @@
       "pages": 28
     },
     {
+      "ref": "6cbfcca9-51c7-4ba3-b242-56b288b4b023",
+      "number": 8,
+      "volume": 2,
+      "posted": 1698511650,
+      "groups": [
+        "WindsOfManga"
+      ],
+      "language": "it",
+      "pages": 28
+    },
+    {
+      "ref": "cc632746-2c88-4b7b-bc58-f171003f16c4",
+      "number": 8,
+      "volume": 2,
+      "posted": 1608311425,
+      "groups": [
+        "Hachiba learn english"
+      ],
+      "language": "fr",
+      "pages": 28
+    },
+    {
+      "ref": "682cf376-b4d4-414b-8a7f-ac84a24d4b3c",
+      "number": 8,
+      "volume": 2,
+      "posted": 1587763865,
+      "groups": [
+        "KenshiScan"
+      ],
+      "language": "pt-BR",
+      "pages": 28
+    },
+    {
+      "ref": "51672a77-7e65-4808-857c-96bff04e2ea2",
+      "number": 8,
+      "volume": 2,
+      "posted": 1604073458,
+      "groups": [
+        "Growfall Scantale"
+      ],
+      "language": "ru",
+      "pages": 27
+    },
+    {
+      "ref": "d7f99d90-4931-46df-91e6-58ae91145abe",
+      "number": 8,
+      "volume": 2,
+      "posted": 1728230422,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 29
+    },
+    {
+      "ref": "c9183675-7788-42ae-8faa-1bac2d86d59e",
+      "number": 8,
+      "volume": 2,
+      "posted": 1663852219,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 30
+    },
+    {
       "ref": "1454a59f-b480-4554-bc68-be900190f404",
       "number": 9,
       "volume": 2,
@@ -156,6 +802,83 @@
         "Striptease"
       ],
       "language": "en",
+      "pages": 26
+    },
+    {
+      "ref": "3a7f1371-0c90-4c42-bdfe-abbb9182c99c",
+      "number": 9,
+      "volume": 2,
+      "posted": 1663852237,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 29
+    },
+    {
+      "ref": "6ae55a31-403f-4317-895b-957f1c7ef424",
+      "number": 9,
+      "volume": 2,
+      "posted": 1608341140,
+      "groups": [
+        "Hachiba learn english"
+      ],
+      "language": "fr",
+      "pages": 26
+    },
+    {
+      "ref": "a2666d56-cdfd-4939-84f3-164013fca57e",
+      "number": 9,
+      "volume": 2,
+      "posted": 1587764593,
+      "groups": [
+        "KenshiScan"
+      ],
+      "language": "pt-BR",
+      "pages": 27
+    },
+    {
+      "ref": "0323e768-0836-4e84-9f50-e1da47fd673c",
+      "number": 9,
+      "volume": 2,
+      "posted": 1700139171,
+      "groups": [
+        "WindsOfManga"
+      ],
+      "language": "it",
+      "pages": 25
+    },
+    {
+      "ref": "b4fb86e3-abba-4fed-92bf-8f03c5be3061",
+      "number": 9,
+      "volume": 2,
+      "posted": 1728230479,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 26
+    },
+    {
+      "ref": "2b241c2d-8e49-4d01-a7ed-67d98418b359",
+      "number": 10,
+      "volume": 2,
+      "posted": 1728230552,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 32
+    },
+    {
+      "ref": "56a4c484-ec91-4397-8b88-de2f01573475",
+      "number": 10,
+      "volume": 2,
+      "posted": 1608409056,
+      "groups": [
+        "Hachiba learn english"
+      ],
+      "language": "fr",
       "pages": 26
     },
     {
@@ -170,6 +893,28 @@
       "pages": 26
     },
     {
+      "ref": "0806474a-7e71-4c34-9765-1bae331c3033",
+      "number": 10,
+      "volume": 2,
+      "posted": 1587764787,
+      "groups": [
+        "KenshiScan"
+      ],
+      "language": "pt-BR",
+      "pages": 26
+    },
+    {
+      "ref": "6456c94d-f213-44d5-8ed6-d999d7c235a3",
+      "number": 10,
+      "volume": 2,
+      "posted": 1663852252,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 29
+    },
+    {
       "ref": "004da103-c1f1-4657-85a5-dd80e31fee95",
       "number": 11,
       "volume": 2,
@@ -181,6 +926,61 @@
       "pages": 25
     },
     {
+      "ref": "5f98ea5c-6713-4df1-8262-683d803ae7b7",
+      "number": 11,
+      "volume": 2,
+      "posted": 1591207722,
+      "groups": [
+        "Império Scans"
+      ],
+      "language": "pt-BR",
+      "pages": 26
+    },
+    {
+      "ref": "d0d5f181-ed83-4e75-85c9-859799419c19",
+      "number": 11,
+      "volume": 2,
+      "posted": 1608409131,
+      "groups": [
+        "Hachiba learn english"
+      ],
+      "language": "fr",
+      "pages": 25
+    },
+    {
+      "ref": "c82d0b3c-1068-4af8-8cb6-a9c2f5bebdd4",
+      "number": 11,
+      "volume": 2,
+      "posted": 1728230587,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 25
+    },
+    {
+      "ref": "7182a131-c576-4c4e-92af-c48b9dc991a6",
+      "number": 11,
+      "volume": 2,
+      "posted": 1663852265,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 29
+    },
+    {
+      "ref": "715a7390-c3f2-4153-bf5a-c8ae63ea59a3",
+      "number": 12,
+      "volume": 2,
+      "posted": 1663852286,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 31
+    },
+    {
       "ref": "8575a0b6-674a-4f3f-a7bd-bee1e92ba569",
       "number": 12,
       "volume": 2,
@@ -189,6 +989,28 @@
         "Striptease"
       ],
       "language": "en",
+      "pages": 27
+    },
+    {
+      "ref": "f0497ead-dc7a-4259-86b5-e347c772dcc0",
+      "number": 12,
+      "volume": 2,
+      "posted": 1657192042,
+      "groups": [
+        "Império Scans"
+      ],
+      "language": "pt-BR",
+      "pages": 30
+    },
+    {
+      "ref": "b35526c0-d6c7-4ac5-b538-4b920e4acb23",
+      "number": 12,
+      "volume": 2,
+      "posted": 1728230639,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
       "pages": 27
     },
     {
@@ -203,6 +1025,50 @@
       "pages": 31
     },
     {
+      "ref": "62e1d3db-2a69-4891-b283-358538a2e461",
+      "number": 13,
+      "volume": 2,
+      "posted": 1663852313,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 34
+    },
+    {
+      "ref": "f457c95d-f957-4afb-aa8d-1a257e58df13",
+      "number": 13,
+      "volume": 2,
+      "posted": 1728230730,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 31
+    },
+    {
+      "ref": "5b04c8c4-2293-4c56-a691-024681e575dc",
+      "number": 13,
+      "volume": 2,
+      "posted": 1657192074,
+      "groups": [
+        "Império Scans"
+      ],
+      "language": "pt-BR",
+      "pages": 35
+    },
+    {
+      "ref": "786bbc40-2648-4455-88fa-9595ba7eed5f",
+      "number": 13.5,
+      "volume": 2,
+      "posted": 1663852338,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 12
+    },
+    {
       "ref": "7ea4b003-d0db-4467-97fe-11bc38233961",
       "number": 13.5,
       "volume": 2,
@@ -212,6 +1078,28 @@
       ],
       "language": "en",
       "pages": 10
+    },
+    {
+      "ref": "3916b84d-d2d7-44bf-a8e9-7147f7d4fec1",
+      "number": 13.5,
+      "volume": 2,
+      "posted": 1657192105,
+      "groups": [
+        "Império Scans"
+      ],
+      "language": "pt-BR",
+      "pages": 11
+    },
+    {
+      "ref": "aa9bda9b-9e33-4d3e-8c87-c4c11671b016",
+      "number": 13.5,
+      "volume": 2,
+      "posted": 1728230776,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 11
     },
     {
       "ref": "0a8e6342-4d92-45bf-8427-50f83b04f7f2",
@@ -225,6 +1113,61 @@
       "pages": 33
     },
     {
+      "ref": "464000ee-6627-4284-8d65-9e80de11f58b",
+      "number": 14,
+      "volume": 3,
+      "posted": 1728230808,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 32
+    },
+    {
+      "ref": "9b31a48a-580d-489b-bb3b-1fe68de7ee87",
+      "number": 14,
+      "volume": 3,
+      "posted": 1657192423,
+      "groups": [
+        "Império Scans"
+      ],
+      "language": "pt-BR",
+      "pages": 33
+    },
+    {
+      "ref": "d0071547-943a-4e8a-95b8-4b174d2b3e29",
+      "number": 14,
+      "volume": 3,
+      "posted": 1663852457,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 31
+    },
+    {
+      "ref": "a05874cd-fc71-49b3-bead-4beceea98122",
+      "number": 15,
+      "volume": 3,
+      "posted": 1663853158,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 30
+    },
+    {
+      "ref": "e60ca15c-b90a-4b9e-809b-96c653e854e0",
+      "number": 15,
+      "volume": 3,
+      "posted": 1657192447,
+      "groups": [
+        "Império Scans"
+      ],
+      "language": "pt-BR",
+      "pages": 28
+    },
+    {
       "ref": "276f7294-ddff-4450-bede-61456877ff05",
       "number": 15,
       "volume": 3,
@@ -234,6 +1177,28 @@
       ],
       "language": "en",
       "pages": 28
+    },
+    {
+      "ref": "79edba6a-a28c-4a25-be2e-bacfa39dd5ac",
+      "number": 15,
+      "volume": 3,
+      "posted": 1728230869,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 27
+    },
+    {
+      "ref": "1d55ef9a-4445-4381-ba26-c9a49ccefd85",
+      "number": 16,
+      "volume": 3,
+      "posted": 1657192514,
+      "groups": [
+        "Império Scans"
+      ],
+      "language": "pt-BR",
+      "pages": 40
     },
     {
       "ref": "628cc5f3-1a1c-49e8-b03b-3b436c1e23f8",
@@ -247,6 +1212,39 @@
       "pages": 39
     },
     {
+      "ref": "f2e748d9-a8f5-497d-9199-761196433610",
+      "number": 16,
+      "volume": 3,
+      "posted": 1728230946,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 37
+    },
+    {
+      "ref": "52f4c3a8-a8e5-469e-b844-abd89f1d2b72",
+      "number": 16,
+      "volume": 3,
+      "posted": 1663853214,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 40
+    },
+    {
+      "ref": "9b35a14b-19ed-4ba6-9b69-b13623cbae3c",
+      "number": 17,
+      "volume": 3,
+      "posted": 1658526694,
+      "groups": [
+        "Império Scans"
+      ],
+      "language": "pt-BR",
+      "pages": 33
+    },
+    {
       "ref": "82dbecf1-72a6-4ad5-922b-fa2bb411ecf3",
       "number": 17,
       "volume": 3,
@@ -256,6 +1254,50 @@
       ],
       "language": "en",
       "pages": 34
+    },
+    {
+      "ref": "8dc1a5f0-1c9a-42f1-bce6-517bf064be61",
+      "number": 17,
+      "volume": 3,
+      "posted": 1663853236,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 33
+    },
+    {
+      "ref": "e5b1e6c3-a0f9-489f-bce5-24ba4e8cec5a",
+      "number": 17,
+      "volume": 3,
+      "posted": 1728230997,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 31
+    },
+    {
+      "ref": "272cdc6f-dc13-4aea-98d5-c24471fa8e5a",
+      "number": 18,
+      "volume": 3,
+      "posted": 1658526779,
+      "groups": [
+        "Império Scans"
+      ],
+      "language": "pt-BR",
+      "pages": 37
+    },
+    {
+      "ref": "dabc962d-7e35-4191-b27a-f5a658a3abeb",
+      "number": 18,
+      "volume": 3,
+      "posted": 1663853254,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 37
     },
     {
       "ref": "16d24538-370d-4076-97c5-b44b1bad584c",
@@ -269,6 +1311,51 @@
       "pages": 35
     },
     {
+      "ref": "e91e82b3-a919-4ad4-a603-753d5dc9faae",
+      "number": 18,
+      "volume": 3,
+      "posted": 1728231033,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 35
+    },
+    {
+      "ref": "f452f810-559c-4142-96ba-fb452188799a",
+      "number": 18.5,
+      "volume": 3,
+      "posted": 1728231066,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 10
+    },
+    {
+      "ref": "3152a469-e535-4e0e-b332-cb3375db3aa6",
+      "number": 18.5,
+      "volume": 3,
+      "posted": 1663853273,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 12
+    },
+    {
+      "ref": "1ff3b8a8-5ab8-40af-9f92-1a635eb00ae3",
+      "number": 18.5,
+      "volume": 3,
+      "posted": 1658526840,
+      "groups": [
+        "DeepWeb Scan",
+        "Império Scans"
+      ],
+      "language": "pt-BR",
+      "pages": 12
+    },
+    {
       "ref": "e558e176-ca28-49b4-b9dd-f0a81cb4eaff",
       "number": 18.5,
       "volume": 3,
@@ -278,6 +1365,29 @@
       ],
       "language": "en",
       "pages": 12
+    },
+    {
+      "ref": "35ffdbf7-8e90-4a08-bd86-eb67db19aae5",
+      "number": 19,
+      "volume": 4,
+      "posted": 1663853304,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 39
+    },
+    {
+      "ref": "874b9dd9-97df-4543-afc7-64ac871e2f08",
+      "number": 19,
+      "volume": 4,
+      "posted": 1659530544,
+      "groups": [
+        "DeepWeb Scan",
+        "Império Scans"
+      ],
+      "language": "pt-BR",
+      "pages": 39
     },
     {
       "ref": "df6c5082-e0ae-425d-9c53-b12ca8e60f75",
@@ -291,6 +1401,51 @@
       "pages": 38
     },
     {
+      "ref": "917aeab3-bf88-4c1b-b5fe-fdc2d80f239b",
+      "number": 19,
+      "volume": 4,
+      "posted": 1728231133,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 39
+    },
+    {
+      "ref": "65560efb-3f66-4956-9ffe-6261f0cd2d45",
+      "number": 20,
+      "volume": 4,
+      "posted": 1728231205,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 35
+    },
+    {
+      "ref": "a6cbf55f-3410-485b-8cde-3d557e346241",
+      "number": 20,
+      "volume": 4,
+      "posted": 1663853320,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 26
+    },
+    {
+      "ref": "b3ce2ce6-6a9b-484e-a153-16a233aa8176",
+      "number": 20,
+      "volume": 4,
+      "posted": 1659530631,
+      "groups": [
+        "DeepWeb Scan",
+        "Império Scans"
+      ],
+      "language": "pt-BR",
+      "pages": 37
+    },
+    {
       "ref": "7ed7bb05-7621-40f4-a932-bc2f9087ff2e",
       "number": 20,
       "volume": 4,
@@ -300,6 +1455,28 @@
       ],
       "language": "en",
       "pages": 34
+    },
+    {
+      "ref": "796cada1-7f74-435b-ab06-3cf89bab7dce",
+      "number": 21,
+      "volume": 4,
+      "posted": 1728231346,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 38
+    },
+    {
+      "ref": "9a768881-4e53-4e0d-b343-f629bf3b904c",
+      "number": 21,
+      "volume": 4,
+      "posted": 1663853394,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 26
     },
     {
       "ref": "d73d7f03-9ba7-4ee4-8fd7-fdb7598e7bd9",
@@ -313,6 +1490,28 @@
       "pages": 37
     },
     {
+      "ref": "fc6aafff-257a-45ce-bc57-5c91e955d1f8",
+      "number": 21,
+      "volume": 4,
+      "posted": 1668202622,
+      "groups": [
+        "Império Scans"
+      ],
+      "language": "pt-BR",
+      "pages": 39
+    },
+    {
+      "ref": "79f57e34-8ea7-4413-a85f-c728eb230ce6",
+      "number": 22,
+      "volume": 4,
+      "posted": 1663853664,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 12
+    },
+    {
       "ref": "9f45a4d7-cad3-4ac8-a7e3-d12f1ee98c04",
       "number": 22,
       "volume": 4,
@@ -324,6 +1523,39 @@
       "pages": 29
     },
     {
+      "ref": "4eed29a9-8d1d-418b-896b-c0674b23a21b",
+      "number": 22,
+      "volume": 4,
+      "posted": 1728231390,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 32
+    },
+    {
+      "ref": "ad9b2da4-3189-4c8a-9962-1b59786880f1",
+      "number": 22,
+      "volume": 4,
+      "posted": 1701086841,
+      "groups": [
+        "Zero Scan"
+      ],
+      "language": "pt-BR",
+      "pages": 31
+    },
+    {
+      "ref": "afb00b18-3c90-4b6b-912e-6a521a829d74",
+      "number": 22.1,
+      "volume": 4,
+      "posted": 1701086913,
+      "groups": [
+        "Zero Scan"
+      ],
+      "language": "pt-BR",
+      "pages": 22
+    },
+    {
       "ref": "6a538a2d-d2b5-47cf-aa30-006d0924ae7a",
       "number": 22.1,
       "volume": 4,
@@ -332,6 +1564,17 @@
         "Dead Elf Scans"
       ],
       "language": "en",
+      "pages": 10
+    },
+    {
+      "ref": "17fc396f-1786-4aff-94e8-84fb7686cf05",
+      "number": 22.1,
+      "volume": 4,
+      "posted": 1728231511,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
       "pages": 10
     },
     {
@@ -346,6 +1589,28 @@
       "pages": 38
     },
     {
+      "ref": "3e87ec1f-ce90-4697-a659-e1d5d95cc52f",
+      "number": 23,
+      "volume": 5,
+      "posted": 1663853753,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 42
+    },
+    {
+      "ref": "a65500d2-ac66-4be9-ac00-03ec9d6f1491",
+      "number": 23,
+      "volume": 5,
+      "posted": 1701086942,
+      "groups": [
+        "Zero Scan"
+      ],
+      "language": "pt-BR",
+      "pages": 40
+    },
+    {
       "ref": "97f99f8c-3c12-4ff0-9fb9-07922a57cf71",
       "number": 23,
       "volume": 5,
@@ -355,6 +1620,50 @@
       ],
       "language": "en",
       "pages": 39
+    },
+    {
+      "ref": "f8bf9ba0-93e5-44ec-ad00-e6a2ff2a3706",
+      "number": 23,
+      "volume": 5,
+      "posted": 1728231608,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 43
+    },
+    {
+      "ref": "f34a8e4e-348e-44be-99dd-f0e3bdad2c7a",
+      "number": 24,
+      "volume": 5,
+      "posted": 1701086981,
+      "groups": [
+        "Zero Scan"
+      ],
+      "language": "pt-BR",
+      "pages": 35
+    },
+    {
+      "ref": "9887f49a-6e3e-43f9-a9f7-122235acc867",
+      "number": 24,
+      "volume": 5,
+      "posted": 1728231641,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 34
+    },
+    {
+      "ref": "9e53b809-41ee-46d4-98d8-ef1258bc2928",
+      "number": 24,
+      "volume": 5,
+      "posted": 1663853773,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 36
     },
     {
       "ref": "9cc49416-0599-4ccd-b330-2ffc7b87c9b2",
@@ -368,6 +1677,28 @@
       "pages": 33
     },
     {
+      "ref": "76ce2853-2021-4578-acf7-9833671528b0",
+      "number": 25,
+      "volume": 5,
+      "posted": 1663853807,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 39
+    },
+    {
+      "ref": "5b2423c6-ae49-4f63-a0ba-2975f46027e6",
+      "number": 25,
+      "volume": 5,
+      "posted": 1728231705,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 37
+    },
+    {
       "ref": "5974c1a5-65a8-4e4d-8dd9-07a90b9f24ae",
       "number": 25,
       "volume": 5,
@@ -377,6 +1708,28 @@
       ],
       "language": "en",
       "pages": 35
+    },
+    {
+      "ref": "a01f5573-1ac2-4943-88c9-b8f635b43ae4",
+      "number": 25,
+      "volume": 5,
+      "posted": 1701087037,
+      "groups": [
+        "Zero Scan"
+      ],
+      "language": "pt-BR",
+      "pages": 36
+    },
+    {
+      "ref": "1e67a817-3efa-4562-8c90-fe2f4b08f255",
+      "number": 26,
+      "volume": 5,
+      "posted": 1663853827,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 34
     },
     {
       "ref": "a4442c58-434a-44c7-a935-8edd772ee3d6",
@@ -390,12 +1743,67 @@
       "pages": 33
     },
     {
+      "ref": "0d163bde-992a-424f-8c73-be7484961372",
+      "number": 26,
+      "volume": 5,
+      "posted": 1728231740,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 32
+    },
+    {
+      "ref": "b074cedc-71a6-47b9-9d63-538370c06514",
+      "number": 26,
+      "volume": 5,
+      "posted": 1701087074,
+      "groups": [
+        "Zero Scan"
+      ],
+      "language": "pt-BR",
+      "pages": 32
+    },
+    {
+      "ref": "3add04a9-34f4-4347-a7a2-f733bce09098",
+      "number": 27,
+      "volume": 5,
+      "posted": 1728231795,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 36
+    },
+    {
+      "ref": "82e73c3c-110e-4f0b-8810-67293699f8ba",
+      "number": 27,
+      "volume": 5,
+      "posted": 1701087111,
+      "groups": [
+        "Zero Scan"
+      ],
+      "language": "pt-BR",
+      "pages": 37
+    },
+    {
       "ref": "ea4d3347-ee58-422a-a699-65bd4289ea90",
       "number": 27,
       "volume": 5,
       "posted": 1610821508,
       "language": "en",
       "pages": 35
+    },
+    {
+      "ref": "bcd8a776-384f-4431-b3d5-62a335261b24",
+      "number": 27,
+      "volume": 5,
+      "posted": 1663853842,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 38
     },
     {
       "ref": "b0c0713c-987d-4f87-afd0-eb753aa05cc0",
@@ -407,6 +1815,17 @@
       ],
       "language": "en",
       "pages": 37
+    },
+    {
+      "ref": "a1b643b6-33c3-4609-a273-31a8d624474d",
+      "number": 27.1,
+      "volume": 5,
+      "posted": 1701087139,
+      "groups": [
+        "Zero Scan"
+      ],
+      "language": "pt-BR",
+      "pages": 13
     },
     {
       "ref": "8312470c-338a-4921-873f-3827c48436ec",
@@ -421,6 +1840,17 @@
       "pages": 8
     },
     {
+      "ref": "acd64eb5-d675-4f93-9b77-b61a56e293fc",
+      "number": 27.1,
+      "volume": 5,
+      "posted": 1728231845,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 9
+    },
+    {
       "ref": "c9dfb064-d9c8-4aed-bef0-d96c9b100aec",
       "number": 27.1,
       "volume": 5,
@@ -428,6 +1858,29 @@
       "posted": 1610917844,
       "language": "en",
       "pages": 9
+    },
+    {
+      "ref": "be9dbe9f-9360-4440-9353-3f81dac2429e",
+      "number": 27.1,
+      "volume": 5,
+      "title": "Omake",
+      "posted": 1730818557,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 9
+    },
+    {
+      "ref": "3d429665-15b5-4dfb-854a-ecb506b1c309",
+      "number": 28,
+      "volume": 6,
+      "posted": 1728231871,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 32
     },
     {
       "ref": "3f7d1a86-1076-41b1-a9ee-a024254115e3",
@@ -449,6 +1902,41 @@
       "pages": 31
     },
     {
+      "ref": "e6c77e2e-c969-4739-a3a6-7e98828f6a30",
+      "number": 28,
+      "volume": 6,
+      "title": "Ch. 28",
+      "posted": 1725985732,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 32
+    },
+    {
+      "ref": "915e7819-3768-47c7-9a39-3712a60f2710",
+      "number": 28,
+      "volume": 6,
+      "posted": 1663853863,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 34
+    },
+    {
+      "ref": "de087fb7-d440-4da6-9105-95c025531c50",
+      "number": 29,
+      "volume": 6,
+      "title": "Ch. 29",
+      "posted": 1726403932,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 35
+    },
+    {
       "ref": "2e1f6213-1a84-4b5d-9125-37ca92665690",
       "number": 29,
       "volume": 6,
@@ -466,6 +1954,28 @@
       "posted": 1611142308,
       "language": "en",
       "pages": 35
+    },
+    {
+      "ref": "6c5d4c42-10c9-4c2d-a7bb-6b9410f1f795",
+      "number": 29,
+      "volume": 6,
+      "posted": 1728231906,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 38
+    },
+    {
+      "ref": "ac6041ab-6337-40e0-9918-0d041ac66f1c",
+      "number": 29,
+      "volume": 6,
+      "posted": 1670873813,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 38
     },
     {
       "ref": "09f47e48-b867-4fe7-b366-25d993d4ec63",
@@ -487,6 +1997,40 @@
       "pages": 5
     },
     {
+      "ref": "2518e373-9c9b-4ca4-902e-9debd93ab022",
+      "number": 29.5,
+      "volume": 6,
+      "title": "Ch. 29.5",
+      "posted": 1726404114,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 5
+    },
+    {
+      "ref": "ea7b1151-e660-433c-8ea1-cf246d3d7607",
+      "number": 29.5,
+      "volume": 6,
+      "posted": 1725032331,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 6
+    },
+    {
+      "ref": "9dcd7bfb-a7a8-4c05-8d72-f7218e1a6968",
+      "number": 29.5,
+      "volume": 6,
+      "posted": 1728231928,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 5
+    },
+    {
       "ref": "044a0ac4-9fe1-4bb2-a9f2-ba9b9353a798",
       "number": 30,
       "volume": 6,
@@ -498,12 +2042,91 @@
       "pages": 32
     },
     {
+      "ref": "fbc8593d-1490-4c24-b309-17475fe622c4",
+      "number": 30,
+      "volume": 6,
+      "posted": 1728231951,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 34
+    },
+    {
+      "ref": "f054b63c-1cc6-4e04-9ca1-546e67216f5e",
+      "number": 30,
+      "volume": 6,
+      "title": "Ch. 30",
+      "posted": 1726938543,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 33
+    },
+    {
+      "ref": "a472aadb-000b-4546-adc7-7dafdbf09ba8",
+      "number": 30,
+      "volume": 6,
+      "posted": 1670873926,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 36
+    },
+    {
+      "ref": "54cc5d3e-878b-4c4c-96f1-53c60e36b813",
+      "number": 31,
+      "volume": 6,
+      "title": "Ch. 31",
+      "posted": 1727577155,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 36
+    },
+    {
       "ref": "88861e8d-e567-4b67-837f-dcc1a4194db6",
       "number": 31,
       "volume": 6,
       "posted": 1614509491,
       "language": "en",
       "pages": 36
+    },
+    {
+      "ref": "b974e5bf-3348-4f7c-b7bb-5fed62e19609",
+      "number": 31,
+      "volume": 6,
+      "posted": 1670873357,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 39
+    },
+    {
+      "ref": "50ea6d97-c450-4741-9ab3-4872e5310398",
+      "number": 31,
+      "volume": 6,
+      "posted": 1728231982,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 37
+    },
+    {
+      "ref": "493e9600-3dc5-4279-bd33-6f9f853333eb",
+      "number": 32,
+      "volume": 6,
+      "posted": 1728232048,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 33
     },
     {
       "ref": "2ea6da82-516b-4f51-aafb-60e00aa13133",
@@ -515,6 +2138,52 @@
       ],
       "language": "en",
       "pages": 31
+    },
+    {
+      "ref": "791321e6-932e-4491-aa5c-0c6e0af329d6",
+      "number": 32,
+      "volume": 6,
+      "title": "Ch. 32",
+      "posted": 1728189865,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 32
+    },
+    {
+      "ref": "d7537149-912d-4fd9-a3e9-09829ccc2e4c",
+      "number": 32,
+      "volume": 6,
+      "posted": 1670874101,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 34
+    },
+    {
+      "ref": "4e0d9436-9f09-4615-818f-2fbce88c4698",
+      "number": 32.5,
+      "volume": 6,
+      "posted": 1731058816,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 12
+    },
+    {
+      "ref": "5139c7e4-b775-452e-833a-4fb4528f80a4",
+      "number": 32.5,
+      "volume": 6,
+      "title": "Ch. 32.5",
+      "posted": 1728190018,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 12
     },
     {
       "ref": "86ea165e-77b0-4f11-8c9f-09096bbd7cb0",
@@ -529,6 +2198,29 @@
       "pages": 12
     },
     {
+      "ref": "dbf111cb-d2b7-4db3-9bd3-83194c382366",
+      "number": 32.5,
+      "volume": 6,
+      "posted": 1728232087,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 13
+    },
+    {
+      "ref": "988123a5-cb19-4f13-85a7-4a0a76fe6756",
+      "number": 33,
+      "volume": 7,
+      "title": "ch. 33",
+      "posted": 1729342583,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 39
+    },
+    {
       "ref": "30ad3c56-3193-4f99-a02b-ee2026ed9b2b",
       "number": 33,
       "volume": 7,
@@ -538,6 +2230,28 @@
       ],
       "language": "en",
       "pages": 38
+    },
+    {
+      "ref": "ff20f5a2-bcd3-4e3d-9547-8dcd6e3d2eac",
+      "number": 33,
+      "volume": 7,
+      "posted": 1670874266,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 42
+    },
+    {
+      "ref": "e45f23c2-7ca4-4cc2-81c3-656d5e10030e",
+      "number": 33,
+      "volume": 7,
+      "posted": 1728232134,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 41
     },
     {
       "ref": "aba232c4-2375-4f9f-87ec-d9527ba36fc1",
@@ -552,6 +2266,40 @@
       "pages": 12
     },
     {
+      "ref": "1bf2d467-bfba-40d7-9466-aa73e9305eba",
+      "number": 33.5,
+      "volume": 7,
+      "posted": 1728232173,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 10
+    },
+    {
+      "ref": "8d8a0553-9364-4118-9fb7-bd2022f0ae70",
+      "number": 33.5,
+      "volume": 7,
+      "title": "Anúncio do Anime",
+      "posted": 1730145108,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 12
+    },
+    {
+      "ref": "a11b52e5-baee-43e2-92d7-8c6ddcc386c8",
+      "number": 34,
+      "volume": 7,
+      "posted": 1670874390,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 25
+    },
+    {
       "ref": "04090dd6-a421-4fc7-a8c4-17f902df1db8",
       "number": 34,
       "volume": 7,
@@ -562,6 +2310,51 @@
       ],
       "language": "en",
       "pages": 23
+    },
+    {
+      "ref": "37a04fc2-80ec-458d-8417-7c73c38e834a",
+      "number": 34,
+      "volume": 7,
+      "posted": 1728233434,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 25
+    },
+    {
+      "ref": "65ea4a8f-521c-4d69-928a-e07e2b730e59",
+      "number": 34,
+      "volume": 7,
+      "title": "Ch. 34",
+      "posted": 1730726795,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 22
+    },
+    {
+      "ref": "3ad58eb6-a90c-4b86-8313-b58ac292d1b7",
+      "number": 35,
+      "volume": 7,
+      "posted": 1670874460,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 28
+    },
+    {
+      "ref": "62a2b469-095e-4d91-936e-e199fbd7981e",
+      "number": 35,
+      "volume": 7,
+      "posted": 1728233496,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 26
     },
     {
       "ref": "7fc550ef-8886-4f74-b469-fb77dfb30272",
@@ -576,6 +2369,41 @@
       "pages": 25
     },
     {
+      "ref": "e9d7dd65-950f-4275-94d8-b2c2248652d5",
+      "number": 35,
+      "volume": 7,
+      "title": "Ch. 35",
+      "posted": 1730726980,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 25
+    },
+    {
+      "ref": "14599c6e-91c6-48c0-bfef-8fc26afb6dc3",
+      "number": 36,
+      "volume": 7,
+      "title": "Ch. 36",
+      "posted": 1730727188,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 31
+    },
+    {
+      "ref": "8512c2e6-5bfa-4f36-bb24-84951505baec",
+      "number": 36,
+      "volume": 7,
+      "posted": 1670874606,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 33
+    },
+    {
       "ref": "19469e52-a6a4-4f97-a11f-808cc4d3044a",
       "number": 36,
       "volume": 7,
@@ -585,6 +2413,17 @@
         "Home Hero Scans"
       ],
       "language": "en",
+      "pages": 31
+    },
+    {
+      "ref": "ae64c4b6-edfc-40a0-9381-d5c47e2390b5",
+      "number": 36,
+      "volume": 7,
+      "posted": 1728233583,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
       "pages": 31
     },
     {
@@ -600,6 +2439,64 @@
       "pages": 7
     },
     {
+      "ref": "d0759f0a-94af-4b99-94cc-f753aae494e3",
+      "number": 36.5,
+      "volume": 7,
+      "posted": 1728233624,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 6
+    },
+    {
+      "ref": "c505e067-0ed9-4e5f-aaa0-52f8207ebfce",
+      "number": 36.5,
+      "volume": 7,
+      "title": "Chapter Bonus",
+      "posted": 1731598189,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 7
+    },
+    {
+      "ref": "fbabd76e-c0a4-4c51-a5f6-fe5599c4f64e",
+      "number": 36.5,
+      "volume": 7,
+      "title": "Ch. 36.5",
+      "posted": 1730727330,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 7
+    },
+    {
+      "ref": "e043d790-8fba-457b-9161-8ab065bcc6e9",
+      "number": 37,
+      "volume": 7,
+      "posted": 1670874691,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 38
+    },
+    {
+      "ref": "a21d33c4-fa96-4432-afd8-e1dde911d389",
+      "number": 37,
+      "volume": 7,
+      "title": "Ch. 37",
+      "posted": 1730727553,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 40
+    },
+    {
       "ref": "ad2d5ff8-1a79-4d87-ba77-f93a01971ee5",
       "number": 37,
       "volume": 7,
@@ -610,6 +2507,40 @@
       ],
       "language": "en",
       "pages": 40
+    },
+    {
+      "ref": "ff0eb32e-5026-408b-88b9-8814f4287371",
+      "number": 37,
+      "volume": 7,
+      "posted": 1728234632,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 37
+    },
+    {
+      "ref": "328f2c9d-4d12-4b0a-91c7-7da1880ca8c9",
+      "number": 37.5,
+      "volume": 7,
+      "title": "Ch. 37.5",
+      "posted": 1730727675,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 9
+    },
+    {
+      "ref": "24ec2194-ddf2-4533-87d8-75e069e9f365",
+      "number": 37.5,
+      "volume": 7,
+      "posted": 1728234674,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 10
     },
     {
       "ref": "d203b2b0-1bde-4bb8-85da-b4802e762f05",
@@ -636,6 +2567,74 @@
       "pages": 21
     },
     {
+      "ref": "d3848b37-8cf2-4a1f-a5b1-7f104c32e49d",
+      "number": 38,
+      "volume": 8,
+      "title": "Ch. 38",
+      "posted": 1731458059,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 21
+    },
+    {
+      "ref": "1dd67452-210f-4aec-bc9e-749dfdc91302",
+      "number": 38,
+      "volume": 8,
+      "posted": 1670874772,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 24
+    },
+    {
+      "ref": "bd3ec308-a2a6-4800-b17e-0410aeab912e",
+      "number": 38,
+      "volume": 8,
+      "posted": 1728235682,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 22
+    },
+    {
+      "ref": "8497a279-6390-4849-9af1-2042efbaa74a",
+      "number": 39,
+      "volume": 8,
+      "title": "Ch. 39",
+      "posted": 1731941412,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 29
+    },
+    {
+      "ref": "f2327d03-40f2-4d65-98a7-30132ab6756a",
+      "number": 39,
+      "volume": 8,
+      "posted": 1670874785,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 32
+    },
+    {
+      "ref": "158207ee-d26c-41fd-a25e-4613d0a0b98e",
+      "number": 39,
+      "volume": 8,
+      "posted": 1728235832,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 30
+    },
+    {
       "ref": "7403c98e-0a0c-4c93-8044-e91f0bab62f1",
       "number": 39,
       "volume": 8,
@@ -646,6 +2645,40 @@
       ],
       "language": "en",
       "pages": 29
+    },
+    {
+      "ref": "6542873e-9200-44a1-86b0-c74fed939b84",
+      "number": 40,
+      "volume": 8,
+      "title": "Ch. 40",
+      "posted": 1731942578,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 21
+    },
+    {
+      "ref": "c687b051-1bf9-4607-a8e0-0acc217a7e58",
+      "number": 40,
+      "volume": 8,
+      "posted": 1728235874,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 22
+    },
+    {
+      "ref": "2e5e7630-ef67-4305-8a5d-4ead937b39c6",
+      "number": 40,
+      "volume": 8,
+      "posted": 1670678559,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 25
     },
     {
       "ref": "5e4cae92-3ca9-40ae-9c2c-16612320bf64",
@@ -660,6 +2693,17 @@
       "pages": 21
     },
     {
+      "ref": "b5c4c8a3-d789-42c8-9c39-295a0c77a30a",
+      "number": 41,
+      "volume": 8,
+      "posted": 1728235910,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 26
+    },
+    {
       "ref": "338ce032-8c0a-48ce-bc7b-005ca868d1de",
       "number": 41,
       "volume": 8,
@@ -670,6 +2714,29 @@
       ],
       "language": "en",
       "pages": 25
+    },
+    {
+      "ref": "bde4ee9c-0783-4a49-94fa-bc00924130a3",
+      "number": 41,
+      "volume": 8,
+      "title": "Ch. 41",
+      "posted": 1732497763,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 25
+    },
+    {
+      "ref": "c7eefc05-c545-4199-afb9-11652245dec6",
+      "number": 42,
+      "volume": 8,
+      "posted": 1728235947,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 29
     },
     {
       "ref": "540c2aeb-e7ec-4eba-87c1-ed5e5dd31b2f",
@@ -684,6 +2751,18 @@
       "pages": 28
     },
     {
+      "ref": "f5a42176-98f8-4d4f-96f7-afe3600eb782",
+      "number": 42,
+      "volume": 8,
+      "title": "Ch. 42",
+      "posted": 1732497835,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 27
+    },
+    {
       "ref": "de5a8775-e52d-425a-831a-09fc9d2db509",
       "number": 43,
       "volume": 8,
@@ -694,6 +2773,51 @@
       ],
       "language": "en",
       "pages": 38
+    },
+    {
+      "ref": "0bd43b5a-9464-4f49-9cc8-26f1359ac4d6",
+      "number": 43,
+      "volume": 8,
+      "posted": 1728235995,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 54
+    },
+    {
+      "ref": "2887d288-4adf-4389-80db-874eb512f1fe",
+      "number": 43,
+      "volume": 8,
+      "posted": 1670794918,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 40
+    },
+    {
+      "ref": "112e9934-155f-48a0-8e1f-4f73e798dc7c",
+      "number": 43,
+      "volume": 8,
+      "title": "Ch. 43",
+      "posted": 1732951319,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 37
+    },
+    {
+      "ref": "23092b6d-77b4-4e57-90fd-cac91ad6c8e1",
+      "number": 43.5,
+      "volume": 8,
+      "posted": 1728237603,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 14
     },
     {
       "ref": "d3346ff4-8d15-43b3-9be6-74bd5304a621",
@@ -708,6 +2832,63 @@
       "pages": 10
     },
     {
+      "ref": "08c54b4e-ab02-4ac6-8d43-7e3efdb24326",
+      "number": 43.5,
+      "volume": 8,
+      "posted": 1670794928,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 12
+    },
+    {
+      "ref": "40fc8b7a-a659-4256-9b31-2dc9c72c25d4",
+      "number": 43.5,
+      "volume": 8,
+      "title": "Ch. 43.5",
+      "posted": 1732951495,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 10
+    },
+    {
+      "ref": "6163e0dd-a194-4e5d-ab2d-effe92d37dc0",
+      "number": 44,
+      "volume": 9,
+      "posted": 1728237638,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 31
+    },
+    {
+      "ref": "894fc339-5df1-47be-a6d5-9ba7b4c6020e",
+      "number": 44,
+      "volume": 9,
+      "title": "Ch. 44",
+      "posted": 1733976084,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 32
+    },
+    {
+      "ref": "9240daf7-9161-4673-b3f8-70a10274d4c5",
+      "number": 44,
+      "volume": 9,
+      "posted": 1670794941,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 34
+    },
+    {
       "ref": "eabb1147-13cc-4220-82ff-6464a46adaab",
       "number": 44,
       "volume": 9,
@@ -719,6 +2900,29 @@
       "pages": 31
     },
     {
+      "ref": "717ec239-97fe-4f0d-acd9-1a07bb83ace1",
+      "number": 45,
+      "volume": 9,
+      "title": "Ch. 45",
+      "posted": 1735064375,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 31
+    },
+    {
+      "ref": "58259d61-f0c0-46ff-af62-b50c946ae3af",
+      "number": 45,
+      "volume": 9,
+      "posted": 1728237682,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 32
+    },
+    {
       "ref": "bd53d025-c417-422d-bdf0-0d432e0c4b60",
       "number": 45,
       "volume": 9,
@@ -727,6 +2931,40 @@
         "Home Hero Scans"
       ],
       "language": "en",
+      "pages": 31
+    },
+    {
+      "ref": "cc468114-a5b1-4a22-b5a4-5d9ac941ef75",
+      "number": 45,
+      "volume": 9,
+      "posted": 1672768108,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 32
+    },
+    {
+      "ref": "3c9460d0-7985-42fe-b478-f9ea171b8224",
+      "number": 46,
+      "volume": 9,
+      "title": "Ch. 46",
+      "posted": 1735915012,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 30
+    },
+    {
+      "ref": "10a1361c-ae30-4c3b-9b4b-81eed8b434f8",
+      "number": 46,
+      "volume": 9,
+      "posted": 1728237711,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
       "pages": 31
     },
     {
@@ -741,6 +2979,40 @@
       "pages": 30
     },
     {
+      "ref": "cf220f72-80d4-4030-b674-23982a242702",
+      "number": 46,
+      "volume": 9,
+      "posted": 1675715997,
+      "groups": [
+        "Mangkomik"
+      ],
+      "language": "id",
+      "pages": 31
+    },
+    {
+      "ref": "85b5e781-6828-476e-b925-210cdfcbfd1c",
+      "number": 47,
+      "volume": 9,
+      "title": "Ch. 47",
+      "posted": 1735915105,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 39
+    },
+    {
+      "ref": "1832338a-3cb1-4ff6-b848-41e1cb7238fd",
+      "number": 47,
+      "volume": 9,
+      "posted": 1687675135,
+      "groups": [
+        "MangaIndo"
+      ],
+      "language": "id",
+      "pages": 40
+    },
+    {
       "ref": "39a0f318-4f7d-4c37-9f56-bbd0c04dc4bc",
       "number": 47,
       "volume": 9,
@@ -750,6 +3022,41 @@
       ],
       "language": "en",
       "pages": 39
+    },
+    {
+      "ref": "fe463eb1-9c88-4a48-ad72-36d992f0321d",
+      "number": 47,
+      "volume": 9,
+      "posted": 1728237756,
+      "groups": [
+        "Seseren",
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 41
+    },
+    {
+      "ref": "431424a5-1e0a-4375-a270-671656a31c77",
+      "number": 47.5,
+      "volume": 9,
+      "posted": 1687675328,
+      "groups": [
+        "MangaIndo"
+      ],
+      "language": "id",
+      "pages": 7
+    },
+    {
+      "ref": "adc67a3c-331b-439f-9be2-2123c989d79b",
+      "number": 47.5,
+      "volume": 9,
+      "title": "Ch. 47.5",
+      "posted": 1735915291,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 5
     },
     {
       "ref": "97d00ce1-32ed-417c-9967-7b2c73480ac1",
@@ -763,6 +3070,51 @@
       "pages": 5
     },
     {
+      "ref": "e0fe47b9-55ff-4ccf-b4d0-12d67776d20d",
+      "number": 47.5,
+      "volume": 9,
+      "posted": 1728237841,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 14
+    },
+    {
+      "ref": "318efda5-c045-44da-94e3-0db1f8a0328a",
+      "number": 48,
+      "volume": 10,
+      "posted": 1728237878,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 37
+    },
+    {
+      "ref": "d40dd836-9300-4da6-8477-8ec54a1135d3",
+      "number": 48,
+      "volume": 10,
+      "title": "Ch. 48",
+      "posted": 1736431956,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 36
+    },
+    {
+      "ref": "f0bc3cae-e72d-4c00-8fb6-c37418e82feb",
+      "number": 48,
+      "volume": 10,
+      "posted": 1687675355,
+      "groups": [
+        "MangaIndo"
+      ],
+      "language": "id",
+      "pages": 39
+    },
+    {
       "ref": "292ec635-47b2-4e81-8537-52844669f7ae",
       "number": 48,
       "volume": 10,
@@ -772,6 +3124,18 @@
       ],
       "language": "en",
       "pages": 36
+    },
+    {
+      "ref": "a0cbf73b-f1b8-4745-8e63-7cb74575287f",
+      "number": 48.5,
+      "volume": 10,
+      "title": "Ch. 48.5",
+      "posted": 1736432073,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 23
     },
     {
       "ref": "7dad5ece-8bc3-499e-961e-67e298aa3adb",
@@ -785,6 +3149,18 @@
       "pages": 23
     },
     {
+      "ref": "3f00c185-20d0-4c4e-bccd-c2875ccb7af9",
+      "number": 49,
+      "volume": 10,
+      "title": "Ch. 49",
+      "posted": 1737047609,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 37
+    },
+    {
       "ref": "82faf596-4737-4388-9753-eb730a303eb8",
       "number": 49,
       "volume": 10,
@@ -794,6 +3170,51 @@
       ],
       "language": "en",
       "pages": 37
+    },
+    {
+      "ref": "7b1c5e16-e70f-4cae-9259-fda5bb2ee958",
+      "number": 49,
+      "volume": 10,
+      "posted": 1717951594,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 38
+    },
+    {
+      "ref": "c67aa8ba-8070-4cf1-b1e2-62d89104b1ca",
+      "number": 49,
+      "volume": 10,
+      "posted": 1728237960,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 41
+    },
+    {
+      "ref": "357b1e32-f177-4033-9e11-5ca4eb816eee",
+      "number": 49.5,
+      "volume": 10,
+      "title": "Ch. 49.5",
+      "posted": 1737047867,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 10
+    },
+    {
+      "ref": "eadbee17-5993-43ea-adef-79e9843c0c9c",
+      "number": 49.5,
+      "volume": 10,
+      "posted": 1717990515,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 11
     },
     {
       "ref": "c061be0c-21c8-4eb2-90c4-a7ea0b6c3bed",
@@ -807,6 +3228,17 @@
       "pages": 10
     },
     {
+      "ref": "2695d4df-711f-42fd-9746-0b65ec8505f0",
+      "number": 50,
+      "volume": 10,
+      "posted": 1718069881,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 36
+    },
+    {
       "ref": "7d31123d-7219-40d2-9ce6-38a0aa5bdcf2",
       "number": 50,
       "volume": 10,
@@ -816,6 +3248,63 @@
       ],
       "language": "en",
       "pages": 33
+    },
+    {
+      "ref": "7b8fdd26-952c-4a94-8b2b-2b1a28c467c2",
+      "number": 50,
+      "volume": 10,
+      "posted": 1728237993,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 35
+    },
+    {
+      "ref": "c738024a-b0bc-4205-a7b5-214a7cb0f060",
+      "number": 50,
+      "volume": 10,
+      "title": "Ch. 50",
+      "posted": 1737691121,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 33
+    },
+    {
+      "ref": "0cd35332-ce55-4b16-997c-63708f2cd915",
+      "number": 50.5,
+      "volume": 10,
+      "posted": 1728238174,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 18
+    },
+    {
+      "ref": "c54e6699-3214-4c2a-a48b-867b6c8192e7",
+      "number": 51,
+      "volume": 10,
+      "posted": 1728238220,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 44
+    },
+    {
+      "ref": "ccbfe472-2042-4438-abe7-2155206db559",
+      "number": 51,
+      "volume": 10,
+      "title": "Ch. 51",
+      "posted": 1737691251,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 39
     },
     {
       "ref": "680e38a5-eacb-46e1-b7ef-be096ca2ae85",
@@ -829,6 +3318,40 @@
       "pages": 39
     },
     {
+      "ref": "fd6ef686-a8b4-4d47-a6f3-38882d3dec3e",
+      "number": 51,
+      "volume": 10,
+      "posted": 1720346627,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 39
+    },
+    {
+      "ref": "9b4bdc40-a418-4636-adef-491823dc22e8",
+      "number": 52,
+      "volume": 10,
+      "title": "Ch. 52",
+      "posted": 1738282568,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 25
+    },
+    {
+      "ref": "4ec36564-bdba-4581-a3c1-c092e4074e76",
+      "number": 52,
+      "volume": 10,
+      "posted": 1720976357,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 25
+    },
+    {
       "ref": "d8e271dc-1614-400e-b183-e6962880b421",
       "number": 52,
       "volume": 10,
@@ -838,6 +3361,40 @@
       ],
       "language": "en",
       "pages": 25
+    },
+    {
+      "ref": "3f715243-57dd-41d5-af82-c1cc165e6381",
+      "number": 52,
+      "volume": 10,
+      "posted": 1728238242,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 27
+    },
+    {
+      "ref": "1fd7c489-90c0-4313-88ab-cc0522d88283",
+      "number": 52.5,
+      "volume": 10,
+      "posted": 1721224907,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 11
+    },
+    {
+      "ref": "394fca90-96b4-4178-970e-4151c7a4f3d1",
+      "number": 52.5,
+      "volume": 10,
+      "title": "Ch. 52.5",
+      "posted": 1738282822,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 11
     },
     {
       "ref": "f9b55b8e-0d2e-4ec4-ba19-a6fda8661ad0",
@@ -862,6 +3419,40 @@
       "pages": 33
     },
     {
+      "ref": "8c4b3297-ff0c-4731-86da-f387ba0eb637",
+      "number": 53,
+      "volume": 11,
+      "title": "Ch. 53",
+      "posted": 1738847243,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 33
+    },
+    {
+      "ref": "571719fb-bb18-4e5c-8deb-d70965f2ff77",
+      "number": 53,
+      "volume": 11,
+      "posted": 1728238278,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 35
+    },
+    {
+      "ref": "cbf56c97-c9eb-4afe-8e74-7d7e1a3e53ec",
+      "number": 53,
+      "volume": 11,
+      "posted": 1723481099,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 34
+    },
+    {
       "ref": "214ba40c-b68e-4085-997a-819b144d023d",
       "number": 53.5,
       "volume": 11,
@@ -871,6 +3462,52 @@
       ],
       "language": "en",
       "pages": 9
+    },
+    {
+      "ref": "723234ec-10ec-4e5c-8920-74c313c2709e",
+      "number": 53.5,
+      "volume": 11,
+      "posted": 1723638377,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 10
+    },
+    {
+      "ref": "8fc6ada0-b479-4a78-87cb-7ec6ce336e0d",
+      "number": 53.5,
+      "volume": 11,
+      "title": "Ch. 53.5",
+      "posted": 1738847348,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 9
+    },
+    {
+      "ref": "f1799e0e-6858-4653-b09c-e5314e52a902",
+      "number": 54,
+      "volume": 11,
+      "title": "Ch. 54",
+      "posted": 1739462126,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 35
+    },
+    {
+      "ref": "bf8f6609-2e82-4ec8-ac0f-5c694a939e4b",
+      "number": 54,
+      "volume": 11,
+      "posted": 1724429130,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 36
     },
     {
       "ref": "31ff992b-3775-4582-9273-d083678079ef",
@@ -884,6 +3521,28 @@
       "pages": 35
     },
     {
+      "ref": "85691e7f-9a04-4503-80a5-a433f8ed36af",
+      "number": 54,
+      "volume": 11,
+      "posted": 1728238313,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 37
+    },
+    {
+      "ref": "a9c624e4-6546-4faa-9033-d129fa5473f0",
+      "number": 55,
+      "volume": 11,
+      "posted": 1725063638,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 26
+    },
+    {
       "ref": "da58fb9c-0bcf-43ec-bf90-f62c7eaa4f98",
       "number": 55,
       "volume": 11,
@@ -893,6 +3552,63 @@
       ],
       "language": "en",
       "pages": 25
+    },
+    {
+      "ref": "b43cc802-05f4-497f-adb0-58d68b30572e",
+      "number": 55,
+      "volume": 11,
+      "title": "Ch. 55",
+      "posted": 1740053250,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 25
+    },
+    {
+      "ref": "748a9fab-6a8f-4705-9d58-ac7210687380",
+      "number": 55,
+      "volume": 11,
+      "posted": 1728238347,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 25
+    },
+    {
+      "ref": "5f44b0e2-f0ea-4506-ad6a-9aa6a75d6893",
+      "number": 55.5,
+      "volume": 11,
+      "title": "Ch. 55.5",
+      "posted": 1740053622,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 5
+    },
+    {
+      "ref": "ff2ce895-29f3-47ff-a745-b2d26728b414",
+      "number": 55.5,
+      "volume": 11,
+      "posted": 1725031948,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 6
+    },
+    {
+      "ref": "571a7dfb-860e-4af6-acfa-63d0f9c3a69e",
+      "number": 55.5,
+      "volume": 11,
+      "posted": 1728238364,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 5
     },
     {
       "ref": "7320b15d-7fe9-4f79-9789-62990a8ae361",
@@ -906,6 +3622,18 @@
       "pages": 5
     },
     {
+      "ref": "d6b3850b-8f72-4d65-b466-5c7ed8ea0686",
+      "number": 56,
+      "volume": 11,
+      "title": "Ch. 56",
+      "posted": 1740580891,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 39
+    },
+    {
       "ref": "cea49a47-5978-4afd-97df-01a7415c5a9f",
       "number": 56,
       "volume": 11,
@@ -915,6 +3643,39 @@
       ],
       "language": "en",
       "pages": 40
+    },
+    {
+      "ref": "5a2069d6-73f4-4c93-af0d-1c3877a49b46",
+      "number": 56,
+      "volume": 11,
+      "posted": 1725635461,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 40
+    },
+    {
+      "ref": "b01611de-5a01-45f9-96fa-7533f739670f",
+      "number": 56,
+      "volume": 11,
+      "posted": 1728238398,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 41
+    },
+    {
+      "ref": "9c69cd46-f5a9-4b01-aaa2-150eb1dae37d",
+      "number": 56.5,
+      "volume": 11,
+      "posted": 1725670398,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 10
     },
     {
       "ref": "bfc44877-4dbf-498f-a205-58aacea73636",
@@ -928,6 +3689,29 @@
       "pages": 9
     },
     {
+      "ref": "d368e15e-e1a1-4863-ad06-7c009492f0bf",
+      "number": 56.5,
+      "volume": 11,
+      "title": "Ch. 56.5",
+      "posted": 1740580954,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 9
+    },
+    {
+      "ref": "4bb0ce6f-57af-44a7-95e5-534fd7a39c65",
+      "number": 57,
+      "volume": 11,
+      "posted": 1728238431,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 38
+    },
+    {
       "ref": "17638b12-ca4c-44ef-9a01-85e5d21b0044",
       "number": 57,
       "volume": 11,
@@ -937,6 +3721,63 @@
       ],
       "language": "en",
       "pages": 37
+    },
+    {
+      "ref": "af5ed89a-39ff-42f4-affd-7ebc14c81e73",
+      "number": 57,
+      "volume": 11,
+      "posted": 1726880275,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 38
+    },
+    {
+      "ref": "b8773372-676d-4a28-b11e-476b7ec15392",
+      "number": 57,
+      "volume": 11,
+      "title": "Ch. 57",
+      "posted": 1740581015,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 37
+    },
+    {
+      "ref": "7777e302-2411-45b9-b83e-4d95cf1d2285",
+      "number": 57.5,
+      "volume": 11,
+      "title": "Ch. 57.5",
+      "posted": 1740581088,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 8
+    },
+    {
+      "ref": "1fb28749-3fca-4b00-8b9f-0938bf33916c",
+      "number": 57.5,
+      "volume": 11,
+      "posted": 1728238952,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 13
+    },
+    {
+      "ref": "0bfda9c3-2192-4136-a521-46cb793feb9a",
+      "number": 57.5,
+      "volume": 11,
+      "posted": 1726914024,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 7
     },
     {
       "ref": "53771680-e070-4a83-b43f-5bd5648232dc",
@@ -950,6 +3791,28 @@
       "pages": 8
     },
     {
+      "ref": "97b0a52a-f2ac-4a10-8803-14e5dc52055c",
+      "number": 58,
+      "volume": 12,
+      "posted": 1728238478,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 38
+    },
+    {
+      "ref": "293cf47f-0110-4f5c-83de-cfcd43d0613a",
+      "number": 58,
+      "volume": 12,
+      "posted": 1727609271,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 39
+    },
+    {
       "ref": "aa0182e5-f6ed-4403-b71e-e994918f23cc",
       "number": 58,
       "volume": 12,
@@ -959,6 +3822,41 @@
       ],
       "language": "en",
       "pages": 37
+    },
+    {
+      "ref": "381270a1-3a6f-49c7-83d7-dbb1be81ec41",
+      "number": 58,
+      "volume": 12,
+      "title": "Ch. 58",
+      "posted": 1740581166,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 37
+    },
+    {
+      "ref": "5c5b1969-a89b-4256-9b22-5efa61a65db7",
+      "number": 59,
+      "volume": 12,
+      "title": "Ch. 59",
+      "posted": 1740581229,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 38
+    },
+    {
+      "ref": "d6948ad0-017a-41b3-aa56-87fcc8ab149e",
+      "number": 59,
+      "volume": 12,
+      "posted": 1728224170,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 39
     },
     {
       "ref": "5fe200a8-0c3f-46f3-8671-8f4fd87e4fe5",
@@ -972,6 +3870,17 @@
       "pages": 38
     },
     {
+      "ref": "a0932526-26f8-418d-839a-7843fc8f92e8",
+      "number": 59,
+      "volume": 12,
+      "posted": 1728238551,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 40
+    },
+    {
       "ref": "d513ea7a-4b1e-4b6d-a5a9-b1fc29c54b89",
       "number": 60,
       "volume": 12,
@@ -980,6 +3889,62 @@
         "Home Hero Scans"
       ],
       "language": "en",
+      "pages": 41
+    },
+    {
+      "ref": "686d9d4a-4211-4f8c-9648-1e117e9b1ec6",
+      "number": 60,
+      "volume": 12,
+      "posted": 1728238714,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 44
+    },
+    {
+      "ref": "3e1fe0bc-39f7-4810-ac86-bc9335ad7369",
+      "number": 60,
+      "volume": 12,
+      "posted": 1728777975,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 41
+    },
+    {
+      "ref": "a39f0e7c-7dd2-4f53-8448-1c451a9fd340",
+      "number": 60,
+      "volume": 12,
+      "title": "Ch. 60",
+      "posted": 1740581313,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 41
+    },
+    {
+      "ref": "3c60122f-a1b8-44cd-a7d3-ae793fd4e276",
+      "number": 61,
+      "volume": 12,
+      "posted": 1729418940,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 41
+    },
+    {
+      "ref": "3df826b6-97a1-4ec8-86aa-def4e4c42ea5",
+      "number": 61,
+      "volume": 12,
+      "posted": 1731261320,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
       "pages": 41
     },
     {
@@ -994,6 +3959,18 @@
       "pages": 41
     },
     {
+      "ref": "d47196d2-a75e-43e9-9f2e-edcd409c6f58",
+      "number": 61,
+      "volume": 12,
+      "title": "Ch. 61",
+      "posted": 1742399488,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 41
+    },
+    {
       "ref": "a8ca1d54-be72-46df-8183-b94ce51ab176",
       "number": 61.1,
       "volume": 12,
@@ -1002,6 +3979,18 @@
         "Home Hero Scans"
       ],
       "language": "en",
+      "pages": 7
+    },
+    {
+      "ref": "a1edf667-002d-4a66-a048-ce68f7b4a410",
+      "number": 61.1,
+      "volume": 12,
+      "title": "Ch. 61.1",
+      "posted": 1742399554,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
       "pages": 7
     },
     {
@@ -1016,6 +4005,86 @@
       "pages": 4
     },
     {
+      "ref": "8fcf47e8-31b5-4694-8d5b-8eeae5270d96",
+      "number": 61.2,
+      "volume": 12,
+      "title": "Ch. 61.2",
+      "posted": 1742399637,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 4
+    },
+    {
+      "ref": "7d650002-00d4-4cc0-b189-c214774c32ea",
+      "number": 61.5,
+      "volume": 12,
+      "posted": 1729511844,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 7
+    },
+    {
+      "ref": "dc35cff7-b69d-483b-a3f3-e5d50d9eba1f",
+      "number": 61.5,
+      "volume": 12,
+      "posted": 1731261432,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 21
+    },
+    {
+      "ref": "59598da2-3367-4214-8bfe-dfd167198b37",
+      "number": 61.6,
+      "volume": 12,
+      "posted": 1729556140,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 4
+    },
+    {
+      "ref": "40fe827d-92c3-47df-ae26-9149c3c708a4",
+      "number": 61.7,
+      "volume": 12,
+      "title": "Pengumuman rilis komik volume 12",
+      "posted": 1729668467,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 3
+    },
+    {
+      "ref": "096ca491-eeea-4e90-b8a7-e0a79b3438b7",
+      "number": 62,
+      "volume": 13,
+      "posted": 1729997124,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 31
+    },
+    {
+      "ref": "896f4f9b-03bf-4a78-8b02-afa8505e85e0",
+      "number": 62,
+      "volume": 13,
+      "title": "Ch. 62",
+      "posted": 1742487031,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 31
+    },
+    {
       "ref": "328e2be7-4189-4a36-87a7-edea49d2fcff",
       "number": 62,
       "volume": 13,
@@ -1025,6 +4094,41 @@
       ],
       "language": "en",
       "pages": 31
+    },
+    {
+      "ref": "e09c7e77-f378-42a2-9222-d875a4d126ec",
+      "number": 62,
+      "volume": 13,
+      "posted": 1731693975,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 32
+    },
+    {
+      "ref": "1f18e25e-81fc-4954-92a0-b5a89cba1bb4",
+      "number": 62.5,
+      "volume": 13,
+      "title": "Omake Baju Renang Elf",
+      "posted": 1735361214,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 11
+    },
+    {
+      "ref": "112dbde3-892b-426b-81b0-17bd083ea5e1",
+      "number": 62.5,
+      "volume": 13,
+      "title": "Chapter 62.5",
+      "posted": 1737748239,
+      "groups": [
+        "Nobody"
+      ],
+      "language": "vi",
+      "pages": 8
     },
     {
       "ref": "837e4b2c-3748-4a8f-b5b3-98ef6ec6cda1",
@@ -1038,6 +4142,52 @@
       "pages": 9
     },
     {
+      "ref": "1cb1f969-c20c-4f57-af7c-75ffddeb6ce0",
+      "number": 62.5,
+      "volume": 13,
+      "title": "Ch. 62.5",
+      "posted": 1742487107,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 9
+    },
+    {
+      "ref": "5de558a1-9c23-4c91-a7ef-9e4124fef29d",
+      "number": 63,
+      "volume": 13,
+      "posted": 1730517023,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 38
+    },
+    {
+      "ref": "6971613c-e74d-48ae-af5e-a678024ecb84",
+      "number": 63,
+      "volume": 13,
+      "title": "Ch. 63",
+      "posted": 1744998076,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 37
+    },
+    {
+      "ref": "5df03f0f-915e-4961-b854-0d2a872fefb0",
+      "number": 63,
+      "volume": 13,
+      "posted": 1732817066,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 39
+    },
+    {
       "ref": "8e0a1221-431b-4af4-9f5f-39e9c0d5d553",
       "number": 63,
       "volume": 13,
@@ -1047,6 +4197,17 @@
       ],
       "language": "en",
       "pages": 37
+    },
+    {
+      "ref": "ed130062-ad46-4295-83e3-081dce3548d3",
+      "number": 64,
+      "volume": 13,
+      "posted": 1735465772,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 33
     },
     {
       "ref": "a4e0a33b-3041-401d-80ff-4faa9868532c",
@@ -1060,6 +4221,40 @@
       "pages": 31
     },
     {
+      "ref": "7fa3fadd-b520-4b6c-abad-9282a5bfebca",
+      "number": 64,
+      "volume": 13,
+      "title": "Ch. 64",
+      "posted": 1747338436,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 31
+    },
+    {
+      "ref": "98f86b7e-be12-4b8a-936b-91c67f1f591e",
+      "number": 64,
+      "volume": 13,
+      "posted": 1732978057,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 33
+    },
+    {
+      "ref": "21548df7-ab85-4f02-9c6e-e36eaba3d848",
+      "number": 65,
+      "volume": 13,
+      "posted": 1736099376,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 47
+    },
+    {
       "ref": "2ec7e779-3d05-4556-b6e7-a64de44a51f8",
       "number": 65,
       "volume": 13,
@@ -1068,6 +4263,29 @@
         "Home Hero Scans"
       ],
       "language": "en",
+      "pages": 43
+    },
+    {
+      "ref": "517534a1-c63a-434d-b23b-9af1a828a738",
+      "number": 65,
+      "volume": 13,
+      "title": "Ch. 65",
+      "posted": 1747338562,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 43
+    },
+    {
+      "ref": "7eabe287-02f7-4534-96fc-9b19be3454ec",
+      "number": 65,
+      "volume": 13,
+      "posted": 1736563367,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
       "pages": 43
     },
     {
@@ -1082,6 +4300,52 @@
       "pages": 8
     },
     {
+      "ref": "e6a68f69-9431-4c17-8ea8-7be0acd1df72",
+      "number": 65.5,
+      "volume": 13,
+      "title": "Ch. 65.5",
+      "posted": 1747338622,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 8
+    },
+    {
+      "ref": "491c545c-974c-431b-81c1-1e35345a3514",
+      "number": 65.5,
+      "volume": 13,
+      "title": "Edision Bonus",
+      "posted": 1738036197,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 7
+    },
+    {
+      "ref": "a9fd520f-46c4-4305-a010-173eb1cff6a5",
+      "number": 66,
+      "volume": 13,
+      "posted": 1741680636,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 35
+    },
+    {
+      "ref": "4ede7093-0edd-465c-ac60-6c3d371adf7a",
+      "number": 66,
+      "volume": 13,
+      "posted": 1742201331,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 31
+    },
+    {
       "ref": "7ef34b25-b0ef-49cb-987c-6759902ef205",
       "number": 66,
       "volume": 13,
@@ -1093,11 +4357,42 @@
       "pages": 31
     },
     {
+      "ref": "a4f3aa04-d893-4b84-b3fb-84f89f912922",
+      "number": 66,
+      "volume": 13,
+      "title": "Ch. 66",
+      "posted": 1747338723,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 31
+    },
+    {
       "ref": "2fd06208-f4eb-47e2-a876-7ae251827b51",
       "number": 66.5,
       "volume": 13,
       "posted": 1752847735,
       "language": "en",
+      "pages": 9
+    },
+    {
+      "ref": "75eedea8-576d-46e9-96a4-449e69fe49bd",
+      "number": 66.5,
+      "volume": 13,
+      "posted": 1745839041,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 27
+    },
+    {
+      "ref": "e0601a0d-04ea-4fcd-8786-7582afe33759",
+      "number": 66.5,
+      "volume": 13,
+      "posted": 1752597454,
+      "language": "es-419",
       "pages": 9
     },
     {
@@ -1112,12 +4407,77 @@
       "pages": 9
     },
     {
+      "ref": "3cc6b7d7-195f-463a-ab3e-5223c799a71a",
+      "number": 66.5,
+      "volume": 13,
+      "title": "Ch. 66.5",
+      "posted": 1751132300,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 9
+    },
+    {
+      "ref": "a56516f3-5f78-472b-88d4-5e37f36ac0e6",
+      "number": 66.5,
+      "volume": 13,
+      "posted": 1743907276,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 10
+    },
+    {
+      "ref": "554bd199-9e45-476b-986d-a61f8d9fe73c",
+      "number": 66.6,
+      "volume": 13,
+      "posted": 1745375200,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 9
+    },
+    {
       "ref": "bda9055c-918c-49fe-bb4f-41a48336a1b7",
       "number": 66.6,
       "volume": 13,
       "posted": 1752847814,
       "language": "en",
       "pages": 9
+    },
+    {
+      "ref": "59491bb9-1880-4509-93b9-96e76e6b6803",
+      "number": 66.6,
+      "volume": 13,
+      "posted": 1752597020,
+      "language": "es-419",
+      "pages": 9
+    },
+    {
+      "ref": "bfb63140-8073-4048-9ba4-a60fbdc23665",
+      "number": 66.6,
+      "volume": 13,
+      "title": "Ch. 66.6",
+      "posted": 1751200724,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 9
+    },
+    {
+      "ref": "9143fc8a-265f-4967-8d80-0a63c0f82794",
+      "number": 66.6,
+      "volume": 13,
+      "posted": 1746180228,
+      "groups": [
+        "Uzu Nguyên"
+      ],
+      "language": "vi",
+      "pages": 11
     },
     {
       "ref": "e59fe1b3-f0e7-4735-8353-b78a02db0f0d",
@@ -1131,6 +4491,18 @@
       "pages": 9
     },
     {
+      "ref": "bcc357f7-6718-4cc2-9e62-f88616f29718",
+      "number": 66.7,
+      "volume": 13,
+      "title": "promosi game Isekai∞Isekai",
+      "posted": 1742563659,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 5
+    },
+    {
       "ref": "fd2faea4-598d-47e3-8480-441187949288",
       "number": 66.7,
       "volume": 13,
@@ -1140,6 +4512,49 @@
       ],
       "language": "en",
       "pages": 10
+    },
+    {
+      "ref": "ba2edd6d-308e-45e7-831d-17c4a0c97da7",
+      "number": 66.8,
+      "volume": 13,
+      "title": "Pengumuman Rilis Manga Volume 13",
+      "posted": 1742702559,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 3
+    },
+    {
+      "ref": "12484518-cdac-420d-a4e6-b84a75543667",
+      "number": 67,
+      "volume": 14,
+      "title": "Ch. 67",
+      "posted": 1755862835,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 31
+    },
+    {
+      "ref": "7ee0fe77-51ae-4fba-9d90-e96143dec827",
+      "number": 67,
+      "volume": 14,
+      "posted": 1746345901,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 31
+    },
+    {
+      "ref": "193a6338-b48c-4a87-b355-833372ff96ff",
+      "number": 67,
+      "volume": 14,
+      "posted": 1752591356,
+      "language": "es-419",
+      "pages": 32
     },
     {
       "ref": "5881766b-3bca-4ab8-b2d9-25851c4c7240",
@@ -1161,12 +4576,63 @@
       "pages": 31
     },
     {
+      "ref": "40f7b90c-b6ab-44c9-b6bb-748368f904d1",
+      "number": 67.5,
+      "volume": 14,
+      "posted": 1748181724,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 11
+    },
+    {
       "ref": "a2a75736-be83-43c8-80fe-edf457424722",
       "number": 67.5,
       "volume": 14,
       "posted": 1752895452,
       "language": "en",
       "pages": 11
+    },
+    {
+      "ref": "f98f4ce1-1191-4c8e-9867-bc17b1e582bd",
+      "number": 67.5,
+      "volume": 14,
+      "title": "Ch. 67.5",
+      "posted": 1759163051,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 11
+    },
+    {
+      "ref": "c8eff6c0-1d2f-4deb-942a-f7a00db168de",
+      "number": 67.5,
+      "volume": 14,
+      "posted": 1752590898,
+      "language": "es-419",
+      "pages": 11
+    },
+    {
+      "ref": "9437c03c-1836-4cd6-88cf-299c1ee746ee",
+      "number": 68,
+      "volume": 14,
+      "posted": 1752538071,
+      "language": "es-419",
+      "pages": 31
+    },
+    {
+      "ref": "b604e1c4-26df-4dae-8967-e39333296d11",
+      "number": 68,
+      "volume": 14,
+      "title": "Ch. 68",
+      "posted": 1759163136,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 30
     },
     {
       "ref": "fbc49e07-c899-48bb-be7d-344e60a9ea10",
@@ -1180,12 +4646,31 @@
       "pages": 30
     },
     {
+      "ref": "04f0a996-0358-4d64-809e-99919af3988c",
+      "number": 68,
+      "volume": 14,
+      "posted": 1748795251,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 31
+    },
+    {
       "ref": "ce77fd55-bf2a-4542-9da4-29b9742c998c",
       "number": 68,
       "volume": 14,
       "posted": 1752992423,
       "language": "en",
       "pages": 31
+    },
+    {
+      "ref": "79fc426f-8c3f-4020-8e1d-1753f37dcb83",
+      "number": 69,
+      "volume": 14,
+      "posted": 1752537853,
+      "language": "es-419",
+      "pages": 37
     },
     {
       "ref": "0194d51b-d047-458a-ba1d-803dcc806296",
@@ -1199,12 +4684,57 @@
       "pages": 37
     },
     {
+      "ref": "528ad42b-014f-4f72-a556-e330e9e433bd",
+      "number": 69,
+      "volume": 14,
+      "posted": 1752065333,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 37
+    },
+    {
+      "ref": "4287ab1a-9a9f-466c-a897-d73e59262501",
+      "number": 69,
+      "volume": 14,
+      "title": "Ch. 69",
+      "posted": 1760972711,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 37
+    },
+    {
       "ref": "e2047693-8c65-4bf1-b31a-115299b77b99",
       "number": 69,
       "volume": 14,
       "posted": 1753065628,
       "language": "en",
       "pages": 37
+    },
+    {
+      "ref": "74999cf8-41f1-4684-82fc-e1ae6b34b8f2",
+      "number": 70,
+      "volume": 14,
+      "posted": 1753838882,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 33
+    },
+    {
+      "ref": "9ad6fdaa-584d-4aa6-a673-186b2c6aa6bf",
+      "number": 70,
+      "volume": 14,
+      "posted": 1760972806,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 32
     },
     {
       "ref": "98918beb-c672-4642-9b23-20b6aaa7eff6",
@@ -1218,6 +4748,36 @@
       "pages": 32
     },
     {
+      "ref": "960e7f09-4e33-4a62-9904-68c47e2b42b7",
+      "number": 70,
+      "volume": 14,
+      "posted": 1754371193,
+      "language": "es-419",
+      "pages": 33
+    },
+    {
+      "ref": "415bd3fa-b339-4847-9d3f-99a76f6cc03c",
+      "number": 70.3,
+      "volume": 14,
+      "posted": 1760972876,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 12
+    },
+    {
+      "ref": "f407977c-e8bc-439e-9075-f6afd93a88de",
+      "number": 70.4,
+      "volume": 14,
+      "posted": 1760972915,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 5
+    },
+    {
       "ref": "c14f1b47-76ae-41a2-a9bc-ecc10c01a24f",
       "number": 70.5,
       "volume": 14,
@@ -1226,6 +4786,66 @@
         "Home Hero Scans"
       ],
       "language": "en",
+      "pages": 5
+    },
+    {
+      "ref": "5efb44f1-6632-4d78-9b70-64f67b949d71",
+      "number": 70.5,
+      "volume": 14,
+      "posted": 1756048541,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 5
+    },
+    {
+      "ref": "6fefe8bd-46de-4c4e-a2ae-be3ba8ae3bc7",
+      "number": 70.5,
+      "volume": 14,
+      "posted": 1760972996,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 5
+    },
+    {
+      "ref": "24f3d546-05cd-4235-af36-4a125ef2869f",
+      "number": 70.5,
+      "volume": 14,
+      "posted": 1755879089,
+      "language": "es-419",
+      "pages": 5
+    },
+    {
+      "ref": "c2ac78a1-ad00-4ab9-9dec-52c7d2d33842",
+      "number": 70.6,
+      "volume": 14,
+      "posted": 1756471221,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 5
+    },
+    {
+      "ref": "ea85ac06-4c2c-4850-90c1-59155e026014",
+      "number": 70.6,
+      "volume": 14,
+      "posted": 1756444926,
+      "language": "es-419",
+      "pages": 5
+    },
+    {
+      "ref": "e98118e1-1ce1-4150-92ae-1bb17c4be029",
+      "number": 70.6,
+      "volume": 14,
+      "posted": 1760973069,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
       "pages": 5
     },
     {
@@ -1240,6 +4860,17 @@
       "pages": 5
     },
     {
+      "ref": "e3a53c11-0fe6-4b48-93a7-08aa1b3e0323",
+      "number": 70.7,
+      "volume": 14,
+      "posted": 1758880631,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 14
+    },
+    {
       "ref": "1133e470-e197-4f35-9ec7-7d209f252c9b",
       "number": 70.7,
       "volume": 14,
@@ -1249,6 +4880,39 @@
       ],
       "language": "en",
       "pages": 13
+    },
+    {
+      "ref": "f68076ed-da41-447b-aff3-3c7d62fd04af",
+      "number": 70.7,
+      "volume": 14,
+      "posted": 1766490216,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 12
+    },
+    {
+      "ref": "69e76529-0fd3-4e60-b0b4-7ec292679c74",
+      "number": 71,
+      "volume": 14,
+      "posted": 1767029466,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 40
+    },
+    {
+      "ref": "216db8ac-538f-44d9-9cf4-d2069bb4fb4a",
+      "number": 71,
+      "volume": 14,
+      "posted": 1760306712,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 39
     },
     {
       "ref": "dda54634-6346-4a7d-a7e3-84ef1591f0c6",
@@ -1273,6 +4937,50 @@
       "pages": 29
     },
     {
+      "ref": "3d28b330-4058-434b-bfe5-ec28f07e6956",
+      "number": 72,
+      "volume": 14,
+      "posted": 1762097940,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 29
+    },
+    {
+      "ref": "1cfef1cb-08ba-4d8a-8796-c17703e687e6",
+      "number": 72,
+      "volume": 14,
+      "posted": 1768654655,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 30
+    },
+    {
+      "ref": "db49e9f5-5f24-40c9-bc11-b75dc5957cc3",
+      "number": 73,
+      "volume": 14,
+      "posted": 1771249340,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 37
+    },
+    {
+      "ref": "a5925aad-7a9c-4ef4-ab71-e5fc55fa8679",
+      "number": 73,
+      "volume": 14,
+      "posted": 1765814579,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 37
+    },
+    {
       "ref": "dca69a6e-302a-498b-b02f-bda100abc4f2",
       "number": 73,
       "volume": 14,
@@ -1293,6 +5001,50 @@
       ],
       "language": "en",
       "pages": 33
+    },
+    {
+      "ref": "999c4d87-0406-4b8c-ba86-16cba002a80a",
+      "number": 74,
+      "volume": 15,
+      "posted": 1767537722,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 33
+    },
+    {
+      "ref": "4b03dcc2-a100-4b3f-bec0-15c945e23ed3",
+      "number": 74,
+      "volume": 15,
+      "posted": 1781851855,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 34
+    },
+    {
+      "ref": "988b290d-6354-4fa3-9f3f-f7be5d4f818a",
+      "number": 74.5,
+      "volume": 15,
+      "posted": 1769928530,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 5
+    },
+    {
+      "ref": "790e09dd-6636-4133-8ee9-1c9c4eb810b5",
+      "number": 74.5,
+      "volume": 15,
+      "posted": 1782813314,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 6
     },
     {
       "ref": "a44027e4-6df9-4b49-bbc1-9e93da411444",
@@ -1317,6 +5069,50 @@
       "pages": 7
     },
     {
+      "ref": "5602d8a6-a344-453b-9ffe-cd6ecd4d7b33",
+      "number": 74.6,
+      "volume": 15,
+      "posted": 1769930330,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 7
+    },
+    {
+      "ref": "cf3ca050-1b0e-46ae-97a3-418b675fe317",
+      "number": 74.6,
+      "volume": 15,
+      "posted": 1782813441,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 8
+    },
+    {
+      "ref": "e7663997-1ffb-43d4-8484-f57bf212b18f",
+      "number": 74.7,
+      "volume": 15,
+      "posted": 1782813581,
+      "groups": [
+        "yuusha scans"
+      ],
+      "language": "pt-BR",
+      "pages": 7
+    },
+    {
+      "ref": "d16fab68-3668-4c13-bdd2-b789ab3430ea",
+      "number": 74.7,
+      "volume": 15,
+      "posted": 1770565994,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 6
+    },
+    {
       "ref": "4e5573d3-929c-48b8-9746-97066e700556",
       "number": 74.7,
       "volume": 15,
@@ -1326,6 +5122,17 @@
       ],
       "language": "en",
       "pages": 6
+    },
+    {
+      "ref": "11e23696-41be-4eaf-b9a8-1f550cd1ea37",
+      "number": 75,
+      "volume": 15,
+      "posted": 1772982943,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 27
     },
     {
       "ref": "5ca67072-e499-4efb-aab4-55deb9a73401",
@@ -1350,6 +5157,17 @@
       "pages": 5
     },
     {
+      "ref": "48c3e890-2947-40c7-b8eb-4b361bf31c21",
+      "number": 75.5,
+      "volume": 15,
+      "posted": 1775458119,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 5
+    },
+    {
       "ref": "b97227a6-e981-4219-b268-cd2978fb1520",
       "number": 75.6,
       "volume": 15,
@@ -1361,6 +5179,40 @@
       "pages": 4
     },
     {
+      "ref": "149c17f9-354c-42b9-9b7a-2757c53c5e90",
+      "number": 75.6,
+      "volume": 15,
+      "posted": 1775458394,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 4
+    },
+    {
+      "ref": "dce50cb1-f97b-43ef-9aed-e8d65bd3bd38",
+      "number": 75.7,
+      "volume": 15,
+      "title": "Omake",
+      "posted": 1778169904,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 16
+    },
+    {
+      "ref": "e5adcf61-a931-45b9-91a8-a9e2e6d075af",
+      "number": 76,
+      "volume": 15,
+      "posted": 1778252069,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 29
+    },
+    {
       "ref": "7774db38-cc2e-42b5-b19e-cb4c0d7fc442",
       "number": 76,
       "volume": 15,
@@ -1369,6 +5221,17 @@
         "Home Hero Scans"
       ],
       "language": "en",
+      "pages": 29
+    },
+    {
+      "ref": "4ea8b660-692c-4d57-b884-323ad8898cdb",
+      "number": 77,
+      "volume": 15,
+      "posted": 1780418046,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
       "pages": 29
     },
     {
@@ -1394,6 +5257,28 @@
       "pages": 37
     },
     {
+      "ref": "c129ba21-00cf-462c-be3a-8417839797fa",
+      "number": 78,
+      "volume": 16,
+      "posted": 1783951868,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 37
+    },
+    {
+      "ref": "496896fd-1ccf-4ef9-a115-437f9cac19cd",
+      "number": 79,
+      "volume": 16,
+      "posted": 1786807429,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 35
+    },
+    {
       "ref": "505b9682-dda5-4613-b50c-88cbc5367578",
       "number": 79,
       "volume": 16,
@@ -1403,6 +5288,17 @@
       ],
       "language": "en",
       "pages": 35
+    },
+    {
+      "ref": "6db338ff-959b-4d58-9e88-1adc74a2ed03",
+      "number": 80,
+      "volume": 16,
+      "posted": 1789394536,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 39
     },
     {
       "ref": "1c2c3159-3738-4323-b71e-214b5abb28a7",
@@ -1416,6 +5312,17 @@
       "pages": 39
     },
     {
+      "ref": "08918f17-fc2e-4135-993e-da6622ec077b",
+      "number": 80.5,
+      "volume": 16,
+      "posted": 1791812950,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 7
+    },
+    {
       "ref": "c831a88c-66d8-474f-a252-99ae88739788",
       "number": 80.5,
       "volume": 16,
@@ -1427,6 +5334,154 @@
       "pages": 7
     },
     {
+      "ref": "de6129ba-91f9-431a-bf27-5fe73ab8616c",
+      "number": 80.6,
+      "volume": 16,
+      "posted": 1793538101,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 14
+    },
+    {
+      "ref": "2ca82dfe-554b-4493-a241-b768d872a040",
+      "number": 81,
+      "volume": 16,
+      "posted": 1798054422,
+      "groups": [
+        "Home Hero Scans"
+      ],
+      "language": "en",
+      "pages": 29
+    },
+    {
+      "ref": "d07f1fe4-7fb5-4059-8b2a-399c6d404694",
+      "number": 81,
+      "volume": 17,
+      "posted": 1794315405,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 29
+    },
+    {
+      "ref": "dc164c10-0fc7-47b7-af73-e39352e6816e",
+      "number": 82,
+      "volume": 17,
+      "posted": 1797174395,
+      "groups": [
+        "Gumon Duduk"
+      ],
+      "language": "id",
+      "pages": 32
+    },
+    {
+      "ref": "a90cbb9d-b19f-4486-aa4b-a2e36048ae82",
+      "number": 70.7,
+      "posted": 1758819283,
+      "language": "es-419",
+      "pages": 13
+    },
+    {
+      "ref": "8c09e533-cae9-408d-90a8-e51d8310b860",
+      "number": 71,
+      "posted": 1759758202,
+      "language": "es-419",
+      "pages": 40
+    },
+    {
+      "ref": "ee4c79c8-db82-4dab-becf-5ff8722955ba",
+      "number": 72,
+      "posted": 1767824467,
+      "language": "es-419",
+      "pages": 30
+    },
+    {
+      "ref": "bc7099e7-cf50-4267-95f9-f7f7f3f39360",
+      "number": 73,
+      "posted": 1767824560,
+      "language": "es-419",
+      "pages": 38
+    },
+    {
+      "ref": "2052a5bf-ddcf-457b-b2ad-818a3395c912",
+      "number": 74,
+      "posted": 1768405742,
+      "language": "es-419",
+      "pages": 34
+    },
+    {
+      "ref": "2c8e221d-eab3-4058-90b4-1ec38f59da0b",
+      "number": 74.5,
+      "posted": 1772717975,
+      "language": "es-419",
+      "pages": 6
+    },
+    {
+      "ref": "6e838b1c-b993-4c40-b48e-b92174534822",
+      "number": 74.6,
+      "posted": 1772718059,
+      "language": "es-419",
+      "pages": 8
+    },
+    {
+      "ref": "11ffd371-4dbe-4767-ba3b-1314fdaa08dd",
+      "number": 74.7,
+      "posted": 1772718158,
+      "language": "es-419",
+      "pages": 7
+    },
+    {
+      "ref": "36403a03-781f-4c85-8423-95eee1eb78b4",
+      "number": 75,
+      "posted": 1774136547,
+      "language": "ko",
+      "pages": 23
+    },
+    {
+      "ref": "28d0ae50-5568-494f-838f-a20e7a07b773",
+      "number": 75,
+      "posted": 1776320436,
+      "groups": [
+        "Bokugen Translation"
+      ],
+      "language": "es-419",
+      "pages": 29
+    },
+    {
+      "ref": "80e9fcb7-b9cf-4039-9ed8-7a97225cb2e9",
+      "number": 75.5,
+      "posted": 1776320462,
+      "groups": [
+        "Bokugen Translation"
+      ],
+      "language": "es-419",
+      "pages": 6
+    },
+    {
+      "ref": "fa6e16e9-0c06-4f0d-ab49-d2061514bc41",
+      "number": 75.6,
+      "posted": 1776320484,
+      "groups": [
+        "Bokugen Translation"
+      ],
+      "language": "es-419",
+      "pages": 5
+    },
+    {
+      "ref": "b6fe69c4-f836-4c25-ae65-33f6d3d7bdf0",
+      "number": 75.7,
+      "title": "Omake",
+      "posted": 1777283547,
+      "groups": [
+        "Bokugen Translation"
+      ],
+      "language": "es-419",
+      "pages": 19
+    },
+    {
       "ref": "83a4b4ce-ef2e-444c-a591-d2ea11ceba3e",
       "kind": "volume",
       "number": 0,
@@ -1436,5 +5491,5 @@
       "pages": 11
     }
   ],
-  "next": null
+  "next": 500
 }

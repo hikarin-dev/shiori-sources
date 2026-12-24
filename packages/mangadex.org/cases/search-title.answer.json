@@ -1,6 +1,73 @@
 {
   "items": [
     {
+      "ref": "5690b3c1-8f62-4901-be9a-31598340f5e9",
+      "title": {
+        "ja-Latn": "Sakiko-chan'ya no bangohan - Bang Dream! Ave Mujica supin-ofu-",
+        "ja": "祥子ちゃん家の晩ごはん -BanG Dream! Ave Mujicaスピンオフ-",
+        "en": "Miss Sakiko Struggles to Live - Bang Dream! Ave Mujica Spin-off"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Sakiko-chan's Family Dinner - Bang Dream! Ave Mujica Spin-off"
+        },
+        {
+          "lang": "en",
+          "text": "Dinner at Sakiko-chan's House - Bang Dream! Ave Mujica Spin-off"
+        }
+      ],
+      "description": {
+        "en": "Sakiko Togawa, an heiress cast out of her wealthy household, faces what should be a difficult life of scrimping and saving, but… What's this? She's actually enjoying it?! This official Ave Mujica comedy spin-off paints a picture of her frugal yet oddly refined (?) daily life!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/5690b3c1-8f62-4901-be9a-31598340f5e9/796790ad-419b-41a6-873e-dbcd83871dd4.jpg",
+      "people": [
+        {
+          "name": "Tanuki Nabeyama",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Bushiroad",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "survival"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "theme",
+          "name": "cooking"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja"
+    },
+    {
       "ref": "41a0cb7f-3c25-4b40-89b9-ca68447c2ad3",
       "title": {
         "ja-Latn": "Shishunki Bakuhatsu Damianya to Foojaa Fusai (Doujinshi)",
@@ -50,6 +117,94 @@
         "start": 2022
       },
       "original": "ja",
+      "languages": [
+        "pt-BR",
+        "it",
+        "id",
+        "en"
+      ],
+      "related": [
+        {
+          "ref": "6b958848-c885-4735-9201-12ee77abcb3c",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "76eb5273-5869-4f5a-8b43-853f55efd6cd",
+      "title": {
+        "en": "Spy × Family (Official Colored)",
+        "ja": "SPY×FAMILY カラー版"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Spy × Family - Digital Colored Comics"
+        },
+        {
+          "lang": "en",
+          "text": "Spy x Family (Official Colored)"
+        },
+        {
+          "lang": "en",
+          "text": "Spy x Family - Digital Colored Comics"
+        },
+        {
+          "lang": "ja",
+          "text": "SPY×FAMILY"
+        }
+      ],
+      "description": {
+        "en": "An action-packed comedy about a fake family that includes a spy, an assassin and a telepath!\n\nMaster spy Twilight is the best at what he does when it comes to going undercover on dangerous missions in the name of a better world. But when he receives the ultimate impossible assignment—get married and have a kid—he may finally be in over his head!",
+        "pt-BR": "O mestre espião de codinome \"Twilight\" passou seus dias em missões secretas, tudo pelo sonho de um mundo melhor. Mas um dia, ele recebe uma nova ordem particularmente difícil da central de comando. Para sua missão, ele deve formar uma família temporária e começar uma nova vida!?"
+      },
+      "cover": "https://uploads.mangadex.org/covers/76eb5273-5869-4f5a-8b43-853f55efd6cd/c6279b54-0830-4f3c-b8d7-b337c972ea14.jpg",
+      "people": [
+        {
+          "name": "Endou Tatsuya",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "format",
+          "name": "official colored"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2021
+      },
+      "original": "ja",
+      "languages": [
+        "pt-BR",
+        "tr"
+      ],
       "related": [
         {
           "ref": "6b958848-c885-4735-9201-12ee77abcb3c",
@@ -107,6 +262,12 @@
       "rating": "safe",
       "status": "ongoing",
       "original": "ja",
+      "languages": [
+        "uk",
+        "id",
+        "pt-BR",
+        "en"
+      ],
       "related": [
         {
           "ref": "6b958848-c885-4735-9201-12ee77abcb3c",
@@ -160,6 +321,10 @@
       "rating": "safe",
       "status": "completed",
       "original": "ja",
+      "languages": [
+        "ru",
+        "en"
+      ],
       "related": [
         {
           "ref": "6b958848-c885-4735-9201-12ee77abcb3c",
@@ -210,11 +375,92 @@
       "rating": "safe",
       "status": "completed",
       "original": "ja",
+      "languages": [
+        "en",
+        "ru"
+      ],
       "related": [
         {
           "ref": "6b958848-c885-4735-9201-12ee77abcb3c",
           "relation": "other"
         }
+      ]
+    },
+    {
+      "ref": "efbd7ba4-c65b-49ca-873a-f8fcbdd8a7d3",
+      "title": {
+        "ja-Latn": "Spy x Family: Anya x Damian (OTP cut scene)",
+        "vi": "Spy x Family: Anya x Damian (OTP cut scene)"
+      },
+      "description": {
+        "vi": "SPY x FAMILY: Anya và Damian. Những cảnh cut của OTP AnDa trong manga."
+      },
+      "cover": "https://uploads.mangadex.org/covers/efbd7ba4-c65b-49ca-873a-f8fcbdd8a7d3/94229590-5f15-4f3c-8be2-006a1f40428c.jpg",
+      "people": [
+        {
+          "name": "Endou Tatsuya",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "animals"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "martial arts"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "theme",
+          "name": "police"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "original": "ja",
+      "languages": [
+        "vi"
       ]
     },
     {
@@ -339,6 +585,29 @@
         "start": 2019
       },
       "original": "ja",
+      "languages": [
+        "pt-BR",
+        "vi",
+        "ru",
+        "es-419",
+        "cs",
+        "tr",
+        "fr",
+        "en",
+        "es",
+        "it",
+        "ar",
+        "zh-Hant",
+        "kk",
+        "de",
+        "th",
+        "id",
+        "uk",
+        "hu",
+        "lt",
+        "hi",
+        "ne"
+      ],
       "related": [
         {
           "ref": "004ae1de-8a05-494b-b8ff-2f3e0ef4ea89",
@@ -386,6 +655,92 @@
         },
         {
           "ref": "f76a2f73-6f9c-4c23-85f1-4a59505615f4",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "e45950fb-5e0f-4fd2-b1af-7380c7f8b735",
+      "title": {
+        "en": "SPY×FAMILY: The Official Guide—Eyes Only",
+        "ja": "SPY×FAMILY 公式ファンブック EYES ONLY"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "SPY×FAMILY: EYES ONLY"
+        },
+        {
+          "lang": "en",
+          "text": "SPY X FAMILY: EYES ONLY -OFFICIAL DATABOOK-"
+        }
+      ],
+      "description": {
+        "en": "The intimate secrets of the Forger family are revealed in this ultimate behind-the-scenes guide! Packed with character details, never-before-seen illustrations, in-depth interviews with creator Tatsuya Endo, and much more, this is a must-have for fans and collectors alike.\n\nIncludes behind-the-scenes details covering the first nine volumes of the hit manga, as well as tribute illustrations from 16 artists, including Hajime Isayama (Attack on Titan), Yuji Kaku (Hell’s Paradise: Jigokuraku), and Kazue Kato (Blue Exorcist)!",
+        "es": "Todos los secretos de nuestros queridos personajes al descubierto, con un montón de detalles, curiosidades y cosas que pasan entre bambalinas entre misión y misión. Podremos disfrutar de ilustraciones inéditas, con páginas a color y un desplegable, así como una entrevista en profundidad con el autor Tatsuya Endo e información que cubre los primeros nueve tomos de la obra.\n\nTambién incluye ilustraciones tributo de otros autores, entre los que se incluyen Hajime Isayama, autor de “Ataque a los titanes” o Kazue Kato, autor de “Blue Exorcist”, ¡y muchas cosas más!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/e45950fb-5e0f-4fd2-b1af-7380c7f8b735/6d891af8-f298-4b30-b51a-ac7eb8135998.jpg",
+      "people": [
+        {
+          "name": "Endou Tatsuya",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "animals"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "martial arts"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "theme",
+          "name": "police"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2022
+      },
+      "original": "ja",
+      "related": [
+        {
+          "ref": "6b958848-c885-4735-9201-12ee77abcb3c",
           "relation": "other"
         }
       ]
@@ -448,6 +803,10 @@
         "start": 2022
       },
       "original": "ja",
+      "languages": [
+        "vi",
+        "en"
+      ],
       "related": [
         {
           "ref": "6b958848-c885-4735-9201-12ee77abcb3c",

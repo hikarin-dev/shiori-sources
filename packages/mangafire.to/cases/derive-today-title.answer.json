@@ -112,6 +112,12 @@
   "years": {
     "start": 2023
   },
+  "languages": [
+    "en",
+    "es-419",
+    "ja",
+    "pt-BR"
+  ],
   "stats": {
     "favourites": 11969
   },

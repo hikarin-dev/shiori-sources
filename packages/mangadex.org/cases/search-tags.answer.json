@@ -1,186 +1,23 @@
 {
   "items": [
     {
-      "ref": "c8d3e7f1-e5b6-422d-8ba9-8ebb2baf4800",
+      "ref": "4ed1d3ff-dcd4-4038-8c86-e4433b4a01e9",
       "title": {
-        "ja-Latn": "Tsuma wa Boku wo Futorasetai!",
-        "ja": "妻は僕を太らせたい！",
-        "en": "My Wife Wants Me Fat!"
+        "ja-Latn": "Super Triage",
+        "ja": "スーパートリアージ",
+        "en": "Super Triage",
+        "zh-Hans": "超级分诊",
+        "zh-Hant": "超級分診"
       },
       "description": {
-        "en": "My husband, Taichi, has been extremely thin since a long time ago due to tension and stress. He's so busy with his work that he wants to eat his wife Yuzu's home cooking, but he can't. However, one day Yuzu's \"bite-by-bite appetizers\" sparked a surge of appetite...!?",
-        "ja": "新婚夫婦の太一と柚子はラブラブ円満♪しかし太一は、緊張やストレスで食が細くなってしまうことに悩んでいた。その悩みに柚子は愛情たっぷりの手料理で立ち向かう！！モリモリと食欲を取り戻していく太一に、柚子もご満悦。実は柚子には、やせ型の太一をふくふくの健康体にしたいという密かな願望があったのだ…！！"
+        "en": "Humanity is hanging by a thread, and ace pilot Azuma Inamori is one of its last lines of defense. Every brutal mission brings him back to genius doctor Hiyo Saihara, who somehow keeps saving his life. Between deadly battles, futuristic medicine, and Azuma’s hopeless crush, Super Triage mixes suspense, sci-fi, and comedy in a very strange, very fun way.",
+        "ja": "遥か上空で人類の存続をかけて宇宙獣と戦う漢は日々、「集中治療室」に運ばれていた。人類を救う最後の砦として、命を賭して戦うそのワケは…！",
+        "zh-Hans": "“重症监护室”——那是拯救与宇宙兽战斗中濒死之人的最后防线。\n稻守东，人类的希望，拥有卓越的战斗技巧，却以舍命搏杀的方式每日被送进重症监护室。\n负责为他治疗的量子医疗学者·才原日代，心中却有着某个烦恼——！？"
       },
-      "cover": "https://uploads.mangadex.org/covers/c8d3e7f1-e5b6-422d-8ba9-8ebb2baf4800/511f212c-fc71-41b2-8234-057b36cb4c45.jpg",
+      "cover": "https://uploads.mangadex.org/covers/4ed1d3ff-dcd4-4038-8c86-e4433b4a01e9/d9ed3b1e-98b9-4201-aea5-ee9f4d9c8c80.jpg",
       "people": [
         {
-          "name": "Chris Hiyoko",
-          "roles": [
-            "story"
-          ]
-        },
-        {
-          "name": "Suzuno Shiyuu",
-          "roles": [
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "name": "romance"
-        },
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
-        },
-        {
-          "kind": "theme",
-          "name": "cooking"
-        },
-        {
-          "kind": "demographic",
-          "name": "seinen"
-        }
-      ],
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2023
-      },
-      "original": "ja"
-    },
-    {
-      "ref": "975f3334-8395-4393-84a2-50fcaccbcdc0",
-      "title": {
-        "ja-Latn": "Fantasy Bishoujo Juniku Ojisan to",
-        "ja": "異世界美少女受肉おじさんと",
-        "en": "Life with an Ordinary Guy Who Reincarnated into a Total Fantasy Knockout",
-        "ko": "이세계 미소녀가 되어 버린 아저씨와",
-        "ru": "Фантастический мир с обращённым в красавицу мужчиной и…",
-        "ms": "Hidup bersama seorang lelaki biasa yang menjelma semula sebagai seorang Gadis Fantasi yang menawan belaka",
-        "es": "Junto a un imprudente en otro mundo como una chica hermosa",
-        "uk": "Фантастичний світ з перетворенням чоловіка у красуню та...",
-        "ar": "مع رجل ممل تجسد كفتاة جميلة",
-        "th": "เกิดใหม่ต่างโลก เพื่อนผมน่ารักโฮกเลยครับ",
-        "zh-Hans": "与变成了异世界美少女的大叔一起冒险",
-        "zh-Hant": "與變成了異世界美少女的大叔一起冒險",
-        "de": "Fabiniku"
-      },
-      "altTitles": [
-        {
-          "lang": "ja-Latn",
-          "text": "Isekai Bishoujo Juniku Ojisan to"
-        }
-      ],
-      "description": {
-        "en": "Hinata Tachibana, a beleaguered 32-year-old office worker, and his handsome best friend Tsukasa Jinguuji were summoned to another world by a naked goddess. However, because of the goddess's mischief, Tachibana was turned into a peerless beautiful girl!? To get back his body, he has to go on a journey with his best friend to defeat the demon king!!\n\nHowever... will they be able to keep their hands off each other!?\n\n\"An older man that became a beautiful girl\" and \"a handsome older man\"!",
-        "ja": "モテない32歳会社員が、全裸の女神様の手によって、スパダリ風のイケメン親友と一緒に異世界転移！しかし女神様のイタズラか、転移後の肉体はなんと絶世の金髪美少女になっていて！？男の姿に戻るため、親友と共に魔王を倒す旅に出るが、あまりの美貌に行く先々でトラブルに巻き込まれてしまい……。",
-        "ru": "Скучный мужчина вместе с его красивым лучшим другом были призваны в другой мир обнаженной богиней! Однако из-за озорства богини одного превратили в... невероятно красивую девушку?! Чтобы обратно вернуть своё тело, они должны отправиться в путешествие, чтобы победить Короля Демонов!! Да пускай начнётся романтическая комедия, наполненная полным безумием иного мира!",
-        "pt-BR": "Hinata Tachibana, um trabalhador de escritório sitiado de 32 anos, e seu belo melhor amigo Tsukasa Jinguuji foram convocados para outro mundo por uma deusa nua. No entanto, por causa das travessuras da deusa, Tachibana foi transformada em uma garota bonita inigualável ?! Para recuperar seu corpo, ele tem que viajar com seu melhor amigo para derrotar o rei demônio !!\n\nNo entanto... eles serão capazes de manter as mãos longe um do outro !?\n\n\"Um homem mais velho que se tornou uma garota bonita\" e \"Um homem mais velho e bonito\"! Deixe a loucura outra jornada mundial rom-com começar!!"
-      },
-      "cover": "https://uploads.mangadex.org/covers/975f3334-8395-4393-84a2-50fcaccbcdc0/0624c204-0770-4c67-93fb-2c55a65c6e89.jpg",
-      "people": [
-        {
-          "name": "Tsurusaki Yuu",
-          "roles": [
-            "story"
-          ]
-        },
-        {
-          "name": "Ikezawa Shin",
-          "roles": [
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "theme",
-          "name": "reincarnation"
-        },
-        {
-          "kind": "theme",
-          "name": "genderswap"
-        },
-        {
-          "kind": "genre",
-          "name": "action"
-        },
-        {
-          "kind": "genre",
-          "name": "romance"
-        },
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "genre",
-          "name": "adventure"
-        },
-        {
-          "kind": "theme",
-          "name": "office workers"
-        },
-        {
-          "kind": "theme",
-          "name": "magic"
-        },
-        {
-          "kind": "genre",
-          "name": "isekai"
-        },
-        {
-          "kind": "genre",
-          "name": "fantasy"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
-        },
-        {
-          "kind": "demographic",
-          "name": "seinen"
-        }
-      ],
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "ongoing",
-      "years": {
-        "start": 2019
-      },
-      "original": "ja",
-      "related": [
-        {
-          "ref": "3c0ea6e5-2202-4e18-82d8-2a078e0ac336",
-          "relation": "other"
-        }
-      ]
-    },
-    {
-      "ref": "a2b129f7-9374-47b1-aff5-12aab7b6c74b",
-      "title": {
-        "ja-Latn": "Kitsune to Pancake",
-        "fr": "Renarde et Pancakes",
-        "ja": "きつねとパンケーキ",
-        "en": "Fox and Pancake",
-        "zh-Hant": "獸耳娘養成計劃",
-        "zh-Hans": "兽耳娘养成计划"
-      },
-      "description": {
-        "en": "Little girls that look like little animals – Kon-chan, as well as her friends Baru-chan and Yume-chan. They live in the care of a human father in order to grow up, and have a very fun and exciting daily life.\n\nA wonderful, cute, soft and fluffy story."
-      },
-      "cover": "https://uploads.mangadex.org/covers/a2b129f7-9374-47b1-aff5-12aab7b6c74b/cd26c045-fbc7-49c8-9b02-dc17e87daec3.jpg",
-      "people": [
-        {
-          "name": "Tooyama Ema",
+          "name": "Katou Fumitaka",
           "roles": [
             "story",
             "art"
@@ -190,165 +27,19 @@
       "tags": [
         {
           "kind": "genre",
-          "name": "comedy"
+          "name": "sci-fi"
         },
-        {
-          "kind": "theme",
-          "name": "monster girls"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
-        },
-        {
-          "kind": "theme",
-          "name": "supernatural"
-        },
-        {
-          "kind": "demographic",
-          "name": "seinen"
-        }
-      ],
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2014
-      },
-      "original": "ja"
-    },
-    {
-      "ref": "1bfbb8cf-96ea-416e-b211-656a9eb04a57",
-      "title": {
-        "ja-Latn": "Kyou kara Tsukaeru Isekai Ren'ai Manual",
-        "ja": "今日から使える異世界恋愛マニュアル",
-        "en": "A Love Manual You Can Use from Today",
-        "es-419": "Manual de romance para otro mundo",
-        "pt-BR": "Um manual de amor que você pode usar em outro mundo"
-      },
-      "description": {
-        "en": "\"I like you. Please go out with me!\"\n\nJust as Haruchika Isezaki confesses to his first love, he is suddenly summoned to another world. His summoner, the goddess Clemontine, gives him an unusual mission – to make seven girls, destined to become the mothers of the next generation of heroes, fall in love again. These girls have lost their ability to love due to a curse cast by the Demon King. In other words, Haruchika must make them fall for him!\n\nTo return to his world and hear the answer to his confession, Haruchika accepts this mission and sets out to save another world through love. Having mastered the art of romance through psychology and become a Love Master, his journey to fulfill his first love begins now.",
-        "ja": "片思いの相手に想いを伝える為に恋愛にまつわるあらゆる知識を身に着けた伊勢崎春親は、一世一代の告白の瞬間に異世界へと召喚されてしまう。春親が召喚されたのは、呪いによって恋心を奪われてしまった「３０年後に魔王を倒す勇者パーティのメンバーの母となる７人の少女たち」に恋心を取り戻す為であった。ラブマスター・春親は身に着けた恋愛のスキルを駆使して、少女たちを救う事が出来るのか？",
-        "es-419": "\"Me gustas. Por favor, sal conmigo...\" Mientras el protagonista, Haruchika Isezaki, confiesa su amor a su primer amor, es convocado repentinamente a otro mundo. La invocadora es la diosa Clementine, quien le asigna una misión peculiar: ¡hacer que se enamoren de él las siete chicas que han perdido la capacidad de amar debido a la maldición del Rey Demonio! Estas chicas están destinadas a convertirse en las madres de la próxima generación de héroes. En otras palabras, su tarea es lograr que todas se enamoren de él.\nCon la esperanza de regresar a su mundo y escuchar la respuesta a su confesión, Haruchika acepta la misión. Así comienza una historia de amor y salvación en otro mundo, protagonizada por un hombre que, para hacer realidad su primer amor, estudió toda la psicología del amor y se convirtió en un maestro en el arte del romance. ¡La aventura comienza ahora!",
-        "pt-BR": "\"Eu gosto de você. Por favor, saia comigo!\"\n\nJusto quando Haruchika Isezaki confessa seus sentimentos ao seu primeiro amor, ele é repentinamente invocado para outro mundo. A responsável por sua invocação, a deusa Clemontine, lhe dá uma missão incomum: fazer com que sete garotas, destinadas a se tornar as mães da próxima geração de heróis, se apaixonem novamente. Essas garotas perderam a capacidade de amar devido a uma maldição lançada pelo Rei Demônio. Em outras palavras, Haruchika precisa fazer com que elas se apaixonem por ele!\n\nPara retornar ao seu mundo e ouvir a resposta à sua confissão, Haruchika aceita a missão e parte para salvar outro mundo através do amor. Após dominar a arte do romance por meio da psicologia e se tornar um Mestre do Amor, sua jornada para conquistar seu primeiro amor começa agora."
-      },
-      "cover": "https://uploads.mangadex.org/covers/1bfbb8cf-96ea-416e-b211-656a9eb04a57/cd72709f-c437-41e5-b315-f4e1b1e11144.jpg",
-      "people": [
-        {
-          "name": "Masai",
-          "roles": [
-            "story"
-          ]
-        },
-        {
-          "name": "Issai Gassai (Kurosu)",
-          "roles": [
-            "art"
-          ]
-        }
-      ],
-      "tags": [
         {
           "kind": "genre",
           "name": "action"
         },
         {
           "kind": "genre",
-          "name": "psychological"
-        },
-        {
-          "kind": "genre",
           "name": "romance"
         },
         {
           "kind": "genre",
           "name": "comedy"
-        },
-        {
-          "kind": "genre",
-          "name": "adventure"
-        },
-        {
-          "kind": "theme",
-          "name": "magic"
-        },
-        {
-          "kind": "theme",
-          "name": "harem"
-        },
-        {
-          "kind": "genre",
-          "name": "isekai"
-        },
-        {
-          "kind": "genre",
-          "name": "drama"
-        },
-        {
-          "kind": "genre",
-          "name": "fantasy"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
-        },
-        {
-          "kind": "demographic",
-          "name": "seinen"
-        }
-      ],
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "ongoing",
-      "years": {
-        "start": 2024
-      },
-      "original": "ja"
-    },
-    {
-      "ref": "28b8be97-44f2-4bc7-8164-f9ae8ff85491",
-      "title": {
-        "ja-Latn": "Kon'ya Coin Laundry de Aimashou",
-        "ja": "今夜コインランドリーで逢いましょう",
-        "en": "See You at the Laundromat Tonight",
-        "vi": "Hẹn Gặp Anh Tối Nay Ở Tiệm Giặt Ủi"
-      },
-      "description": {
-        "en": "Narita, a family restaurant employee in his late twenties who is always busy with work, is feeling down about the results from his job interview. While having dinner one night, he's absentmindedly watching a video recommended to him on a streaming site.\n\nThe video shows Sasa Yoruzaki, an artist with an overwhelming sense of fashion and amazing singing ability, despite her cool and slightly cheeky attitude.\n\nLater, when he goes to an old laundromat to deal with some laundry problems, he suddenly notices a woman and feels something is off about her. The woman seems familiar... That's when he realises it's Sasa herself, the one he had just seen in the video.",
-        "ja": "この時間が、なんか好き\n\n激務に追われるファミレス社員・成田は、夕食中に流れてきた動画をぼんやりと眺めていたそこに映っていたのは、人気アーティスト・夜崎ササ。その後、洗濯機が故障したために訪れたコインランドリーで先客のそばにふと違和感を覚える。どこか見覚えのある彼女は、先ほど動画で見ていたササ本人だった。",
-        "vi": "Narita - một nhân viên quán ăn gia đình ở độ tuổi gần 30 - đang sống trong chuỗi ngày bị công việc bủa vây.\n\nTrong lúc chán nản vì kết quả phỏng vấn chuyển việc, anh vừa ăn tối vừa lơ đãng xem một video được đề xuất trên mạng. Trong video đó là một nghệ sĩ tên Yozaki Sasa - một nghệ sĩ với phong thái lạnh lùng, kiêu ngạo, nhưng lại sở hữu tài năng và giọng hát đầy nội lực.\n\nKhông lâu sau đó, khi đến một tiệm giặt ủi tự động cũ kỹ vì gặp rắc rối với quần áo bị dơ, Narita bỗng cảm thấy có gì đó không ổn khi nhìn thấy một người phụ nữ. Người đó trông quen quen… và rồi anh nhận ra - đó chính là Sasa mà anh vừa xem trong video ban nãy."
-      },
-      "cover": "https://uploads.mangadex.org/covers/28b8be97-44f2-4bc7-8164-f9ae8ff85491/0b63f3d1-8635-4c10-bd8b-258a3bb4db7a.jpg",
-      "people": [
-        {
-          "name": "Kennoji",
-          "roles": [
-            "story"
-          ]
-        },
-        {
-          "name": "Rurie (るりえ )",
-          "roles": [
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "name": "romance"
-        },
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
-        },
-        {
-          "kind": "format",
-          "name": "adaptation"
         },
         {
           "kind": "demographic",
@@ -361,38 +52,32 @@
       "years": {
         "start": 2025
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "en",
+        "zh-Hant"
+      ]
     },
     {
-      "ref": "77c4966f-ead7-45bb-87e0-9ac618b11e8e",
+      "ref": "688eee00-d587-4998-a999-652767aac846",
       "title": {
-        "ja-Latn": "Majutsushi Kunon wa Miete Iru",
-        "ja": "魔術師クノンは見えている",
-        "en": "Kunon the Sorcerer Can See",
-        "pt-BR": "Kunon, o feiticeiro, pode ver"
+        "ja-Latn": "Koutsugou Semi-Friend",
+        "ja": "好都合セミフレンド",
+        "en": "Convenient Semi-Friend",
+        "ko": "편리한 세미프렌드",
+        "zh-Hans": "方便的陪跑友",
+        "ru": "Удобная знакомая"
       },
-      "altTitles": [
-        {
-          "lang": "en",
-          "text": "Kunon the Sorcerer Can See Through"
-        }
-      ],
       "description": {
-        "en": "Kunon Gurion, who was born blind, has one goal in life: finding a way to use his magic to see, something no one has ever done before. Luckily, Kunon's talent for magic leads him to quickly surpass his teacher. Before long, his name reaches even the royal palace, earning him the rare opportunity to study under a powerful mentor.",
-        "ja": "「必ず魔術で目を作るんだ。」\n\n生まれつき目の見えない少年クノン・グリオン。彼の目標は水魔術で新たな目をつくること。瞬く間に魔術の才能を開花させていくクノンの名は、やがて王宮にまで轟くほどに―!?\n\n天才少年による前代未聞の魔術探求が今、始まる―！",
-        "pt-BR": "Kunon Gurion, que nasceu cego, tem um objetivo na vida: encontrar uma maneira de usar sua magia para enxergar, algo que ninguém jamais fez antes.\n\nFelizmente, o talento de Kunon para a magia o leva a superar rapidamente seu professor. Em pouco tempo, seu nome chega até o palácio real, o que lhe dá a rara oportunidade de estudar com um poderoso mentor."
+        "en": "Kuruma Suuna, a gloomy and socially awkward girl, begins her high school dorm life only to discover her new roommate, Hamanasu Ruka, flirting with another girl!",
+        "ja": "『私を“せふれ”にするのはどうですか？』ド陰キャ高校生・珠海（すうな）は今日から寮生活。緊張しつつ部屋へ入ると、そこには…女の子とイチャつくルームメイト・輝子（ルカ）の姿が！“せふれ”がいないと困るというルカにすうなは勢いで『セ（ミ）フレ（ンド）契約』を持ちかけて…？"
       },
-      "cover": "https://uploads.mangadex.org/covers/77c4966f-ead7-45bb-87e0-9ac618b11e8e/00ef908d-605e-43fb-9a8e-fe7246b01c14.jpg",
+      "cover": "https://uploads.mangadex.org/covers/688eee00-d587-4998-a999-652767aac846/4ea2d12c-585d-47ac-aab9-107d0240e7af.jpg",
       "people": [
         {
-          "name": "Minamino Umikaze",
+          "name": "Chigusa Minori",
           "roles": [
-            "story"
-          ]
-        },
-        {
-          "name": "La-na",
-          "roles": [
+            "story",
             "art"
           ]
         }
@@ -408,31 +93,15 @@
         },
         {
           "kind": "genre",
-          "name": "adventure"
+          "name": "girls' love"
         },
         {
-          "kind": "theme",
-          "name": "magic"
+          "kind": "format",
+          "name": "4-koma"
         },
         {
           "kind": "theme",
           "name": "school life"
-        },
-        {
-          "kind": "genre",
-          "name": "fantasy"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
-        },
-        {
-          "kind": "theme",
-          "name": "supernatural"
-        },
-        {
-          "kind": "format",
-          "name": "adaptation"
         },
         {
           "kind": "demographic",
@@ -440,33 +109,50 @@
         }
       ],
       "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
+      "rating": "suggestive",
+      "status": "completed",
       "years": {
-        "start": 2022
+        "start": 2023
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "es-419",
+        "th",
+        "pt-BR",
+        "en",
+        "vi",
+        "ru",
+        "zh-Hant"
+      ],
+      "related": [
+        {
+          "ref": "561cf196-01a3-4c38-a838-5c6bf84ab24d",
+          "relation": "other"
+        }
+      ]
     },
     {
-      "ref": "af857779-a400-46ef-917a-3b3a248e2221",
+      "ref": "37fcfa2e-3827-4036-9cea-99a357e96600",
       "title": {
-        "en": "Kinnikuman II-Sei: Ultimate Chojin Tag Arc",
-        "ja-Latn": "Kinnikuman Nisei Kyukyoku no Chojin Tag Arc",
-        "ja": "キン肉マン2世: 究極の超人タッグ編"
+        "ja-Latn": "Downer Joushi wa Sotonomi Shitai…",
+        "en": "My Downer Boss Wants to Drink Outdoors...",
+        "ja": "ダウナー上司は外吞みしたい…",
+        "es-419": "Mi Jefa Downer Quiere Salir A Beber…"
       },
       "altTitles": [
         {
-          "lang": "en",
-          "text": "Ultimate Muscle 2: Ultimate Chojin Tag arc"
+          "lang": "ja",
+          "text": "Daunaa Joushi wa Sotonomi Shitai…"
         }
       ],
       "description": {
-        "en": "The sequel series to \"Kinnikuman ii sei\". A new threat appears to defeat the Legends, known only as the 'Time Chojin'. These mysterious villains travel through time, in their quest to eradicate the Justice Chojin. If their plan succeeds, they will erase the New Generation from history and usher in a new era of evil domination over the humans. The New Generation must travel through time to stop the Time Chojin. In the process, they earn the distrust of the Legends. The ensuing conflict triggers the start of the 'Ultimate Chojin Tag Tournament', which will pit Legends against New Generation, and Justice Chojin vs Evil Chojin. The winners will determine the future of the planet as we know it and reign supreme over Earth."
+        "en": "\"I'll teach you how adults have fun. ♡\"\n\nOne day, office worker Saeki is suddenly invited out for drinks by his boss, Minase. And where she takes him is... a park at night!?\nMinase, a self-proclaimed pro at drinking outside, tells him, \"Parks are actually the best hidden spot to drink.\"\n\nA drinking-buddy romcom featuring alcohol, the night breeze, and a slightly sexy Downer boss ♡",
+        "es-419": "\"Te voy a enseñar cómo se divierten los adultos. ♡\" Un día, Saeki, un oficinista, recibe de repente una invitación para salir a tomar algo de parte de su jefa, Minase. ¿Y adónde lo lleva? ¡¿A un parque por la noche?! Minase, quien se autoproclama experta en salir a tomar, le dice: «Los parques son, en realidad, el mejor lugar secreto para beber». Una comedia romántica sobre compañeros de trago con alcohol, la brisa nocturna y una jefa un poco sexy pero pesimista ♡"
       },
-      "cover": "https://uploads.mangadex.org/covers/af857779-a400-46ef-917a-3b3a248e2221/0aa81729-b90d-4ff7-ac6a-c8b2551d5b64.jpg",
+      "cover": "https://uploads.mangadex.org/covers/37fcfa2e-3827-4036-9cea-99a357e96600/762346ce-65a3-4445-9855-5c9ca50c8c36.jpg",
       "people": [
         {
-          "name": "Yudetamago",
+          "name": "Izumi Minami",
           "roles": [
             "story",
             "art"
@@ -475,8 +161,74 @@
       ],
       "tags": [
         {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
           "kind": "theme",
-          "name": "time travel"
+          "name": "office workers"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "id",
+        "es-419",
+        "en"
+      ]
+    },
+    {
+      "ref": "13d2856e-9163-43a1-86f9-cd66d41db09b",
+      "title": {
+        "ja-Latn": "Isekai Samurai",
+        "ja": "異世界サムライ",
+        "en": "Isekai Samurai",
+        "id": "Samurai di Dunia Lain",
+        "es-419": "Samurái en Otro Mundo",
+        "pt-BR": "Samurai em Outro Mundo"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Samurai in Another World"
+        }
+      ],
+      "description": {
+        "en": "The strongest swordsman of the Warring States period, transferred to another world.\n\nAt the end of the Warring States Period, Ginko, the greatest swordsman of the time, was always hungry for a fight to the death with someone stronger than herself. After cutting and cutting and cutting, she finally despairs that there is no one stronger than her in this world, and then she is transferred to another world! Before her eyes - a dragon!\n\nAward: Won the Traditional Chinese Global Special Award in the Web category of the 2024 Next Manga Awards.\n\nAlt Official Raw: niconico Manga",
+        "ja": "戦国時代最強の剣豪、異世界転移。\n\n戦国時代末期、最強の剣豪・ギンコは常に、自分より強いものとの死闘に飢えていた。切って切って切りまくり、ついにこの世に自分以上の強者がいないと絶望した矢先、異世界へ転移！目の前には――ドラゴン！？",
+        "pt-BR": "A espadachim mais forte do período dos Reinos Combatentes, transferida para outro mundo.\n\nNo final do Período dos Reinos Combatentes, Ginko, a maior espadachim da época, estava sempre ansiosa por lutar até a morte com alguém mais forte que ela. Depois de cortar e cortar e cortar, ela finalmente se desespera porque não há ninguém mais forte do que ela neste mundo, e então ela é transferida para outro mundo! Diante de seus olhos está um dragão!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/13d2856e-9163-43a1-86f9-cd66d41db09b/72867a99-cf6d-43fd-8ad9-fe464cc047cd.jpg",
+      "people": [
+        {
+          "name": "Saitou Keigo",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
         },
         {
           "kind": "theme",
@@ -489,10 +241,6 @@
         {
           "kind": "theme",
           "name": "demons"
-        },
-        {
-          "kind": "theme",
-          "name": "animals"
         },
         {
           "kind": "genre",
@@ -503,16 +251,24 @@
           "name": "survival"
         },
         {
-          "kind": "genre",
-          "name": "sports"
+          "kind": "theme",
+          "name": "samurai"
         },
         {
           "kind": "genre",
-          "name": "superhero"
+          "name": "adventure"
         },
         {
           "kind": "theme",
-          "name": "martial arts"
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "philosophical"
         },
         {
           "kind": "tag",
@@ -520,11 +276,11 @@
         },
         {
           "kind": "genre",
-          "name": "drama"
+          "name": "fantasy"
         },
         {
-          "kind": "theme",
-          "name": "aliens"
+          "kind": "format",
+          "name": "web comic"
         },
         {
           "kind": "demographic",
@@ -532,56 +288,45 @@
         }
       ],
       "category": "manga",
-      "rating": "safe",
-      "status": "completed",
+      "rating": "suggestive",
+      "status": "ongoing",
       "years": {
-        "start": 2004
+        "start": 2023
       },
       "original": "ja",
-      "related": [
-        {
-          "ref": "476474de-b227-4c32-91d3-02c330bdb15e",
-          "relation": "prequel"
-        },
-        {
-          "ref": "7b9d73ff-a19e-4817-9eb7-657471f4d8d5",
-          "relation": "prequel"
-        },
-        {
-          "ref": "a6d25ed2-1d11-4fbb-b5ec-3310a087570d",
-          "relation": "other"
-        },
-        {
-          "ref": "a7e361c2-6777-4cba-bc0f-4e296d36df3d",
-          "relation": "other"
-        },
-        {
-          "ref": "f8d4e7d6-4c0a-4b33-a042-445e01159f65",
-          "relation": "other"
-        }
+      "languages": [
+        "tr",
+        "pt-BR",
+        "en",
+        "es-419",
+        "id",
+        "vi"
       ]
     },
     {
-      "ref": "c09c5916-e6f7-4864-bb5f-36f8760822de",
+      "ref": "7b8b6e71-2fc9-4219-b2a0-53af9b78384b",
       "title": {
-        "ja-Latn": "Oruchuban Ebichu",
-        "en": "Ebichu",
-        "ja": "おるちゅばんエビちゅ",
-        "ko": "집 보는 에비츄"
+        "ja-Latn": "Seinaru Otome to Himegoto wo",
+        "ja": "聖なる乙女と秘めごとを",
+        "en": "Secret Rites with the Holy Maidens",
+        "zh-Hans": "与圣洁少女们的不可告人之事",
+        "zh-Hant": "與聖潔少女們的不可告人之事",
+        "vi": "Tôi làm chuyện thầm kín với thánh trinh nữ"
       },
       "altTitles": [
         {
-          "lang": "en",
-          "text": "Ebichu Minds the House"
+          "lang": "ja-Latn",
+          "text": "Seinaru Otome to Himegoto o"
         }
       ],
       "description": {
-        "en": "A very unique, funny manga that follows the exploits of Ebichu, a talking female hamster with a dirty mind. This manga includes sexual dialogue, some nudity, and the occasional sex scene. There's also some violence against hamsters. It's all pretty lighthearted, but if any of this stuff offends you, don't read it."
+        "en": "\"Please teach us naughty things.\"\n\nOne day, Itsuki is transported to another world, where he is confronted by sisters who serve the goddess. In order to return to the real world, he must give them practical sex education!",
+        "ja": "「私たちに学びを…えっちなことをお教えください」\n\n――ある日、異世界に転移してしまったイツキの前に現れたのは、女神に仕えるシスター達。現世に戻るには、彼女たちに性教育の実技指導を行わなくてはならなくて！？"
       },
-      "cover": "https://uploads.mangadex.org/covers/c09c5916-e6f7-4864-bb5f-36f8760822de/f20619be-8b22-43a7-9c60-6e27f7f9bdb7.png",
+      "cover": "https://uploads.mangadex.org/covers/7b8b6e71-2fc9-4219-b2a0-53af9b78384b/2e49fa8d-9d79-4d40-a172-4c31553f68b9.jpg",
       "people": [
         {
-          "name": "Itou Risa",
+          "name": "Hirameki Bonjin",
           "roles": [
             "story",
             "art"
@@ -589,10 +334,6 @@
         }
       ],
       "tags": [
-        {
-          "kind": "theme",
-          "name": "animals"
-        },
         {
           "kind": "genre",
           "name": "comedy"
@@ -602,86 +343,16 @@
           "name": "sexual violence"
         },
         {
-          "kind": "format",
-          "name": "4-koma"
-        },
-        {
-          "kind": "demographic",
-          "name": "seinen"
-        }
-      ],
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "completed",
-      "years": {
-        "start": 1990
-      },
-      "original": "ja",
-      "related": [
-        {
-          "ref": "f7d4bcd1-8455-4555-905a-8840e1093934",
-          "relation": "sequel"
-        }
-      ]
-    },
-    {
-      "ref": "85b3504c-62e8-49e7-9a81-fb64a3f51def",
-      "title": {
-        "ja-Latn": "Houkago Kitaku Biyori",
-        "ja": "放課後帰宅びより",
-        "en": "Walking Home with You",
-        "pt-BR": "Viagem para casa depois da escola",
-        "ru": "Дорога домой после школы",
-        "es-419": "El camino a casa después de la escuela",
-        "vi": "Câu lạc bộ siêu cấp về nhà",
-        "fil": "Pag-uwi mula sa paaralan",
-        "fr": "Le Club des flâneurs",
-        "ar": "يوم جيد للعودة إلى المنزل"
-      },
-      "altTitles": [
-        {
-          "lang": "en",
-          "text": "A Perfect Day For Returning Home After School"
-        },
-        {
-          "lang": "en",
-          "text": "Journey Home After School"
-        }
-      ],
-      "description": {
-        "en": "Shun was the star of his middle school's soccer team, until an injury forced him to give up on his dream. Now in high school, he’s adrift, with no real interests or passions… until he meets his oddball upperclassman Naoki. She ropes him into joining her unofficial “Hyper-Epic Heading Home Club”, a club with only one member dedicated to turning every walk home into an adventure. As Shun follows Naoki through her flights of fancy in search of elaborate detours, secret treasures, and anything else that catches her attention, can the Heading Home Club bring color back to his drab everyday life? (Omoi)",
-        "ja": "サッカーの道で将来を嘱望された佐藤瞬は、ケガが原因で夢を断念。なんの希望も見いだせないまま高校１年生になった。そこで出会ったのは「帰りたい」が口癖の佐藤直希。通称「直帰ちゃん」。入部したいなんて一度も言ってないのに、半ば強引な形でなんとも怪しい“ハイパー帰宅部”の活動に参加するハメになった瞬は、直帰ちゃんに振り回されながら、少しずつ毎日が色づいていくことを実感していく。",
-        "fil": "Inimbitahan si Shun sa Klab ng Uwian ni Naoki Satou, na kilala rin bilang \"Chokki-chan\". Kahit na tumanggi siya, napasama pa rin siya sa mga gawain ng klab sa medyo pilit na paraan! Isang romantikong komedya tungkol sa Klab ng Uwian na tampok ang isang hayskul na dalaga na mahilig maglibot at isang bagong estudyante sa hayskul na nawalan ng pangarap.",
-        "tr": "Shun, \"Chokki-chan\" olarak da bilinen Naoki Satou tarafından Eve Gitme Kulübü'ne davet edildi. Teklifi reddetmesine rağmen kulübün etkinliklerine biraz zorlamayla dahil olmak zorunda kalır! Yoldayken farklı yerlere uğramayı seven bir liseli kızın ve hayallerini kaybetmiş bir liseli erkeğin Eve Gitme Kulübü'ndeki romantik komedili maceralarına katılın.",
-        "es-419": "Shun fue invitado al Club de Irse a Casa por Naoki Satou, también conocida como \"Chokki-chan\". A pesar de negarse, acaba involucrándose a la fuerza en las actividades del club. Una comedia romántica del Club de Irse a Casa protagonizada por una chica de preparatoria amante de los desvíos y un nuevo estudiante de preparatoria que ha perdido su sueño.",
-        "pt-BR": "Shun foi convidado para o Clube vá-para casa por Naoki Satou, também conhecido como \"Chokki-chan\". Apesar de recusar, ele acaba se envolvendo de alguma forma nas atividades do clube! Uma comédia romântica do Clube vá-para casa apresentando uma colegial amante de desvios e um novo aluno do ensino médio que perdeu seu sonho."
-      },
-      "cover": "https://uploads.mangadex.org/covers/85b3504c-62e8-49e7-9a81-fb64a3f51def/4f2b076f-4b47-465e-95fb-5a14baf1f0a6.jpg",
-      "people": [
-        {
-          "name": "Matsuda Mai",
-          "roles": [
-            "story",
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "name": "romance"
-        },
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
           "kind": "theme",
-          "name": "school life"
+          "name": "harem"
         },
         {
           "kind": "genre",
-          "name": "slice of life"
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
         },
         {
           "kind": "demographic",
@@ -689,93 +360,38 @@
         }
       ],
       "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2023
-      },
-      "original": "ja"
-    },
-    {
-      "ref": "a2f26a6c-2ebc-4aec-a5ef-e9968c9f85fb",
-      "title": {
-        "ja-Latn": "Douyara Ore wa Imadoki Gal na Toshiue Osananajimi kara Gekiomo Kanjou wo Mukerareteiru Rashii",
-        "ja": "どうやら俺は今どきギャルな歳上幼馴染から激重感情を向けられているらしい",
-        "en": "Apparently, My Childhood Friend's Older Sister, Who is Called a Gal Nowadays, is a Yandere Who Pathologically Loves Me, a Degraded Version of My Twin Brother Who Can Do Everything Perfectly",
-        "vi": "Dường Như Cô Chị Của Thanh Mai Trúc Mã Của Tôi, Một Gyaru Thời Nay, Là Một Yandere Dành Tình Cảm Cho Tôi Hết Sức Bệnh Hoạn",
-        "zh-Hant": "看來我似乎被當下身為辣妹的年長青梅竹馬投以沉重感情了"
-      },
-      "altTitles": [
-        {
-          "lang": "ja-Latn",
-          "text": "Douyara Ore wa Imadoki Gal na Toshiue Osananajimi kara Gekiomo Kanjou o Mukerareteiru Rashii"
-        }
-      ],
-      "description": {
-        "en": "Yuito Kujo, a high school student, constantly compares himself to his exceptional older brother and sees himself as a lesser, \"degraded version.\" Caught in a spiral of self-deprecation, his adolescence turns even darker when he discovers that his childhood crush, Suzuno, is in love with his older brother. But just as Yuito begins to lose hope, Suzuno's older sister, Kano—a college gal—develops intense, overwhelming feelings for him...!?",
-        "ja": "ギャルのおねーさんからは逃げられない！？\n\n常に優秀な兄と比べられ劣化版を自虐する高校生・九条結人は、片思い中の幼馴染・涼乃が兄に恋をしていることを知り、真っ暗な青春を送っていた。そんな中、涼乃の姉でギャル大学生・夏乃が結人に激重感情を向けてきて――！？",
-        "vi": "Yuuto Kujo, một học sinh trung học, liên tục so sánh mình với người anh trai đặc biệt của mình và coi mình là một \"phiên bản thấp kém hơn\". Bị mắc kẹt trong vòng xoáy tự hạ thấp bản thân, tuổi mới lớn của anh trở nên đen tối hơn khi anh phát hiện ra rằng người anh thầm thương trộm nhớ thời thơ ấu, Suzuno, lại yêu anh trai mình. Nhưng ngay khi Yuito bắt đầu mất hy vọng, chị gái của Suzuno, Kano — một cô gái đại học — phát triển tình cảm mãnh liệt, choáng ngợp dành cho anh...!?",
-        "pt-BR": "Yuito Kujo, um estudante do ensino médio, compara-se constantemente com seu excepcional irmão mais velho e se vê como uma versão inferior e “degradada”.\n\nPreso em uma espiral de autodepreciação, sua adolescência se torna ainda mais sombria quando ele descobre que sua paixão de infância, Suzuno, está apaixonada por seu irmão mais velho.\n\nMas quando Yuito começa a perder as esperanças, a irmã mais velha de Suzuno, Kano, uma universitária, desenvolve sentimentos intensos e avassaladores por ele…!?"
-      },
-      "cover": "https://uploads.mangadex.org/covers/a2f26a6c-2ebc-4aec-a5ef-e9968c9f85fb/6da55f09-89ea-431c-a648-babb2de83299.jpg",
-      "people": [
-        {
-          "name": "Mizushima Satori",
-          "roles": [
-            "story"
-          ]
-        },
-        {
-          "name": "Hidariude",
-          "roles": [
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "name": "romance"
-        },
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "format",
-          "name": "adaptation"
-        },
-        {
-          "kind": "theme",
-          "name": "gyaru"
-        },
-        {
-          "kind": "demographic",
-          "name": "seinen"
-        }
-      ],
-      "category": "manga",
-      "rating": "suggestive",
+      "rating": "erotica",
       "status": "ongoing",
       "years": {
         "start": 2024
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "en",
+        "vi",
+        "ru",
+        "id",
+        "pt-BR",
+        "es-419"
+      ]
     },
     {
-      "ref": "d5234a91-8d91-429c-8184-018352bd0c95",
+      "ref": "0121587d-69ee-40d7-8488-f2ef66e293ce",
       "title": {
-        "ja-Latn": "Radio Pandemic",
-        "ja": "ラジオ・パンデミック",
-        "en": "Radio Outbreak"
+        "ja-Latn": "Kuma to Usagi wa Tomodachi de wa Irarenai",
+        "ja": "クマとウサギは友達ではいられない",
+        "en": "Bear and Bunny Cannot Be Friends",
+        "vi": "Gấu và Thỏ đâu thể là bạn của nhau"
       },
       "description": {
-        "en": "It seemed that a zombie virus had wiped out humanity. But at the stroke of midnight, a voice of hope came over the radio. A distress signal? Vital information? No—just a laid-back talk show! A talk show, even though the world outside is filled with zombies everywhere? No, that’s precisely why they have it! A red-flag princess DJ and her attendant as the MC, seize a radio tower in this on-air talk comedy!"
+        "en": "Second Year university student Tozawa Kiyoka is suddenly approached by Kumasaka Takeru, a flashy guy plagued by constant rumors of \"NTR\" (cuckolding) on campus. \"Is he just after her body?\" Everyone around them pities Tozawa, but—Kumasaka simply wants to make a friend!! Conversely, it turns out the \"wholesome-type\" Tozawa is the one who... might actually be after his body!?\n\nNote: This page is for the serialized version of *Kuma to Usagi wa Tomodachi de wa Irarenai* that includes entirely different chapters and storylines compared to the original Twitter version.",
+        "ja": "大学２年生・兎沢清夏は、「ＮＴＲ（寝取られ）」の悪い噂が学内で絶えないチャラ男・熊坂猛から、突然声をかけられる。「身体目当て？」と周囲は兎沢を気の毒に思うが――熊坂は純粋に友達を作りたいだけだった！！逆に、清楚系の兎沢の方が……まさかの身体目当てで！？",
+        "vi": "Sinh viên năm hai đại học Tozawa Kiyoka bỗng nhiên được Kumasaka Takeru — một chàng trai ăn chơi, nổi tiếng trong trường với những tin đồn xấu về NTR (cướp người yêu) — bắt chuyện.\nMọi người xung quanh đều nghĩ đầy thương hại: “Chắc là chỉ nhắm vào thân xác thôi chứ gì?”\nNhưng không — Kumasaka thực ra chỉ đơn giản là muốn kết bạn một cách trong sáng!!\nTrái lại, chính cô nàng Tozawa trông thanh lịch, đoan trang kia lại… không ngờ là người nhắm vào thân thể!?\nMột rom-com không hề có NTR, xoay quanh hai con người hoàn toàn trái ngược"
       },
-      "cover": "https://uploads.mangadex.org/covers/d5234a91-8d91-429c-8184-018352bd0c95/1f33e173-b83e-4f88-9ac8-73a3f3b02913.jpg",
+      "cover": "https://uploads.mangadex.org/covers/0121587d-69ee-40d7-8488-f2ef66e293ce/0bbc67fa-75db-42f3-b5dc-c90cda3892af.jpg",
       "people": [
         {
-          "name": "Mikashima Kentaro",
+          "name": "Inuyoshi Akira",
           "roles": [
             "story",
             "art"
@@ -783,61 +399,6 @@
         }
       ],
       "tags": [
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "theme",
-          "name": "zombies"
-        },
-        {
-          "kind": "theme",
-          "name": "post-apocalyptic"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
-        },
-        {
-          "kind": "demographic",
-          "name": "seinen"
-        }
-      ],
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "ongoing",
-      "years": {
-        "start": 2026
-      },
-      "original": "ja"
-    },
-    {
-      "ref": "1a9dbacf-b3ee-4516-a1fc-ef5b877d3136",
-      "title": {
-        "ja-Latn": "Ushiyama-san",
-        "ja": "牛山さん",
-        "en": "Ushiyama-san"
-      },
-      "description": {
-        "en": "Ushiyama-san, the popular girl in class. I thought she was someone I would never have anything to do with…\n\nAlt Official Raw: niconico Manga",
-        "ja": "同じクラスの人気者・牛山さん。自分とは一生関わることのない存在だと思っていたのに…。"
-      },
-      "cover": "https://uploads.mangadex.org/covers/1a9dbacf-b3ee-4516-a1fc-ef5b877d3136/6d86a639-9ba9-4832-afaa-73ac54831c53.jpg",
-      "people": [
-        {
-          "name": "Aizawa Haruyoshi",
-          "roles": [
-            "story",
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "theme",
-          "name": "animals"
-        },
         {
           "kind": "genre",
           "name": "romance"
@@ -862,234 +423,18 @@
         "start": 2025
       },
       "original": "ja",
+      "languages": [
+        "vi",
+        "pt-BR",
+        "en",
+        "es-419"
+      ],
       "related": [
         {
-          "ref": "aa05ba30-6fe8-4935-8b70-c8353011ce4a",
+          "ref": "62642f72-ed18-46f9-a8dd-4add20b752fc",
           "relation": "other"
         }
       ]
-    },
-    {
-      "ref": "f4e7f2b9-9baf-488c-a0f9-e0f4d44fb0b3",
-      "title": {
-        "ja-Latn": "Zatsuyougakari to shite Yado de Hatarakihajimeta Renkinjutsushi, Kanbanmusume-tachi to Issho ni Kurasu koto ni natta",
-        "ja": "雑用係として宿で働きはじめた錬金術師、看板娘たちと一緒に暮らすことになった",
-        "en": "An Alchemist Who Started Working as a Handyman at an Inn Ends Up Living with the Inn’s Lovely Girls",
-        "id": "Alkemis yang Mulai Bekerja sebagai Pekerja Serabutan di Penginapan, Akhirnya Tinggal Bersama Para Gadis Manis Penginapan",
-        "es-419": "Un Alquimista Empieza A Trabajar Como Encargado De Mantenimiento En Una Posada Y Acaba Viviendo Con Las Encantadoras Chicas Que Allí Residen."
-      },
-      "description": {
-        "en": "In the quiet countryside stands Yadorigi, an old inn with a nostalgic charm.\n\nRoji, a young man who works there as an all-purpose handyman, has a secret no one knows: in his previous life, he was a legendary alchemist.\n\nGrateful to the late benefactor who once took him in, Roji has been secretly using alchemy to help the inn's three beautiful sisters, who are the face of Yadorigi. But one stormy night, disaster strikes—his own dilapidated home is blown away without a trace!\n\nWith nowhere else to go, Roji is at a loss until the three sisters offer him an unexpected solution:\n\n\"If you've got nowhere to stay, why not live here at the inn?!\"\n\nAnd so begins Roji's life under one roof with the three sisters: a caring and dependable eldest sister, a tsundere middle sister who struggles to express her feelings, and a carefree youngest sister.\n\n- Alt Official Raw: niconico manga",
-        "ja": "片田舎にある、古くてどこか懐かしい宿屋「やどりぎ」。\nそこで雑用係として働く少年・ロジーには、誰にも言えない秘密があった。\n——それは、前世が“伝説の錬金術師”であること。\n亡き恩人への感謝を胸に、看板娘である美人三姉妹を陰ながら錬金術で助けていたロジーだったが、ある嵐の夜、とんでもないハプニングに見舞われる。\nなんと、自分のボロ家が風で跡形もなく吹き飛んでしまったのだ！\n行き場を失い途方に暮れるロジーに、三姉妹が差し伸べた手は……\n「行き場がないなら、ウチ（宿屋）に住めばいいじゃない！」\nひょんなことから始まった、美人三姉妹との「ひとつ屋根の下」生活。\n包容力バツグンの長女、素直になれないツンデレ次女、マイペースな末っ子。\n不器用で愛おしい彼女たちと、無自覚にすごい雑用係の、温かくてワクワクする日々が幕を開ける！",
-        "es-419": "En el tranquilo campo se alza Yadorigi, una antigua posada de encanto nostálgico.\n\nRoji, un joven que trabaja allí como mozo para todo, guarda un secreto que nadie conoce: en su vida anterior fue un legendario alquimista.\n\nAgradecido con el difunto benefactor que una vez lo acogió, Roji ha estado usando la alquimia en secreto para ayudar a las tres hermosas hermanas que son la imagen de Yadorigi. Pero una noche de tormenta ocurre el desastre: ¡su desvencijada casa sale volando sin dejar rastro!\n\nSin ningún otro lugar adonde ir, Roji no sabe qué hacer, hasta que las tres hermanas le ofrecen una solución inesperada:\n\n«Si no tienes dónde quedarte, ¿por qué no vives aquí, en la posada?».\n\nAsí comienza la vida de Roji bajo el mismo techo con las tres hermanas: una hermana mayor atenta y confiable, una hermana mediana tsundere a quien le cuesta expresar sus sentimientos y una hermana menor despreocupada."
-      },
-      "cover": "https://uploads.mangadex.org/covers/f4e7f2b9-9baf-488c-a0f9-e0f4d44fb0b3/b77271cc-ccd7-4873-af3a-5cbc384224de.jpg",
-      "people": [
-        {
-          "name": "Kennoji",
-          "roles": [
-            "story"
-          ]
-        },
-        {
-          "name": "Konka",
-          "roles": [
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "theme",
-          "name": "reincarnation"
-        },
-        {
-          "kind": "genre",
-          "name": "romance"
-        },
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "genre",
-          "name": "fantasy"
-        },
-        {
-          "kind": "format",
-          "name": "web comic"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
-        },
-        {
-          "kind": "demographic",
-          "name": "seinen"
-        }
-      ],
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "ongoing",
-      "years": {
-        "start": 2026
-      },
-      "original": "ja"
-    },
-    {
-      "ref": "3c8f55a0-ce7e-4ee3-8880-c54e6796fdf9",
-      "title": {
-        "ja-Latn": "Tokusatsu Gagaga",
-        "ja": "トクサツガガガ"
-      },
-      "description": {
-        "en": "Nakamura Kano is an OL (office lady) with a secret… she’s a “Toku Otaku,” a tokusatsu otaku who is obsessed with live action dramas of heroes, monsters and robots. She thinks they’re “JUST TOO COOL!” She’s so obsessed that she skips out on drinking with colleagues to watch it on TV and collects the DVDs, books and figurines. She lives her life by the code of the tokusatsu heroes, and constantly imagines them to help her through difficult situations. But this isn’t easy when all of her co-workers think that people who like anime and other childish things are weird, and they keep trying to make her socialize."
-      },
-      "cover": "https://uploads.mangadex.org/covers/3c8f55a0-ce7e-4ee3-8880-c54e6796fdf9/3b9faee6-4e86-4dfb-89f7-fafa981d2af0.jpg",
-      "people": [
-        {
-          "name": "Tanba Niwa",
-          "roles": [
-            "story",
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "genre",
-          "name": "superhero"
-        },
-        {
-          "kind": "theme",
-          "name": "office workers"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
-        },
-        {
-          "kind": "demographic",
-          "name": "seinen"
-        }
-      ],
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2014
-      },
-      "original": "ja"
-    },
-    {
-      "ref": "7643e9f6-8455-4a58-b7e8-bf6cd00f5251",
-      "title": {
-        "ja-Latn": "Tsuki ga Michibiku Isekai Douchuu",
-        "ja": "月が導く異世界道中",
-        "en": "Tsukimichi: Moonlit Fantasy",
-        "ko": "달이 이끄는 이세계 여행길",
-        "ko-Latn": "Dali Ikkeuneun Isegye Yeohaenggil",
-        "zh-Hans": "月光下的异世界之旅",
-        "fr": "Un voyage dans un autre monde, éclairé par la lune",
-        "id": "Rembulan Menuntun Arah di Dunia Lain",
-        "pt-BR": "UMA JORNADA PARA OUTRO MUNDO LIDERADA PELA LUA",
-        "ru": "Лунный бог, приключение и другой мир",
-        "vi": "Nguyệt Đạo Dị Giới"
-      },
-      "description": {
-        "en": "High school student Misumi Makoto is called into a fantasy world by the god Tsukuyomi, in order to be a hero. However, powerful others in this world aren't as thrilled to have him there, and they kick him to the edge of the world just as Tsukuyomi declares that he must leave Makoto to find his own way. Now it's up to Makoto to find his own way!\n\nOfficial English Light Novel",
-        "fr": "Makoto Misumi, lycéen japonais de 17 ans de petite taille et vice président du club de kyūdō de son école, se fait envoyer soudainement dans un autre monde par le dieu Tsukuyomi, qui lui apprend que ses parents sont originaires de celui-ci et qu'ils ont conclu un pacte avec la déesse locale pour être envoyé au Japon.\n\nMais la dite déesse le trouve trop laid pour être un héros dans la guerre entre humains et démons qui déchire son monde et le lâche littéralement dans les confins de celui-ci avec seulement la capacité de comprendre les langues des êtres non-humains. Tsukuyomi intervient et lui donne une partie de sa force.\n\nMakoto rencontrera Ema une orc qui sera sa première amie et fera de Shin, une dragonne qui se métamorphosera en jolie femme, son premier serviteur. Celle-ci voit avec le pouvoir de Makoto un de ses pouvoirs devenir un \"autre espace\" qui accueillera au fil des rencontres dans ce monde de magie et d'épée de nombreuses personnes.",
-        "ja": "主人公・深澄真（みすみ・まこと）はごく普通の高校生……だったはずが、両親の都合で異世界へ召喚されることに。しかもその世界の唯一神である女神に「顔が不細工」と罵られ、問答無用で最果ての荒野に飛ばされてしまう。人の温もりを求めて荒野をさまよう真だが、出会うのはなぜか人外ばかり。ようやく仲間にした美女ふたりも、元竜に元巨大蜘蛛というクセ者ぞろい。とことん不運、されどチートな真の異世界珍道中のゆくえは――！？",
-        "pt-BR": "O estudante Misumi Makoto é invocado para outro mundo, para ser o herói. Mas a Deusa do outro mundo não gosta desse herói, por isso o envia para o fim do mundo. Agora Makoto tem de encontrar o seu próprio caminho nesse novo mundo de fantasia!"
-      },
-      "cover": "https://uploads.mangadex.org/covers/7643e9f6-8455-4a58-b7e8-bf6cd00f5251/3e7b9cc7-7fd9-4cbe-bc4f-cb457eac3300.jpg",
-      "people": [
-        {
-          "name": "Azumi Kei",
-          "roles": [
-            "story"
-          ]
-        },
-        {
-          "name": "Kino Kotora",
-          "roles": [
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "theme",
-          "name": "reincarnation"
-        },
-        {
-          "kind": "theme",
-          "name": "monsters"
-        },
-        {
-          "kind": "genre",
-          "name": "action"
-        },
-        {
-          "kind": "theme",
-          "name": "demons"
-        },
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "genre",
-          "name": "adventure"
-        },
-        {
-          "kind": "theme",
-          "name": "magic"
-        },
-        {
-          "kind": "theme",
-          "name": "harem"
-        },
-        {
-          "kind": "genre",
-          "name": "isekai"
-        },
-        {
-          "kind": "tag",
-          "name": "gore"
-        },
-        {
-          "kind": "genre",
-          "name": "drama"
-        },
-        {
-          "kind": "genre",
-          "name": "fantasy"
-        },
-        {
-          "kind": "theme",
-          "name": "monster girls"
-        },
-        {
-          "kind": "format",
-          "name": "adaptation"
-        },
-        {
-          "kind": "demographic",
-          "name": "seinen"
-        }
-      ],
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "ongoing",
-      "years": {
-        "start": 2015
-      },
-      "original": "ja"
     },
     {
       "ref": "3169544f-4b87-4a14-917b-f73600941f55",
@@ -1162,49 +507,46 @@
       "years": {
         "start": 2023
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "es-419",
+        "id",
+        "en",
+        "vi",
+        "ru",
+        "tr",
+        "pt-BR",
+        "ar"
+      ]
     },
     {
-      "ref": "912dd3eb-80f2-4659-8986-badb32c847c0",
+      "ref": "051ce60f-bf16-432a-89a5-a8d52bd16de6",
       "title": {
-        "ja-Latn": "7-nin no Nemuri Hime",
-        "ja": "７人の眠り姫",
-        "en": "Seven Sleeping Beauties",
-        "zh-Hans": "爱寐七公主",
-        "nl": "De Zeven Slapende Prinsesjes",
-        "fr": "Les Sept Princesses Endormies",
-        "de": "Die Sieben Dornröschen",
-        "pt-BR": "As Sete Belas Adormecidas",
-        "ru": "Семь спящих красавиц",
-        "es-419": "Las Siete Bellas Durmientes",
-        "vi": "7 Nàng Công Chúa Ngủ Say"
+        "ja-Latn": "Kouiu no Ga Ii",
+        "ja": "こういうのがいい",
+        "en": "This Kind of Thing is Fine",
+        "ko": "이러는 게 좋아",
+        "zh-Hans": "这样子就可以",
+        "zh-Hant": "這樣子就可以",
+        "fr": "Partners 2.0",
+        "ne": "यो राम्रो छ"
       },
       "altTitles": [
         {
-          "lang": "ja-Latn",
-          "text": "Shichinin no Nemurihime"
-        },
-        {
-          "lang": "nl",
-          "text": "De Zeven Slapende Schoonheden"
-        },
-        {
-          "lang": "fr",
-          "text": "Les Sept Belles Endormies"
+          "lang": "en",
+          "text": "This is Good"
         }
       ],
       "description": {
-        "en": "A wandering prince set off to break an ancient curse bewitching the Kingdom of Amaryllis by waking up its princess with a kiss of true love. However, nobody told him there were 7 princesses to kiss and he must now take responsibility by living with them while they find out why the people of Amaryllis are unable to wake up. Will they reach a happily ever after?",
-        "fr": "Un prince errant est parti pour briser une ancienne malédiction qui ensorcelle le royaume d'Amaryllis en réveillant sa princesse par un baiser d'amour véritable. Cependant, personne ne lui a dit qu'il y avait 7 princesses à embrasser et il doit maintenant prendre ses responsabilités en vivant avec elles pendant qu'ils découvrent pourquoi les habitants d'Amaryllis sont incapables de se réveiller. Parviendront-ils à être heureux pour toujours ?",
-        "ja": "魔女の呪いで眠らされた姫を起こしに行ったら……７人もいる！！どうしてかわからないけれど、キスしないと目覚めないらしい……７人と！？ 姫を目覚めさせたのはいいけれど、他の人たちが全然起きてこない……なぜ！？キスに秘密があるのか、それともまだ何か足りないのか……？小国アマリリスを救いたいルドべキアの第三王子・アレクと、アマリリスの７人の姫。彼らしか目覚めていない国で、みんなを呪いから救うための共同生活が始まる！！",
-        "ru": "Герой пришел спасти спящую принцессу от проклятья злой ведьмы, но когда он добрался до места... Там оказалось 7 девушек!\nПринц Рудбекии - Алек и семь принцесс, в стране, где они единственные бодрствующие, начинают свою совместную жизнь, чтобы освободить всех ото сна!",
-        "vi": "Để phá giải lời nguyền cổ xưa đang bao trùm lên Vương quốc Amaryllis, một hoàng tử lang thang đã lên đường tìm cách đánh thức công chúa bằng nụ hôn của tình yêu đích thực.\n\nThế nhưng, Chẳng ai ngờ rằng có đến tận 7 công công chúa lận, báo hại cậu ta phải \"chịu trách nhiệm\" bằng cách sống cùng họ để tìm hiểu nguyên nhân khiến người dân Amaryllis mãi chìm trong giấc ngủ.\n\n7 con người với 7 tính cách khác nhau. Liệu họ có tìm được một cái kết có hậu cho bản thân mình và vương quốc? Mời các bạn đón đọc.",
-        "pt-BR": "Um príncipe errante partiu para quebrar uma antiga maldição que enfeitiça o Reino de Amaryllis, tentando despertar sua princesa com um beijo de amor verdadeiro. No entanto, ninguém lhe disse que havia sete princesas para beijar! Agora ele precisa assumir a responsabilidade, vivendo com elas enquanto descobrem por que o povo de Amaryllis está incapaz de despertar. Será que eles conseguirão um final feliz?"
+        "en": "Do what we want, when we want, with the person we want. Such a relationship needs no label.\n\nMurata and Tomoka, who are tired of their past relationships, become friends after sharing a game online and decide to go directly to a love hotel. After this evening, they meet regularly and have a good time together.",
+        "ja": "ノーモア彼女。グッバイ彼氏。束縛彼女にモラハラ彼氏、過去の恋人関係に辟易していた村田♂と友香♀は、オンラインゲームのオフ会で意気投合し、そのままラブホテルへ。一夜限りでもなく、付き合う訳でもなく、身体のみの関係でもない、ゆるくて気楽で、なおかつえっちぃ――自由な男女が織りなす大人の日常系、スタート。",
+        "ne": "हामी जे चाहन्छौं, जब चाहन्छौं, आफूले चाहेको व्यक्तिसँग गर्छौ। यस्तो सम्बन्धलाई कुनै लेबल चाहिँदैन।",
+        "pt-BR": "Fazer o que quisermos, quando quisermos, com a pessoa que quisermos. Tal relacionamento não precisa de rótulo.\n\nMurata e Tomoka, cansados de seus relacionamentos anteriores, tornam-se amigos após compartilharem um jogo online e decidem ir diretamente para um motel para casais. Depois desta noite, eles se encontram regularmente e se divertem juntos."
       },
-      "cover": "https://uploads.mangadex.org/covers/912dd3eb-80f2-4659-8986-badb32c847c0/21bca8ba-4354-4485-8e79-259e2222202b.jpg",
+      "cover": "https://uploads.mangadex.org/covers/051ce60f-bf16-432a-89a5-a8d52bd16de6/1dc4a22e-f0a5-4e3f-81db-a35d07005041.jpg",
       "people": [
         {
-          "name": "Fiok Lee",
+          "name": "Souryuu",
           "roles": [
             "story",
             "art"
@@ -1222,11 +564,91 @@
         },
         {
           "kind": "theme",
-          "name": "magic"
+          "name": "harem"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "erotica",
+      "status": "ongoing",
+      "years": {
+        "start": 2020
+      },
+      "original": "ja",
+      "languages": [
+        "es-419",
+        "pt-BR",
+        "en",
+        "id"
+      ],
+      "related": [
+        {
+          "ref": "0e372504-2af6-4699-8abc-8eba9c9cce1e",
+          "relation": "other"
+        },
+        {
+          "ref": "edf40435-a8e4-44d8-ba62-b99138cc83f5",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "fb639340-5715-4242-9345-a2a5f9142f54",
+      "title": {
+        "ja-Latn": "Undead-san no Bukiyou na Seishun",
+        "ja": "アンデッドさんの不器用な青春",
+        "en": "Ms. Undead's Clumsy Youth",
+        "pt-BR": "A Juventude Desastrada da senhorita Morta-Viva",
+        "vi": "Thanh Xuân Vụng Về Của Cô Nàng Thây Ma"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Ms. Undead's Awkward Age"
+        }
+      ],
+      "description": {
+        "en": "One day after summer break, the perfect young lady, Sana Tsukuyomi, showed up at school as an undead. As a school health committee member, I, Hiyoshi, ended up helping her navigate her daily life, despite her movements being as stiff as a corpse's...",
+        "ja": "「この月夜見紗奈【つくよみ さな】、アンデッドとなっても、全てのことを完璧にこなしてみせます」――完璧超人なお嬢様・月夜見さんが、夏休み明けのある日、アンデッドとなって登校してきた。屍体らしく身体の動きがぎこちない彼女の日常生活を、保健委員の僕こと日吉が手助けすることになったのだが……。",
+        "pt-BR": "Um dia após as férias de verão, a jovem perfeita, Sana Tsukuyomi, apareceu na escola como uma morta-viva. Como membro do comitê de saúde da escola, eu, Hiyoshi, acabei ajudando-a a se adaptar à vida cotidiana, apesar de seus movimentos serem tão rígidos quanto os de um cadáver... Uma comédia romântica escolar com uma heroína que é ao mesmo tempo assustadora e fofa!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/fb639340-5715-4242-9345-a2a5f9142f54/1a53090a-d7a5-4003-ab05-c4a5bb975173.jpg",
+      "people": [
+        {
+          "name": "hone",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
         },
         {
           "kind": "theme",
-          "name": "harem"
+          "name": "zombies"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
         },
         {
           "kind": "genre",
@@ -1241,36 +663,490 @@
       "rating": "suggestive",
       "status": "ongoing",
       "years": {
-        "start": 2023
+        "start": 2026
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "en",
+        "es-419",
+        "id",
+        "vi",
+        "fr",
+        "pt-BR"
+      ]
     },
     {
-      "ref": "70aec3cc-ec15-4dfa-bfe4-93d54d5449dd",
+      "ref": "b6ce78f3-fb49-4051-88a8-03c2ef8d0a49",
       "title": {
-        "ja-Latn": "Chicchai Kanojo Senpai to Douseishimasu.",
-        "ja": "ちっちゃい彼女先輩と同棲します。",
-        "ru": "Живу вместе со своей маленькой девушкой семпай",
-        "zh-Hant": "與小不點前輩同居了。",
-        "en": "Living Together With My Short Girlfriend Senpai."
+        "ja-Latn": "Mahouka Koukou no Yuutousei 2nd Season",
+        "ja": "魔法科高校の優等生 2nd Season",
+        "en": "The Honor Student at Magic High School 2nd Season",
+        "ru": "Почетная ученица в школе магии (второй сезон)",
+        "es-419": "La estudiante modelo de la preparatoria de magia: 2.ª temporada"
+      },
+      "description": {
+        "en": "The days of Miyuki and others as first-graders also entered the second half, twenty-nine-six years and one month. As an exchange student with Shizuku, a beautiful girl with blond blue eyes, Lina moves in to the Magic Department high school. Her visit, which had a certain serious secret, was the beginning of change and eventful days for the girls of Fukayuki and Honokari Magic High School! A succession of incidents, deepening friendship, and love!?",
+        "ja": "魔法科高校一年生としての深雪たちの日々も、終盤にさしかかった二〇九六年一月。雫は交換留学生として、ひとりＵＳＮＡ（北アメリカ大陸合衆国）へと旅立つ。代わりにＵＳＮＡから一高へとやってくるのはアンジェリーナ＝クドウ＝シールズという名の可憐な少女。しかしその正体は特殊部隊スターズを率いる戦略級魔法師、アンジー・シリウスだった。彼女の目的は、「灼熱のハロウィン」を引き起こした魔法師を突き止めること。そして、その容疑者リストには司波達也と深雪の名があがっていた……。",
+        "es-419": "Enero de 2096. El primer año de Miyuki y los demás en la preparatoria de magia entra en su recta final. Shizuku parte sola hacia la USNA (Estados Unidos del Continente Norteamericano) como estudiante de intercambio. En su lugar, desde la USNA llega a la Primera Preparatoria una encantadora chica llamada Angelina Kudou Shields. Sin embargo, su verdadera identidad es Angie Sirius, la maga de clase estratégica que lidera la unidad especial STARS. Su objetivo es dar con el mago que provocó el \"Halloween Abrasador\". Y en la lista de sospechosos figuran los nombres de Shiba Tatsuya y Miyuki…"
+      },
+      "cover": "https://uploads.mangadex.org/covers/b6ce78f3-fb49-4051-88a8-03c2ef8d0a49/5c7d08ed-4ecc-44ca-b3bb-8219dc617bb7.jpg",
+      "people": [
+        {
+          "name": "Satou Tsutomu",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Oda Masaru",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2021
+      },
+      "original": "ja",
+      "languages": [
+        "ru",
+        "es-419"
+      ],
+      "related": [
+        {
+          "ref": "346f3bd5-aa09-4a79-b6a0-0a8867253570",
+          "relation": "other"
+        },
+        {
+          "ref": "ce329812-67b6-47a3-b298-0572c62d1c0c",
+          "relation": "prequel"
+        }
+      ]
+    },
+    {
+      "ref": "44e19786-bac7-47a6-a4fd-545aa68436ed",
+      "title": {
+        "ja-Latn": "Morino-san Darugaramu",
+        "ja": "森野さんだるがらむ",
+        "en": "Morino-san Just Won't Leave Me Be",
+        "ru": "Морино не даёт мне покоя"
+      },
+      "description": {
+        "en": "Morino-san is laid-back about everything, but languid as she is, she just won't leave me be."
+      },
+      "cover": "https://uploads.mangadex.org/covers/44e19786-bac7-47a6-a4fd-545aa68436ed/b5178e25-14d5-46ed-b259-f06de212da0f.jpg",
+      "people": [
+        {
+          "name": "Barako",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "ru",
+        "vi",
+        "id",
+        "es-419"
+      ],
+      "related": [
+        {
+          "ref": "529d3b8b-86f7-4a80-89a9-6d20f53d41d5",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "8d3e70a0-d94b-400a-9562-c9317985fab2",
+      "title": {
+        "ja-Latn": "Tsukaete! Koharu",
+        "id": "Layanilah! Koharu",
+        "en": "Serving! KOHARU"
+      },
+      "description": {
+        "en": "NekoTofu's commercial debut work comes back 10 years later in digital format! A slice-of-life slapstick 4-panel manga style comedy in a school setting. Featuring samurai admirer Koharu and well meaning meddler Natsuki."
+      },
+      "cover": "https://uploads.mangadex.org/covers/8d3e70a0-d94b-400a-9562-c9317985fab2/3a102166-2a80-4c20-8450-757dae34e97c.png",
+      "people": [
+        {
+          "name": "Nekotoufu",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2009
+      },
+      "original": "ja",
+      "languages": [
+        "id"
+      ]
+    },
+    {
+      "ref": "18ef1e92-f574-4c8c-99af-555e44ba418e",
+      "title": {
+        "ja-Latn": "Touhou Ibara Kasen ~ Wild and Horned Hermit.",
+        "en": "Eastern Thorned Poet Hermit ~ Wild and Horned Hermit.",
+        "ru": "Тохо Ибаракасэн ~ Дикий и Рогатый Отшельник",
+        "ja": "東方茨歌仙 ～ Wild and Horned Hermit.",
+        "de": "Der Rosenpoet des Ostens ~ Wild and Horned Hermit.",
+        "uk": "Тохо Ібаракасен ~ Дика та Рогата Відлюдниця",
+        "tr": "Touhou Ibara Kasen ~ Vahşi ve Boynuzlu Münzevi"
       },
       "altTitles": [
         {
           "lang": "en",
-          "text": "Living Together With My Small Girlfriend Senpai."
-        },
-        {
-          "lang": "en",
-          "text": "Living Together With My Little Girlfriend Senpai."
+          "text": "WaHH"
         }
       ],
       "description": {
-        "fr": "L’histoire suit un jeune homme qui commence à vivre avec sa senpai, une fille de petite taille au caractère bien trempé. Malgré son apparence adorable, elle est franche, imprévisible et prend facilement les choses en main.\nAu fil de leur cohabitation, ils se rapprochent et partagent des moments drôles et touchants, donnant naissance à une romance pleine d’humour et de tendresse."
+        "en": "In this 10 volume official Touhou series, spanning the time period of nine long years between the UFO and WBaWC games, we follow the misadventures of the business inept shrine maiden Reimu Hakurei and her ever-curious friend Marisa Kirisame, who meet a mysterious, young hermit woman named Ibara Kasen.\n\nUpon seeing how sloppily the Hakurei Shrine conducts its business, she decides to become a regular shrine visitor, determined to lend her near unlimited wisdom to the shrine maiden, in order to make her place a proper Shinto Shrine. Does the nagging, yet well meaning hermit bring nothing but good-will with her advice, or is there something more sinister hiding behind the friendly face and her bandaged arm?",
+        "pt": "De Zun, Wild and Horned Hermit é o último mangá da série Touhou, seguindo os passos de Silent Sinner in Blue, Inaba the Moon & Inaba the Earth e a triologia Sangetsusei.\nDesta vez, Marisa encontra uma misteriosa eremita fora da aldeia humana, No entanto, ela contou para Reimu sobre essa mulher, sendo vista ao redor do Santuário, ela é Ibara Kasen, uma estranha asceta com um braço enfaixado por causa de uma certa habilidade desconhecida da natureza, cujo mantem uma disciplina mais consciente do que elas e de qualquer um em Gensokyo."
       },
-      "cover": "https://uploads.mangadex.org/covers/70aec3cc-ec15-4dfa-bfe4-93d54d5449dd/540beb37-53ae-4595-9473-ff0a0013ea5d.jpg",
+      "cover": "https://uploads.mangadex.org/covers/18ef1e92-f574-4c8c-99af-555e44ba418e/f8de2bd4-b519-4b34-9272-dd4e765e2de5.png",
       "people": [
         {
-          "name": "Akiba Ruiki",
+          "name": "ZUN",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Azuma Aya",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2010
+      },
+      "original": "ja",
+      "languages": [
+        "vi",
+        "fr",
+        "pt-BR",
+        "es-419",
+        "en",
+        "ru",
+        "uk",
+        "de",
+        "tr",
+        "id",
+        "pl",
+        "ar"
+      ],
+      "related": [
+        {
+          "ref": "0483d2ef-557e-43ae-9761-2f2f0677625a",
+          "relation": "other"
+        },
+        {
+          "ref": "8b98e414-3eae-4b4f-b43b-5e75fbbb0014",
+          "relation": "other"
+        },
+        {
+          "ref": "9a954c41-dcc4-4781-b0c5-6300e4e76a99",
+          "relation": "other"
+        },
+        {
+          "ref": "a2a738f4-0fe4-4968-95a8-5ebcb7f86f72",
+          "relation": "other"
+        },
+        {
+          "ref": "dbae4cf5-27de-40eb-b9e1-346c4f2cf8aa",
+          "relation": "other"
+        },
+        {
+          "ref": "f4fa3679-6918-4684-bcb6-377c9f336898",
+          "relation": "other"
+        },
+        {
+          "ref": "febf0ddb-7ed0-41a1-b662-78ab81212fb9",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "9231146d-dfef-41d8-a6ac-0a10332de454",
+      "title": {
+        "ja-Latn": "Mogura no Uta",
+        "en": "Mole's Song",
+        "ja": "土竜の唄"
+      },
+      "description": {
+        "en": "Reiji Kikukawa is a young, hot-headed police officer who plays by his own set of rules. When his personal views on how to do his job, no one is shocked when he is finally fired. However, in reality, he is secretly tasked with going undercover to infiltrate a dangerous yakuza group, the Sukiya organization and find evidence to arrest its leader, Shuho Todoroki."
+      },
+      "cover": "https://uploads.mangadex.org/covers/9231146d-dfef-41d8-a6ac-0a10332de454/5d42b515-b344-4282-ba33-d3d5cfbdcf02.jpg",
+      "people": [
+        {
+          "name": "Takahashi Noboru",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "thriller"
+        },
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "crime"
+        },
+        {
+          "kind": "theme",
+          "name": "mafia"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "police"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2005
+      },
+      "original": "ja",
+      "languages": [
+        "en"
+      ],
+      "related": [
+        {
+          "ref": "7e0fb43f-9f44-45e3-a6a7-7e290b6a9b24",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "50d2bb79-44ce-4259-b942-dfca307b813d",
+      "title": {
+        "ja-Latn": "Kusozako Boukou Oshii-san",
+        "ja": "クソザコボウコウ押井さん",
+        "en": "Oshii-san's pathetic bladder"
+      },
+      "description": {
+        "en": "The high school freshman Kishino Mamoru was expecting a fateful encounter and he met the pretty girl classmate Oshii Koko, and happened to know her secret. To his surprise, he found out Oshii-san's bladder is super weak...!! To not 'leak' this secret, Kishino Mamoru swore to protect Oshii-san('s bladder).",
+        "ja": "高校一年生の岸野守は、学年一の美少女でクラスメイトの押井ここと出会いある秘密を知る。押井さんの膀胱は、よわよわでザコザコだったのだ…！！絶対に漏らせぬ秘密を知った守は、何があっても押井さんを守ると約束したのだった。黄金色に輝くドキドキ青ションラブコメ、堂々開幕！！"
+      },
+      "cover": "https://uploads.mangadex.org/covers/50d2bb79-44ce-4259-b942-dfca307b813d/07f920d8-e96e-40cc-859b-6a447ae7793b.jpg",
+      "people": [
+        {
+          "name": "Tsuttsu",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "erotica",
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "vi"
+      ]
+    },
+    {
+      "ref": "7991e715-40ae-4c3e-b0e0-aa8bee90ece7",
+      "title": {
+        "ja-Latn": "Shachou to Sake to Hoshi",
+        "ja": "社長と酒と星",
+        "en": "Me and the Prez, Drinking Under the Stars",
+        "zh-Hans": "社长、酒与群星",
+        "nl": "Baas, Drank en Sterren",
+        "fr": "La présidente, l’alcool et les étoiles",
+        "id": "Direktur, Sake, dan Bintang",
+        "pt-BR": "A Presidente, o Álcool e as Estrelas",
+        "es-419": "La Presidenta, El Alcohol y Las Estrellas",
+        "uk": "Президент бухло і зорі",
+        "vi": "Chủ tịch, Rượu và Những vì sao sáng"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "The President, Drinking Under the Stars"
+        },
+        {
+          "lang": "en",
+          "text": "Boss, Booze, and Bright Stars"
+        }
+      ],
+      "description": {
+        "en": "After the sudden death of her father, 24-year-old Reina Izutsu finds herself at the helm of the family business, Izutsu Printing. Thrust into the role of company president, the pressure quickly hardens her demeanor—leaving her employees walking on eggshells, especially Kenichi Ishizumi, the stoic 37-year-old senior supervisor. One night, overwhelmed and tipsy in a quiet park, Reina blurts out, \"That's it! I quit being everyone's boss!\"—completely unaware that the man beside her is her employee. Under the soft glow of the stars, he listens silently... and makes a quiet vow to stand by her side.",
+        "fr": "Reina Izutsu, 24 ans, vient de reprendre la direction de l’imprimerie familiale après la disparition soudaine de son père. Mais endosser ce rôle n’a rien d’évident… et ses employés en font les frais.\n\nKenichi Ishizumi, 37 ans, chef de service discret et loyal, s’inquiète pour elle. Un soir, il la croise par hasard dans un parc. Ivre et à bout de nerfs, Reina explose : “J’en peux plus ! J’arrête d’être présidente !” Sans même réaliser qu’elle parle à un de ses subordonnés, elle se livre entièrement…\n\nSous les étoiles, une promesse silencieuse naît. Kenichi décide de la soutenir, peu importe ce qu’il en coûte.\n\nUne comédie romantique douce-amère, entre patronne déboussolée et employé attentionné, à savourer avec un verre… et un cœur grand ouvert.",
+        "id": "Izutsu Reina (24) baru saja menggantikan posisi ayahnya sebagai direktur Izutsu Printing setelah sang ayah tiba-tiba meninggal. Ishizumi Kenichi (37), seorang chief/kepala divisi di perusahaan itu, mulai khawatir melihat Reina yang belakangan terlalu keras sama staf karena dia masih berjuang menyesuaikan diri dan mengisi posisi besar yang ditinggalkan ayahnya.\n\nSuatu malam, Ishizumi secara nggak sengaja ketemu Reina di taman. Dia lagi mabuk berat dan frustrasi, sampai teriak, “Aku udah nggak tahan lagi! Aku mau berhenti jadi bos!” saking tipsy-nya, Reina bahkan nggak sadar kalau dia lagi ngomong sama bawahannya. Tapi justru di momen itu, dia menurunkan temboknya. Di bawah langit malam, Ishizumi diam-diam bertekad untuk terus mendukung Reina sebisanya.",
+        "ja": "亡くなった先代社長の父の後を継いで、印刷会社・井筒印刷の若社長になった井筒玲奈（２４）。係長の石墨憲一（３７）は気を張るあまり社員達にキツくなりがちな玲奈を心配するが、夜の公園で酒を呷りながら「もう無理！社長やめる」と弱音を吐く彼女と接する。そして、泥酔のあまり部下の自分と気づかれないまま、彼女を支えようと星空の下で誓う…。KOWAI！？KAWAII！！",
+        "nl": "Reina Izutsu (24) staat plots aan het roer van Izutsu Printing na het onverwachte overlijden van haar vader. Vastbesloten om zijn nalatenschap voort te zetten, zet ze zich keihard in, misschien wel té hard. Haar strenge houding zorgt voor spanningen binnen het bedrijf, iets waar Kenichi Ishizumi (37), afdelingshoofd en trouwe werknemer, zich zorgen over maakt.\n\nOp een avond treft hij Reina dronken en gefrustreerd in het park. “Ik stop ermee, ik wil geen president meer zijn!” roept ze uit, zich niet eens bewust van zijn aanwezigheid als ondergeschikte. In dat kwetsbare moment ziet Ishizumi een andere kant van haar, en onder de sterren besluit hij haar vanaf dat moment onvoorwaardelijk te steunen.",
+        "vi": "Sau cái chết đột ngột của cha, Reina Izutsu, 24 tuổi, bất đắc dĩ phải tiếp quản công việc kinh doanh gia đình — công ty in ấn Izutsu. Bị đẩy vào vị trí chủ tịch, áp lực nặng nề nhanh chóng khiến tính cách cô trở nên cứng rắn, khiến nhân viên phải “đi trên băng mỏng”, đặc biệt là Kenichi Ishizumi, giám sát viên kỳ cựu 37 tuổi, trầm tính và ít nói.\n\nMột đêm nọ, trong công viên vắng lặng, khi đã chếnh choáng men say, Reina buột miệng:\n“Thế là hết! Tôi không làm sếp của mọi người nữa!”\n— hoàn toàn không hay biết rằng người đàn ông ngồi cạnh chính là cấp dưới của mình.\n\nDưới ánh sao dịu nhẹ, anh lặng lẽ lắng nghe… và thầm hứa sẽ ở bên cô.",
+        "pt-BR": "Reina Izutsu (24) acaba de assumir a presidência da Izutsu Printing após o falecimento repentino de seu pai. Kenichi Ishizumi (37), chefe de seção da empresa, preocupa-se com Reina, que tem sido um pouco dura demais com a equipe enquanto luta para substituir o pai. Certa noite, ele a encontra em um parque, bêbado e frustrado, e grita: \"Não aguento mais! Desisto de ser presidente!\". Embriagada demais para sequer reconhecê-lo como seu subordinado, Reina baixa a guarda e, sob as estrelas, Ishizumi jura discretamente apoiá-la no que puder."
+      },
+      "cover": "https://uploads.mangadex.org/covers/7991e715-40ae-4c3e-b0e0-aa8bee90ece7/c74183fa-aaa3-4009-9ca0-2532b7d84652.jpg",
+      "people": [
+        {
+          "name": "Zurikishi",
           "roles": [
             "story",
             "art"
@@ -1300,66 +1176,59 @@
         }
       ],
       "category": "manga",
-      "rating": "safe",
-      "status": "completed",
+      "rating": "suggestive",
+      "status": "ongoing",
       "years": {
-        "start": 2020
+        "start": 2025
       },
       "original": "ja",
+      "languages": [
+        "vi",
+        "en",
+        "id",
+        "pt-BR",
+        "uk",
+        "fr",
+        "es-419",
+        "zh-Hans",
+        "ru",
+        "nl"
+      ],
       "related": [
         {
-          "ref": "5a291082-4081-4d0e-bfd0-a97de40da36a",
-          "relation": "prequel"
-        },
-        {
-          "ref": "9417ab7d-b231-4481-8279-34a873cc820f",
+          "ref": "f654255b-a884-4141-a568-c94561da31b6",
           "relation": "other"
         }
       ]
     },
     {
-      "ref": "89bdd0d8-d21a-41b0-82e7-eb48f02d7213",
+      "ref": "bfed99f9-0f35-4173-bc04-f625d340d3f7",
       "title": {
-        "ja-Latn": "Rare Monster? Sore, Tada no Gaichuu desu yo ~Shiranumani Dungeon-ka Shita Jitaku de no Nichijou Seikatsu ga Haishinsarete Bazuttan desu ga~",
-        "ja": "レアモンスター？それ、ただの害虫ですよ～知らぬ間にダンジョン化した自宅での日常生活が配信されてバズったんですが～",
-        "en": "My House Turned into a Dungeon and My Pest Control Streams Went Viral"
+        "ja-Latn": "Majo to Kyurasu",
+        "ja": "魔女とくゅらす",
+        "en": "Witches and Cigarettes",
+        "pt-BR": "Bruxas e Cigarros",
+        "ru": "Ведьма и дымное житие",
+        "es": "Brujas y Cigarros",
+        "vi": "Phù thủy phê pha"
       },
       "description": {
-        "en": "Yuto, a high schooler, gets a new drone and decides to test it out by recording himself swatting centipedes in his kitchen. Little does he know, his house has mysteriously turned into a dungeon, and those \"pests\" are actually rare monsters! Due to a drone setting mishap, his video gets streamed globally, causing quite a stir.\n\nThe dungeon's magic brings the drone to life, giving it consciousness and a name: Kuro. To prevent an all-out war over Yuto, a team from the Dungeon Corporation sets up shop next door. Meanwhile, Yuto remains completely unaware of the commotion he's caused and keeps up his daily bug-squashing routine.",
-        "ja": "父親の趣味で山奥の古い家で独り暮らしをして、毎日二時間かけて高校まで自転車通学をするユウト。しかし彼には、自分自身が気づいていない秘密があった。なんと、ユウトの家は知らぬ間にダンジョン化していて、台所に出てくる虫は実はレアモンスターだったのだ。そんなユウトは友人のすすめで動画配信することとなる。ところが、明らかに異常なその日常生活の動画は、彼の知らない場所であっという間にバズってしまい……。"
+        "en": "Long ago, the talented witch Shien hid her apprentice Tama from the witch hunts and then disappeared. Hundreds of years later, the two finally reunite in modern-day Japan! However, Shien is no longer the same; a \"downer witch\" is sitting by the window, smoking a cigarette...!",
+        "ja": "遥か昔、街で薬屋を営んでいた魔女シエンとその見習いタマ。二人は突然、「魔女狩り」によって引き裂かれてしまう――。それから数百年もの間、タマは師匠を探し続け、ついに現代の日本で再会を果たす。だが、そこにいたのは窓辺で煙草を燻らす“ダウナーな魔女”だった…！？",
+        "ru": "Давным-давно, гениальная ведьма Сиэн уберегла свою ученицу Таму от охоты на ведьм, а затем исчезла. Сотни лет спустя они наконец воссоединились в современной Японии! Но от прежней Сиэн ничего не осталось — у окна сидит депрессивная ведьма, покуривающая сигарету! Комедия о распутных буднях целеустремлённой Тамы и апатичной Сиэн!",
+        "pt-BR": "Há muito tempo, a talentosa bruxa Shien escondeu sua aprendiz Tama da caça às bruxas e desapareceu. Centenas de anos depois, as duas finalmente se reencontram no Japão moderno! No entanto, Shien não é mais a mesma; uma \"bruxa deprimida\" está sentada perto da janela, fumando um cigarro...! Uma história cômica de uma Tama diligente e um Shien letárgico se desenrola enquanto eles navegam por suas vidas depravadas!"
       },
-      "cover": "https://uploads.mangadex.org/covers/89bdd0d8-d21a-41b0-82e7-eb48f02d7213/a87d00d4-fea5-4a8b-a9a8-5dbd193498d9.jpg",
+      "cover": "https://uploads.mangadex.org/covers/bfed99f9-0f35-4173-bc04-f625d340d3f7/5994f752-bd86-4070-8202-e5dae7bd425f.jpg",
       "people": [
         {
-          "name": "Otete Ponta",
+          "name": "Shibata Kouhei",
           "roles": [
-            "story"
-          ]
-        },
-        {
-          "name": "chippi",
-          "roles": [
+            "story",
             "art"
           ]
         }
       ],
       "tags": [
-        {
-          "kind": "genre",
-          "name": "sci-fi"
-        },
-        {
-          "kind": "theme",
-          "name": "monsters"
-        },
-        {
-          "kind": "genre",
-          "name": "action"
-        },
-        {
-          "kind": "theme",
-          "name": "ghosts"
-        },
         {
           "kind": "genre",
           "name": "comedy"
@@ -1370,23 +1239,23 @@
         },
         {
           "kind": "genre",
-          "name": "drama"
+          "name": "girls' love"
         },
         {
-          "kind": "theme",
-          "name": "school life"
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
         },
         {
           "kind": "genre",
           "name": "fantasy"
         },
         {
-          "kind": "theme",
-          "name": "monster girls"
-        },
-        {
-          "kind": "format",
-          "name": "adaptation"
+          "kind": "genre",
+          "name": "slice of life"
         },
         {
           "kind": "demographic",
@@ -1394,43 +1263,329 @@
         }
       ],
       "category": "manga",
-      "rating": "safe",
+      "rating": "suggestive",
       "status": "ongoing",
       "years": {
-        "start": 2024
+        "start": 2025
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "ru",
+        "en",
+        "vi",
+        "pt-BR",
+        "th",
+        "id",
+        "fr"
+      ]
     },
     {
-      "ref": "d422ddc8-eea3-4b0a-82a4-291bbd8c9285",
+      "ref": "6ad54367-4165-43ed-9a7d-71179c520180",
       "title": {
-        "ja-Latn": "Shiunji-ke no Kodomotachi",
-        "ja": "紫雲寺家の子供たち",
-        "en": "The Children of Shiunji Family",
-        "ar": "أبناء عائلة شيونجي",
-        "id": "Bani Shiunji",
-        "pt-BR": "Os Filhos da Família Shiunji",
-        "ru": "Дети семьи Сиундзи",
-        "vi": "Những đứa trẻ nhà Shiunji"
+        "ja-Latn": "Yani Neko",
+        "ja": "ヤニねこ",
+        "en": "Chainsmoker Cat",
+        "vi": "Cô Mèo Nghiện Thuốc"
       },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Tar Cat"
+        }
+      ],
       "description": {
-        "ar": "قصر فاخر في أفضل مكان بطوكيو. يعيشُ سبعة أشقاء من عائلة شيونجي، وجميعهم جميلونَ للغاية. ونرى مغامرة أراتا العائلية بين صراع إيجاد الذات والوصول إلى أهدافهِ كونهُ الابن الأكبر للعائلة",
-        "en": "The love between brother and sister. The love between man and woman. That which is most forbidden is most unyielding. The two sons and five daughters of the Shiunji family shine like brilliant gems, each with intelligence and beauty in equal measure. And with the pedigree of their wealthy father behind them, how could they not be the talk of the town? Eldest son Arata has spent his life being tossed around by the whims of his colorful sisters, yet a little teasing won't stop him from valuing his family over anything and anyone else. But when his youngest sister turns fifteen, their father reveals a long-hidden secret of the Shiunji \"siblings\" and knocks Arata's world off its axis...",
-        "ja": "世田谷の豪邸に住む紫雲寺家の７人兄弟姉妹は、才色兼備で巷でもその名を轟かせている。長男の新は、個性の強い５人の姉妹に振り回されながらも家族を大切にして過ごしてきた。しかし、末の妹の誕生日会で父親から驚きの事実を告げられ、兄弟姉妹の運命は一変する―！？",
-        "pt-BR": "Os dois filhos e cinco filhas da família Shiunji brilham como jóias reluzentes, cada um com inteligência e beleza em igual medida. E com o suporte de seu pai rico, como eles poderiam não ser o assunto da cidade? O filho mais velho, Arata, passou a vida sendo importunado pelos caprichos de suas irmãs, mas um pouco de provocação não o impedirá de valorizar sua família acima de tudo. Porém, quando sua irmã mais nova completa quinze anos, seu pai revela um segredo há muito escondido dos “irmãos” Shiunji: eles não são parentes de sangue. Essa revelação chocante promete tirar o mundo de Arata de seu eixo..."
+        "en": "Yani Neko: catgirl, chainsmoker, menace to her own wellbeing.\n\nShe can’t hold a job. She can’t make rent. She can’t get through a conversation without lighting up. Every attempt to quit collapses within the hour, usually in front of witnesses.\n\nFortunately, she lives in an apartment block full of beastfolk who are all, in their own ways, doing just as badly — and a younger sister determined to keep her alive out of sheer stubbornness.\n\nShort, filthy, and occasionally sweeter than it has any right to be. Will Yani ever get her life together? Probably not. Come watch anyway.\n\nAdditional Links:\n- Official X",
+        "ja": "マナーやモラルなんて関係ねえ！クズねこの送るヤニまみれでお下品な日常をご覧ください。一応、妹とか普通にかわいいキャラもでてくるから！単行本でしか見れない貴重な喫煙シーンとかたぶん描くんで、予約してくれたらありがてーにゃ（笑）",
+        "es-419": "Bienvenido al apartamento de Yani. Por favor, no prestes atención al olor. Yani es una chica gato con un hábito de fumar terriblemente fuerte. Cada vez que intenta dejarlo, se vuelve débil ante la ansiedad y termina cediendo casi al instante. Atrasada con la renta e incapaz de mantener un trabajo estable, sus amigos y su hermana se unen para ayudarla. Pero cuando empieza a usar su propia orina para apagar los cigarrillos, puede que realmente tengan una tarea difícil por delante. ¿Logrará algún día enderezar su vida o está condenada a vivir para siempre como una desordenada fumadora empedernida?"
       },
-      "cover": "https://uploads.mangadex.org/covers/d422ddc8-eea3-4b0a-82a4-291bbd8c9285/7d10c230-104b-4550-b850-43ab520c1125.jpg",
+      "cover": "https://uploads.mangadex.org/covers/6ad54367-4165-43ed-9a7d-71179c520180/d3829876-7208-4945-832d-daf09a7661b3.jpg",
       "people": [
         {
-          "name": "Miyajima Reiji",
+          "name": "Nyan Nyan Factory",
           "roles": [
             "story",
             "art"
           ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "psychological"
         },
         {
-          "name": "Yukino Reiji",
+          "kind": "theme",
+          "name": "animals"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "es-419",
+        "vi",
+        "es",
+        "id",
+        "pt-BR"
+      ]
+    },
+    {
+      "ref": "50fe4f79-8c94-4052-bf66-2cf87f8efd34",
+      "title": {
+        "en": "Lupin III",
+        "ja-Latn": "Lupin Sansei",
+        "ja": "ルパン三世"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Lupin the 3rd"
+        },
+        {
+          "lang": "en",
+          "text": "Lupin the Third"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Rupan Sansei"
+        }
+      ],
+      "description": {
+        "en": "Arsène Lupin III is the grandson of the master thief Arsène Lupin. With his cohorts Daisuke Jigen and Goemon Ishikawa XIII and his love interest Fujiko Mine, he pulls off the greatest heists of all time while always escaping the grasp of Inspector Zenigata.",
+        "pt-BR": "Um homem misterioso e um mestre ladino extraordinário, Lupin III vem de uma longa linhagem de bandidos de elite, todos comprometidos em roubar dos ricos e dar a si mesmos. Felizmente, Lupin tende a evitar roubar os virtuosos da sociedade e, em vez disso, tem como alvo alguns personagens bastante obscuros. Claro, ele é parceiro de algumas figuras bastante duvidosas também: Daisuke Jigen é um ex-assassino da máfia com uma postura sombria, sua marca registrada é o fedora preto inclinado escondendo os olhos. Goemon Ishikawa é um espadachim enigmático com conotações de samurai que misteriosamente entra e sai das façanhas de Lupin. Fujiko Mine é o objeto do afeto de Lupin, mas, como ela também é uma ladra, o romance da dupla eventualmente se choca com a competição por grandes alvos. A força policial global, Interpol, e em particular o tenaz Inspetor Zenigata, desejam capturar Lupin e sua gangue. A relação de Zenigata com o mestre ladrão é complicada, caracterizada pelo respeito mútuo misturado com total desdém."
+      },
+      "cover": "https://uploads.mangadex.org/covers/50fe4f79-8c94-4052-bf66-2cf87f8efd34/ba366b92-0b77-44dc-b04d-b00a4daa9fe8.jpg",
+      "people": [
+        {
+          "name": "Monkey Punch",
           "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "thriller"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "crime"
+        },
+        {
+          "kind": "theme",
+          "name": "survival"
+        },
+        {
+          "kind": "theme",
+          "name": "samurai"
+        },
+        {
+          "kind": "theme",
+          "name": "mafia"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "tag",
+          "name": "sexual violence"
+        },
+        {
+          "kind": "theme",
+          "name": "military"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "police"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 1967
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "pt-BR",
+        "es",
+        "zh-Hant"
+      ],
+      "related": [
+        {
+          "ref": "01b5e33d-ee0c-4f39-8836-34a4c7b05aa9",
+          "relation": "other"
+        },
+        {
+          "ref": "2b5e22c0-25af-49e8-8de6-6630823aea9d",
+          "relation": "other"
+        },
+        {
+          "ref": "3458e951-e513-4478-8e7c-92e03cee6c74",
+          "relation": "other"
+        },
+        {
+          "ref": "38909ac5-29d7-4f59-9ee5-0fcae13d8f49",
+          "relation": "other"
+        },
+        {
+          "ref": "3c355cfa-d8a9-495c-a50b-8729102ab2b7",
+          "relation": "sequel"
+        },
+        {
+          "ref": "55aef9f2-5ff5-4443-8de8-a254fa41812c",
+          "relation": "other"
+        },
+        {
+          "ref": "661cf514-80c6-4fa4-a983-dbc96aa4cf5b",
+          "relation": "other"
+        },
+        {
+          "ref": "752d0e99-5d24-4344-94d8-3a6741448ebd",
+          "relation": "other"
+        },
+        {
+          "ref": "775979ab-feb9-4f86-a574-3492efb995f4",
+          "relation": "other"
+        },
+        {
+          "ref": "78f825f6-f695-49e9-ad43-4bf32484b0cc",
+          "relation": "other"
+        },
+        {
+          "ref": "78f825f6-f695-49e9-ad43-4bf32484b0cc",
+          "relation": "other"
+        },
+        {
+          "ref": "8d982591-4ebb-4a48-8e6c-aca543661e06",
+          "relation": "other"
+        },
+        {
+          "ref": "a396a4d0-1bb3-44c2-89af-5a11ea7990a3",
+          "relation": "other"
+        },
+        {
+          "ref": "a77f7677-16d7-4fbc-ab0a-f48bb5021ffe",
+          "relation": "other"
+        },
+        {
+          "ref": "a77f7677-16d7-4fbc-ab0a-f48bb5021ffe",
+          "relation": "other"
+        },
+        {
+          "ref": "a7ffc606-6881-4053-ae64-78deae1bc5e8",
+          "relation": "other"
+        },
+        {
+          "ref": "a8a7ce79-d5ca-496d-9b40-c45337fbea68",
+          "relation": "other"
+        },
+        {
+          "ref": "c6e7376a-ed62-4d8a-b521-03e0accc8784",
+          "relation": "other"
+        },
+        {
+          "ref": "c9f79494-ffbb-4761-9157-e8267f8bb12c",
+          "relation": "other"
+        },
+        {
+          "ref": "ca680e09-960f-48f7-9a33-e9fe706157f0",
+          "relation": "other"
+        },
+        {
+          "ref": "cd1c02e5-5ce8-4b08-85b8-0128a1b628c0",
+          "relation": "other"
+        },
+        {
+          "ref": "d0b7086b-7aa6-4a51-b7af-1abfed7d5ebb",
+          "relation": "other"
+        },
+        {
+          "ref": "dec6e91d-ec91-4f08-8971-1e751308dd11",
+          "relation": "other"
+        },
+        {
+          "ref": "e698f41d-f116-4a36-8536-3a728f26885c",
+          "relation": "other"
+        },
+        {
+          "ref": "f6a05e89-6c91-4016-b85a-9315eee8176a",
+          "relation": "other"
+        },
+        {
+          "ref": "fe8a74e6-e0a7-4340-97cf-d78beaa21084",
+          "relation": "other"
+        },
+        {
+          "ref": "fe8a74e6-e0a7-4340-97cf-d78beaa21084",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "1bb7932c-ca3f-4827-9513-44bd9f0a75e9",
+      "title": {
+        "ja-Latn": "Darashinai desu, Hotta-sensei!",
+        "ja": "だらしないです 堀田先生！",
+        "en": "You're So Sloppy, Hotta-sensei",
+        "vi": "Cô Luộm Thuộm Quá Đấy, Hotta-Sensei!"
+      },
+      "description": {
+        "en": "Makoto Kuribayashi is your typical high schooler with a not-so-typical after-school gig as a housekeeper. His latest client? None other than his school’s most popular teacher, the gorgeous Rumiko Hotta. But Hotta-sensei is hiding a dirty little secret: she's a total slob, the polar opposite of her flawless public image! Now, Makoto's got the unenviable task of cleaning up after her mess.",
+        "ja": "ごくごく普通の高校生・栗林誠。家事代行のアルバイトの依頼先へ向かった先は、全校生徒の憧れの的、堀田留美子先生の家だった――！だけどどうやら、いつもの完璧な先生とは様子が違うようで…？夢と希望と…ちょっぴり現実？",
+        "vi": "Một học sinh trung học bình thường bỗng trở thành \"osin\" cho giáo viên được yêu thích nhất trường, nhưng lại là một con người khác hẳn khi ở nhà."
+      },
+      "cover": "https://uploads.mangadex.org/covers/1bb7932c-ca3f-4827-9513-44bd9f0a75e9/0b41191a-6fc5-4377-a6ac-01f868954cdb.jpg",
+      "people": [
+        {
+          "name": "Nakada Mao",
+          "roles": [
+            "story",
             "art"
           ]
         }
@@ -1443,18 +1598,6 @@
         {
           "kind": "genre",
           "name": "comedy"
-        },
-        {
-          "kind": "tag",
-          "name": "sexual violence"
-        },
-        {
-          "kind": "theme",
-          "name": "harem"
-        },
-        {
-          "kind": "genre",
-          "name": "drama"
         },
         {
           "kind": "theme",
@@ -1471,11 +1614,17 @@
       ],
       "category": "manga",
       "rating": "suggestive",
-      "status": "ongoing",
+      "status": "completed",
       "years": {
         "start": 2022
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "vi",
+        "fr",
+        "en",
+        "ru"
+      ]
     }
   ],
   "next": 20

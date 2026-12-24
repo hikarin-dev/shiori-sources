@@ -14,7 +14,7 @@
         "chapters": 1202
       },
       "stats": {
-        "score": 9.68,
+        "score": 9.69,
         "rank": 2
       }
     },
@@ -32,7 +32,7 @@
         "chapters": 372
       },
       "stats": {
-        "score": 9.57,
+        "score": 9.56,
         "rank": 4
       }
     },
@@ -68,8 +68,8 @@
         "chapters": 271
       },
       "stats": {
-        "score": 9.02,
-        "rank": 22
+        "score": 8.99,
+        "rank": 19
       }
     },
     {
@@ -87,7 +87,7 @@
       },
       "stats": {
         "score": 9.45,
-        "rank": 17
+        "rank": 18
       }
     },
     {
@@ -105,25 +105,7 @@
       },
       "stats": {
         "score": 9.69,
-        "rank": 26
-      }
-    },
-    {
-      "ref": "m2vv",
-      "title": "Berserk",
-      "cover": "https://s.mfcdn.nl/images/poster/8/c3/8c3bee3254b8e430e4047440b3eca4fd@300.webp",
-      "category": "manga",
-      "rating": "erotica",
-      "status": "ongoing",
-      "years": {
-        "start": 1989
-      },
-      "counts": {
-        "chapters": 386
-      },
-      "stats": {
-        "score": 9.84,
-        "rank": 45
+        "rank": 25
       }
     },
     {
@@ -142,6 +124,24 @@
       "stats": {
         "score": 9.6,
         "rank": 9
+      }
+    },
+    {
+      "ref": "m2vv",
+      "title": "Berserk",
+      "cover": "https://s.mfcdn.nl/images/poster/8/c3/8c3bee3254b8e430e4047440b3eca4fd@300.webp",
+      "category": "manga",
+      "rating": "erotica",
+      "status": "ongoing",
+      "years": {
+        "start": 1989
+      },
+      "counts": {
+        "chapters": 386
+      },
+      "stats": {
+        "score": 9.84,
+        "rank": 46
       }
     },
     {
@@ -176,8 +176,8 @@
         "chapters": 232
       },
       "stats": {
-        "score": 8.95,
-        "rank": 50
+        "score": 8.96,
+        "rank": 49
       }
     },
     {
@@ -195,7 +195,7 @@
       },
       "stats": {
         "score": 9.26,
-        "rank": 55
+        "rank": 58
       }
     },
     {
@@ -209,7 +209,7 @@
         "start": 2018
       },
       "counts": {
-        "chapters": 431
+        "chapters": 432
       },
       "stats": {
         "score": 9.71,
@@ -227,10 +227,10 @@
         "start": 2020
       },
       "counts": {
-        "chapters": 320
+        "chapters": 321
       },
       "stats": {
-        "score": 9.76,
+        "score": 9.75,
         "rank": 6
       }
     },
@@ -248,7 +248,7 @@
         "chapters": 176
       },
       "stats": {
-        "score": 7.69,
+        "score": 7.67,
         "rank": 3
       }
     },
@@ -266,7 +266,7 @@
         "chapters": 392
       },
       "stats": {
-        "score": 9.43,
+        "score": 9.42,
         "rank": 7
       }
     },
@@ -284,8 +284,8 @@
         "chapters": 189
       },
       "stats": {
-        "score": 9.4,
-        "rank": 31
+        "score": 9.38,
+        "rank": 30
       }
     },
     {
@@ -302,26 +302,8 @@
         "chapters": 410
       },
       "stats": {
-        "score": 9.7,
+        "score": 9.69,
         "rank": 10
-      }
-    },
-    {
-      "ref": "3r5x9",
-      "title": "Dandadan",
-      "cover": "https://s.mfcdn.nl/images/poster/1/86/186049ac54f97a8aaf0eb16857e998ae@300.webp",
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "ongoing",
-      "years": {
-        "start": 2021
-      },
-      "counts": {
-        "chapters": 256
-      },
-      "stats": {
-        "score": 9.39,
-        "rank": 57
       }
     },
     {
@@ -343,6 +325,24 @@
       }
     },
     {
+      "ref": "3r5x9",
+      "title": "Dandadan",
+      "cover": "https://s.mfcdn.nl/images/poster/1/86/186049ac54f97a8aaf0eb16857e998ae@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2021
+      },
+      "counts": {
+        "chapters": 256
+      },
+      "stats": {
+        "score": 9.39,
+        "rank": 59
+      }
+    },
+    {
       "ref": "qk47j",
       "title": "Rebirth of the Ultimate Master",
       "cover": "https://s.mfcdn.nl/images/poster/2/60/260ca97e603ebb041b573d09e2243f74@300.webp",
@@ -356,8 +356,8 @@
         "chapters": 594
       },
       "stats": {
-        "score": 9.44,
-        "rank": 21
+        "score": 9.45,
+        "rank": 23
       }
     },
     {
@@ -374,8 +374,8 @@
         "chapters": 639
       },
       "stats": {
-        "score": 9.47,
-        "rank": 32
+        "score": 9.45,
+        "rank": 33
       }
     },
     {
@@ -392,8 +392,8 @@
         "chapters": 343
       },
       "stats": {
-        "score": 8.94,
-        "rank": 20
+        "score": 8.93,
+        "rank": 21
       }
     },
     {
@@ -407,11 +407,11 @@
         "start": 2020
       },
       "counts": {
-        "chapters": 290
+        "chapters": 291
       },
       "stats": {
-        "score": 9.75,
-        "rank": 18
+        "score": 9.74,
+        "rank": 17
       }
     },
     {
@@ -425,11 +425,11 @@
         "start": 2017
       },
       "counts": {
-        "chapters": 470
+        "chapters": 471
       },
       "stats": {
         "score": 9.69,
-        "rank": 53
+        "rank": 54
       }
     },
     {
@@ -446,8 +446,8 @@
         "chapters": 143
       },
       "stats": {
-        "score": 9.63,
-        "rank": 28
+        "score": 9.64,
+        "rank": 24
       }
     },
     {
@@ -464,8 +464,8 @@
         "chapters": 225
       },
       "stats": {
-        "score": 9.45,
-        "rank": 37
+        "score": 9.46,
+        "rank": 44
       }
     },
     {
@@ -483,7 +483,7 @@
       },
       "stats": {
         "score": 9.06,
-        "rank": 61
+        "rank": 67
       }
     },
     {
@@ -497,7 +497,7 @@
         "start": 2022
       },
       "counts": {
-        "chapters": 232
+        "chapters": 233
       },
       "stats": {
         "score": 9.58,
@@ -518,8 +518,8 @@
         "chapters": 1515
       },
       "stats": {
-        "score": 9.64,
-        "rank": 39
+        "score": 9.65,
+        "rank": 40
       }
     },
     {
@@ -533,11 +533,11 @@
         "start": 2015
       },
       "counts": {
-        "chapters": 148
+        "chapters": 149
       },
       "stats": {
-        "score": 9.65,
-        "rank": 166
+        "score": 9.66,
+        "rank": 165
       }
     }
   ],

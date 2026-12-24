@@ -14,26 +14,8 @@
         "chapters": 353
       },
       "stats": {
-        "score": 9.17,
+        "score": 9.16,
         "rank": 1
-      }
-    },
-    {
-      "ref": "dkw",
-      "title": "One Piece",
-      "cover": "https://s.mfcdn.nl/images/poster/1/69/169ec28da56827dee7912155a336cf21@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 1997
-      },
-      "counts": {
-        "chapters": 1202
-      },
-      "stats": {
-        "score": 9.68,
-        "rank": 2
       }
     },
     {
@@ -55,6 +37,24 @@
       }
     },
     {
+      "ref": "dkw",
+      "title": "One Piece",
+      "cover": "https://s.mfcdn.nl/images/poster/1/69/169ec28da56827dee7912155a336cf21@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 1997
+      },
+      "counts": {
+        "chapters": 1202
+      },
+      "stats": {
+        "score": 9.69,
+        "rank": 2
+      }
+    },
+    {
       "ref": "kw9j9",
       "title": "Blue Lock",
       "cover": "https://s.mfcdn.nl/images/poster/d/13/d1390b24bbcc0e54df50872e02283abf@300.webp",
@@ -68,7 +68,7 @@
         "chapters": 372
       },
       "stats": {
-        "score": 9.57,
+        "score": 9.56,
         "rank": 4
       }
     },
@@ -86,62 +86,8 @@
         "chapters": 176
       },
       "stats": {
-        "score": 7.69,
+        "score": 7.67,
         "rank": 3
-      }
-    },
-    {
-      "ref": "418lo",
-      "title": "Infinite Evolution Starting from Zero",
-      "cover": "https://s.mfcdn.nl/images/poster/a/1c/a1cabad5610b82b7b954556915b31072@300.webp",
-      "category": "manhua",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2025
-      },
-      "counts": {
-        "chapters": 153
-      },
-      "stats": {
-        "score": 7.16,
-        "rank": 38
-      }
-    },
-    {
-      "ref": "pp4",
-      "title": "Black Clover",
-      "cover": "https://s.mfcdn.nl/images/poster/2/30/230716eed657067515647d3dc1795a8f@300.webp",
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "completed",
-      "years": {
-        "start": 2015
-      },
-      "counts": {
-        "chapters": 392
-      },
-      "stats": {
-        "score": 9.43,
-        "rank": 7
-      }
-    },
-    {
-      "ref": "5k9q",
-      "title": "Omniscient Reader",
-      "cover": "https://s.mfcdn.nl/images/poster/0/cc/0cc1ccc38fc9dc890f54806c4f1a6ac5@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2020
-      },
-      "counts": {
-        "chapters": 320
-      },
-      "stats": {
-        "score": 9.76,
-        "rank": 6
       }
     },
     {
@@ -158,8 +104,62 @@
         "chapters": 410
       },
       "stats": {
-        "score": 9.7,
+        "score": 9.69,
         "rank": 10
+      }
+    },
+    {
+      "ref": "418lo",
+      "title": "Infinite Evolution Starting from Zero",
+      "cover": "https://s.mfcdn.nl/images/poster/a/1c/a1cabad5610b82b7b954556915b31072@300.webp",
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 251
+      },
+      "stats": {
+        "score": 6.62,
+        "rank": 27
+      }
+    },
+    {
+      "ref": "pp4",
+      "title": "Black Clover",
+      "cover": "https://s.mfcdn.nl/images/poster/2/30/230716eed657067515647d3dc1795a8f@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2015
+      },
+      "counts": {
+        "chapters": 392
+      },
+      "stats": {
+        "score": 9.42,
+        "rank": 7
+      }
+    },
+    {
+      "ref": "5k9q",
+      "title": "Omniscient Reader",
+      "cover": "https://s.mfcdn.nl/images/poster/0/cc/0cc1ccc38fc9dc890f54806c4f1a6ac5@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2020
+      },
+      "counts": {
+        "chapters": 321
+      },
+      "stats": {
+        "score": 9.75,
+        "rank": 6
       }
     },
     {
@@ -176,7 +176,7 @@
         "chapters": 323
       },
       "stats": {
-        "score": 8.54,
+        "score": 8.56,
         "rank": 8
       }
     },
@@ -194,7 +194,7 @@
         "chapters": 124
       },
       "stats": {
-        "score": 9.65,
+        "score": 9.61,
         "rank": 12
       }
     },
@@ -209,7 +209,7 @@
         "start": 2022
       },
       "counts": {
-        "chapters": 232
+        "chapters": 233
       },
       "stats": {
         "score": 9.58,
@@ -232,6 +232,42 @@
       "stats": {
         "score": 9.6,
         "rank": 9
+      }
+    },
+    {
+      "ref": "v92q7",
+      "title": "Kagurabachi",
+      "cover": "https://s.mfcdn.nl/images/poster/4/b9/4b913c760078246f88cc4a1de3a3da01@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "counts": {
+        "chapters": 143
+      },
+      "stats": {
+        "score": 9.64,
+        "rank": 24
+      }
+    },
+    {
+      "ref": "rl2vm",
+      "title": "Jujutsu Kaisen",
+      "cover": "https://s.mfcdn.nl/images/poster/e/6b/e6bd60a246010340e233f5e2fbd454ef@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "counts": {
+        "chapters": 271
+      },
+      "stats": {
+        "score": 8.99,
+        "rank": 19
       }
     },
     {
@@ -267,43 +303,43 @@
       },
       "stats": {
         "score": 9.69,
-        "rank": 26
+        "rank": 25
       }
     },
     {
-      "ref": "kwrk4",
-      "title": "Doom Breaker",
-      "cover": "https://s.mfcdn.nl/images/poster/8/68/8688d16eff42af49c19e699f07a458a3@300.webp",
+      "ref": "kkym4",
+      "title": "The Infinite Mage",
+      "cover": "https://s.mfcdn.nl/images/poster/4/94/494d641681e42e5d86625f2c91cc74c3@300.webp",
       "category": "manhwa",
       "rating": "safe",
       "status": "ongoing",
       "years": {
-        "start": 2021
+        "start": 2022
       },
       "counts": {
-        "chapters": 112
+        "chapters": 199
       },
       "stats": {
-        "score": 9.34,
-        "rank": 54
+        "score": 8.97,
+        "rank": 32
       }
     },
     {
-      "ref": "rl2vm",
-      "title": "Jujutsu Kaisen",
-      "cover": "https://s.mfcdn.nl/images/poster/e/6b/e6bd60a246010340e233f5e2fbd454ef@300.webp",
+      "ref": "pj5p9",
+      "title": "Chained Soldier",
+      "cover": "https://s.mfcdn.nl/images/poster/2/d4/2d41ef78fb3212709ad86e769aea2449@300.webp",
       "category": "manga",
       "rating": "suggestive",
-      "status": "completed",
+      "status": "ongoing",
       "years": {
-        "start": 2018
+        "start": 2019
       },
       "counts": {
-        "chapters": 271
+        "chapters": 189
       },
       "stats": {
-        "score": 9.02,
-        "rank": 22
+        "score": 9.38,
+        "rank": 30
       }
     },
     {
@@ -317,11 +353,11 @@
         "start": 2025
       },
       "counts": {
-        "chapters": 101
+        "chapters": 102
       },
       "stats": {
-        "score": 8.57,
-        "rank": 46
+        "score": 8.6,
+        "rank": 39
       }
     },
     {
@@ -339,115 +375,25 @@
       },
       "stats": {
         "score": 9.45,
-        "rank": 17
+        "rank": 18
       }
     },
     {
-      "ref": "v92q7",
-      "title": "Kagurabachi",
-      "cover": "https://s.mfcdn.nl/images/poster/4/b9/4b913c760078246f88cc4a1de3a3da01@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2023
-      },
-      "counts": {
-        "chapters": 143
-      },
-      "stats": {
-        "score": 9.63,
-        "rank": 28
-      }
-    },
-    {
-      "ref": "90vp0",
-      "title": "The Bastard of Swordborne",
-      "cover": "https://s.mfcdn.nl/images/poster/8/dc/8dc9a841ccd6e84b0c79182a9741532c@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "hiatus",
-      "years": {
-        "start": 2024
-      },
-      "counts": {
-        "chapters": 125
-      },
-      "stats": {
-        "score": 9.06,
-        "rank": 25
-      }
-    },
-    {
-      "ref": "pj5p9",
-      "title": "Chained Soldier",
-      "cover": "https://s.mfcdn.nl/images/poster/2/d4/2d41ef78fb3212709ad86e769aea2449@300.webp",
+      "ref": "3r666",
+      "title": "Even the Student Council Has Its Holes!",
+      "cover": "https://s.mfcdn.nl/images/poster/e/6f/e6f0a60349ca534b616b41d8e3c46eae@300.webp",
       "category": "manga",
       "rating": "suggestive",
-      "status": "ongoing",
-      "years": {
-        "start": 2019
-      },
-      "counts": {
-        "chapters": 189
-      },
-      "stats": {
-        "score": 9.4,
-        "rank": 31
-      }
-    },
-    {
-      "ref": "kkym4",
-      "title": "The Infinite Mage",
-      "cover": "https://s.mfcdn.nl/images/poster/4/94/494d641681e42e5d86625f2c91cc74c3@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
       "status": "ongoing",
       "years": {
         "start": 2022
       },
       "counts": {
-        "chapters": 198
+        "chapters": 195
       },
       "stats": {
-        "score": 8.93,
-        "rank": 43
-      }
-    },
-    {
-      "ref": "yjvwx",
-      "title": "She's Likely Aiming for My Older Brother",
-      "cover": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2025
-      },
-      "counts": {
-        "chapters": 42
-      },
-      "stats": {
-        "score": 9.4,
-        "rank": 51
-      }
-    },
-    {
-      "ref": "w5y8k",
-      "title": "The Stellar Swordmaster",
-      "cover": "https://s.mfcdn.nl/images/poster/2/8f/28f7807b563f68706a006918a78be364@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2023
-      },
-      "counts": {
-        "chapters": 150
-      },
-      "stats": {
-        "score": 9.7,
-        "rank": 33
+        "score": 9.48,
+        "rank": 15
       }
     },
     {
@@ -464,26 +410,44 @@
         "chapters": 200
       },
       "stats": {
-        "score": 9.15,
-        "rank": 40
+        "score": 9.17,
+        "rank": 37
       }
     },
     {
-      "ref": "krq9",
-      "title": "SSS-Class Revival Hunter",
-      "cover": "https://s.mfcdn.nl/images/poster/c/79/c796a0df2b1fc68617a5312acaf67487@300.webp",
+      "ref": "kwrk4",
+      "title": "Doom Breaker",
+      "cover": "https://s.mfcdn.nl/images/poster/8/68/8688d16eff42af49c19e699f07a458a3@300.webp",
       "category": "manhwa",
       "rating": "safe",
       "status": "ongoing",
       "years": {
-        "start": 2020
+        "start": 2021
       },
       "counts": {
-        "chapters": 163
+        "chapters": 112
       },
       "stats": {
-        "score": 9.61,
-        "rank": 34
+        "score": 9.33,
+        "rank": 52
+      }
+    },
+    {
+      "ref": "qx0v5",
+      "title": "Eleceed",
+      "cover": "https://s.mfcdn.nl/images/poster/4/06/406bce5d44b4ffac2b1dfdaad2ecbf52@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2018
+      },
+      "counts": {
+        "chapters": 432
+      },
+      "stats": {
+        "score": 9.71,
+        "rank": 14
       }
     },
     {
@@ -497,35 +461,53 @@
         "start": 2020
       },
       "counts": {
-        "chapters": 290
+        "chapters": 291
       },
       "stats": {
-        "score": 9.75,
-        "rank": 18
+        "score": 9.74,
+        "rank": 17
       }
     },
     {
-      "ref": "l33",
-      "title": "Naruto",
-      "cover": "https://s.mfcdn.nl/images/poster/b/4a/b4a08fca65ac3bcbd0fb8e69350b3d16@300.webp",
-      "category": "manga",
+      "ref": "w5y8k",
+      "title": "The Stellar Swordmaster",
+      "cover": "https://s.mfcdn.nl/images/poster/2/8f/28f7807b563f68706a006918a78be364@300.webp",
+      "category": "manhwa",
       "rating": "safe",
-      "status": "completed",
+      "status": "ongoing",
       "years": {
-        "start": 1999
+        "start": 2023
       },
       "counts": {
-        "chapters": 700
+        "chapters": 151
       },
       "stats": {
-        "score": 9.5,
-        "rank": 30
+        "score": 9.72,
+        "rank": 31
       }
     },
     {
-      "ref": "m2y8v",
-      "title": "Nano Machine",
-      "cover": "https://s.mfcdn.nl/images/poster/2/8d/28d5396bf83d0850e9c7ec19ca424446@300.webp",
+      "ref": "90vp0",
+      "title": "The Bastard of Swordborne",
+      "cover": "https://s.mfcdn.nl/images/poster/8/dc/8dc9a841ccd6e84b0c79182a9741532c@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "hiatus",
+      "years": {
+        "start": 2024
+      },
+      "counts": {
+        "chapters": 125
+      },
+      "stats": {
+        "score": 9.07,
+        "rank": 26
+      }
+    },
+    {
+      "ref": "krq9",
+      "title": "SSS-Class Revival Hunter",
+      "cover": "https://s.mfcdn.nl/images/poster/c/79/c796a0df2b1fc68617a5312acaf67487@300.webp",
       "category": "manhwa",
       "rating": "safe",
       "status": "ongoing",
@@ -533,11 +515,29 @@
         "start": 2020
       },
       "counts": {
-        "chapters": 343
+        "chapters": 164
       },
       "stats": {
-        "score": 8.94,
-        "rank": 20
+        "score": 9.59,
+        "rank": 38
+      }
+    },
+    {
+      "ref": "0w5k",
+      "title": "Chainsaw Man",
+      "cover": "https://s.mfcdn.nl/images/poster/0/c1/0c12dc60b14b2f22976d923f38dd61ff@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "counts": {
+        "chapters": 232
+      },
+      "stats": {
+        "score": 8.96,
+        "rank": 49
       }
     }
   ],

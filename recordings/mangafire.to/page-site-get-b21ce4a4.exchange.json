@@ -1,0 +1,53 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/titles",
+      "params": {
+        "keyword": "firefly wedding",
+        "order": {
+          "created_at": "desc"
+        },
+        "page": 1,
+        "limit": 30
+      }
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": [
+          {
+            "chapter_updated_at": 1796177715,
+            "content_rating": "suggestive",
+            "id": "29rn4",
+            "latest_chapter": 79.6,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@100.webp"
+            },
+            "rank": 35,
+            "rated_avg": 9.32,
+            "slug": "firefly-wedding",
+            "status": "finished",
+            "title": "Firefly Wedding",
+            "type": "manga",
+            "url": "/title/29rn4-firefly-wedding",
+            "year": 2023
+          }
+        ],
+        "meta": {
+          "has_more": false,
+          "limit": 30,
+          "page": 1
+        }
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-24T15:06:20.857Z"
+}

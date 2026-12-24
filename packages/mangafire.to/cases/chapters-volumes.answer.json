@@ -1,0 +1,135 @@
+{
+  "items": [
+    {
+      "ref": "29rn4~v-yr8zm",
+      "kind": "volume",
+      "number": 1,
+      "language": "en",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/d/f9/df985b38bfd75c0aef58d7f0a4025801@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-yr8zm",
+        "number": 1,
+        "language": "en",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-q7wyo",
+      "kind": "volume",
+      "number": 2,
+      "language": "en",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/0/0c/00c978c76791ea3350f3379f21b03934@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-q7wyo",
+        "number": 2,
+        "language": "en",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-1zw7k",
+      "kind": "volume",
+      "number": 3,
+      "language": "en",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/9/6f/96f6d8b2eccdd18452f87129162c94d6@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-1zw7k",
+        "number": 3,
+        "language": "en",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-7z6ew",
+      "kind": "volume",
+      "number": 4,
+      "language": "en",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/1/7e/17eb66092d7492ce974e30e97b5641f1@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-7z6ew",
+        "number": 4,
+        "language": "en",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-v4kv72",
+      "kind": "volume",
+      "number": 5,
+      "language": "en",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/9/b2/9b2873583305deebca8098e8e4b6b821@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-v4kv72",
+        "number": 5,
+        "language": "en",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-5eejg",
+      "kind": "volume",
+      "number": 6,
+      "language": "en",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/9/b4/9b48e9b4cefedcecb5fa0685efe05881@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-5eejg",
+        "number": 6,
+        "language": "en",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-6ykev",
+      "kind": "volume",
+      "number": 7,
+      "language": "en",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/5/9c/59cb5d9d988101bb56ce1660e726f6cb@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-6ykev",
+        "number": 7,
+        "language": "en",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-2gw0o",
+      "kind": "volume",
+      "number": 8,
+      "language": "en",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/c/d9/cd96cff4d71566e1a84b233942265f13@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-2gw0o",
+        "number": 8,
+        "language": "en",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-zgelp",
+      "kind": "volume",
+      "number": 9,
+      "language": "en",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/1/1d/11d443222d9eddfebd84ac3b11a8cb2f@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-zgelp",
+        "number": 9,
+        "language": "en",
+        "kind": "volume"
+      }
+    }
+  ],
+  "next": {
+    "v": true,
+    "l": 1,
+    "p": 1
+  }
+}

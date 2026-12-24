@@ -61,7 +61,10 @@
       "years": {
         "start": 2008
       },
-      "original": "ko"
+      "original": "ko",
+      "languages": [
+        "en"
+      ]
     },
     {
       "ref": "134005d1-1dba-4b64-afce-ea508eaef7aa",
@@ -114,7 +117,15 @@
       "years": {
         "start": 2009
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "es-419",
+        "en",
+        "pt-BR",
+        "pl",
+        "de",
+        "es"
+      ]
     },
     {
       "ref": "8f551a12-20a6-4e69-ae2b-a491268d5c47",
@@ -183,6 +194,14 @@
         "start": 2010
       },
       "original": "ko",
+      "languages": [
+        "en",
+        "fr",
+        "it",
+        "de",
+        "pl",
+        "pt-BR"
+      ],
       "direction": "vertical"
     },
     {
@@ -270,6 +289,13 @@
         "start": 2010
       },
       "original": "ko",
+      "languages": [
+        "fr",
+        "pl",
+        "en",
+        "tr",
+        "es"
+      ],
       "direction": "vertical"
     },
     {
@@ -332,6 +358,10 @@
         "start": 2010
       },
       "original": "ko",
+      "languages": [
+        "pl",
+        "en"
+      ],
       "direction": "vertical"
     },
     {
@@ -477,7 +507,10 @@
       "years": {
         "start": 2008
       },
-      "original": "ko"
+      "original": "ko",
+      "languages": [
+        "en"
+      ]
     },
     {
       "ref": "071d936f-16bc-4470-829d-ebf8b8c58683",
@@ -524,6 +557,9 @@
         "start": 2009
       },
       "original": "ko",
+      "languages": [
+        "en"
+      ],
       "direction": "vertical"
     },
     {
@@ -583,7 +619,13 @@
       "years": {
         "start": 2005
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "pt-BR",
+        "pl",
+        "ru",
+        "en"
+      ]
     },
     {
       "ref": "7a9e7e02-0ac1-4130-b097-4c495e523db0",
@@ -678,6 +720,10 @@
         "start": 2009
       },
       "original": "ko",
+      "languages": [
+        "en",
+        "pt-BR"
+      ],
       "direction": "vertical"
     },
     {
@@ -765,7 +811,17 @@
       "years": {
         "start": 2008
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "fr",
+        "vi",
+        "pt-BR",
+        "es",
+        "pl",
+        "de",
+        "en",
+        "it"
+      ]
     },
     {
       "ref": "c837e3ef-7f09-45b4-b1bf-25b3e15a2ae6",
@@ -841,7 +897,12 @@
       "years": {
         "start": 2010
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "pl",
+        "pt-BR",
+        "en"
+      ]
     },
     {
       "ref": "f9c33607-9180-4ba6-b85c-e4b5faee7192",
@@ -903,6 +964,26 @@
         "start": 2018
       },
       "original": "en",
+      "languages": [
+        "en",
+        "id",
+        "vi",
+        "it",
+        "es-419",
+        "fr",
+        "es",
+        "fa",
+        "la",
+        "pt-BR",
+        "ja",
+        "zh-Hant",
+        "tr",
+        "eu",
+        "ms",
+        "zh-Hans",
+        "pl",
+        "ru"
+      ],
       "related": [
         {
           "ref": "510df40a-7e88-476f-86f1-0203cef38088",
@@ -1023,7 +1104,10 @@
       "years": {
         "start": 2003
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "en"
+      ]
     },
     {
       "ref": "d7ad7bb1-85c0-4077-b839-42a57657a155",
@@ -1083,7 +1167,14 @@
       "years": {
         "start": 2009
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "pl",
+        "en",
+        "it",
+        "uk",
+        "pt-BR"
+      ]
     },
     {
       "ref": "cc70ba46-e0d4-4240-98ba-adb86c82ff6b",
@@ -1156,7 +1247,15 @@
       "years": {
         "start": 2006
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "pt-BR",
+        "en",
+        "pl",
+        "vi",
+        "fr",
+        "id"
+      ]
     },
     {
       "ref": "e5e1f4e2-0346-4238-95e1-9b8148afe7e0",
@@ -1218,7 +1317,14 @@
       "years": {
         "start": 2001
       },
-      "original": "ko"
+      "original": "ko",
+      "languages": [
+        "pl",
+        "pt-BR",
+        "vi",
+        "en",
+        "de"
+      ]
     },
     {
       "ref": "ec113ab6-81a7-4d3e-bae7-c878cf37ca12",
@@ -1285,7 +1391,12 @@
       "years": {
         "start": 2010
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "ru",
+        "pt-BR",
+        "en"
+      ]
     },
     {
       "ref": "fc3ddc3c-9195-472d-b47b-eeb87d8a412b",
@@ -1347,7 +1458,11 @@
       "years": {
         "start": 2000
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "en",
+        "pl"
+      ]
     },
     {
       "ref": "0766a2b9-a857-4e51-9bf1-2c46b19cc41f",
@@ -1398,6 +1513,9 @@
         "start": 2008
       },
       "original": "ko",
+      "languages": [
+        "en"
+      ],
       "direction": "vertical",
       "related": [
         {
@@ -1471,7 +1589,12 @@
       "years": {
         "start": 2009
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "en",
+        "pt-BR",
+        "ru"
+      ]
     }
   ],
   "next": 20

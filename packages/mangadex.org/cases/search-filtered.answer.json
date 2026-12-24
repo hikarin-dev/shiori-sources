@@ -193,6 +193,40 @@
         "start": 2018
       },
       "original": "ko",
+      "languages": [
+        "ka",
+        "ru",
+        "it",
+        "vi",
+        "en",
+        "hu",
+        "lt",
+        "tr",
+        "es-419",
+        "ms",
+        "id",
+        "pt-BR",
+        "hi",
+        "ro",
+        "he",
+        "fr",
+        "fa",
+        "ar",
+        "es",
+        "de",
+        "pl",
+        "nl",
+        "kk",
+        "cs",
+        "sv",
+        "ta",
+        "te",
+        "sr",
+        "fil",
+        "el",
+        "bn",
+        "my"
+      ],
       "direction": "vertical",
       "related": [
         {
@@ -357,6 +391,29 @@
         "start": 2016
       },
       "original": "ja",
+      "languages": [
+        "pt-BR",
+        "id",
+        "vi",
+        "cs",
+        "es-419",
+        "ru",
+        "ar",
+        "fa",
+        "tr",
+        "en",
+        "fr",
+        "pl",
+        "mn",
+        "it",
+        "de",
+        "uk",
+        "ms",
+        "hi",
+        "fil",
+        "hu",
+        "nl"
+      ],
       "related": [
         {
           "ref": "09806089-7a7d-41c3-a9e6-0f53b43d64ef",
@@ -519,6 +576,18 @@
         "start": 2011
       },
       "original": "ja",
+      "languages": [
+        "hu",
+        "id",
+        "es",
+        "pt-BR",
+        "ru",
+        "fr",
+        "tr",
+        "en",
+        "es-419",
+        "ar"
+      ],
       "related": [
         {
           "ref": "4ec3e6b3-18bf-4964-9c87-1f287d3398f4",
@@ -596,6 +665,24 @@
         "start": 2015
       },
       "original": "ja",
+      "languages": [
+        "en",
+        "fr",
+        "pt-BR",
+        "ru",
+        "id",
+        "tr",
+        "es-419",
+        "vi",
+        "ar",
+        "fil",
+        "th",
+        "it",
+        "sr",
+        "pl",
+        "ko",
+        "hi"
+      ],
       "related": [
         {
           "ref": "02f827bd-c817-4e80-b63f-94a44b2eb504",
@@ -920,6 +1007,17 @@
         "start": 2014
       },
       "original": "ja",
+      "languages": [
+        "ru",
+        "es",
+        "uk",
+        "vi",
+        "en",
+        "es-419",
+        "pt-BR",
+        "id",
+        "ar"
+      ],
       "related": [
         {
           "ref": "2b5827e8-0413-4867-95f9-132e66ae094e",
@@ -1107,6 +1205,23 @@
         "start": 2020
       },
       "original": "ja",
+      "languages": [
+        "fr",
+        "es-419",
+        "en",
+        "fa",
+        "pt-BR",
+        "vi",
+        "ru",
+        "id",
+        "tr",
+        "el",
+        "it",
+        "ar",
+        "uk",
+        "th",
+        "cs"
+      ],
       "related": [
         {
           "ref": "07867f55-5614-41fa-87d4-757355b056e3",
@@ -1134,6 +1249,10 @@
         },
         {
           "ref": "ea3fc681-51fd-44d9-a83d-297c4c28e11b",
+          "relation": "other"
+        },
+        {
+          "ref": "ef1fc160-4247-4ee3-a2d4-f8f0e722298b",
           "relation": "other"
         }
       ]
@@ -1249,6 +1368,20 @@
         "start": 2018
       },
       "original": "ko",
+      "languages": [
+        "fr",
+        "it",
+        "es-419",
+        "pt-BR",
+        "en",
+        "ru",
+        "tr",
+        "pl",
+        "id",
+        "hu",
+        "vi",
+        "ar"
+      ],
       "direction": "vertical",
       "related": [
         {
@@ -1388,6 +1521,16 @@
         "start": 2020
       },
       "original": "ko",
+      "languages": [
+        "pt-BR",
+        "en",
+        "ru",
+        "id",
+        "es-419",
+        "it",
+        "pl",
+        "fr"
+      ],
       "direction": "vertical",
       "related": [
         {
@@ -1498,9 +1641,229 @@
         "start": 2019
       },
       "original": "ja",
+      "languages": [
+        "es-419",
+        "en",
+        "fr",
+        "zh-Hant",
+        "vi",
+        "id",
+        "tr",
+        "ru",
+        "es",
+        "pt-BR",
+        "fa",
+        "it",
+        "pl"
+      ],
       "related": [
         {
           "ref": "a7c87cce-0825-482b-af7d-2f5867972fa2",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "14569f2f-f66a-4c67-ac7f-a37823a0fa23",
+      "title": {
+        "ko-Latn": "Agyeogui Ending Jugeumppun",
+        "ko": "악역의 엔딩은 죽음뿐",
+        "en": "Villains Are Destined to Die",
+        "de": "Penelope - Das Böse ist dem Tod geweiht",
+        "fr": "Les antagonistes sont destinées à mourir",
+        "pt": "O único destino dos vilões é a morte",
+        "pt-BR": "A morte é o único final para a vilã",
+        "es": "El único final de la villana es la muerte",
+        "uk": "Єдиний кінець для лиходійки-смерть",
+        "ru": "Единственный конец злодейки - смерть",
+        "fa": "تنها سرانجام شرور، مرگ است",
+        "th": "เป็นตัวร้ายก็ต้องตายเท่านั้น",
+        "ja": "悪役のエンディングは死のみ",
+        "mn": "Хорон санаатны төгсгөл бол зөвхөн үхэл",
+        "tr": "Kötünün Tek Sonu Ölümdür",
+        "zh-Hans": "恋爱手游的男主都很危险",
+        "zh-Hant": "反派角色只有死亡結局",
+        "vi": "Chết là cái kết thúc cho nhân vật phản diện",
+        "id": "Kematian adalah Akhir Sang Antagonis",
+        "fil": "Kamatayan Lang ang Nararapat Para sa Kontrabida",
+        "es-419": "La Muerte es el único final para la Villana",
+        "pl": "Przeznaczeniem złoczyńców jest śmierć"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Death Is the Only Ending for the Villainess"
+        },
+        {
+          "lang": "en",
+          "text": "The Villain's Ending Is Death"
+        },
+        {
+          "lang": "en",
+          "text": "Death Is the Only Ending for the Villain"
+        },
+        {
+          "lang": "fr",
+          "text": "Seule la mort attend la vilaine"
+        },
+        {
+          "lang": "fr",
+          "text": "Seule la mort attend la méchante"
+        },
+        {
+          "lang": "uk",
+          "text": "Для лиходійки лиш одна кінцівка – смерть"
+        },
+        {
+          "lang": "ru",
+          "text": "Единственный исход злодейки - смерть"
+        },
+        {
+          "lang": "ru",
+          "text": "Конец злодейки - смерть"
+        },
+        {
+          "lang": "ru",
+          "text": "Смерть - единственный конец для злодейки"
+        },
+        {
+          "lang": "th",
+          "text": "เกมรักอันตรายของนางร้าย"
+        },
+        {
+          "lang": "zh-Hans",
+          "text": "恶役只有死亡结局"
+        },
+        {
+          "lang": "zh-Hans",
+          "text": "反派角色只有死亡结局"
+        },
+        {
+          "lang": "vi",
+          "text": "Kết cục nhân vật phản diện chỉ có thể là cái chết"
+        },
+        {
+          "lang": "vi",
+          "text": "Kết thúc của nhân vật phản diện là cái chết"
+        },
+        {
+          "lang": "vi",
+          "text": "Phản phái nhân vật chỉ hữu tử vong kết cục"
+        },
+        {
+          "lang": "fr",
+          "text": "Les vilaines doivent mourir"
+        }
+      ],
+      "description": {
+        "ar": "لقد تجسدت كشخصية في لعبة الحريم العكسية التي كنت ألعبها قبل أن أموت، أصبحت بينولوبي إبنة زوجة الدوق إيكارد.لكن الصعوبة يجب أن تكون الأسوأ فكل ما أفعله سيقودني إلى الموت. فأنا الشخصة الشريرة في قصة هذه اللعبة، لذا يجب أن أنال دعم أحد الشخصيات الذكورية الرئيسية من حريم البطلة قبل ظهور الابنة الحقيقية\" لعائلة الدوق شقيقاي الكبيران دائما ما يخوضان قتال معي في كل شيء صغير. و الأمير المتوج المجنون الذي يؤدي طريقه دائمًا إلى موتي. \"أنا أرى البطلة فقط ولا أحد آخر ، وكذلك فارسها الرقيق المخلص . \"لم أكن أعرف مكاني حتى الآن من الآن فصاعدًا ، سأعيش هادئة مثل الفأر ولن أهتم بشيء لكن لماذا يستمر اهتمامهم بي بالازدياد في كل مرة أرسم فيها الحدود ؟!",
+        "cs": "Penelope Eckarthová sa prevtelila do adoptívnej dcéry vojvodu Eckartha a záporáčky z reverzného harému. Problém je v tom, že do hry vstúpila na najťažšiu obtiažnosť a nech urobí čokoľvek, v každom závere ju čaká smrť! Skôr než sa objaví \"skutočná dcéra\" vojvodu Eckartha, musí si vybrať jedného z mužských hrdinov a dosiahnuť šťastný koniec, aby prežila. Dvaja bratia sa s ňou však vždy pohádajú kvôli každej maličkosti, rovnako ako bláznivý korunný princ, ktorého všetky cesty vedú k smrti. Je tu dokonca aj čarodejník, ktorý je do hlavnej hrdinky zamilovaný, a verný otrok rytier! Ale merače priazne hlavných mužských postáv sa akosi zvyšujú, čím viac s nimi prekračuje hranicu! Toto je príbeh o prežití Penelope, ktorá sa ocitla v šialenom reverznom haréme zoznamiek!\n\nOriginal Novel: KakaoPage, Naver Series, RidiBooks\n\nOriginal Webtoon: Daum, KakaoPage\n\nOfficial Translations:\n* English: KManhwa, Radish, Tapas, Tappytoon\n*Tappytoon and Radish are using the Tapas localization.*\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "en": "Penelope Eckart reincarnated as the adopted daughter of Duke Eckart and the villainess of a reverse harem dating sim. The problem is, she entered the game at its hardest difficulty, and no matter what she does, death awaits her at every ending! Before the \"real daughter\" of Duke Eckart appears, she must choose one of the male leads and reach a happy ending in order to survive. But the two brothers always pick a fight with her over every little thing, as well as a crazy crown prince, whose routes all lead to death. There's even a magician who's enamoured with the female lead, and a loyal slave knight! But somehow, the favourability meters of the male leads increase the more she crosses the line with them!\n\nThis is Penelope’s survival story, who’s been dropped in an insane reverse harem dating sim!\n\nSide Stories: TBA\n\nOfficial English Translations: Tappytoon, Pocket Comics, IzePress\n*Tappytoon and Pocket are using the Tapas localization.*",
+        "fr": "Après avoir réussi à fuir son horrible famille, elle pense enfin pouvoir vivre comme elle l’entend. C'est sans compter sur le destin. Tout à coup, la voilà propulsée dans le jeu le plus en vogue du moment. Et elle incarne la méchante de l’histoire, rien que ça! Le problème, c’est qu’elle a déjà fait une multitude de parties en incarnant la vilaine et chacune se concluait par la mort du personnage… Comment va-t-elle pouvoir changer le sort de la diabolique Penelope et éviter le game over?\n\nOriginal Novel: KakaoPage, Naver Series, RidiBooks\n\nOriginal Webtoon: Daum, KakaoPage\n\nOfficial Translations:\n* English: KManhwa, Radish, Tapas, Tappytoon\n*Tappytoon and Radish are using the Tapas localization.*\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "id": "Penelope Eckart adalah tokoh antagonis dalam game dating simulation Princess Love Love Project yang akhir-akhir ini terkenal. Di setiap akhir cerita mode normal, tokoh Penelope selalu berakhir dengan kematian di tangan satu dari 5 tokoh pria. Tiba-tiba saja, seorang gadis Korea masuk ke dalam game itu sebagai Penelope Eckart, anak angkat keluarga Duke yang dibenci dan direndahkan semua orang. Dari pengetahuannya di masa lalu, Penelope tahu bahwa ia akan mati dengan mudah jika ia tidak segera mendapatkan hati dari salah satu tokoh pria. Sayangnya, semua tokoh itu adalah orang yang membenci Penelope dan akan membunuhnya jika dia salah langkah. Pilihannya pun terbatas pada Derrick Eckart si kakak angkat yang dingin, Reynold Eckart si kakak angkat yang sering menghina Penelope, Vinter Berdandi si Marquess yang memiliki banyak rahasia, Iklies si budak yang memiliki kemampuan pedang, atau Callisto Regulus si putra mahkota yang menganggap nyawa orang lain sebagai debu. Reputasi Penelope yang buruk dan status di rumahnya sebagai anak angkat yang diabaikan membuat perjalanan hidupnya makin sulit. Mampukan Penelope mengubah pandangan orang terhadapnya dan bertahan hidup?\n\nOriginal Novel: KakaoPage, Naver Series, RidiBooks\n\nOriginal Webtoon: Daum, KakaoPage\n\nOfficial Translations:\n* English: KManhwa, Radish, Tapas, Tappytoon\n*Tappytoon and Radish are using the Tapas localization.*\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "it": "Dopo essermi addormentata mentre completavo un gioco attualmente di tendenza, mi sono risvegliata come Penelope Eckhart, la figlia adottiva del Duca Eckhart e malvagia del gioco di simulazione a cui stavo giocando! Il problema è che sono finita nella modalità difficile, e qualunque cosa faccia, a ogni ending mi aspetta la morte! Prima che appaia la \"vera figlia\" del Duca Eckhart, per riuscire a sopravvivere devo scegliere uno dei protagonisti maschili e raggiungere un lieto fine. Ma i miei due fratelli litigano sempre con me per ogni cosa, così come il folle principe ereditario, a cui tutte le strade portano alla morte. C'è perfino un mago innamorato della protagonista femminile e un leale cavaliere schiavo!\n\nOriginal Novel: KakaoPage, Naver Series, RidiBooks\n\nOriginal Webtoon: Daum, KakaoPage\n\nOfficial Translations:\n* English: KManhwa, Radish, Tapas, Tappytoon\n*Tappytoon and Radish are using the Tapas localization.*\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "ja": "私は絶対死なない 何としてでも生き延びてみせる\n\n『何度でも繰り返してやる。死以外のエンディングを迎えるまで…』\n\n友達の勧めではじめた乙女ゲーム、公女様のラブラブ・プロジェクト――。\n悪女キャラの『ペネロペ』に感情移入し\nハードモードで死亡エンドを繰り返すも、寝落ち。\nそして目覚めると…私がまさかの『ペネロペ』に――!?\n1度の選択ミスでも即GAME OVER!\nリセット無しのこの世界で、死亡エンドを避けるために奮闘する\nファンタジーコミックス第1巻!!\n\nOriginal Novel: KakaoPage, Naver Series, RidiBooks\n\nOriginal Webtoon: Daum, KakaoPage\n\nOfficial Translations:\n* English: KManhwa, Radish, Tapas, Tappytoon\n*Tappytoon and Radish are using the Tapas localization.*\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "ko": "재벌가의 사생아로 태어나 가족들에게 미움만 받다가 겨우 탈출했는데, 연애 시뮬레이션 게임 속 악역 ‘페넬로페 에카르트’에게 빙의해 버렸다! 진짜 여주인공이 돌아오기 전, 다섯 명의 남자 주인공 중 한 명을 공략하지 못하면… 그녀에게 남은 엔딩은 오직 죽음뿐!\n\n카카오페이지 역하렘 로맨스판타지 웹툰 최다 추천작으로 꼽히는 「악역의 엔딩은 죽음뿐」이 단행본으로 출간되었다. 동명의 인기 소설을 수월 작가의 아름다운 작화로 화려하게 재탄생시킨 작품으로, 연재 시작과 동시에 열렬한 팬덤을 형성하며 나날이 인기를 더해 가고 있다.\n\nOriginal Novel: KakaoPage, Naver Series, RidiBooks\n\nOriginal Webtoon: Daum, KakaoPage\n\nOfficial Translations:\n* English: KManhwa, Radish, Tapas, Tappytoon\n*Tappytoon and Radish are using the Tapas localization.*\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "pt": "Eu vou recomeçar até que o destino dessa vilã… Não seja a morte.\n\nNascida e criada como filha ilegítima de uma família rica e dona de conglomerado, ela finalmente conseguiu escapar daquela casa infernal, mas então… acabou sendo transportada para um jogo de simulação de relacionamento e virou a vilã, Penelope Eckhart. Se ela falhar em conquistar um dos cinco personagens principais antes da protagonista do jogo retornar, seu destino será apenas a morte! Em um jogo de vida ou morte, quem será o rapaz que Penelope escolherá?\n\nOriginal Novel: KakaoPage, Naver Series, RidiBooks\n\nOriginal Webtoon: Daum, KakaoPage\n\nOfficial Translations:\n* English: KManhwa, Radish, Tapas, Tappytoon\n*Tappytoon and Radish are using the Tapas localization.*\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "ru": "Еще вчера я была обычной девушкой, а сегодня... проснулась Пенелопой Экхарт - главной злодейкой в популярной игре \"Любовь принцессы\". Пенелопу ненавидят, над ней издеваются, и все считают ее ничтожеством. Сводные братья, отец, кронпринц и даже прислуга желают ей лишь одного - смерти. Каждое неверное слово или поступок ведут к гибели. Чтобы выжить, нужно завоевать сердце хотя бы одного из мужчин. Удастся ли злодейке на этот раз обмануть саму смерть?\n\nЯ перевоплотилась в злодейку, единственную дочь семьи Эккарт. Но самое ужасное — что бы я ни делала, всё приводит меня только к смерти! Я должна сблизиться с кем-то из мужчин гарема героини, прежде чем появится «настоящая дочь» семьи Эккарт!\nДва старших брата, которые всегда ссорятся со мной по любому пустяку. Безумный наследный принц, благодаря которому моя жизнь заканчивается смертью.\n\n*По одноимённому роману Квон Гёыль.*\n\nПенелопа Эккарт перевоплотилась в приемную дочь герцога Эккарта и в злодейку из обратного гарема. Проблема в том, что она вступила в игру в самый трудный момент, и независимо от того, что она делает, в конце ее ждет смерть! Прежде чем появится \"истинная дочь\" герцога Эккарта, она должна стать возлюбленной одного из мужских персонажей и дойти до счастливого финала, чтобы выжить. Но два брата всегда ссорятся с ней из-за каждой мелочи, а также безумный наследный принц, ветка с которым ведет к смерти. Есть даже волшебник, влюбленный в главную героиню, и верный рыцарь-раб! Но, так или иначе, благосклонность мужских персонажей увеличивается еще больше, когда она проводит черту между ними! Это история выживания Пенелопы, которая попала в безумный симулятор свиданий обратного гарема!\n\nOriginal Novel: KakaoPage, Naver Series, RidiBooks\n\nOriginal Webtoon: Daum, KakaoPage\n\nOfficial Translations:\n* English: KManhwa, Radish, Tapas, Tappytoon\n*Tappytoon and Radish are using the Tapas localization.*\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "sr": "Opsednuta sam ovom igrom! Kao da je zavladala mojim životom… čekaj - AKTIVIRAN TEŠKI REŽIM. Ne-ne-ne-ne-ne! Bukvalno me je uzela i bacila u ulogu Penelope Eckhart. Ljubav je laka kad si heroina, ali kao omraženi negativac, trudim se da ne umrem… od ruke moje braće… princa… viljuške…svaki mogući kraj je smrt! Ovaj svet je naslagan protiv mene, ali mogu li moja pamet i znanje o igrama postići ljubav od ovih muških likova? Ili dugme za resetovanje???",
+        "tr": "Penelope Eckart; Dük Eckart'ın evlatlık kızı ve harem partner simülatörünün kötü karakteri olarak reenkarne oldum. Sorun şu ki, oyuna en zor seviyede girdi ve ne yaparsa yapsın, her seferinde ölümle burun buruna geliyor! Dük Eckart'ın \"gerçek kızı\" ortaya çıkmadan önce, erkek ana karakterlerden birini seçmeli ve hayatta kalmak için mutlu bir sona ulaşmalıdır. Ama bu iki kardeş onunla her zaman, en ufak bir şeyde bile kavgaya tutuşuyor. Bununla birlikte rotaları ölüme yol açan çılgın bir veliaht prens, dişi kurşunla büyülenmiş bir sihirbaz ve sadık bir köle şövalyesi bile var! Ama nasıl oluyorsa, ne zaman çizgiyi aşsa ana karakterler ile olan aşk ölçeri yükseklik gösteriyor!\n\nİşte bu çılgın bir harem simülasyonunun içinde tıkalı kalmış Penelope'un hikayesi.\n\nOriginal Novel: KakaoPage, Naver Series, RidiBooks\n\nOriginal Webtoon: Daum, KakaoPage\n\nOfficial Translations:\n* English: KManhwa, Radish, Tapas, Tappytoon\n*Tappytoon and Radish are using the Tapas localization.*\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "zh-Hans": "穿越成乙女手游中的反派，不论如何选择，结局都是死亡？冷漠大哥、毒舌二哥、嗜血皇太子、神秘魔法师、小狼狗骑士…身为失宠的公爵养女，在\"真正的公爵千金\"出现前，必须攻略一个男主才能活下去…可这五个人都很危险的样子怎么办？\n\nOriginal Novel: KakaoPage, Naver Series, RidiBooks\n\nOriginal Webtoon: Daum, KakaoPage\n\nOfficial Translations:\n* English: KManhwa, Radish, Tapas, Tappytoon\n*Tappytoon and Radish are using the Tapas localization.*\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "es-419": "Una coreana reencarnó en el cuerpo de Penélope Eckart, la hija adoptiva del Duque Eckart y tambien conocida como la villana de un harén invertido. El problema es que entró al juego en su dificultad más dura, y no importaba lo que haga, ¡la muerte la espera en cada final!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/14569f2f-f66a-4c67-ac7f-a37823a0fa23/622ee7fa-b3fc-423d-85ad-7ecfaea85bef.png",
+      "people": [
+        {
+          "name": "Gwon Gyeoeul (권겨을)",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "SUOL (수월)",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "theme",
+          "name": "reverse harem"
+        },
+        {
+          "kind": "theme",
+          "name": "video games"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "villainess"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2020
+      },
+      "original": "ko",
+      "languages": [
+        "pt-BR",
+        "es-419",
+        "ru",
+        "th",
+        "id",
+        "tr",
+        "en",
+        "pl",
+        "uk",
+        "de",
+        "cs",
+        "bn",
+        "es",
+        "hi",
+        "it"
+      ],
+      "direction": "vertical",
+      "related": [
+        {
+          "ref": "73fe02d8-e892-4373-8179-15c79f426083",
           "relation": "other"
         }
       ]
@@ -1603,6 +1966,21 @@
         "start": 2018
       },
       "original": "ja",
+      "languages": [
+        "en",
+        "tr",
+        "vi",
+        "pt-BR",
+        "it",
+        "es-419",
+        "fr",
+        "id",
+        "pl",
+        "sq",
+        "ar",
+        "de",
+        "fa"
+      ],
       "related": [
         {
           "ref": "ab468776-27a5-456d-8f58-e058059531c9",
@@ -1713,6 +2091,13 @@
         "start": 2020
       },
       "original": "ja",
+      "languages": [
+        "zh-Hant",
+        "es-419",
+        "en",
+        "pt-BR",
+        "ru"
+      ],
       "related": [
         {
           "ref": "6aa24f43-e9a9-4ef3-8ecb-a3b456bd8e60",
@@ -1962,6 +2347,24 @@
         "start": 2009
       },
       "original": "ja",
+      "languages": [
+        "pt-BR",
+        "ru",
+        "hu",
+        "es-419",
+        "en",
+        "pl",
+        "es",
+        "uk",
+        "ar",
+        "zh-Hant",
+        "vi",
+        "kk",
+        "it",
+        "tr",
+        "id",
+        "fr"
+      ],
       "related": [
         {
           "ref": "048eed21-5e52-4936-9064-2331ab830965",
@@ -2498,6 +2901,20 @@
         "start": 2018
       },
       "original": "ja",
+      "languages": [
+        "de",
+        "pt-BR",
+        "ru",
+        "vi",
+        "en",
+        "uk",
+        "id",
+        "it",
+        "es-419",
+        "fr",
+        "th",
+        "tr"
+      ],
       "related": [
         {
           "ref": "1842edae-da80-435d-bfbf-1eafb8c910b3",
@@ -2601,6 +3018,23 @@
         "start": 2020
       },
       "original": "ja",
+      "languages": [
+        "ar",
+        "uk",
+        "pt-BR",
+        "es-419",
+        "it",
+        "id",
+        "en",
+        "ru",
+        "fr",
+        "tr",
+        "es",
+        "pl",
+        "th",
+        "fa",
+        "kk"
+      ],
       "related": [
         {
           "ref": "71763dfb-8b85-4a74-92df-dfe46478fc5d",
@@ -2707,6 +3141,18 @@
         "start": 2018
       },
       "original": "ja",
+      "languages": [
+        "es-419",
+        "vi",
+        "pt-BR",
+        "fr",
+        "en",
+        "ru",
+        "id",
+        "it",
+        "ar",
+        "tr"
+      ],
       "related": [
         {
           "ref": "a4fc1b66-17e2-416c-a2b2-80899ba78214",
@@ -2818,6 +3264,27 @@
         "start": 2016
       },
       "original": "ja",
+      "languages": [
+        "pt-BR",
+        "ar",
+        "kk",
+        "es",
+        "hi",
+        "zh-Hant",
+        "ro",
+        "es-419",
+        "ru",
+        "en",
+        "he",
+        "sr",
+        "tr",
+        "uk",
+        "pt",
+        "it",
+        "eu",
+        "id",
+        "de"
+      ],
       "related": [
         {
           "ref": "049f4ad7-7d6f-48b6-9db7-c0857c94c2e9",
@@ -3162,9 +3629,132 @@
         "start": 2017
       },
       "original": "ja",
+      "languages": [
+        "en",
+        "fr",
+        "pt-BR",
+        "es-419",
+        "it",
+        "eo",
+        "id",
+        "ru",
+        "ro",
+        "tr",
+        "uk",
+        "pl",
+        "th",
+        "el"
+      ],
       "related": [
         {
           "ref": "3d46bc72-c743-487f-ac44-b5e6b12f616e",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "d8f9afe2-aa44-4bc6-9145-eebb1f282372",
+      "title": {
+        "ja-Latn": "Giji Harem",
+        "ja": "疑似ハーレム",
+        "en": "Pseudo Harem",
+        "pt-BR": "Harém de Mentirinha",
+        "id": "Harem Semu",
+        "ru": "Псевдогарем",
+        "uk": "Псевдогарем",
+        "zh-Hant": "模擬後宮",
+        "zh-Hans": "模拟后宫体验",
+        "vi": "Hậu Cung Giả Tạo",
+        "ur": "Nakli Harem",
+        "be": "Псеўдагарэм",
+        "ar": "الحريم المزيف"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Giji-Harem"
+        },
+        {
+          "lang": "ur",
+          "text": "نقلی حریم"
+        }
+      ],
+      "description": {
+        "en": "The story of Nanakura Rin of the Drama Club, who has indisputable talent as an actress, and her senpai in the same club, Kitahama Eiji. With the power of her acting, Rin teases Eiji with a variety of personas, giving him the harem he's always dreamed of!",
+        "fr": "Voici l'histoire de Nanakura Rin du club de drama, ayant un talent indiscutable en tant qu'actrice, et de son senpai Kitahama Eiji. Grâce à ses talents d'actrice, Rin taquine Eiji avec multiples personnalités, lui donnant le harem dont il a toujours rêvé.",
+        "it": "Questa è la storia di Nanakura Rin del club di teatro, che ha un talento indiscutibile come attrice, e del suo senpai Kitahama Eiji. Grazie al suo talento di attrice, Rin prende in giro Eiji con molteplici personalità, dandogli l'harem che ha sempre sognato.",
+        "pl": "Historia dwojga członków Klubu Teatralnego – Rin Nanakury i jej Senpaia – Kitahamy Eijiego.\nRin, przy użyciu swoich aktorskich umiejętności, odgrywa różnorodne postacie, tworząc tym samym Senpaiowi jego wymarzony harem!",
+        "pt": "Rin Nanakura, uma talentosa atriz do clube de teatro, e o seu veterano no mesmo clube, Eiji Kitahama. Com suas habilidade de atuação, Rin brinca com Eiji fazendo várias personagens, e montando o harém (de uma pessoa só) que ele sempre sonhou!",
+        "uk": "Історія про Нанакуру Рін, яка має талант до акторства, та Кітахаму Ейджі - її семпая, який мріє про власний гарем.",
+        "pt-BR": "A história de Nanakura Rin do Clube de Drama, que tem talento indiscutível como atriz, e seu senpai do mesmo clube, Kitahama Eiji. Com o poder de sua atuação, Rin provoca Eiji com uma variedade de personagens, dando-lhe o harém com que ele sempre sonhou!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/d8f9afe2-aa44-4bc6-9145-eebb1f282372/8cc1aa08-c214-44ab-8b59-dcce6f73ca84.jpg",
+      "people": [
+        {
+          "name": "Saitou Yuu",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "original": "ja",
+      "languages": [
+        "vi",
+        "pt-BR",
+        "pl",
+        "es-419",
+        "ru",
+        "id",
+        "en",
+        "fr",
+        "it",
+        "ro",
+        "be",
+        "uk",
+        "fa",
+        "ur",
+        "tr"
+      ],
+      "related": [
+        {
+          "ref": "0ba090c6-2c66-4448-a0da-4b9acd365b6f",
           "relation": "other"
         }
       ]
@@ -3299,6 +3889,17 @@
         "start": 2020
       },
       "original": "ko",
+      "languages": [
+        "pt-BR",
+        "pl",
+        "id",
+        "tr",
+        "en",
+        "ru",
+        "uk",
+        "it",
+        "fr"
+      ],
       "direction": "vertical",
       "related": [
         {
@@ -3306,201 +3907,6 @@
           "relation": "other"
         }
       ]
-    },
-    {
-      "ref": "d8f9afe2-aa44-4bc6-9145-eebb1f282372",
-      "title": {
-        "ja-Latn": "Giji Harem",
-        "ja": "疑似ハーレム",
-        "en": "Pseudo Harem",
-        "pt-BR": "Harém de Mentirinha",
-        "id": "Harem Semu",
-        "ru": "Псевдогарем",
-        "uk": "Псевдогарем",
-        "zh-Hant": "模擬後宮",
-        "zh-Hans": "模拟后宫体验",
-        "vi": "Hậu Cung Giả Tạo",
-        "ur": "Nakli Harem",
-        "be": "Псеўдагарэм",
-        "ar": "الحريم المزيف"
-      },
-      "altTitles": [
-        {
-          "lang": "ja-Latn",
-          "text": "Giji-Harem"
-        },
-        {
-          "lang": "ur",
-          "text": "نقلی حریم"
-        }
-      ],
-      "description": {
-        "en": "The story of Nanakura Rin of the Drama Club, who has indisputable talent as an actress, and her senpai in the same club, Kitahama Eiji. With the power of her acting, Rin teases Eiji with a variety of personas, giving him the harem he's always dreamed of!",
-        "fr": "Voici l'histoire de Nanakura Rin du club de drama, ayant un talent indiscutable en tant qu'actrice, et de son senpai Kitahama Eiji. Grâce à ses talents d'actrice, Rin taquine Eiji avec multiples personnalités, lui donnant le harem dont il a toujours rêvé.",
-        "it": "Questa è la storia di Nanakura Rin del club di teatro, che ha un talento indiscutibile come attrice, e del suo senpai Kitahama Eiji. Grazie al suo talento di attrice, Rin prende in giro Eiji con molteplici personalità, dandogli l'harem che ha sempre sognato.",
-        "pl": "Historia dwojga członków Klubu Teatralnego – Rin Nanakury i jej Senpaia – Kitahamy Eijiego.\nRin, przy użyciu swoich aktorskich umiejętności, odgrywa różnorodne postacie, tworząc tym samym Senpaiowi jego wymarzony harem!",
-        "pt": "Rin Nanakura, uma talentosa atriz do clube de teatro, e o seu veterano no mesmo clube, Eiji Kitahama. Com suas habilidade de atuação, Rin brinca com Eiji fazendo várias personagens, e montando o harém (de uma pessoa só) que ele sempre sonhou!",
-        "uk": "Історія про Нанакуру Рін, яка має талант до акторства, та Кітахаму Ейджі - її семпая, який мріє про власний гарем.",
-        "pt-BR": "A história de Nanakura Rin do Clube de Drama, que tem talento indiscutível como atriz, e seu senpai do mesmo clube, Kitahama Eiji. Com o poder de sua atuação, Rin provoca Eiji com uma variedade de personagens, dando-lhe o harém com que ele sempre sonhou!"
-      },
-      "cover": "https://uploads.mangadex.org/covers/d8f9afe2-aa44-4bc6-9145-eebb1f282372/8cc1aa08-c214-44ab-8b59-dcce6f73ca84.jpg",
-      "people": [
-        {
-          "name": "Saitou Yuu",
-          "roles": [
-            "story",
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "name": "romance"
-        },
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "genre",
-          "name": "drama"
-        },
-        {
-          "kind": "theme",
-          "name": "school life"
-        },
-        {
-          "kind": "format",
-          "name": "web comic"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
-        },
-        {
-          "kind": "demographic",
-          "name": "shounen"
-        }
-      ],
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2018
-      },
-      "original": "ja",
-      "related": [
-        {
-          "ref": "0ba090c6-2c66-4448-a0da-4b9acd365b6f",
-          "relation": "other"
-        }
-      ]
-    },
-    {
-      "ref": "4301d363-ee02-43f4-ae24-4cbf29a74830",
-      "title": {
-        "ja-Latn": "Oyasumi Punpun",
-        "pt-BR": "Boa noite Punpun!",
-        "fr": "Bonne nuit Punpun",
-        "es": "Buenas noches, Punpun",
-        "it": "Buona notte Punpun",
-        "pl": "Dobranoc Punpun!",
-        "fil": "Good Night Pung Pung",
-        "fi": "Hyvää yötä Punpun",
-        "tr": "İyi Uykular Punpun",
-        "ru": "Спокойной ночи, Пунпун",
-        "ar": "طابت ليلتك پُنپُن",
-        "ja": "おやすみプンプン",
-        "zh-Hans": "晚安，布布",
-        "ko": "잘자 뿡뿡",
-        "ne": "शुभ रात्री पुनपुन",
-        "uk": "Надобраніч, Пунпун",
-        "en": "Goodnight Punpun",
-        "sr": "Laku Noć Punpune",
-        "id": "Selamat Malam, Punpun",
-        "kk": "Қайырлы түн, Пунпун",
-        "de": "Gute Nacht, Punpun"
-      },
-      "altTitles": [
-        {
-          "lang": "uk",
-          "text": "На добраніч, Пунпун"
-        }
-      ],
-      "description": {
-        "en": "Punpun Onodera is a normal 11-year-old boy living in Japan. Hopelessly idealistic and romantic, Punpun begins to see his life take a subtle—though nonetheless startling—turn to the adult when he meets the new girl in his class, Aiko Tanaka. It is then that the quiet boy learns just how fickle maintaining a relationship can be, and the surmounting difficulties of transitioning from a naïve boyhood to a convoluted adulthood. When his father assaults his mother one night, Punpun realizes another thing: those whom he looked up to were not as impressive as he once thought.\n\nAs his problems increase, Punpun's once shy demeanor turns into voluntary reclusiveness. Rather than curing him of his problems and conflicting emotions, this merely intensifies them, sending him down the dark path of maturity in this grim coming-of-age saga.",
-        "sr": "Laku noć, Punpune priča o odrastanju običnog klinca u gradu kao i svakom drugom. Njegova porodica je disfunkcionalna, nije najbistriji ni najmarljiviji đak i jedino što mu ide od ruke je što može da razgovara sa Bogom kada god to poželi. Ipak, sve to će se promeniti kada u njegovo odeljenje dođe Aiko, a iz njegovog doma odu roditelji.\n\nPunpun želi da osvoji Nobelovu nagradu i spasi svet.\nPunpun želi da se njegovi ne svađaju toliko.\nPunpun želi da se dopadne svojoj simpatiji.\nPazi šta želiš, Punpune.\n\n„Laku noć, Punpune je uspeo ono što su retki planetarno popularni serijali doživeli, a to je da prevaziđe svoju nametnutu ciljanu publiku (tinejdžeri i mladići) i postane manga van žanra, manga iz koje mladi upijaju i uče dok se stariji podsećaju i prihvataju.“\n\n– Aleksandar Nešić, sa websajta Lagune",
-        "uk": "Онодера Пунпун — звичайний японський 11-річний хлопчик. Його безнадійно ідеалістичні та наївні погляди на життя починають повільно, та все ж неминуче змінюватися, коли до його класу переходить нова дівчина - Танака Аіко. Пунпун дізнається наскільки непостійними можуть бути стосунки, наскільки важким може бути дорослішання і наскільки сильно світ відрізняється від того, яким він його колись уявляв.",
-        "pt-BR": "Punpun Onodera é um garoto normal de 11 anos que mora no Japão. Inconsequentemente idealista e romântico, Punpun começa a ver sua vida tomar um rumo sutil — embora ao mesmo tempo surpreendente — rumo à vida adulta quando conhece a nova garota da sua turma, Aiko Tanaka. É então que o garoto quieto aprende o quão instável pode ser manter um relacionamento, e as dificuldades crescentes de fazer a transição de uma infância ingênua para uma vida adulta complicada. Quando seu pai agride sua mãe certa noite, Punpun percebe outra coisa: aqueles que ele admirava não eram tão impressionantes quanto ele pensava.\n\nÀ medida que seus problemas aumentam, o comportamento tímido de Punpun se transforma em reclusão voluntária. Em vez de curá-lo de seus problemas e emoções conflitantes, isso apenas os intensifica, levando-o por um caminho sombrio rumo à maturidade nesta sombria história de amadurecimento."
-      },
-      "cover": "https://uploads.mangadex.org/covers/4301d363-ee02-43f4-ae24-4cbf29a74830/0295431e-ccb9-4599-900f-0a1bc7380561.jpg",
-      "people": [
-        {
-          "name": "Asano Inio",
-          "roles": [
-            "story",
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "name": "psychological"
-        },
-        {
-          "kind": "genre",
-          "name": "romance"
-        },
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "tag",
-          "name": "sexual violence"
-        },
-        {
-          "kind": "genre",
-          "name": "philosophical"
-        },
-        {
-          "kind": "tag",
-          "name": "gore"
-        },
-        {
-          "kind": "genre",
-          "name": "drama"
-        },
-        {
-          "kind": "theme",
-          "name": "school life"
-        },
-        {
-          "kind": "theme",
-          "name": "delinquents"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
-        },
-        {
-          "kind": "genre",
-          "name": "tragedy"
-        },
-        {
-          "kind": "demographic",
-          "name": "seinen"
-        }
-      ],
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2007
-      },
-      "original": "ja"
     }
   ],
   "next": 20

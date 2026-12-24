@@ -26,8 +26,8 @@ the site's own Browse page sends them (`keyword`, `order[field]`, `genres_in[]`,
 `year_from`, `min_chap`, `genres_mode`, `theme_mode`, `page`, `limit`); the orders' fields (`chapter_updated_at`,
 `views_30d`, `views_7d`, `views_total`, `trending`, `created_at`, `relevance`, `score`, `follows_total`, `title`,
 `year`); the ids of the genres, formats, themes and demographics (the site's own `filter-options`); the language
-codes (`es-la`, `pt-br`); the refs and page keys galleries carry; one release kept of each chapter number
-(official first, then the newest); and how a gallery kept under the earlier ids is found again.
+codes (`es-la`, `pt-br`); the refs and page keys galleries carry; every release of a chapter;
+and how a gallery kept under the earlier ids is found again.
 
 ## The site's own client, in its page
 
@@ -82,8 +82,7 @@ source gives the same refs, character for character.
   of today's names and no rule turns into today's; a volume's is 900000000000 plus its id. `moved` answers its
   series and a match: its number, kind and language, when it was posted (`createdAt` or `created_at`, seconds or
   milliseconds: the site kept a release's time through both changes), and whether it was the official release
-  (`type`, in `extra`). Since the roster lists one release a number, a fan release kept under a bare number whose
-  number now has an official release matches that one. Every other ref (today's form) answers `null`.
+  (`type`, in `extra`). A release whose kind isn't there any more matches the first of its number. Every other ref (today's form) answers `null`.
 - **Addresses read.** `/title/{hid}-{slug}`, its `/chapter/{id}` and `/volume/{id}` (today's ids, digits alone
   among them), the earlier `/title/{hid}-{slug}/{id}-chapter-{n}-{lang}` (opens the series: nothing names its
   chapter now), and the addresses before the July rebuild (`/manga/{slug}.{hid}`, `/read/{slug}.{hid}/…`, which
@@ -94,17 +93,16 @@ source gives the same refs, character for character.
 ## What's odd
 
 - **Releases.** Many numbers have an official and a fan release (`type`: `official`, `unofficial`). The roster
-  lists one of each number (the owner, 2026-12-12): the official one where there is one, else the newest; `groups`
-  says which (`Official`, `Unofficial`). The site lists a title's chapters by number, highest first, a number's
-  releases together; where a part ends inside a number, its releases wait for the next part (in its cursor), so the
-  choice is made from all of them.
+  lists every one (the owner, 2026-12-24; until then one of each number), `groups` saying which (`Official`,
+  `Unofficial`), so the library shows them as versions. The site lists a title's chapters by number, highest first
+  unless asked with `order=asc`, as the source asks, of its volumes too (spec S2.5); `order[number]` is refused.
 - **Volumes** are a list of their own (`/titles/{hid}/volumes`), asked a language at a time (without `language`
   it answers English alone) after every chapter. A volume here gathers its chapters' pages: volume 1 of Firefly
   Wedding is chapters 1 to 5.1, 283 pages, the same pictures. Its cover is the chapter's `thumbnail`, and each
   chapter says its volume (`volume`).
 - **Languages.** The site serves a title's chapters one language a request. The source reads the person's
-  languages from its setting (`languages`, English by default); with none of them the title has, every language it
-  has. Lists and search ask for titles with chapters in those languages (`languages[]`); a search by a language
+  languages from its setting (`languages`; none chosen, every one); with none of them the title has, every language it
+  has. A title says which it has (`languages`). Lists and search ask for titles with chapters in those languages (`languages[]`); a search by a language
   asks that one alone.
 - **Pictures are on several hosts:** covers on `s.mfcdn.nl`, pages on numbered domains (`l1n.mfcdn2.xyz` here,
   `mfcdn1.xyz` too before), so the pages' host is `*.mfcdn#.xyz`.

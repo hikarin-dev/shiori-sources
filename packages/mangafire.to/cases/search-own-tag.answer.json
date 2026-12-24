@@ -15,7 +15,7 @@
       },
       "stats": {
         "score": 9.32,
-        "rank": 29
+        "rank": 35
       }
     },
     {
@@ -32,26 +32,8 @@
         "chapters": 78
       },
       "stats": {
-        "score": 9.06,
-        "rank": 1973
-      }
-    },
-    {
-      "ref": "7jon1",
-      "title": "The Full-Time Wife Escapist",
-      "cover": "https://s.mfcdn.nl/images/poster/3/d3/3d3d90166421630bb72f03cacf9a621f@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2012
-      },
-      "counts": {
-        "chapters": 55
-      },
-      "stats": {
-        "score": 8,
-        "rank": 0
+        "score": 9.08,
+        "rank": 1962
       }
     },
     {
@@ -69,6 +51,24 @@
       },
       "stats": {
         "score": 9,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "7jon1",
+      "title": "The Full-Time Wife Escapist",
+      "cover": "https://s.mfcdn.nl/images/poster/3/d3/3d3d90166421630bb72f03cacf9a621f@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2012
+      },
+      "counts": {
+        "chapters": 55
+      },
+      "stats": {
+        "score": 8,
         "rank": 0
       }
     }

@@ -17,7 +17,7 @@ const STATUSES: Record<string, Status> = { releasing: 'ongoing', finished: 'comp
 const RELEASES: Record<string, string> = { official: 'Official', unofficial: 'Unofficial' };
 // The site's codes that aren't the model's.
 const CODES: Record<string, string> = { 'es-la': 'es-419', 'pt-br': 'pt-BR' };
-const SITE_CODES: Record<string, string> = { 'es-419': 'es-la', 'pt-BR': 'pt-br' };
+const siteCode = (code: string): string => (code === 'es-419' ? 'es-la' : code.toLowerCase());
 // Links to other sites, by the site's own key.
 const LINKS: Record<string, string> = { mal: 'MyAnimeList', al: 'AniList', mu: 'MangaUpdates', md: 'MangaDex', mb: 'MangaBaka' };
 // The orders of a list or a search: the site's field and its direction.
@@ -155,6 +155,7 @@ function derivedOf(t: Obj, hid = str(either(t, 'hid', 'id'))): Derived {
     status: statusOf(t.status),
     years: yearOf(t),
     links,
+    languages: languagesOf(t),
     stats: compact({ score: votes ? score : undefined, votes, favourites, rank }),
   });
 }
@@ -168,12 +169,11 @@ function itemOf(t: Obj): Item {
 /** What an item keeps: today's galleries' own shape, the title as the API gave it. */
 const keptOf = (t: Obj, hid = str(either(t, 'hid', 'id'))): Json => compact({ kind: 'title', titleHid: hid, title: t as Json }) as Json;
 const titled = (t: Obj): Item => ({ ...itemOf(t), extra: keptOf(t) });
-/** The site's language codes a title has chapters in, as it or a gallery kept them. */
-const languagesOf = (t: unknown): string[] => (isObj(t) ? asList(t.languages).filter((x): x is string => typeof x === 'string').map((c) => SITE_CODES[c] ?? c.toLowerCase()) : []);
+/** The languages a title has chapters in, as it or a gallery kept them. */
+const languagesOf = (t: unknown): string[] => (isObj(t) ? [...new Set(asList(t.languages).map(lang).filter((x) => x !== undefined))] : []);
 
 // ── A chapter ──
 
-const isOfficial = (c: Obj) => String(c.type ?? '').toLowerCase() === 'official';
 const postedOf = (c: Obj) => num(either(c, 'created_at', 'createdAt'));
 
 function chapterOf(hid: string, slug: string | undefined, c: Obj): Chapter {
@@ -205,22 +205,6 @@ function volumeOf(hid: string, slug: string | undefined, v: Obj): Chapter {
     thumbnail: str(v.poster_url),
     extra: compact({ titleHid: hid, chapterId: id, slug, number: num(v.number), language: str(v.language), kind: 'volume' }) as Json,
   });
-}
-
-/**
- * One release of each number (the owner's choice, 2026-12-12, as today's galleries were made): the official one
- * where there is one, else the newest. A chapter with no number is its own. In the order they came.
- */
-function oneOfEach(list: Obj[]): Obj[] {
-  const picked = new Map<string, Obj>();
-  for (const c of list) {
-    const n = num(c.number);
-    const key = n === undefined ? `id:${String(c.id)}` : `n:${n}`;
-    const was = picked.get(key);
-    if (!was || (isOfficial(c) && !isOfficial(was)) || (isOfficial(c) === isOfficial(was) && (postedOf(c) ?? 0) > (postedOf(was) ?? 0))) picked.set(key, c);
-  }
-  const chosen = new Set(picked.values());
-  return list.filter((c) => chosen.has(c));
 }
 
 // ── Refs and addresses ──
@@ -354,7 +338,7 @@ export default defineSource((h) => {
     const order = ORDERS[sort === 'relevance' && !words ? 'latest' : sort]!;
     params.order = { [order[0]]: order[1] };
     // Titles with chapters in the language asked, else in the person's.
-    const chosen = how?.language ? [SITE_CODES[how.language] ?? how.language.toLowerCase()] : await languages();
+    const chosen = (how?.language ? [how.language] : await languages()).map(siteCode);
     if (chosen.length) params.languages = chosen;
     return titles(params, next);
   };
@@ -394,26 +378,23 @@ export default defineSource((h) => {
       // none chosen, every language the title has.
       let t: Obj = isObj(kept) && isObj(kept.title) ? kept.title : {};
       if (!languagesOf(t).length) t = await title(hid);
-      const had = languagesOf(t), wanted = (await languages()).filter((c) => had.includes(c));
+      const had = languagesOf(t).map(siteCode), wanted = (await languages()).map(siteCode).filter((c) => had.includes(c));
       const chosen = wanted.length ? wanted : had;
       // Volumes the site releases whole, in each chosen language, after every chapter: asked unless what was kept
       // says the title has none.
       const volumes = async (l: number, p: number): Promise<Part<Chapter>> => {
         if (either(t, 'has_volumes', 'hasVolumes') === false || !chosen[l]) return { items: [], next: null };
-        const { list, more } = listed(await api(`/titles/${hid}/volumes`, { language: chosen[l]!, page: p, limit: ROSTER_SIZE }));
+        const { list, more } = listed(await api(`/titles/${hid}/volumes`, { language: chosen[l]!, page: p, limit: ROSTER_SIZE, order: 'asc' }));
         const items = list.map((v) => volumeOf(hid, slug, v));
         return { items, next: more ? { v: true, l, p: p + 1 } : l + 1 < chosen.length ? { v: true, l: l + 1, p: 1 } : null };
       };
       if (at.v === true) return volumes(l, p);
       const language = chosen[l];
       if (!language) return { items: [], next: null };
-      const { list, more } = listed(await api(`/titles/${hid}/chapters`, { language, page: p, limit: ROSTER_SIZE }));
-      // The site lists a title's chapters by number, its releases of one number together. Where a part ends inside a
-      // number, its releases wait for the next part, so one of them is chosen from all.
-      const releases = [...asList(at.held).filter(isObj), ...list];
-      const end = more ? releases.findLastIndex((c) => num(c.number) !== num(releases.at(-1)!.number)) + 1 : releases.length;
-      const items = oneOfEach(releases.slice(0, end)).map((c) => chapterOf(hid, slug, c));
-      if (more) return { items, next: { l, p: p + 1, held: releases.slice(end) as Json } };
+      const { list, more } = listed(await api(`/titles/${hid}/chapters`, { language, page: p, limit: ROSTER_SIZE, order: 'asc' }));
+      // Every release of each number, by number (the site lists the last first, unless asked for the first).
+      const items = list.map((c) => chapterOf(hid, slug, c));
+      if (more) return { items, next: { l, p: p + 1 } };
       if (l + 1 < chosen.length) return { items, next: { l: l + 1, p: 1 } };
       const whole = await volumes(0, 1);
       return { items: [...items, ...whole.items], next: whole.next };

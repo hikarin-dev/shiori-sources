@@ -58,7 +58,19 @@
       "years": {
         "start": 2019
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "pt-BR",
+        "vi",
+        "tr",
+        "es-419",
+        "pl",
+        "en",
+        "ru",
+        "th",
+        "ar",
+        "fa"
+      ]
     },
     {
       "ref": "d0f286ac-9ecf-4472-a3d7-1009eb0199e2",
@@ -105,6 +117,13 @@
         "start": 2019
       },
       "original": "ja",
+      "languages": [
+        "en",
+        "id",
+        "pt-BR",
+        "es-419",
+        "tr"
+      ],
       "related": [
         {
           "ref": "2deb4d47-18a5-49ce-9c7c-24532064fc1b",
@@ -189,6 +208,15 @@
         "start": 2019
       },
       "original": "ja",
+      "languages": [
+        "en",
+        "pt-BR",
+        "es-419",
+        "uk",
+        "id",
+        "fr",
+        "ru"
+      ],
       "related": [
         {
           "ref": "3fba42cf-2ad6-4c30-a7ab-46cb8149208a",
@@ -288,6 +316,27 @@
         "start": 2019
       },
       "original": "zh-Hans",
+      "languages": [
+        "he",
+        "hu",
+        "en",
+        "fr",
+        "pl",
+        "hi",
+        "fa",
+        "id",
+        "uk",
+        "pt-BR",
+        "tr",
+        "it",
+        "ms",
+        "kk",
+        "ro",
+        "es-419",
+        "vi",
+        "cs",
+        "bn"
+      ],
       "direction": "vertical"
     },
     {
@@ -354,6 +403,18 @@
         "start": 2019
       },
       "original": "ja",
+      "languages": [
+        "ru",
+        "en",
+        "pt-BR",
+        "vi",
+        "uk",
+        "id",
+        "ro",
+        "es-419",
+        "ar",
+        "zh-Hans"
+      ],
       "related": [
         {
           "ref": "a85cd7c9-49f0-4bda-babe-51c71fff0ada",
@@ -423,6 +484,20 @@
         "start": 2019
       },
       "original": "ja",
+      "languages": [
+        "es-419",
+        "fr",
+        "ru",
+        "th",
+        "en",
+        "it",
+        "zh-Hant",
+        "tr",
+        "pt-BR",
+        "id",
+        "cs",
+        "fa"
+      ],
       "related": [
         {
           "ref": "48e6df08-9117-4000-a2d9-4a950e9eb4eb",
@@ -521,7 +596,16 @@
       "years": {
         "start": 2019
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "es-419",
+        "hu",
+        "pt-BR",
+        "en",
+        "tr",
+        "ru",
+        "it"
+      ]
     },
     {
       "ref": "5ca26e13-c7d4-46de-a035-90c9bc52e06d",
@@ -586,6 +670,10 @@
         "start": 2019
       },
       "original": "ko",
+      "languages": [
+        "en",
+        "pt-BR"
+      ],
       "direction": "vertical"
     },
     {
@@ -686,6 +774,19 @@
         "start": 2019
       },
       "original": "ja",
+      "languages": [
+        "pt-BR",
+        "en",
+        "vi",
+        "ru",
+        "es",
+        "id",
+        "lt",
+        "fr",
+        "tr",
+        "es-419",
+        "it"
+      ],
       "related": [
         {
           "ref": "3924f8d0-dc26-43ff-ac9e-6573d33181ec",
@@ -795,6 +896,17 @@
         "start": 2019
       },
       "original": "ko",
+      "languages": [
+        "pt-BR",
+        "en",
+        "hu",
+        "es-419",
+        "it",
+        "fr",
+        "pl",
+        "id",
+        "uk"
+      ],
       "direction": "vertical"
     },
     {
@@ -839,7 +951,20 @@
       "years": {
         "start": 2019
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "id",
+        "it",
+        "ru",
+        "pl",
+        "fil",
+        "en",
+        "es-419",
+        "pt-BR",
+        "ms",
+        "th",
+        "fr"
+      ]
     },
     {
       "ref": "efb4278c-a761-406b-9d69-19603c5e4c8b",
@@ -938,6 +1063,17 @@
         "start": 2019
       },
       "original": "ja",
+      "languages": [
+        "vi",
+        "es-419",
+        "pt-BR",
+        "tr",
+        "ru",
+        "en",
+        "id",
+        "pl",
+        "fr"
+      ],
       "related": [
         {
           "ref": "082efa11-e401-4360-823c-7e83df10100d",
@@ -1093,6 +1229,15 @@
         "start": 2019
       },
       "original": "zh-Hans",
+      "languages": [
+        "pl",
+        "id",
+        "en",
+        "pt-BR",
+        "fr",
+        "uk",
+        "tr"
+      ],
       "direction": "vertical",
       "related": [
         {
@@ -1201,6 +1346,20 @@
         "start": 2019
       },
       "original": "ja",
+      "languages": [
+        "ru",
+        "ar",
+        "vi",
+        "en",
+        "hu",
+        "es-419",
+        "pt-BR",
+        "tr",
+        "pl",
+        "fr",
+        "uk",
+        "id"
+      ],
       "related": [
         {
           "ref": "a6e9ca4f-69cf-4911-bf9a-2bce657c8820",
@@ -1330,6 +1489,29 @@
         "start": 2019
       },
       "original": "ja",
+      "languages": [
+        "pt-BR",
+        "vi",
+        "ru",
+        "es-419",
+        "cs",
+        "tr",
+        "fr",
+        "en",
+        "es",
+        "it",
+        "ar",
+        "zh-Hant",
+        "kk",
+        "de",
+        "th",
+        "id",
+        "uk",
+        "hu",
+        "lt",
+        "hi",
+        "ne"
+      ],
       "related": [
         {
           "ref": "004ae1de-8a05-494b-b8ff-2f3e0ef4ea89",
@@ -1445,7 +1627,17 @@
       "years": {
         "start": 2019
       },
-      "original": "ja"
+      "original": "ja",
+      "languages": [
+        "ar",
+        "pt-BR",
+        "en",
+        "vi",
+        "es",
+        "es-419",
+        "zh-Hant",
+        "id"
+      ]
     },
     {
       "ref": "4e7a7758-40a9-47e6-9b0c-2acb2804900c",
@@ -1508,6 +1700,12 @@
         "start": 2019
       },
       "original": "ko",
+      "languages": [
+        "en",
+        "fr",
+        "pt-BR",
+        "ar"
+      ],
       "direction": "vertical"
     },
     {
@@ -1653,6 +1851,15 @@
         "start": 2019
       },
       "original": "ko",
+      "languages": [
+        "en",
+        "es",
+        "es-419",
+        "pt-BR",
+        "pl",
+        "vi",
+        "id"
+      ],
       "direction": "vertical",
       "related": [
         {
@@ -1735,6 +1942,15 @@
         "start": 2019
       },
       "original": "ko",
+      "languages": [
+        "es-419",
+        "pt-BR",
+        "it",
+        "en",
+        "pl",
+        "ru",
+        "es"
+      ],
       "direction": "vertical"
     },
     {
@@ -1871,6 +2087,19 @@
         "start": 2019
       },
       "original": "ja",
+      "languages": [
+        "ru",
+        "it",
+        "es",
+        "hu",
+        "pt-BR",
+        "vi",
+        "en",
+        "fr",
+        "ar",
+        "es-419",
+        "id"
+      ],
       "related": [
         {
           "ref": "21f5800a-13b8-44f1-8e50-3cff94f1397d",

@@ -1,0 +1,603 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/titles",
+      "params": {
+        "order": {
+          "views_total": "desc"
+        },
+        "page": 1,
+        "limit": 30
+      }
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": [
+          {
+            "chapter_updated_at": 1797638406,
+            "content_rating": "safe",
+            "id": "dkw",
+            "latest_chapter": 1202,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/69/169ec28da56827dee7912155a336cf21.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/69/169ec28da56827dee7912155a336cf21@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/69/169ec28da56827dee7912155a336cf21@100.webp"
+            },
+            "rank": 2,
+            "rated_avg": 9.69,
+            "slug": "one-piece",
+            "status": "releasing",
+            "title": "One Piece",
+            "type": "manga",
+            "url": "/title/dkw-one-piece",
+            "year": 1997
+          },
+          {
+            "chapter_updated_at": 1797854400,
+            "content_rating": "safe",
+            "id": "kw9j9",
+            "latest_chapter": 372,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/13/d1390b24bbcc0e54df50872e02283abf.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/13/d1390b24bbcc0e54df50872e02283abf@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/13/d1390b24bbcc0e54df50872e02283abf@100.webp"
+            },
+            "rank": 4,
+            "rated_avg": 9.56,
+            "slug": "blue-lockk",
+            "status": "releasing",
+            "title": "Blue Lock",
+            "type": "manga",
+            "url": "/title/kw9j9-blue-lockk",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1796886001,
+            "content_rating": "safe",
+            "id": "oo5jy",
+            "latest_chapter": 224.1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/3/09/30956a4b558b74c98ec542b62afb41e6.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/3/09/30956a4b558b74c98ec542b62afb41e6@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/3/09/30956a4b558b74c98ec542b62afb41e6@100.webp"
+            },
+            "rank": 5,
+            "rated_avg": 9.86,
+            "slug": "yeokdaegeup-yeongji-seolgyesa",
+            "status": "finished",
+            "title": "The Greatest Estate Developer",
+            "type": "manhwa",
+            "url": "/title/oo5jy-yeokdaegeup-yeongji-seolgyesa",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1780282657,
+            "content_rating": "suggestive",
+            "id": "rl2vm",
+            "latest_chapter": 271.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/e/6b/e6bd60a246010340e233f5e2fbd454ef.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/e/6b/e6bd60a246010340e233f5e2fbd454ef@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/e/6b/e6bd60a246010340e233f5e2fbd454ef@100.webp"
+            },
+            "rank": 19,
+            "rated_avg": 8.99,
+            "slug": "jujutsu-kaisen",
+            "status": "finished",
+            "title": "Jujutsu Kaisen",
+            "type": "manga",
+            "url": "/title/rl2vm-jujutsu-kaisen",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1793293202,
+            "content_rating": "safe",
+            "id": "6v55p",
+            "latest_chapter": 259.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/94/79480450ebb3e55ede1cd2c3c4c4783b.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/94/79480450ebb3e55ede1cd2c3c4c4783b@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/94/79480450ebb3e55ede1cd2c3c4c4783b@100.webp"
+            },
+            "rank": 18,
+            "rated_avg": 9.45,
+            "slug": "the-beginning-after-the-endd",
+            "status": "on_hiatus",
+            "title": "The Beginning After the End",
+            "type": "manhwa",
+            "url": "/title/6v55p-the-beginning-after-the-endd",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1797436801,
+            "content_rating": "safe",
+            "id": "zlw6m",
+            "latest_chapter": 209,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/e/40/e401cf69704c7dcd0efa731d2651e140.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/e/40/e401cf69704c7dcd0efa731d2651e140@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/e/40/e401cf69704c7dcd0efa731d2651e140@100.webp"
+            },
+            "rank": 25,
+            "rated_avg": 9.69,
+            "slug": "the-fragrant-flower-blooms-with-dignity",
+            "status": "releasing",
+            "title": "The Fragrant Flower Blooms with Dignity",
+            "type": "manga",
+            "url": "/title/zlw6m-the-fragrant-flower-blooms-with-dignity",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1797728400,
+            "content_rating": "safe",
+            "id": "ykp3x",
+            "latest_chapter": 951,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/21/7212a44497158284fb31c77cc1330191.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/21/7212a44497158284fb31c77cc1330191@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/21/7212a44497158284fb31c77cc1330191@100.webp"
+            },
+            "rank": 9,
+            "rated_avg": 9.6,
+            "slug": "the-devil-butler",
+            "status": "releasing",
+            "title": "The Devil Butler",
+            "type": "manhua",
+            "url": "/title/ykp3x-the-devil-butler",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1783639842,
+            "content_rating": "erotica",
+            "id": "m2vv",
+            "latest_chapter": 386,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/c3/8c3bee3254b8e430e4047440b3eca4fd.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/c3/8c3bee3254b8e430e4047440b3eca4fd@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/c3/8c3bee3254b8e430e4047440b3eca4fd@100.webp"
+            },
+            "rank": 46,
+            "rated_avg": 9.84,
+            "slug": "berserkk",
+            "status": "releasing",
+            "title": "Berserk",
+            "type": "manga",
+            "url": "/title/m2vv-berserkk",
+            "year": 1989
+          },
+          {
+            "chapter_updated_at": 1796918401,
+            "content_rating": "suggestive",
+            "id": "w1qk",
+            "latest_chapter": 897,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/50/f508413ae0499fd73f3bf4115b189394.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/50/f508413ae0499fd73f3bf4115b189394@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/50/f508413ae0499fd73f3bf4115b189394@100.webp"
+            },
+            "rank": 11,
+            "rated_avg": 9.79,
+            "slug": "kingdomm",
+            "status": "releasing",
+            "title": "Kingdom",
+            "type": "manga",
+            "url": "/title/w1qk-kingdomm",
+            "year": 2006
+          },
+          {
+            "chapter_updated_at": 1774371624,
+            "content_rating": "suggestive",
+            "id": "0w5k",
+            "latest_chapter": 232,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/c1/0c12dc60b14b2f22976d923f38dd61ff.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/c1/0c12dc60b14b2f22976d923f38dd61ff@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/c1/0c12dc60b14b2f22976d923f38dd61ff@100.webp"
+            },
+            "rank": 49,
+            "rated_avg": 8.96,
+            "slug": "chainsaw-mann",
+            "status": "finished",
+            "title": "Chainsaw Man",
+            "type": "manga",
+            "url": "/title/0w5k-chainsaw-mann",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1797260401,
+            "content_rating": "safe",
+            "id": "4q91m",
+            "latest_chapter": 189,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/03/203a95c6bb8d01d8abb6a6a002cdd5bf.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/03/203a95c6bb8d01d8abb6a6a002cdd5bf@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/03/203a95c6bb8d01d8abb6a6a002cdd5bf@100.webp"
+            },
+            "rank": 58,
+            "rated_avg": 9.26,
+            "slug": "the-exiled-heavy-knight-knows-how-to-game-the-system",
+            "status": "releasing",
+            "title": "The Exiled Heavy Knight Knows How to Game the System",
+            "type": "manga",
+            "url": "/title/4q91m-the-exiled-heavy-knight-knows-how-to-game-the-system",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1798070486,
+            "content_rating": "safe",
+            "id": "qx0v5",
+            "latest_chapter": 432,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/06/406bce5d44b4ffac2b1dfdaad2ecbf52.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/06/406bce5d44b4ffac2b1dfdaad2ecbf52@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/06/406bce5d44b4ffac2b1dfdaad2ecbf52@100.webp"
+            },
+            "rank": 14,
+            "rated_avg": 9.71,
+            "slug": "eleceedd",
+            "status": "releasing",
+            "title": "Eleceed",
+            "type": "manhwa",
+            "url": "/title/qx0v5-eleceedd",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1797955200,
+            "content_rating": "safe",
+            "id": "5k9q",
+            "latest_chapter": 321,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/cc/0cc1ccc38fc9dc890f54806c4f1a6ac5.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/cc/0cc1ccc38fc9dc890f54806c4f1a6ac5@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/cc/0cc1ccc38fc9dc890f54806c4f1a6ac5@100.webp"
+            },
+            "rank": 6,
+            "rated_avg": 9.75,
+            "slug": "omniscient-readers-viewpoint",
+            "status": "releasing",
+            "title": "Omniscient Reader",
+            "type": "manhwa",
+            "url": "/title/5k9q-omniscient-readers-viewpoint",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1797634800,
+            "content_rating": "safe",
+            "id": "ro8ro",
+            "latest_chapter": 176,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18@100.webp"
+            },
+            "rank": 3,
+            "rated_avg": 7.67,
+            "slug": "all-class-awakening-god-slayer",
+            "status": "releasing",
+            "title": "All-Class Awakening: God Slayer",
+            "type": "manhua",
+            "url": "/title/ro8ro-all-class-awakening-god-slayer",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1787766546,
+            "content_rating": "suggestive",
+            "id": "pp4",
+            "latest_chapter": 392.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/30/230716eed657067515647d3dc1795a8f.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/30/230716eed657067515647d3dc1795a8f@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/30/230716eed657067515647d3dc1795a8f@100.webp"
+            },
+            "rank": 7,
+            "rated_avg": 9.42,
+            "slug": "black-cloverr",
+            "status": "finished",
+            "title": "Black Clover",
+            "type": "manga",
+            "url": "/title/pp4-black-cloverr",
+            "year": 2015
+          },
+          {
+            "chapter_updated_at": 1797102001,
+            "content_rating": "suggestive",
+            "id": "pj5p9",
+            "latest_chapter": 189.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/d4/2d41ef78fb3212709ad86e769aea2449.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/d4/2d41ef78fb3212709ad86e769aea2449@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/d4/2d41ef78fb3212709ad86e769aea2449@100.webp"
+            },
+            "rank": 30,
+            "rated_avg": 9.38,
+            "slug": "mato-seihei-no-slave",
+            "status": "releasing",
+            "title": "Chained Soldier",
+            "type": "manga",
+            "url": "/title/pj5p9-mato-seihei-no-slave",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1784804550,
+            "content_rating": "safe",
+            "id": "j704",
+            "latest_chapter": 410,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/a8/0a84e8097e069ce4fe01fff2ba7fc660.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/a8/0a84e8097e069ce4fe01fff2ba7fc660@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/a8/0a84e8097e069ce4fe01fff2ba7fc660@100.webp"
+            },
+            "rank": 10,
+            "rated_avg": 9.69,
+            "slug": "ao-ashi",
+            "status": "finished",
+            "title": "Aoashi",
+            "type": "manga",
+            "url": "/title/j704-ao-ashi",
+            "year": 2015
+          },
+          {
+            "chapter_updated_at": 1796123705,
+            "content_rating": "suggestive",
+            "id": "lwym",
+            "latest_chapter": 3862,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/3b/43b6262e4c0c9271432350ea782d97d2.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/3b/43b6262e4c0c9271432350ea782d97d2@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/3b/43b6262e4c0c9271432350ea782d97d2@100.webp"
+            },
+            "rank": 16,
+            "rated_avg": 9.56,
+            "slug": "martial-peakk",
+            "status": "releasing",
+            "title": "Martial Peak",
+            "type": "manhua",
+            "url": "/title/lwym-martial-peakk",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1797868801,
+            "content_rating": "suggestive",
+            "id": "3r5x9",
+            "latest_chapter": 256,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/86/186049ac54f97a8aaf0eb16857e998ae.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/86/186049ac54f97a8aaf0eb16857e998ae@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/86/186049ac54f97a8aaf0eb16857e998ae@100.webp"
+            },
+            "rank": 59,
+            "rated_avg": 9.39,
+            "slug": "dandadann",
+            "status": "releasing",
+            "title": "Dandadan",
+            "type": "manga",
+            "url": "/title/3r5x9-dandadann",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1797811201,
+            "content_rating": "safe",
+            "id": "qk47j",
+            "latest_chapter": 594,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/60/260ca97e603ebb041b573d09e2243f74.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/60/260ca97e603ebb041b573d09e2243f74@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/60/260ca97e603ebb041b573d09e2243f74@100.webp"
+            },
+            "rank": 23,
+            "rated_avg": 9.45,
+            "slug": "rebirth-of-the-ultimate-master",
+            "status": "releasing",
+            "title": "Rebirth of the Ultimate Master",
+            "type": "manhua",
+            "url": "/title/qk47j-rebirth-of-the-ultimate-master",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1797534000,
+            "content_rating": "suggestive",
+            "id": "rjoy",
+            "latest_chapter": 639.1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/09/1092bedac8053f890f7e706071f8d464.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/09/1092bedac8053f890f7e706071f8d464@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/09/1092bedac8053f890f7e706071f8d464@100.webp"
+            },
+            "rank": 33,
+            "rated_avg": 9.45,
+            "slug": "lookism",
+            "status": "releasing",
+            "title": "Lookism",
+            "type": "manhwa",
+            "url": "/title/rjoy-lookism",
+            "year": 2014
+          },
+          {
+            "chapter_updated_at": 1797454801,
+            "content_rating": "safe",
+            "id": "m2y8v",
+            "latest_chapter": 343,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/8d/28d5396bf83d0850e9c7ec19ca424446.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/8d/28d5396bf83d0850e9c7ec19ca424446@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/8d/28d5396bf83d0850e9c7ec19ca424446@100.webp"
+            },
+            "rank": 21,
+            "rated_avg": 8.93,
+            "slug": "nano-machinee",
+            "status": "releasing",
+            "title": "Nano Machine",
+            "type": "manhwa",
+            "url": "/title/m2y8v-nano-machinee",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1797958800,
+            "content_rating": "safe",
+            "id": "92lx",
+            "latest_chapter": 291,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/3/e5/3e56049fe0b9c9cddaf354a3a01a4eed.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/3/e5/3e56049fe0b9c9cddaf354a3a01a4eed@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/3/e5/3e56049fe0b9c9cddaf354a3a01a4eed@100.webp"
+            },
+            "rank": 17,
+            "rated_avg": 9.74,
+            "slug": "shangri-la-frontier-from-trash-game-hunter-to-god-tier-game-master",
+            "status": "releasing",
+            "title": "Shangri-La Frontier: From Trash-Game Hunter to God-Tier Game Master!",
+            "type": "manga",
+            "url": "/title/92lx-shangri-la-frontier-from-trash-game-hunter-to-god-tier-game-master",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1798045200,
+            "content_rating": "safe",
+            "id": "k71v",
+            "latest_chapter": 471,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/97/f97dd340f4871683f19c4b79fa77a81e.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/97/f97dd340f4871683f19c4b79fa77a81e@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/97/f97dd340f4871683f19c4b79fa77a81e@100.webp"
+            },
+            "rank": 54,
+            "rated_avg": 9.69,
+            "slug": "mairimashita-iruma-kun",
+            "status": "releasing",
+            "title": "Welcome to Demon School! Iruma-kun",
+            "type": "manga",
+            "url": "/title/k71v-mairimashita-iruma-kun",
+            "year": 2017
+          },
+          {
+            "chapter_updated_at": 1797660000,
+            "content_rating": "safe",
+            "id": "v92q7",
+            "latest_chapter": 143,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/b9/4b913c760078246f88cc4a1de3a3da01.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/b9/4b913c760078246f88cc4a1de3a3da01@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/b9/4b913c760078246f88cc4a1de3a3da01@100.webp"
+            },
+            "rank": 24,
+            "rated_avg": 9.64,
+            "slug": "kagurabachii",
+            "status": "releasing",
+            "title": "Kagurabachi",
+            "type": "manga",
+            "url": "/title/v92q7-kagurabachii",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1797087601,
+            "content_rating": "safe",
+            "id": "29yqq",
+            "latest_chapter": 225,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/98/f98926211c8f0700b7efa2e3f31b7904.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/98/f98926211c8f0700b7efa2e3f31b7904@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/98/f98926211c8f0700b7efa2e3f31b7904@100.webp"
+            },
+            "rank": 44,
+            "rated_avg": 9.46,
+            "slug": "the-swordmasters-sonn",
+            "status": "releasing",
+            "title": "The Swordmaster's Son",
+            "type": "manhwa",
+            "url": "/title/29yqq-the-swordmasters-sonn",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1795360540,
+            "content_rating": "safe",
+            "id": "8037o",
+            "latest_chapter": 284,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/cc/ccc25672e3d464cc9c583b8f55aa3eda.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/cc/ccc25672e3d464cc9c583b8f55aa3eda@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/cc/ccc25672e3d464cc9c583b8f55aa3eda@100.webp"
+            },
+            "rank": 67,
+            "rated_avg": 9.06,
+            "slug": "sakamoto-dayss",
+            "status": "finished",
+            "title": "Sakamoto Days",
+            "type": "manga",
+            "url": "/title/8037o-sakamoto-dayss",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1798033813,
+            "content_rating": "safe",
+            "id": "372pr",
+            "latest_chapter": 233,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/e4/1e422188ded283e422aea7aaf144cfc8.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/e4/1e422188ded283e422aea7aaf144cfc8@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/e4/1e422188ded283e422aea7aaf144cfc8@100.webp"
+            },
+            "rank": 13,
+            "rated_avg": 9.58,
+            "slug": "pick-me-up",
+            "status": "releasing",
+            "title": "Pick Me Up",
+            "type": "manhwa",
+            "url": "/title/372pr-pick-me-up",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1774828817,
+            "content_rating": "safe",
+            "id": "mvzz",
+            "latest_chapter": 1515,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/3c/03cd156f8d250caff83ff90a9eb66e9f.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/3c/03cd156f8d250caff83ff90a9eb66e9f@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/3c/03cd156f8d250caff83ff90a9eb66e9f@100.webp"
+            },
+            "rank": 40,
+            "rated_avg": 9.65,
+            "slug": "hajime-no-ippo-fighting-spirit",
+            "status": "on_hiatus",
+            "title": "Hajime no Ippo: Fighting Spirit!",
+            "type": "manga",
+            "url": "/title/mvzz-hajime-no-ippo-fighting-spirit",
+            "year": 1989
+          },
+          {
+            "chapter_updated_at": 1798045200,
+            "content_rating": "safe",
+            "id": "5kq",
+            "latest_chapter": 149,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/01/201ae7c0755c61ca86b6b9af413515aa.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/01/201ae7c0755c61ca86b6b9af413515aa@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/01/201ae7c0755c61ca86b6b9af413515aa@100.webp"
+            },
+            "rank": 165,
+            "rated_avg": 9.66,
+            "slug": "that-time-i-got-reincarnated-as-a-slime",
+            "status": "releasing",
+            "title": "That Time I Got Reincarnated as a Slime",
+            "type": "manga",
+            "url": "/title/5kq-that-time-i-got-reincarnated-as-a-slime",
+            "year": 2015
+          }
+        ],
+        "meta": {
+          "has_more": true,
+          "limit": 30,
+          "page": 1
+        }
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-24T15:06:14.682Z"
+}

@@ -15,7 +15,7 @@
       },
       "stats": {
         "score": 9.32,
-        "rank": 29
+        "rank": 35
       }
     },
     {
@@ -214,7 +214,7 @@
         "start": 2025
       },
       "counts": {
-        "chapters": 10
+        "chapters": 11
       },
       "stats": {
         "score": 10,
@@ -299,6 +299,20 @@
       "status": "ongoing",
       "counts": {
         "chapters": 1
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "w6vn6",
+      "title": "Rain Shower While the Sun Shines",
+      "cover": "https://s.mfcdn.nl/images/poster/5/ea/5ea35da2e20a53f73e1d1289995e77e8@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "counts": {
+        "chapters": 10
       },
       "stats": {
         "rank": 0
@@ -484,23 +498,6 @@
       },
       "counts": {
         "chapters": 60
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
-      "ref": "ww50l",
-      "title": "Matilda's Wedding",
-      "cover": "https://s.mfcdn.nl/images/poster/a/60/a601dd2bce4e3458549f674009afd467@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2013
-      },
-      "counts": {
-        "chapters": 1
       },
       "stats": {
         "rank": 0

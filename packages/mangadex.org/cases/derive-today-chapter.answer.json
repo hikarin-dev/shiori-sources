@@ -44,6 +44,10 @@
   "rating": "safe",
   "status": "completed",
   "original": "ja",
+  "languages": [
+    "ru",
+    "en"
+  ],
   "extra": {
     "kind": "title",
     "mangaId": "004ae1de-8a05-494b-b8ff-2f3e0ef4ea89",

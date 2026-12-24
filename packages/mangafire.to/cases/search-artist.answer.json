@@ -15,7 +15,7 @@
       },
       "stats": {
         "score": 9.32,
-        "rank": 29
+        "rank": 35
       }
     },
     {
@@ -32,8 +32,8 @@
         "chapters": 120
       },
       "stats": {
-        "score": 8.54,
-        "rank": 4062
+        "score": 8.55,
+        "rank": 4135
       }
     },
     {
@@ -50,7 +50,7 @@
         "chapters": 2
       },
       "stats": {
-        "score": 9.33,
+        "score": 9.5,
         "rank": 0
       }
     },
@@ -73,19 +73,6 @@
       }
     },
     {
-      "ref": "xvrwz",
-      "title": "Good Couple Day",
-      "cover": "https://s.mfcdn.nl/images/poster/6/2c/62c02d154d3e0215cdbec525fcb7f792@300.webp",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2018
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
       "ref": "mq5k8",
       "title": "Tsundere Orihime",
       "cover": "https://s.mfcdn.nl/images/poster/4/f5/4f506779636eb01cd8cccc7b19b1d3c1@300.webp",
@@ -96,6 +83,19 @@
       },
       "stats": {
         "score": 10,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "xvrwz",
+      "title": "Good Couple Day",
+      "cover": "https://s.mfcdn.nl/images/poster/6/2c/62c02d154d3e0215cdbec525fcb7f792@300.webp",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "stats": {
         "rank": 0
       }
     },

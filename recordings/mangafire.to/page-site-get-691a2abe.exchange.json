@@ -1,0 +1,606 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/titles",
+      "params": {
+        "theme_ids": [
+          "268969"
+        ],
+        "order": {
+          "title": "asc"
+        },
+        "page": 1,
+        "limit": 30
+      }
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": [
+          {
+            "chapter_updated_at": 1713121266,
+            "content_rating": "safe",
+            "id": "808lq",
+            "latest_chapter": 18.1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/f3/bf3eea7664986ef24556bc43fe3dcb0f.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/f3/bf3eea7664986ef24556bc43fe3dcb0f@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/f3/bf3eea7664986ef24556bc43fe3dcb0f@100.webp"
+            },
+            "rank": 8978,
+            "rated_avg": 7.4,
+            "slug": "zombie-sagashitemasuu",
+            "status": "finished",
+            "title": "#ImLookingForZombies",
+            "type": "manga",
+            "url": "/title/808lq-zombie-sagashitemasuu",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1783486959,
+            "content_rating": "safe",
+            "id": "olmvz",
+            "latest_chapter": 3.2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/c8/6c8af49896bd34170b956eebdf43f208.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/c8/6c8af49896bd34170b956eebdf43f208@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/c8/6c8af49896bd34170b956eebdf43f208@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "2013-dawn-of-the-world",
+            "status": "finished",
+            "title": "2013 - Dawn of the World",
+            "type": "manhua",
+            "url": "/title/olmvz-2013-dawn-of-the-world",
+            "year": 2017
+          },
+          {
+            "chapter_updated_at": 1711710466,
+            "content_rating": "suggestive",
+            "id": "3rz56",
+            "latest_chapter": 8,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/dc/6dc176c2171cb7f61da8267021e3a4fd.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/dc/6dc176c2171cb7f61da8267021e3a4fd@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/dc/6dc176c2171cb7f61da8267021e3a4fd@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 7,
+            "slug": "i-am-a-hero-official-anthology-comic-8-tales-of-the-zqn",
+            "status": "finished",
+            "title": "8 Tales of the ZQN",
+            "type": "manga",
+            "url": "/title/3rz56-i-am-a-hero-official-anthology-comic-8-tales-of-the-zqn",
+            "year": 2016
+          },
+          {
+            "chapter_updated_at": 1790938803,
+            "content_rating": "safe",
+            "id": "6xq0",
+            "latest_chapter": 19,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/e4/fe420f159e54c94b6c333d3b9be2935e.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/e4/fe420f159e54c94b6c333d3b9be2935e@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/e4/fe420f159e54c94b6c333d3b9be2935e@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 6,
+            "slug": "reversall",
+            "status": "finished",
+            "title": ":REverSAL",
+            "type": "manga",
+            "url": "/title/6xq0-reversall",
+            "year": 2011
+          },
+          {
+            "chapter_updated_at": 1765160057,
+            "content_rating": "safe",
+            "id": "rjx6m",
+            "latest_chapter": 65.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/b0/fb05fd9474cc86354bdcc6a8df70e340.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/b0/fb05fd9474cc86354bdcc6a8df70e340@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/b0/fb05fd9474cc86354bdcc6a8df70e340@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 5,
+            "slug": "eschaton-gamee",
+            "status": "finished",
+            "title": "A Conscious Zombie",
+            "type": "manhua",
+            "url": "/title/rjx6m-eschaton-gamee",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1763190596,
+            "content_rating": "erotica",
+            "id": "3r7oy",
+            "latest_chapter": 46,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/9/05/9057665558803c51dcf23e1b78358def.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/9/05/9057665558803c51dcf23e1b78358def@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/9/05/9057665558803c51dcf23e1b78358def@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 8.75,
+            "slug": "dead-crows-gazee",
+            "status": "finished",
+            "title": "A Dead Crow's Stare",
+            "type": "manhwa",
+            "url": "/title/3r7oy-dead-crows-gazee",
+            "year": 2017
+          },
+          {
+            "chapter_updated_at": 1783487916,
+            "content_rating": "safe",
+            "id": "61277",
+            "latest_chapter": 0,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/ac/aac7b7012f7b25d3d98e47b4c2d12df7.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/ac/aac7b7012f7b25d3d98e47b4c2d12df7@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/ac/aac7b7012f7b25d3d98e47b4c2d12df7@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "a-girl-who-wants-to-become-a-zombie",
+            "status": "finished",
+            "title": "A Girl Who Wants to Become a Zombie",
+            "type": "other",
+            "url": "/title/61277-a-girl-who-wants-to-become-a-zombie",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1757221307,
+            "content_rating": "suggestive",
+            "id": "ooyz8",
+            "latest_chapter": 24,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/9b/c9be1b75036d5ca9f9d99979e8297db0.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/9b/c9be1b75036d5ca9f9d99979e8297db0@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/9b/c9be1b75036d5ca9f9d99979e8297db0@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 6,
+            "slug": "isekai-kaeri-no-ossan-wa-shuumatsu-sekai-de-musou-suru",
+            "status": "releasing",
+            "title": "A Middle-Aged Man Who Returned From Another World Becomes Unrivaled in the Apocalyptic World",
+            "type": "manga",
+            "url": "/title/ooyz8-isekai-kaeri-no-ossan-wa-shuumatsu-sekai-de-musou-suru",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1783305264,
+            "content_rating": "safe",
+            "id": "prx69",
+            "latest_chapter": 171,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/48/d48725bea1b88c2f9784fafeb0895310.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/48/d48725bea1b88c2f9784fafeb0895310@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/48/d48725bea1b88c2f9784fafeb0895310@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 7,
+            "slug": "the-ladys-zombie-bodyguard",
+            "status": "finished",
+            "title": "A Pretty's Super Zombie",
+            "type": "manhua",
+            "url": "/title/prx69-the-ladys-zombie-bodyguard",
+            "year": 2017
+          },
+          {
+            "chapter_updated_at": 1796183156,
+            "content_rating": "safe",
+            "id": "jznj3",
+            "latest_chapter": 0,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/cf/2cf75428e5107944cb15381bc150e863.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/cf/2cf75428e5107944cb15381bc150e863@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/cf/2cf75428e5107944cb15381bc150e863@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "a-pro-maid-even-as-a-zombie",
+            "status": "finished",
+            "title": "A Pro Maid Even as a Zombie",
+            "type": "other",
+            "url": "/title/jznj3-a-pro-maid-even-as-a-zombie",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1711591088,
+            "content_rating": "safe",
+            "id": "1ro7x",
+            "latest_chapter": 0,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/54/254e3553ecf556fe5d9f97f2010e4edd.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/54/254e3553ecf556fe5d9f97f2010e4edd@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/54/254e3553ecf556fe5d9f97f2010e4edd@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 7,
+            "slug": "a-romcom-about-a-dark-witch-and-a-zombie",
+            "status": "finished",
+            "title": "A Romcom About a Black Witch and a Zombie",
+            "type": "other",
+            "url": "/title/1ro7x-a-romcom-about-a-dark-witch-and-a-zombie",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1711562842,
+            "content_rating": "suggestive",
+            "id": "m2n6x",
+            "latest_chapter": 57,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/69/1690c2b977107f7a03f992e4a8ed92e1.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/69/1690c2b977107f7a03f992e4a8ed92e1@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/69/1690c2b977107f7a03f992e4a8ed92e1@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9.25,
+            "slug": "isyuzoku-joshi-ni-suru-hanashi",
+            "status": "finished",
+            "title": "A Story About Doing XX to Girls From Different Species",
+            "type": "manga",
+            "url": "/title/m2n6x-isyuzoku-joshi-ni-suru-hanashi",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1715945341,
+            "content_rating": "safe",
+            "id": "k3zv9",
+            "latest_chapter": 7,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/7c/f7cabe61d5c01c1ee9e7b71bef6b5ac1.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/7c/f7cabe61d5c01c1ee9e7b71bef6b5ac1@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/7c/f7cabe61d5c01c1ee9e7b71bef6b5ac1@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 6.38,
+            "slug": "a-zombie-girl-who-eats-missing-parts-to-regeneratee",
+            "status": "finished",
+            "title": "A Zombie Girl Who Eats Missing Parts to Regenerate.",
+            "type": "manga",
+            "url": "/title/k3zv9-a-zombie-girl-who-eats-missing-parts-to-regeneratee",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1710923472,
+            "content_rating": "safe",
+            "id": "rlwy",
+            "latest_chapter": 24.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/29/7295dfb11221ca8d65bdfefe9ac9982f.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/29/7295dfb11221ca8d65bdfefe9ac9982f@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/29/7295dfb11221ca8d65bdfefe9ac9982f@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 7.75,
+            "slug": "aconyy",
+            "status": "finished",
+            "title": "Acony",
+            "type": "manga",
+            "url": "/title/rlwy-aconyy",
+            "year": 2003
+          },
+          {
+            "chapter_updated_at": 1711156976,
+            "content_rating": "safe",
+            "id": "oj39z",
+            "latest_chapter": 26,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/4f/74fd676ac29ad92dda39a41f2df15885.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/4f/74fd676ac29ad92dda39a41f2df15885@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/4f/74fd676ac29ad92dda39a41f2df15885@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "adashino-is-already-dead",
+            "status": "finished",
+            "title": "Adashino is already dead.",
+            "type": "manga",
+            "url": "/title/oj39z-adashino-is-already-dead",
+            "year": 2015
+          },
+          {
+            "chapter_updated_at": 1796353201,
+            "content_rating": "safe",
+            "id": "jwr84",
+            "latest_chapter": 33,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/aa/caa4419bf9fc87caf55456605738a130.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/aa/caa4419bf9fc87caf55456605738a130@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/aa/caa4419bf9fc87caf55456605738a130@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9.67,
+            "slug": "adopting-a-zombie",
+            "status": "releasing",
+            "title": "Adopting a Zombie",
+            "type": "other",
+            "url": "/title/jwr84-adopting-a-zombie",
+            "year": 2024
+          },
+          {
+            "chapter_updated_at": 1711409500,
+            "content_rating": "erotica",
+            "id": "kwvzv",
+            "latest_chapter": 9,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/8c/88cc768ef484152a31f0c23db4cd75e8.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/8c/88cc768ef484152a31f0c23db4cd75e8@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/8c/88cc768ef484152a31f0c23db4cd75e8@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 5,
+            "slug": "redman-princess-akuryou-koujo",
+            "status": "finished",
+            "title": "Akuryou Koujo",
+            "type": "manga",
+            "url": "/title/kwvzv-redman-princess-akuryou-koujo",
+            "year": 2017
+          },
+          {
+            "chapter_updated_at": 1707154007,
+            "content_rating": "safe",
+            "id": "nponj",
+            "latest_chapter": 130,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/f8/0f8f25a64c617901400c1085bc9ef34d.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/f8/0f8f25a64c617901400c1085bc9ef34d@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/f8/0f8f25a64c617901400c1085bc9ef34d@100.webp"
+            },
+            "rank": 7043,
+            "rated_avg": 10,
+            "slug": "all-of-us-are-deadd",
+            "status": "finished",
+            "title": "All of Us Are Dead",
+            "type": "manhwa",
+            "url": "/title/nponj-all-of-us-are-deadd",
+            "year": 2009
+          },
+          {
+            "chapter_updated_at": 1784804642,
+            "content_rating": "safe",
+            "id": "qnklv",
+            "latest_chapter": 32,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/3/fb/3fb51b351b49ceb3f7a78c1fb9e1d5b8.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/3/fb/3fb51b351b49ceb3f7a78c1fb9e1d5b8@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/3/fb/3fb51b351b49ceb3f7a78c1fb9e1d5b8@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 8.67,
+            "slug": "moshi-wanwu-shengji-xitongg",
+            "status": "releasing",
+            "title": "All Purpose Apocalyptic Upgrade System",
+            "type": "manhua",
+            "url": "/title/qnklv-moshi-wanwu-shengji-xitongg",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1766509205,
+            "content_rating": "safe",
+            "id": "l3vy6",
+            "latest_chapter": 118,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/0e/50e05c2c3ae716d4abf83114967d3fff.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/0e/50e05c2c3ae716d4abf83114967d3fff@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/0e/50e05c2c3ae716d4abf83114967d3fff@100.webp"
+            },
+            "rank": 8834,
+            "rated_avg": 9.5,
+            "slug": "all-rounder",
+            "status": "finished",
+            "title": "All Rounder",
+            "type": "manhwa",
+            "url": "/title/l3vy6-all-rounder",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1763190596,
+            "content_rating": "safe",
+            "id": "ojorz",
+            "latest_chapter": 20,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/6b/46b21ce8fe39552bcc8d7ebc97c8bbd8.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/6b/46b21ce8fe39552bcc8d7ebc97c8bbd8@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/6b/46b21ce8fe39552bcc8d7ebc97c8bbd8@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 1,
+            "slug": "amber-yuno",
+            "status": "finished",
+            "title": "Amber (Yuno)",
+            "type": "manhwa",
+            "url": "/title/ojorz-amber-yuno",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1783305943,
+            "content_rating": "safe",
+            "id": "418oj",
+            "latest_chapter": 35.2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/80/68064f67062003a540f80fe5c8cd8212.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/80/68064f67062003a540f80fe5c8cd8212@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/80/68064f67062003a540f80fe5c8cd8212@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "apocalypse-hunter",
+            "status": "finished",
+            "title": "Apocalypse Hunter",
+            "type": "manhua",
+            "url": "/title/418oj-apocalypse-hunter",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1784804635,
+            "content_rating": "safe",
+            "id": "jjoj2",
+            "latest_chapter": 43,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/69/f699f6b5f4b6c4097862e4cfb227adf2.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/69/f699f6b5f4b6c4097862e4cfb227adf2@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/69/f699f6b5f4b6c4097862e4cfb227adf2@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "mori-jixie-shii",
+            "status": "finished",
+            "title": "Apocalypse Mechanic",
+            "type": "manhua",
+            "url": "/title/jjoj2-mori-jixie-shii",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1763416626,
+            "content_rating": "safe",
+            "id": "vv64v",
+            "latest_chapter": 664,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/e9/ce9a741df42ccd0598b0ec5ef14d33af.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/e9/ce9a741df42ccd0598b0ec5ef14d33af@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/e9/ce9a741df42ccd0598b0ec5ef14d33af@100.webp"
+            },
+            "rank": 3115,
+            "rated_avg": 10,
+            "slug": "apocalypse-savior",
+            "status": "finished",
+            "title": "Apocalypse Savior",
+            "type": "manhua",
+            "url": "/title/vv64v-apocalypse-savior",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1786755602,
+            "content_rating": "suggestive",
+            "id": "9jl00",
+            "latest_chapter": 75,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/5a/65aad2d0d57e04a47956f7b772f1e6d8.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/5a/65aad2d0d57e04a47956f7b772f1e6d8@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/5a/65aad2d0d57e04a47956f7b772f1e6d8@100.webp"
+            },
+            "rank": 7486,
+            "rated_avg": 6.25,
+            "slug": "the-end-of-the-world-the-emperor-banner-invites-all-female-disciples-to-take-their-seats",
+            "status": "finished",
+            "title": "Apocalypse Throne: All Disciples, Answer My Call",
+            "type": "manhua",
+            "url": "/title/9jl00-the-end-of-the-world-the-emperor-banner-invites-all-female-disciples-to-take-their-seats",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1711014709,
+            "content_rating": "suggestive",
+            "id": "l36n",
+            "latest_chapter": 100.1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/9/ab/9ab24dbc87c575aa8d1a3afbcf8d2099.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/9/ab/9ab24dbc87c575aa8d1a3afbcf8d2099@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/9/ab/9ab24dbc87c575aa8d1a3afbcf8d2099@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 6.75,
+            "slug": "apocalypse-zero",
+            "status": "finished",
+            "title": "Apocalypse Zero",
+            "type": "manga",
+            "url": "/title/l36n-apocalypse-zero",
+            "year": 1994
+          },
+          {
+            "chapter_updated_at": 1797688800,
+            "content_rating": "safe",
+            "id": "lr25n",
+            "latest_chapter": 138,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/21/b211e3c36d58c1237a5f9fc9df1f8c7e.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/21/b211e3c36d58c1237a5f9fc9df1f8c7e@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/21/b211e3c36d58c1237a5f9fc9df1f8c7e@100.webp"
+            },
+            "rank": 1507,
+            "rated_avg": 9.3,
+            "slug": "apocalyptic-chef-awakeningg",
+            "status": "releasing",
+            "title": "Apocalyptic Chef Awakening",
+            "type": "manhwa",
+            "url": "/title/lr25n-apocalyptic-chef-awakeningg",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1711162654,
+            "content_rating": "safe",
+            "id": "rlyqq",
+            "latest_chapter": 13,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/d0/ad09e84c19653dc0ad3acc93e8b25db5.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/d0/ad09e84c19653dc0ad3acc93e8b25db5@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/d0/ad09e84c19653dc0ad3acc93e8b25db5@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9.67,
+            "slug": "apocalyptic-organs",
+            "status": "finished",
+            "title": "Apocalyptic Organs",
+            "type": "manga",
+            "url": "/title/rlyqq-apocalyptic-organs",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1783305661,
+            "content_rating": "safe",
+            "id": "ox41j",
+            "latest_chapter": 27.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/b4/cb4e4687aa9d319162db3d47af453a80.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/b4/cb4e4687aa9d319162db3d47af453a80@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/b4/cb4e4687aa9d319162db3d47af453a80@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 6.8,
+            "slug": "moshi-duobei-fanhuan-xitongg",
+            "status": "finished",
+            "title": "Apocalyptic Payback System",
+            "type": "manhua",
+            "url": "/title/ox41j-moshi-duobei-fanhuan-xitongg",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1765159381,
+            "content_rating": "safe",
+            "id": "ojp25",
+            "latest_chapter": 472,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/60/4606e9f1a420eacee3f1728d5e11edf1.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/60/4606e9f1a420eacee3f1728d5e11edf1@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/60/4606e9f1a420eacee3f1728d5e11edf1@100.webp"
+            },
+            "rank": 3947,
+            "rated_avg": 6.24,
+            "slug": "apocalyptic-super-systemm",
+            "status": "finished",
+            "title": "Apocalyptic Super System",
+            "type": "manhua",
+            "url": "/title/ojp25-apocalyptic-super-systemm",
+            "year": 2019
+          }
+        ],
+        "meta": {
+          "has_more": true,
+          "limit": 30,
+          "page": 1
+        }
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-24T15:06:24.124Z"
+}

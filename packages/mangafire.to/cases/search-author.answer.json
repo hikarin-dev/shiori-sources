@@ -15,7 +15,7 @@
       },
       "stats": {
         "score": 9.32,
-        "rank": 29
+        "rank": 35
       }
     },
     {
@@ -32,8 +32,8 @@
         "chapters": 120
       },
       "stats": {
-        "score": 8.54,
-        "rank": 4062
+        "score": 8.55,
+        "rank": 4135
       }
     },
     {
@@ -50,7 +50,7 @@
         "chapters": 5
       },
       "stats": {
-        "score": 9.42,
+        "score": 9.45,
         "rank": 0
       }
     },
@@ -87,19 +87,6 @@
       }
     },
     {
-      "ref": "xvrwz",
-      "title": "Good Couple Day",
-      "cover": "https://s.mfcdn.nl/images/poster/6/2c/62c02d154d3e0215cdbec525fcb7f792@300.webp",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2018
-      },
-      "stats": {
-        "rank": 0
-      }
-    },
-    {
       "ref": "7k368",
       "title": "The Warrior Maiden and the Thunder Emperor",
       "cover": "https://s.mfcdn.nl/images/poster/5/32/532a9440b1d1859c2b26dbf884caa6c6@300.webp",
@@ -113,7 +100,20 @@
         "chapters": 2
       },
       "stats": {
-        "score": 9.33,
+        "score": 9.5,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "xvrwz",
+      "title": "Good Couple Day",
+      "cover": "https://s.mfcdn.nl/images/poster/6/2c/62c02d154d3e0215cdbec525fcb7f792@300.webp",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "stats": {
         "rank": 0
       }
     },

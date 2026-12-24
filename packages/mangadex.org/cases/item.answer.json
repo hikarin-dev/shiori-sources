@@ -120,6 +120,29 @@
     "start": 2019
   },
   "original": "ja",
+  "languages": [
+    "pt-BR",
+    "vi",
+    "ru",
+    "es-419",
+    "cs",
+    "tr",
+    "fr",
+    "en",
+    "es",
+    "it",
+    "ar",
+    "zh-Hant",
+    "kk",
+    "de",
+    "th",
+    "uk",
+    "hu",
+    "id",
+    "lt",
+    "hi",
+    "ne"
+  ],
   "related": [
     {
       "ref": "004ae1de-8a05-494b-b8ff-2f3e0ef4ea89",
@@ -391,6 +414,29 @@
           "id": "f76a2f73-6f9c-4c23-85f1-4a59505615f4",
           "related": "doujinshi"
         }
+      ],
+      "languages": [
+        "pt-br",
+        "vi",
+        "ru",
+        "es-la",
+        "cs",
+        "tr",
+        "fr",
+        "en",
+        "es",
+        "it",
+        "ar",
+        "zh-hk",
+        "kk",
+        "de",
+        "th",
+        "uk",
+        "hu",
+        "id",
+        "lt",
+        "hi",
+        "ne"
       ]
     }
   }
