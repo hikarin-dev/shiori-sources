@@ -1,0 +1,289 @@
+{
+  "spec": "1.1",
+  "id": "koakuma.moe",
+  "version": "1.1",
+  "made": "2026-12-24T07:02:44.875Z",
+  "mode": "replay",
+  "points": {
+    "S1.1": {
+      "is": "pass"
+    },
+    "S1.2": {
+      "is": "pass"
+    },
+    "S1.3": {
+      "is": "pass"
+    },
+    "S1.4": {
+      "is": "pass"
+    },
+    "S1.5": {
+      "is": "pass"
+    },
+    "S1.6": {
+      "is": "pass"
+    },
+    "S1.7": {
+      "is": "pass"
+    },
+    "S1.8": {
+      "is": "pass"
+    },
+    "S1.9": {
+      "is": "pass"
+    },
+    "S1.10": {
+      "is": "pass"
+    },
+    "S1.11": {
+      "is": "pass"
+    },
+    "S1.12": {
+      "is": "pass"
+    },
+    "S1.13": {
+      "is": "pass"
+    },
+    "S1.14": {
+      "is": "pass"
+    },
+    "S1.15": {
+      "is": "pass"
+    },
+    "S1.16": {
+      "is": "pass"
+    },
+    "S1.17": {
+      "is": "pass"
+    },
+    "S2.1": {
+      "is": "pass"
+    },
+    "S2.2": {
+      "is": "pass"
+    },
+    "S2.3": {
+      "is": "pass"
+    },
+    "S2.4": {
+      "is": "pass"
+    },
+    "S2.5": {
+      "is": "n/a",
+      "why": "not a source of series"
+    },
+    "S2.6": {
+      "is": "n/a",
+      "why": "not a source of series"
+    },
+    "S2.7": {
+      "is": "n/a",
+      "why": "A source of works: a gallery is one work with its pages, never chapters or volumes.",
+      "evidence": "https://koakuma.moe/g/75394 (recorded): one reader, `/g/75394/read/1`, and no chapter list"
+    },
+    "S2.8": {
+      "is": "n/a",
+      "why": "A source of works: a gallery is one work with its pages, never chapters or volumes, so none is locked.",
+      "evidence": "https://koakuma.moe/g/75394 (recorded): one reader, `/g/75394/read/1`, and no chapter list"
+    },
+    "S2.9": {
+      "is": "n/a",
+      "why": "A source of works: a gallery is one work with its pages, never chapters or volumes, so none is listed before it is out.",
+      "evidence": "https://koakuma.moe/g/75394 (recorded): one reader, `/g/75394/read/1`, and no chapter list"
+    },
+    "S2.10": {
+      "is": "pass"
+    },
+    "S2.11": {
+      "is": "pass"
+    },
+    "S3.1": {
+      "is": "pass"
+    },
+    "S3.2": {
+      "is": "pass"
+    },
+    "S3.3": {
+      "is": "pass"
+    },
+    "S3.4": {
+      "is": "pass"
+    },
+    "S3.5": {
+      "is": "pass"
+    },
+    "S3.6": {
+      "is": "pass"
+    },
+    "S3.7": {
+      "is": "pass"
+    },
+    "S3.8": {
+      "is": "n/a",
+      "why": "not a source of series"
+    },
+    "S3.9": {
+      "is": "pass"
+    },
+    "S3.10": {
+      "is": "pass"
+    },
+    "S3.11": {
+      "is": "n/a",
+      "why": "The site serves no gallery as one file: its Download page fetches each page and packs them in the browser, in a worker of its own.",
+      "evidence": "https://koakuma.moe/g/75394/download (looked at 2026-12-24): `<k-download data-revision=\"75394\" data-pages=\"7\" data-zip=\"/static/zip_worker-….js\">`, a form with no address, and the pages listed one by one in its `download-data`"
+    },
+    "S3.12": {
+      "is": "pass"
+    },
+    "S3.13": {
+      "is": "pass"
+    },
+    "S3.14": {
+      "is": "pass"
+    },
+    "S3.15": {
+      "is": "pass"
+    },
+    "S4.1": {
+      "is": "pass"
+    },
+    "S4.2": {
+      "is": "pass"
+    },
+    "S4.3": {
+      "is": "pass"
+    },
+    "S4.4": {
+      "is": "pass"
+    },
+    "S4.5": {
+      "is": "pass"
+    },
+    "S4.6": {
+      "is": "n/a",
+      "why": "The site ships no rules a source must fetch: every address is in its API's answers and its own pages as it stands.",
+      "evidence": "https://koakuma.moe/g/75394 (recorded) and https://koakuma.moe/g/75394/read/1 (recorded)"
+    },
+    "S4.7": {
+      "is": "pass"
+    },
+    "S5.1": {
+      "is": "n/a",
+      "why": "No page script: the one site page the source declares is opened to earn the pass of the site's check, and nothing is asked of it.",
+      "evidence": "The manifest's `pages` (`earns: session`), and every recording here (plain requests)"
+    },
+    "S5.2": {
+      "is": "pass"
+    },
+    "S5.3": {
+      "is": "n/a",
+      "why": "No page script: the one site page the source declares is opened to earn the pass of the site's check, and nothing is asked of it.",
+      "evidence": "The manifest's `pages` (`earns: session`), and every recording here (plain requests)"
+    },
+    "S5.4": {
+      "is": "n/a",
+      "why": "No page script: the one site page the source declares is opened to earn the pass of the site's check, and nothing is asked of it.",
+      "evidence": "The manifest's `pages` (`earns: session`), and every recording here (plain requests)"
+    },
+    "S6.1": {
+      "is": "pass"
+    },
+    "S6.2": {
+      "is": "n/a",
+      "why": "Pages are served as plain pictures, nothing scrambled.",
+      "evidence": "https://koakuma.moe/g/75394/read/1 (recorded): `data-src`, one address each, and its first picture (recorded)"
+    },
+    "S6.3": {
+      "is": "pass"
+    },
+    "S7.1": {
+      "is": "pass"
+    },
+    "S7.2": {
+      "is": "n/a",
+      "why": "No sign-in: every gallery is listed, found and read signed out. An account adds favourites, ratings and comments, which the app does not use.",
+      "evidence": "Every case here was recorded signed out; https://koakuma.moe/api/v1/openapi.yaml (a signed-out request is answered)"
+    },
+    "S7.3": {
+      "is": "pass"
+    },
+    "S7.4": {
+      "is": "n/a",
+      "why": "No sign-in: every gallery is listed, found and read signed out. An account adds favourites, ratings and comments, which the app does not use.",
+      "evidence": "Every case here was recorded signed out; https://koakuma.moe/api/v1/openapi.yaml (a signed-out request is answered)"
+    },
+    "S7.5": {
+      "is": "pass"
+    },
+    "S8.1": {
+      "is": "pass"
+    },
+    "S8.2": {
+      "is": "pass"
+    },
+    "S8.3": {
+      "is": "pass"
+    },
+    "S8.4": {
+      "is": "pass"
+    },
+    "S9.1": {
+      "is": "n/a",
+      "why": "no one has galleries from it yet"
+    },
+    "S9.2": {
+      "is": "n/a",
+      "why": "no one has galleries from it yet"
+    },
+    "S9.3": {
+      "is": "n/a",
+      "why": "no one has galleries from it yet"
+    },
+    "S9.4": {
+      "is": "n/a",
+      "why": "no one has galleries from it yet"
+    },
+    "S9.5": {
+      "is": "n/a",
+      "why": "no one has galleries from it yet"
+    },
+    "S9.6": {
+      "is": "n/a",
+      "why": "no one has galleries from it yet"
+    },
+    "S10.1": {
+      "is": "n/a",
+      "why": "not a site of a family"
+    },
+    "S10.2": {
+      "is": "n/a",
+      "why": "not a site of a family"
+    },
+    "S10.3": {
+      "is": "n/a",
+      "why": "not a site of a family"
+    },
+    "S11.1": {
+      "is": "pass"
+    },
+    "S11.2": {
+      "is": "pass"
+    }
+  },
+  "gives": [
+    "altTitles",
+    "cover",
+    "people",
+    "tags",
+    "category",
+    "language",
+    "posted",
+    "counts.pages",
+    "thumbs"
+  ],
+  "live": {
+    "at": "2026-12-24T06:58:19.695Z",
+    "current": true
+  }
+}

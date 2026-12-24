@@ -1,7 +1,7 @@
 {
   "format": 1,
   "spec": "1",
-  "made": "2026-12-24T05:18:17.955Z",
+  "made": "2026-12-24T07:16:33.834Z",
   "packages": [
     {
       "id": "e-hentai.org",
@@ -86,8 +86,8 @@
     },
     {
       "id": "hentainexus.com",
-      "version": "1.3",
-      "spec": "1.0",
+      "version": "1.4",
+      "spec": "1.1",
       "name": "HentaiNexus",
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PGcgZmlsbD0iI2Y5NzMxNiI+PHJlY3QgeD0iMSIgeT0iNiIgd2lkdGg9IjUiIGhlaWdodD0iMjAiIHJ4PSIxLjI1Ii8+PHJlY3QgeD0iMTAiIHk9IjYiIHdpZHRoPSI1IiBoZWlnaHQ9IjIwIiByeD0iMS4yNSIvPjxyZWN0IHg9IjUiIHk9IjEzLjUiIHdpZHRoPSI2IiBoZWlnaHQ9IjUiLz48cmVjdCB4PSIxNyIgeT0iNiIgd2lkdGg9IjUiIGhlaWdodD0iMjAiIHJ4PSIxLjI1Ii8+PHJlY3QgeD0iMjYiIHk9IjYiIHdpZHRoPSI1IiBoZWlnaHQ9IjIwIiByeD0iMS4yNSIvPjxwYXRoIGQ9Ik0xOC40IDZoMy4zYTEuNCAxLjQgMCAwIDEgMS4yNS43OEwzMC42IDIyLjZWMjZoLTMuM2ExLjQgMS40IDAgMCAxLTEuMjUtLjc4TDE4LjQgOS40eiIvPjwvZz48L3N2Zz4=",
       "kind": "works",
@@ -101,17 +101,17 @@
         "downloads.hentainexus.com"
       ],
       "needs": [],
-      "path": "packages/hentainexus.com/1.3/",
+      "path": "packages/hentainexus.com/1.4/",
       "files": {
-        "manifest.json": "79787f997c17619c496652ab6af79f676fe9cf34aa2a537a0e482bab19c15c47",
-        "source.js": "600cb04a44557a75d724d1f066dff904867099ce6148a3daa2d0b910bead2927",
-        "capture.js": "a03d76526eb9770d3078634f603897f130e551eee843cda9c847f2c91bd99b8e",
-        "report.json": "9322efca25053199dc064f828abe13e88bcfb19bc53cb52d18e30f8d340fd6dd"
+        "manifest.json": "cdbc80ec516c9bd25719a1fe96455de2fdcca4d5ad54503236cedbf53228a00a",
+        "source.js": "e08180d891409d6550ec5c9139a8d79b182b49e8c2bdcd6915ee853185ae449d",
+        "capture.js": "998fd56aec93c641bc274f2bf1077d5d88a13132b0da3b022cdd9d996bfccd75",
+        "report.json": "1a85d8b635367f7ae10870974ac3aa719244b0519599a5eba9a504d3e3c7b1cf"
       }
     },
     {
       "id": "hitomi.la",
-      "version": "1.2",
+      "version": "1.3",
       "spec": "1.0",
       "name": "Hitomi",
       "icon": "https://ltn.gold-usergeneratedcontent.net/favicon-192x192.png",
@@ -168,18 +168,18 @@
         "*.gold-usergeneratedcontent.net"
       ],
       "needs": [],
-      "path": "packages/hitomi.la/1.2/",
+      "path": "packages/hitomi.la/1.3/",
       "files": {
-        "manifest.json": "cac9b41b6178d4797bc74689eadcb806dd66e0ea2552671a626f9ee5da81bd29",
-        "source.js": "643a4fd37b9e3659e6c76cdf03e95d3dfa6dd0561d2d7781bd9ae0495edd8ff2",
-        "capture.js": "e1f433a607c2256efa2929b6ed251ffac3ed7257fba5b8d53f0cd201fc471d7f",
-        "report.json": "3f1c251d7585b48ca9619a59951a5e374e5f76f2ecc638596d3d1f99c44a213b"
+        "manifest.json": "2547b94253c8018714cf26ca49d777c8445de8c5057a7f01ddeaf7e12ba928c7",
+        "source.js": "f5327e7bf643132ef96acab20285194bc0fb69612dea4148d6c050224a8e413f",
+        "capture.js": "6aa165bcb590a1ec4e6d48928dc7c2343450d820ac899d49c2517a406a600914",
+        "report.json": "bdf4cadeaf1de9004ab33e7f3fe7914f8472460cc2a644c3435ac58979663189"
       }
     },
     {
       "id": "koakuma.moe",
-      "version": "1",
-      "spec": "1.0",
+      "version": "1.1",
+      "spec": "1.1",
       "name": "Koakuma",
       "icon": "https://koakuma.moe/favicon.ico",
       "kind": "works",
@@ -201,12 +201,12 @@
         "page",
         "check"
       ],
-      "path": "packages/koakuma.moe/1/",
+      "path": "packages/koakuma.moe/1.1/",
       "files": {
-        "manifest.json": "4e25aef7dc90aceb4dbb91e58b88f31bc924c2282a840c6737fcd36abb6e5136",
-        "source.js": "81375d92755cede6fef12c0c9e112262b06060ba1de0a86be360af71110dfb8f",
-        "capture.js": "055c3e0f0e59d8f814a67e93c5c561be0047e4eff884237392d2b5d2c3f5cda3",
-        "report.json": "7c9ca1d5cb9f806d7d6322318109d9aebe07585cd1db48b5845770ee7363dc90"
+        "manifest.json": "93d43c297d586d6324a5f6e075c36aedfefe74b7bf39ebb3c58446ba942c9505",
+        "source.js": "ceb98497f29fa9e6026d43231e7885db17fa8c957bb7a50a3c950a178da66ae7",
+        "capture.js": "3a235c766b6ce950526416a80c255f04a57a98cc1addb58003363da84feb2d19",
+        "report.json": "4e0d05d3a3c1e5e75f83ae11a0bca0d6cba417455dcc02d5d3974471b46f5a48"
       }
     },
     {
@@ -298,8 +298,8 @@
     },
     {
       "id": "mangafire.to",
-      "version": "1.2",
-      "spec": "1.0",
+      "version": "1.3",
+      "spec": "1.1",
       "name": "MangaFire",
       "icon": "https://mangafire.to/images/icons/favicon.svg",
       "kind": "series",
@@ -321,13 +321,13 @@
       "needs": [
         "page"
       ],
-      "path": "packages/mangafire.to/1.2/",
+      "path": "packages/mangafire.to/1.3/",
       "files": {
-        "manifest.json": "13ccce3b0e67dbc797247afe535ce63e3b5e82ba44ec37af89aae698a33425ba",
+        "manifest.json": "8319a104b54519a08a42f137ba7bd488e367a7c87aa855fdfa661c8bf93dc65c",
         "source.js": "5b7c5000dcce6e333f04f760b9c199a33b18c2dfeb14711deaca7b8e8193a2d0",
         "page.js": "abcaadbb109b4300196a1977372a4383013b34db0abcac672dee3e338fe9e2e5",
         "capture.js": "0da0e0de19f05b44423729e70528d196e4123bbf8000b9fa77437ebc4b5fb693",
-        "report.json": "5b9b0707700f4b277e9dce527072b17ff7bd1a9d216014122013a3d43670ca19"
+        "report.json": "a7e65f477ffc960421d3ba6b89206507b460b8abd271dd5770beb144cd72ffaf"
       }
     },
     {
@@ -359,8 +359,8 @@
     },
     {
       "id": "omegascans.org",
-      "version": "1.2",
-      "spec": "1.0",
+      "version": "1.3",
+      "spec": "1.1",
       "name": "Omega Scans",
       "icon": "https://omegascans.org/favicon.ico",
       "kind": "series",
@@ -374,12 +374,12 @@
         "media.omegascans.org"
       ],
       "needs": [],
-      "path": "packages/omegascans.org/1.2/",
+      "path": "packages/omegascans.org/1.3/",
       "files": {
-        "manifest.json": "194de7e0585ebcdf13499dc347b9b3b41ef66e80067af2e075433713181c7146",
+        "manifest.json": "8cdd9df1e26a3047430652cf9eed24241f83c8c5b936a27182db6a2757e5c2b2",
         "source.js": "a736ded327e1a9f126b34ccf501f96de42712b62053fd37de3265151029347ca",
         "capture.js": "36eea57704a96aa5ccf12a40bfe2522ba1fe093bc99de2bbb915a16143b454b6",
-        "report.json": "bd0c5ca51eb9f8fc81ebe1a9561a836114d9345fc3a9735fbed9b7a8db6cfe59"
+        "report.json": "222a61dff5bdd430b4ad091505627107a794359ec9e0e75568fefc0d5d68478c"
       }
     },
     {
