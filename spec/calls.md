@@ -107,7 +107,10 @@ manifest says how they're come by:
 | `apart` | They cost requests of their own: a request a card, or a few for the part's cards together (names the list gives by id, looked up at once). The library shows the cards first, then asks `detailsOf` with the part's cards and fills them in, behind everything else on the source ([traffic.md](traffic.md)) |
 
 - **S3.6** Details on cards, where the list's answer carries them (`inline`) or the site serves
-  them at requests of their own (`apart`).
+  them at requests of their own (`apart`). Of what an item says, its tags, its people and its count
+  of pages or chapters are on the cards too: where the list lacks one, `detailsOf` gives it. A list
+  that names only a series' newest chapter gives that chapter's number, whole, as
+  `counts.chapters`. It is never `n/a` while an item says any of these.
 
 ### Items
 

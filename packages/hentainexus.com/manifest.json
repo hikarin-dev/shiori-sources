@@ -188,10 +188,6 @@
       "reason": "A source of works: no chapters, so none is listed before it's out.",
       "evidence": "https://github.com/keiyoushi/extensions-source/blob/0a4572b5c34f355d9c78ceceb8770b84e5cdde49/src/en/hentainexus/src/eu/kanade/tachiyomi/extension/en/hentainexus/HentaiNexus.kt (one chapter a gallery, `/read/{id}`)"
     },
-    "S3.6": {
-      "reason": "A list's cards carry a title and a cover alone; the rest is only on each gallery's own page.",
-      "evidence": "https://github.com/keiyoushi/extensions-source/blob/0a4572b5c34f355d9c78ceceb8770b84e5cdde49/src/en/hentainexus/src/eu/kanade/tachiyomi/extension/en/hentainexus/HentaiNexus.kt (parseResponse: title and thumbnail), and recordings/hentainexus.com/get-hentainexus-com-7f08e5ae.html"
-    },
     "S4.6": {
       "reason": "The site ships no rules that change: picture addresses come whole in each reader page, and the reader's encoding is carried as S5.2 says.",
       "evidence": "recordings/hentainexus.com/get-hentainexus-com-read-22557-507ec680.html (initReader with the page list), and packages/hentainexus.com/NOTES.md (The reader's page list)"

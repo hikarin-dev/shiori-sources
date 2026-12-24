@@ -16,6 +16,7 @@ npm run sources -- <command>
 | `prune <id>` | Removes the recordings and exchanges no case asks |
 | `reviewed <id>` | Marks the recordings `check` lists as saying something of people reviewed, as they are now |
 | `live <id> [case…]` | Asks the real site for every case afresh, in the same runner, and writes `live.json`. With cases named, asks those alone again |
+| `look <id> [name [address]]` | Opens the site's own pages that `capture.ts`'s cases name (or a new one, at `address`), each counted as a request, and writes the cut-down snapshot and what `capture.ts` says of it ([spec/capture.md](spec/capture.md)) |
 | `spent <id>` | How many of the build's live requests are used |
 | `sign-in <id>` | The owner's alone: opens the source's sign-in window (for a sign-in by pasting, the window the site's cookies are pasted in; for a key, the window it's entered in) and ends when it is closed. Never run it |
 | `sign-out <id>` | Removes the key the owner entered, or the cookies they pasted |
@@ -34,8 +35,8 @@ waits for that one to end, it doesn't remove the hold.
 
 - **One agent, no helpers.** One source is one agent's work, start to end. Several sources are the
   same steps, one source after another.
-- **The site is asked only through `record` and `live`.** No script of your own, no `curl`, no
-  browser, no web tool pointed at the site. Those two keep the source's declared pace and count
+- **The site is asked only through `record`, `live` and `look`.** No script of your own, no `curl`, no
+  browser, no web tool pointed at the site. Those three keep the source's declared pace and count
   every request that reaches the site, a site page's own included, against **60 live requests
   for a build**. Check `spent` before recording, and plan each case so it costs few. When the
   budget is spent, stop and say so: only the owner grants a build more (`granted.json` beside
@@ -59,7 +60,9 @@ waits for that one to end, it doesn't remove the hold.
   - A sign-in is `window` unless the owner has seen the site's own sign-in page fail in Shiori
     Desktop's window (its check loops or refuses there). Only then is it `cookies`, naming the
     cookies to paste from published references, with what was seen in the package's notes
-    ([spec/requests.md](spec/requests.md), Accounts).
+    ([spec/requests.md](spec/requests.md), Accounts). Name the site's sign-in page too
+    (`auth.page`): Shiori Desktop then opens it in the Chrome or Edge installed there, on an empty
+    profile of its own, and pasting is what's left where that fails.
   - A sign-in in a window names the cookies that carry it (`holds`) where a published reference
     or the owner names them: a site that gives every visitor its session cookie, or whose sign-in
     cookie lasts under a day, needs them, or its kept sign-in reads wrong.
@@ -67,7 +70,7 @@ waits for that one to end, it doesn't remove the hold.
   has seen it) is read through a host whose pages do. Declare the page that sits behind it with
   `"check": true`, and give each case that needs that page `"needs": ["check"]`. `record` and
   `live` run such a source in Edge or Chrome, on a profile of the tool's own. Once released, Shiori
-  Desktop lists it as unavailable and never runs it in part: say so in the report. What only a person
+  Desktop says it's only available in a browser extension, and never runs it in part: say so in the report. What only a person
   passes (an age page, a check by hand) waits for the owner's `pass`.
 - **No recorded picture goes to GitHub.** `record` keeps a site's pictures outside git, on this
   computer alone ([spec/tester.md](spec/tester.md), Recordings), and git refuses them under
@@ -120,10 +123,18 @@ it. For a site people already have galleries from, it's the key those galleries 
 
 [spec/package.md](spec/package.md) has every field. In particular:
 
+- `icon`: the site's own, at a lasting address, or a small mark drawn as an SVG `data:` address.
 - `hosts`: every host a request reaches, each with what it must be sent (`referer`, `origin`,
   `session`, `as`). Nothing a request doesn't need.
 - `pace`, `buckets`, `shares`, with their basis and its evidence ([spec/traffic.md](spec/traffic.md)).
-- `lists`, `search`, `filters`, `details`, `refs`, `defaults`, `words`, `auth`, `settings`.
+- `lists`, `search`, `filters`, `refs`, `defaults`, `words`, `auth`: everything the site offers of
+  each, not only what's easiest. Search by tag, person and language, every filter and every order
+  the site has are owed where one request serves them.
+- `details`: how Browse's cards come by their tags, people and page or chapter counts (S3.6):
+  `inline` where the list's answer has them, else `apart` with `detailsOf`.
+- `settings`: what the person may choose. A site that keeps one series in many languages has
+  `languages` (S2.5).
+- `pages`, where a call reads through a page of the site ([spec/package.md](spec/package.md), Site pages).
 - `gives`: the model's fields the source fills. The tester holds you to exactly these.
 
 ### 5. Write, record and replay, as one loop
@@ -139,8 +150,7 @@ For one call at a time ([spec/calls.md](spec/calls.md)):
    accepting it.
 5. `replay <id>`.
 
-- A case may name `settings`, to run with something other than a setting's default. Such a case
-  runs only in replay for now: `record` and `live` refuse it.
+- A case may name `settings`, to run with something other than a setting's default.
 - A `link` or `shortId` case of a chapter's ref says so: `"args": [ref, kept, "chapter"]` (`kept`
   `null` for none), or `[ref, "chapter"]` for `shortId`. Without it the ref is read as an item's.
 - A report (`h.tell`) is never sent from here. The run shows what it would have said: read it.
@@ -156,8 +166,19 @@ The cases a source needs, at the least:
 | a series' chapters | the whole roster in the list's own requests |
 | a work's or a chapter's pages | one entry per page |
 | one page's picture, and one cover's | pictures as served |
+| a card's tags, people and counts, from the list itself or `detailsOf` | details on cards |
+| with a `languages` setting: a series' chapters, choosing a language it lacks | it lists those it has |
+| a whole gallery as one file, page thumbnails, who is signed in: each the site has | `archive`, `thumbs`, `account` |
 | something that isn't there | the call fails as `not-found` |
 | each thing the manifest declares beyond these | that it works |
+
+Then the site's own pages. **Every source whose site has web pages people read on has a
+`capture.ts`** ([spec/capture.md](spec/capture.md)): it's what lets a browser's extension list a page's
+galleries for download, keep what's read, and show kept or translated pages in the site's place.
+
+1. Write `capture.ts`: the reader's pictures, the page each one is, and what a list page lists.
+2. `look <id> <name> <address>` for a page of the reader, and for a list.
+3. Read each case's `gives` whole, as an answer file, and fix `capture.ts` until it's right.
 
 ### 6. Check
 
@@ -165,7 +186,8 @@ The cases a source needs, at the least:
 
 - **fail:** fix it.
 - **untested:** nothing proves it yet. Add the case that does.
-- **n/a:** the site hasn't the thing. Say so in the manifest's `na`, with the reason and the
+- **n/a:** the site hasn't the thing. Never for work not done: `check` fails an `n/a` the package
+  itself contradicts. Say so in the manifest's `na`, with the reason and the
   evidence (an address, or the reference that shows it).
 
 Go round steps 5 and 6 until no point is `fail` or `untested`.
@@ -191,6 +213,20 @@ source from being ready, and `check` names it under "needs live" with the comman
 - Report: each point that is `n/a` and why, anything that waits for the owner (a required point
   marked `n/a`, a declaration no case proves, code the lint flagged for a look), the live
   requests used, and anything the spec couldn't say.
+
+## Publishing
+
+On the owner's word alone, asked for each time with what changes in each source. This repository
+is public: `main` holds the sources and their recordings, `repo` what Shiori installs.
+
+1. Fill `dist/` with what `repo` holds now, so versions count on from what was last published.
+   Never pack onto a trial.
+2. `npm run sources -- release`, and read what it lists as new for the owner.
+3. Look through every commit to be pushed for what mustn't be public: a picture, a cookie, a token,
+   a key, a person's email or address, a path of this computer.
+4. Commit `dist/` as the next commit of `repo`, its files byte for byte (its `.gitattributes` says
+   `* -text`), and check each against the index's SHA-256 as committed.
+5. Push `main` and `repo` together, then download what was published and check it again.
 
 ## Extending or repairing
 

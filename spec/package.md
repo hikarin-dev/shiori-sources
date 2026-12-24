@@ -181,6 +181,7 @@ interface Words {
   address or the reference that shows the site lacks the thing.
 - **S1.16** A category or a rating outside the app's own is declared in `words`, by the spec's
   spelling and name for it.
+- **S1.17** It has an `icon`: the site's own, or for a site with none the mark drawn for the package.
 
 A filter and an order are owed only where the site serves the filtered answer in the same single
 request as the list or search itself, or where the answer already fetched carries what it filters

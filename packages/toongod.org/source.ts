@@ -117,7 +117,9 @@ function description(doc: Document, key: string): string | undefined {
 function cardOf(el: Element): Item | undefined {
   const link = first(el, '.post-title a'), ref = slugsOf(attr(link, 'href'))?.series, title = text(link?.textContent);
   if (!ref || !title) return undefined;
-  return compact<Item>({ ...derivedOf({ ...seriesOf(el, ref, title), cover: pictureOf(first(el, 'img')) }), stats: compact({ score: Number(text(first(el, '.total_votes')?.textContent)) || undefined }) } as Item);
+  // (How many chapters it has a card doesn't say, only its newest: that one's number, whole.)
+  const chapters = Math.floor(chapterNumber(text(first(el, '.latest-chap .chapter a')?.textContent)).number ?? 0) || undefined;
+  return compact<Item>({ ...derivedOf({ ...seriesOf(el, ref, title), cover: pictureOf(first(el, 'img')), chapters }), stats: compact({ score: Number(text(first(el, '.total_votes')?.textContent)) || undefined }) } as Item);
 }
 
 // ── A chapter ──

@@ -212,6 +212,7 @@ of the points beside it.
 | The check | Points |
 |---|---|
 | The manifest fits the schema, and its patterns are well made | S1.1, S1.6, S1.7, S1.9, S1.11, S4.7, S7.1, S7.5, S8.1, S8.3 |
+| It has an icon | S1.17 |
 | Every word the manifest declares is in the spec's list, by its spelling and name | S1.16 |
 | The package's files and their lint | S1.2, S1.3, S1.5, S4.1, S4.2, S4.5, S5.1, S5.2, S7.3 |
 | Each case runs in a fresh frame, and again in a used one, with the same answer | S1.4 |
@@ -222,8 +223,10 @@ of the points beside it.
 | `reads(link(ref))` is `ref`, for every ref in every answer | S1.15 |
 | Every answer fits the model, with no empty value, no markup and no word outside its list | S2.1–S2.4 |
 | Chapter refs are unique, and volumes come after chapters | S2.5, S2.7 |
+| Where the person chooses `languages`, a series with no chapter in them lists those it has | S2.5 |
 | `extra` is within its size, `derive(extra)` of each item answers that item with no request, and no case expects derive to fail | S2.10, S2.11, S3.12 |
 | A list's parts move on: no item twice, and the last `next` is `null` | S3.1 |
+| The tags, people and counts an item says are on a card too | S3.6 |
 | A ref a list gave opens as an item, wherever a case has both | S3.2 |
 | A series' roster took no request a chapter | S3.8 |
 | A work's page count is the number of entries `pages` gave | S3.9 |
@@ -252,7 +255,7 @@ Each point of a source is one of:
 | `pass` | Proved |
 | `fail` | Disproved |
 | `untested` | Nothing proves it yet. It counts as lacking |
-| `n/a` | The site hasn't the thing. It needs a reason and its evidence in the manifest's `na` |
+| `n/a` | The site hasn't the thing. It needs a reason and its evidence in the manifest's `na`. One the package itself shows the site has (a search it declares, a call it answers, a page it reads) is a `fail` |
 
 - **The list of points is the spec's, never the manifest's.** A thing a source leaves out isn't
   skipped: its points show as `untested` until they pass or are marked `n/a` with a reason.
@@ -350,7 +353,7 @@ interface Report {
   case's, and when each was given) and the hosts its requests reached. The job copies its date into the report and says whether the code
   has changed since.
 - The site's own pages are read from snapshots, with cases of their own ([capture.md](capture.md)).
-- The app shows the report in the source's own settings, by point, in plain words, with "checked
+- The app is to show the report in the source's own settings (it doesn't yet), by point, in plain words, with "checked
   against the site on …". Replay proves the parser, not the site, so nothing there reads as
   "works today".
 
@@ -372,5 +375,7 @@ The one way a package is made.
 
 - A host loads packages from that folder, or from the address it's later published at, and from
   nowhere else, bar a development start that says so.
+- It packs onto what was last published, which `dist/` holds, so a version is counted on from
+  that and never from a trial ([PLAYBOOK.md](../PLAYBOOK.md), Publishing).
 - When the helpers change, every package is packed again, so no two sources read a date or a
   language differently.

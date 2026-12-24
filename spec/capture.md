@@ -51,7 +51,8 @@ answer is, and one that doesn't fit is no answer.
 - **S11.1** On a page of the site's reader it says what is open, and the page of each picture.
 - **S11.2** On a page of the site that lists galleries it says each one's ref and title.
 
-A source with no `capture.ts` marks both not applicable (`na`), with the reason.
+Every source whose site has web pages people read on has a `capture.ts`. Only a source of a site with
+no such pages (an API alone) goes without, and marks both not applicable (`na`), with the reason.
 
 ## How it's proved
 

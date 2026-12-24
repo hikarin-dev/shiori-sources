@@ -1,11 +1,12 @@
 # Shiori sources
 
 Every source Shiori reads from lives here as a package, with the spec they're written
-against and (from P2) the tools that test and pack them. Nothing here ships inside the public app.
+against and the tools that test and pack them. Nothing here ships inside the public app.
 
 ## Installing them
 
-In Shiori Desktop, open **Settings → Browse → Repositories** and paste this repository's address:
+In Shiori Desktop, or in the Shiori web app with the browser extension, open **Settings → Extension →
+Repositories** and paste this repository's address:
 
 ```
 https://github.com/hikarin-dev/shiori-sources
@@ -13,6 +14,15 @@ https://github.com/hikarin-dev/shiori-sources
 
 Shiori reads the packed sources from the `repo` branch: what the release job wrote (`index.json` and
 `packages/<id>/<version>/`), byte for byte, and nothing else. It's never edited by hand.
+
+- In Chrome, the extension needs **Allow User Scripts** switched on, on its Details page. In Firefox its popup asks for the permission.
+- A source whose site puts up a check that only a real browser passes is only available in the extension.
+
+## Adding a source
+
+Follow [PLAYBOOK.md](PLAYBOOK.md) from top to bottom; [spec/](spec/README.md) is what a source is held to.
+`npm run sources -- new <id> --kind <works|series|both>` writes the files to start from, and
+`npm run sources -- check <id>` says what is still missing, one verdict per point of the spec.
 
 ## What's here
 
@@ -41,7 +51,7 @@ Everything here is TypeScript, run by Node as it stands (Node 24 or later: no bu
 
 ## How a site is asked
 
-`record`, `live` and `sign-in` run the package in Shiori Desktop's own runner, started for
+`record`, `live`, `look` and `sign-in` run the package in Shiori Desktop's own runner, started for
 development (`tools/runner/`): the app's Electron, its sender, its site pages and its session,
 with the package loaded as its working folder. A source whose manifest needs what Shiori Desktop
 can't give (a site's check that passes only in a real browser) is run in Edge or Chrome instead, on
@@ -69,8 +79,8 @@ The spec says what a tool does when it's whole. Until then:
 
 - **Recordings are kept whole.** Nothing trims one to what the cases read.
 - **A stand-in can't be drawn,** so a source that puts a scrambled page back can't be replayed.
-- **`arrange`, thumbnail sheets and archives** have no check: their points read "this tester
-  doesn't check … yet".
+- **`arrange`** has no check: its point (S6.2) reads "this tester doesn't check … yet".
+- **The app doesn't show a source's report yet.** It's published with each package (`report.json`).
 - **`today.json` has a stored page's key, and a stored chapter ref's form, for the sites rebuilt
   so far.** Each is added, from the site's continuity sheet, before its source is rebuilt.
 - **There's no `bench`.**

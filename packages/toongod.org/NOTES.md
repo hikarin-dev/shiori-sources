@@ -30,6 +30,7 @@ Read from this source's recordings (`recordings/toongod.org`).
 - **Every list is the search page with no words.** It holds the same series in the same order as the site's own list pages
   (`/webtoon/?m_orderby=latest`, asked once to compare: 118 parts of 18 in both), and gives each one's other names, people,
   genres, status and year besides. So a card's details cost no request (`details: inline`).
+  Its count of chapters is the number of the newest one the card names, whole.
 - **Several genres** are asked together with `op=1`, the site's "having all selected genres": a second genre narrows a list.
   Its own default is any of them.
 - **Covers.** A list's picture is a small copy that says its size in its name (`-193x278`); the file without it is the full

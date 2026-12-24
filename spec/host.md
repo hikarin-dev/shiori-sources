@@ -116,8 +116,9 @@ A source answers `pages` and pictures. Everything around them is here.
   is and set on it while the host runs ([requests.md](requests.md), Accounts). Signing out
   clears the cookies of the domains the manifest names, and forgets what was pasted. Secrets are kept where
   the host keeps secrets, and no source can read them: a key is entered in the source's
-  settings, kept encrypted by the system's own store, handed to the gate alone, and removed by
-  signing out. The host tells the library whether the
+  settings, handed to the gate alone, and removed by signing out. It's kept encrypted by the
+  system's own store where the host can reach one (Shiori Desktop); a browser gives an extension
+  none, so there it's kept in the extension's own storage, as it is. The host tells the library whether the
   person is signed in to each source (a key entered, cookies pasted, or the session its window
   set: the cookies that carry it, noted by name as the window closes, still there), for the limits that raises
   (L2.2), and to show them signed in whether or not the source's `account()` names them.
@@ -125,14 +126,16 @@ A source answers `pages` and pictures. Everything around them is here.
   function of `page.ts` in the page's own world at the moment the manifest says, and hands it a
   channel only the two share. On `check` it shows the person the page the `check` sign names, or
   else the page that earns the pass, on the same session, and resumes what waited once it
-  passes. It closes a page no one has used for a while. The site's own scripts can
+  passes. In a browser's extension that page is a tab of the person's own browser. It closes a page
+  no one has used for a while. The site's own scripts can
   neither read nor forge what passes between the function and the host. The page goes only to
   the hosts the manifest declares, opens no window, downloads nothing and is granted nothing.
 - **H4 The frame** a source runs in (The wall, below).
 - **H5 Stores and reports:** where pages, galleries, settings and the traffic log are kept, and
   where a job's progress is told.
 - **H6 Saying what it can't host.** A source whose `needs` the host can't give is listed as
-  unavailable there, with the reason. It's never run in part.
+  unavailable there, with the reason. It's never run in part. A source that needs `check` runs in a
+  browser's extension, and Shiori Desktop says it's only available there.
 - **H7 Checking before installing.** The host checks each file of a package against the index's
   SHA-256 before it installs it, and asks the person again when an update reaches a host the
   version before didn't.
@@ -161,12 +164,15 @@ app's but its channel.
 
 How strongly the wall is held differs by host, and the difference is deliberate:
 
-- **Where a person installs packages from an address,** the wall is real. The frame has a
+- **Where a person installs packages from an address in Shiori Desktop,** the wall is real. The frame has a
   session of its own with its network shut: every request cancelled, a proxy that leads nowhere,
   no peer connections outside that proxy, no navigating away, no windows. And one setting of the
   whole host, since no session can refuse it: no page looks a name up because a hint asked it to
   (`dns-prefetch`; a lookup goes to whoever answers for the name). A content policy is a second
   layer that names what a source tried.
+- **Where a person installs them in a browser's extension,** the wall is weaker: a browser lets no
+  extension close every way out of a page (peer connections, a hint to connect ahead). The frame's
+  content policy is all that holds it, and the person is told so before they add an address.
 - **Where the packages were bundled when the host was built,** the wall is a guard against
   accident. It's there so a source that works there works everywhere, not for safety.
 

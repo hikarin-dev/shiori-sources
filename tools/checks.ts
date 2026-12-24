@@ -125,6 +125,19 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
     return proved ? pass : none(nothing);
   };
 
+  // What an item says that Browse shows on a card, and no card says.
+  const ON_CARDS = ['tags', 'people', 'counts.pages', 'counts.chapters'];
+  const saidBy = (...calls: string[]) => new Set(of(...calls).flatMap(({ c, r }) => (c.call === 'item' ? [r.value] : c.call === 'detailsOf' ? r.value as Json[] : (r.value as { items: Json[] }).items)).flatMap((one) => [...givenBy(one as unknown as Item)]));
+  const bareCards = () => { const cards = saidBy('list', 'search', 'detailsOf'), own = saidBy('item'); return ON_CARDS.filter((name) => own.has(name) && !cards.has(name)); };
+  // A point marked not applicable that the package itself shows the site has: what says so.
+  const has = (...calls: string[]) => calls.find((call) => out.calls.includes(call));
+  const shown: Record<string, () => string | false | undefined> = {
+    'S3.3': () => manifest.search && 'the manifest declares `search`',
+    'S3.6': () => (manifest.details || ON_CARDS.some((name) => saidBy('list', 'search', 'detailsOf').has(name))) && 'the manifest declares `details` or a card carries them',
+    'S3.10': () => has('thumbs') && 'the source has `thumbs`', 'S3.11': () => has('archive') && 'the source has `archive`', 'S7.2': () => has('account') && 'the source has `account`',
+    'S11.1': () => !!e.pages?.some(({ seen }) => seen?.open && seen.pages.length) && 'capture.ts reads its reader', 'S11.2': () => !!e.pages?.some(({ seen }) => seen?.listed?.length) && 'capture.ts reads its lists',
+  };
+
   // ── The checks the tester owns, by point ──
   const tester: Record<string, () => Part> = {
     'S1.4': () => each(done, 'no case yet', ({ c, r }) => (stable(r.again.value) !== stable(r.value) || r.again.error?.code !== r.error?.code ? `${c.name} answers otherwise in a used frame` : null)),
@@ -169,8 +182,22 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       const declared = [...(manifest.words?.category ?? []).map((w) => ({ w, list: DECLARABLE.category })), ...(manifest.words?.rating ?? []).map((w) => ({ w, list: DECLARABLE.rating }))];
       return each(declared, 'the manifest declares no word', ({ w, list }) => (list.some((known) => known.id === w.id && known.name === w.name) ? null : `"${w.id}" (${w.name}) isn't in the spec's list by that spelling and name`));
     },
+    'S1.17': () => (manifest.icon ? pass : failed('the manifest names no `icon`: the site\'s own at a lasting address, or a small mark drawn for the package where it has none')),
     'S2.1': () => noted('S2.1'), 'S2.2': () => noted('S2.2'), 'S2.3': () => noted('S2.3'), 'S2.4': () => noted('S2.4'),
-    'S2.5': () => each(rosters, 'no case answers a chapter list yet', ({ chapters: list, name }) => (new Set(list.map((ch) => ch.ref)).size === list.length ? null : `${name} gives a chapter's ref twice`)),
+    'S2.5': () => {
+      const twice = each(rosters, 'no case answers a chapter list yet', ({ chapters: list, name }) => (new Set(list.map((ch) => ch.ref)).size === list.length ? null : `${name} gives a chapter's ref twice`));
+      if (!('ok' in twice && twice.ok) || !manifest.settings?.some((s) => s.id === 'languages' && s.kind === 'many')) return twice;
+      // The languages are chosen: a series with no chapter in them lists those it has, at once or in the part after.
+      let proved = false;
+      for (const { c, r } of of('chapters')) {
+        const chosen = c.settings?.languages as string[] | undefined, { items: list, next } = r.value as unknown as { items: Chapter[]; next: Json };
+        if (!chosen?.length) continue;
+        const rest = list.length || next === null ? list : of('chapters').filter((o) => o.c.args[0] === c.args[0] && stable(o.c.args[1] ?? null) === stable(next)).flatMap((o) => (o.r.value as unknown as { items: Chapter[] }).items);
+        if (!list.length && next === null && c.args[1] == null) return failed(`${c.name} lists nothing in the languages chosen (${chosen.join(', ')}): a series with no chapter in them lists those it has`);
+        proved ||= rest.length > 0 && rest.every((ch) => ch.language !== undefined && !chosen.includes(ch.language));
+      }
+      return proved ? pass : none('no case chooses `languages` a series has no chapter in: it lists those it has (a `chapters` case with `settings`)');
+    },
     'S2.7': () => each(rosters.filter(({ chapters: list }) => list.some((ch) => ch.kind === 'volume')), 'no case answers a volume', ({ chapters: list, name }) => {
       const first = list.findIndex((ch) => ch.kind === 'volume');
       return list.slice(first).every((ch) => ch.kind === 'volume') ? null : `${name} lists a chapter after a volume`;
@@ -205,6 +232,10 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       const listed = new Set(of('list', 'search').flatMap(({ r }) => (r.value as unknown as { items: Item[] }).items.map((item) => item.ref)));
       const opened = done.filter(({ c }) => c.call === 'item' && listed.has(String(c.args[0])));
       return each(opened, 'no case opens a ref a list gave', ({ c, r }) => (r.error ? `${c.name}: a ref a list gave fails as "${r.error.code}"` : null));
+    },
+    'S3.6': () => {
+      const bare = bareCards();
+      return bare.length ? failed(`an item says ${bare.join(', ')}, and no card does: a card gives them in the list's own answer (\`details: inline\`), or by \`detailsOf\` (\`apart\`)`) : pass;
     },
     'S3.8': () => each(rosters.filter(({ chapters: list }) => list.length >= 3), 'no case answers a list of three chapters or more', ({ chapters: list, asked, name }) => (asked >= list.length ? `${name} took ${asked} requests for ${list.length} chapters` : null)),
     'S3.9': () => {
@@ -382,7 +413,11 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
     const na = manifest.na?.[point.id];
     const notOwed = kind(point);
     if (notOwed) { all[point.id] = { is: 'n/a', why: notOwed }; continue; }
-    if (na) { all[point.id] = { is: 'n/a', why: na.reason, evidence: na.evidence }; continue; }
+    if (na) {
+      const bare = point.id === 'S3.6' ? tester['S3.6']!() : pass, said = shown[point.id]?.();
+      all[point.id] = 'ok' in bare && !bare.ok ? { is: 'fail', why: bare.why } : said ? { is: 'fail', why: `it is marked not applicable, and ${said}` } : { is: 'n/a', why: na.reason, evidence: na.evidence };
+      continue;
+    }
     const parts = point.proof.map((proof) => proofs[proof]?.(point.id) ?? none(`nothing here proves by "${proof}"`));
     const broken = parts.find((part): part is { ok: false; why: string } => 'ok' in part && !part.ok);
     const lacking = parts.find((part): part is { none: string } => 'none' in part);

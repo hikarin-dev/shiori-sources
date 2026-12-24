@@ -1,6 +1,6 @@
 // tools/scaffold.ts — a new package for an author to start from: a manifest whose every value still to give
-// says so, a source whose required calls fail as `changed` until they're written, an empty `cases/`, and the
-// notes' headings. Nothing in it passes the schema, the lint or the tester until the author fills it in.
+// says so, a source whose required calls fail as `changed` until they're written, the reading of the site's own
+// pages, an empty `cases/`, and the notes' headings. Nothing in it passes the schema, the lint or the tester until the author fills it in.
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ID, SPEC } from './host.ts';
@@ -15,6 +15,7 @@ function manifestOf(id: string, kind: typeof KINDS[number], family: Record<strin
     id,
     name: fill('the site\'s name, as it is shown everywhere'),
     home: fill('the site\'s front page, an https address'),
+    icon: fill('the site\'s own icon, at a lasting address; for a site with none, a small mark drawn as an SVG data: address'),
   };
   if (family) {
     return {
@@ -57,6 +58,20 @@ ${kind === 'works' ? '' : '  // chapters(ref, next, kept?) goes here where `item
 `;
 }
 
+const captureOf = (id: string) => `// ${id}: ${fill('what the site\'s own reader and lists look like, in a line.')}
+// Read as a person browses the site in their own browser (spec/capture.md). For a site with no web pages
+// people read on, delete this file and mark S11.1 and S11.2 in the manifest's \`na\`.
+import { defineCapture } from '../../lib/index.ts';
+
+export default defineCapture(() => ({
+  pictures: '${fill('the page pictures of its reader, as a CSS selector')}',
+  // page(img): the page's number, from 1, or what only that page's picture holds.
+  page: () => null,
+  // listed(): the ref and title of each gallery the page lists, null on a page that isn't a list.
+  listed: () => null,
+}));
+`;
+
 const NOTES = (id: string) => `# ${id}
 
 What was learned about the site while writing this source.
@@ -97,7 +112,10 @@ export function scaffold(root: string, id: string, o: { kind: 'works' | 'series'
   };
   mkdirSync(join(dir, 'cases'), { recursive: true });
   write('manifest.json', `${JSON.stringify(manifestOf(id, o.kind, family, o.family), null, 2)}\n`);
-  if (!family) write('source.ts', sourceOf(id, o.kind));
+  if (!family) {
+    write('source.ts', sourceOf(id, o.kind));
+    write('capture.ts', captureOf(id));
+  }
   written.push(`packages/${id}/cases/`);
   if (!there.includes('NOTES.md')) write('NOTES.md', NOTES(id));
   return written;

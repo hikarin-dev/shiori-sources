@@ -22,6 +22,9 @@
       "years": {
         "start": 2025
       },
+      "counts": {
+        "chapters": 91
+      },
       "stats": {
         "score": 4.4
       }
@@ -74,6 +77,9 @@
       "years": {
         "start": 2021
       },
+      "counts": {
+        "chapters": 217
+      },
       "stats": {
         "score": 4.6
       }
@@ -105,6 +111,9 @@
       "years": {
         "start": 2026
       },
+      "counts": {
+        "chapters": 6
+      },
       "stats": {
         "score": 3.8
       }
@@ -135,6 +144,9 @@
       "status": "ongoing",
       "years": {
         "start": 2026
+      },
+      "counts": {
+        "chapters": 41
       },
       "stats": {
         "score": 4.2
@@ -180,6 +192,9 @@
       "status": "ongoing",
       "years": {
         "start": 2024
+      },
+      "counts": {
+        "chapters": 78
       },
       "stats": {
         "score": 4.6
@@ -238,6 +253,9 @@
       "years": {
         "start": 2020
       },
+      "counts": {
+        "chapters": 432
+      },
       "stats": {
         "score": 4.5
       }
@@ -269,6 +287,9 @@
       "status": "ongoing",
       "years": {
         "start": 2026
+      },
+      "counts": {
+        "chapters": 2
       },
       "stats": {
         "score": 4.4
@@ -307,6 +328,9 @@
         }
       ],
       "status": "ongoing",
+      "counts": {
+        "chapters": 20
+      },
       "stats": {
         "score": 3.2
       }
@@ -354,6 +378,9 @@
       "years": {
         "start": 2023
       },
+      "counts": {
+        "chapters": 160
+      },
       "stats": {
         "score": 4
       }
@@ -389,6 +416,9 @@
       "years": {
         "start": 2023
       },
+      "counts": {
+        "chapters": 143
+      },
       "stats": {
         "score": 2.8
       }
@@ -421,6 +451,9 @@
       "years": {
         "start": 2026
       },
+      "counts": {
+        "chapters": 14
+      },
       "stats": {
         "score": 4.3
       }
@@ -452,6 +485,9 @@
       "status": "ongoing",
       "years": {
         "start": 2026
+      },
+      "counts": {
+        "chapters": 11
       },
       "stats": {
         "score": 3
@@ -493,6 +529,9 @@
       "years": {
         "start": 2026
       },
+      "counts": {
+        "chapters": 34
+      },
       "stats": {
         "score": 4.3
       }
@@ -531,6 +570,9 @@
       "status": "ongoing",
       "years": {
         "start": 2026
+      },
+      "counts": {
+        "chapters": 7
       },
       "stats": {
         "score": 4.5
@@ -572,6 +614,9 @@
       "status": "ongoing",
       "years": {
         "start": 2025
+      },
+      "counts": {
+        "chapters": 82
       },
       "stats": {
         "score": 3.4
@@ -618,6 +663,9 @@
       "years": {
         "start": 2025
       },
+      "counts": {
+        "chapters": 73
+      },
       "stats": {
         "score": 4
       }
@@ -654,6 +702,9 @@
       "years": {
         "start": 2025
       },
+      "counts": {
+        "chapters": 58
+      },
       "stats": {
         "score": 4
       }
@@ -688,6 +739,9 @@
       "status": "ongoing",
       "years": {
         "start": 2026
+      },
+      "counts": {
+        "chapters": 30
       },
       "stats": {
         "score": 4.1

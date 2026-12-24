@@ -10,5 +10,5 @@ repository. Read it now and follow its steps in order.
 
 - One agent per source, start to end. Start no helper agents.
 - Several sources asked at once are the same steps, one source after another.
-- The site is asked only through the playbook's `record` and `live` commands.
+- The site is asked only through the playbook's `record`, `live` and `look` commands.
 - If a step can't be done as written, stop and report why. Don't find another way.

@@ -59,7 +59,7 @@ test('one verdict per point of the spec: what the cases prove passes, what nothi
   assert.match(all['S1.8']!.why!, /in `gives` and filled by no case: cover/);
   assert.deepEqual([is('S3.9'), is('S6.1'), is('S3.15'), is('S1.10')], ['untested', 'untested', 'untested', 'untested'], 'S1.10 also needs a run against the site');
   assert.deepEqual([is('S9.1'), is('S10.1'), all['S9.1']!.why], ['n/a', 'n/a', 'no one has galleries from it yet']);
-  assert.equal(Object.keys(all).length, 76, 'every point a source owes has a verdict');
+  assert.equal(Object.keys(all).length, 77, 'every point a source owes has a verdict');
   assert.deepEqual(waiting(e, all), []);
 });
 
@@ -190,6 +190,50 @@ test('S9.3 a match moved answers is held to its series\' chapter list, as the ca
   e.pkg.cases = e.pkg.cases.filter((c) => c.name !== 'moved-lost');
   add('moved-none', 'moved', ['4568', { titleHid: 's1' }], { series: 's1', match: { number: 2, language: 'fr' } });
   assert.deepEqual([s93().is, s93().why], ['fail', 'moved-none\'s match finds no chapter in "s1" as its cases recorded it']);
+});
+
+test('S1.17 a source names its icon', async () => {
+  const e = await evidence();
+  assert.match(verdicts(e)['S1.17']!.why!, /names no `icon`/);
+  e.pkg.manifest = { ...manifest, icon: 'https://example.org/icon.png' };
+  assert.equal(verdicts(e)['S1.17']!.is, 'pass');
+});
+
+test('S3.6 what an item says of its tags, people and counts a card says too; a point the package itself shows can\'t be marked not applicable', async () => {
+  const e = await evidence();
+  e.answers = new Map(e.answers);
+  const ran = (name: string) => e.out.ran.find((r) => r.name === name)!;
+  const card = (ran('list-1').value as { items: Record<string, Json>[] }).items[0]!, item = ran('item').value as Record<string, Json>;
+  e.pkg.cases = cases.map((c) => (c.name === 'list-1' ? { ...c, proves: ['S3.6'] } : c));
+  const now = () => { for (const name of ['list-1', 'item']) ran(name).again.value = ran(name).value!; e.answers.set('list-1', ran('list-1').value!); e.answers.set('item', ran('item').value!); return verdicts(e)['S3.6']!; };
+  assert.equal(now().is, 'pass', 'an item with none of them asks nothing of its cards');
+  Object.assign(item, { tags: [{ kind: 'genre', name: 'Drama' }], counts: { chapters: 3 }, stats: { score: 4 } });
+  assert.deepEqual([now().is, now().why], ['fail', 'an item says tags, counts.chapters, and no card does: a card gives them in the list\'s own answer (`details: inline`), or by `detailsOf` (`apart`)']);
+  card.counts = { chapters: 3 };
+  assert.match(now().why!, /^an item says tags, and no card/);
+  e.pkg.manifest = { ...manifest, na: { 'S3.6': { reason: 'made up', evidence: 'none' } } };
+  assert.match(now().why!, /^an item says tags/, 'marked not applicable all the same');
+  card.tags = [{ kind: 'genre', name: 'Drama' }];
+  assert.deepEqual([now().is, now().why], ['fail', 'it is marked not applicable, and the manifest declares `details` or a card carries them']);
+  e.pkg.manifest = { ...manifest, search: {}, na: { 'S3.3': { reason: 'made up', evidence: 'none' } } };
+  assert.deepEqual([now(), verdicts(e)['S3.3']!.why], [{ is: 'pass' }, 'it is marked not applicable, and the manifest declares `search`']);
+});
+
+test('S2.5 a series with no chapter in the languages chosen lists those it has: a source of chosen languages proves it by a case', async () => {
+  const languages = { id: 'languages', name: 'Languages', kind: 'many' as const, options: ['en', 'fr'], default: ['en'] };
+  const e = await evidence([], { ...manifest, settings: [languages] });
+  e.answers = new Map(e.answers);
+  const list = (name: string, value: Json, chosen?: string[]) => {
+    e.pkg.cases = [...e.pkg.cases, { name, call: 'chapters', args: ['a1', null], asks: [], gives: 'x', proves: ['S2.5'], ...(chosen ? { settings: { languages: chosen } } : {}) }];
+    e.answers.set(name, value);
+    const one = e.out.ran.find((r) => r.name === 'list-1')!;
+    e.out.ran = [...e.out.ran, { ...one, name, value, again: { ...one.again, value }, asked: [], refs: [], findings: [], exchanged: [], told: [] }];
+    return verdicts(e)['S2.5']!;
+  };
+  assert.match(list('chapters', { items: [{ ref: 'a1-1', number: 1, language: 'en' }], next: null }).why!, /^no case chooses `languages` a series has no chapter in/);
+  assert.match(list('chosen', { items: [{ ref: 'a1-2', number: 1, language: 'fr' }], next: null }, ['fr']).why!, /^no case chooses `languages` a series has no chapter in/);
+  assert.equal(list('other', { items: [{ ref: 'a1-1', number: 1, language: 'en' }], next: null }, ['fr']).is, 'pass');
+  assert.match(list('none', { items: [], next: null }, ['fr']).why!, /^none lists nothing in the languages chosen \(fr\)/);
 });
 
 test('a source that keeps something between calls, a case that proves a point, and a point marked not applicable', async () => {

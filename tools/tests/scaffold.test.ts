@@ -13,12 +13,12 @@ const roots: string[] = [];
 after(() => { for (const root of roots) rmSync(root, { recursive: true, force: true }); });
 const fresh = () => { const root = mkdtempSync(join(tmpdir(), 'scaffold-')); roots.push(root); return root; };
 
-test('S1.2 a scaffold writes the manifest, source.ts, an empty cases/ and NOTES.md, and nothing else', () => {
+test('S1.2 a scaffold writes the manifest, source.ts, capture.ts, an empty cases/ and NOTES.md, and nothing else', () => {
   const root = fresh();
   const written = scaffold(root, 'sample', { kind: 'series' });
-  assert.deepEqual(written, ['packages/sample/manifest.json', 'packages/sample/source.ts', 'packages/sample/cases/', 'packages/sample/NOTES.md']);
+  assert.deepEqual(written, ['packages/sample/manifest.json', 'packages/sample/source.ts', 'packages/sample/capture.ts', 'packages/sample/cases/', 'packages/sample/NOTES.md']);
   const dir = join(root, 'packages', 'sample');
-  assert.deepEqual(readdirSync(dir).sort(), ['NOTES.md', 'cases', 'manifest.json', 'source.ts']);
+  assert.deepEqual(readdirSync(dir).sort(), ['NOTES.md', 'capture.ts', 'cases', 'manifest.json', 'source.ts']);
   assert.deepEqual(readdirSync(join(dir, 'cases')), []);
   const manifest = JSON.parse(readFileSync(join(dir, 'manifest.json'), 'utf8'));
   assert.equal(manifest.id, 'sample');
@@ -54,7 +54,7 @@ test('S1.1 a fresh scaffold\'s manifest is strict JSON that fails the schema unt
   scaffold(root, 'sample', { kind: 'works' });
   const text = readFileSync(join(root, 'packages', 'sample', 'manifest.json'), 'utf8');
   const faults = manifestFaults(JSON.parse(text));
-  for (const field of ['home', 'adult', 'languages[0]', 'hosts[0]', 'pace.basis.from', 'lists[0]']) {
+  for (const field of ['home', 'icon', 'adult', 'languages[0]', 'hosts[0]', 'pace.basis.from', 'lists[0]']) {
     assert.ok(faults.some((f) => f.at === field), `${field} is still to fill`);
   }
   assert.ok(text.split(PLACEHOLDER).length > 8, 'each value to give says so');
@@ -65,11 +65,13 @@ test('S1.2 S1.5 a fresh scaffold fails the lint until it is filled in, and its c
   scaffold(root, 'sample', { kind: 'both' });
   const dir = join(root, 'packages', 'sample');
   const found = lintPackage(dir);
-  assert.deepEqual([...new Set(found.map((f) => `${f.point} ${f.file}`))].sort(), ['S1.2 manifest.json', 'S1.2 source.ts', 'S1.5 NOTES.md']);
+  assert.deepEqual([...new Set(found.map((f) => `${f.point} ${f.file}`))].sort(), ['S1.2 capture.ts', 'S1.2 manifest.json', 'S1.2 source.ts', 'S1.5 NOTES.md']);
   // The source's calls fail as `changed` until they're written: once their messages are, it's clean.
   const source = join(dir, 'source.ts');
   writeFileSync(source, readFileSync(source, 'utf8').replaceAll(`${PLACEHOLDER}: `, ''));
-  assert.deepEqual(lintPackage(dir).filter((f) => f.file === 'source.ts'), []);
+  const capture = join(dir, 'capture.ts');
+  writeFileSync(capture, readFileSync(capture, 'utf8').replaceAll(`${PLACEHOLDER}: `, ''));
+  assert.deepEqual(lintPackage(dir).filter((f) => f.file.endsWith('.ts')), []);
   assert.match(readFileSync(source, 'utf8'), /list: async \(\) => fail\('changed'/);
 });
 
@@ -79,7 +81,7 @@ test('S10.1 a site of a family is scaffolded as a manifest naming its family, wi
   mkdirSync(join(root, 'families', 'kin'), { recursive: true });
   writeFileSync(join(root, 'families', 'kin', 'family.json'), JSON.stringify({ kind: 'works' }));
   const written = scaffold(root, 'sample', { kind: 'works', family: 'kin' });
-  assert.ok(!written.some((f) => f.endsWith('source.ts')));
+  assert.ok(!written.some((f) => f.endsWith('.ts')));
   const manifest = JSON.parse(readFileSync(join(root, 'packages', 'sample', 'manifest.json'), 'utf8'));
   assert.equal(manifest.family, 'kin');
   assert.equal(manifest.kind, undefined, 'the family\'s kind is taken as it is');

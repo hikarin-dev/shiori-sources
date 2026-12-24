@@ -40,6 +40,9 @@
       "years": {
         "start": 2017
       },
+      "counts": {
+        "chapters": 75
+      },
       "stats": {
         "score": 3.3
       }
@@ -75,6 +78,9 @@
       "status": "ongoing",
       "years": {
         "start": 2018
+      },
+      "counts": {
+        "chapters": 59
       },
       "stats": {
         "score": 2.9
@@ -116,6 +122,9 @@
       "status": "ongoing",
       "years": {
         "start": 2018
+      },
+      "counts": {
+        "chapters": 24
       },
       "stats": {
         "score": 3.1
@@ -168,6 +177,9 @@
       "years": {
         "start": 2016
       },
+      "counts": {
+        "chapters": 18
+      },
       "stats": {
         "score": 2.7
       }
@@ -211,6 +223,9 @@
       "status": "ongoing",
       "years": {
         "start": 2016
+      },
+      "counts": {
+        "chapters": 29
       },
       "stats": {
         "score": 2.5
@@ -257,6 +272,9 @@
       "years": {
         "start": 2015
       },
+      "counts": {
+        "chapters": 49
+      },
       "stats": {
         "score": 3.1
       }
@@ -301,6 +319,9 @@
       "years": {
         "start": 2018
       },
+      "counts": {
+        "chapters": 40
+      },
       "stats": {
         "score": 3.9
       }
@@ -341,6 +362,9 @@
       "status": "ongoing",
       "years": {
         "start": 2015
+      },
+      "counts": {
+        "chapters": 10
       },
       "stats": {
         "score": 2.8
@@ -386,6 +410,9 @@
       "years": {
         "start": 2015
       },
+      "counts": {
+        "chapters": 13
+      },
       "stats": {
         "score": 3.2
       }
@@ -425,6 +452,9 @@
       "years": {
         "start": 2016
       },
+      "counts": {
+        "chapters": 18
+      },
       "stats": {
         "score": 3.5
       }
@@ -460,6 +490,9 @@
       "status": "ongoing",
       "years": {
         "start": 2016
+      },
+      "counts": {
+        "chapters": 88
       },
       "stats": {
         "score": 4.1
@@ -501,6 +534,9 @@
       "years": {
         "start": 2016
       },
+      "counts": {
+        "chapters": 73
+      },
       "stats": {
         "score": 2.6
       }
@@ -539,6 +575,9 @@
       "status": "ongoing",
       "years": {
         "start": 2018
+      },
+      "counts": {
+        "chapters": 26
       },
       "stats": {
         "score": 3.2
@@ -592,6 +631,9 @@
       "status": "completed",
       "years": {
         "start": 2016
+      },
+      "counts": {
+        "chapters": 40
       },
       "stats": {
         "score": 2.8
