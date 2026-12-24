@@ -1,11 +1,11 @@
 {
   "format": 1,
   "spec": "1",
-  "made": "2026-12-24T16:54:18.856Z",
+  "made": "2026-12-24T17:30:49.903Z",
   "packages": [
     {
       "id": "e-hentai.org",
-      "version": "1.3",
+      "version": "1.4",
       "spec": "1.0",
       "name": "E-Hentai",
       "icon": "https://e-hentai.org/favicon.ico",
@@ -35,17 +35,17 @@
         "*.hath.network:*"
       ],
       "needs": [],
-      "path": "packages/e-hentai.org/1.3/",
+      "path": "packages/e-hentai.org/1.4/",
       "files": {
-        "manifest.json": "94481b6054523ac0ffddec3f664c0d42ebdcbd5256a5bac934bddccd400d7e2a",
-        "source.js": "a60cbd392c712e8a4bc0c1c762709350e46944c62b033a1a62ea2958faf461de",
-        "capture.js": "ad8acece44f97fee26646c91dc9675d88805fe4e510b14004765053e2503367c",
-        "report.json": "40a264b2efbfa63ca31c14c9defc0b9ea10ab42830654ef701e16eb181b0334d"
+        "manifest.json": "770f82e41a3c01d07d357fd774f5c7249c9a0bb8e780fd5926a002a29e68d064",
+        "source.js": "30947e3305585f19db08e2ebbd1240be2d3acc933999a0fb81a122b9ef4637cd",
+        "capture.js": "20f490b930acb2b945d2f9359e5a03c0357691ab5042e089f6b4a914e22fc00c",
+        "report.json": "253ec129bb32b23210f95f049081d0b58b44c6c6a6bc1a567c917796ea0685f4"
       }
     },
     {
       "id": "exhentai.org",
-      "version": "1.3",
+      "version": "1.4",
       "spec": "1.0",
       "name": "ExHentai",
       "icon": "https://exhentai.org/favicon.ico",
@@ -76,12 +76,12 @@
         "*.hath.network:*"
       ],
       "needs": [],
-      "path": "packages/exhentai.org/1.3/",
+      "path": "packages/exhentai.org/1.4/",
       "files": {
-        "manifest.json": "1b9351a5a9c1622c2e9cf907f48e6a9eca5c5992f1e0e7d63f828e2ced0c5ec7",
-        "source.js": "6d88ac24d80356790dd983a9cfb86f4f4c369c5713cccfc722b0cbe26f1efe4c",
-        "capture.js": "9b478a3b71d6f261a07b94a515663cea562cd3bc5135248e1d1aaab25007d11b",
-        "report.json": "2b72e9b80901796892f4e2daf10888c4a698acf8b638daef147e4bd8cb36f870"
+        "manifest.json": "d0dca43d2463c885a73d51e3a0009d66701427be91c9dd99d1586054d8156132",
+        "source.js": "7214226b3974efda70cd20c1997fefd698fa63aebe614024647d7b7d15bb543c",
+        "capture.js": "bd144b8790aa1031b209bb3ddba200188d1afb49461dfad1a0f57d6747bf6c51",
+        "report.json": "7c42e820f80cf7e102540973833ebed63c56e676e5b67ad2ecf65ccfa71488a5"
       }
     },
     {
@@ -178,7 +178,7 @@
     },
     {
       "id": "koakuma.moe",
-      "version": "1.4",
+      "version": "1.5",
       "spec": "1.1",
       "name": "Koakuma",
       "icon": "https://koakuma.moe/favicon.ico",
@@ -207,17 +207,17 @@
         "page",
         "check"
       ],
-      "path": "packages/koakuma.moe/1.4/",
+      "path": "packages/koakuma.moe/1.5/",
       "files": {
-        "manifest.json": "a15ae177f645b570830e7750947dbb284403322d6cfdbe1e6bd1c7004700de0f",
-        "source.js": "13a0537f3cb977eb17d0f53bb4e1244ab6bdae1ca5f0ba85c8a2e8fdf59bf929",
-        "capture.js": "920debb690425c9a79d359d5c2804aba9a5ca9144287506520a2c14cf2c72fef",
-        "report.json": "36ed466676bdd169ba36eb6fd8ebbc8ee2d761459ae397cc82b37037a73dedb8"
+        "manifest.json": "f62cb03d23e1d610375e58784166cf6524feac3d885ff7c8b5a9ede0000c69a0",
+        "source.js": "20937f66205cb704c353bdcc7fdac166dade6647b29eba8511cb214bc2ff544d",
+        "capture.js": "c77c73104b83c78fcb60c123f67827d7455da8864c5792a54405eab924310807",
+        "report.json": "6b78097233387305d99af3d213721bba93ae6534bee02d34ac1ddd897d5e137f"
       }
     },
     {
       "id": "mangadex.org",
-      "version": "1.4",
+      "version": "1.5",
       "spec": "1.0",
       "name": "MangaDex",
       "icon": "https://mangadex.org/edge/challenge-assets/favicon.svg",
@@ -294,12 +294,12 @@
         "*.mangadex.network:*"
       ],
       "needs": [],
-      "path": "packages/mangadex.org/1.4/",
+      "path": "packages/mangadex.org/1.5/",
       "files": {
-        "manifest.json": "69b265da424672f3ae5e7b92da241defc0e3fed80d79beb901a0e4fb49e383a5",
-        "source.js": "a7d340c11475c3a39df491187f384e7cdfcc386cc4cc666c53879f5a83d6ce28",
-        "capture.js": "d1923c6cf39d24e9ea2ba9dacdef34fed6f2a796cd8bf6d8ead71fad7ae507d0",
-        "report.json": "d398f1971fd9624bdef51b5685c08ce7378546b287cf3829bf916bb2178e9a91"
+        "manifest.json": "aec416bea25c50c6383a1b2681205c3211a83c6d2b9438ca9a278c56b7252d1e",
+        "source.js": "dcd7095ee7303cae976c48cf42b45b238106a1969f7c150cdcc9fb0aab7191b6",
+        "capture.js": "f55c07f2d8bd3f516d07deb7585753623f9105f47f3e6d73178c9bf2dca44955",
+        "report.json": "f5f60927aa9e1fbde1ac587ebffe90c183f85b9fc73ae3c365aaaace74550aba"
       }
     },
     {

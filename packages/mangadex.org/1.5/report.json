@@ -1,0 +1,298 @@
+{
+  "spec": "1.1",
+  "id": "mangadex.org",
+  "version": "1.5",
+  "made": "2026-12-24T17:30:29.164Z",
+  "mode": "replay",
+  "points": {
+    "S1.1": {
+      "is": "pass"
+    },
+    "S1.2": {
+      "is": "pass"
+    },
+    "S1.3": {
+      "is": "pass"
+    },
+    "S1.4": {
+      "is": "pass"
+    },
+    "S1.5": {
+      "is": "pass"
+    },
+    "S1.6": {
+      "is": "pass"
+    },
+    "S1.7": {
+      "is": "pass"
+    },
+    "S1.8": {
+      "is": "pass"
+    },
+    "S1.9": {
+      "is": "pass"
+    },
+    "S1.10": {
+      "is": "pass"
+    },
+    "S1.11": {
+      "is": "pass"
+    },
+    "S1.12": {
+      "is": "pass"
+    },
+    "S1.13": {
+      "is": "pass"
+    },
+    "S1.14": {
+      "is": "pass"
+    },
+    "S1.15": {
+      "is": "pass"
+    },
+    "S1.16": {
+      "is": "pass"
+    },
+    "S1.17": {
+      "is": "pass"
+    },
+    "S2.1": {
+      "is": "pass"
+    },
+    "S2.2": {
+      "is": "pass"
+    },
+    "S2.3": {
+      "is": "pass"
+    },
+    "S2.4": {
+      "is": "pass"
+    },
+    "S2.5": {
+      "is": "pass"
+    },
+    "S2.6": {
+      "is": "pass"
+    },
+    "S2.7": {
+      "is": "pass"
+    },
+    "S2.8": {
+      "is": "pass"
+    },
+    "S2.9": {
+      "is": "pass"
+    },
+    "S2.10": {
+      "is": "pass"
+    },
+    "S2.11": {
+      "is": "pass"
+    },
+    "S2.12": {
+      "is": "pass"
+    },
+    "S3.1": {
+      "is": "pass"
+    },
+    "S3.2": {
+      "is": "pass"
+    },
+    "S3.3": {
+      "is": "pass"
+    },
+    "S3.4": {
+      "is": "pass"
+    },
+    "S3.5": {
+      "is": "pass"
+    },
+    "S3.6": {
+      "is": "pass"
+    },
+    "S3.7": {
+      "is": "pass"
+    },
+    "S3.8": {
+      "is": "pass"
+    },
+    "S3.9": {
+      "is": "pass"
+    },
+    "S3.10": {
+      "is": "n/a",
+      "why": "The site serves no thumbnails of a chapter's pages: a chapter's pages are the original files and a reduced set of the same pages (data-saver), nothing smaller.",
+      "evidence": "https://api.mangadex.org/docs/04-chapter/retrieving-chapter/"
+    },
+    "S3.11": {
+      "is": "n/a",
+      "why": "The site offers no chapter or title as one file: pages are fetched one by one from a MangaDex@Home node.",
+      "evidence": "https://api.mangadex.org/docs/04-chapter/retrieving-chapter/"
+    },
+    "S3.12": {
+      "is": "pass"
+    },
+    "S3.13": {
+      "is": "pass"
+    },
+    "S3.14": {
+      "is": "pass"
+    },
+    "S3.15": {
+      "is": "pass"
+    },
+    "S3.16": {
+      "is": "pass"
+    },
+    "S4.1": {
+      "is": "pass"
+    },
+    "S4.2": {
+      "is": "pass"
+    },
+    "S4.3": {
+      "is": "pass"
+    },
+    "S4.4": {
+      "is": "pass"
+    },
+    "S4.5": {
+      "is": "pass"
+    },
+    "S4.6": {
+      "is": "pass"
+    },
+    "S4.7": {
+      "is": "pass"
+    },
+    "S5.1": {
+      "is": "n/a",
+      "why": "No site page: every request is to the public JSON API, which needs no signer, token or check.",
+      "evidence": "https://api.mangadex.org/docs/"
+    },
+    "S5.2": {
+      "is": "pass"
+    },
+    "S5.3": {
+      "is": "n/a",
+      "why": "No site page: every request is to the public JSON API, which needs no signer, token or check.",
+      "evidence": "https://api.mangadex.org/docs/"
+    },
+    "S5.4": {
+      "is": "n/a",
+      "why": "No site page: every request is to the public JSON API, which needs no signer, token or check.",
+      "evidence": "https://api.mangadex.org/docs/"
+    },
+    "S6.1": {
+      "is": "pass"
+    },
+    "S6.2": {
+      "is": "n/a",
+      "why": "Pages are served as plain pictures, not scrambled.",
+      "evidence": "https://api.mangadex.org/docs/04-chapter/retrieving-chapter/"
+    },
+    "S6.3": {
+      "is": "pass"
+    },
+    "S6.4": {
+      "is": "pass"
+    },
+    "S7.1": {
+      "is": "pass"
+    },
+    "S7.2": {
+      "is": "n/a",
+      "why": "No sign-in: every title and chapter is read signed out; an account adds follows and lists, which the app doesn't use.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/main/src/all/mangadex/src/eu/kanade/tachiyomi/extension/all/mangadex/MangaDex.kt (reads everything signed out), and every case here was recorded signed out"
+    },
+    "S7.3": {
+      "is": "pass"
+    },
+    "S7.4": {
+      "is": "n/a",
+      "why": "No sign-in: nothing the source reads needs one.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/main/src/all/mangadex/src/eu/kanade/tachiyomi/extension/all/mangadex/MangaDex.kt (reads everything signed out), and every case here was recorded signed out"
+    },
+    "S7.5": {
+      "is": "pass"
+    },
+    "S8.1": {
+      "is": "pass"
+    },
+    "S8.2": {
+      "is": "pass"
+    },
+    "S8.3": {
+      "is": "pass"
+    },
+    "S8.4": {
+      "is": "pass"
+    },
+    "S9.1": {
+      "is": "pass"
+    },
+    "S9.2": {
+      "is": "pass"
+    },
+    "S9.3": {
+      "is": "n/a",
+      "why": "Today's galleries keep one form of ref only: the title's or the chapter's UUID in lower case. No older form is found.",
+      "evidence": "plans/source-spec-research/continuity/mangadex.md (Lasting ref: \"No older forms found\")"
+    },
+    "S9.4": {
+      "is": "pass"
+    },
+    "S9.5": {
+      "is": "pass"
+    },
+    "S9.6": {
+      "is": "pass"
+    },
+    "S10.1": {
+      "is": "n/a",
+      "why": "not a site of a family"
+    },
+    "S10.2": {
+      "is": "n/a",
+      "why": "not a site of a family"
+    },
+    "S10.3": {
+      "is": "n/a",
+      "why": "not a site of a family"
+    },
+    "S11.1": {
+      "is": "pass"
+    },
+    "S11.2": {
+      "is": "pass"
+    }
+  },
+  "gives": [
+    "languages",
+    "altTitles",
+    "description",
+    "cover",
+    "people",
+    "tags",
+    "category",
+    "rating",
+    "status",
+    "years",
+    "original",
+    "direction",
+    "related",
+    "chapter.kind",
+    "chapter.number",
+    "chapter.volume",
+    "chapter.title",
+    "chapter.posted",
+    "chapter.groups",
+    "chapter.language",
+    "chapter.pages",
+    "chapter.lock"
+  ],
+  "live": {
+    "at": "2026-12-24T17:15:11.770Z",
+    "current": true
+  }
+}
