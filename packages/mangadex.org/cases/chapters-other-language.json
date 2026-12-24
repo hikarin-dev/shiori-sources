@@ -1,0 +1,20 @@
+{
+  "call": "chapters",
+  "args": [
+    "004ae1de-8a05-494b-b8ff-2f3e0ef4ea89",
+    null
+  ],
+  "settings": {
+    "languages": [
+      "af"
+    ]
+  },
+  "proves": [
+    "S2.5",
+    "S7.5"
+  ],
+  "asks": [
+    "get-api-mangadex-org-manga-004ae1de-8a05-494b-b8ff-2f3e0ef4ea89--b1b4873f"
+  ],
+  "gives": "chapters-other-language.answer.json"
+}

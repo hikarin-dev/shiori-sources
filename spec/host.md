@@ -74,7 +74,10 @@ A source answers `pages` and pictures. Everything around them is here.
 - **L5.4 An archive** is fetched with progress and unpacked here. Its pages are its pictures in
   the natural order of their names, numbered from 1 in that order, and their number must be the
   work's page count. An entry is a picture by its bytes (L4.1). Anything else in it (a
-  `meta.json` beside `1.webp`, a text file, a folder) is skipped, and takes no number.
+  `meta.json` beside `1.webp`, a text file, a folder) is skipped, and takes no number. It is asked
+  for in a download the person started of a work with no page stored, where the source has
+  `archive` and what unlocks it is there (a key kept, or the person signed in); never to read
+  ahead. One that can't be had, or isn't the whole work, is left for the pages one by one.
 - **L5.5 A locked chapter is never asked for.**
 - **L5.6 Details that cost a request a card** are asked after the cards are shown, and filled in
   where the cards are.
@@ -256,5 +259,5 @@ runner, started for development.**
   window set goes, the same way, only with the cases that run signed in. Signing out removes them.
 - It refuses to start for a build whose budget of live requests is spent, or beside an app that
   isn't built.
-- It chooses no settings yet. A case that names settings is asked there once a host lets a
-  person choose them; until then it is replayed only.
+- A case that names settings is asked with them chosen so; any other runs with each at its
+  default.

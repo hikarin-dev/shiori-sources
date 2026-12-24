@@ -155,7 +155,7 @@ owner's), the tags' names 15, the profile 45.
 ## What waits
 
 - **The API key.** Declared (`auth` of the kind `key`, the setting `key`, sent as `Authorization: Key …` to
-  `nhentai.net` only). It unlocks the whole-gallery file (`archive`) and higher limits (`limits`). No key was had, so
-  the archive is proved only signed out (it fails as `sign-in`), and `account()` only as no one (`/user` answers 401:
-  `null`). `archive` (S3.11) and `account` (S7.2) are cases that run signed in (`signedIn`), not recorded: they wait
-  for the owner's key (`npm run sources -- sign-in nhentai.net`, then `record nhentai.net archive account`).
+  `nhentai.net` only). It unlocks the whole-gallery file (`archive`, S3.11) and higher limits (`limits`); `account`
+  (S7.2) says whose it is. Both cases ran signed in on the real site on 2026-12-22 and answered the same; signed out,
+  `archive` fails as `sign-in` and `account()` is `null` (`/user` answers 401). Not yet tried on the real site: the
+  app downloading and unpacking a whole file.

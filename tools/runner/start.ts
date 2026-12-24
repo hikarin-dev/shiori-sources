@@ -55,8 +55,6 @@ export async function writeWorking(pkg: Package, dir: string): Promise<void> {
 /** Runs `cases` in the host's runner: `record` answers what is recorded and records the rest, `live` asks everything afresh. */
 export async function develop(pkg: Package, mode: 'record' | 'live', cases: Case[], o: Start = {}): Promise<Result> {
   if (spent(pkg.recordings) >= budget(pkg.recordings)) throw new Error(`the budget of ${budget(pkg.recordings)} live requests is spent: only the owner raises it`);
-  const chosen = cases.filter((c) => c.settings && Object.keys(c.settings).length);
-  if (chosen.length) throw new Error(`the host's runner chooses no setting, so a case that names settings can't run in it yet: ${chosen.map((c) => c.name).join(', ')}`);
   return holding(o, () => developing(pkg, mode, cases, o));
 }
 async function developing(pkg: Package, mode: 'record' | 'live', cases: Case[], o: Start): Promise<Result> {

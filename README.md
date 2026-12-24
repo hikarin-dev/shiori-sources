@@ -67,8 +67,6 @@ a profile of the tool's own (`tools/runner/browser.ts`). Nothing is shown on the
 
 The spec says what a tool does when it's whole. Until then:
 
-- **A case that names `settings` runs only in replay.** The runner runs each setting at its
-  default, so `record` and `live` refuse such a case.
 - **Recordings are kept whole.** Nothing trims one to what the cases read.
 - **A stand-in can't be drawn,** so a source that puts a scrambled page back can't be replayed.
 - **`arrange`, thumbnail sheets and archives** have no check: their points read "this tester

@@ -1,0 +1,192 @@
+{
+  "items": [
+    {
+      "ref": "fd6f695e-125b-47e9-8067-8209288893be",
+      "number": 1,
+      "volume": 1,
+      "posted": 1724806936,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "fr",
+      "lock": {
+        "kind": "external"
+      }
+    },
+    {
+      "ref": "61893f55-1a94-4539-8184-415ac4188ced",
+      "number": 2,
+      "volume": 1,
+      "posted": 1724806939,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "fr",
+      "lock": {
+        "kind": "external"
+      }
+    },
+    {
+      "ref": "b6f29127-290b-404a-8807-a31503cbb21b",
+      "number": 3,
+      "volume": 1,
+      "posted": 1724806942,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "fr",
+      "lock": {
+        "kind": "external"
+      }
+    },
+    {
+      "ref": "c73e8c1f-b00e-4087-8443-042915b00653",
+      "number": 3.5,
+      "volume": 1,
+      "title": "Extra mission: 19",
+      "posted": 1789312457,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "fr",
+      "lock": {
+        "kind": "external"
+      }
+    },
+    {
+      "ref": "434bd2bc-cc88-4a17-a532-e8705c268d17",
+      "number": 134,
+      "posted": 1778425596,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "fr",
+      "lock": {
+        "kind": "external"
+      }
+    },
+    {
+      "ref": "76b13cf6-ce94-47ae-99ea-e49390ba0e92",
+      "number": 138,
+      "posted": 1787766716,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "fr",
+      "lock": {
+        "kind": "external"
+      }
+    },
+    {
+      "ref": "99ad841f-4b81-490a-884d-55820430cba6",
+      "number": 139.1,
+      "title": "(première partie)",
+      "posted": 1785683257,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "fr",
+      "lock": {
+        "kind": "external"
+      }
+    },
+    {
+      "ref": "0a7f020e-3248-434d-bcf5-05bb0e48ca0e",
+      "number": 139.2,
+      "title": "(deuxième partie)",
+      "posted": 1786892837,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "fr",
+      "lock": {
+        "kind": "external"
+      }
+    },
+    {
+      "ref": "9219ac48-f0dc-4800-8274-49381dd7cf9b",
+      "number": 140,
+      "posted": 1788120321,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "fr",
+      "lock": {
+        "kind": "external"
+      }
+    },
+    {
+      "ref": "76bc2447-d243-4c9b-bc8a-4b5af05b85ac",
+      "number": 141,
+      "posted": 1791731527,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "fr",
+      "lock": {
+        "kind": "external"
+      }
+    },
+    {
+      "ref": "3e787922-80e0-4974-8fb8-0201d837edc7",
+      "number": 142,
+      "posted": 1792941051,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "fr",
+      "lock": {
+        "kind": "external"
+      }
+    },
+    {
+      "ref": "fb59739c-45c8-49d2-89a7-076635b25ceb",
+      "number": 143,
+      "posted": 1794150735,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "fr",
+      "lock": {
+        "kind": "external"
+      }
+    },
+    {
+      "ref": "c9d39c51-79d7-408e-a988-7278f2395aae",
+      "number": 144,
+      "posted": 1795360323,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "fr",
+      "lock": {
+        "kind": "external"
+      }
+    },
+    {
+      "ref": "8fbb93a3-b1e3-45fa-9b8e-45db7e2f7530",
+      "number": 145,
+      "posted": 1796569913,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "fr",
+      "lock": {
+        "kind": "external"
+      }
+    },
+    {
+      "ref": "5c02fc5d-8b6f-4487-82e9-1c06a4114e93",
+      "number": 146,
+      "posted": 1797779503,
+      "groups": [
+        "MangaPlus"
+      ],
+      "language": "fr",
+      "lock": {
+        "kind": "external"
+      }
+    }
+  ],
+  "next": null
+}

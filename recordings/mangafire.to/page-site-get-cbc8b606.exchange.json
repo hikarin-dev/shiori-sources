@@ -1,0 +1,822 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/titles/29rn4/chapters",
+      "params": {
+        "language": "es-la",
+        "page": 1,
+        "limit": 200
+      }
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": [
+          {
+            "created_at": 1796177715,
+            "id": "x0d0x6e",
+            "language": "es-la",
+            "name": "MANGA EXTRA INÉDITO.",
+            "number": 79.6,
+            "type": "unofficial",
+            "updated_at": 1796177715,
+            "volume": 9
+          },
+          {
+            "created_at": 1796177708,
+            "id": "dmdmvek",
+            "language": "es-la",
+            "name": null,
+            "number": 79.5,
+            "type": "unofficial",
+            "updated_at": 1796177708,
+            "volume": 9
+          },
+          {
+            "created_at": 1796177697,
+            "id": "v575d5x",
+            "language": "es-la",
+            "name": null,
+            "number": 79.4,
+            "type": "unofficial",
+            "updated_at": 1796177697,
+            "volume": 9
+          },
+          {
+            "created_at": 1796177690,
+            "id": "od1dy2x",
+            "language": "es-la",
+            "name": null,
+            "number": 79.3,
+            "type": "unofficial",
+            "updated_at": 1796177690,
+            "volume": 9
+          },
+          {
+            "created_at": 1796177680,
+            "id": "mk6kxv7",
+            "language": "es-la",
+            "name": null,
+            "number": 79.2,
+            "type": "unofficial",
+            "updated_at": 1796177680,
+            "volume": 9
+          },
+          {
+            "created_at": 1796177671,
+            "id": "r060pze",
+            "language": "es-la",
+            "name": null,
+            "number": 79.1,
+            "type": "unofficial",
+            "updated_at": 1796177671,
+            "volume": 9
+          },
+          {
+            "created_at": 1768423254,
+            "id": "n303my",
+            "language": "es-la",
+            "name": null,
+            "number": 79,
+            "type": "unofficial",
+            "updated_at": 1768423254,
+            "volume": 9
+          },
+          {
+            "created_at": 1767042032,
+            "id": "z9xy6v",
+            "language": "es-la",
+            "name": null,
+            "number": 78,
+            "type": "unofficial",
+            "updated_at": 1767042032,
+            "volume": 9
+          },
+          {
+            "created_at": 1766604024,
+            "id": "evp657",
+            "language": "es-la",
+            "name": null,
+            "number": 77,
+            "type": "unofficial",
+            "updated_at": 1766604024,
+            "volume": 9
+          },
+          {
+            "created_at": 1765943420,
+            "id": "k210mw",
+            "language": "es-la",
+            "name": null,
+            "number": 76,
+            "type": "unofficial",
+            "updated_at": 1765943420,
+            "volume": 9
+          },
+          {
+            "created_at": 1765678827,
+            "id": "rkwv11",
+            "language": "es-la",
+            "name": null,
+            "number": 75,
+            "type": "unofficial",
+            "updated_at": 1765678827,
+            "volume": 9
+          },
+          {
+            "created_at": 1764390027,
+            "id": "mo6w3r",
+            "language": "es-la",
+            "name": null,
+            "number": 74,
+            "type": "unofficial",
+            "updated_at": 1764390027,
+            "volume": 9
+          },
+          {
+            "created_at": 1763848832,
+            "id": "xm31nw",
+            "language": "es-la",
+            "name": null,
+            "number": 73,
+            "type": "unofficial",
+            "updated_at": 1763848832,
+            "volume": 9
+          },
+          {
+            "created_at": 1763848820,
+            "id": "v406em",
+            "language": "es-la",
+            "name": null,
+            "number": 72,
+            "type": "unofficial",
+            "updated_at": 1763848820,
+            "volume": 9
+          },
+          {
+            "created_at": 1761626435,
+            "id": "032m9d",
+            "language": "es-la",
+            "name": null,
+            "number": 71,
+            "type": "unofficial",
+            "updated_at": 1761626435,
+            "volume": 9
+          },
+          {
+            "created_at": 1761248433,
+            "id": "v2mk72",
+            "language": "es-la",
+            "name": null,
+            "number": 70,
+            "type": "unofficial",
+            "updated_at": 1761248433,
+            "volume": 9
+          },
+          {
+            "created_at": 1760752833,
+            "id": "5m6wpw",
+            "language": "es-la",
+            "name": null,
+            "number": 69,
+            "type": "unofficial",
+            "updated_at": 1760752833,
+            "volume": 9
+          },
+          {
+            "created_at": 1760412029,
+            "id": "qp5wkx",
+            "language": "es-la",
+            "name": null,
+            "number": 68,
+            "type": "unofficial",
+            "updated_at": 1760412029,
+            "volume": 9
+          },
+          {
+            "created_at": 1759632041,
+            "id": "qjmed3",
+            "language": "es-la",
+            "name": null,
+            "number": 67,
+            "type": "unofficial",
+            "updated_at": 1759632041,
+            "volume": 9
+          },
+          {
+            "created_at": 1758591633,
+            "id": "9nk2qy",
+            "language": "es-la",
+            "name": null,
+            "number": 66,
+            "type": "unofficial",
+            "updated_at": 1758591633,
+            "volume": 9
+          },
+          {
+            "created_at": 1788303978,
+            "id": "9drqv43",
+            "language": "es-la",
+            "name": null,
+            "number": 65,
+            "type": "unofficial",
+            "updated_at": 1788303978,
+            "volume": 8
+          },
+          {
+            "created_at": 1788303967,
+            "id": "7m9k1q2",
+            "language": "es-la",
+            "name": null,
+            "number": 64,
+            "type": "unofficial",
+            "updated_at": 1788303967,
+            "volume": 8
+          },
+          {
+            "created_at": 1788303957,
+            "id": "v5xnyzm",
+            "language": "es-la",
+            "name": null,
+            "number": 63,
+            "type": "unofficial",
+            "updated_at": 1788303957,
+            "volume": 8
+          },
+          {
+            "created_at": 1788303948,
+            "id": "mk0myzj",
+            "language": "es-la",
+            "name": null,
+            "number": 62,
+            "type": "unofficial",
+            "updated_at": 1788303948,
+            "volume": 8
+          },
+          {
+            "created_at": 1788303939,
+            "id": "z5420zq",
+            "language": "es-la",
+            "name": null,
+            "number": 61,
+            "type": "unofficial",
+            "updated_at": 1788303939,
+            "volume": 8
+          },
+          {
+            "created_at": 1788303930,
+            "id": "50v9nkn",
+            "language": "es-la",
+            "name": null,
+            "number": 60,
+            "type": "unofficial",
+            "updated_at": 1788303930,
+            "volume": 8
+          },
+          {
+            "created_at": 1788303922,
+            "id": "epe9o60",
+            "language": "es-la",
+            "name": null,
+            "number": 59,
+            "type": "unofficial",
+            "updated_at": 1788303922,
+            "volume": 8
+          },
+          {
+            "created_at": 1788303915,
+            "id": "od06vz1",
+            "language": "es-la",
+            "name": null,
+            "number": 58,
+            "type": "unofficial",
+            "updated_at": 1788303915,
+            "volume": 8
+          },
+          {
+            "created_at": 1727455840,
+            "id": "mj6jy3",
+            "language": "es-la",
+            "name": null,
+            "number": 45,
+            "type": "unofficial",
+            "updated_at": 1727455840,
+            "volume": 6
+          },
+          {
+            "created_at": 1726281127,
+            "id": "3m0eo1",
+            "language": "es-la",
+            "name": null,
+            "number": 44,
+            "type": "unofficial",
+            "updated_at": 1726281127,
+            "volume": 6
+          },
+          {
+            "created_at": 1725313919,
+            "id": "x5yj2w",
+            "language": "es-la",
+            "name": null,
+            "number": 43.2,
+            "type": "unofficial",
+            "updated_at": 1725313919,
+            "volume": 6
+          },
+          {
+            "created_at": 1757352430,
+            "id": "3d5jjw",
+            "language": "es-la",
+            "name": null,
+            "number": 43.1,
+            "type": "unofficial",
+            "updated_at": 1757352430,
+            "volume": 6
+          },
+          {
+            "created_at": 1757580673,
+            "id": "mxzk77",
+            "language": "es-la",
+            "name": null,
+            "number": 43,
+            "type": "unofficial",
+            "updated_at": 1757580673,
+            "volume": 6
+          },
+          {
+            "created_at": 1721329296,
+            "id": "q56qnx",
+            "language": "es-la",
+            "name": null,
+            "number": 42,
+            "type": "unofficial",
+            "updated_at": 1721329296,
+            "volume": 6
+          },
+          {
+            "created_at": 1720468915,
+            "id": "e53mdm",
+            "language": "es-la",
+            "name": null,
+            "number": 41,
+            "type": "unofficial",
+            "updated_at": 1720468915,
+            "volume": 6
+          },
+          {
+            "created_at": 1718890890,
+            "id": "3xr3vk",
+            "language": "es-la",
+            "name": null,
+            "number": 40,
+            "type": "unofficial",
+            "updated_at": 1718890890,
+            "volume": 6
+          },
+          {
+            "created_at": 1717905697,
+            "id": "1d7epn",
+            "language": "es-la",
+            "name": null,
+            "number": 39,
+            "type": "unofficial",
+            "updated_at": 1717905697,
+            "volume": 6
+          },
+          {
+            "created_at": 1716481899,
+            "id": "e556nv",
+            "language": "es-la",
+            "name": null,
+            "number": 38,
+            "type": "unofficial",
+            "updated_at": 1716481899,
+            "volume": 6
+          },
+          {
+            "created_at": 1716154898,
+            "id": "73313m",
+            "language": "es-la",
+            "name": null,
+            "number": 37,
+            "type": "unofficial",
+            "updated_at": 1716154898,
+            "volume": 6
+          },
+          {
+            "created_at": 1714328508,
+            "id": "wdx343",
+            "language": "es-la",
+            "name": null,
+            "number": 36,
+            "type": "unofficial",
+            "updated_at": 1714328508,
+            "volume": 6
+          },
+          {
+            "created_at": 1712856696,
+            "id": "v97v3e",
+            "language": "es-la",
+            "name": null,
+            "number": 35,
+            "type": "unofficial",
+            "updated_at": 1712856696,
+            "volume": 6
+          },
+          {
+            "created_at": 1711855880,
+            "id": "5yvd9r",
+            "language": "es-la",
+            "name": null,
+            "number": 34,
+            "type": "unofficial",
+            "updated_at": 1711855880,
+            "volume": 6
+          },
+          {
+            "created_at": 1710442951,
+            "id": "2e3orq",
+            "language": "es-la",
+            "name": null,
+            "number": 33,
+            "type": "unofficial",
+            "updated_at": 1710442951,
+            "volume": 6
+          },
+          {
+            "created_at": 1709148721,
+            "id": "e05pwv",
+            "language": "es-la",
+            "name": null,
+            "number": 32,
+            "type": "unofficial",
+            "updated_at": 1709148721,
+            "volume": 5
+          },
+          {
+            "created_at": 1708212701,
+            "id": "onvq0x",
+            "language": "es-la",
+            "name": null,
+            "number": 31,
+            "type": "unofficial",
+            "updated_at": 1708212701,
+            "volume": 5
+          },
+          {
+            "created_at": 1706751097,
+            "id": "e000n0",
+            "language": "es-la",
+            "name": null,
+            "number": 30,
+            "type": "unofficial",
+            "updated_at": 1706751097,
+            "volume": 5
+          },
+          {
+            "created_at": 1705689716,
+            "id": "0073ee",
+            "language": "es-la",
+            "name": null,
+            "number": 29,
+            "type": "unofficial",
+            "updated_at": 1705689716,
+            "volume": 5
+          },
+          {
+            "created_at": 1704301904,
+            "id": "wxo3w7",
+            "language": "es-la",
+            "name": null,
+            "number": 28,
+            "type": "unofficial",
+            "updated_at": 1704301904,
+            "volume": 5
+          },
+          {
+            "created_at": 1703107912,
+            "id": "rv30rj",
+            "language": "es-la",
+            "name": null,
+            "number": 27,
+            "type": "unofficial",
+            "updated_at": 1703107912,
+            "volume": 5
+          },
+          {
+            "created_at": 1702007484,
+            "id": "j0noxk",
+            "language": "es-la",
+            "name": null,
+            "number": 26,
+            "type": "unofficial",
+            "updated_at": 1702007484,
+            "volume": 4
+          },
+          {
+            "created_at": 1700887277,
+            "id": "nojdn6",
+            "language": "es-la",
+            "name": null,
+            "number": 25,
+            "type": "unofficial",
+            "updated_at": 1700887277,
+            "volume": 4
+          },
+          {
+            "created_at": 1699678866,
+            "id": "noky0y",
+            "language": "es-la",
+            "name": null,
+            "number": 24,
+            "type": "unofficial",
+            "updated_at": 1699678866,
+            "volume": 4
+          },
+          {
+            "created_at": 1699497090,
+            "id": "m1dm7e",
+            "language": "es-la",
+            "name": null,
+            "number": 23,
+            "type": "unofficial",
+            "updated_at": 1699497090,
+            "volume": 4
+          },
+          {
+            "created_at": 1697309502,
+            "id": "nowy2z",
+            "language": "es-la",
+            "name": null,
+            "number": 22,
+            "type": "unofficial",
+            "updated_at": 1697309502,
+            "volume": 4
+          },
+          {
+            "created_at": 1696452688,
+            "id": "pm327d",
+            "language": "es-la",
+            "name": null,
+            "number": 21,
+            "type": "unofficial",
+            "updated_at": 1696452688,
+            "volume": 4
+          },
+          {
+            "created_at": 1694753499,
+            "id": "0ronze",
+            "language": "es-la",
+            "name": null,
+            "number": 20,
+            "type": "unofficial",
+            "updated_at": 1694753499,
+            "volume": 4
+          },
+          {
+            "created_at": 1693357919,
+            "id": "m15mp4",
+            "language": "es-la",
+            "name": null,
+            "number": 19,
+            "type": "unofficial",
+            "updated_at": 1693357919,
+            "volume": 3
+          },
+          {
+            "created_at": 1692157299,
+            "id": "7xkeem",
+            "language": "es-la",
+            "name": null,
+            "number": 18,
+            "type": "unofficial",
+            "updated_at": 1692157299,
+            "volume": 3
+          },
+          {
+            "created_at": 1691853718,
+            "id": "5d4x20",
+            "language": "es-la",
+            "name": null,
+            "number": 17,
+            "type": "unofficial",
+            "updated_at": 1691853718,
+            "volume": 3
+          },
+          {
+            "created_at": 1691727712,
+            "id": "vpkn52",
+            "language": "es-la",
+            "name": null,
+            "number": 16,
+            "type": "unofficial",
+            "updated_at": 1691727712,
+            "volume": 3
+          },
+          {
+            "created_at": 1757580632,
+            "id": "0vew66",
+            "language": "es-la",
+            "name": null,
+            "number": 15.5,
+            "type": "unofficial",
+            "updated_at": 1757580632,
+            "volume": 3
+          },
+          {
+            "created_at": 1757350251,
+            "id": "6qemo3",
+            "language": "es-la",
+            "name": null,
+            "number": 15,
+            "type": "unofficial",
+            "updated_at": 1757350251,
+            "volume": 3
+          },
+          {
+            "created_at": 1757580626,
+            "id": "4kd56v",
+            "language": "es-la",
+            "name": null,
+            "number": 14.5,
+            "type": "unofficial",
+            "updated_at": 1757580626,
+            "volume": 3
+          },
+          {
+            "created_at": 1757350129,
+            "id": "3d5j2z",
+            "language": "es-la",
+            "name": null,
+            "number": 14,
+            "type": "unofficial",
+            "updated_at": 1757350129,
+            "volume": 3
+          },
+          {
+            "created_at": 1687367476,
+            "id": "5wponn",
+            "language": "es-la",
+            "name": null,
+            "number": 13,
+            "type": "unofficial",
+            "updated_at": 1687367476,
+            "volume": 3
+          },
+          {
+            "created_at": 1686504756,
+            "id": "9549ry",
+            "language": "es-la",
+            "name": null,
+            "number": 12,
+            "type": "unofficial",
+            "updated_at": 1686504756,
+            "volume": 2
+          },
+          {
+            "created_at": 1684164755,
+            "id": "2dpxyq",
+            "language": "es-la",
+            "name": null,
+            "number": 11,
+            "type": "unofficial",
+            "updated_at": 1684164755,
+            "volume": 2
+          },
+          {
+            "created_at": 1684025549,
+            "id": "r6p9m1",
+            "language": "es-la",
+            "name": null,
+            "number": 10,
+            "type": "unofficial",
+            "updated_at": 1684025549,
+            "volume": 2
+          },
+          {
+            "created_at": 1683048743,
+            "id": "4rv7z5",
+            "language": "es-la",
+            "name": null,
+            "number": 9,
+            "type": "unofficial",
+            "updated_at": 1683048743,
+            "volume": 2
+          },
+          {
+            "created_at": 1681762327,
+            "id": "v7nz7m",
+            "language": "es-la",
+            "name": null,
+            "number": 8,
+            "type": "unofficial",
+            "updated_at": 1681762327,
+            "volume": 2
+          },
+          {
+            "created_at": 1680547297,
+            "id": "j33o63",
+            "language": "es-la",
+            "name": null,
+            "number": 7,
+            "type": "unofficial",
+            "updated_at": 1680547297,
+            "volume": 2
+          },
+          {
+            "created_at": 1757580603,
+            "id": "kdwe09",
+            "language": "es-la",
+            "name": null,
+            "number": 6.5,
+            "type": "unofficial",
+            "updated_at": 1757580603,
+            "volume": 2
+          },
+          {
+            "created_at": 1757349536,
+            "id": "93076w",
+            "language": "es-la",
+            "name": null,
+            "number": 6,
+            "type": "unofficial",
+            "updated_at": 1757349536,
+            "volume": 2
+          },
+          {
+            "created_at": 1678605857,
+            "id": "zorwdk",
+            "language": "es-la",
+            "name": null,
+            "number": 5,
+            "type": "unofficial",
+            "updated_at": 1678605857,
+            "volume": 1
+          },
+          {
+            "created_at": 1678605845,
+            "id": "o1ew4v",
+            "language": "es-la",
+            "name": null,
+            "number": 4,
+            "type": "unofficial",
+            "updated_at": 1678605845,
+            "volume": 1
+          },
+          {
+            "created_at": 1678605832,
+            "id": "j3njd3",
+            "language": "es-la",
+            "name": null,
+            "number": 3,
+            "type": "unofficial",
+            "updated_at": 1678605832,
+            "volume": 1
+          },
+          {
+            "created_at": 1678605819,
+            "id": "p2kw3y",
+            "language": "es-la",
+            "name": null,
+            "number": 2,
+            "type": "unofficial",
+            "updated_at": 1678605819,
+            "volume": 1
+          },
+          {
+            "created_at": 1678605804,
+            "id": "yknwq6",
+            "language": "es-la",
+            "name": null,
+            "number": 1,
+            "type": "unofficial",
+            "updated_at": 1678605804,
+            "volume": 1
+          },
+          {
+            "created_at": 1763529036,
+            "id": "7o0o0j",
+            "language": "es-la",
+            "name": null,
+            "number": 0,
+            "type": "unofficial",
+            "updated_at": 1763529036,
+            "volume": 1
+          }
+        ],
+        "meta": {
+          "has_more": false,
+          "language": "es-la",
+          "limit": 200,
+          "page": 1
+        }
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-24T04:24:22.299Z"
+}

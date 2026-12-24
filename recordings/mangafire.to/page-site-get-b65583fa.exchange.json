@@ -1,0 +1,102 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/titles/29rn4/volumes",
+      "params": {
+        "language": "es-la",
+        "page": 1,
+        "limit": 200
+      }
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": [
+          {
+            "chapter_count": 20,
+            "id": "gd6yw",
+            "language": "es-la",
+            "name": null,
+            "number": 9,
+            "poster_url": "https://s.mfcdn.nl/images/volume/1/1d/11d443222d9eddfebd84ac3b11a8cb2f@300.webp"
+          },
+          {
+            "chapter_count": 8,
+            "id": "w7q1q",
+            "language": "es-la",
+            "name": null,
+            "number": 8,
+            "poster_url": "https://s.mfcdn.nl/images/volume/c/d9/cd96cff4d71566e1a84b233942265f13@300.webp"
+          },
+          {
+            "chapter_count": 15,
+            "id": "44omq",
+            "language": "es-la",
+            "name": null,
+            "number": 6,
+            "poster_url": "https://s.mfcdn.nl/images/volume/9/b4/9b48e9b4cefedcecb5fa0685efe05881@300.webp"
+          },
+          {
+            "chapter_count": 6,
+            "id": "g4yml",
+            "language": "es-la",
+            "name": null,
+            "number": 5,
+            "poster_url": "https://s.mfcdn.nl/images/volume/9/b2/9b2873583305deebca8098e8e4b6b821@300.webp"
+          },
+          {
+            "chapter_count": 7,
+            "id": "66m8e",
+            "language": "es-la",
+            "name": null,
+            "number": 4,
+            "poster_url": "https://s.mfcdn.nl/images/volume/1/7e/17eb66092d7492ce974e30e97b5641f1@300.webp"
+          },
+          {
+            "chapter_count": 9,
+            "id": "zmlnl",
+            "language": "es-la",
+            "name": null,
+            "number": 3,
+            "poster_url": "https://s.mfcdn.nl/images/volume/9/6f/96f6d8b2eccdd18452f87129162c94d6@300.webp"
+          },
+          {
+            "chapter_count": 8,
+            "id": "2keew",
+            "language": "es-la",
+            "name": null,
+            "number": 2,
+            "poster_url": "https://s.mfcdn.nl/images/volume/0/0c/00c978c76791ea3350f3379f21b03934@300.webp"
+          },
+          {
+            "chapter_count": 6,
+            "id": "2pwq7",
+            "language": "es-la",
+            "name": null,
+            "number": 1,
+            "poster_url": "https://s.mfcdn.nl/images/volume/d/f9/df985b38bfd75c0aef58d7f0a4025801@300.webp"
+          }
+        ],
+        "meta": {
+          "has_more": false,
+          "language": "es-la",
+          "languages": [
+            "en",
+            "es-la",
+            "ja",
+            "pt-br"
+          ],
+          "limit": 200,
+          "page": 1
+        }
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-24T04:24:22.747Z"
+}

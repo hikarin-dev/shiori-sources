@@ -177,6 +177,8 @@ app.whenReady().then(async () => {
     // A site page stays open across the run's cases, as it stays across a source's calls in the app: each case's source
     // is fresh (its frame, and what it keeps in h.cache), and closing it doesn't close the page. Closed when the run ends.
     pages: () => { pages = sitePages({ session: sources, BrowserWindow }); return { ask: pages.ask, pass: pages.pass, close: () => {} }; },
+    // (What the case says the person chose; else nothing, each setting at its default.)
+    setting: async (id, setting) => (id === job.id ? current?.settings?.[setting] : undefined),
     secret: async (id, setting) => (current?.signedIn && id === job.id ? keys.get(id, setting) : undefined),
   });
   const asks = checked;

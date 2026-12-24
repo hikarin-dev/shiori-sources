@@ -386,13 +386,12 @@ export default defineSource((h) => {
       const slug = slugIn(kept);
       const at = isObj(next) ? next : {};
       const l = typeof at.l === 'number' ? at.l : 0, p = typeof at.p === 'number' ? at.p : 1;
-      // The person's languages that the title has, where what was kept names the title's (a request less for each
-      // it lacks); none of them, or none chosen, every language the title has.
-      const t = isObj(kept) && isObj(kept.title) ? kept.title : {};
-      const had = languagesOf(t);
-      let chosen = await languages();
-      if (had.length) chosen = chosen.filter((c) => had.includes(c));
-      if (!chosen.length) chosen = had.length ? had : languagesOf(await title(hid));
+      // The person's languages that the title has, as what was kept names them, else the title itself; none of them, or
+      // none chosen, every language the title has.
+      let t: Obj = isObj(kept) && isObj(kept.title) ? kept.title : {};
+      if (!languagesOf(t).length) t = await title(hid);
+      const had = languagesOf(t), wanted = (await languages()).filter((c) => had.includes(c));
+      const chosen = wanted.length ? wanted : had;
       // Volumes the site releases whole, in each chosen language, after every chapter: asked unless what was kept
       // says the title has none.
       const volumes = async (l: number, p: number): Promise<Part<Chapter>> => {

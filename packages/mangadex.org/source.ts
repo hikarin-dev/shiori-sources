@@ -348,10 +348,13 @@ export default defineSource((h) => {
     },
 
     chapters: async (ref, next) => {
-      const offset = typeof next === 'number' ? next : 0;
+      // A title with no chapter in the person's languages is listed in every one it has.
+      const every = isObj(next) && next.every === true;
+      const offset = every ? Number(next.offset) : typeof next === 'number' ? next : 0;
+      const wanted = every ? [] : await languages();
       const { body } = await json(address(`/manga/${ref.toLowerCase()}/feed`, [
         ['limit', FEED_SIZE], ['offset', offset],
-        ...(await languages()).map((l): [string, string] => ['translatedLanguage[]', l]),
+        ...wanted.map((l): [string, string] => ['translatedLanguage[]', l]),
         ['includes[]', 'scanlation_group'],
         ...RATINGS.map((r): [string, string] => ['contentRating[]', r]),
         // Left out, the feed gives chapters with pages and external ones alike (1 would give the empty or external ones alone).
@@ -362,10 +365,11 @@ export default defineSource((h) => {
       const all = body.data.map(chapterOf);
       const after = offset + FEED_SIZE;
       const total = typeof body.total === 'number' ? body.total : 0;
+      if (!total && !offset && wanted.length) return { items: [], next: { every: true, offset: 0 } };
       return {
         // Releases of whole volumes after the chapters.
         items: [...all.filter((c) => c.kind !== 'volume'), ...all.filter((c) => c.kind === 'volume')],
-        next: after < total && after + FEED_SIZE <= MOST ? after : null,
+        next: after < total && after + FEED_SIZE <= MOST ? (every ? { every, offset: after } : after) : null,
       };
     },
 

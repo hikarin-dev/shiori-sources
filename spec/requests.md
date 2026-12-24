@@ -384,7 +384,12 @@ interface Setting extends Named {
 
 A source ships no screen of its own. What it lets the person choose (a server, a quality, a
 language, a key) is declared, the app draws it with its own controls, the library stores it, and
-the source reads it with `h.setting`.
+the source reads it with `h.setting`. A choice changed takes hold at the source's next call: what
+the library kept of its answers is let go. A key entered (`secret`) is never shown again, only that
+there is one, and it can be replaced or removed there.
+
+One default is the library's: a setting `languages` of the kind `many`, never touched, stands at the
+app's own language where the source has it among its options, and at its declared default elsewhere.
 
 - **S7.5** Everything the person can choose about a source is a declared setting, each with a
   default that works.

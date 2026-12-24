@@ -1,0 +1,20 @@
+{
+  "call": "chapters",
+  "args": [
+    "29rn4",
+    null
+  ],
+  "proves": [
+    "S2.5"
+  ],
+  "settings": {
+    "languages": [
+      "fr"
+    ]
+  },
+  "asks": [
+    "page-site-get-99d4cb62",
+    "page-site-get-e02de73a"
+  ],
+  "gives": "chapters-other-language.answer.json"
+}
