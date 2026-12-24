@@ -1,7 +1,7 @@
 {
   "format": 1,
   "spec": "1",
-  "made": "2026-12-24T11:40:21.274Z",
+  "made": "2026-12-24T16:10:04.833Z",
   "packages": [
     {
       "id": "e-hentai.org",
@@ -217,7 +217,7 @@
     },
     {
       "id": "mangadex.org",
-      "version": "1.3",
+      "version": "1.4",
       "spec": "1.0",
       "name": "MangaDex",
       "icon": "https://mangadex.org/edge/challenge-assets/favicon.svg",
@@ -294,17 +294,17 @@
         "*.mangadex.network:*"
       ],
       "needs": [],
-      "path": "packages/mangadex.org/1.3/",
+      "path": "packages/mangadex.org/1.4/",
       "files": {
-        "manifest.json": "2daec21d57e1e7ae13371f51c7a8b4437ba1c1b2442a753a9c7705ceb6f241e2",
-        "source.js": "92c744f6893d04f6944084461eb9c3a8b25be1fb7042a7a10bf96ebe798c0ad1",
-        "capture.js": "e365525912b4239e1bca45639716b120ffa0e02cdbe39b84eeb6231873ab93a2",
-        "report.json": "bc17681690d7b2af320587039c60722274685ee156c5ba1cb6944ae1659741d3"
+        "manifest.json": "69b265da424672f3ae5e7b92da241defc0e3fed80d79beb901a0e4fb49e383a5",
+        "source.js": "a7d340c11475c3a39df491187f384e7cdfcc386cc4cc666c53879f5a83d6ce28",
+        "capture.js": "d1923c6cf39d24e9ea2ba9dacdef34fed6f2a796cd8bf6d8ead71fad7ae507d0",
+        "report.json": "d398f1971fd9624bdef51b5685c08ce7378546b287cf3829bf916bb2178e9a91"
       }
     },
     {
       "id": "mangafire.to",
-      "version": "1.4",
+      "version": "1.5",
       "spec": "1.1",
       "name": "MangaFire",
       "icon": "https://mangafire.to/images/icons/favicon.svg",
@@ -327,13 +327,13 @@
       "needs": [
         "page"
       ],
-      "path": "packages/mangafire.to/1.4/",
+      "path": "packages/mangafire.to/1.5/",
       "files": {
-        "manifest.json": "f036ecd8d22e41b2cc30cadee1b8c4ae2cf7d53ba723bc731f48b2c220914912",
-        "source.js": "3ea226ca331ce69127be80732587b534fd2568e8204eafbda6da6bb7bc5066bf",
+        "manifest.json": "9b2358a0a5c12ad9872a652ee1687f93d03ff3ea8ae1e9e12ec2b3c940b7be22",
+        "source.js": "14c6e14a2e3d5308cd74f10aaa4c1099bc801aeac5281eff7439faa0bd0b08e2",
         "page.js": "abcaadbb109b4300196a1977372a4383013b34db0abcac672dee3e338fe9e2e5",
-        "capture.js": "7a87619c41dd31745d679d4f7ed76a3936f8b391b0fdf2d786ab5f8c6b70912a",
-        "report.json": "6923e5d7051d08136f6fdaef5f90f12a2a4c2904b1601e04914d5d61ab349624"
+        "capture.js": "a1ade70d11a351b791b57fafd49ac5688791f0606d5345995fef587b76ac55ab",
+        "report.json": "e424bf4a82f0d2097a49b1a779af37a06f08de49819428b639bd6ef385e373c4"
       }
     },
     {
