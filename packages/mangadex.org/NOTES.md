@@ -74,5 +74,8 @@ source key `mangadex.org`, which is this package's id (S9.1).
 - **A search takes every order the site has** (thirteen, each way of seven) with every filter, all in one request; a person is
   looked up by `GET /author?name=` first (one request more), and asked as author or artist by their id.
 - **Recordings:** the scanlation groups' `contactEmail` is emptied in them; the source doesn't read it.
-- **What's left out:** the links to other sites (`attributes.links`), stats (they cost a request of their
-  own), and the alternative "first volume" covers.
+- **Links to other sites** (`attributes.links`) are ids or addresses by a key of the API's own. A key whose site isn't known for
+  certain (`bl`) is left out. MangaUpdates' older ids are whole numbers, at another address than its newer ones.
+- **Popular new titles** are the most followed of the titles added in the last month (`createdAtSince`), counted in whole days, so
+  that a day's requests are one.
+- **What's left out:** stats (they cost a request of their own, and the library shows none), and the alternative "first volume" covers.

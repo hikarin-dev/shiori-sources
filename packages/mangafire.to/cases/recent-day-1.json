@@ -1,0 +1,14 @@
+{
+  "call": "list",
+  "args": [
+    "recent-day",
+    null
+  ],
+  "asks": [
+    "page-site-get-600e55dd"
+  ],
+  "proves": [
+    "S3.1"
+  ],
+  "gives": "recent-day-1.answer.json"
+}

@@ -14,7 +14,7 @@ One folder, `packages/<id>/`, written by an author:
 | `page.ts` | Functions that run inside the site's own page ([requests.md](requests.md), Site pages) | only for a source that declares `pages` with `run` |
 | `capture.ts` | What the site's own pages show, as a person browses them ([capture.md](capture.md)) | wherever the site has a reader or lists worth reading |
 | `cases/` | The source's own cases ([tester.md](tester.md)) | always |
-| `options.json` | Every order and filter the site's own search and lists offer, and every request of its API, each by what the source has of it (below) | always |
+| `options.json` | Everything the site offers, each by what the source has of it: orders, filters, lists, the search box's words, details, the reader's ways, versions, qualities, its API's requests (below) | always |
 | `NOTES.md` | What was learned about the site: the references read, with their addresses, and what's odd | always |
 | `live.json` | The record of the last run against the real site ([tester.md](tester.md)) | before its first release |
 
@@ -28,6 +28,10 @@ fewer. Its `api` is written from that documentation, read whole:
   "orders": { "Most viewed": "popular", "Random": { "left": "it has no parts that move on" } },
   "filters": { "Genres": "genre", "Author": "people", "Uploader": { "left": "why" } },
   "lists": { "featured": "why the site's search can't be in this list's order" },
+  "listings": { "Front page: Trending": "trending", "Top 100: all time": "top-all", "Random": { "left": "why" } },
+  "words": { "-word": "exclude", "\"a phrase\"": "typed", "uploader:": "uploader" },
+  "reader": { "Strip": "reader", "Page by page": "reader-paged", "A volume": "reader-volume" },
+  "fields": { "description, uploader": "a title's page and the API's answer say neither (https://example.org/work/12)" },
   "versions": "item",
   "quality": { "Original": "original", "Optimized": "optimized" },
   "api": {
@@ -48,6 +52,32 @@ fewer. Its `api` is written from that documentation, read whole:
 Each is named as the site names it, with the id of the manifest's sort or filter (or `tags`,
 `people`, `languages` of its `search`, or `setting:<id>`). `lists` is for a list that isn't an order
 of the search too. `check` fails what's missing on either side (S3.4).
+
+`listings` is every list and ranking the site shows a visitor (S3.1), by its name there: its front page's parts, its
+menus', a "top" or "popular" page's, each window of time by itself. Each is the manifest's list or the search's order
+that is it, or `{ "left": … }`. A list the manifest has is one of them.
+
+`words` is what the site's search box understands beside plain words (S3.4), as a person types it there: a word left
+out, a phrase, a person who uploaded, a field by its name. It's read from the search's own help page. Each is the
+manifest's filter for it, or `tags`, `people` or `languages`; `typed` where it reaches the site as the person types it and
+no control is worth having; or `{ "left": … }`. Where the box takes plain words alone the whole is `{ "left": … }`.
+
+`reader` is each way the site's own reader shows pages (S11.1): a strip, page by page, a volume. Each has other
+elements, so each names the case of `cases/pages/` that shows it.
+
+`fields` is each detail of the model the source doesn't give (S2.13), several by commas where one reason holds, with
+what was opened to know the site doesn't say it. A detail in `gives` isn't here, and one in neither fails. The details
+a source answers for, volumes, locks and thumbnails having points of their own (one that `defaults` says for the whole site, its
+language, rating or direction, needs no answer):
+
+| Of | Details |
+|---|---|
+| every source | `altTitles` `description` `cover` `people` `tags` `category` `rating` `original` `updated` `direction` `links` `related` `stats.score` `stats.votes` `stats.favourites` `stats.views` |
+| works | `language` `posted` `uploader` `counts.pages` `pageHints` |
+| series | `languages` `status` `years` `schedule` `counts.chapters` `chapter.number` `chapter.title` `chapter.posted` `chapter.groups` `chapter.language` `chapter.volume` `chapter.pages` `chapter.thumbnail` |
+
+`languages`, `{ "left": … }`, is only for a site that names a language on a title with no chapter in it to be had: what
+showed that (S2.5).
 
 `versions` is how the site gives a title's other versions (S2.12), by the call that tells them: `item` where each is
 a work of its own the title's page links, `chapters` where a series' chapters come in several languages or by several
@@ -443,11 +473,18 @@ Points:
   what that gallery keeps, is that page's, character for character.
 - **S9.5** What a later call needs and a gallery keeps today (a token, a key in its address) is
   read from where it's kept today.
-- **S9.6** `derive` reads each shape today's galleries keep, as its site's continuity sheet lists
-  them ([model.md](model.md)): a case each, answering what that shape holds (a shape with no
+- **S9.6** `derive` reads each shape today's galleries keep, one record of each being in `kept/<id>/`
+  ([model.md](model.md)): a case each, asked with that record as it stands, answering what that shape holds (a shape with no
   title answers none).
 
 These hold from the first gallery a rebuilt source stores.
+
+**`kept/<id>/<shape>.json`** is one record of each shape people's galleries of a site keep, from the owner. An author never
+writes one: a shape made up would prove nothing.
+
+**`seen.json`**, at the repository's root, is what the owner has seen of a site by hand, by the source's id: `signIn: "cookies"`
+where its sign-in page lets no one in from Shiori Desktop's window, `check: "browser"` where its check never clears there,
+each with the day and what was seen. Its manifest has to agree (S4.7, S7.1). An author asks the owner, and never writes it from a guess.
 
 **`today.json`**, at the repository's root, says which sources people already have: for each
 key galleries carry today, the site's home, one stored page's key with the ref and the page

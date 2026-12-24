@@ -28,6 +28,16 @@ const ORDERS: Record<string, [string, string]> = {
 const LISTS: Record<string, [string, string]> = {
   latest: ['order[latestUploadedChapter]', 'desc'],
   popular: ['order[followedCount]', 'desc'],
+  rated: ['order[rating]', 'desc'],
+  new: ['order[createdAt]', 'desc'],
+  'popular-new': ['order[followedCount]', 'desc'],
+};
+// A title's links, by the API's key for each: the site's name and its page of a title there, where the API gives an id
+// alone (an address is taken as it is).
+const LINKS: Record<string, [site: string, page?: string]> = {
+  al: ['AniList', 'https://anilist.co/manga/'], ap: ['Anime-Planet', 'https://www.anime-planet.com/manga/'], bw: ['BookWalker', 'https://bookwalker.jp/'],
+  mu: ['MangaUpdates', 'https://www.mangaupdates.com/series/'], nu: ['Novel Updates', 'https://www.novelupdates.com/series/'], kt: ['Kitsu', 'https://kitsu.app/manga/'],
+  mal: ['MyAnimeList', 'https://myanimelist.net/manga/'], amz: ['Amazon'], ebj: ['eBookJapan'], cdj: ['CDJapan'], raw: ['Original'], engtl: ['Official English'],
 };
 // The site's codes that aren't a language's code as the model writes it (the API's enumerations).
 const CODES: Record<string, string> = {
@@ -58,6 +68,7 @@ interface Manga {
   cover?: string;
   related?: { id: string; related: string }[];
   languages?: string[];
+  links?: Obj;
 }
 interface AtHome { base: string; hash: string; data: string[]; saver: string[] }
 
@@ -128,6 +139,18 @@ function mangaOf(entity: unknown): Manga {
     cover: rels.filter((r) => r.type === 'cover_art').map((r) => (isObj(r.attributes) ? str(r.attributes.fileName) : undefined)).find(Boolean),
     related: rels.filter((r) => r.type === 'manga' && str(r.related)).map((r) => ({ id: String(r.id).toLowerCase(), related: String(r.related) })),
     languages: asList(a.availableTranslatedLanguages).filter((l): l is string => typeof l === 'string'),
+    links: isObj(a.links) && Object.keys(a.links).length ? a.links : undefined,
+  });
+}
+
+/** A title's pages on other sites. (MangaUpdates' older ids, whole numbers, are at another address of its own.) */
+function linksOf(links: unknown): NonNullable<Item['links']> {
+  return Object.entries(isObj(links) ? links : {}).flatMap(([key, value]) => {
+    const [site, page] = Object.hasOwn(LINKS, key) ? LINKS[key]! : [], said = str(value);
+    if (!site || !said) return [];
+    if (/^https?:\/\//.test(said)) return /^https:/.test(said) && URL.canParse(said) ? [{ site, url: said }] : [];
+    if (!page || !/^[\w-]+(?:\/[\w-]+)?$/.test(said)) return [];
+    return [{ site, id: said, url: key === 'mu' && /^\d+$/.test(said) ? `https://www.mangaupdates.com/series.html?id=${said}` : `${page}${said}` }];
   });
 }
 
@@ -180,6 +203,7 @@ function derivedOf(m: Manga): Derived {
     original,
     direction: has('long strip') ? 'vertical' : undefined,
     related: asList(m.related).filter(isObj).map((r) => ({ ref: String(r.id), relation: r.related === 'prequel' || r.related === 'sequel' ? r.related : 'other' })),
+    links: linksOf(m.links),
     languages: [...new Set(asList(m.languages).map(lang).filter((l) => l !== undefined))],
   });
 }
@@ -323,7 +347,9 @@ export default defineSource((h) => {
     list: async (kind, next) => {
       const order = LISTS[kind];
       if (!order) return fail('changed', `there is no list "${kind}"`);
-      return titles([['hasAvailableChapters', 'true'], ...(await translated()), order], next);
+      // (Its front page's "Popular New Titles": of those added in the last month, counted in whole days.)
+      const since: Params = kind === 'popular-new' ? [['createdAtSince', `${new Date(Date.now() - 30 * 86_400_000).toISOString().slice(0, 10)}T00:00:00`]] : [];
+      return titles([['hasAvailableChapters', 'true'], ...(await translated()), ...since, order], next);
     },
 
     search: async (query, next, how?: How) => {

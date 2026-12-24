@@ -98,6 +98,41 @@
         "pl"
       ],
       "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "172112",
+          "url": "https://anilist.co/manga/172112"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "i-met-the-male-lead-in-prison-hyeseong",
+          "url": "https://www.anime-planet.com/manga/i-met-the-male-lead-in-prison-hyeseong"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "16u9fqe",
+          "url": "https://www.mangaupdates.com/series/16u9fqe"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "i-met-the-male-lead-in-prison",
+          "url": "https://www.novelupdates.com/series/i-met-the-male-lead-in-prison"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "164385",
+          "url": "https://myanimelist.net/manga/164385"
+        },
+        {
+          "site": "Original",
+          "url": "https://page.kakao.com/content/62917908?tab_type=about"
+        },
+        {
+          "site": "Official English",
+          "url": "https://tapas.io/series/i-met-the-male-lead-in-prison-comic/info"
+        }
+      ],
       "related": [
         {
           "ref": "98dedab4-ab4e-4979-8662-5ca5820d2d4e",
@@ -225,6 +260,54 @@
         "vi",
         "es",
         "es-419"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "85702",
+          "url": "https://anilist.co/manga/85702"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "konosuba-gods-blessing-on-this-wonderful-world",
+          "url": "https://www.anime-planet.com/manga/konosuba-gods-blessing-on-this-wonderful-world"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/42841",
+          "url": "https://bookwalker.jp/series/42841"
+        },
+        {
+          "site": "Kitsu",
+          "id": "26785",
+          "url": "https://kitsu.app/manga/26785"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "1wszro5",
+          "url": "https://www.mangaupdates.com/series/1wszro5"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B07572LT5X"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/307947/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "80385",
+          "url": "https://myanimelist.net/manga/80385"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/detail/KC_003527_S"
+        },
+        {
+          "site": "Official English",
+          "url": "https://yenpress.com/series/konosuba-manga"
+        }
       ],
       "related": [
         {
@@ -738,6 +821,35 @@
         "pt-BR",
         "es-419"
       ],
+      "links": [
+        {
+          "site": "Anime-Planet",
+          "id": "radiant",
+          "url": "https://www.anime-planet.com/manga/radiant"
+        },
+        {
+          "site": "Kitsu",
+          "id": "40483",
+          "url": "https://kitsu.app/manga/40483"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "t3jl1to",
+          "url": "https://www.mangaupdates.com/series/t3jl1to"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/-/en/dp/B08LP31G88"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-3060373"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.viz.com/radiant"
+        }
+      ],
       "related": [
         {
           "ref": "2910f3bb-5f3c-408a-b861-786048b2b4c6",
@@ -829,6 +941,58 @@
         "id",
         "en"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "181656",
+          "url": "https://anilist.co/manga/181656"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "dare-ga-yuusha-wo-koroshita-ka",
+          "url": "https://www.anime-planet.com/manga/dare-ga-yuusha-wo-koroshita-ka"
+        },
+        {
+          "site": "Kitsu",
+          "id": "dare-ga-yuusha-wo-koroshita-ka-2024",
+          "url": "https://kitsu.app/manga/dare-ga-yuusha-wo-koroshita-ka-2024"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "yhdcrr2",
+          "url": "https://www.mangaupdates.com/series/yhdcrr2"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "who-killed-the-hero-ln",
+          "url": "https://www.novelupdates.com/series/who-killed-the-hero-ln"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/s?i=stripbooks&rh=p_28%3A%25E8%25AA%25B0%25E3%2581%258C%25E5%258B%2587%25E8%2580%2585%25E3%2582%2592%25E6%25AE%25BA%25E3%2581%2597%25E3%2581%259F%25E3%2581%258B%25E3%2580%2580%2528%25E3%2582%25AB%25E3%2583%2589%25E3%2582%25B3%25E3%2583%259F%2529&s=date-asc-rank"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-3111413"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/908400/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "172673",
+          "url": "https://myanimelist.net/manga/172673"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/detail/KC_005747_S?episodeType=first"
+        },
+        {
+          "site": "Official English",
+          "url": "https://yenpress.com/series/who-killed-the-hero-manga"
+        }
+      ],
       "related": [
         {
           "ref": "25d56ee6-07d1-481e-93ba-2b08318363e0",
@@ -901,6 +1065,48 @@
       "original": "ja",
       "languages": [
         "ru"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "162073",
+          "url": "https://anilist.co/manga/162073"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "worth-a-billion-modern-day-courtesan",
+          "url": "https://www.anime-planet.com/manga/worth-a-billion-modern-day-courtesan"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "p38nxcz",
+          "url": "https://www.mangaupdates.com/series/p38nxcz"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B08WPZMZJJ"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/searchuni?term.media_format=&q=十億のアレ。～吉原いちの花魁～&order=relasc"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/557298/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "154884",
+          "url": "https://myanimelist.net/manga/154884"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.cmoa.jp/title/156997/"
+        },
+        {
+          "site": "Official English",
+          "url": "https://mangaplaza.com/title/0303000020/"
+        }
       ]
     },
     {
@@ -965,6 +1171,12 @@
       "original": "ja",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://www.melonbooks.co.jp/detail/detail.php?product_id=2730735"
+        }
       ]
     },
     {
@@ -1023,6 +1235,44 @@
       "languages": [
         "en",
         "zh-Hant"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "201252",
+          "url": "https://anilist.co/manga/201252"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "super-triage",
+          "url": "https://www.anime-planet.com/manga/super-triage"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "ru2idjs",
+          "url": "https://www.mangaupdates.com/series/ru2idjs"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0GZJH7YZW"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-3164974"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/951489/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "184193",
+          "url": "https://myanimelist.net/manga/184193"
+        },
+        {
+          "site": "Original",
+          "url": "https://yanmaga.jp/comics/スーパートリアージ"
+        }
       ]
     },
     {
@@ -1090,6 +1340,58 @@
         "vi",
         "ru",
         "zh-Hant"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "161772",
+          "url": "https://anilist.co/manga/161772"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "koutsugou-semi-friend",
+          "url": "https://www.anime-planet.com/manga/koutsugou-semi-friend"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/448377",
+          "url": "https://bookwalker.jp/series/448377"
+        },
+        {
+          "site": "Kitsu",
+          "id": "67512",
+          "url": "https://kitsu.app/manga/67512"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "lretqim",
+          "url": "https://www.mangaupdates.com/series/lretqim"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0CLKW1VGT"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2920476"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/803307"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "165308",
+          "url": "https://myanimelist.net/manga/165308"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-fuz.com/manga/3397"
+        },
+        {
+          "site": "Official English",
+          "url": "https://yenpress.com/series/convenient-semi-friend"
+        }
       ],
       "related": [
         {
@@ -1180,6 +1482,50 @@
         "pt-BR",
         "es-419",
         "vi"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "205566",
+          "url": "https://anilist.co/manga/205566"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "otonari-san-no-gyaru-ga-boku-wo-horesasetakute-zenryoku-sugiru",
+          "url": "https://www.anime-planet.com/manga/otonari-san-no-gyaru-ga-boku-wo-horesasetakute-zenryoku-sugiru"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/578239",
+          "url": "https://bookwalker.jp/series/578239"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "dg79ve0",
+          "url": "https://www.mangaupdates.com/series/dg79ve0"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "the-gal-next-door-tries-too-hard-to-win-my-heart-ln",
+          "url": "https://www.novelupdates.com/series/the-gal-next-door-tries-too-hard-to-win-my-heart-ln"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0GNMNP2WJ"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/959706/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "188873",
+          "url": "https://myanimelist.net/manga/188873"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-gardo.com/episode/2551460909786984703"
+        }
       ]
     },
     {
@@ -1254,6 +1600,41 @@
         "es-419",
         "pt-BR",
         "vi"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "31224",
+          "url": "https://anilist.co/manga/31224"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "march-comes-in-like-a-lion",
+          "url": "https://www.anime-planet.com/manga/march-comes-in-like-a-lion"
+        },
+        {
+          "site": "Kitsu",
+          "id": "2704",
+          "url": "https://kitsu.app/manga/2704"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "t2uekcf",
+          "url": "https://www.mangaupdates.com/series/t2uekcf"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/-/en/dp/B078ML63GN/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "1224",
+          "url": "https://myanimelist.net/manga/1224"
+        },
+        {
+          "site": "Official English",
+          "url": "https://denpa.pub/book/march-comes-in-like-a-lion-volume-1"
+        }
       ],
       "related": [
         {
@@ -1338,6 +1719,37 @@
         "es-419",
         "en",
         "fr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "219760",
+          "url": "https://anilist.co/manga/219760"
+        },
+        {
+          "site": "Kitsu",
+          "id": "takou-no-ichigun-gal-to-eki-no-hoomu-de-hajimaru-aoharu",
+          "url": "https://kitsu.app/manga/takou-no-ichigun-gal-to-eki-no-hoomu-de-hajimaru-aoharu"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "pplt26l",
+          "url": "https://www.mangaupdates.com/series/pplt26l"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "when-i-kept-running-into-a-popular-gal-from-another-school-on-the-train-platform-every-morning-i-started-to-feel-like-she-was-gradually-hitting-me-with-some-pretty-heavy-emotions",
+          "url": "https://www.novelupdates.com/series/when-i-kept-running-into-a-popular-gal-from-another-school-on-the-train-platform-every-morning-i-started-to-feel-like-she-was-gradually-hitting-me-with-some-pretty-heavy-emotions"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "197837",
+          "url": "https://myanimelist.net/manga/197837"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.manga-up.com/titles/1801"
+        }
       ]
     },
     {
@@ -1401,6 +1813,22 @@
         "id",
         "es-419",
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "221143",
+          "url": "https://anilist.co/manga/221143"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "197745",
+          "url": "https://myanimelist.net/manga/197745"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/detail/KC_020056_S/episodes/KC_0200560000200011_E?episodeType=first"
+        }
       ]
     },
     {
@@ -1475,6 +1903,45 @@
       "languages": [
         "en",
         "fr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "184456",
+          "url": "https://anilist.co/manga/184456"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "yankee-jk-kuzuhana-chan-another-side-of-heroine",
+          "url": "https://www.anime-planet.com/manga/yankee-jk-kuzuhana-chan-another-side-of-heroine"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/521128",
+          "url": "https://bookwalker.jp/series/521128"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "7tmirog",
+          "url": "https://www.mangaupdates.com/series/7tmirog"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0F6Q2XWNP"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/901854"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "175716",
+          "url": "https://myanimelist.net/manga/175716"
+        },
+        {
+          "site": "Original",
+          "url": "https://championcross.jp/series/cd26daf274a23"
+        }
       ],
       "related": [
         {
@@ -1613,6 +2080,36 @@
         "es",
         "th"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "86707",
+          "url": "https://anilist.co/manga/86707"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "tales-of-demons-and-gods",
+          "url": "https://www.anime-planet.com/manga/tales-of-demons-and-gods"
+        },
+        {
+          "site": "Kitsu",
+          "id": "37605",
+          "url": "https://kitsu.app/manga/37605"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "kfqq1qc",
+          "url": "https://www.mangaupdates.com/series/kfqq1qc"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.kuaikanmanhua.com/web/topic/1329"
+        },
+        {
+          "site": "Official English",
+          "url": "https://mangatoon.mobi/en/detail/5"
+        }
+      ],
       "related": [
         {
           "ref": "3dacf4cf-617b-4d82-8225-bc22df3366d3",
@@ -1705,6 +2202,33 @@
         "ar",
         "fr"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "97836",
+          "url": "https://anilist.co/manga/97836"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "mousou-telepathy",
+          "url": "https://www.anime-planet.com/manga/mousou-telepathy"
+        },
+        {
+          "site": "Kitsu",
+          "id": "38752",
+          "url": "https://kitsu.app/manga/38752"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "puive9n",
+          "url": "https://www.mangaupdates.com/series/puive9n"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "101711",
+          "url": "https://myanimelist.net/manga/101711"
+        }
+      ],
       "related": [
         {
           "ref": "c15bcb19-8aa3-4fef-acaa-6d5b54ca90e7",
@@ -1776,6 +2300,21 @@
         "id",
         "es"
       ],
+      "links": [
+        {
+          "site": "Kitsu",
+          "id": "chichioya-ga-bishoujo-ni-natte-shimatte-iroiro-tsurai",
+          "url": "https://kitsu.app/manga/chichioya-ga-bishoujo-ni-natte-shimatte-iroiro-tsurai"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0CLZTJRPJ"
+        },
+        {
+          "site": "Original",
+          "url": "https://twitter.com/dorori_k/status/1698894705554235640"
+        }
+      ],
       "related": [
         {
           "ref": "f4c3d177-97ef-47f2-9722-524fbc59ed4d",
@@ -1826,6 +2365,12 @@
       "original": "ja",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://pocket.shonenmagazine.com/title/03223/episode/434332"
+        }
       ]
     },
     {
@@ -1899,6 +2444,37 @@
         "en",
         "es-419",
         "pt-BR"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "127336",
+          "url": "https://anilist.co/manga/127336"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "hero-girl-x-healer-boy-touch-or-death",
+          "url": "https://www.anime-planet.com/manga/hero-girl-x-healer-boy-touch-or-death"
+        },
+        {
+          "site": "Kitsu",
+          "id": "61600",
+          "url": "https://kitsu.app/manga/61600"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "devisbp",
+          "url": "https://www.mangaupdates.com/series/devisbp"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "134917",
+          "url": "https://myanimelist.net/manga/134917"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.sunday-webry.com/detail-yoru.php?title_id=1282"
+        }
       ]
     },
     {
@@ -1935,6 +2511,13 @@
       "original": "ja",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "203994",
+          "url": "https://anilist.co/manga/203994"
+        }
       ]
     },
     {
@@ -2009,6 +2592,55 @@
         "pl",
         "pt-BR",
         "es-419"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "157890",
+          "url": "https://anilist.co/manga/157890"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "netoge-no-yome-ga-ninki-idol-datta-cool-kei-no-kanojo-wa-genjitsu-demo-yome-no-tsumori-de-iru",
+          "url": "https://www.anime-planet.com/manga/netoge-no-yome-ga-ninki-idol-datta-cool-kei-no-kanojo-wa-genjitsu-demo-yome-no-tsumori-de-iru"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/411433",
+          "url": "https://bookwalker.jp/series/411433"
+        },
+        {
+          "site": "Kitsu",
+          "id": "65622",
+          "url": "https://kitsu.app/manga/65622"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "7yziqkz",
+          "url": "https://www.mangaupdates.com/series/7yziqkz"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "my-wife-in-the-web-game-is-a-popular-idol-wn",
+          "url": "https://www.novelupdates.com/series/my-wife-in-the-web-game-is-a-popular-idol-wn"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0C535KPDL"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/759770"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "153913",
+          "url": "https://myanimelist.net/manga/153913"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-gardo.com/episode/316190247002765489"
+        }
       ]
     }
   ],

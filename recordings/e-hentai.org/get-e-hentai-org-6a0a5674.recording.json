@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://e-hentai.org/?f_sto=on&f_sfl=on&f_sfu=on&f_sft=on&advsearch=1&next=1&seek=2024-06-01",
+    "headers": {
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://e-hentai.org/?f_sto=on&f_sfl=on&f_sfu=on&f_sft=on&advsearch=1&next=1&seek=2024-06-01",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "75633"
+    },
+    "body": "get-e-hentai-org-6a0a5674.html"
+  },
+  "at": "2026-12-24T21:25:29.010Z"
+}

@@ -1,0 +1,17 @@
+{
+  "call": "item",
+  "args": [
+    "618395"
+  ],
+  "proves": [
+    "S3.7",
+    "S9.2"
+  ],
+  "asks": [
+    "get-exhentai-org-bfe46373",
+    "post-exhentai-org-api-php-bf6a3d06",
+    "get-exhentai-org-g-618395-0439fa3666-657005a0"
+  ],
+  "signedIn": true,
+  "gives": "item-by-ref.answer.json"
+}

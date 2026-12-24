@@ -70,6 +70,37 @@
         "th",
         "ar",
         "fa"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "116170",
+          "url": "https://anilist.co/manga/116170"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "veil",
+          "url": "https://www.anime-planet.com/manga/veil"
+        },
+        {
+          "site": "Kitsu",
+          "id": "58427",
+          "url": "https://kitsu.app/manga/58427"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "l73ckc4",
+          "url": "https://www.mangaupdates.com/series/l73ckc4"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "132678",
+          "url": "https://myanimelist.net/manga/132678"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic.k-manga.jp/title/118143/pv"
+        }
       ]
     },
     {
@@ -123,6 +154,49 @@
         "pt-BR",
         "es-419",
         "tr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "108027",
+          "url": "https://anilist.co/manga/108027"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "hirano-and-kagiura",
+          "url": "https://www.anime-planet.com/manga/hirano-and-kagiura"
+        },
+        {
+          "site": "Kitsu",
+          "id": "57385",
+          "url": "https://kitsu.app/manga/57385"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "p3fm9wa",
+          "url": "https://www.mangaupdates.com/series/p3fm9wa"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B099553RZ2"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2361039"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/547981"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "119279",
+          "url": "https://myanimelist.net/manga/119279"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic.pixiv.net/works/5731"
+        }
       ],
       "related": [
         {
@@ -216,6 +290,37 @@
         "id",
         "fr",
         "ru"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "114998",
+          "url": "https://anilist.co/manga/114998"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "bungo-stray-dogs-beast",
+          "url": "https://www.anime-planet.com/manga/bungo-stray-dogs-beast"
+        },
+        {
+          "site": "Kitsu",
+          "id": "58725",
+          "url": "https://kitsu.app/manga/58725"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "2mwv8yr",
+          "url": "https://www.mangaupdates.com/series/2mwv8yr"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "123006",
+          "url": "https://myanimelist.net/manga/123006"
+        },
+        {
+          "site": "Original",
+          "url": "https://promo.kadokawa.co.jp/bungo/"
+        }
       ],
       "related": [
         {
@@ -337,7 +442,38 @@
         "cs",
         "bn"
       ],
-      "direction": "vertical"
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "117324",
+          "url": "https://anilist.co/manga/117324"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "nan-hao-shang-feng",
+          "url": "https://www.anime-planet.com/manga/nan-hao-shang-feng"
+        },
+        {
+          "site": "Kitsu",
+          "id": "56855",
+          "url": "https://kitsu.app/manga/56855"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "ypy3mx7",
+          "url": "https://www.mangaupdates.com/series/ypy3mx7"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "138533",
+          "url": "https://myanimelist.net/manga/138533"
+        },
+        {
+          "site": "Original",
+          "url": "https://ac.qq.com/Comic/comicInfo/id/646279"
+        }
+      ]
     },
     {
       "ref": "99af94f5-04c2-424b-8438-0c8386b0ec5f",
@@ -414,6 +550,37 @@
         "es-419",
         "ar",
         "zh-Hans"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "110473",
+          "url": "https://anilist.co/manga/110473"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "insomniacs-after-school",
+          "url": "https://www.anime-planet.com/manga/insomniacs-after-school"
+        },
+        {
+          "site": "Kitsu",
+          "id": "55867",
+          "url": "https://kitsu.app/manga/55867"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "rhwjs6u",
+          "url": "https://www.mangaupdates.com/series/rhwjs6u"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "121213",
+          "url": "https://myanimelist.net/manga/121213"
+        },
+        {
+          "site": "Original",
+          "url": "https://bigcomicbros.net/comic/kimiha_insomnia/"
+        }
       ],
       "related": [
         {
@@ -497,6 +664,45 @@
         "id",
         "cs",
         "fa"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "106726",
+          "url": "https://anilist.co/manga/106726"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/237751",
+          "url": "https://bookwalker.jp/series/237751"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54303",
+          "url": "https://kitsu.app/manga/54303"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "5o1bjrn",
+          "url": "https://www.mangaupdates.com/series/5o1bjrn"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/gp/product/4040642910?smid=AN1VRQENFRJN5&psc=1"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/579933/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "117851",
+          "url": "https://myanimelist.net/manga/117851"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/contents/detail/KDCW_MF06201465010000_68"
+        }
       ],
       "related": [
         {
@@ -605,6 +811,53 @@
         "tr",
         "ru",
         "it"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "111189",
+          "url": "https://anilist.co/manga/111189"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "a-sign-of-affection",
+          "url": "https://www.anime-planet.com/manga/a-sign-of-affection"
+        },
+        {
+          "site": "Kitsu",
+          "id": "56016",
+          "url": "https://kitsu.app/manga/56016"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "aghp4a7",
+          "url": "https://www.mangaupdates.com/series/aghp4a7"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/kindle-dbs/product/B08FTLXMVB"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2428793"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/567630"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "121504",
+          "url": "https://myanimelist.net/manga/121504"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-days.com/episode/10834108156720561629"
+        },
+        {
+          "site": "Official English",
+          "url": "https://kmanga.kodansha.com/title/10520/episode/346061"
+        }
       ]
     },
     {
@@ -674,7 +927,28 @@
         "en",
         "pt-BR"
       ],
-      "direction": "vertical"
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "186608",
+          "url": "https://anilist.co/manga/186608"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "oda34xd",
+          "url": "https://www.mangaupdates.com/series/oda34xd"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "166817",
+          "url": "https://myanimelist.net/manga/166817"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic.naver.com/webtoon/list?titleId=737628"
+        }
+      ]
     },
     {
       "ref": "733fc3ac-deca-444e-bb79-14186e00ccf1",
@@ -786,6 +1060,45 @@
         "tr",
         "es-419",
         "it"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "104063",
+          "url": "https://anilist.co/manga/104063"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "shadows-house",
+          "url": "https://www.anime-planet.com/manga/shadows-house"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54545",
+          "url": "https://kitsu.app/manga/54545"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "7ehsynj",
+          "url": "https://www.mangaupdates.com/series/7ehsynj"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/-/en/dp/B0835ZGKNL"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/521592/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "115730",
+          "url": "https://myanimelist.net/manga/115730"
+        },
+        {
+          "site": "Original",
+          "url": "https://youngjump.jp/manga/shadowshouse/"
+        }
       ],
       "related": [
         {
@@ -907,7 +1220,47 @@
         "id",
         "uk"
       ],
-      "direction": "vertical"
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "119521",
+          "url": "https://anilist.co/manga/119521"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "the-legend-of-the-northern-blade",
+          "url": "https://www.anime-planet.com/manga/the-legend-of-the-northern-blade"
+        },
+        {
+          "site": "Kitsu",
+          "id": "56632",
+          "url": "https://kitsu.app/manga/56632"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "mgnqe6t",
+          "url": "https://www.mangaupdates.com/series/mgnqe6t"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "the-legend-of-the-northern-blade",
+          "url": "https://www.novelupdates.com/series/the-legend-of-the-northern-blade"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "134744",
+          "url": "https://myanimelist.net/manga/134744"
+        },
+        {
+          "site": "Original",
+          "url": "https://page.kakao.com/content/54189843"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.tappytoon.com/en/book/legend-of-northern-blade"
+        }
+      ]
     },
     {
       "ref": "bc1d5980-e4bc-454d-be44-8ce4f2072f04",
@@ -964,6 +1317,32 @@
         "ms",
         "th",
         "fr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "117010",
+          "url": "https://anilist.co/manga/117010"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "1-nen-de-1-peeji-dake-susumu-manga-no-sekai",
+          "url": "https://www.anime-planet.com/manga/1-nen-de-1-peeji-dake-susumu-manga-no-sekai"
+        },
+        {
+          "site": "Kitsu",
+          "id": "56164",
+          "url": "https://kitsu.app/manga/56164"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "azc0mmi",
+          "url": "https://www.mangaupdates.com/series/azc0mmi"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.pixiv.net/user/2299731/series/75687"
+        }
       ]
     },
     {
@@ -1073,6 +1452,49 @@
         "id",
         "pl",
         "fr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "114416",
+          "url": "https://anilist.co/manga/114416"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "the-100-girlfriends-who-really-really-really-really-really-love-you",
+          "url": "https://www.anime-planet.com/manga/the-100-girlfriends-who-really-really-really-really-really-love-you"
+        },
+        {
+          "site": "Kitsu",
+          "id": "55856",
+          "url": "https://kitsu.app/manga/55856"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "ayncb5c",
+          "url": "https://www.mangaupdates.com/series/ayncb5c"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B08KWQ9LRH"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/586169"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "123681",
+          "url": "https://myanimelist.net/manga/123681"
+        },
+        {
+          "site": "Original",
+          "url": "https://shonenjumpplus.com/episode/13933686331623812157"
+        },
+        {
+          "site": "Official English",
+          "url": "https://sevenseasentertainment.com/series/the-100-girlfriends-who-really-really-really-really-really-love-you"
+        }
       ],
       "related": [
         {
@@ -1239,6 +1661,32 @@
         "tr"
       ],
       "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "112275",
+          "url": "https://anilist.co/manga/112275"
+        },
+        {
+          "site": "Kitsu",
+          "id": "56506",
+          "url": "https://kitsu.app/manga/56506"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "lzjwjkf",
+          "url": "https://www.mangaupdates.com/series/lzjwjkf"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "140765",
+          "url": "https://myanimelist.net/manga/140765"
+        },
+        {
+          "site": "Original",
+          "url": "https://manga.bilibili.com/detail/mc26769"
+        }
+      ],
       "related": [
         {
           "ref": "6702b8fd-2b11-466c-9fd7-1d96361b874d",
@@ -1359,6 +1807,33 @@
         "fr",
         "uk",
         "id"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "108427",
+          "url": "https://anilist.co/manga/108427"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "devil-may-cry-5-visions-of-v",
+          "url": "https://www.anime-planet.com/manga/devil-may-cry-5-visions-of-v"
+        },
+        {
+          "site": "Kitsu",
+          "id": "57319",
+          "url": "https://kitsu.app/manga/57319"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "qhhdicj",
+          "url": "https://www.mangaupdates.com/series/qhhdicj"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "122559",
+          "url": "https://myanimelist.net/manga/122559"
+        }
       ],
       "related": [
         {
@@ -1512,6 +1987,54 @@
         "hi",
         "ne"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "108556",
+          "url": "https://anilist.co/manga/108556"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "spy-x-family",
+          "url": "https://www.anime-planet.com/manga/spy-x-family"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/206645",
+          "url": "https://bookwalker.jp/series/206645"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54448",
+          "url": "https://kitsu.app/manga/54448"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "v5is1fi",
+          "url": "https://www.mangaupdates.com/series/v5is1fi"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B07XTRK2SQ"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/549186/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "119161",
+          "url": "https://myanimelist.net/manga/119161"
+        },
+        {
+          "site": "Original",
+          "url": "https://shonenjumpplus.com/episode/10834108156648240735"
+        },
+        {
+          "site": "Official English",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100056"
+        }
+      ],
       "related": [
         {
           "ref": "004ae1de-8a05-494b-b8ff-2f3e0ef4ea89",
@@ -1637,6 +2160,41 @@
         "es-419",
         "zh-Hant",
         "id"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "109608",
+          "url": "https://anilist.co/manga/109608"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "dark-gathering",
+          "url": "https://www.anime-planet.com/manga/dark-gathering"
+        },
+        {
+          "site": "Kitsu",
+          "id": "60337",
+          "url": "https://kitsu.app/manga/60337"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "w57qfyx",
+          "url": "https://www.mangaupdates.com/series/w57qfyx"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "118668",
+          "url": "https://myanimelist.net/manga/118668"
+        },
+        {
+          "site": "Original",
+          "url": "https://jumpsq.shueisha.co.jp/rensai/darkdathering"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.viz.com/shonenjump/chapters/dark-gathering"
+        }
       ]
     },
     {
@@ -1706,7 +2264,33 @@
         "pt-BR",
         "ar"
       ],
-      "direction": "vertical"
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "116843",
+          "url": "https://anilist.co/manga/116843"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "bring-the-love",
+          "url": "https://www.anime-planet.com/manga/bring-the-love"
+        },
+        {
+          "site": "Kitsu",
+          "id": "56458",
+          "url": "https://kitsu.app/manga/56458"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "x85llom",
+          "url": "https://www.mangaupdates.com/series/x85llom"
+        },
+        {
+          "site": "Original",
+          "url": "https://page.kakao.com/home?seriesId=53823312"
+        }
+      ]
     },
     {
       "ref": "73886188-f459-4b80-8781-66a60520b420",
@@ -1861,6 +2445,41 @@
         "id"
       ],
       "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "111075",
+          "url": "https://anilist.co/manga/111075"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "a-stepmothers-marchen",
+          "url": "https://www.anime-planet.com/manga/a-stepmothers-marchen"
+        },
+        {
+          "site": "Kitsu",
+          "id": "a-stepmother-s-marchen",
+          "url": "https://kitsu.app/manga/a-stepmother-s-marchen"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "m12y3ml",
+          "url": "https://www.mangaupdates.com/series/m12y3ml"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "131008",
+          "url": "https://myanimelist.net/manga/131008"
+        },
+        {
+          "site": "Original",
+          "url": "https://page.kakao.com/content/52854258"
+        },
+        {
+          "site": "Official English",
+          "url": "https://tapas.io/series/the-fantasie-of-a-stepmother/info"
+        }
+      ],
       "related": [
         {
           "ref": "001c477c-c13c-4dbd-b820-40b8068696e2",
@@ -1951,7 +2570,42 @@
         "ru",
         "es"
       ],
-      "direction": "vertical"
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "119174",
+          "url": "https://anilist.co/manga/119174"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "the-boxer",
+          "url": "https://www.anime-planet.com/manga/the-boxer"
+        },
+        {
+          "site": "Kitsu",
+          "id": "57103",
+          "url": "https://kitsu.app/manga/57103"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "0mtuya9",
+          "url": "https://www.mangaupdates.com/series/0mtuya9"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "141120",
+          "url": "https://myanimelist.net/manga/141120"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic.naver.com/webtoon/list?titleId=736989"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.webtoons.com/en/action/the-boxer/list?title_no=2027"
+        }
+      ]
     },
     {
       "ref": "510f29a8-99b4-46af-ba5e-916e96bc6f37",
@@ -2099,6 +2753,49 @@
         "ar",
         "es-419",
         "id"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "113981",
+          "url": "https://anilist.co/manga/113981"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "teito-seihai-kitan-fate-type-redline",
+          "url": "https://www.anime-planet.com/manga/teito-seihai-kitan-fate-type-redline"
+        },
+        {
+          "site": "Kitsu",
+          "id": "55802",
+          "url": "https://kitsu.app/manga/55802"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "fox1c2n",
+          "url": "https://www.mangaupdates.com/series/fox1c2n"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/-/en/dp/B08PJVR24Q"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2493391"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/591293/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "123444",
+          "url": "https://myanimelist.net/manga/123444"
+        },
+        {
+          "site": "Original",
+          "url": "https://web-ace.jp/tmca/contents/2000014/"
+        }
       ],
       "related": [
         {

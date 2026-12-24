@@ -12,10 +12,10 @@
     "url": "https://nhentai.net/api/v2/user",
     "headers": {
       "content-type": "application/json",
-      "content-length": "221"
+      "content-length": "224"
     },
     "body": "get-nhentai-net-api-v2-user-1e7de7c6.json"
   },
-  "at": "2026-12-12T04:10:06.281Z",
+  "at": "2026-12-24T21:45:02.616Z",
   "signedIn": true
 }

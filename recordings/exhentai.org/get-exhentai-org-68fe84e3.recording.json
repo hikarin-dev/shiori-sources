@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://exhentai.org/?f_search=tag%3A%22goudoushi%24%22+uploader%3A%22Pokom%22",
+    "headers": {
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://exhentai.org/?f_search=tag%3A%22goudoushi%24%22+uploader%3A%22Pokom%22",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "10378"
+    },
+    "body": "get-exhentai-org-68fe84e3.html"
+  },
+  "at": "2026-12-24T21:30:30.920Z",
+  "signedIn": true
+}

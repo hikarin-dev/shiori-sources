@@ -32,7 +32,7 @@ const listed: PageSeen = { open: null, pages: [], listed: [{ ref: 'a1', title: '
 const cases: PageCase[] = [{ name: 'reader', address: 'https://example.org/title/a1/c1', gives: read }, { name: 'list', address: 'https://example.org/', gives: listed }];
 
 const verdictOf = (pages: Evidence['pages']) => {
-  const e: Evidence = { pkg, out: { calls: [], ran: [], said: [] }, answers: new Map(), recordings: [], lint: [], others: [], accepted: [], today: {}, ...(pages ? { pages } : {}) };
+  const e: Evidence = { pkg, out: { calls: [], ran: [], said: [] }, answers: new Map(), recordings: [], lint: [], others: [], accepted: [], today: {}, offered: { reader: { Strip: 'reader' } } as unknown as Evidence['offered'], ...(pages ? { pages } : {}) };
   const all = verdicts(e);
   return [all['S11.1']!, all['S11.2']!];
 };

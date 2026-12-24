@@ -80,9 +80,9 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: st
   const tokens = new Map<string, string>();
   // What is the owner's: in `record`, and in any run that meets the values of the session's own cookies.
   const mine = record || o.session?.length ? personal(o.session) : null;
-  const scrub = (text: string, bytes = false, html = false) => {
+  const scrub = (text: string, bytes = false, html = false, met = false) => {
     const out = [...tokens].reduce((acc, [token, stand]) => acc.split(token).join(stand), text);
-    return mine ? mine.scrub(out, signedIn, bytes, html) : out;
+    return mine ? mine.scrub(out, signedIn, bytes, html, met) : out;
   };
   const unscrub = (text: string) => (mine ? mine.unscrub(text) : text);
   const json = (value: Json, how: (text: string) => string): Json => JSON.parse(how(JSON.stringify(value))) as Json;
@@ -127,6 +127,7 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: st
     // Signed in by the session, it's another request than the same one signed out, recorded apart.
     const bySession = signedInBySession(o.manifest, signedIn, asked.session);
     const name = nameOf(request, bySession);
+    mine?.opened(`${URL.parse(asked.url)?.pathname ?? ''} ${asked.body ?? ''}`);
     const unplace = place(name);
     const kept = learns ? undefined : have.get(name);
     if (kept) {
@@ -205,7 +206,7 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: st
       }
       return {
         asks: asked, pages, told: told.map((t) => ({ url: scrub(t.url), ...(t.body !== undefined ? { body: scrub(t.body) } : {}) })),
-        ...(value !== undefined ? { value: json(value, scrub) } : {}), ...(error ? { error: { ...error, message: scrub(error.message) } } : {}),
+        ...(value !== undefined ? { value: json(value, (text) => scrub(text, false, false, true)) } : {}), ...(error ? { error: { ...error, message: scrub(error.message) } } : {}),
       };
     },
     scrubbed: (text) => scrub(text),

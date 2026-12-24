@@ -1,0 +1,17 @@
+{
+  "call": "list",
+  "args": [
+    "popular-all",
+    null
+  ],
+  "asks": [
+    "get-e-hentai-org-toplist-php-f8ef23e5",
+    "post-exhentai-org-api-php-d03b8928",
+    "post-exhentai-org-api-php-b60b4897"
+  ],
+  "proves": [
+    "S3.1"
+  ],
+  "signedIn": true,
+  "gives": "toplist-all.answer.json"
+}

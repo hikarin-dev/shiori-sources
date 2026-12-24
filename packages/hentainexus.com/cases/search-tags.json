@@ -20,9 +20,9 @@
   "asks": [
     "get-hentainexus-com-6fe6cd2f"
   ],
-  "gives": "search-tags.answer.json",
   "proves": [
     "S3.4",
     "S3.5"
-  ]
+  ],
+  "gives": "search-tags.answer.json"
 }

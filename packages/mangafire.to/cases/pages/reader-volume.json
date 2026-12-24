@@ -1,0 +1,24 @@
+{
+  "address": "https://mangafire.to/title/gl3/volume/qw0go",
+  "gives": {
+    "open": {
+      "ref": "gl3",
+      "chapter": "gl3~v-qw0go"
+    },
+    "pages": [
+      {
+        "n": 1,
+        "file": "https://o48.mfcdn1.xyz/mf/12a3db61fa0a4f41a6d2791a84a7ed0e9b32a94559a7beb2541e2dfab23ccb812a5cd519486725eaff/h/p.jpg"
+      },
+      {
+        "n": 2,
+        "file": "https://o48.mfcdn1.xyz/mf/12a3db61fa0a4f41a6d2791a84a7ed0e9b32a94559a7beb1541e2dfab23ccb812a5cd519486725eaff/h/p.jpg"
+      },
+      {
+        "n": 3,
+        "file": "https://o48.mfcdn1.xyz/mf/12a3db61fa0a4f41a6d2791a84a7ed0e9b32a94559a7beb0541e2dfab23ccb812a5cd519486725eaff/h/p.jpg"
+      }
+    ],
+    "listed": null
+  }
+}

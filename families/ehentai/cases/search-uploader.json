@@ -1,0 +1,22 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "tags": [
+        {
+          "kind": "tag",
+          "name": "goudoushi"
+        }
+      ],
+      "filters": {
+        "uploader": "Pokom"
+      }
+    }
+  ],
+  "proves": [
+    "S3.4",
+    "S3.5"
+  ]
+}

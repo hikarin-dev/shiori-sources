@@ -1,0 +1,14 @@
+{
+  "call": "list",
+  "args": [
+    "followed-week",
+    null
+  ],
+  "asks": [
+    "page-site-get-a71b88ce"
+  ],
+  "proves": [
+    "S3.1"
+  ],
+  "gives": "followed-week-1.answer.json"
+}

@@ -1,0 +1,14 @@
+{
+  "call": "list",
+  "args": [
+    "followed-day",
+    null
+  ],
+  "asks": [
+    "page-site-get-4043cf92"
+  ],
+  "proves": [
+    "S3.1"
+  ],
+  "gives": "followed-day-1.answer.json"
+}

@@ -7,8 +7,8 @@
   "asks": [
     "get-hentainexus-com-view-22557-574c554f"
   ],
-  "gives": "thumbs.answer.json",
   "proves": [
     "S3.10"
-  ]
+  ],
+  "gives": "thumbs.answer.json"
 }

@@ -10,6 +10,19 @@ export const stable = (value: unknown): string => JSON.stringify(value, (_key, v
 /** The recordings a call asked for, requests and exchanges with site pages together, in the order it asked. */
 export const recordingsOf = (o: Outcome): (string | null)[] => [...o.asked, ...o.exchanged].sort((a, b) => a.seq - b.seq).map((x) => x.recording);
 
+/** Where two values first differ, and what each says there, in plain words. */
+export function differs(now: Json, accepted: Json, at = ''): string {
+  const inner = (v: Json) => typeof v === 'object' && v !== null;
+  if (inner(now) && inner(accepted) && Array.isArray(now) === Array.isArray(accepted)) {
+    const a = now as Record<string, Json>, b = accepted as Record<string, Json>;
+    for (const key of new Set([...Object.keys(b), ...Object.keys(a)])) {
+      if (stable(a[key]) !== stable(b[key])) return a[key] === undefined || b[key] === undefined ? `${at}${key} ${b[key] === undefined ? 'is new' : 'is gone'}` : differs(a[key], b[key], `${at}${key}.`);
+    }
+  }
+  const short = (v: Json) => { const text = JSON.stringify(v); return text.length > 80 ? `${text.slice(0, 80)}…` : text; };
+  return `${at.replace(/\.$/, '') || 'it'} is ${short(now)}, and was ${short(accepted)}`;
+}
+
 /** What is wrong between a case and its run, in plain words. Empty where it passes. */
 export function caseFaults(c: Case, ran: Ran, answer: Json | undefined): string[] {
   const faults: string[] = [];
@@ -18,7 +31,7 @@ export function caseFaults(c: Case, ran: Ran, answer: Json | undefined): string[
     else if (ran.error.code !== c.throws) faults.push(`it must fail as "${c.throws}", and it failed as "${ran.error.code}": ${ran.error.message}`);
   } else if (ran.error) faults.push(`it failed as "${ran.error.code}": ${ran.error.message}`);
   else if (answer === undefined) faults.push('it has no accepted answer yet (`gives`)');
-  else if (stable(ran.value) !== stable(answer)) faults.push('its answer isn\'t the one accepted');
+  else if (stable(ran.value) !== stable(answer)) faults.push(`its answer isn't the one accepted: ${differs(ran.value ?? null, answer)}`);
 
   for (const ask of ran.asked) if (ask.recording === null) faults.push(`it asked for a request that was never recorded: ${ask.method} ${ask.url}`);
   for (const e of ran.exchanged) if (e.recording === null) faults.push(`it asked the site page "${e.page}" for an exchange that was never recorded: ${e.route} ${JSON.stringify(e.value ?? null)}`);

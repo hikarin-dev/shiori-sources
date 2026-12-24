@@ -57,6 +57,11 @@ test('an item\'s own token, of hexadecimal digits, stands in as as many, so a so
   const out = mine.scrub('{"tokenlist":[{"gid":7,"token":"5a39ee0803"}]}', true);
   const stand = /"token":"([0-9a-f]{10})"/.exec(out)?.[1];
   assert.ok(stand && stand !== '5a39ee0803', out);
+  assert.equal(mine.scrub('{"token":"5a39ee0803"}', true, false, false, true), `{"token":"${stand}"}`, 'one met before, in what the source answered');
+  mine.opened('/g/7/77aa99bb00/ {"token":"5a39ee0803"}');
+  assert.equal(mine.scrub('var token = "77aa99bb00"', true), 'var token = "77aa99bb00"', 'one a request carries in the open stays, in every answer');
+  assert.equal(mine.scrub('{"token":"5a39ee0803"}', true), `{"token":"${stand}"}`, 'one hidden before stays hidden');
+  assert.equal(mine.scrub('{"token":"77aa99bb00"}', true, false, false, true), '{"token":"77aa99bb00"}', 'one no recording hid stays');
   assert.equal(mine.scrub(out, true), out, 'a stand-in stands');
   assert.equal(mine.unscrub(`/g/7/${stand}/`), '/g/7/5a39ee0803/');
 });

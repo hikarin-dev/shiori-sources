@@ -137,4 +137,4 @@ original (`.jpg` or `.png`), as today.
   aren't filters of their own.
 - `image_avif`, an AVIF encode beside the WebP (not given signed out in the recorded reader page): the source takes
   the original where it's given, else the WebP, as today's galleries have them.
-
+- Its "Recommended for You" is made from a member's own favourites, and its "Categories" are indexes of names (read 2026-12-25).

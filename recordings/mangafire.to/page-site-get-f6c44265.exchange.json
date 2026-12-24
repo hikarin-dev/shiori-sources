@@ -1,0 +1,604 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/titles",
+      "params": {
+        "hot": 1,
+        "order": {
+          "chapter_updated_at": "desc"
+        },
+        "page": 1,
+        "limit": 30
+      }
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": [
+          {
+            "chapter_updated_at": 1798146613,
+            "content_rating": "safe",
+            "id": "6l6m9",
+            "latest_chapter": 60,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/53/653547c6153d609bcb9b698303dbaf2c.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/53/653547c6153d609bcb9b698303dbaf2c@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/53/653547c6153d609bcb9b698303dbaf2c@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 5.33,
+            "slug": "the-slave-girl-and-the-vampire-with-a-death-wish",
+            "status": "finished",
+            "title": "The Slave Girl and the Vampire with a Death Wish",
+            "type": "manga",
+            "url": "/title/6l6m9-the-slave-girl-and-the-vampire-with-a-death-wish",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1798146313,
+            "content_rating": "pornographic",
+            "id": "qz3nn",
+            "latest_chapter": 16,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/40/7403737a3f3723a48780be90712a75e3.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/40/7403737a3f3723a48780be90712a75e3@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/40/7403737a3f3723a48780be90712a75e3@100.webp"
+            },
+            "rank": 2832,
+            "rated_avg": 7.96,
+            "slug": "milk-shibori-hunter-no-isekai-sakunyuuki-nouka-no-saenai-otoko-ga-arayuru-shuzoku-no-chiku-b-o-moteasobi-toriko-ni-suru",
+            "status": "finished",
+            "title": "A Milking Hunter's Otherworldly Milk-Harvesting Journal",
+            "type": "manga",
+            "url": "/title/qz3nn-milk-shibori-hunter-no-isekai-sakunyuuki-nouka-no-saenai-otoko-ga-arayuru-shuzoku-no-chiku-b-o-moteasobi-toriko-ni-suru",
+            "year": 2024
+          },
+          {
+            "chapter_updated_at": 1798146308,
+            "content_rating": "erotica",
+            "id": "908zq",
+            "latest_chapter": 34,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/c0/1c0206cc0825cd5bfa7e385f74e9bed0.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/c0/1c0206cc0825cd5bfa7e385f74e9bed0@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/c0/1c0206cc0825cd5bfa7e385f74e9bed0@100.webp"
+            },
+            "rank": 1654,
+            "rated_avg": 8.74,
+            "slug": "dungeon-no-aru-sekai-de-kashikoku-sukoyaka-ni-ikiru-houhou",
+            "status": "releasing",
+            "title": "How to Live Wisely and Healthily in a World with Dungeons",
+            "type": "manga",
+            "url": "/title/908zq-dungeon-no-aru-sekai-de-kashikoku-sukoyaka-ni-ikiru-houhou",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1798146307,
+            "content_rating": "erotica",
+            "id": "4176j",
+            "latest_chapter": 20,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/8c/48c9b25cc32f1e2a89e6363303a57153.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/8c/48c9b25cc32f1e2a89e6363303a57153@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/8c/48c9b25cc32f1e2a89e6363303a57153@100.webp"
+            },
+            "rank": 2727,
+            "rated_avg": 9.54,
+            "slug": "hajimete-no-sefure",
+            "status": "releasing",
+            "title": "My First Sex Friend",
+            "type": "manga",
+            "url": "/title/4176j-hajimete-no-sefure",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798146306,
+            "content_rating": "safe",
+            "id": "7xp6y",
+            "latest_chapter": 35,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/cb/ccb4c598fbb2e55e8fa003e549e7405a.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/cb/ccb4c598fbb2e55e8fa003e549e7405a@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/cb/ccb4c598fbb2e55e8fa003e549e7405a@100.webp"
+            },
+            "rank": 1770,
+            "rated_avg": 9,
+            "slug": "rin-wants-to-protect-me",
+            "status": "releasing",
+            "title": "Rin Wants To Protect Me",
+            "type": "other",
+            "url": "/title/7xp6y-rin-wants-to-protect-me",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798146001,
+            "content_rating": "safe",
+            "id": "x8zoq",
+            "latest_chapter": 2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/b8/1b8b7f42abf6d9fb900ec8bd40f88977.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/b8/1b8b7f42abf6d9fb900ec8bd40f88977@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/b8/1b8b7f42abf6d9fb900ec8bd40f88977@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 8,
+            "slug": "umanori-sarete-tairyoku-ga-nakunaru-made-yarareru-akuyaku-kondo-wa-shujinkou-no-koukando-o-agemakutte-itara-zenin-ni-horerareta-ken",
+            "status": "releasing",
+            "title": "A Villain Who Gets Pinned Down and Beaten Until They Run Out of Stamina",
+            "type": "manga",
+            "url": "/title/x8zoq-umanori-sarete-tairyoku-ga-nakunaru-made-yarareru-akuyaku-kondo-wa-shujinkou-no-koukando-o-agemakutte-itara-zenin-ni-horerareta-ken",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798146001,
+            "content_rating": "pornographic",
+            "id": "ov638",
+            "latest_chapter": 101,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/63/463e60dd0c322e026af4296af19324c0.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/63/463e60dd0c322e026af4296af19324c0@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/63/463e60dd0c322e026af4296af19324c0@100.webp"
+            },
+            "rank": 5614,
+            "rated_avg": 10,
+            "slug": "dreaming-of-the-dokkaebi",
+            "status": "releasing",
+            "title": "Dreaming of the Dokkaebi",
+            "type": "manhwa",
+            "url": "/title/ov638-dreaming-of-the-dokkaebi",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1798146001,
+            "content_rating": "erotica",
+            "id": "0xy8r",
+            "latest_chapter": 14,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/e/ff/effe0817ae3d0e60424cfc5e5a286faf.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/e/ff/effe0817ae3d0e60424cfc5e5a286faf@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/e/ff/effe0817ae3d0e60424cfc5e5a286faf@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "the-crown-princes-first-love-was-fake",
+            "status": "releasing",
+            "title": "The Crown Prince's First Love Was Fake",
+            "type": "manhwa",
+            "url": "/title/0xy8r-the-crown-princes-first-love-was-fake",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798146001,
+            "content_rating": "safe",
+            "id": "p88x9",
+            "latest_chapter": 34,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/5a/b5ac45fe4807ef136dd64d69e989227a.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/5a/b5ac45fe4807ef136dd64d69e989227a@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/5a/b5ac45fe4807ef136dd64d69e989227a@100.webp"
+            },
+            "rank": 8582,
+            "rated_avg": 10,
+            "slug": "mugenkai-toppa",
+            "status": "releasing",
+            "title": "Infinite Breakthrough",
+            "type": "manga",
+            "url": "/title/p88x9-mugenkai-toppa",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798146001,
+            "content_rating": "safe",
+            "id": "1z69q",
+            "latest_chapter": 38,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/64/f64fdf543a754a66a95428e9b6c4426e.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/64/f64fdf543a754a66a95428e9b6c4426e@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/64/f64fdf543a754a66a95428e9b6c4426e@100.webp"
+            },
+            "rank": 5871,
+            "rated_avg": 10,
+            "slug": "for-your-perfect-ending",
+            "status": "on_hiatus",
+            "title": "For Your Perfect Ending",
+            "type": "manhwa",
+            "url": "/title/1z69q-for-your-perfect-ending",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798146001,
+            "content_rating": "safe",
+            "id": "lx523",
+            "latest_chapter": 12,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/1c/c1c643b3495b355aed770dc61cc130a1.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/1c/c1c643b3495b355aed770dc61cc130a1@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/1c/c1c643b3495b355aed770dc61cc130a1@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "the-vampire-prince-and-the-sacrificial-bride",
+            "status": "releasing",
+            "title": "The Vampire Prince and the Sacrificial Bride",
+            "type": "manga",
+            "url": "/title/lx523-the-vampire-prince-and-the-sacrificial-bride",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798146001,
+            "content_rating": "suggestive",
+            "id": "royoy",
+            "latest_chapter": 22,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/fd/bfd35e89e75fd24b6400e834d7b36e0e.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/fd/bfd35e89e75fd24b6400e834d7b36e0e@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/fd/bfd35e89e75fd24b6400e834d7b36e0e@100.webp"
+            },
+            "rank": 4496,
+            "rated_avg": 7.57,
+            "slug": "usamimi-jackpot-in-the-bunny-girls-bar",
+            "status": "releasing",
+            "title": "Usamimi Jackpot in the Bunny Girl's Bar♥",
+            "type": "manga",
+            "url": "/title/royoy-usamimi-jackpot-in-the-bunny-girls-bar",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798146001,
+            "content_rating": "safe",
+            "id": "qn4jn",
+            "latest_chapter": 169,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/6f/c6fdc8ff6126affbb3458d0191fd4872.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/6f/c6fdc8ff6126affbb3458d0191fd4872@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/6f/c6fdc8ff6126affbb3458d0191fd4872@100.webp"
+            },
+            "rank": 3349,
+            "rated_avg": 5.33,
+            "slug": "matchless-hwangseong",
+            "status": "finished",
+            "title": "Peerless",
+            "type": "manhwa",
+            "url": "/title/qn4jn-matchless-hwangseong",
+            "year": 2024
+          },
+          {
+            "chapter_updated_at": 1798146001,
+            "content_rating": "safe",
+            "id": "6wr47",
+            "latest_chapter": 72,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/4c/a4cbc99b843bb81ad6487b270dabec0b.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/4c/a4cbc99b843bb81ad6487b270dabec0b@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/4c/a4cbc99b843bb81ad6487b270dabec0b@100.webp"
+            },
+            "rank": 3245,
+            "rated_avg": 6.5,
+            "slug": "my-girlfriend-is-a-warrior-from-another-worldd",
+            "status": "releasing",
+            "title": "My Girlfriend Is a Warrior From Another World?!",
+            "type": "manhwa",
+            "url": "/title/6wr47-my-girlfriend-is-a-warrior-from-another-worldd",
+            "year": 2024
+          },
+          {
+            "chapter_updated_at": 1798146001,
+            "content_rating": "safe",
+            "id": "pp4y6",
+            "latest_chapter": 18,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/9/08/908e2c4cdf43ec03f1e89a65c367b8e5.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/9/08/908e2c4cdf43ec03f1e89a65c367b8e5@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/9/08/908e2c4cdf43ec03f1e89a65c367b8e5@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 7,
+            "slug": "marias-cursee",
+            "status": "finished",
+            "title": "Maria's Curse",
+            "type": "manga",
+            "url": "/title/pp4y6-marias-cursee",
+            "year": null
+          },
+          {
+            "chapter_updated_at": 1798146000,
+            "content_rating": "safe",
+            "id": "0r5l3",
+            "latest_chapter": 84,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/86/086a2ead2f683ffea389b98d6277e119.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/86/086a2ead2f683ffea389b98d6277e119@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/86/086a2ead2f683ffea389b98d6277e119@100.webp"
+            },
+            "rank": 2543,
+            "rated_avg": 10,
+            "slug": "gwanglyong-gi",
+            "status": "finished",
+            "title": "Light Dragon",
+            "type": "manhwa",
+            "url": "/title/0r5l3-gwanglyong-gi",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1798146000,
+            "content_rating": "safe",
+            "id": "yk8rz",
+            "latest_chapter": 81,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/fe/2fe842e9d081500572adc51672e0328e.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/fe/2fe842e9d081500572adc51672e0328e@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/fe/2fe842e9d081500572adc51672e0328e@100.webp"
+            },
+            "rank": 3424,
+            "rated_avg": 10,
+            "slug": "misiryeongg",
+            "status": "finished",
+            "title": "Misiryeong",
+            "type": "manhwa",
+            "url": "/title/yk8rz-misiryeongg",
+            "year": 2017
+          },
+          {
+            "chapter_updated_at": 1798145742,
+            "content_rating": "suggestive",
+            "id": "zxyxl",
+            "latest_chapter": 292,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/4b/64b031548f8dc3179dd9db421ddf85ab.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/4b/64b031548f8dc3179dd9db421ddf85ab@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/4b/64b031548f8dc3179dd9db421ddf85ab@100.webp"
+            },
+            "rank": 8136,
+            "rated_avg": 10,
+            "slug": "ginga-sengoku-gunyuuden-rai",
+            "status": "finished",
+            "title": "The Heroes of Galaxy Wars",
+            "type": "manga",
+            "url": "/title/zxyxl-ginga-sengoku-gunyuuden-rai",
+            "year": 1989
+          },
+          {
+            "chapter_updated_at": 1798145711,
+            "content_rating": "safe",
+            "id": "kx3v",
+            "latest_chapter": 134,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/3/52/35227889957e37f65e5e7287e43b93ed.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/3/52/35227889957e37f65e5e7287e43b93ed@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/3/52/35227889957e37f65e5e7287e43b93ed@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "baby-please-kill-me",
+            "status": "releasing",
+            "title": "Kill Me Baby",
+            "type": "manga",
+            "url": "/title/kx3v-baby-please-kill-me",
+            "year": 2008
+          },
+          {
+            "chapter_updated_at": 1798145410,
+            "content_rating": "pornographic",
+            "id": "17w0q",
+            "latest_chapter": 47,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/8b/d8bfbe1cc0d94294c08312a67690e1c3.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/8b/d8bfbe1cc0d94294c08312a67690e1c3@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/8b/d8bfbe1cc0d94294c08312a67690e1c3@100.webp"
+            },
+            "rank": 427,
+            "rated_avg": 8.74,
+            "slug": "sei-jun-ecstasy-xxx-shinai-to-derarenai-heya-de-mazoku-o-buttaoshimasu",
+            "status": "releasing",
+            "title": "Holy Pilgrimage Ecstasy",
+            "type": "manga",
+            "url": "/title/17w0q-sei-jun-ecstasy-xxx-shinai-to-derarenai-heya-de-mazoku-o-buttaoshimasu",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798145402,
+            "content_rating": "safe",
+            "id": "ov008",
+            "latest_chapter": 9,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/1e/81e8c4baab9eb5df199c714cb5c488ad.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/1e/81e8c4baab9eb5df199c714cb5c488ad@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/1e/81e8c4baab9eb5df199c714cb5c488ad@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "big-corporation-escape-log",
+            "status": "releasing",
+            "title": "Big Corporation Escape Log",
+            "type": "manhwa",
+            "url": "/title/ov008-big-corporation-escape-log",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798144808,
+            "content_rating": "safe",
+            "id": "rj1zy",
+            "latest_chapter": 108,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/79/579a331eccc3aa9695095dd58d0fb0f2.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/79/579a331eccc3aa9695095dd58d0fb0f2@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/79/579a331eccc3aa9695095dd58d0fb0f2@100.webp"
+            },
+            "rank": 3730,
+            "rated_avg": 8.5,
+            "slug": "rules-for-peddling-in-another-world",
+            "status": "finished",
+            "title": "Rules for Peddling in Another World",
+            "type": "manhua",
+            "url": "/title/rj1zy-rules-for-peddling-in-another-world",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1798144206,
+            "content_rating": "safe",
+            "id": "x8rkz",
+            "latest_chapter": 36,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/18/f183c42b367b9dd164315e34dd265d9d.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/18/f183c42b367b9dd164315e34dd265d9d@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/18/f183c42b367b9dd164315e34dd265d9d@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "tenken-4koma-gekijou-fran-to-shishou-no-nichijou",
+            "status": "finished",
+            "title": "Tenken 4-koma Theater ~Fran and Master's Daily Life~",
+            "type": "manga",
+            "url": "/title/x8rkz-tenken-4koma-gekijou-fran-to-shishou-no-nichijou",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1798143020,
+            "content_rating": "safe",
+            "id": "n4008",
+            "latest_chapter": 1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/6e/56e511431e56ce81200325de0f06636d.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/6e/56e511431e56ce81200325de0f06636d@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/6e/56e511431e56ce81200325de0f06636d@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "marinkas-walking-library",
+            "status": "releasing",
+            "title": "Marinka's Walking Library",
+            "type": "manga",
+            "url": "/title/n4008-marinkas-walking-library",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798142401,
+            "content_rating": "erotica",
+            "id": "ov038",
+            "latest_chapter": 3,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/5d/25d5d1804ed671420ced776637727725.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/5d/25d5d1804ed671420ced776637727725@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/5d/25d5d1804ed671420ced776637727725@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "juyuso-nari",
+            "status": "finished",
+            "title": "Gas Station",
+            "type": "manhwa",
+            "url": "/title/ov038-juyuso-nari",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798142401,
+            "content_rating": "safe",
+            "id": "9m318",
+            "latest_chapter": 145,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/c4/0c47aab265c721de0a362ee42567582e.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/c4/0c47aab265c721de0a362ee42567582e@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/c4/0c47aab265c721de0a362ee42567582e@100.webp"
+            },
+            "rank": 865,
+            "rated_avg": 9.5,
+            "slug": "frenemy",
+            "status": "finished",
+            "title": "Frenemy",
+            "type": "manhwa",
+            "url": "/title/9m318-frenemy",
+            "year": 2017
+          },
+          {
+            "chapter_updated_at": 1798142401,
+            "content_rating": "safe",
+            "id": "jz69y",
+            "latest_chapter": 24,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/32/f321dcb7910fa97568f7848dc4c82a1d.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/32/f321dcb7910fa97568f7848dc4c82a1d@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/32/f321dcb7910fa97568f7848dc4c82a1d@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "rat-collective",
+            "status": "releasing",
+            "title": "Rat Collective",
+            "type": "manga",
+            "url": "/title/jz69y-rat-collective",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798142401,
+            "content_rating": "safe",
+            "id": "w8yz7",
+            "latest_chapter": 9,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/db/0dbad940bfdc94e38b0e05025770853b.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/db/0dbad940bfdc94e38b0e05025770853b@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/db/0dbad940bfdc94e38b0e05025770853b@100.webp"
+            },
+            "rank": 9466,
+            "rated_avg": 10,
+            "slug": "my-skill-bar-is-full-of-monsters",
+            "status": "releasing",
+            "title": "My Skill Bar Is Full of Monsters",
+            "type": "manhua",
+            "url": "/title/w8yz7-my-skill-bar-is-full-of-monsters",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798142401,
+            "content_rating": "safe",
+            "id": "v8mm4",
+            "latest_chapter": 19,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/7c/a7c4ccc53605ccc1a9a1808b7180438c.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/7c/a7c4ccc53605ccc1a9a1808b7180438c@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/7c/a7c4ccc53605ccc1a9a1808b7180438c@100.webp"
+            },
+            "rank": 3282,
+            "rated_avg": 7.45,
+            "slug": "game-invasion-i-awakened-two-talents-at-the-start",
+            "status": "releasing",
+            "title": "Game Invasion: I Awakened Two Talents at the Start!",
+            "type": "manhua",
+            "url": "/title/v8mm4-game-invasion-i-awakened-two-talents-at-the-start",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798142401,
+            "content_rating": "pornographic",
+            "id": "k22m9",
+            "latest_chapter": 37,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/9b/f9beb5a982aa7a6b6ad8719dd2fbca6b.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/9b/f9beb5a982aa7a6b6ad8719dd2fbca6b@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/9b/f9beb5a982aa7a6b6ad8719dd2fbca6b@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "flames",
+            "status": "finished",
+            "title": "Flames",
+            "type": "manhwa",
+            "url": "/title/k22m9-flames",
+            "year": 2026
+          }
+        ],
+        "meta": {
+          "has_more": true,
+          "limit": 30,
+          "page": 1
+        }
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-24T21:34:34.963Z"
+}

@@ -36,7 +36,8 @@ interface Listed { ref: string; link?: Address; title?: string; cover?: Address 
   of it. The host then asks for that page alone, and not for the whole of what is open.
 - **`file`** is the address the picture was loaded from (`https:` or `blob:`), said only where that is
   the very file `pages` answers for the page. The host then keeps that file and asks the site for no
-  other. Left out, as where the site shows a smaller copy, the host asks for the page as a download does.
+  other. Left out where the site shows a smaller copy, or the setting `quality` may ask for another (`capture.ts` can't
+  read what the person chose): the host asks for the page as a download does.
 - **`listed`** answers `null` on a page that isn't a list, an item's own page included. Refs are the
   source's own; a card listed twice is one. **`link`** is the card's own page, said where the manifest's
   `link` can't make it of the ref alone (a gallery opened with a token): the source's `reads` of it says
@@ -48,7 +49,9 @@ nothing, waits for nothing, keeps nothing, listens to nothing and changes nothin
 of its own: it sees the page's elements, not its scripts' values. What it answers is checked as any
 answer is, and one that doesn't fit is no answer.
 
-- **S11.1** On a page of the site's reader it says what is open, and the page of each picture.
+- **S11.1** On a page of the site's reader it says what is open, and the page of each picture, in every way that reader shows
+  pages: a strip, page by page, a volume. Each has other elements, so each has a case, named in `options.json` (`reader`).
+  A way only the reader's own menu turns on, at the same address, is left there with how a picture is read whichever way it's laid out.
 - **S11.2** On a page of the site that lists galleries it says each one's ref and title.
 
 Every source whose site has web pages people read on has a `capture.ts`. Only a source of a site with
@@ -58,7 +61,8 @@ no such pages (an API alone) goes without, and marks both not applicable (`na`),
 
 Each case is `cases/pages/<name>.json`: the `address` of a page of the site, what its snapshot keeps
 besides the reader's pictures (`keep`, selectors: a list's cards), and what must be said of it
-(`gives`). At least one is a page of the reader, and one a list.
+(`gives`). At least one is a page of the reader for each way it shows pages, and one a list. A list's case is written by hand first, with its
+`keep`: a snapshot holds at most 12 of what each selector keeps, so fewer cards than the site's page is no fault.
 
 `npm run sources -- look <id> <name> <address>` opens the page once, in the runner's hidden window,
 and writes both the case's `gives`, for the author to read and accept, and the snapshot:

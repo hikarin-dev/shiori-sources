@@ -17,6 +17,7 @@ npm run sources -- <command>
 | `reviewed <id>` | Marks the recordings `check` lists as saying something of people reviewed, as they are now |
 | `live <id> [case…]` | Asks the real site for every case afresh, in the same runner, and writes `live.json`. With cases named, asks those alone again |
 | `look <id> [name [address]]` | Opens the site's own pages that `capture.ts`'s cases name (or a new one, at `address`), each counted as a request, and writes the cut-down snapshot and what `capture.ts` says of it ([spec/capture.md](spec/capture.md)) |
+| `read <id> <address>` | Opens one page of the site whole, for research, counted as a request, and writes its markup and its words to `.work/<id>/` (never committed). It needs the manifest's `home` and `hosts` alone |
 | `spent <id>` | How many of the build's live requests are used |
 | `sign-in <id>` | The owner's alone: opens the source's sign-in window (for a sign-in by pasting, the window the site's cookies are pasted in; for a key, the window it's entered in) and ends when it is closed. Never run it |
 | `sign-out <id>` | Removes the key the owner entered, or the cookies they pasted |
@@ -35,8 +36,8 @@ waits for that one to end, it doesn't remove the hold.
 
 - **One agent, no helpers.** One source is one agent's work, start to end. Several sources are the
   same steps, one source after another.
-- **The site is asked only through `record`, `live` and `look`.** No script of your own, no `curl`, no
-  browser, no web tool pointed at the site. Those three keep the source's declared pace and count
+- **The site is asked only through `record`, `live`, `look` and `read`.** No script of your own, no `curl`, no
+  browser, no web tool pointed at the site. Those four keep the source's declared pace and count
   every request that reaches the site, a site page's own included, against **60 live requests
   for a build**. Check `spent` before recording, and plan each case so it costs few. When the
   budget is spent, stop and say so: only the owner grants a build more (`granted.json` beside
@@ -52,12 +53,17 @@ waits for that one to end, it doesn't remove the hold.
 - **What a site asks a person is the owner's to answer:** an age page, a warning, a check. The source
   names it as a `check` sign with its `page`, never answers it, and you ask the owner to run
   `npm run sources -- pass <id>`.
+  - **The first time a check is met, stop and look in `seen.json`.** What the owner saw there is how the source is built.
+    Where it says nothing of the site, ask the owner whether the check clears in Shiori Desktop's window, before building
+    on either. A case recorded against the check proves nothing, and the recorder writes none.
+  - Recordings of the check itself, made before its sign was written, are pruned once the pages are read.
 - **Signing in is the owner's.** You never handle a password, a cookie, a key or a token. Do
   every signed-out call first, then stop once and ask the owner to run `npm run sources --
   sign-in <id>`. Once they have, `record` and `live` run signed in.
   - A case that needs a sign-in says `"signedIn": true`. Until the owner has signed in it isn't
     asked, and `check` says it waits for them. Where the site shows nothing signed out, every case that asks it
     says so but the one that proves S7.4. For a key, only such a case is handed the key.
+  - Which kind it is stands in `seen.json`, or is asked of the owner before the first signed-in case.
   - A sign-in is `window` unless the owner has seen the site's own sign-in page fail in Shiori
     Desktop's window (its check loops or refuses there). Only then is it `cookies`, naming the
     cookies to paste from published references, with what was seen in the package's notes
@@ -125,6 +131,18 @@ work's download page or button, and what the API says of a page: "original", "fu
 shows a person who chose nothing: that is the default. Each is an option of the setting `quality`, and `options.json`'s
 `quality` names them, or says what was opened to know there is one alone.
 
+**What the site offers is written down whole, not only what was easy** (`options.json`, [spec/package.md](spec/package.md)). A
+source that leaves out what its site offers passes every other check, so this is where care is owed. Open each with `read`:
+
+- **The front page and every menu:** each list, ranking and shelf, each window of time ("top this week"), on any host of the site (`listings`).
+  Each entry is opened before it is left out: a name says nothing sure (one called "Official" was a list of series, by a request no page before it made).
+- **A title's page, whole, from top to bottom,** for two titles unlike each other, and the API's answer for them: each thing
+  said is a detail of the model or isn't. What the model has a place for is given; `fields` says why for each that isn't.
+- **The search page and its help page:** each control, and each word the box understands (leaving a tag out, an uploader,
+  a field by its name) (`orders`, `filters`, `words`). The help is often on a wiki: that is a reference, read freely.
+- **The reader and its settings:** each way it shows pages (`reader`), each with a case of its own for `capture.ts`.
+  A way that only the reader's own menu turns on has no address for a case: it's left, with how a picture is read whichever way it's laid out.
+
 A request named in one place and not in another is looked up, never guessed absent: "there is none" says what was read.
 
 - **Take facts, not code:** addresses, parameters, limits, quirks. Copy nothing and translate
@@ -159,7 +177,7 @@ it. For a site people already have galleries from, it's the key those galleries 
   away once a word is typed is a fault, unless the site's own search is so.
 - **`options.json`**: open the site's own search page and lists, and write down every order and filter
   they show ([spec/package.md](spec/package.md)). Its API often takes fewer: then the search reads the page.
-  Its `api` is step 2's answers.
+  Its other parts are step 2's answers: `listings`, `words`, `reader`, `fields`, `versions`, `quality`, `api`.
 - `details`: how Browse's cards come by their tags, people, category, language and page or chapter counts (S3.6):
   `inline` where the list's answer has them, else `detailsOf`: `apart` where a few requests serve a whole part's
   cards, `each` only where the site has no request for several items and every card costs one (`"spec": "1.1"`). The page a card is read from is often the one its
@@ -202,6 +220,8 @@ The cases a source needs, at the least:
 | a series' chapters | the whole roster in the list's own requests, the first chapter first (many sites list the last first) |
 | a work's or a chapter's pages | one entry per page |
 | one page's picture, and one cover's | pictures as served |
+| each record of `kept/<id>/`, asked of `derive` as it stands | people's own galleries are read |
+| a search that leaves a tag out, and by whatever else the box understands and the source offers | `words` |
 | a card's tags, people and counts, from the list itself or `detailsOf` | details on cards |
 | with a `languages` setting: a series' chapters, choosing a language it lacks | it lists those it has |
 | details at requests of their own (`apart`, `each`): `detailsOf` with two cards or more | which of the two words is right |
@@ -215,6 +235,8 @@ Then the site's own pages. **Every source whose site has web pages people read o
 `capture.ts`** ([spec/capture.md](spec/capture.md)): it's what lets a browser's extension list a page's
 galleries for download, keep what's read, and show kept or translated pages in the site's place.
 
+0. Write each case first, `cases/pages/<name>.json`, with its `address` and what to `keep`: a reader's page for each way it
+   shows pages, and a list.
 1. Write `capture.ts`: the reader's pictures, the page each one is, and what a list page lists.
 2. `look <id> <name> <address>` for a page of the reader, and for a list.
 3. Read each case's `gives` whole, as an answer file, and fix `capture.ts` until it's right.

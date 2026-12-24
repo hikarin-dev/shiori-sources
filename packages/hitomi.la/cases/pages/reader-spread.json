@@ -1,0 +1,23 @@
+{
+  "address": "https://hitomi.la/reader/4381850.html#3-4",
+  "gives": {
+    "open": {
+      "ref": "4381850"
+    },
+    "pages": [
+      {
+        "holds": "e5c6a5a650f99c8a59ad342cf3de919033c4caa95f6df710a8a8f832b2ab1839"
+      },
+      {
+        "holds": "dceede5bc8ca4a97ebf38f398f1d3db89236d83ac8211c12e4184dfe12872d3a"
+      },
+      {
+        "holds": "596a7b2f0dabdafa48a0652fae5e5e3f7632e996be8c7b7dec2956a2170ffa7b"
+      },
+      {
+        "holds": "1b662a41bda2a60d5ba54b52c153351ef2a82022d750e3f14614a91be7eff7f4"
+      }
+    ],
+    "listed": null
+  }
+}

@@ -6,6 +6,7 @@ import { join } from 'node:path';
 import { bootScript, sourceScript } from '../build.ts';
 import { owedLive, signedOutCases, verdicts, waiting, type Evidence, type LiveRecord } from '../checks.ts';
 import type { Chapter, Json, Manifest } from '../host.ts';
+import { fieldsFault, listingsFault, owedFields, readerFault, wordsFault } from '../offered.ts';
 import { reportOf } from '../release.ts';
 import { nameOf, siteValues } from '../store.ts';
 import { withBrowser } from '../replay/run.ts';
@@ -41,12 +42,18 @@ const answers = new Map<string, Json>([
   ['item', { ref: 'a1', title: 'First', description: 'About the first.', extra: { id: 'a1', name: 'First', summary: 'About the first.' } }],
 ]);
 
+/** What the made-up site offers, as its source's `options.json` would say it. */
+const offered = {
+  seen: ['https://example.org/search'], orders: {}, filters: {}, listings: { Popular: 'popular' }, reader: { Strip: 'reader' },
+  fields: { [owedFields('series').filter((name) => !manifest.gives.includes(name)).join(', ')]: 'a title\'s page says none of them' },
+} as unknown as NonNullable<Evidence['offered']>;
+
 async function evidence(more: Case[] = [], m: Manifest = manifest): Promise<Evidence> {
   const dir = join(import.meta.dirname, 'fixtures/example');
   const [boot, source] = await Promise.all([bootScript(), sourceScript(dir)]);
   const all = [...cases, ...more];
   const out = await withBrowser((run) => run({ mode: 'replay', boot, source, manifest: m, recordings, exchanges: [], cases: all }));
-  return { pkg: { id: 'example', dir, manifest: m, cases: all, recordings: '', pictures: '' }, out, answers, recordings, lint: [], others: [], accepted: [], today: {} };
+  return { pkg: { id: 'example', dir, manifest: m, cases: all, recordings: '', pictures: '' }, out, answers, recordings, lint: [], others: [], accepted: [], today: {}, offered };
 }
 
 test('one verdict per point of the spec: what the cases prove passes, what nothing proves is untested', async () => {
@@ -59,7 +66,7 @@ test('one verdict per point of the spec: what the cases prove passes, what nothi
   assert.match(all['S1.8']!.why!, /in `gives` and filled by no case: cover/);
   assert.deepEqual([is('S3.9'), is('S6.1'), is('S3.15'), is('S1.10')], ['untested', 'untested', 'untested', 'untested'], 'S1.10 also needs a run against the site');
   assert.deepEqual([is('S9.1'), is('S10.1'), all['S9.1']!.why], ['n/a', 'n/a', 'no one has galleries from it yet']);
-  assert.equal(Object.keys(all).length, 80, 'every point a source owes has a verdict');
+  assert.equal(Object.keys(all).length, 81, 'every point a source owes has a verdict');
   assert.deepEqual(waiting(e, all), []);
 });
 
@@ -279,6 +286,8 @@ test('S2.5 a series with no chapter in the languages chosen lists those it has: 
   assert.match(list('chapters', one).why!, /doesn't say the `languages` the series has/);
   assert.match(verdicts({ ...e, pkg: { ...e.pkg, manifest: { ...e.pkg.manifest, settings: [{ ...languages, default: ['en'] }] } } })['S2.5']!.why!, /has a default/);
   for (const r of e.out.ran.filter((r) => e.pkg.cases.some((c) => c.name === r.name && c.call === 'item'))) { r.value = { ...(r.value as object), languages: ['en', 'fr'] } as unknown as Json; e.answers.set(r.name, r.value); }
+  assert.match(list('one', one).why!, /with no chapter in fr, which the series says it has/);
+  e.offered = { ...offered, languages: { left: 'its French chapters are the publisher\'s, at addresses of its own' } };
   assert.match(list('other', { items: [{ ref: 'a1-9', number: 1, language: 'de' }], next: null }).why!, /"de" is no option of `languages`/);
   e.pkg.cases = e.pkg.cases.filter((c) => c.name !== 'other');
   assert.match(list('chapters', one).why!, /^no case chooses `languages` a series has no chapter in/);
@@ -402,8 +411,8 @@ test('S3.15 every case that asks the site needs a verdict against it of its own,
 test('S3.4 every order and filter the site offers is had or left out with a reason, and a list is an order of the search too', async () => {
   const m: Manifest = { ...manifest, lists: ['popular', 'latest'], search: { sorts: ['popular'], tags: ['genre'] }, filters: [{ id: 'status', name: 'Status', kind: 'one', options: ['ongoing'] }] } as unknown as Manifest;
   const e = await evidence([], m);
-  const says = (offered: Evidence['offered']) => { const v = verdicts({ ...e, ...(offered ? { offered } : {}) })['S3.4']!; return `${v.is}: ${v.why}`; };
-  const seen = ['https://example.org/search'], whole = { seen, orders: { 'Most viewed': 'popular' }, filters: { Status: 'status', Genres: 'tags' }, lists: { latest: 'its search has no such order' } };
+  const says = (offered: Evidence['offered']) => { const v = verdicts({ ...e, offered })['S3.4']!; return `${v.is}: ${v.why}`; };
+  const seen = ['https://example.org/search'], whole = { seen, orders: { 'Most viewed': 'popular' }, filters: { Status: 'status', Genres: 'tags' }, lists: { latest: 'its search has no such order' }, words: { '-word': { left: 'made up' } } };
   assert.match(says(undefined), /fail: there is no options\.json/);
   assert.match(says({ ...whole, orders: { ...whole.orders, Oldest: 'oldest' } }), /order "Oldest" is "oldest", which the manifest doesn't have/);
   assert.match(says({ ...whole, orders: { ...whole.orders, Oldest: { left: ' ' } } }), /"Oldest" is left out with no reason/);
@@ -411,6 +420,57 @@ test('S3.4 every order and filter the site offers is had or left out with a reas
   assert.match(says({ seen, orders: whole.orders, filters: whole.filters }), /the list "latest" isn't an order of the search/);
   assert.match(says({ ...whole, seen: [] }), /names no page of the site/);
   assert.match(says({ ...whole, orders: { ...whole.orders, Random: { left: 'it has no parts' } } }), /^untested/, 'what holds still waits for its cases');
+  assert.match(says({ ...whole, words: undefined } as Evidence['offered']), /^fail: options\.json has no `words`/);
+});
+
+test('S2.13, S3.1, S3.4, S11.1 what the site offers is had or left out in words: details, lists, the search box, the reader', () => {
+  const m = { ...manifest, lists: ['popular'], search: { sorts: ['rated'], tags: ['genre'] }, filters: [{ id: 'exclude', name: 'Exclude tags', kind: 'text' }] } as unknown as Manifest;
+  const lost = owedFields('series').filter((name) => !m.gives.includes(name));
+  assert.match(fieldsFault({}, m)!, /gives no altTitles, .*chapter\.thumbnail, and options\.json/);
+  assert.equal(fieldsFault({ fields: { [lost.join(', ')]: 'its page says none' } }, m), null);
+  assert.match(fieldsFault({ fields: { [lost.slice(1).join(', ')]: 'its page says none' } }, m)!, /gives no altTitles, and/);
+  assert.equal(fieldsFault({ fields: { [lost.filter((name) => !['rating', 'languages', 'chapter.language'].includes(name)).join(', ')]: 'its page says none' } }, { ...m, defaults: { language: 'en', rating: 'safe' } }), null, 'what the whole site is');
+  assert.match(fieldsFault({ fields: { cover: 'none' } }, m)!, /why "cover" is left out, and the source gives it/);
+  assert.match(fieldsFault({ fields: { colour: 'none' } }, m)!, /names "colour", which is none/);
+  assert.match(fieldsFault({ fields: { rating: ' ' } }, m)!, /leaves "rating" out with no reason/);
+  assert.ok(!owedFields('works').includes('chapter.number') && !owedFields('series').includes('uploader'));
+
+  assert.match(listingsFault({}, m)!, /has no `listings`/);
+  assert.equal(listingsFault({ listings: { Popular: 'popular', 'Best of all time': 'rated', Random: { left: 'one title, by chance' } } }, m), null, 'a list is a list or an order of the search');
+  assert.match(listingsFault({ listings: { Popular: 'popular', 'Best of the week': 'week' } }, m)!, /"Best of the week" is "week", which is no list/);
+  assert.match(listingsFault({ listings: { Popular: 'popular', Random: { left: '' } } }, m)!, /"Random" is left out with no reason/);
+  assert.match(listingsFault({ listings: { Best: 'rated' } }, m)!, /the manifest's list "popular" is none/);
+
+  assert.match(wordsFault({}, m)!, /has no `words`/);
+  assert.equal(wordsFault({ words: { left: 'its help page names plain words alone' } }, m), null);
+  assert.equal(wordsFault({ words: { '-word': 'exclude', '"a phrase"': 'typed', 'tag:': 'tags' } }, m), null);
+  assert.match(wordsFault({ words: { 'uploader:': 'uploader' } }, m)!, /"uploader:" is "uploader", which is no filter/);
+  assert.equal(wordsFault({}, { ...m, search: undefined } as unknown as Manifest), null, 'a source with no search');
+
+  assert.match(readerFault({}, ['reader'])!, /has no `reader`/);
+  assert.equal(readerFault({ reader: { Strip: 'reader', Volume: { left: 'the site has it for no title a visitor opens' } } }, ['reader']), null);
+  assert.match(readerFault({ reader: { Strip: 'reader', 'Page by page': 'paged' } }, ['reader'])!, /"Page by page" is the case "paged", which shows no page/);
+});
+
+test('S3.14 a case that expects the site to turn the source away proves nothing', async () => {
+  const e = await evidence();
+  const why = (throws: string, signedIn = false) => { e.pkg.cases = e.pkg.cases.map((c) => (c.name === 'gone' ? { ...c, throws, ...(signedIn ? { signedIn: true } : {}) } : c)) as Case[]; return verdicts(e)['S3.14']!.why ?? ''; };
+  for (const code of ['check', 'throttled', 'banned', 'quota', 'unavailable']) assert.match(why(code), /the site turning the source away/, code);
+  assert.match(why('sign-in', true), /runs signed in and expects "sign-in"/);
+});
+
+test('S4.7, S7.1, S9.6 what only the owner can know is held to: what they saw of the site by hand, and the records people keep', async () => {
+  const e = await evidence();
+  const says = (id: string) => verdicts(e)[id]!.why ?? '';
+  e.seen = { on: '2026-12-12', saw: 'made up', signIn: 'cookies', check: 'browser' };
+  assert.match(says('S4.7'), /never clear in Shiori Desktop's window \(seen\.json: made up\)/);
+  e.pkg.manifest = { ...manifest, auth: { kind: 'window', unlocks: ['adult'], page: 'https://example.org/login', cookies: ['example.org'] } };
+  assert.match(says('S7.1'), /of the kind "window", and the owner has seen that only "cookies" works/);
+  e.today = { example: { home: 'example.org' } };
+  assert.match(says('S9.6'), /no record people's galleries of it keep is in kept\/example\//);
+  e.kept = [{ name: 'today', record: { id: 'a1' } }, { name: 'older', record: { titleId: 'a1' } }];
+  e.pkg.cases = [...e.pkg.cases, { name: 'derive-today', call: 'derive', args: [{ id: 'a1' }], asks: [], gives: 'x', proves: ['S9.6'] }];
+  assert.match(says('S9.6'), /with the record people keep in kept\/example\/: older$/);
 });
 
 test('S2.12 how the site gives a title\'s other versions is said, and proved by a case that answers one with its language', async () => {

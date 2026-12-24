@@ -1,0 +1,22 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://exhentai.org/api.php",
+    "body": "{\"method\":\"gdata\",\"gidlist\":[[4423418,\"b9faf8c520\"],[4424303,\"5eb313af37\"],[4425807,\"15c3b61967\"],[4418379,\"62bc8e1f8f\"],[4424967,\"03a9d3ff87\"],[4426001,\"bb0b4cad34\"],[4425209,\"3a3ea60644\"],[4424560,\"476cc26b32\"],[4423747,\"b9a899c8ea\"],[4423130,\"e3127f6c6d\"],[4425577,\"c567c61934\"],[4424168,\"039e8525ca\"],[4424524,\"8def7423e8\"],[4412195,\"abb1567612\"],[4424535,\"a06614f6ce\"],[4424273,\"b6ec4b1399\"],[4416924,\"0f364cbe6f\"],[4425820,\"86d5a70ea7\"],[4376144,\"30c3495dbc\"],[4410408,\"9866437438\"],[4424912,\"7b5fb276b3\"],[4425328,\"dafe7ad38b\"],[4422816,\"0c99b37167\"],[4425459,\"c9c2a93b86\"],[4423623,\"6ad6453ac0\"]],\"namespace\":1}",
+    "headers": {
+      "content-type": "application/json",
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://exhentai.org/api.php",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "42978"
+    },
+    "body": "post-exhentai-org-api-php-51d1bcca.html"
+  },
+  "at": "2026-12-24T21:30:38.608Z",
+  "signedIn": true
+}

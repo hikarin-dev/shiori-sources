@@ -145,6 +145,54 @@
         "hi",
         "ne"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "108556",
+          "url": "https://anilist.co/manga/108556"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "spy-x-family",
+          "url": "https://www.anime-planet.com/manga/spy-x-family"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/206645",
+          "url": "https://bookwalker.jp/series/206645"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54448",
+          "url": "https://kitsu.app/manga/54448"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "v5is1fi",
+          "url": "https://www.mangaupdates.com/series/v5is1fi"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B07XTRK2SQ"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/549186/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "119161",
+          "url": "https://myanimelist.net/manga/119161"
+        },
+        {
+          "site": "Original",
+          "url": "https://shonenjumpplus.com/episode/10834108156648240735"
+        },
+        {
+          "site": "Official English",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100056"
+        }
+      ],
       "related": [
         {
           "ref": "004ae1de-8a05-494b-b8ff-2f3e0ef4ea89",
@@ -270,6 +318,25 @@
       "languages": [
         "pt-BR",
         "tr"
+      ],
+      "links": [
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B095HKKYSR/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "119161",
+          "url": "https://myanimelist.net/manga/119161"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.shueisha.co.jp/books/search/search.html?seriesid=83706"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.viz.com/spy-x-family"
+        }
       ],
       "related": [
         {
@@ -405,6 +472,12 @@
         "ru",
         "en"
       ],
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://www.pixiv.net/en/artworks/85424899"
+        }
+      ],
       "related": [
         {
           "ref": "6b958848-c885-4735-9201-12ee77abcb3c",
@@ -468,6 +541,12 @@
         "pt-BR",
         "en"
       ],
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://twitter.com/m_nmy01/status/1269176109368668162"
+        }
+      ],
       "related": [
         {
           "ref": "6b958848-c885-4735-9201-12ee77abcb3c",
@@ -530,6 +609,12 @@
         "it",
         "id",
         "en"
+      ],
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://twitter.com/retnallo3/status/1531258452198117376"
+        }
       ],
       "related": [
         {
@@ -599,6 +684,12 @@
       "languages": [
         "vi",
         "en"
+      ],
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://ec.toranoana.jp/joshi_r/ec/item/040031003946/"
+        }
       ],
       "related": [
         {
@@ -740,6 +831,33 @@
         "start": 2022
       },
       "original": "ja",
+      "links": [
+        {
+          "site": "BookWalker",
+          "id": "de0759f67c-775f-44c7-abb0-171153494d86",
+          "url": "https://bookwalker.jp/de0759f67c-775f-44c7-abb0-171153494d86"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.com/Spy-Family-Official-Guide_Eyes-Only/dp/1974740765"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2727475"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/697966/"
+        },
+        {
+          "site": "Original",
+          "url": "https://zebrack-comic.shueisha.co.jp/title/21488"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.viz.com/read/book/spy-x-family-the-official-guide-eyes-only/product/7617"
+        }
+      ],
       "related": [
         {
           "ref": "6b958848-c885-4735-9201-12ee77abcb3c",
@@ -812,7 +930,14 @@
       "years": {
         "start": 2026
       },
-      "original": "ja"
+      "original": "ja",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "219704",
+          "url": "https://anilist.co/manga/219704"
+        }
+      ]
     }
   ],
   "next": null

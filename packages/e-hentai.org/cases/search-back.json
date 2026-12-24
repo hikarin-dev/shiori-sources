@@ -1,0 +1,24 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "filters": {
+        "before": "2024-06-01",
+        "torrent": true,
+        "any-language": true,
+        "any-uploader": true,
+        "any-tag": true
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-e-hentai-org-6a0a5674",
+    "post-api-e-hentai-org-api-php-8f19b6c5"
+  ],
+  "gives": "search-back.answer.json"
+}

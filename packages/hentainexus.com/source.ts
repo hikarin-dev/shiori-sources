@@ -139,6 +139,8 @@ function derivedOf(k: Obj): Derived {
   const pages = num(k.pages), favorites = num(k.favorites);
   return compact<Derived>({
     ref: str(k.id), title: str(k.title), description: str(k.description), cover: str(k.thumbnail),
+    // (Its tag for a work with nothing explicit; everything else it has is, as the manifest's default says.)
+    rating: row('Tags').includes('non-h') ? 'suggestive' : undefined,
     people, tags, posted: seconds(str(k.published)),
     counts: pages ? { pages } : undefined,
     thumbs: num(k.thumbs) ? true : undefined,
@@ -199,8 +201,8 @@ export default defineSource((h) => {
 
     // A list gives a gallery's title and cover alone: the rest is on each card's own page.
     detailsOf: (cards) => filled(cards, async ({ ref }) => {
-      const { people, tags, counts, posted } = derivedOf((await gallery(ref)).kept);
-      return compact({ people, tags, counts, posted });
+      const { people, tags, counts, posted, rating } = derivedOf((await gallery(ref)).kept);
+      return compact({ people, tags, counts, posted, rating });
     }),
 
     item: async (ref) => {

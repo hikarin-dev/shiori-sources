@@ -57,5 +57,37 @@
     "several": "GET /tags/ids",
     "file": "POST /galleries/{id}/download",
     "key": "the whole gallery as one file, and about twice the requests a minute"
+  },
+  "listings": {
+    "New Uploads": "latest",
+    "Popular Now": "popular",
+    "Search: Popular this week": "popular-week",
+    "Search: Popular this month": "popular-month",
+    "Search: Popular all time": "popular-all",
+    "Random": {
+      "left": "one gallery by chance, and no list"
+    },
+    "Tags, Artists, Characters, Parodies, Groups": {
+      "left": "indexes of names, and no gallery: a name's own galleries are a search by it"
+    },
+    "Taxonomy, GTS Backlog": {
+      "left": "its members' work on the tags, and no gallery"
+    }
+  },
+  "words": {
+    "-term": "not",
+    "tag:, parody:, character:, group:": "tags",
+    "artist:": "people",
+    "language:": "languages",
+    "category:": "category",
+    "pages:": "pages",
+    "\"a phrase\", uploaded:": "typed"
+  },
+  "reader": {
+    "A page of the gallery": "reader"
+  },
+  "fields": {
+    "description, original, updated, direction, links, uploader": "neither a gallery's page nor the API's answer to it says any (2026-12-25)",
+    "stats.score, stats.votes, stats.views": "it counts favourites alone"
   }
 }

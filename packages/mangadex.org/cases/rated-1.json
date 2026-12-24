@@ -1,0 +1,11 @@
+{
+  "call": "list",
+  "args": [
+    "rated",
+    null
+  ],
+  "asks": [
+    "get-api-mangadex-org-manga-af55923f"
+  ],
+  "gives": "rated-1.answer.json"
+}

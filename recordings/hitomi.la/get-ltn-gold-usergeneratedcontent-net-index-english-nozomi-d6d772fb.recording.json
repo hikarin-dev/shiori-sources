@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://ltn.gold-usergeneratedcontent.net/index-english.nozomi",
+    "headers": {
+      "referer": "https://hitomi.la/"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://ltn.gold-usergeneratedcontent.net/index-english.nozomi",
+    "headers": {
+      "content-type": "application/x-nozomi",
+      "content-length": "697840"
+    },
+    "body": "get-ltn-gold-usergeneratedcontent-net-index-english-nozomi-d6d772fb.bin"
+  },
+  "at": "2026-12-24T21:49:47.928Z"
+}

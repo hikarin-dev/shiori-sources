@@ -1,0 +1,19 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "filters": {
+        "before": "2024-06-01",
+        "torrent": true,
+        "any-language": true,
+        "any-uploader": true,
+        "any-tag": true
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ]
+}

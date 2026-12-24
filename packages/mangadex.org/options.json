@@ -79,5 +79,43 @@
     "key": {
       "left": "a personal client signs in as its owner, for follows, read marks, ratings and uploads: nothing a source reads is fuller with it"
     }
+  },
+  "listings": {
+    "Latest Updates": "latest",
+    "Recently Added": "new",
+    "Advanced Search: Most Follows": "popular",
+    "Advanced Search: Highest Rating": "rated",
+    "Popular New Titles": "popular-new",
+    "Recommended, Self-Published, Seasonal": {
+      "left": "lists its staff keep by hand, each by an id only its client holds and the staff change with the season"
+    },
+    "Random": {
+      "left": "one title by chance, and no list"
+    },
+    "Updates, Library, MDLists, Reading History": {
+      "left": "a member's own lists: no source has a person's own list yet"
+    }
+  },
+  "words": {
+    "left": "its search takes a title's words alone: the API's description gives `title` no operator, and every field is a parameter of its own"
+  },
+  "reader": {
+    "Single Page": "reader",
+    "The other page layouts of its menu": {
+      "left": "the reader's own menu turns them on, at the same address, so no case can open them: every picture is read by the number in its own name, whichever way it is laid out"
+    }
+  },
+  "fields": {
+    "updated": "the API's `updatedAt` is when its entry was last edited, and its newest chapter is an id with no date",
+    "schedule": "neither a title's page nor the API says one",
+    "stats.score, stats.votes, stats.favourites, stats.views": "a request of their own (`GET /statistics/manga`), and the library shows none of them; no page says views",
+    "counts.chapters": "the API counts none: its `lastChapter` is the last one's number, once the title has ended",
+    "chapter.thumbnail": "no chapter has one"
+  },
+  "languages": {
+    "left": "the title named cs, it, ar, zh-hk, kk, uk, hu, lt and ne in `availableTranslatedLanguages`, and its feed, asked with no language chosen, had no chapter in them that opens (2026-12-25)"
+  },
+  "lists": {
+    "popular-new": "the titles added in the last month alone: a window the search has no control for"
   }
 }

@@ -45,13 +45,17 @@ export interface Personal {
   learn(answer: unknown): void;
   /** Learns the passes in the path of `location`, where a signed-in request was redirected to. */
   redirected(location: string): void;
+  /** What a request the source makes carries in its path or its body: an item's own token (hexadecimal digits) there is in the recording's
+   *  own name, and in what the case is asked with, so it stands as it is in every answer too. One hidden before stays hidden. */
+  opened(sent: string): void;
   /**
    * The owner's values and, where `signed`, the credentials in addresses, as their stand-ins. `bytes`: the text is a
    * body read as single bytes, so a value is looked for as its UTF-8. `html`: the text is a page's markup, so a value is
    * looked for as markup escapes it too, and a stand-in is written as markup escapes it (`&lt;account&gt;`), to be read
-   * from the page as the text it is.
+   * from the page as the text it is. `met`: only a credential met before stands in, as for what the source answered: one no
+   * recording hid is in a recording as it is (an item's own token in its page's address), and replay answers that.
    */
-  scrub(text: string, signed: boolean, bytes?: boolean, html?: boolean): string;
+  scrub(text: string, signed: boolean, bytes?: boolean, html?: boolean, met?: boolean): string;
   /** The stand-ins in what goes out, as what they stand for. */
   unscrub(text: string): string;
 }
@@ -106,6 +110,8 @@ export function personal(session: string[] = []): Personal {
   const named = (name: string, value: string) => (/^token$/i.test(name) && /^[0-9a-f]{8,64}$/.test(value) ? hashOf(value).slice(0, value.length) : hashed(name, value));
   // The passes learnt from redirects, and their stand-ins: found wherever they're met.
   const passes = new Map<string, string>();
+  // The items' tokens requests carry in the open.
+  const open = new Set<string>();
 
   return {
     learn(answer) {
@@ -122,11 +128,14 @@ export function personal(session: string[] = []): Personal {
         secrets.set(stand, segment);
       }
     },
-    scrub(text, signed, bytes = false, html = false) {
+    opened(sent) {
+      for (const [value] of sent.matchAll(/(?<!\w)[0-9a-f]{8,64}(?!\w)/g)) if (![...secrets].flat().includes(value)) open.add(value);
+    },
+    scrub(text, signed, bytes = false, html = false, met = false) {
       let out = [...passes].reduce((acc, [real, stand]) => acc.split(real).join(stand), text);
       out = forms(bytes, html).reduce((acc, [real, stand]) => acc.replace(alone(real), () => stand), out);
       const standIn = (name: string, value: string, of = hashed) => {
-        if (secrets.has(value)) return value;
+        if (open.has(value) || secrets.has(value) || (met && ![...secrets.values()].includes(value))) return value;
         const stand = of(name, value);
         secrets.set(stand, value);
         return stand;

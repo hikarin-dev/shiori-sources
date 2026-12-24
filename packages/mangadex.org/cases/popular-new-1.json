@@ -1,0 +1,11 @@
+{
+  "call": "list",
+  "args": [
+    "popular-new",
+    null
+  ],
+  "asks": [
+    "get-api-mangadex-org-manga-5e9be9bc"
+  ],
+  "gives": "popular-new-1.answer.json"
+}

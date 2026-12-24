@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://ltn.gold-usergeneratedcontent.net/tag/female:nun-all.nozomi",
+    "headers": {
+      "referer": "https://hitomi.la/"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://ltn.gold-usergeneratedcontent.net/tag/female:nun-all.nozomi",
+    "headers": {
+      "content-type": "application/x-nozomi",
+      "content-length": "38596"
+    },
+    "body": "get-ltn-gold-usergeneratedcontent-net-tag-female-nun-all-nozomi-a467db29.bin"
+  },
+  "at": "2026-12-24T21:49:48.126Z"
+}

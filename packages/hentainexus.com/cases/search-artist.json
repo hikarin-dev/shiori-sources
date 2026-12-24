@@ -15,8 +15,8 @@
   "asks": [
     "get-hentainexus-com-75107f5a"
   ],
-  "gives": "search-artist.answer.json",
   "proves": [
     "S3.5"
-  ]
+  ],
+  "gives": "search-artist.answer.json"
 }

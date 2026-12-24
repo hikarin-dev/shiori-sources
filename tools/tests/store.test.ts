@@ -69,6 +69,8 @@ test('against the site, an answer is held to the fields its recording had, not t
   assert.deepEqual(lacks(accepted, { items: [{ ref: 'c', title: { ko: '씨' }, cover: 'https://example.org/c.png', tags: [{ kind: 'genre', name: 'y' }], description: { fr: 'De c.' } }], next: null }), []);
   assert.deepEqual(lacks(accepted, { items: [{ ref: 'c', title: 'C', tags: [{ name: 'y' }] }], next: 3 }), ['.items[].cover', '.items[].tags[].kind', '.items[].description']);
   // (A field only some entries have, within a field of their own, whichever entry comes last.)
+  const eight = Array.from({ length: 8 }, (_, i) => ({ ref: String(i), title: 'x', ...(i ? {} : { related: [] }), ...(i < 7 ? { uploader: 'y' } : {}) }));
+  assert.deepEqual(lacks({ items: eight }, { items: [{ ref: 'a', title: 'x' }] }), ['.items[].uploader'], 'what few cards have may be on none today, and what nearly all have may not');
   assert.deepEqual(lacks({ items: [{ stats: { score: 9, rank: 1 } }] }, { items: [{ stats: { score: 8, rank: 2 } }, { stats: { rank: 3 } }] }), []);
   assert.deepEqual(lacks({ items: [{ stats: { score: 9, rank: 1 } }] }, { items: [{ stats: { rank: 3 } }] }), ['.items[].stats.score']);
   // An early-access lock whose time has come is over; one still to come, and a paid one, are missed.

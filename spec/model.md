@@ -30,7 +30,8 @@ interface Item {
   years?: { start?: number; end?: number };
   posted?: Seconds;                          // a work: when it was posted. A series: its first release
   updated?: Seconds;                         // the site's own "last updated"
-  language?: Lang;                           // the language it's served in
+  language?: Lang;                           // a work: the language it's served in
+  languages?: Lang[];                        // a series: every language it has chapters in (S2.5)
   original?: Lang;                           // the language it was made in
   counts?: { pages?: number; chapters?: number; volumes?: number };
   direction?: 'rtl' | 'ltr' | 'vertical';    // the reader's first setting for it
@@ -110,7 +111,9 @@ list's own answer carries. It needs `ref` and `title`.
   signed in), `early` (paid now, free later) or `external` (read on another site).
   - `freeAt` is a hint for when to look again. A chapter opens when the source's list says so,
     never because a time has passed. So a date known only to the day is fine.
-- **`stats`** change all the time, so they're for a card in Browse only. Nothing stores them as
+- **A `translation`'s ref is opened with no more than the ref.** Where the site needs a token beside it, `item` finds the
+  title by the ref alone.
+- **`stats`** change all the time, so they're for a card in Browse only. `score` is as the site gives it, on the site's own scale. Nothing stores them as
   fields. A source that wants them later keeps them in `extra`.
 - **`extra`** is the source's own bag: what it needs to read its answer again. The raw answer
   where that's small, else the values it took, in the site's own terms. At most 128 KB as JSON:
@@ -163,6 +166,9 @@ once a source that offers them is installed: the source declares the word in its
   the one the person reads first, lists the others, and asks for each as it is picked. A series with
   no chapter in the languages chosen lists the ones it has, never nothing, each saying its `language`. A case
   shows it: `chapters` of such a series, with `settings` choosing a language it lacks.
+  - A site may answer one language alone unless asked for all: with none chosen, a series' whole roster has a chapter in
+    every language the item says it has. One the site names with no chapter to be had is said in `options.json`
+    (`languages`).
   - They come in the order they're read, the first chapter first, whichever end the site's own page starts from: reading
     from the start, the next chapter and a download of the first go by this order, and the library turns it round for
     the eye. A site that lists the last first is asked for the other order, else its parts are taken from the last.
@@ -186,6 +192,12 @@ once a source that offers them is installed: the source declares the word in its
     a word are read from there.
   - A work uploaded twice with nothing on the site joining the two is two works. A source never guesses by title.
 
+- **S2.13** Everything the site says of a title that the model has a place for is given. A title's page is opened whole, and
+  the API's answer read whole, and each detail in them is given: the uploader's words, the votes, the links to other
+  sites, what is like it, the other uploads. (One that costs a request of its own for every title opened is given only where the
+  library shows it, as it shows a `translation`.) What the source doesn't give is named in `options.json` (`fields`,
+  [package.md](package.md)) with what was opened to know the site doesn't say it.
+
 ## Kept, and `derive`
 
 A gallery stores its item's `extra`, with the versions of the source and of the model that last
@@ -199,7 +211,7 @@ series'. A package in a working folder has no version: the gallery records none 
 
 **What `derive` may assume of a kept record:** that it is JSON, and nothing more. It's what this
 source's `item` kept in some version of it, or, for a source people already have galleries from,
-a shape today's code kept (its continuity sheet lists them). Either may lack any field: an
+a shape today's code kept (`kept/<id>/` has one record of each). Either may lack any field: an
 older version kept less, and today's code kept what it needed then. Derive is handed the record
 alone, never the gallery's other fields (its address, its title, its ref).
 

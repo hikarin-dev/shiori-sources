@@ -82,6 +82,10 @@ export function signedInNow(pkg: Package, o: Start = {}): boolean {
 /** What a case that runs signed in waits for, said: the owner's key, or their sign-in. */
 export const notSignedIn = (m: Pick<Package['manifest'], 'auth'>): string => (m.auth?.kind === 'key' ? 'the owner hasn\'t entered the key yet' : 'the owner hasn\'t signed in yet');
 
+/** A sign-in of another kind than the manifest's that is kept for `pkg`, said: the manifest has the wrong kind. */
+export const otherKept = (pkg: Package, o: Start = {}): string => (pkg.manifest.auth?.kind !== 'cookies' && hasPasted(pastedIn(o), pkg.id)
+  ? '. Cookies are kept for it, though: its sign-in is of the kind "cookies" (requests.md, Accounts)' : '');
+
 /** Where the runner keeps the keys the owner entered, and the cookies they pasted. */
 const keysIn = (o: Start) => join(o.data ?? DATA, 'profile', KEYS);
 const pastedIn = (o: Start) => join(o.data ?? DATA, 'profile', PASTED);

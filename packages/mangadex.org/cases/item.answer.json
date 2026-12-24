@@ -143,6 +143,54 @@
     "hi",
     "ne"
   ],
+  "links": [
+    {
+      "site": "AniList",
+      "id": "108556",
+      "url": "https://anilist.co/manga/108556"
+    },
+    {
+      "site": "Anime-Planet",
+      "id": "spy-x-family",
+      "url": "https://www.anime-planet.com/manga/spy-x-family"
+    },
+    {
+      "site": "BookWalker",
+      "id": "series/206645",
+      "url": "https://bookwalker.jp/series/206645"
+    },
+    {
+      "site": "Kitsu",
+      "id": "54448",
+      "url": "https://kitsu.app/manga/54448"
+    },
+    {
+      "site": "MangaUpdates",
+      "id": "v5is1fi",
+      "url": "https://www.mangaupdates.com/series/v5is1fi"
+    },
+    {
+      "site": "Amazon",
+      "url": "https://www.amazon.co.jp/dp/B07XTRK2SQ"
+    },
+    {
+      "site": "eBookJapan",
+      "url": "https://ebookjapan.yahoo.co.jp/books/549186/"
+    },
+    {
+      "site": "MyAnimeList",
+      "id": "119161",
+      "url": "https://myanimelist.net/manga/119161"
+    },
+    {
+      "site": "Original",
+      "url": "https://shonenjumpplus.com/episode/10834108156648240735"
+    },
+    {
+      "site": "Official English",
+      "url": "https://mangaplus.shueisha.co.jp/titles/100056"
+    }
+  ],
   "related": [
     {
       "ref": "004ae1de-8a05-494b-b8ff-2f3e0ef4ea89",
@@ -437,7 +485,20 @@
         "lt",
         "hi",
         "ne"
-      ]
+      ],
+      "links": {
+        "al": "108556",
+        "ap": "spy-x-family",
+        "bl": "618908",
+        "bw": "series/206645",
+        "kt": "54448",
+        "mu": "v5is1fi",
+        "amz": "https://www.amazon.co.jp/dp/B07XTRK2SQ",
+        "ebj": "https://ebookjapan.yahoo.co.jp/books/549186/",
+        "mal": "119161",
+        "raw": "https://shonenjumpplus.com/episode/10834108156648240735",
+        "engtl": "https://mangaplus.shueisha.co.jp/titles/100056"
+      }
     }
   }
 }

@@ -1,0 +1,27 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "tags": [
+        {
+          "kind": "tag",
+          "name": "goudoushi"
+        }
+      ],
+      "filters": {
+        "uploader": "Pokom"
+      }
+    }
+  ],
+  "proves": [
+    "S3.4",
+    "S3.5"
+  ],
+  "asks": [
+    "get-e-hentai-org-3ad17851",
+    "post-api-e-hentai-org-api-php-512ba248"
+  ],
+  "gives": "search-uploader.answer.json"
+}

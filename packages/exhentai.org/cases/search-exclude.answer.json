@@ -47,6 +47,9 @@
       "counts": {
         "pages": 460
       },
+      "stats": {
+        "score": 2.59
+      },
       "extra": {
         "token": "ac5a6c099f"
       }
@@ -91,6 +94,9 @@
       "language": "ja",
       "counts": {
         "pages": 121
+      },
+      "stats": {
+        "score": 2.33
       },
       "extra": {
         "token": "2f477c1374"
@@ -425,6 +431,9 @@
       "counts": {
         "pages": 119
       },
+      "stats": {
+        "score": 4.48
+      },
       "extra": {
         "token": "c9b46c7113"
       }
@@ -466,6 +475,9 @@
       "counts": {
         "pages": 100
       },
+      "stats": {
+        "score": 3.67
+      },
       "extra": {
         "token": "2822891c44"
       }
@@ -506,6 +518,9 @@
       "language": "zh",
       "counts": {
         "pages": 196
+      },
+      "stats": {
+        "score": 4.56
       },
       "extra": {
         "token": "4459e1cf4a"
@@ -574,6 +589,9 @@
       "counts": {
         "pages": 195
       },
+      "stats": {
+        "score": 2
+      },
       "extra": {
         "token": "a05f53a336"
       }
@@ -602,6 +620,9 @@
       "language": "ja",
       "counts": {
         "pages": 130
+      },
+      "stats": {
+        "score": 1.13
       },
       "extra": {
         "token": "72dff2fb53"
@@ -652,6 +673,9 @@
       "counts": {
         "pages": 196
       },
+      "stats": {
+        "score": 4.15
+      },
       "extra": {
         "token": "201128ca3e"
       }
@@ -682,6 +706,9 @@
       "language": "ja",
       "counts": {
         "pages": 106
+      },
+      "stats": {
+        "score": 2.66
       },
       "extra": {
         "token": "a0a8d9d41a"
@@ -850,6 +877,9 @@
       "counts": {
         "pages": 166
       },
+      "stats": {
+        "score": 4.54
+      },
       "extra": {
         "token": "c0c9350476"
       }
@@ -900,6 +930,9 @@
       "language": "zh",
       "counts": {
         "pages": 125
+      },
+      "stats": {
+        "score": 4.56
       },
       "extra": {
         "token": "62d1bbe798"
@@ -971,6 +1004,9 @@
       "language": "en",
       "counts": {
         "pages": 154
+      },
+      "stats": {
+        "score": 4.36
       },
       "extra": {
         "token": "2549d90575"
@@ -1044,6 +1080,9 @@
       "language": "zh",
       "counts": {
         "pages": 159
+      },
+      "stats": {
+        "score": 4.73
       },
       "extra": {
         "token": "04633393ea"
@@ -1173,6 +1212,9 @@
       "language": "zh",
       "counts": {
         "pages": 171
+      },
+      "stats": {
+        "score": 4.62
       },
       "extra": {
         "token": "b16ef38ca3"
@@ -1307,6 +1349,15 @@
       "counts": {
         "pages": 121
       },
+      "related": [
+        {
+          "ref": "2368002",
+          "relation": "older"
+        }
+      ],
+      "stats": {
+        "score": 4.79
+      },
       "extra": {
         "token": "b5772446bd"
       }
@@ -1397,6 +1448,9 @@
       "language": "zh",
       "counts": {
         "pages": 171
+      },
+      "stats": {
+        "score": 4.82
       },
       "extra": {
         "token": "f4bac08042"
@@ -1513,8 +1567,12 @@
       "category": "artist cg",
       "rating": "pornographic",
       "posted": 1649075797,
+      "language": "ja",
       "counts": {
         "pages": 132
+      },
+      "stats": {
+        "score": 3.88
       },
       "extra": {
         "token": "9b3dd7cd11"
@@ -1544,6 +1602,9 @@
       "language": "en",
       "counts": {
         "pages": 141
+      },
+      "stats": {
+        "score": 4.25
       },
       "extra": {
         "token": "1b5d02f2ad"
@@ -1611,6 +1672,9 @@
       "language": "ko",
       "counts": {
         "pages": 138
+      },
+      "stats": {
+        "score": 4.66
       },
       "extra": {
         "token": "a48589e12e"
@@ -1718,6 +1782,9 @@
       "language": "en",
       "counts": {
         "pages": 182
+      },
+      "stats": {
+        "score": 4.09
       },
       "extra": {
         "token": "1dc69a7d41"
@@ -1832,6 +1899,9 @@
       "counts": {
         "pages": 114
       },
+      "stats": {
+        "score": 4.17
+      },
       "extra": {
         "token": "12a59c5264"
       }
@@ -1865,8 +1935,18 @@
       "category": "artist cg",
       "rating": "pornographic",
       "posted": 1273580777,
+      "language": "ja",
       "counts": {
         "pages": 126
+      },
+      "related": [
+        {
+          "ref": "238981",
+          "relation": "older"
+        }
+      ],
+      "stats": {
+        "score": 4.83
       },
       "extra": {
         "token": "4022ef4401"
@@ -1935,8 +2015,12 @@
       "category": "artist cg",
       "rating": "pornographic",
       "posted": 1257802908,
+      "language": "ja",
       "counts": {
         "pages": 309
+      },
+      "stats": {
+        "score": 4.68
       },
       "extra": {
         "token": "7795dc71cc"
@@ -1996,6 +2080,9 @@
       "language": "de",
       "counts": {
         "pages": 123
+      },
+      "stats": {
+        "score": 4.36
       },
       "extra": {
         "token": "e350dfcb02"
@@ -2109,6 +2196,9 @@
       "language": "ja",
       "counts": {
         "pages": 128
+      },
+      "stats": {
+        "score": 4.05
       },
       "extra": {
         "token": "a2be48975b"

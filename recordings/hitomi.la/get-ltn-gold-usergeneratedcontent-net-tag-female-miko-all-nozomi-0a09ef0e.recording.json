@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://ltn.gold-usergeneratedcontent.net/tag/female:miko-all.nozomi",
+    "headers": {
+      "referer": "https://hitomi.la/"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://ltn.gold-usergeneratedcontent.net/tag/female:miko-all.nozomi",
+    "headers": {
+      "content-type": "application/x-nozomi",
+      "content-length": "38928"
+    },
+    "body": "get-ltn-gold-usergeneratedcontent-net-tag-female-miko-all-nozomi-0a09ef0e.bin"
+  },
+  "at": "2026-12-24T21:49:48.315Z"
+}

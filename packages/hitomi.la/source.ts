@@ -170,6 +170,9 @@ function termList(term: string, language: string, order: Order = ADDED): string 
   return /^[a-z]+$/.test(ns) ? nozomi(ns, name, language, order) : null;
 }
 
+/** Whether a term is several, of which a gallery needs one. */
+const either = (term: string) => term.includes('|');
+
 /** The picture's id, from its hash: its last three characters, the last first (gg.js's `s`). */
 const imageId = (hash: string) => parseInt(hash.slice(-1) + hash.slice(-3, -1), 16);
 const serverOf = (rules: Rules, id: number) => rules.on.find(([, ids]) => ids.includes(id))?.[0] ?? rules.d;
@@ -337,8 +340,13 @@ export default defineSource((h) => {
     return ids.slice(1, 1 + ids[0]!);
   };
   // The galleries one term finds: a namespaced term by its list, a word by the index.
-  const byTerm = (term: string, language: string, order: Order = ADDED) =>
-    (term.includes(':') ? whole(termList(term, language, order)) : byWord(term));
+  const byTerm = async (term: string, language: string, order: Order = ADDED): Promise<number[]> => {
+    if (!either(term)) return term.includes(':') ? whole(termList(term, language, order)) : byWord(term);
+    const ids = new Set<number>();
+    for (const one of term.split('|')) for (const id of await byTerm(one, language)) ids.add(id);
+    // (Two lists side by side have no order between them: the highest number is the newest.)
+    return [...ids].sort((a, b) => b - a);
+  };
 
   return {
     list: async (kind, next, how) => {
@@ -354,7 +362,8 @@ export default defineSource((h) => {
     search: async (query, next, how) => {
       const language = languageOf(how);
       const order = ORDERS[how?.sort ?? ''] ?? ADDED;
-      const terms = query.toLowerCase().trim().split(/\s+/).filter(Boolean).map((t) => t.replace(/_/g, ' '));
+      // ("a or b" is one term, kept as `a|b`: the galleries of either.)
+      const terms = query.toLowerCase().trim().replace(/\s+or\s+/g, '|').split(/\s+/).filter(Boolean).map((t) => t.replace(/_/g, ' '));
       for (const t of how?.tags ?? []) {
         const [area, prefix] = AREAS[t.kind] ?? [];
         const name = text(t.name)?.toLowerCase();
@@ -369,10 +378,11 @@ export default defineSource((h) => {
         terms.push(`-${t.includes(':') ? t : `tag:${t}`}`);
       }
       // Namespaced terms first: the first is the start, and its list comes in the order chosen.
-      const positive = terms.filter((t) => !t.startsWith('-')).sort((a, b) => Number(b.includes(':')) - Number(a.includes(':')));
+      const listed = (t: string) => t.includes(':') && !either(t);
+      const positive = terms.filter((t) => !t.startsWith('-')).sort((a, b) => Number(listed(b)) - Number(listed(a)));
       const negative = terms.filter((t) => t.startsWith('-')).map((t) => t.slice(1)).filter(Boolean);
       // One list and nothing else (a list filtered, a tag's page): a part at a time, as the site's own pages read it.
-      if (!negative.length && (!positive.length || (positive.length === 1 && positive[0]!.includes(':')))) {
+      if (!negative.length && (!positive.length || (positive.length === 1 && listed(positive[0]!)))) {
         return listPart(positive.length ? termList(positive[0]!, language, order) : nozomi(null, 'index', language, order), next);
       }
 
@@ -383,7 +393,7 @@ export default defineSource((h) => {
       else {
         // A word's galleries have no order and no language: then the start is the order's own list in the language.
         const [first, ...rest] = positive;
-        const fromOrder = !first || (!first.includes(':') && (order !== ADDED || language !== 'all'));
+        const fromOrder = !first || (!listed(first) && (order !== ADDED || language !== 'all'));
         ids = fromOrder ? await whole(nozomi(null, 'index', language, order)) : await byTerm(first, language, order);
         for (const term of fromOrder ? positive : rest) {
           if (!ids.length) break;

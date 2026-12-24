@@ -125,8 +125,8 @@ What it did that this source doesn't, and why:
 - It read thumbnails from `tn.gold-usergeneratedcontent.net` without gg.js (node-hitomi does too). The site's own
   pages rewrite those addresses to `{a|b}tn` by gg.js (Kotatsu's `rewrite_tn_paths`), which is what was recorded and
   checked live here; gg.js is kept a minute, so the covers of a part cost it once at most.
-- It took the site's whole search syntax: `a or b`, and `orderby:`, `orderbykey:`, `orderbydirection:` typed in
-  the box (ascending, random). Here the order is the search's sort, and `-term` and `ns:tag` are the syntax taken;
+- It took the site's whole search syntax: `a or b` (this source does too, since 2026-12-25), and `orderby:`, `orderbykey:`, `orderbydirection:` typed in
+  the box (ascending, random). Here the order is the search's sort, and `-term`, `ns:tag` and `a or b` are the syntax taken;
   Keiyoushi takes the same. A typed `orderby:…` is read as a tag the site hasn't, so it finds nothing.
 - It read a search's whole files from the site's compressed copies (`n/…`); this source reads the lists themselves,
   as Keiyoushi and Kotatsu do (and as recorded).

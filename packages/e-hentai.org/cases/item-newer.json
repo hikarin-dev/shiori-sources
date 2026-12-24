@@ -1,0 +1,17 @@
+{
+  "call": "item",
+  "args": [
+    "4422094",
+    {
+      "token": "b20866907b"
+    }
+  ],
+  "proves": [
+    "S3.7"
+  ],
+  "asks": [
+    "post-api-e-hentai-org-api-php-10eba033",
+    "get-e-hentai-org-g-4422094-b20866907b-4916d7e9"
+  ],
+  "gives": "item-newer.answer.json"
+}

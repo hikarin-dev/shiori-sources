@@ -269,6 +269,7 @@
   "years": {
     "start": 2023
   },
+  "updated": 1796177715,
   "languages": [
     "en",
     "es-419",
@@ -278,10 +279,12 @@
   "links": [
     {
       "site": "MyAnimeList",
+      "id": "154679",
       "url": "https://myanimelist.net/manga/154679"
     },
     {
       "site": "AniList",
+      "id": "159142",
       "url": "https://anilist.co/manga/159142"
     },
     {

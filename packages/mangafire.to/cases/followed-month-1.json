@@ -1,0 +1,14 @@
+{
+  "call": "list",
+  "args": [
+    "followed-month",
+    null
+  ],
+  "asks": [
+    "page-site-get-c525a606"
+  ],
+  "proves": [
+    "S3.1"
+  ],
+  "gives": "followed-month-1.answer.json"
+}

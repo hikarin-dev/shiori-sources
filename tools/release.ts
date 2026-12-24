@@ -8,7 +8,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 
 import { join, relative } from 'node:path';
 import { ROOT, bootScript, captureScriptOf, pageScriptOf, sourceScript } from './build.ts';
 import { stable } from './cases.ts';
-import { owedLive, points, signedOutCases, todays, verdicts, waiting, type Evidence, type LiveRecord, type Linted, type Verdict } from './checks.ts';
+import { owedLive, keptRecords, points, seenByOwner, signedOutCases, todays, verdicts, waiting, type Evidence, type LiveRecord, type Linted, type Verdict } from './checks.ts';
 import { SPEC, manifestFaults, needsOf, nextVersion, type CallName, type Index, type IndexEntry, type Json, type Manifest, type Published } from './host.ts';
 import { lintSite, siteReplaces } from './lint.ts';
 import { readPageCases, readSnapshots } from './pages.ts';
@@ -104,9 +104,10 @@ export async function examine(id: string): Promise<Examined> {
   const evidence: Evidence = {
     ...(seen ? { pages: pageCases.map((c) => ({ case: c, ...(seen.has(c.name) ? { seen: seen.get(c.name)! } : {}) })) } : {}),
     ...(existsSync(join(pkg.dir, 'options.json')) ? { offered: json(join(pkg.dir, 'options.json')) as NonNullable<Evidence['offered']> } : {}),
-    pkg, out, answers, recordings, exchanges: readExchanges(pkg.recordings), lint, accepted: accepted(id), today: todays(),
+    pkg, out, answers, recordings, exchanges: readExchanges(pkg.recordings), lint, accepted: accepted(id), today: todays(), kept: keptRecords(id),
     others: packageIds().filter((other) => other !== id).map((other) => readPackage(other).manifest),
     ...(record && liveIsCurrent ? { live: record } : {}),
+    ...(id in seenByOwner() ? { seen: seenByOwner()[id]! } : {}),
   };
   const all = verdicts(evidence);
   const owed = evidence.live ? owedLive(evidence) : [];
@@ -154,7 +155,15 @@ function lacking(was: unknown, now: unknown, at = ''): string[] {
 }
 
 /** What an accepted answer has that the site's answer now lacks, by path. */
-export const lacks = (accepted: unknown, now: unknown): string[] => lacking(shape(accepted), shape(now));
+export const lacks = (accepted: unknown, now: unknown): string[] => lacking(shape(usual(accepted)), shape(now));
+
+/** A list's entries without what a good part of them (over a quarter) has not: today's part may well have none of those. (An item's own case holds
+ * the source to them.) */
+function usual(value: unknown): unknown {
+  if (!isRecord(value) || !Array.isArray(value.items) || value.items.length < 8) return value;
+  const entries = value.items as Record<string, unknown>[], had = (key: string) => entries.filter((e) => e[key] !== undefined).length;
+  return { ...value, items: entries.map((e) => Object.fromEntries(Object.entries(e).filter(([key]) => had(key) * 4 >= entries.length * 3))) };
+}
 
 /**
  * The run against the real site, in the host's runner: every case asked afresh, at the source's pace, counted, its

@@ -228,6 +228,37 @@
         "my"
       ],
       "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "105398",
+          "url": "https://anilist.co/manga/105398"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "solo-leveling",
+          "url": "https://www.anime-planet.com/manga/solo-leveling"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54114",
+          "url": "https://kitsu.app/manga/54114"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "6z1uqw7",
+          "url": "https://www.mangaupdates.com/series/6z1uqw7"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "121496",
+          "url": "https://myanimelist.net/manga/121496"
+        },
+        {
+          "site": "Original",
+          "url": "https://page.kakao.com/content/50866481"
+        }
+      ],
       "related": [
         {
           "ref": "0e88ed2f-5a70-454c-b189-a115700e7a4f",
@@ -414,6 +445,54 @@
         "hu",
         "nl"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "97852",
+          "url": "https://anilist.co/manga/97852"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "komi-cant-communicate",
+          "url": "https://www.anime-planet.com/manga/komi-cant-communicate"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/129153",
+          "url": "https://bookwalker.jp/series/129153"
+        },
+        {
+          "site": "Kitsu",
+          "id": "37855",
+          "url": "https://kitsu.app/manga/37855"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "z350eqh",
+          "url": "https://www.mangaupdates.com/series/z350eqh"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/gp/product/B07CBD8DKM"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/382444/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "99007",
+          "url": "https://myanimelist.net/manga/99007"
+        },
+        {
+          "site": "Original",
+          "url": "https://websunday.net/rensai/komisan/"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.viz.com/komi-can-t-communicate"
+        }
+      ],
       "related": [
         {
           "ref": "09806089-7a7d-41c3-a9e6-0f53b43d64ef",
@@ -588,6 +667,41 @@
         "es-419",
         "ar"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "72451",
+          "url": "https://anilist.co/manga/72451"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "horimiya",
+          "url": "https://www.anime-planet.com/manga/horimiya"
+        },
+        {
+          "site": "Kitsu",
+          "id": "22352",
+          "url": "https://kitsu.app/manga/22352"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "uu6yf6n",
+          "url": "https://www.mangaupdates.com/series/uu6yf6n"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "42451",
+          "url": "https://myanimelist.net/manga/42451"
+        },
+        {
+          "site": "Original",
+          "url": "https://magazine.jp.square-enix.com/gfantasy/story/horimiya/"
+        },
+        {
+          "site": "Official English",
+          "url": "https://yenpress.com/series/horimiya"
+        }
+      ],
       "related": [
         {
           "ref": "4ec3e6b3-18bf-4964-9c87-1f287d3398f4",
@@ -682,6 +796,23 @@
         "pl",
         "ko",
         "hi"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "86635",
+          "url": "https://anilist.co/manga/86635"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "ie24f2g",
+          "url": "https://www.mangaupdates.com/series/ie24f2g"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "90125",
+          "url": "https://myanimelist.net/manga/90125"
+        }
       ],
       "related": [
         {
@@ -1018,6 +1149,53 @@
         "id",
         "ar"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "86082",
+          "url": "https://anilist.co/manga/86082"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "delicious-in-dungeon",
+          "url": "https://www.anime-planet.com/manga/delicious-in-dungeon"
+        },
+        {
+          "site": "Kitsu",
+          "id": "27539",
+          "url": "https://kitsu.app/manga/27539"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "8rowciu",
+          "url": "https://www.mangaupdates.com/series/8rowciu"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B074C559L8"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2932289"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/278747/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "85781",
+          "url": "https://myanimelist.net/manga/85781"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/detail/KC_000393_S?episodeType=first"
+        },
+        {
+          "site": "Official English",
+          "url": "https://yenpress.com/series/delicious-in-dungeon"
+        }
+      ],
       "related": [
         {
           "ref": "2b5827e8-0413-4867-95f9-132e66ae094e",
@@ -1222,6 +1400,37 @@
         "th",
         "cs"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "117195",
+          "url": "https://anilist.co/manga/117195"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "oshi-no-ko",
+          "url": "https://www.anime-planet.com/manga/oshi-no-ko"
+        },
+        {
+          "site": "Kitsu",
+          "id": "56391",
+          "url": "https://kitsu.app/manga/56391"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "89n01s3",
+          "url": "https://www.mangaupdates.com/series/89n01s3"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "126146",
+          "url": "https://myanimelist.net/manga/126146"
+        },
+        {
+          "site": "Original",
+          "url": "https://tonarinoyj.jp/episode/13933686331626273051"
+        }
+      ],
       "related": [
         {
           "ref": "07867f55-5614-41fa-87d4-757355b056e3",
@@ -1383,6 +1592,37 @@
         "ar"
       ],
       "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "105393",
+          "url": "https://anilist.co/manga/105393"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "a-returners-magic-should-be-special",
+          "url": "https://www.anime-planet.com/manga/a-returners-magic-should-be-special"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54173",
+          "url": "https://kitsu.app/manga/54173"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "0rpf7qa",
+          "url": "https://www.mangaupdates.com/series/0rpf7qa"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "132247",
+          "url": "https://myanimelist.net/manga/132247"
+        },
+        {
+          "site": "Original",
+          "url": "https://page.kakao.com/home/51185123"
+        }
+      ],
       "related": [
         {
           "ref": "013349ff-e9c3-493e-af16-54771f89ae5e",
@@ -1532,6 +1772,41 @@
         "fr"
       ],
       "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "117540",
+          "url": "https://anilist.co/manga/117540"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "beware-the-villainess",
+          "url": "https://www.anime-planet.com/manga/beware-the-villainess"
+        },
+        {
+          "site": "Kitsu",
+          "id": "56230",
+          "url": "https://kitsu.app/manga/56230"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "favu771",
+          "url": "https://www.mangaupdates.com/series/favu771"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "146912",
+          "url": "https://myanimelist.net/manga/146912"
+        },
+        {
+          "site": "Original",
+          "url": "https://page.kakao.com/home?seriesId=54439672"
+        },
+        {
+          "site": "Official English",
+          "url": "https://tapas.io/series/beware-the-villainess/info"
+        }
+      ],
       "related": [
         {
           "ref": "2af0ef15-7476-496e-b3be-2c9f259b773e",
@@ -1655,6 +1930,37 @@
         "fa",
         "it",
         "pl"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "112981",
+          "url": "https://anilist.co/manga/112981"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "kubo-wont-let-me-be-invisible",
+          "url": "https://www.anime-planet.com/manga/kubo-wont-let-me-be-invisible"
+        },
+        {
+          "site": "Kitsu",
+          "id": "55445",
+          "url": "https://kitsu.app/manga/55445"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "qat6baa",
+          "url": "https://www.mangaupdates.com/series/qat6baa"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "122448",
+          "url": "https://myanimelist.net/manga/122448"
+        },
+        {
+          "site": "Original",
+          "url": "https://ynjn.jp/app/title/973"
+        }
       ],
       "related": [
         {
@@ -1861,6 +2167,41 @@
         "it"
       ],
       "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "118408",
+          "url": "https://anilist.co/manga/118408"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "villains-are-destined-to-die",
+          "url": "https://www.anime-planet.com/manga/villains-are-destined-to-die"
+        },
+        {
+          "site": "Kitsu",
+          "id": "56296",
+          "url": "https://kitsu.app/manga/56296"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "1vhzf5i",
+          "url": "https://www.mangaupdates.com/series/1vhzf5i"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "133641",
+          "url": "https://myanimelist.net/manga/133641"
+        },
+        {
+          "site": "Original",
+          "url": "https://page.kakao.com/content/54845189"
+        },
+        {
+          "site": "Official English",
+          "url": "https://tapas.io/series/villains-are-destined-to-die/info"
+        }
+      ],
       "related": [
         {
           "ref": "73fe02d8-e892-4373-8179-15c79f426083",
@@ -1981,6 +2322,41 @@
         "de",
         "fa"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "107282",
+          "url": "https://anilist.co/manga/107282"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "shikimoris-not-just-a-cutie",
+          "url": "https://www.anime-planet.com/manga/shikimoris-not-just-a-cutie"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54447",
+          "url": "https://kitsu.app/manga/54447"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "5ghbmgn",
+          "url": "https://www.mangaupdates.com/series/5ghbmgn"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "118196",
+          "url": "https://myanimelist.net/manga/118196"
+        },
+        {
+          "site": "Original",
+          "url": "https://twitter.com/nankatobidesou/status/1038379729466707969"
+        },
+        {
+          "site": "Official English",
+          "url": "https://kmanga.kodansha.com/title/10025"
+        }
+      ],
       "related": [
         {
           "ref": "ab468776-27a5-456d-8f58-e058059531c9",
@@ -2097,6 +2473,54 @@
         "en",
         "pt-BR",
         "ru"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "122344",
+          "url": "https://anilist.co/manga/122344"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "the-magical-revolution-of-the-reincarnated-princess-and-the-genius-young-lady",
+          "url": "https://www.anime-planet.com/manga/the-magical-revolution-of-the-reincarnated-princess-and-the-genius-young-lady"
+        },
+        {
+          "site": "Kitsu",
+          "id": "58411",
+          "url": "https://kitsu.app/manga/58411"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "qyka4bt",
+          "url": "https://www.mangaupdates.com/series/qyka4bt"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "the-magical-revolution-of-the-reincarnated-princess-and-the-genius-young-lady",
+          "url": "https://www.novelupdates.com/series/the-magical-revolution-of-the-reincarnated-princess-and-the-genius-young-lady"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B09CNZYZ7V"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/621969/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "130893",
+          "url": "https://myanimelist.net/manga/130893"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/detail/KC_003176_S"
+        },
+        {
+          "site": "Official English",
+          "url": "https://yenpress.com/series/the-magical-revolution-of-the-reincarnated-princess-and-the-genius-young-lady-manga#"
+        }
       ],
       "related": [
         {
@@ -2364,6 +2788,37 @@
         "tr",
         "id",
         "fr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "53390",
+          "url": "https://anilist.co/manga/53390"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "attack-on-titan",
+          "url": "https://www.anime-planet.com/manga/attack-on-titan"
+        },
+        {
+          "site": "Kitsu",
+          "id": "14916",
+          "url": "https://kitsu.app/manga/14916"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "aqw5kar",
+          "url": "https://www.mangaupdates.com/series/aqw5kar"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "23390",
+          "url": "https://myanimelist.net/manga/23390"
+        },
+        {
+          "site": "Original",
+          "url": "https://pocket.shonenmagazine.com/episode/13932016480029113127"
+        }
       ],
       "related": [
         {
@@ -2915,6 +3370,53 @@
         "th",
         "tr"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "113076",
+          "url": "https://anilist.co/manga/113076"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "sometimes-even-reality-is-a-lie",
+          "url": "https://www.anime-planet.com/manga/sometimes-even-reality-is-a-lie"
+        },
+        {
+          "site": "Kitsu",
+          "id": "55480",
+          "url": "https://kitsu.app/manga/55480"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "i9h3y4l",
+          "url": "https://www.mangaupdates.com/series/i9h3y4l"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B09RKQ68ZT"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2507348"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/598684"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "124209",
+          "url": "https://myanimelist.net/manga/124209"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.pixiv.net/user/1035047/series/60488"
+        },
+        {
+          "site": "Official English",
+          "url": "https://j-novel.club/series/sometimes-even-reality-is-a-lie"
+        }
+      ],
       "related": [
         {
           "ref": "1842edae-da80-435d-bfbf-1eafb8c910b3",
@@ -3035,6 +3537,37 @@
         "fa",
         "kk"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "120760",
+          "url": "https://anilist.co/manga/120760"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "kaiju-no-8",
+          "url": "https://www.anime-planet.com/manga/kaiju-no-8"
+        },
+        {
+          "site": "Kitsu",
+          "id": "56808",
+          "url": "https://kitsu.app/manga/56808"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "8rwmnpj",
+          "url": "https://www.mangaupdates.com/series/8rwmnpj"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "127907",
+          "url": "https://myanimelist.net/manga/127907"
+        },
+        {
+          "site": "Original",
+          "url": "https://shonenjumpplus.com/episode/13933686331674116123#"
+        }
+      ],
       "related": [
         {
           "ref": "71763dfb-8b85-4a74-92df-dfe46478fc5d",
@@ -3152,6 +3685,45 @@
         "it",
         "ar",
         "tr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "105791",
+          "url": "https://anilist.co/manga/105791"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "higehiro-after-being-rejected-i-shaved-and-took-in-a-high-school-runaway",
+          "url": "https://www.anime-planet.com/manga/higehiro-after-being-rejected-i-shaved-and-took-in-a-high-school-runaway"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54191",
+          "url": "https://kitsu.app/manga/54191"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "vqy0tgd",
+          "url": "https://www.mangaupdates.com/series/vqy0tgd"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B07ZG4Z6NC"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "116766",
+          "url": "https://myanimelist.net/manga/116766"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/contents/detail/KDCW_KS01200697010000_68/"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.onepeacebooks.com/jt/Higehiro.html"
+        }
       ],
       "related": [
         {
@@ -3284,6 +3856,13 @@
         "eu",
         "id",
         "de"
+      ],
+      "links": [
+        {
+          "site": "MangaUpdates",
+          "id": "gnv09ie",
+          "url": "https://www.mangaupdates.com/series/gnv09ie"
+        }
       ],
       "related": [
         {
@@ -3645,6 +4224,53 @@
         "th",
         "el"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "103111",
+          "url": "https://anilist.co/manga/103111"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "senpai-ga-uzai-kouhai-no-hanashi",
+          "url": "https://www.anime-planet.com/manga/senpai-ga-uzai-kouhai-no-hanashi"
+        },
+        {
+          "site": "Kitsu",
+          "id": "40885",
+          "url": "https://kitsu.app/manga/40885"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "0k33cv5",
+          "url": "https://www.mangaupdates.com/series/0k33cv5"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B07JDL5YMR"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2188692"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/449213"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "113560",
+          "url": "https://myanimelist.net/manga/113560"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.pixiv.net/user/10509347/series/21859"
+        },
+        {
+          "site": "Official English",
+          "url": "https://sevenseasentertainment.com/series/my-senpai-is-annoying"
+        }
+      ],
       "related": [
         {
           "ref": "3d46bc72-c743-487f-ac44-b5e6b12f616e",
@@ -3751,6 +4377,37 @@
         "fa",
         "ur",
         "tr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "105577",
+          "url": "https://anilist.co/manga/105577"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "giji-harem",
+          "url": "https://www.anime-planet.com/manga/giji-harem"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54418",
+          "url": "https://kitsu.app/manga/54418"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "1qh6tzt",
+          "url": "https://www.mangaupdates.com/series/1qh6tzt"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "116808",
+          "url": "https://myanimelist.net/manga/116808"
+        },
+        {
+          "site": "Original",
+          "url": "https://gekkansunday.net/series/gijiharem"
+        }
       ],
       "related": [
         {
@@ -3901,6 +4558,37 @@
         "fr"
       ],
       "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "116382",
+          "url": "https://anilist.co/manga/116382"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "the-villainess-turns-the-hourglass",
+          "url": "https://www.anime-planet.com/manga/the-villainess-turns-the-hourglass"
+        },
+        {
+          "site": "Kitsu",
+          "id": "56065",
+          "url": "https://kitsu.app/manga/56065"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "zz8omr4",
+          "url": "https://www.mangaupdates.com/series/zz8omr4"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "147207",
+          "url": "https://myanimelist.net/manga/147207"
+        },
+        {
+          "site": "Original",
+          "url": "https://page.kakao.com/home?seriesId=54526433"
+        }
+      ],
       "related": [
         {
           "ref": "c1f672ea-70a2-4ecc-a3f7-c04699379a92",

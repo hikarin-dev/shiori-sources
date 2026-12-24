@@ -56,6 +56,44 @@
       "languages": [
         "en",
         "zh-Hant"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "201252",
+          "url": "https://anilist.co/manga/201252"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "super-triage",
+          "url": "https://www.anime-planet.com/manga/super-triage"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "ru2idjs",
+          "url": "https://www.mangaupdates.com/series/ru2idjs"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0GZJH7YZW"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-3164974"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/951489/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "184193",
+          "url": "https://myanimelist.net/manga/184193"
+        },
+        {
+          "site": "Original",
+          "url": "https://yanmaga.jp/comics/スーパートリアージ"
+        }
       ]
     },
     {
@@ -123,6 +161,58 @@
         "vi",
         "ru",
         "zh-Hant"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "161772",
+          "url": "https://anilist.co/manga/161772"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "koutsugou-semi-friend",
+          "url": "https://www.anime-planet.com/manga/koutsugou-semi-friend"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/448377",
+          "url": "https://bookwalker.jp/series/448377"
+        },
+        {
+          "site": "Kitsu",
+          "id": "67512",
+          "url": "https://kitsu.app/manga/67512"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "lretqim",
+          "url": "https://www.mangaupdates.com/series/lretqim"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0CLKW1VGT"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2920476"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/803307"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "165308",
+          "url": "https://myanimelist.net/manga/165308"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-fuz.com/manga/3397"
+        },
+        {
+          "site": "Official English",
+          "url": "https://yenpress.com/series/convenient-semi-friend"
+        }
       ],
       "related": [
         {
@@ -192,6 +282,22 @@
         "id",
         "es-419",
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "221143",
+          "url": "https://anilist.co/manga/221143"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "197745",
+          "url": "https://myanimelist.net/manga/197745"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/detail/KC_020056_S/episodes/KC_0200560000200011_E?episodeType=first"
+        }
       ]
     },
     {
@@ -301,6 +407,53 @@
         "es-419",
         "id",
         "vi"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "162325",
+          "url": "https://anilist.co/manga/162325"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "isekai-samurai",
+          "url": "https://www.anime-planet.com/manga/isekai-samurai"
+        },
+        {
+          "site": "Kitsu",
+          "id": "isekai-samurai",
+          "url": "https://kitsu.app/manga/isekai-samurai"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "7bn8es4",
+          "url": "https://www.mangaupdates.com/series/7bn8es4"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0HMP487TN"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2872115"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/769977/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "159610",
+          "url": "https://myanimelist.net/manga/159610"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/detail/KC_004526_S?episodeType=first"
+        },
+        {
+          "site": "Official English",
+          "url": "https://yenpress.com/series/isekai-samurai"
+        }
       ]
     },
     {
@@ -373,6 +526,58 @@
         "id",
         "pt-BR",
         "es-419"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "181248",
+          "url": "https://anilist.co/manga/181248"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "seinaru-otome-to-himegoto-wo",
+          "url": "https://www.anime-planet.com/manga/seinaru-otome-to-himegoto-wo"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/491926",
+          "url": "https://bookwalker.jp/series/491926"
+        },
+        {
+          "site": "Kitsu",
+          "id": "72610",
+          "url": "https://kitsu.app/manga/72610"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "otxweat",
+          "url": "https://www.mangaupdates.com/series/otxweat"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0HFPS1NTH"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-3017090"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/856379"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "172318",
+          "url": "https://myanimelist.net/manga/172318"
+        },
+        {
+          "site": "Original",
+          "url": "https://yanmaga.jp/comics/%E8%81%96%E3%81%AA%E3%82%8B%E4%B9%99%E5%A5%B3%E3%81%A8%E7%A7%98%E3%82%81%E3%81%94%E3%81%A8%E3%82%92"
+        },
+        {
+          "site": "Official English",
+          "url": "https://sevenseasentertainment.com/series/doing-secret-things-with-the-holy-maidens/"
+        }
       ]
     },
     {
@@ -428,6 +633,44 @@
         "pt-BR",
         "en",
         "es-419"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "194023",
+          "url": "https://anilist.co/manga/194023"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "kuma-to-usagi-wa-tomodachi-dewa-irarenai",
+          "url": "https://www.anime-planet.com/manga/kuma-to-usagi-wa-tomodachi-dewa-irarenai"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "naq1cly",
+          "url": "https://www.mangaupdates.com/series/naq1cly"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0D7YRKB2Z"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-3104101"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/910896"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "183122",
+          "url": "https://myanimelist.net/manga/183122"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.ganganonline.com/title/2376"
+        }
       ],
       "related": [
         {
@@ -517,6 +760,45 @@
         "tr",
         "pt-BR",
         "ar"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "167423",
+          "url": "https://anilist.co/manga/167423"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "noa-senpai-wa-tomodachi",
+          "url": "https://www.anime-planet.com/manga/noa-senpai-wa-tomodachi"
+        },
+        {
+          "site": "Kitsu",
+          "id": "69554",
+          "url": "https://kitsu.app/manga/69554"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "0e58ldj",
+          "url": "https://www.mangaupdates.com/series/0e58ldj"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0CM7WT9XQ"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/793237"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "161060",
+          "url": "https://myanimelist.net/manga/161060"
+        },
+        {
+          "site": "Original",
+          "url": "https://ynjn.jp/title/10427"
+        }
       ]
     },
     {
@@ -591,6 +873,45 @@
         "pt-BR",
         "en",
         "id"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "125060",
+          "url": "https://anilist.co/manga/125060"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "kouiu-no-ga-ii",
+          "url": "https://www.anime-planet.com/manga/kouiu-no-ga-ii"
+        },
+        {
+          "site": "Kitsu",
+          "id": "57795",
+          "url": "https://kitsu.app/manga/57795"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "pvxflsv",
+          "url": "https://www.mangaupdates.com/series/pvxflsv"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B09R82K9KR"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/638227/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "131446",
+          "url": "https://myanimelist.net/manga/131446"
+        },
+        {
+          "site": "Original",
+          "url": "https://tonarinoyj.jp/episode/13933686331720966304"
+        }
       ],
       "related": [
         {
@@ -673,6 +994,45 @@
         "vi",
         "fr",
         "pt-BR"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "209347",
+          "url": "https://anilist.co/manga/209347"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "undead-san-no-bukiyou-na-seishun",
+          "url": "https://www.anime-planet.com/manga/undead-san-no-bukiyou-na-seishun"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/619915",
+          "url": "https://bookwalker.jp/series/619915"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "n8rfav1",
+          "url": "https://www.mangaupdates.com/series/n8rfav1"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0HHL1DXLC"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/1010147/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "191812",
+          "url": "https://myanimelist.net/manga/191812"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-fuz.com/manga/4012"
+        }
       ]
     },
     {
@@ -753,6 +1113,50 @@
         "ru",
         "es-419"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "127712",
+          "url": "https://anilist.co/manga/127712"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "the-honor-student-at-magic-high-school-2nd-season",
+          "url": "https://www.anime-planet.com/manga/the-honor-student-at-magic-high-school-2nd-season"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/317095",
+          "url": "https://bookwalker.jp/series/317095"
+        },
+        {
+          "site": "Kitsu",
+          "id": "59349",
+          "url": "https://kitsu.app/manga/59349"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "0uc3m1q",
+          "url": "https://www.mangaupdates.com/series/0uc3m1q"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0B3NFF52R"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2737475"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/655036"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "135743",
+          "url": "https://myanimelist.net/manga/135743"
+        }
+      ],
       "related": [
         {
           "ref": "346f3bd5-aa09-4a79-b6a0-0a8867253570",
@@ -821,6 +1225,36 @@
         "id",
         "es-419"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "216338",
+          "url": "https://anilist.co/manga/216338"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "morino-san-just-wont-leave-me-be",
+          "url": "https://www.anime-planet.com/manga/morino-san-just-wont-leave-me-be"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "546fc47",
+          "url": "https://www.mangaupdates.com/series/546fc47"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "196147",
+          "url": "https://myanimelist.net/manga/196147"
+        },
+        {
+          "site": "Original",
+          "url": "https://ynjn.jp/title/38366"
+        },
+        {
+          "site": "Official English",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100818"
+        }
+      ],
       "related": [
         {
           "ref": "529d3b8b-86f7-4a80-89a9-6d20f53d41d5",
@@ -875,6 +1309,17 @@
       "original": "ja",
       "languages": [
         "id"
+      ],
+      "links": [
+        {
+          "site": "MyAnimeList",
+          "id": "87253",
+          "url": "https://myanimelist.net/manga/87253"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ355542.html"
+        }
       ]
     },
     {
@@ -955,6 +1400,33 @@
         "id",
         "pl",
         "ar"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "51054",
+          "url": "https://anilist.co/manga/51054"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "touhou-ibara-kasen-wild-and-horned-hermit",
+          "url": "https://www.anime-planet.com/manga/touhou-ibara-kasen-wild-and-horned-hermit"
+        },
+        {
+          "site": "Kitsu",
+          "id": "10406",
+          "url": "https://kitsu.app/manga/10406"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "g487f8m",
+          "url": "https://www.mangaupdates.com/series/g487f8m"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "21054",
+          "url": "https://myanimelist.net/manga/21054"
+        }
       ],
       "related": [
         {
@@ -1051,6 +1523,33 @@
       "languages": [
         "en"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "88079",
+          "url": "https://anilist.co/manga/88079"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "mogura-no-uta",
+          "url": "https://www.anime-planet.com/manga/mogura-no-uta"
+        },
+        {
+          "site": "Kitsu",
+          "id": "mogura-no-uta",
+          "url": "https://kitsu.app/manga/mogura-no-uta"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "s0rpfdh",
+          "url": "https://www.mangaupdates.com/series/s0rpfdh"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "55919",
+          "url": "https://myanimelist.net/manga/55919"
+        }
+      ],
       "related": [
         {
           "ref": "7e0fb43f-9f44-45e3-a6a7-7e290b6a9b24",
@@ -1107,6 +1606,46 @@
       "languages": [
         "en",
         "vi"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "181464",
+          "url": "https://anilist.co/manga/181464"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "kusozakoboukou-oshii-san",
+          "url": "https://www.anime-planet.com/manga/kusozakoboukou-oshii-san"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/510771",
+          "url": "https://bookwalker.jp/series/510771"
+        },
+        {
+          "site": "Kitsu",
+          "id": "72962",
+          "url": "https://kitsu.app/manga/72962"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "ywt9rhi",
+          "url": "https://www.mangaupdates.com/series/ywt9rhi"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0DX7L8ZSH"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/885910"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "173701",
+          "url": "https://myanimelist.net/manga/173701"
+        }
       ]
     },
     {
@@ -1194,6 +1733,54 @@
         "ru",
         "nl"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "192834",
+          "url": "https://anilist.co/manga/192834"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "shachou-to-sake-to-hoshi",
+          "url": "https://www.anime-planet.com/manga/shachou-to-sake-to-hoshi"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/539687",
+          "url": "https://bookwalker.jp/series/539687"
+        },
+        {
+          "site": "Kitsu",
+          "id": "75355",
+          "url": "https://kitsu.app/manga/75355"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "e2q0ecv",
+          "url": "https://www.mangaupdates.com/series/e2q0ecv"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-3114177"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/913256"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "181801",
+          "url": "https://myanimelist.net/manga/181801"
+        },
+        {
+          "site": "Original",
+          "url": "https://yanmaga.jp/comics/%E7%A4%BE%E9%95%B7%E3%81%A8%E9%85%92%E3%81%A8%E6%98%9F"
+        },
+        {
+          "site": "Official English",
+          "url": "https://sevenseasentertainment.com/series/me-and-the-prez-drinking-under-the-stars/"
+        }
+      ],
       "related": [
         {
           "ref": "f654255b-a884-4141-a568-c94561da31b6",
@@ -1277,6 +1864,50 @@
         "th",
         "id",
         "fr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "190971",
+          "url": "https://anilist.co/manga/190971"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "majo-to-kyurasu",
+          "url": "https://www.anime-planet.com/manga/majo-to-kyurasu"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/560376",
+          "url": "https://bookwalker.jp/series/560376"
+        },
+        {
+          "site": "Kitsu",
+          "id": "74979",
+          "url": "https://kitsu.app/manga/74979"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "0hyt0ro",
+          "url": "https://www.mangaupdates.com/series/0hyt0ro"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0GXLFXCP2"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/931596"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "181136",
+          "url": "https://myanimelist.net/manga/181136"
+        },
+        {
+          "site": "Original",
+          "url": "https://heros-web.com/episodes/e0cba845c7a47"
+        }
       ]
     },
     {
@@ -1344,6 +1975,58 @@
         "es",
         "id",
         "pt-BR"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "162552",
+          "url": "https://anilist.co/manga/162552"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "yani-neko",
+          "url": "https://www.anime-planet.com/manga/yani-neko"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/428776",
+          "url": "https://bookwalker.jp/series/428776"
+        },
+        {
+          "site": "Kitsu",
+          "id": "66744",
+          "url": "https://kitsu.app/manga/66744"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "g66jbnh",
+          "url": "https://www.mangaupdates.com/series/g66jbnh"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0CHMFTRJB"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2878767"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/777344"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "157795",
+          "url": "https://myanimelist.net/manga/157795"
+        },
+        {
+          "site": "Original",
+          "url": "https://yanmaga.jp/comics/%E3%83%A4%E3%83%8B%E3%81%AD%E3%81%93"
+        },
+        {
+          "site": "Official English",
+          "url": "https://sevenseasentertainment.com/series/chainsmoker-cat"
+        }
       ]
     },
     {
@@ -1455,6 +2138,37 @@
         "pt-BR",
         "es",
         "zh-Hant"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "30438",
+          "url": "https://anilist.co/manga/30438"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "lupin-iii",
+          "url": "https://www.anime-planet.com/manga/lupin-iii"
+        },
+        {
+          "site": "Kitsu",
+          "id": "988",
+          "url": "https://kitsu.app/manga/988"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "95oiie8",
+          "url": "https://www.mangaupdates.com/series/95oiie8"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "438",
+          "url": "https://myanimelist.net/manga/438"
+        },
+        {
+          "site": "Official English",
+          "url": "https://sevenseasentertainment.com/series/lupin-iii-lupin-the-3rd-greatest-heists-the-classic-manga-collection/"
+        }
       ],
       "related": [
         {
@@ -1624,6 +2338,58 @@
         "fr",
         "en",
         "ru"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "152327",
+          "url": "https://anilist.co/manga/152327"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "youre-so-sloppy-hotta-sensei",
+          "url": "https://www.anime-planet.com/manga/youre-so-sloppy-hotta-sensei"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/382629",
+          "url": "https://bookwalker.jp/series/382629"
+        },
+        {
+          "site": "Kitsu",
+          "id": "72178",
+          "url": "https://kitsu.app/manga/72178"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "h67opwv",
+          "url": "https://www.mangaupdates.com/series/h67opwv"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0FFDFPHHB"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2787910"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/733761"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "158884",
+          "url": "https://myanimelist.net/manga/158884"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-action.com/episode/4856001361263659941"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.azuki.co/series/youre-so-sloppy-hotta-sensei"
+        }
       ]
     }
   ],

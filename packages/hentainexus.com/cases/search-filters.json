@@ -13,8 +13,8 @@
   "asks": [
     "get-hentainexus-com-25844bd3"
   ],
-  "gives": "search-filters.answer.json",
   "proves": [
     "S3.4"
-  ]
+  ],
+  "gives": "search-filters.answer.json"
 }

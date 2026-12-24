@@ -156,7 +156,8 @@
     "posted",
     "counts.pages",
     "thumbs",
-    "stats.favourites"
+    "stats.favourites",
+    "rating"
   ],
   "auth": {
     "kind": "window",

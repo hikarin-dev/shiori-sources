@@ -46,7 +46,13 @@
       "years": {
         "start": 2024
       },
-      "original": "zh-Hans"
+      "original": "zh-Hans",
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://www.pixiv.net/artworks/123841814"
+        }
+      ]
     },
     {
       "ref": "d152d529-854b-4d87-92c5-d2be9f745854",
@@ -112,7 +118,18 @@
         "start": 2022
       },
       "original": "zh-Hans",
-      "direction": "vertical"
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "MangaUpdates",
+          "id": "8i7nyud",
+          "url": "https://www.mangaupdates.com/series/8i7nyud"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.kuaikanmanhua.com/web/topic/15705/?cps=undefined"
+        }
+      ]
     },
     {
       "ref": "680094bd-cdca-4a86-9372-84f03424e6d5",
@@ -170,6 +187,12 @@
       "original": "zh-Hans",
       "languages": [
         "vi"
+      ],
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://m.ac.qq.com/comic/index/id/542120"
+        }
       ],
       "related": [
         {
@@ -248,7 +271,28 @@
       "rating": "safe",
       "status": "ongoing",
       "original": "zh-Hans",
-      "direction": "vertical"
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "142293",
+          "url": "https://anilist.co/manga/142293"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "trapped-for-millions-of-years-my-disciples-are-all-over-the-universe",
+          "url": "https://www.anime-planet.com/manga/trapped-for-millions-of-years-my-disciples-are-all-over-the-universe"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "5jtjxl0",
+          "url": "https://www.mangaupdates.com/series/5jtjxl0"
+        },
+        {
+          "site": "Original",
+          "url": "https://manhuaus.com/manga/imprisoned-one-million-years-my-disciples-are-all-over-the-world/"
+        }
+      ]
     },
     {
       "ref": "b14ba4d0-bea7-4546-aa3e-e00b74437fb6",
@@ -322,7 +366,13 @@
       "years": {
         "start": 2026
       },
-      "original": "zh-Hant"
+      "original": "zh-Hant",
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://pinkblue.booth.pm/items/8485384"
+        }
+      ]
     },
     {
       "ref": "add79ef2-d07f-4956-87b0-a12ca4656ff8",
@@ -381,7 +431,13 @@
       "years": {
         "start": 2023
       },
-      "original": "zh-Hans"
+      "original": "zh-Hans",
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://www.pixiv.net/artworks/108973265"
+        }
+      ]
     },
     {
       "ref": "9c0cd125-e1e5-4b67-8cbe-5bb25f36d838",
@@ -442,7 +498,18 @@
         "start": 2026
       },
       "original": "zh-Hans",
-      "direction": "vertical"
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "MangaUpdates",
+          "id": "8thbosj",
+          "url": "https://www.mangaupdates.com/series/8thbosj"
+        },
+        {
+          "site": "Original",
+          "url": "https://manga.bilibili.com/detail/mc40099"
+        }
+      ]
     },
     {
       "ref": "a4e118e4-2c47-49b6-a92d-94c12ddc6222",
@@ -503,7 +570,13 @@
       "languages": [
         "en"
       ],
-      "direction": "vertical"
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://www.rednote.com/discovery/item/65e1b87a0000000001029e20?xsec_token=ABZJxY6u1XVwlFLnmRkQULSmUwLN6RYH6B13CfTPOes-I"
+        }
+      ]
     },
     {
       "ref": "061b7308-095f-448e-9725-95fd2d6db2af",
@@ -552,7 +625,13 @@
       "years": {
         "start": 2026
       },
-      "original": "zh-Hans"
+      "original": "zh-Hans",
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://comic.hypergryph.com/terra-historicus/comic/8907"
+        }
+      ]
     },
     {
       "ref": "6bd3abc8-34d2-4e9e-8a0f-0f00f49393b3",
@@ -595,7 +674,13 @@
       "years": {
         "start": 2026
       },
-      "original": "zh-Hant"
+      "original": "zh-Hant",
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://www.pixiv.net/en/artworks/145498339"
+        }
+      ]
     },
     {
       "ref": "2004e2ea-43ad-4d09-8a62-06e52151b1f8",
@@ -647,6 +732,12 @@
       "original": "zh-Hans",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://manga.bilibili.com/detail/mc39313?from=manga_detail"
+        }
       ]
     },
     {
@@ -677,6 +768,13 @@
       "original": "zh-Hans",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "MangaUpdates",
+          "id": "qynyhej",
+          "url": "https://www.mangaupdates.com/series/qynyhej"
+        }
       ]
     },
     {
@@ -747,7 +845,18 @@
       "years": {
         "start": 2019
       },
-      "original": "zh-Hans"
+      "original": "zh-Hans",
+      "links": [
+        {
+          "site": "Anime-Planet",
+          "id": "the-princess-is-a-man",
+          "url": "https://www.anime-planet.com/manga/the-princess-is-a-man"
+        },
+        {
+          "site": "Original",
+          "url": "https://manga.bilibili.com/m/detail/mc35981?referer=com.google.android.googlequicksearchbox"
+        }
+      ]
     },
     {
       "ref": "76bc5778-e156-4982-a1fa-30b762158f4a",
@@ -939,7 +1048,13 @@
       "years": {
         "start": 2025
       },
-      "original": "zh-Hant"
+      "original": "zh-Hant",
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://booth.pm/items/7519685"
+        }
+      ]
     },
     {
       "ref": "07e51275-293c-464b-9957-a74ee94aedab",
@@ -988,7 +1103,13 @@
       "years": {
         "start": 2021
       },
-      "original": "zh-Hans"
+      "original": "zh-Hans",
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://www.kuaikanmanhua.com/web/topic/27124/?cps=undefined"
+        }
+      ]
     },
     {
       "ref": "41a17cdd-1145-4e23-b3f5-d41b21afdcba",
@@ -1033,7 +1154,13 @@
       "years": {
         "start": 2021
       },
-      "original": "zh-Hans"
+      "original": "zh-Hans",
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://www.kuaikanmanhua.com/web/topic/26769/?cps=box,box,box,box"
+        }
+      ]
     },
     {
       "ref": "ba31f5bd-126f-4578-855b-8adf3c66d02a",
@@ -1070,7 +1197,18 @@
       "years": {
         "start": 2022
       },
-      "original": "zh-Hans"
+      "original": "zh-Hans",
+      "links": [
+        {
+          "site": "MangaUpdates",
+          "id": "lgvoa0b",
+          "url": "https://www.mangaupdates.com/series/lgvoa0b"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.pufeimh.com/comic/tiancaimengbaonitianniangqinyoukaiguale"
+        }
+      ]
     },
     {
       "ref": "c5def82d-b265-4893-9298-45b1a529ede5",
@@ -1119,7 +1257,13 @@
       "years": {
         "start": 2024
       },
-      "original": "zh-Hans"
+      "original": "zh-Hans",
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://space.bilibili.com/3494360939236089/lists/2833661?type=season"
+        }
+      ]
     }
   ],
   "next": 20

@@ -36,9 +36,7 @@
       "GET /tags": {
         "left": "the tags' names and ids, which the manifest's filters hold already"
       },
-      "GET /trending": {
-        "left": "the front page's ten of a day or a week: no parts that move on"
-      },
+      "GET /trending": "list",
       "comments, bookmarks, purchases, announcements": {
         "left": "an account's own, or nothing of a series Shiori shows"
       }
@@ -52,5 +50,42 @@
     "key": {
       "left": "keys are its staff's alone"
     }
+  },
+  "lists": {
+    "trending": "the front page's ten series of a day: a list of its own, which takes no words and no order",
+    "trending-week": "the same, of a week",
+    "official": "a page of its own (its partners' series), which its Comics page has no control for"
+  },
+  "listings": {
+    "Trending, daily": "trending",
+    "Trending, weekly": "trending-week",
+    "Comics: Latest": "latest",
+    "Comics: Total views": "popular",
+    "Comics: Created at": "new",
+    "Comics: Title": "title",
+    "Novels": {
+      "left": "their chapters are text, and a source answers pictures"
+    },
+    "For You (AI)": {
+      "left": "made from a person's own reading history and bookmarks"
+    },
+    "Official": "official",
+    "Event": {
+      "left": "the season's badges for members, and no series"
+    }
+  },
+  "words": {
+    "left": "its search matches a title's words alone: its client sends them as typed (`query_string`), and its page has a control for all the rest"
+  },
+  "reader": {
+    "Strip": "reader"
+  },
+  "fields": {
+    "rating": "neither the page nor the API rates a series: the site as a whole is for adults",
+    "updated": "the API's `updated_at` is when a series' entry was last edited, and its `meta.latest_update` is empty",
+    "related": "neither the page nor the API links another series",
+    "links": "the API has a place for one (`nu_link`), read where it's filled: no series asked had it",
+    "chapter.groups": "the site's own group makes them all, and no chapter names it",
+    "chapter.volume, chapter.pages": "neither the chapter list nor a chapter's own answer says them"
   }
 }

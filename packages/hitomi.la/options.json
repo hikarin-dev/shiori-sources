@@ -50,5 +50,38 @@
     "key": {
       "left": "the site has no accounts"
     }
+  },
+  "listings": {
+    "Recently Added (Date Added)": "latest",
+    "Date Published": "published",
+    "Popular: Today": "popular",
+    "Popular: Week": "popular-week",
+    "Popular: Month": "popular-month",
+    "Popular: Year": "popular-year",
+    "Random": {
+      "left": "it has no parts that move on: each asking is another order"
+    },
+    "tags, artists, series, characters": {
+      "left": "indexes of names, and no gallery: a name's own galleries are a search by it"
+    }
+  },
+  "reader": {
+    "Single Page": "reader",
+    "Spread": "reader-spread"
+  },
+  "fields": {
+    "description, original, updated, direction, uploader": "a gallery's file has no field for any (its fields are read whole: see NOTES.md)",
+    "stats.score, stats.votes, stats.favourites, stats.views": "it orders by popularity, and says no number"
+  },
+  "words": {
+    "-tag": "exclude",
+    "female:, male:, tag:, series:, character:, group:": "tags",
+    "artist:": "people",
+    "type:": "category",
+    "language:": "languages",
+    "a or b, two_words": "typed",
+    "orderby:, orderbykey:, orderbydirection:": {
+      "left": "the order is the search's own here, and its page's control says each"
+    }
   }
 }

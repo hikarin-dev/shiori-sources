@@ -1,7 +1,9 @@
 {
   "seen": [
     "https://e-hentai.org/?advsearch=1",
-    "https://e-hentai.org/toplist.php"
+    "https://e-hentai.org/toplist.php",
+    "https://ehwiki.org/wiki/Gallery_Searching",
+    "https://ehwiki.org/wiki/Toplists"
   ],
   "orders": {
     "Newest first": "latest",
@@ -22,8 +24,13 @@
     "Pages between (from)": "pages",
     "Pages between (to)": "pages-most",
     "Minimum Rating": "rating",
-    "Disable custom filters for Language, Uploader, Tags": {
-      "left": "a signed-in person's own filters, set and lifted on the site"
+    "Jump/Seek": "before",
+    "uploader:": "uploader",
+    "Disable custom filters for: Language": "any-language",
+    "Disable custom filters for: Uploader": "any-uploader",
+    "Disable custom filters for: Tags": "any-tag",
+    "File Search": {
+      "left": "it finds the galleries that hold a picture the person sends: a search here has words, and no file"
     }
   },
   "lists": {
@@ -69,5 +76,47 @@
     "key": {
       "left": "the API takes no key, and answers a visitor in full (read 2026-12-24)"
     }
+  },
+  "listings": {
+    "Front Page": "latest",
+    "Popular": "popular",
+    "Toplists: Galleries, Yesterday": "popular-day",
+    "Toplists: Galleries, Past Month": "popular-month",
+    "Toplists: Galleries, Past Year": "popular-year",
+    "Toplists: Galleries, All-Time": "popular-all",
+    "Toplists: Uploaders, Taggers, Hentai@Home and others": {
+      "left": "they rank the site's members, and no gallery"
+    },
+    "Watched, Favorites": {
+      "left": "a member's own lists: no source has a person's own list yet"
+    },
+    "Torrents": {
+      "left": "torrent files, which are another program's to fetch"
+    }
+  },
+  "words": {
+    "-word": "exclude",
+    "artist:": "people",
+    "language:": "languages",
+    "female:, male:, mixed:, parody:, character:, group:, cosplayer:, location:, other:, tag:": "tags",
+    "uploader:": "uploader",
+    "\"a phrase\", _, *, %, $, ~word": "typed",
+    "title:, weak:, gid:, comment:, uploaduid:": "typed",
+    "favnote:": {
+      "left": "a member's own notes on their favourites"
+    }
+  },
+  "reader": {
+    "A page of the gallery": "reader",
+    "Multi-Page Viewer": {
+      "left": "a perk an account buys or earns, so no visitor's page shows it (https://ehwiki.org/wiki/Hath_Perks)"
+    }
+  },
+  "fields": {
+    "original": "the page's facts (Posted, Parent, Visible, Language, File Size, Length, Favorited) and the API's record name the language it is in alone",
+    "updated": "a gallery is never changed: a later upload is a gallery of its own, given in `related`",
+    "direction": "neither the page nor the API says which way it is read",
+    "links": "a gallery's page links its torrents, its archive and the site's own pages, and no other site's",
+    "stats.views": "the page and the API count no views"
   }
 }

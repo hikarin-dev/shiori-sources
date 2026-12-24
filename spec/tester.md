@@ -157,6 +157,10 @@ interface Case {
   is a failure until it's accepted again.
   - Recording a case writes its `asks`, in the order the source asked whatever order the answers
     came in, and the answer it gave, `cases/<name>.answer.json`, which `gives` then names. Committing that file is the acceptance.
+  - A case that asked the site for nothing new is answered as on the day of its recordings ("15 minutes ago", a lock that has
+    ended since), as every replay is.
+  - Where the site turns the source away (a check, a throttle, a ban, a quota, no answer), or a case that runs
+    signed in is asked to sign in, nothing is written: the case stays as it was, and the tool says why.
   - A call that fails writes the code it failed with as `throws`, but never the source's own
     fault: a `changed` with no site's answer behind it (its code threw, or its answer didn't fit
     the model) leaves the case as it was, and the recorder says so. Where a site's answer truly
@@ -227,11 +231,13 @@ of the points beside it.
 | Chapter refs are unique, and volumes come after chapters | S2.5, S2.7 |
 | A series' chapters, and its volumes, run from the first to the last in each language | S2.5 |
 | Where the person chooses `languages`: none by default, every series says the ones it has, each language a chapter says is an option, and a series with no chapter in those chosen lists those it has | S2.5 |
+| `options.json` (`fields`) says why each detail of the model the source doesn't give is left out, and none it does give | S2.13 |
+| With no languages chosen, a whole roster has a chapter in every language its series says it has | S2.5 |
 | `extra` is within its size, `derive(extra)` of each item answers that item with no request, and no case expects derive to fail | S2.10, S2.11, S3.12 |
 | `options.json` says how the site gives a title's other versions. By `item`: a case answers one, and each says its language. By `chapters`: a chapter says its language. None: no item answers one | S2.12 |
-| A list's parts move on: no item twice, and the last `next` is `null` | S3.1 |
+| A list's parts move on: no item twice, and the last `next` is `null`. `options.json` (`listings`) names every list the site shows, each a list or an order of the source or left out for a reason | S3.1 |
 | A window of time (today, this week) is a list or an order, never a filter | S3.4 |
-| `options.json` and the manifest name the same orders and filters, each left out has its reason, and each list is an order of the search or says why not | S3.4 |
+| `options.json` and the manifest name the same orders and filters, each left out has its reason, and each list is an order of the search or says why not; `words` says what the search box understands, each a filter, a part of the search, typed, or left out for a reason | S3.4 |
 | `options.json` says what the site's API offers: every request by the call that makes it or why it's left out, and whether it answers several items at once, gives a whole work as one file, and what a key adds. A request for several items isn't left unused by `details: each`, nor a file by a source with no `archive` | S3.16 |
 | Thumbnails go on to the last page the item says, shown by a long work | S3.10 |
 | The tags, people, counts, category and language an item says are on a card too, and `details` says `apart` or `each` by what they cost; `apart` is shown with as many cards as the longest part has | S3.6 |
@@ -239,7 +245,10 @@ of the points beside it.
 | A series' roster took no request a chapter | S3.8 |
 | A work's page count is the number of entries `pages` gave | S3.9 |
 | Every request was recorded, and every recording a case names was asked for | S3.13, S5.3 |
-| A call that fails throws a code | S3.14 |
+| A call that fails throws a code, and no case expects the site to turn the source away (`check`, `throttled`, `banned`, `quota`, `unavailable`), or a case that runs signed in to be asked for a sign-in | S3.14 |
+| What the owner saw of the site by hand (`seen.json`) is what the manifest says: the kind its sign-in has to be, a page behind a check that no window of Shiori Desktop's passes | S4.7, S7.1 |
+| Each record people's galleries keep (`kept/<id>/`) is asked of `derive` by a case, as it stands | S9.6 |
+| Each way the site's reader shows pages is named in `options.json` (`reader`) with the case that shows it | S11.1 |
 | The source reached for nothing outside its handles | S4.1 |
 | Each request carried what the manifest declares for its host, and nothing a source may not set | S4.3 |
 | No call waited, and none asked again by itself more than once | S4.4 |
@@ -291,7 +300,8 @@ Each point of a source is one of:
 - **`live`** asks the real site once, by hand, in a host's runner started for development
   ([host.md](host.md)). It checks every point that can be checked live, that the recordings still
   look like what the site answers, and it lists every host its requests reached.
-  - An answer is held to its recording's by shape: the fields it has. Which languages a text has
+  - An answer is held to its recording's by shape: the fields it has. In a list, those that at least three of its entries in four
+    had: what fewer have, today's part may have on none, and an item's own case holds the source to it. Which languages a text has
     is the item's own, and isn't part of the shape.
   - A case can be asked again alone. Its verdict replaces the old one in the record, which stays
     a record of the same code.

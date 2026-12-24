@@ -77,6 +77,10 @@ const OPTIONS = {
   seen: [fill('the address of each page of the site its orders and filters were read from')],
   orders: { [fill('an order, by its name on the site')]: fill('the id of the manifest\'s sort for it, or { "left": "why it is left out" }') },
   filters: { [fill('a filter, by its name on the site')]: fill('the id of the manifest\'s filter for it, or { "left": "why it is left out" }') },
+  listings: { [fill('a list or ranking the site shows a visitor, by its name there: its front page\'s, its menus\', a "top" page\'s, each window of time')]: fill('the id of the manifest\'s list or order for it, or { "left": "why it is left out" }') },
+  words: { [fill('what the search box understands beside plain words, as it is typed: "-word", "uploader:"')]: fill('the manifest\'s filter, tags, people or languages for it, "typed" where the person types it, or { "left": "why" }; where it takes plain words alone, the whole is { "left": "what was read to know it" }') },
+  reader: { [fill('a way the site\'s reader shows pages, by its name there: a strip, page by page, a volume')]: fill('the case of cases/pages/ that shows it') },
+  fields: { [fill('a detail of the model the source doesn\'t give (spec/package.md, options.json), several by commas')]: fill('what was opened to know the site doesn\'t say it') },
   versions: fill('how the site gives a title\'s other versions: "item", "chapters", or { "left": "what was opened to know it has none" }'),
   quality: { [fill('a quality its pictures come in, by its name on the site')]: fill('the id of the option of the setting `quality` for it, or { "left": "why it is left out" }; where there is one alone, the whole is { "left": "what was opened to know it" }') },
   api: {

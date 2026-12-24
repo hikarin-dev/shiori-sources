@@ -1,0 +1,14 @@
+{
+  "call": "list",
+  "args": [
+    "rank",
+    null
+  ],
+  "asks": [
+    "page-site-get-27764f52"
+  ],
+  "proves": [
+    "S3.1"
+  ],
+  "gives": "rank-1.answer.json"
+}

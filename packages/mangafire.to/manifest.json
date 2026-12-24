@@ -107,7 +107,43 @@
       "id": "trending",
       "name": "Trending"
     },
-    "new"
+    "new",
+    {
+      "id": "rated",
+      "name": "Highest rated"
+    },
+    {
+      "id": "rank",
+      "name": "Rank"
+    },
+    {
+      "id": "followed",
+      "name": "Most followed"
+    },
+    {
+      "id": "recent-day",
+      "name": "Popular new releases today"
+    },
+    {
+      "id": "recent-week",
+      "name": "Popular new releases this week"
+    },
+    {
+      "id": "recent-month",
+      "name": "Popular new releases this month"
+    },
+    {
+      "id": "followed-day",
+      "name": "Most followed new titles today"
+    },
+    {
+      "id": "followed-week",
+      "name": "Most followed new titles this week"
+    },
+    {
+      "id": "followed-month",
+      "name": "Most followed new titles this month"
+    }
   ],
   "search": {
     "tags": [
@@ -778,6 +814,15 @@
       "id": "chapters-most",
       "name": "At most chapters",
       "kind": "text"
+    },
+    {
+      "id": "hot",
+      "name": "Hot",
+      "kind": "toggle",
+      "on": [
+        "search",
+        "latest"
+      ]
     }
   ],
   "details": "each",
@@ -813,7 +858,9 @@
     "chapter.language",
     "chapter.volume",
     "chapter.thumbnail",
-    "chapter.kind"
+    "chapter.kind",
+    "updated",
+    "direction"
   ],
   "settings": [
     {

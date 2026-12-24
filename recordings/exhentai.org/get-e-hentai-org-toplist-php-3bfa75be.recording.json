@@ -1,0 +1,18 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://e-hentai.org/toplist.php?tl=13",
+    "headers": {}
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://e-hentai.org/toplist.php?tl=13",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "131512"
+    },
+    "body": "get-e-hentai-org-toplist-php-3bfa75be.html"
+  },
+  "at": "2026-12-24T21:30:46.188Z",
+  "signedIn": true
+}

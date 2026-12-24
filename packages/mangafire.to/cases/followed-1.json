@@ -1,0 +1,14 @@
+{
+  "call": "list",
+  "args": [
+    "followed",
+    null
+  ],
+  "asks": [
+    "page-site-get-90794237"
+  ],
+  "proves": [
+    "S3.1"
+  ],
+  "gives": "followed-1.answer.json"
+}

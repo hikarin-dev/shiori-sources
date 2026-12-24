@@ -48,6 +48,12 @@
     "ru",
     "en"
   ],
+  "links": [
+    {
+      "site": "Original",
+      "url": "https://www.pixiv.net/en/artworks/85424899"
+    }
+  ],
   "related": [
     {
       "ref": "6b958848-c885-4735-9201-12ee77abcb3c",
@@ -124,7 +130,10 @@
       "languages": [
         "ru",
         "en"
-      ]
+      ],
+      "links": {
+        "raw": "https://www.pixiv.net/en/artworks/85424899"
+      }
     }
   }
 }

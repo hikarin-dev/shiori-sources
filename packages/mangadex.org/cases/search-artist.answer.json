@@ -145,6 +145,54 @@
         "hi",
         "ne"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "108556",
+          "url": "https://anilist.co/manga/108556"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "spy-x-family",
+          "url": "https://www.anime-planet.com/manga/spy-x-family"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/206645",
+          "url": "https://bookwalker.jp/series/206645"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54448",
+          "url": "https://kitsu.app/manga/54448"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "v5is1fi",
+          "url": "https://www.mangaupdates.com/series/v5is1fi"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B07XTRK2SQ"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/549186/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "119161",
+          "url": "https://myanimelist.net/manga/119161"
+        },
+        {
+          "site": "Original",
+          "url": "https://shonenjumpplus.com/episode/10834108156648240735"
+        },
+        {
+          "site": "Official English",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100056"
+        }
+      ],
       "related": [
         {
           "ref": "004ae1de-8a05-494b-b8ff-2f3e0ef4ea89",
@@ -281,6 +329,37 @@
         "fr",
         "pt-BR",
         "es-419"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "124669",
+          "url": "https://anilist.co/manga/124669"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "ishi-ni-usubeni-tetsu-ni-hoshi",
+          "url": "https://www.anime-planet.com/manga/ishi-ni-usubeni-tetsu-ni-hoshi"
+        },
+        {
+          "site": "Kitsu",
+          "id": "63188",
+          "url": "https://kitsu.app/manga/63188"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "09037j6",
+          "url": "https://www.mangaupdates.com/series/09037j6"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "129600",
+          "url": "https://myanimelist.net/manga/129600"
+        },
+        {
+          "site": "Original",
+          "url": "https://shonenjumpplus.com/episode/3269754496353412765"
+        }
       ]
     },
     {
@@ -364,6 +443,33 @@
         "it",
         "pt-BR",
         "id"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "86636",
+          "url": "https://anilist.co/manga/86636"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "rengoku-no-ashe",
+          "url": "https://www.anime-planet.com/manga/rengoku-no-ashe"
+        },
+        {
+          "site": "Kitsu",
+          "id": "35839",
+          "url": "https://kitsu.app/manga/35839"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "ysmaycy",
+          "url": "https://www.mangaupdates.com/series/ysmaycy"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "89199",
+          "url": "https://myanimelist.net/manga/89199"
+        }
       ]
     },
     {
@@ -440,6 +546,25 @@
       "languages": [
         "pt-BR",
         "tr"
+      ],
+      "links": [
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B095HKKYSR/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "119161",
+          "url": "https://myanimelist.net/manga/119161"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.shueisha.co.jp/books/search/search.html?seriesid=83706"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.viz.com/spy-x-family"
+        }
       ],
       "related": [
         {
@@ -583,6 +708,37 @@
         "id",
         "en",
         "th"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "113163",
+          "url": "https://anilist.co/manga/113163"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "ispy",
+          "url": "https://www.anime-planet.com/manga/ispy"
+        },
+        {
+          "site": "Kitsu",
+          "id": "57754",
+          "url": "https://kitsu.app/manga/57754"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "7t3nbfr",
+          "url": "https://www.mangaupdates.com/series/7t3nbfr"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "122677",
+          "url": "https://myanimelist.net/manga/122677"
+        },
+        {
+          "site": "Original",
+          "url": "https://shonenjumpplus.com/episode/3269754496618906482"
+        }
       ]
     },
     {
@@ -907,7 +1063,21 @@
       "years": {
         "start": 2024
       },
-      "original": "ja"
+      "original": "ja",
+      "links": [
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0DCWMKV5H"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/854321/"
+        },
+        {
+          "site": "Original",
+          "url": "https://kids.shueisha.co.jp/sekaishi/"
+        }
+      ]
     },
     {
       "ref": "e45950fb-5e0f-4fd2-b1af-7380c7f8b735",
@@ -988,6 +1158,33 @@
         "start": 2022
       },
       "original": "ja",
+      "links": [
+        {
+          "site": "BookWalker",
+          "id": "de0759f67c-775f-44c7-abb0-171153494d86",
+          "url": "https://bookwalker.jp/de0759f67c-775f-44c7-abb0-171153494d86"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.com/Spy-Family-Official-Guide_Eyes-Only/dp/1974740765"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2727475"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/697966/"
+        },
+        {
+          "site": "Original",
+          "url": "https://zebrack-comic.shueisha.co.jp/title/21488"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.viz.com/read/book/spy-x-family-the-official-guide-eyes-only/product/7617"
+        }
+      ],
       "related": [
         {
           "ref": "6b958848-c885-4735-9201-12ee77abcb3c",
@@ -1040,6 +1237,37 @@
       "rating": "safe",
       "status": "completed",
       "original": "ja",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "124019",
+          "url": "https://anilist.co/manga/124019"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "four-lives-remain-tatsuya-endo-before-spy-x-family",
+          "url": "https://www.anime-planet.com/manga/four-lives-remain-tatsuya-endo-before-spy-x-family"
+        },
+        {
+          "site": "Kitsu",
+          "id": "63076",
+          "url": "https://kitsu.app/manga/63076"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "jxqget6",
+          "url": "https://www.mangaupdates.com/series/jxqget6"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "125130",
+          "url": "https://myanimelist.net/manga/125130"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.viz.com/manga-books/manga/four-lives-remain-tatsuya-endo-before-spy-x-family/product/8225/digital"
+        }
+      ],
       "related": [
         {
           "ref": "2e43b052-2cae-44e3-b919-be64f3408c65",
@@ -1115,6 +1343,37 @@
         "en",
         "es-419"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "50598",
+          "url": "https://anilist.co/manga/50598"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "blade-of-the-moon-princess",
+          "url": "https://www.anime-planet.com/manga/blade-of-the-moon-princess"
+        },
+        {
+          "site": "Kitsu",
+          "id": "9599",
+          "url": "https://kitsu.app/manga/9599"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "tnfhfvr",
+          "url": "https://www.mangaupdates.com/series/tnfhfvr"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "20598",
+          "url": "https://myanimelist.net/manga/20598"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.viz.com/blade-of-the-moon-princess"
+        }
+      ],
       "related": [
         {
           "ref": "a1cacd80-fae8-41e9-9a6d-f2f1988353ab",
@@ -1169,6 +1428,37 @@
       "languages": [
         "pl",
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "33159",
+          "url": "https://anilist.co/manga/33159"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "tista",
+          "url": "https://www.anime-planet.com/manga/tista"
+        },
+        {
+          "site": "Kitsu",
+          "id": "6818",
+          "url": "https://kitsu.app/manga/6818"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "32d1wtl",
+          "url": "https://www.mangaupdates.com/series/32d1wtl"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "3159",
+          "url": "https://myanimelist.net/manga/3159"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.viz.com/tista"
+        }
       ]
     }
   ],

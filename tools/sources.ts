@@ -1,7 +1,8 @@
 // tools/sources.ts — the one command: `npm run sources -- <command> <id> …`. Everything an author does to a
 // package goes through here, so there is one way to ask a site (the host's runner, started for development:
 // counted, at the source's pace) and one way a case is run.
-import { join } from 'node:path';
+import { createHash } from 'node:crypto';
+import { join, relative } from 'node:path';
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { ROOT, bootScript, sourceScript } from './build.ts';
 import { caseFaults } from './cases.ts';
@@ -12,9 +13,9 @@ import { awaySaid, elsewhereSaid, examine, inDesktop, live, release, reportOf, s
 import { record } from './record.ts';
 import { markReviewed } from './review.ts';
 import { scaffold } from './scaffold.ts';
-import { LIVE_REQUESTS, budget, packageDir, pruneRecordings, readAnswer, readExchanges, readPackage, readRecordings, recordingsDir, spent, type Package } from './store.ts';
+import { LIVE_REQUESTS, budget, packageDir, pruneRecordings, readAnswer, readExchanges, readPackage, readRecordings, recordingsDir, spent, writeAnswer, type Package } from './store.ts';
 import { lookScript, readPageCases, readSnapshots, writePageCase, writeSnapshot } from './pages.ts';
-import { lookAt, notSignedIn, pass, signIn, signOut } from './runner/start.ts';
+import { lookAt, notSignedIn, otherKept, pass, signIn, signOut } from './runner/start.ts';
 import { withBrowser } from './replay/run.ts';
 import { givesHere } from './runner/browser.ts';
 import { PICTURE_AWAY, hostWait, neededElsewhere, picturesAway, waitsForHost, type Case, type Input, type Ran } from './replay/shapes.ts';
@@ -52,6 +53,8 @@ const USAGE = `npm run sources -- <command>
                         open the pages of the site that capture.ts's cases name (or one alone; or a new one, at
                         \`address\`), each counted as a request, cut each down to what capture.ts reads of it, and
                         write the snapshot and what it says, for the author to read and accept.
+  read <id> <address>   open one page of the site whole, for research: what it says and links, written to .work/<id>/
+                        (never committed), counted as a request. It needs the manifest's \`home\` and \`hosts\` alone.
   spent <id>            how many live requests the build has used.
   release [id…]         the release job: pack every package that passes, and write the index.`;
 
@@ -71,14 +74,27 @@ function tell(pkg: Package, c: Case, ran: Ran): boolean {
   return !faults.length;
 }
 
+/** A case nothing was asked for now, its recordings all older than this run: its answer is written as its replay gives it, by the
+ *  recordings' own day. The run gave it by today's, where "15 minutes ago" is another time and a lock may have ended. */
+async function asRecorded(id: string, names: string[], began: number): Promise<void> {
+  const pkg = readPackage(id), recordings = readRecordings(pkg.recordings, pkg.pictures), away = picturesAway(pkg.cases, recordings);
+  const older = pkg.cases.filter((c) => names.includes(c.name) && c.gives && c.asks.length && !away.includes(c.name)
+    && c.asks.every((ask) => { const at = recordings.find((r) => r.name === ask)?.at; return at !== undefined && Date.parse(at) < began; }));
+  if (!older.length) return;
+  const out = await withBrowser(async (run) => run(await input(pkg, older)));
+  if (out.failed) throw new Error(out.failed);
+  for (const ran of out.ran) if (!ran.error && ran.value !== undefined && ran.asked.every((ask) => ask.recording !== null)) writeAnswer(join(pkg.dir, 'cases'), `${ran.name}.answer.json`, ran.value);
+}
+
 async function recorded(id: string, names: string[]): Promise<number> {
-  const pkg = readPackage(id);
+  const pkg = readPackage(id), began = Date.now();
   const out = await record(pkg, names);
+  await asRecorded(id, out.ran.filter((ran) => !ran.error).map((ran) => ran.name), began);
   for (const ran of out.ran) {
     console.log(`${ran.error ? `failed as "${ran.error.code}": ${ran.error.message}` : 'answered'}  ${ran.name}  (${ran.asks.length} recording${ran.asks.length === 1 ? '' : 's'})`);
     for (const report of ran.told) console.log(`      a report, not sent from here: ${report.url} ${report.body ?? ''}`);
   }
-  for (const { name, why } of out.unwritten) console.log(`NOT WRITTEN  ${name}: ${why}. Fix the source and record it again.`);
+  for (const { name, why } of out.unwritten) console.log(`NOT WRITTEN  ${name}: ${why}. Mend what it says and record it again.`);
   waitingFor(pkg, out.waiting);
   elsewhereFor(pkg, out.elsewhere);
   for (const line of out.said) console.log(`      the page said: ${line}`);
@@ -179,7 +195,7 @@ async function ranLive(id: string, names: string[]): Promise<number> {
 
 // The cases a run left out, since they run signed in and the owner hasn't signed in: no key entered, or no session.
 function waitingFor(pkg: Package, names: string[] | undefined): void {
-  if (names?.length) console.log(`NOT ASKED  ${names.join(', ')}: ${names.length === 1 ? 'it runs' : 'they run'} signed in, and ${notSignedIn(pkg.manifest)} (npm run sources -- sign-in ${pkg.id}).`);
+  if (names?.length) console.log(`NOT ASKED  ${names.join(', ')}: ${names.length === 1 ? 'it runs' : 'they run'} signed in, and ${notSignedIn(pkg.manifest)}${otherKept(pkg)} (npm run sources -- sign-in ${pkg.id}).`);
 }
 
 // The cases a run left out, since they need what Shiori Desktop's runner can't give (`needs`).
@@ -227,6 +243,25 @@ async function looked(id: string, name?: string, address?: string): Promise<numb
   return missed ? 1 : 0;
 }
 
+// What `read` keeps of a page: all of it, once it has loaded.
+const WHOLE = `globalThis.shioriLook = {
+  seen: () => (document.readyState === 'complete' ? { open: null, pages: [], listed: [{ ref: 'page' }] } : null),
+  cut: () => JSON.stringify({ html: document.documentElement.outerHTML, words: document.body?.innerText ?? '' }),
+};`;
+// A page of the site as it stands, for research: its markup and its words, in `.work/<id>/`.
+async function readWhole(id: string, address: string): Promise<number> {
+  const pkg = readPackage(id);
+  const [got] = await lookAt(pkg, [{ name: 'read', address }], WHOLE);
+  if (!got?.html) { console.log(`NOTHING SEEN  the page at ${address} didn't open. It answered ${got?.met ?? 'nothing'}`); return 1; }
+  const file = join(ROOT, '.work', id, `read-${createHash('sha256').update(address).digest('hex').slice(0, 8)}`);
+  mkdirSync(join(ROOT, '.work', id), { recursive: true });
+  const { html, words } = JSON.parse(got.html) as { html: string; words: string };
+  writeFileSync(`${file}.html`, html);
+  writeFileSync(`${file}.txt`, `${got.title}\n${got.address}\n\n${words}\n`);
+  console.log(`read  ${got.address}: "${got.title}", ${words.length} characters of words\n      ${relative(ROOT, file)}.html\n      ${relative(ROOT, file)}.txt\n${spent(pkg.recordings)} of ${budget(pkg.recordings)} live requests used.`);
+  return 0;
+}
+
 async function released(ids: string[]): Promise<number> {
   const result = await release(ids.length ? ids : undefined);
   for (const line of result.released) console.log(`released  ${line}`);
@@ -250,6 +285,7 @@ try {
   else if (command === 'sign-out' && id) process.exitCode = await signedOut(id);
   else if (command === 'pass' && id) { const pkg = readPackage(id); await pass(pkg, rest[0] ?? pkg.manifest.home); console.log('The window was closed.'); }
   else if (command === 'look' && id) process.exitCode = await looked(id, rest[0], rest[1]);
+  else if (command === 'read' && id && rest[0]) process.exitCode = await readWhole(id, rest[0]);
   else if (command === 'spent' && id) console.log(`${spent(recordingsDir(id))} of ${budget(recordingsDir(id))} live requests used.`);
   else console.log(USAGE);
 } catch (thrown) {

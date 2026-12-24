@@ -1,6 +1,7 @@
 {
   "ref": "4398317",
   "title": "[Shamashiel] Gwynn Canari Accidental Livestream",
+  "description": "artist:\nhttps://twitter.com/shamashiel\nhttps://bsky.app/profile/shamashiel.bsky.social\nhttps://www.pixiv.net/en/users/60983473\nhttps://subscribestar.adult/shamashiel\nhttps://www.patreon.com/Shamashiel",
   "cover": "https://ehgt.org/w/02/870/06877-20zc1qkt.webp",
   "people": [
     {
@@ -100,12 +101,90 @@
     "pages": 18
   },
   "uploader": "a-nashei",
+  "pageHints": [
+    {
+      "width": 200,
+      "height": 139
+    },
+    {
+      "width": 200,
+      "height": 139
+    },
+    {
+      "width": 200,
+      "height": 139
+    },
+    {
+      "width": 200,
+      "height": 139
+    },
+    {
+      "width": 200,
+      "height": 139
+    },
+    {
+      "width": 200,
+      "height": 139
+    },
+    {
+      "width": 200,
+      "height": 139
+    },
+    {
+      "width": 200,
+      "height": 139
+    },
+    {
+      "width": 200,
+      "height": 139
+    },
+    {
+      "width": 200,
+      "height": 139
+    },
+    {
+      "width": 200,
+      "height": 139
+    },
+    {
+      "width": 200,
+      "height": 139
+    },
+    {
+      "width": 200,
+      "height": 139
+    },
+    {
+      "width": 200,
+      "height": 139
+    },
+    {
+      "width": 200,
+      "height": 139
+    },
+    {
+      "width": 200,
+      "height": 139
+    },
+    {
+      "width": 200,
+      "height": 139
+    },
+    {
+      "width": 200,
+      "height": 139
+    }
+  ],
   "thumbs": true,
+  "stats": {
+    "score": 4.4,
+    "votes": 43,
+    "favourites": 218
+  },
   "extra": {
     "gid": 4398317,
     "token": "6ee72704b5",
     "title": "[Shamashiel] Gwynn Canari Accidental Livestream",
-    "title_jpn": "",
     "category": "Western",
     "thumb": "https://ehgt.org/w/02/870/06877-20zc1qkt.webp",
     "uploader": "a-nashei",
@@ -115,7 +194,6 @@
     "expunged": false,
     "rating": "4.40",
     "torrentcount": "0",
-    "torrents": [],
     "tags": [
       "language:english",
       "parody:pokemon",
@@ -140,6 +218,81 @@
       "female:stockings",
       "other:uncensored"
     ],
-    "id": 4398317
+    "id": 4398317,
+    "comment": "artist:\nhttps://twitter.com/shamashiel\nhttps://bsky.app/profile/shamashiel.bsky.social\nhttps://www.pixiv.net/en/users/60983473\nhttps://subscribestar.adult/shamashiel\nhttps://www.patreon.com/Shamashiel",
+    "shapes": [
+      [
+        200,
+        139
+      ],
+      [
+        200,
+        139
+      ],
+      [
+        200,
+        139
+      ],
+      [
+        200,
+        139
+      ],
+      [
+        200,
+        139
+      ],
+      [
+        200,
+        139
+      ],
+      [
+        200,
+        139
+      ],
+      [
+        200,
+        139
+      ],
+      [
+        200,
+        139
+      ],
+      [
+        200,
+        139
+      ],
+      [
+        200,
+        139
+      ],
+      [
+        200,
+        139
+      ],
+      [
+        200,
+        139
+      ],
+      [
+        200,
+        139
+      ],
+      [
+        200,
+        139
+      ],
+      [
+        200,
+        139
+      ],
+      [
+        200,
+        139
+      ],
+      [
+        200,
+        139
+      ]
+    ]
   }
 }

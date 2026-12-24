@@ -50,10 +50,13 @@ interface Rates {
     limit of its own, is told from the page it hangs under. The pattern is a path from its first
     `/`, with holes as in `reads` ([package.md](package.md), Refs): a hole fits one segment, and a
     parameter it doesn't name is ignored.
+  - A pattern may name a parameter (`/search?q={q}`), and then fits only a request that has it. It can't name one that is
+    absent, so a search's later parts wait as its first does.
   - A request is held by the first bucket it fits, in the order written.
 - **Signed in, a site may allow more.** A sign-in that unlocks `limits` declares the pace and the
   buckets for then, in `auth` ([requests.md](requests.md), Accounts), on the same evidence.
-- **`shares`** names a budget several sources run on, for sites that share servers. Sources
+- **`shares`** names a budget several sources run on, for sites that share servers. The first of them names it, by the
+  software or company the servers are of, and the others repeat it. Sources
   with the same `shares` are one visitor: one pace (the slowest declared among them), one hold,
   one ban.
 - **`rates`** are what the library may do at most for this source, by job. Each has a default of
@@ -62,6 +65,9 @@ interface Rates {
   numbers in the manifest and never code, so one place sets them.
 - **`signs`** say what this site's throttle, ban and quota look like
   ([requests.md](requests.md)).
+
+A published limit is kept with a fifth to spare: a site counts arrivals, and requests sent exactly at the limit arrive
+closer than they left.
 
 Limits are never found by pushing a site until it refuses. They come from what the site
 publishes, from what an established client keeps to, or from the library's own traffic log of

@@ -1,0 +1,19 @@
+{
+  "call": "list",
+  "args": [
+    "latest",
+    null,
+    {
+      "filters": {
+        "hot": true
+      }
+    }
+  ],
+  "asks": [
+    "page-site-get-f6c44265"
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "gives": "latest-hot.answer.json"
+}

@@ -3,7 +3,7 @@
 // chapter list, and a chapter's page with its pictures' addresses. The site shows Cloudflare's check first, which a real
 // page of a browser passes by itself (the manifest's `site` page).
 import {
-  absolute, all, attr, chapterNumber, compact, defineSource, fail, filled, first, keptPage, mergePeople, parse, people, plain, seconds, status as statusOf, tag, text,
+  absolute, all, attr, chapterNumber, compact, count, defineSource, fail, filled, first, keptPage, mergePeople, parse, people, plain, seconds, status as statusOf, tag, text,
   type Category, type Chapter, type Derived, type How, type Item, type Json, type Part,
 } from '../../lib/index.ts';
 
@@ -42,6 +42,7 @@ interface Series {
   description?: string;
   year?: number;
   chapters?: number;       // how many chapters its page lists
+  similar?: { key: string; title?: string }[];   // the series its page says are like it
 }
 
 /** Its other names, from the one line the site writes them on: split at `/`, `;` and `|`, and at a comma where its title
@@ -71,6 +72,7 @@ function derivedOf(s: Series, key = str(s.key)): Derived {
     status: statusOf(s.status),
     years: s.year ? { start: s.year } : undefined,
     counts: s.chapters ? { chapters: s.chapters } : undefined,
+    related: (Array.isArray(s.similar) ? s.similar : []).filter((one) => isObj(one) && SLUG.test(String(one.key))).map((one) => compact({ ref: String(one.key), relation: 'similar' as const, title: text(one.title) })),
   });
 }
 const keptOf = (s: Series): Json => ({ kind: 'title', titleKey: s.key!, series: s as unknown as Json });
@@ -112,6 +114,24 @@ function description(doc: Document, key: string): string | undefined {
     said.push(el);
   }
   return said.map((p) => plain(p)).filter(Boolean).join('\n\n') || undefined;
+}
+
+/** The series its page says are like it: a heading among what the site writes round the summary, and a list under it. */
+function similarOf(doc: Document, key: string): Series['similar'] {
+  const heading = all(doc, '.description-summary h2').find((h) => /^similar /i.test(text(h.textContent) ?? '')), list = heading?.nextElementSibling;
+  return all(list?.tagName === 'OL' || list?.tagName === 'UL' ? list : undefined, 'a').flatMap((a) => {
+    const at = slugsOf(attr(a, 'href'))?.series;
+    return at && at !== key ? [compact({ key: at, title: text(a.textContent) })] : [];
+  });
+}
+
+/** What its readers make of a series, from its own page: its score and votes, its views ("5.6M"), and who bookmarked it. */
+function statsOf(doc: Document): Item['stats'] {
+  return compact({
+    score: Number(text(first(doc, '#averagerate')?.textContent)) || undefined, votes: count(text(first(doc, '#countrate')?.textContent)),
+    views: count(/([\d.,]+[KMB]?) views/i.exec(text(first(doc, '.post-content')?.textContent) ?? '')?.[1]),
+    favourites: count(/([\d.,]+[KMB]?) users? bookmarked/i.exec(text(first(doc, '.add-bookmark')?.textContent) ?? '')?.[1]),
+  });
 }
 
 function cardOf(el: Element): Item | undefined {
@@ -184,7 +204,7 @@ export default defineSource((h) => {
   };
 
   /** A series' page, at the slug the site has it at now, kept a while: its card, the series opened and a chapter's ask it once. */
-  const opened = keptPage(h, 't', async (asked: string): Promise<{ series: Series; chapters: Chapter[] }> => {
+  const opened = keptPage(h, 't', async (asked: string): Promise<{ series: Series; chapters: Chapter[]; stats: Item['stats'] }> => {
     const { at, doc } = await page(`${HOME}/webtoon/${await slugNow(asked)}/`), title = text(first(doc, '.post-title h1')?.textContent), slug = at?.series;
     await movedTo(asked, slug);
     if (!title || !slug) return fail('changed', 'a series has no title');
@@ -194,9 +214,9 @@ export default defineSource((h) => {
     const chapters = all(doc, 'li.wp-manga-chapter').map((row) => chapterOf(row, slug, slug, now)).filter((c): c is Chapter => c !== undefined).reverse();
     const series = compact<Series>({
       ...seriesOf(first(doc, '.profile-manga') ?? doc, slug, title), cover: absolute(attr(first(doc, 'meta[property="og:image"]'), 'content'), HOME),
-      description: description(doc, slug), chapters: chapters.length || undefined,
+      description: description(doc, slug), chapters: chapters.length || undefined, similar: similarOf(doc, slug),
     });
-    return { series, chapters };
+    return { series, chapters, stats: statsOf(doc) };
   });
 
   return {
@@ -206,10 +226,10 @@ export default defineSource((h) => {
     item: async (ref, kept) => {
       const asked = seriesIn(ref), saved = isObj(kept) ? str(kept.titleKey) : undefined;
       if (!SLUG.test(asked)) return fail('not-found', 'not a series\' slug');
-      const { series: said, chapters } = await opened(asked);
+      const { series: said, chapters, stats } = await opened(asked);
       // Its ref is the slug the site has it at now; a saved one keeps the slug it was saved under, its chapters' too.
       const slug = said.key!, key = saved && SLUG.test(saved) ? saved : slug, series = { ...said, key };
-      return compact<Item>({ ...derivedOf(series), chapters: chapters.map((c) => ({ ...c, ref: `${key}${c.ref.slice(slug.length)}` })), extra: keptOf(series) } as Item);
+      return compact<Item>({ ...derivedOf(series), stats, chapters: chapters.map((c) => ({ ...c, ref: `${key}${c.ref.slice(slug.length)}` })), extra: keptOf(series) } as Item);
     },
 
     // Its type (manhwa, manhua, manga), and how many chapters it really has, are on a series' own page alone.

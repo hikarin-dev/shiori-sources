@@ -20,6 +20,10 @@ const COUNTS = new Set(['comments', 'followers', 'readers', 'users']);
 const STAND_IN = /^(?:<[a-z]+(?:-\d+)?>|1000000\d\d)$/;
 const KEY = /"([A-Za-z_][A-Za-z0-9_-]{0,40})"\s*:\s*/g;
 const EMAIL = /[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.(?!(?:png|jpe?g|gif|webp|avif|svg|js|css)\b)[A-Za-z]{2,}/g;
+// In a page's markup: a comment, by an element's own number (`id="comment_123"`, `data-comment-id="123"`), and a member, by a
+// link to their page.
+const COMMENT = /<[a-z][^>]*\s(?:id|name|data-[a-z-]*comment[a-z-]*)="(?:[^"]*comment[^"\d]*)?\d{1,}"/gi;
+const MEMBER = /href="[^"]*\/(?:users?|profiles?|members?)\/[^"/?#{$][^"]*"/gi;
 const TEXT = /\.(?:json|html|xml|js|txt)$/;
 
 /** Whether the value written at `at` of `text` holds something: a text, a list or an object not empty, or a number. */
@@ -36,11 +40,16 @@ function holds(text: string, at: number, key: string): boolean {
 }
 
 /** What `text` says of people: each field found by its name, and `email`, with how many times. */
-export function peopleIn(text: string): Record<string, number> {
+export function peopleIn(text: string, markup = false): Record<string, number> {
   const found: Record<string, number> = {};
   for (const match of text.matchAll(KEY)) {
     const key = match[1]!.toLowerCase().replace(/[_-]/g, '');
     if ((NAMES.has(key) || IDS.has(key)) && holds(text, match.index + match[0].length, key)) found[match[1]!] = (found[match[1]!] ?? 0) + 1;
+  }
+  if (markup) {
+    const comments = (text.match(COMMENT) ?? []).filter((tag) => /comment/i.test(tag)).length, members = text.match(MEMBER)?.length ?? 0;
+    if (comments) found['a comment on the page'] = comments;
+    if (members) found['a link to a member'] = members;
   }
   const emails = text.match(EMAIL)?.length ?? 0;
   if (emails) found['an email address'] = (found['an email address'] ?? 0) + emails;
@@ -57,14 +66,15 @@ export function namingPeople(dir: string): { name: string; found: Record<string,
   return readdirSync(dir).sort().flatMap((file) => {
     const kind = /^(.+)\.(recording|exchange)\.json$/.exec(file);
     if (!kind) return [];
-    let text: string;
+    let text: string, markup = false;
     if (kind[2] === 'exchange') text = JSON.stringify((JSON.parse(readFileSync(join(dir, file), 'utf8')) as Exchange).answer);
     else {
       const body = (JSON.parse(readFileSync(join(dir, file), 'utf8')) as Recording).answer.body;
       if (!body || !TEXT.test(body) || !existsSync(join(dir, body))) return [];
       text = readFileSync(join(dir, body), 'utf8');
+      markup = body.endsWith('.html');
     }
-    const found = peopleIn(text);
+    const found = peopleIn(text, markup);
     return Object.keys(found).length ? [{ name: kind[1]!, found, hash: sha(text) }] : [];
   });
 }

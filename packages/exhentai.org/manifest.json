@@ -8,12 +8,23 @@
   "site": {
     "home": "https://exhentai.org",
     "api": "https://exhentai.org/api.php",
-    "originals": true
+    "originals": true,
+    "tops": "https://e-hentai.org"
   },
   "hosts": [
-    { "host": "exhentai.org", "session": true },
-    { "host": "s.exhentai.org", "session": true },
-    { "host": "forums.e-hentai.org", "session": true },
+    {
+      "host": "exhentai.org",
+      "session": true
+    },
+    {
+      "host": "s.exhentai.org",
+      "session": true
+    },
+    {
+      "host": "forums.e-hentai.org",
+      "session": true
+    },
+    "e-hentai.org",
     "ehgt.org",
     "*.hath.network:*"
   ],
@@ -22,24 +33,70 @@
       "match": "exhentai.org/api.php",
       "method": "POST",
       "interval": 1250,
-      "basis": { "from": "published", "url": "https://ehwiki.org/wiki/API" }
+      "basis": {
+        "from": "published",
+        "url": "https://ehwiki.org/wiki/API"
+      }
     }
   ],
   "signs": [
-    { "is": "sign-in", "on": ["forums.e-hentai.org"], "redirect": "https://exhentai.org/?poni=no" },
-    { "is": "sign-in", "on": ["exhentai.org"], "empty": true },
-    { "is": "banned", "text": "IP address has been temporarily banned" },
-    { "is": "quota", "text": "You have exceeded your image" },
-    { "is": "throttled", "on": ["exhentai.org"], "text": "You are opening", "wait": 60 },
-    { "is": "check", "on": ["exhentai.org"], "text": "Never Warn Me Again", "page": "{url}" },
-    { "is": "not-found", "text": "Key missing, or incorrect key provided" }
+    {
+      "is": "sign-in",
+      "on": [
+        "forums.e-hentai.org"
+      ],
+      "redirect": "https://exhentai.org/?poni=no"
+    },
+    {
+      "is": "sign-in",
+      "on": [
+        "exhentai.org"
+      ],
+      "empty": true
+    },
+    {
+      "is": "banned",
+      "text": "IP address has been temporarily banned"
+    },
+    {
+      "is": "quota",
+      "text": "You have exceeded your image"
+    },
+    {
+      "is": "throttled",
+      "on": [
+        "exhentai.org"
+      ],
+      "text": "You are opening",
+      "wait": 60
+    },
+    {
+      "is": "check",
+      "on": [
+        "exhentai.org"
+      ],
+      "text": "Never Warn Me Again",
+      "page": "{url}"
+    },
+    {
+      "is": "not-found",
+      "text": "Key missing, or incorrect key provided"
+    }
   ],
   "auth": {
     "kind": "cookies",
-    "unlocks": ["all"],
+    "unlocks": [
+      "all"
+    ],
     "page": "https://forums.e-hentai.org/index.php?act=Login&CODE=00",
-    "cookies": ["exhentai.org"],
-    "asks": ["ipb_member_id", "ipb_pass_hash", "igneous"]
+    "cookies": [
+      "exhentai.org"
+    ],
+    "asks": [
+      "ipb_member_id",
+      "ipb_pass_hash",
+      "igneous"
+    ]
   },
   "settings": [
     {
@@ -59,7 +116,9 @@
       "default": "resampled"
     }
   ],
-  "continuity": { "pageKey": "exhentai://{ref}/{n}.{ext}" },
+  "continuity": {
+    "pageKey": "exhentai://{ref}/{n}.{ext}"
+  },
   "na": {
     "S2.7": {
       "reason": "A source of works: a gallery is one work with its pages, never chapters or volumes.",
@@ -105,5 +164,25 @@
       "reason": "Today's galleries keep one form of ref only: the gallery's id (gid) as a string. No older form is found.",
       "evidence": ".work/compatibility.md (Lasting ref: \"No older forms found\")"
     }
-  }
+  },
+  "lists": [
+    "latest",
+    "popular",
+    {
+      "id": "popular-day",
+      "name": "Popular yesterday"
+    },
+    {
+      "id": "popular-month",
+      "name": "Popular this month"
+    },
+    {
+      "id": "popular-year",
+      "name": "Popular this year"
+    },
+    {
+      "id": "popular-all",
+      "name": "Popular of all time"
+    }
+  ]
 }

@@ -167,6 +167,36 @@
       "original": "ja",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "161405",
+          "url": "https://anilist.co/manga/161405"
+        },
+        {
+          "site": "BookWalker",
+          "id": "de246263d4-0741-4ef8-a213-4324c5ce2dee",
+          "url": "https://bookwalker.jp/de246263d4-0741-4ef8-a213-4324c5ce2dee"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "w4n7rch",
+          "url": "https://www.mangaupdates.com/series/w4n7rch"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/%E7%9F%B3%E3%83%8E%E6%A3%AE%E7%AB%A0%E5%A4%AA%E9%83%8E-ebook/dp/B00LC9YJTG/ref=monarch_sidesheet"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/251898/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "167581",
+          "url": "https://myanimelist.net/manga/167581"
+        }
       ]
     },
     {
@@ -273,7 +303,14 @@
       "years": {
         "start": 1979
       },
-      "original": "ja"
+      "original": "ja",
+      "links": [
+        {
+          "site": "MangaUpdates",
+          "id": "vhd3f7f",
+          "url": "https://www.mangaupdates.com/series/vhd3f7f"
+        }
+      ]
     },
     {
       "ref": "6d100d79-a084-4427-bf95-7fd5df20bbec",
@@ -315,7 +352,23 @@
       "years": {
         "start": 1985
       },
-      "original": "ja"
+      "original": "ja",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "162408",
+          "url": "https://anilist.co/manga/162408"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "3jzsghy",
+          "url": "https://www.mangaupdates.com/series/3jzsghy"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.hakusensha.co.jp/comicslist/40519/"
+        }
+      ]
     },
     {
       "ref": "beaf0940-0ab2-4b9f-9fdf-2636f8085b9e",
@@ -356,7 +409,13 @@
       "years": {
         "start": 2000
       },
-      "original": "ja"
+      "original": "ja",
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://randomhoohaas.flyingomelette.com/ai/scans/corocoro.html#spyro"
+        }
+      ]
     },
     {
       "ref": "95940960-764c-4e09-a294-e08d5dd2c386",
@@ -422,7 +481,24 @@
       "languages": [
         "en"
       ],
-      "direction": "vertical"
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "97835",
+          "url": "https://anilist.co/manga/97835"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "im-not-a-spy",
+          "url": "https://www.anime-planet.com/manga/im-not-a-spy"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "u8qxz5k",
+          "url": "https://www.mangaupdates.com/series/u8qxz5k"
+        }
+      ]
     },
     {
       "ref": "95fbe942-5e79-49dc-a4f0-7cd4547e0d3f",
@@ -470,6 +546,33 @@
       "original": "ja",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "91653",
+          "url": "https://anilist.co/manga/91653"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "ouji-ga-aishita-spy",
+          "url": "https://www.anime-planet.com/manga/ouji-ga-aishita-spy"
+        },
+        {
+          "site": "Kitsu",
+          "id": "25897",
+          "url": "https://kitsu.app/manga/25897"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "en7v1ao",
+          "url": "https://www.mangaupdates.com/series/en7v1ao"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "72645",
+          "url": "https://myanimelist.net/manga/72645"
+        }
       ],
       "related": [
         {
@@ -528,7 +631,23 @@
       "years": {
         "start": 2014
       },
-      "original": "ja"
+      "original": "ja",
+      "links": [
+        {
+          "site": "Anime-Planet",
+          "id": "spy-no-ie",
+          "url": "https://www.anime-planet.com/manga/spy-no-ie"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "9fl2l7p",
+          "url": "https://www.mangaupdates.com/series/9fl2l7p"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/-/en/dp/B074CGCGCV"
+        }
+      ]
     },
     {
       "ref": "c9179617-e493-463d-9672-c162bfacccbc",
@@ -621,7 +740,33 @@
         "fr",
         "id"
       ],
-      "direction": "vertical"
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "110849",
+          "url": "https://anilist.co/manga/110849"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "such-a-cute-spy",
+          "url": "https://www.anime-planet.com/manga/such-a-cute-spy"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54667",
+          "url": "https://kitsu.app/manga/54667"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "b2orr8k",
+          "url": "https://www.mangaupdates.com/series/b2orr8k"
+        },
+        {
+          "site": "Original",
+          "url": "https://global.toomics.com/en/webtoon/episode/toon/4863"
+        }
+      ]
     },
     {
       "ref": "ce5f34bf-385f-46f9-a04a-c3869715626d",
@@ -699,6 +844,37 @@
         "en",
         "ru"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "105918",
+          "url": "https://anilist.co/manga/105918"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "release-the-spyce-naisho-no-mission",
+          "url": "https://www.anime-planet.com/manga/release-the-spyce-naisho-no-mission"
+        },
+        {
+          "site": "Kitsu",
+          "id": "70858",
+          "url": "https://kitsu.app/manga/70858"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "73la6y7",
+          "url": "https://www.mangaupdates.com/series/73la6y7"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "112409",
+          "url": "https://myanimelist.net/manga/112409"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/contents/detail/KDCW_AM09200221010000_68/"
+        }
+      ],
       "related": [
         {
           "ref": "fdde691d-f8fe-494d-987e-9134cfdef314",
@@ -746,7 +922,19 @@
       "years": {
         "start": 2019
       },
-      "original": "ja"
+      "original": "ja",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "114455",
+          "url": "https://anilist.co/manga/114455"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "141646",
+          "url": "https://myanimelist.net/manga/141646"
+        }
+      ]
     },
     {
       "ref": "6b958848-c885-4735-9201-12ee77abcb3c",
@@ -893,6 +1081,54 @@
         "hi",
         "ne"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "108556",
+          "url": "https://anilist.co/manga/108556"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "spy-x-family",
+          "url": "https://www.anime-planet.com/manga/spy-x-family"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/206645",
+          "url": "https://bookwalker.jp/series/206645"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54448",
+          "url": "https://kitsu.app/manga/54448"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "v5is1fi",
+          "url": "https://www.mangaupdates.com/series/v5is1fi"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B07XTRK2SQ"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/549186/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "119161",
+          "url": "https://myanimelist.net/manga/119161"
+        },
+        {
+          "site": "Original",
+          "url": "https://shonenjumpplus.com/episode/10834108156648240735"
+        },
+        {
+          "site": "Official English",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100056"
+        }
+      ],
       "related": [
         {
           "ref": "004ae1de-8a05-494b-b8ff-2f3e0ef4ea89",
@@ -1009,7 +1245,19 @@
       "languages": [
         "en"
       ],
-      "direction": "vertical"
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "Anime-Planet",
+          "id": "dont-move-spy",
+          "url": "https://www.anime-planet.com/manga/dont-move-spy"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "sudekid",
+          "url": "https://www.mangaupdates.com/series/sudekid"
+        }
+      ]
     },
     {
       "ref": "32c1e682-99cb-4f4d-9d5e-bac5be8af962",
@@ -1089,6 +1337,37 @@
         "vi",
         "ar",
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "121646",
+          "url": "https://anilist.co/manga/121646"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "spy-no-tsuma",
+          "url": "https://www.anime-planet.com/manga/spy-no-tsuma"
+        },
+        {
+          "site": "Kitsu",
+          "id": "58917",
+          "url": "https://kitsu.app/manga/58917"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "cgi6vlz",
+          "url": "https://www.mangaupdates.com/series/cgi6vlz"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "134093",
+          "url": "https://myanimelist.net/manga/134093"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.milkywayediciones.com/products/la-mujer-del-espia-vol-1"
+        }
       ]
     },
     {
@@ -1182,6 +1461,37 @@
         "vi",
         "en"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "119746",
+          "url": "https://anilist.co/manga/119746"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "spy-classroom",
+          "url": "https://www.anime-planet.com/manga/spy-classroom"
+        },
+        {
+          "site": "Kitsu",
+          "id": "60138",
+          "url": "https://kitsu.app/manga/60138"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "z5yrvk6",
+          "url": "https://www.mangaupdates.com/series/z5yrvk6"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "125341",
+          "url": "https://myanimelist.net/manga/125341"
+        },
+        {
+          "site": "Official English",
+          "url": "https://yenpress.com/series/spy-classroom-manga"
+        }
+      ],
       "related": [
         {
           "ref": "c93bef69-d5ca-4df1-ae0f-b8bf1bce4c38",
@@ -1232,7 +1542,17 @@
       "years": {
         "start": 2020
       },
-      "original": "ja"
+      "original": "ja",
+      "links": [
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0B4SQ84NG?tag=kosho-22&linkCode=ogi&th=1&psc=1"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.corocoro.jp/title/359"
+        }
+      ]
     },
     {
       "ref": "a0e26e39-45ab-4f1c-95d8-fc2d3bcfd20c",
@@ -1282,6 +1602,32 @@
       "original": "ja",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "162957",
+          "url": "https://anilist.co/manga/162957"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "hiru-wa-baito-leader-yoru-wa-spy-no-oji-san-ga-jk-ni-utagawareru-hanashi",
+          "url": "https://www.anime-planet.com/manga/hiru-wa-baito-leader-yoru-wa-spy-no-oji-san-ga-jk-ni-utagawareru-hanashi"
+        },
+        {
+          "site": "Kitsu",
+          "id": "61587",
+          "url": "https://kitsu.app/manga/61587"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "t61guqr",
+          "url": "https://www.mangaupdates.com/series/t61guqr"
+        },
+        {
+          "site": "Original",
+          "url": "https://seiga.nicovideo.jp/comic/51518"
+        }
       ],
       "related": [
         {
@@ -1363,7 +1709,23 @@
       "languages": [
         "en"
       ],
-      "direction": "vertical"
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "141074",
+          "url": "https://anilist.co/manga/141074"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "hu91lae",
+          "url": "https://www.mangaupdates.com/series/hu91lae"
+        },
+        {
+          "site": "Original",
+          "url": "https://ac.qq.com/Comic/comicInfo/id/650619"
+        }
+      ]
     },
     {
       "ref": "76eb5273-5869-4f5a-8b43-853f55efd6cd",
@@ -1439,6 +1801,25 @@
       "languages": [
         "pt-BR",
         "tr"
+      ],
+      "links": [
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B095HKKYSR/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "119161",
+          "url": "https://myanimelist.net/manga/119161"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.shueisha.co.jp/books/search/search.html?seriesid=83706"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.viz.com/spy-x-family"
+        }
       ],
       "related": [
         {

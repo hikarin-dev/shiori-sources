@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://exhentai.org/?f_sto=on&f_sfl=on&f_sfu=on&f_sft=on&advsearch=1&next=1&seek=2024-06-01",
+    "headers": {
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://exhentai.org/?f_sto=on&f_sfl=on&f_sfu=on&f_sft=on&advsearch=1&next=1&seek=2024-06-01",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "41285"
+    },
+    "body": "get-exhentai-org-ae95df0e.html"
+  },
+  "at": "2026-12-24T21:30:22.835Z",
+  "signedIn": true
+}

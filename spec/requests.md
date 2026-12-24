@@ -106,6 +106,11 @@ warning before one item), `page` is `{url}`: the address of the answer that met 
 person passes it on that page itself. The pass the site gives is a cookie of that session, so the
 source's next requests carry it.
 
+Signs are read on each answer as it comes: on each step of a redirect before it's followed (`empty` holds for a
+redirect's own empty body, `redirect` for its whole address with its parameters), and on pages that hold what people wrote.
+So a sign's `text` is a whole sentence of the refusal, with its `status` or `on` where they're known: a word a reader could type
+in a comment would stop the source.
+
 - **S4.7** What a throttle, a ban, a used-up quota and a browser check look like on this site is
   declared in `signs`, wherever a reference or the site's own answers show it. A `check` sign
   names its `page` (an address on a declared host, or `{url}`), unless a site page earns the
@@ -167,6 +172,11 @@ There are three uses, and a page may have more than one:
   moment, and leads on), so it takes nothing of the host that a page doesn't. The page's `check`
   sign must hold for the page as it's shown as well as for the answer a request gets: a page is
   read by its title and the words it shows.
+
+**Which it is, only a person can see.** On the first check met, `seen.json` says what the owner saw of this site by hand; where it
+says nothing, the owner is asked whether the check clears in Shiori Desktop's window, before anything is built on it. A site
+in `seen.json` is built as it says (S4.7, S7.1). A page that earns the pass is one that itself shows the check, and
+stays at its address.
 
 **A page behind a check** says `check: true`: the site shows a check in it (a challenge before its
 own scripts give what it's asked for), and the page does its work only once that's passed, which
@@ -238,6 +248,11 @@ Points:
 - **S5.3** Every exchange with a site page is recorded, and the source's cases replay from them.
 - **S5.4** `page.ts` passes `live` against the real site.
 
+**A site that signs each request with a value its client changes** (a key good for a day) is the two together: the source
+carries the way (S5.2), and asks a site page for the value (`run`, `routes`), keeping it in `h.cache` for less than it
+lasts. Refused with an old one, it drops it, asks once more and tries once more. A value the site hands every visitor
+alike and retires by itself is no one's credential, so a recording may hold it. A key made for a person or an app never is.
+
 Nothing a source carries is ever run as the site sent it (S4.5): the source holds its own code.
 The lint lists what looks carried (long tables of constants, text that looks like a key, a use of
 `crypto.subtle`), so the report says what a change at the site would break. Nothing waits on it.
@@ -255,6 +270,8 @@ The lint lists what looks carried (long tables of constants, text that looks lik
 A picture's type is read from its bytes, never from its address or the header the site sent
 (L4.1). AVIF is stored as served.
 
+- **A quality its reader keeps in a cookie** is looked for elsewhere: a source sets no cookie. The download page, the
+  reader's own script or the API names both files.
 - **S6.4** Where the site gives its pictures in more than one quality (the file as uploaded and a lighter
   copy, in its reader, on a download page, in its API or to an account), the source offers them all by a
   setting `quality` of the kind `one`: an option each, the best first, its default the one the site's own
@@ -298,7 +315,7 @@ interface Auth {
 - A source with no `auth` has no sign-in.
 - **`cookies` is for a site whose own sign-in can't be passed in the window** (the owner, 2026-12-12
   and 2026-12-22):
-  its check loops or refuses there. The package's notes say what was seen. A sign-in is one kind:
+  its check loops or refuses there. `seen.json` says what was seen, and the package's notes. A sign-in is one kind:
   where the window works, it's `window`, with nothing beside it or after it, and a source goes
   back to `window` once the site's page can be passed there again.
   - **Where the source names its `page`, a browser opens it first:** Chrome, else Edge, started by

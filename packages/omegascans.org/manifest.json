@@ -32,7 +32,19 @@
   "lists": [
     "latest",
     "popular",
-    "new"
+    "new",
+    {
+      "id": "trending",
+      "name": "Trending today"
+    },
+    {
+      "id": "trending-week",
+      "name": "Trending this week"
+    },
+    {
+      "id": "official",
+      "name": "Official series"
+    }
   ],
   "search": {
     "tags": [
@@ -73,7 +85,8 @@
         "search",
         "latest",
         "popular",
-        "new"
+        "new",
+        "official"
       ],
       "options": [
         {
@@ -106,7 +119,8 @@
         "search",
         "latest",
         "popular",
-        "new"
+        "new",
+        "official"
       ],
       "options": [
         {
@@ -172,7 +186,9 @@
     "chapter.title",
     "chapter.posted",
     "chapter.lock",
-    "chapter.thumbnail"
+    "chapter.thumbnail",
+    "stats.votes",
+    "stats.favourites"
   ],
   "continuity": {
     "pageKey": "omegascans://{title}/{chapter}/{n}.{ext}"

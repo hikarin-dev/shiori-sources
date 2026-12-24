@@ -1,0 +1,25 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "filters": {
+        "before": "2024-06-01",
+        "torrent": true,
+        "any-language": true,
+        "any-uploader": true,
+        "any-tag": true
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-exhentai-org-ae95df0e",
+    "post-exhentai-org-api-php-22b2152c"
+  ],
+  "signedIn": true,
+  "gives": "search-back.answer.json"
+}

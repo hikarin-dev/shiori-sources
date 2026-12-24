@@ -1,0 +1,10 @@
+{
+  "call": "item",
+  "args": [
+    "ro8ro"
+  ],
+  "asks": [
+    "page-site-get-26279c8e"
+  ],
+  "gives": "item-strip.answer.json"
+}

@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://e-hentai.org/?f_search=gid%3A618395",
+    "headers": {
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://e-hentai.org/?f_search=gid%3A618395",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "9004"
+    },
+    "body": "get-e-hentai-org-913d83dc.html"
+  },
+  "at": "2026-12-24T21:25:03.437Z"
+}

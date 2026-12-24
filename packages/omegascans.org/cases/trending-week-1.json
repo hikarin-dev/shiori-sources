@@ -1,0 +1,11 @@
+{
+  "call": "list",
+  "args": [
+    "trending-week",
+    null
+  ],
+  "asks": [
+    "get-api-omegascans-org-trending-775d87ac"
+  ],
+  "gives": "trending-week-1.answer.json"
+}

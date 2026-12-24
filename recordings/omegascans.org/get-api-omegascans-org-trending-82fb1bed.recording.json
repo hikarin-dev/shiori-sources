@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://api.omegascans.org/trending?type=daily",
+    "headers": {
+      "referer": "https://omegascans.org/",
+      "origin": "https://omegascans.org"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://api.omegascans.org/trending?type=daily",
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "content-length": "5474"
+    },
+    "body": "get-api-omegascans-org-trending-82fb1bed.json"
+  },
+  "at": "2026-12-24T21:47:12.597Z"
+}

@@ -64,6 +64,33 @@
       "original": "ko",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "53740",
+          "url": "https://anilist.co/manga/53740"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "the-bullet-saint",
+          "url": "https://www.anime-planet.com/manga/the-bullet-saint"
+        },
+        {
+          "site": "Kitsu",
+          "id": "15540",
+          "url": "https://kitsu.app/manga/15540"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "sggdi9z",
+          "url": "https://www.mangaupdates.com/series/sggdi9z"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "23740",
+          "url": "https://myanimelist.net/manga/23740"
+        }
       ]
     },
     {
@@ -125,6 +152,37 @@
         "pl",
         "de",
         "es"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "45578",
+          "url": "https://anilist.co/manga/45578"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "ge-good-ending",
+          "url": "https://www.anime-planet.com/manga/ge-good-ending"
+        },
+        {
+          "site": "Kitsu",
+          "id": "1261",
+          "url": "https://kitsu.app/manga/1261"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "qgcmbjz",
+          "url": "https://www.mangaupdates.com/series/qgcmbjz"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "15578",
+          "url": "https://myanimelist.net/manga/15578"
+        },
+        {
+          "site": "Official English",
+          "url": "https://kmanga.kodansha.com/title/10085"
+        }
       ]
     },
     {
@@ -202,7 +260,24 @@
         "pl",
         "pt-BR"
       ],
-      "direction": "vertical"
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "86706",
+          "url": "https://anilist.co/manga/86706"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "zusun",
+          "url": "https://www.anime-planet.com/manga/zusun"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "822kom3",
+          "url": "https://www.mangaupdates.com/series/822kom3"
+        }
+      ]
     },
     {
       "ref": "1e47b2c7-0ff0-4bf8-b2cd-f01bdca0c3c4",
@@ -296,7 +371,33 @@
         "tr",
         "es"
       ],
-      "direction": "vertical"
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "85172",
+          "url": "https://anilist.co/manga/85172"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "green-boy-shouting-to-you",
+          "url": "https://www.anime-planet.com/manga/green-boy-shouting-to-you"
+        },
+        {
+          "site": "Kitsu",
+          "id": "57835",
+          "url": "https://kitsu.app/manga/57835"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "9q5x0gk",
+          "url": "https://www.mangaupdates.com/series/9q5x0gk"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic.naver.com/webtoon/list?titleId=226807"
+        }
+      ]
     },
     {
       "ref": "472b3a3d-fe51-4018-bfce-39dfcc4d5e95",
@@ -362,7 +463,33 @@
         "pl",
         "en"
       ],
-      "direction": "vertical"
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "105349",
+          "url": "https://anilist.co/manga/105349"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "thesis",
+          "url": "https://www.anime-planet.com/manga/thesis"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54674",
+          "url": "https://kitsu.app/manga/54674"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "hxk9pli",
+          "url": "https://www.mangaupdates.com/series/hxk9pli"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic.naver.com/webtoon/list.nhn?titleId=226806"
+        }
+      ]
     },
     {
       "ref": "a037e450-6537-4725-aa7b-189fb2586e09",
@@ -510,6 +637,33 @@
       "original": "ko",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "45286",
+          "url": "https://anilist.co/manga/45286"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "apple-anthology",
+          "url": "https://www.anime-planet.com/manga/apple-anthology"
+        },
+        {
+          "site": "Kitsu",
+          "id": "640",
+          "url": "https://kitsu.app/manga/640"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "zt5gspn",
+          "url": "https://www.mangaupdates.com/series/zt5gspn"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "15286",
+          "url": "https://myanimelist.net/manga/15286"
+        }
       ]
     },
     {
@@ -560,7 +714,24 @@
       "languages": [
         "en"
       ],
-      "direction": "vertical"
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "99584",
+          "url": "https://anilist.co/manga/99584"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "banquet-box",
+          "url": "https://www.anime-planet.com/manga/banquet-box"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "tmxzocf",
+          "url": "https://www.mangaupdates.com/series/tmxzocf"
+        }
+      ]
     },
     {
       "ref": "bf92ebc9-946d-4fff-ad58-48d68957b2da",
@@ -625,6 +796,33 @@
         "pl",
         "ru",
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "43352",
+          "url": "https://anilist.co/manga/43352"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "hanbun-no-tsuki-ga-noboru-sora",
+          "url": "https://www.anime-planet.com/manga/hanbun-no-tsuki-ga-noboru-sora"
+        },
+        {
+          "site": "Kitsu",
+          "id": "24001",
+          "url": "https://kitsu.app/manga/24001"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "neps65o",
+          "url": "https://www.mangaupdates.com/series/neps65o"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "13352",
+          "url": "https://myanimelist.net/manga/13352"
+        }
       ]
     },
     {
@@ -724,7 +922,33 @@
         "en",
         "pt-BR"
       ],
-      "direction": "vertical"
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "112244",
+          "url": "https://anilist.co/manga/112244"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "be-heun",
+          "url": "https://www.anime-planet.com/manga/be-heun"
+        },
+        {
+          "site": "Kitsu",
+          "id": "38821",
+          "url": "https://kitsu.app/manga/38821"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "5fulvbd",
+          "url": "https://www.mangaupdates.com/series/5fulvbd"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic.naver.com/webtoon/list.nhn?titleId=72497"
+        }
+      ]
     },
     {
       "ref": "a1d683e0-bc10-46d3-9d33-8f50b3b2b208",
@@ -821,6 +1045,37 @@
         "de",
         "en",
         "it"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "42586",
+          "url": "https://anilist.co/manga/42586"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "cage-of-eden",
+          "url": "https://www.anime-planet.com/manga/cage-of-eden"
+        },
+        {
+          "site": "Kitsu",
+          "id": "22939",
+          "url": "https://kitsu.app/manga/22939"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "ljiws7j",
+          "url": "https://www.mangaupdates.com/series/ljiws7j"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "12586",
+          "url": "https://myanimelist.net/manga/12586"
+        },
+        {
+          "site": "Official English",
+          "url": "https://kodansha.us/series/cage-of-eden/"
+        }
       ]
     },
     {
@@ -902,6 +1157,33 @@
         "pl",
         "pt-BR",
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "53058",
+          "url": "https://anilist.co/manga/53058"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "examurai",
+          "url": "https://www.anime-planet.com/manga/examurai"
+        },
+        {
+          "site": "Kitsu",
+          "id": "14373",
+          "url": "https://kitsu.app/manga/14373"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "hkn4lph",
+          "url": "https://www.mangaupdates.com/series/hkn4lph"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "23058",
+          "url": "https://myanimelist.net/manga/23058"
+        }
       ]
     },
     {
@@ -983,6 +1265,18 @@
         "zh-Hans",
         "pl",
         "ru"
+      ],
+      "links": [
+        {
+          "site": "BookWalker",
+          "id": "1",
+          "url": "https://bookwalker.jp/1"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "t8zu40m",
+          "url": "https://www.mangaupdates.com/series/t8zu40m"
+        }
       ],
       "related": [
         {
@@ -1107,6 +1401,33 @@
       "original": "ja",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "37999",
+          "url": "https://anilist.co/manga/37999"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "genpei-tenshou-emaki-azamaru",
+          "url": "https://www.anime-planet.com/manga/genpei-tenshou-emaki-azamaru"
+        },
+        {
+          "site": "Kitsu",
+          "id": "16344",
+          "url": "https://kitsu.app/manga/16344"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "yehw80e",
+          "url": "https://www.mangaupdates.com/series/yehw80e"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "7999",
+          "url": "https://myanimelist.net/manga/7999"
+        }
       ]
     },
     {
@@ -1174,6 +1495,33 @@
         "it",
         "uk",
         "pt-BR"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "50597",
+          "url": "https://anilist.co/manga/50597"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "zennou-no-noa-the-world-of-lostmemories",
+          "url": "https://www.anime-planet.com/manga/zennou-no-noa-the-world-of-lostmemories"
+        },
+        {
+          "site": "Kitsu",
+          "id": "9598",
+          "url": "https://kitsu.app/manga/9598"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "vt0az0g",
+          "url": "https://www.mangaupdates.com/series/vt0az0g"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "20597",
+          "url": "https://myanimelist.net/manga/20597"
+        }
       ]
     },
     {
@@ -1255,6 +1603,49 @@
         "vi",
         "fr",
         "id"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "34608",
+          "url": "https://anilist.co/manga/34608"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "broken-blade",
+          "url": "https://www.anime-planet.com/manga/broken-blade"
+        },
+        {
+          "site": "Kitsu",
+          "id": "9922",
+          "url": "https://kitsu.app/manga/9922"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "14ugy17",
+          "url": "https://www.mangaupdates.com/series/14ugy17"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B074CM5NYY"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2207123"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/129475"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "4608",
+          "url": "https://myanimelist.net/manga/4608"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-meteor.jp/breakblade/"
+        }
       ]
     },
     {
@@ -1324,6 +1715,33 @@
         "vi",
         "en",
         "de"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "31076",
+          "url": "https://anilist.co/manga/31076"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "ares",
+          "url": "https://www.anime-planet.com/manga/ares"
+        },
+        {
+          "site": "Kitsu",
+          "id": "2324",
+          "url": "https://kitsu.app/manga/2324"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "svna798",
+          "url": "https://www.mangaupdates.com/series/svna798"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "1076",
+          "url": "https://myanimelist.net/manga/1076"
+        }
       ]
     },
     {
@@ -1396,6 +1814,33 @@
         "ru",
         "pt-BR",
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "54607",
+          "url": "https://anilist.co/manga/54607"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "okujouhime",
+          "url": "https://www.anime-planet.com/manga/okujouhime"
+        },
+        {
+          "site": "Kitsu",
+          "id": "17061",
+          "url": "https://kitsu.app/manga/17061"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "ggb7bac",
+          "url": "https://www.mangaupdates.com/series/ggb7bac"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "24607",
+          "url": "https://myanimelist.net/manga/24607"
+        }
       ]
     },
     {
@@ -1462,6 +1907,28 @@
       "languages": [
         "en",
         "pl"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "30866",
+          "url": "https://anilist.co/manga/30866"
+        },
+        {
+          "site": "Kitsu",
+          "id": "1888",
+          "url": "https://kitsu.app/manga/1888"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "etfzahp",
+          "url": "https://www.mangaupdates.com/series/etfzahp"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "866",
+          "url": "https://myanimelist.net/manga/866"
+        }
       ]
     },
     {
@@ -1517,6 +1984,37 @@
         "en"
       ],
       "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "102049",
+          "url": "https://anilist.co/manga/102049"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "superior-day",
+          "url": "https://www.anime-planet.com/manga/superior-day"
+        },
+        {
+          "site": "Kitsu",
+          "id": "36022",
+          "url": "https://kitsu.app/manga/36022"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "4kgig72",
+          "url": "https://www.mangaupdates.com/series/4kgig72"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "148098",
+          "url": "https://myanimelist.net/manga/148098"
+        },
+        {
+          "site": "Original",
+          "url": "https://series.naver.com/comic/detail.series?productNo=1946893"
+        }
+      ],
       "related": [
         {
           "ref": "0eaad33d-0ef0-4ed6-b18f-156ef140ce55",
@@ -1594,6 +2092,33 @@
         "en",
         "pt-BR",
         "ru"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "49098",
+          "url": "https://anilist.co/manga/49098"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "ginen-shounen",
+          "url": "https://www.anime-planet.com/manga/ginen-shounen"
+        },
+        {
+          "site": "Kitsu",
+          "id": "7144",
+          "url": "https://kitsu.app/manga/7144"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "17amge3",
+          "url": "https://www.mangaupdates.com/series/17amge3"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "19098",
+          "url": "https://myanimelist.net/manga/19098"
+        }
       ]
     }
   ],

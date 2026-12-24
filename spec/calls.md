@@ -85,7 +85,9 @@ interface Match {
 
 Points:
 
-- **S3.1** At least one list. Its parts move on by `next`: no part repeats an item of an earlier
+- **S3.1** At least one list, and every list and ranking the site shows a visitor: its front page's parts, its menus', a "top"
+  page's, on whichever of its hosts, each window of time a list of its own. `options.json` (`listings`) names each, with
+  the source's list for it or why it's left out. Its parts move on by `next`: no part repeats an item of an earlier
   one, and the last answers `next: null`.
 - **S3.2** A ref a list or a search gives opens as an item.
 - **S3.3** Search, where the site has one.
@@ -96,6 +98,15 @@ Points:
   order and filter the site gives such a search. Where its API takes fewer than its own search page,
   the search reads the page. `options.json` lists what the site offers ([package.md](package.md)):
   each order and filter by its name there, with the manifest's id for it or why it's left out.
+  - **What the search box understands counts** (`words`): a word left out, an uploader, a field by its name. Most sites
+    have a help page for it. What a person would look for a control for is a filter: leaving tags out is a filter of the
+    kind `text` (`exclude`), its words by commas.
+  - **How the others combine** (all or any of the genres) is a filter of its own, a `toggle` that says the choice that isn't the
+    site's own; what is left out by a list of choices is a second filter of the kind `many` (`not-genre`).
+  - **A filter the site itself starts with** (a rating it hides until asked) isn't applied: the source starts with every title,
+    and the person chooses.
+  - **An account's own settings on the site** (categories it hides, a language it filters) change what the site answers.
+    Where the site lets a request lift them, a filter does.
 - **S3.5** Tags, people and a language in the search, where the site's search finds by them in
   its own request. A site that finds by a tag's id may first fetch its list of tags, once, and
   keep it (S4.6).
@@ -192,7 +203,8 @@ Points:
 
 - **S3.13** A call makes the requests its case lists and no other.
 - **S3.14** A call that can't answer throws an error with one of the codes
-  ([traffic.md](traffic.md), Errors). It never answers an empty or half-made value in an error's
+  ([traffic.md](traffic.md), Errors). A case may expect a title that isn't there or a sign-in that's lacking, never the
+  site turning the source away (a check, a throttle, a ban, a quota, no answer): that proves nothing was read. It never answers an empty or half-made value in an error's
   place.
 - **S3.15** Every call the source has answers against the real site, and its recordings still
   look like what the site answers.

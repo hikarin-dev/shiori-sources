@@ -48,5 +48,34 @@
     "key": {
       "left": "it gives out none"
     }
+  },
+  "listings": {
+    "Webtoons: Latest": "latest",
+    "Webtoons: Trending": "trending",
+    "Webtoons: New": "new",
+    "Webtoons: Most Views": "popular",
+    "Webtoons: Rating": "rated",
+    "Webtoons: A-Z": "title",
+    "Completed": {
+      "left": "the `status` filter's Completed, which every list takes"
+    },
+    "18+ Filter": {
+      "left": "the `content` filter, which every list takes"
+    },
+    "Bookmark, History": {
+      "left": "a member's own lists: no source has a person's own list yet"
+    }
+  },
+  "words": {
+    "left": "a WordPress search, which takes words alone: its Advanced page has a control for all the rest"
+  },
+  "reader": {
+    "Strip": "reader"
+  },
+  "fields": {
+    "original": "its page says a type (Manhwa, Manhua, Manga), and no language",
+    "updated": "its page dates its chapters, and says no time of its own",
+    "links, schedule": "its page has no row for either (its rows are read whole: see NOTES.md)",
+    "chapter.groups, chapter.volume, chapter.pages, chapter.thumbnail": "a chapter's row is its name and its date"
   }
 }

@@ -60,6 +60,28 @@
     "chapters": 327
   },
   "direction": "vertical",
+  "related": [
+    {
+      "ref": "a-hard-scrub-until-you-quiver",
+      "relation": "similar",
+      "title": "A Hard Scrub Until You Quiver"
+    },
+    {
+      "ref": "sticky-rangers",
+      "relation": "similar",
+      "title": "Sticky Rangers"
+    },
+    {
+      "ref": "the-delinquent-girls-training-begins",
+      "relation": "similar",
+      "title": "The Delinquent Girls’ Training Begins!"
+    },
+    {
+      "ref": "thanks-for-the-wonderful-stay-boss",
+      "relation": "similar",
+      "title": "Thanks for the Wonderful Stay, Boss"
+    }
+  ],
   "chapters": [
     {
       "ref": "secret-class~chapter-1",
@@ -1698,6 +1720,12 @@
       "posted": 1797638400
     }
   ],
+  "stats": {
+    "score": 4.1,
+    "votes": 3654,
+    "favourites": 18000,
+    "views": 45400000
+  },
   "extra": {
     "kind": "title",
     "titleKey": "secret-class",
@@ -1724,7 +1752,25 @@
       "year": 2019,
       "cover": "https://www.toongod.org/wp-content/uploads/2020/09/Secret-Class-manhwa-free.jpg",
       "description": "Dae Ho, who became an orphan at the age of 13, was adopted by his father’s friend. However, Dae Ho in adulthood knew nothing about the relationship between men and women. Aunt and sisters decided to give pure Dae Ho a secret class… This story is about a wife of two cheating on her husband with whom she has two daughters and a boy they took in.",
-      "chapters": 327
+      "chapters": 327,
+      "similar": [
+        {
+          "key": "a-hard-scrub-until-you-quiver",
+          "title": "A Hard Scrub Until You Quiver"
+        },
+        {
+          "key": "sticky-rangers",
+          "title": "Sticky Rangers"
+        },
+        {
+          "key": "the-delinquent-girls-training-begins",
+          "title": "The Delinquent Girls’ Training Begins!"
+        },
+        {
+          "key": "thanks-for-the-wonderful-stay-boss",
+          "title": "Thanks for the Wonderful Stay, Boss"
+        }
+      ]
     }
   }
 }

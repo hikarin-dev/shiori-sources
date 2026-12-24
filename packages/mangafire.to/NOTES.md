@@ -134,3 +134,7 @@ source gives the same refs, character for character.
   or a 403 with a page of HTML, is the `check` error, naming the site's front page, where the person passes it; a
   429 is `throttled`. The source reads the rest itself: a 404 is `not-found`, anything else outside 2xx
   `unavailable`.
+- **Its front page's rankings** ("Most Recent Popular", "Most Follows, New Comics", each by day, week and month) are `/titles/top`, one part
+  each, which takes no words. Its Browse page has a "Hot" switch, which its lists and searches take (`hot`).
+- **Titles like another** cost a request of their own per title, and the library doesn't show them: left out (2026-12-25).
+- **Read top to bottom** where the site's own formats say "Long Strip".

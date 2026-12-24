@@ -7,6 +7,9 @@
 // left as it was, and the run says so. Where a site's answer truly is what the source can't read, its author
 // writes `throws` by hand.
 //
+// Nor does it make the site turning the source away the answer: a check, a throttle, a ban, a used-up quota or no answer
+// leaves the case as it was, and so does a sign-in asked of a case that runs signed in.
+//
 // A case that runs signed in (`signedIn`) is recorded only once the owner has signed in, and its recordings say so.
 // A run that has one first asks the package's signed-in `account` case afresh, so the recorder learns whose account it
 // is and writes what is the owner's as its stand-ins, as a token is, wherever the run meets it (runner/personal.ts): no
@@ -15,6 +18,7 @@ import { join } from 'node:path';
 import { manifestFaults } from './host.ts';
 import { develop, type Start } from './runner/start.ts';
 import type { Ran, Result } from './runner/shapes.ts';
+import { REFUSED } from './checks.ts';
 import { writeAnswer, writeCase, type Package } from './store.ts';
 
 /** Whether a failure is the source's own: `changed`, with no status of a site's answer behind it. */
@@ -35,6 +39,7 @@ export async function record(pkg: Package, names: string[], o: Start = {}): Prom
     const c = cases.find((one) => one.name === ran.name)!;
     const { gives: _gives, throws: _throws, ...kept } = c;
     if (ran.error && ownFault(ran.error)) unwritten.push({ name: ran.name, why: `the source failed in its own code, not on a site's answer: ${ran.error.message}` });
+    else if (ran.error && (REFUSED.includes(ran.error.code) || (ran.error.code === 'sign-in' && c.signedIn))) unwritten.push({ name: ran.name, why: `the site turned the source away ("${ran.error.code}"), which no case expects: ${ran.error.message}` });
     else if (ran.error) writeCase(dir, { ...kept, asks: ran.asks, throws: ran.error.code });
     else {
       writeAnswer(dir, `${ran.name}.answer.json`, ran.value ?? null);

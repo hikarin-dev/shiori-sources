@@ -152,6 +152,18 @@
       "languages": [
         "en"
       ],
+      "links": [
+        {
+          "site": "MangaUpdates",
+          "id": "rziyxaa",
+          "url": "https://www.mangaupdates.com/series/rziyxaa"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "101803",
+          "url": "https://myanimelist.net/manga/101803"
+        }
+      ],
       "related": [
         {
           "ref": "94f85fd7-e6cf-498c-844d-3fbd55a81331",
@@ -213,6 +225,33 @@
       "original": "ja",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "86466",
+          "url": "https://anilist.co/manga/86466"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "hana-wa-nisemono",
+          "url": "https://www.anime-planet.com/manga/hana-wa-nisemono"
+        },
+        {
+          "site": "Kitsu",
+          "id": "36764",
+          "url": "https://kitsu.app/manga/36764"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "vrhq815",
+          "url": "https://www.mangaupdates.com/series/vrhq815"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "92471",
+          "url": "https://myanimelist.net/manga/92471"
+        }
       ]
     },
     {
@@ -260,6 +299,33 @@
       "original": "ja",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "104108",
+          "url": "https://anilist.co/manga/104108"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "seaside-return",
+          "url": "https://www.anime-planet.com/manga/seaside-return"
+        },
+        {
+          "site": "Kitsu",
+          "id": "38874",
+          "url": "https://kitsu.app/manga/38874"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "l3g3mlj",
+          "url": "https://www.mangaupdates.com/series/l3g3mlj"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "109424",
+          "url": "https://myanimelist.net/manga/109424"
+        }
       ]
     },
     {
@@ -310,6 +376,33 @@
       "languages": [
         "en",
         "tr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "110068",
+          "url": "https://anilist.co/manga/110068"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "ashita-mo-sekai-wa-itsumo-doori",
+          "url": "https://www.anime-planet.com/manga/ashita-mo-sekai-wa-itsumo-doori"
+        },
+        {
+          "site": "Kitsu",
+          "id": "48292",
+          "url": "https://kitsu.app/manga/48292"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "u94id3j",
+          "url": "https://www.mangaupdates.com/series/u94id3j"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "105470",
+          "url": "https://myanimelist.net/manga/105470"
+        }
       ]
     },
     {
@@ -359,6 +452,33 @@
       "original": "ja",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "46698",
+          "url": "https://anilist.co/manga/46698"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "shirube-no-michi",
+          "url": "https://www.anime-planet.com/manga/shirube-no-michi"
+        },
+        {
+          "site": "Kitsu",
+          "id": "3348",
+          "url": "https://kitsu.app/manga/3348"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "g9wz8ge",
+          "url": "https://www.mangaupdates.com/series/g9wz8ge"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "16698",
+          "url": "https://myanimelist.net/manga/16698"
+        }
       ]
     },
     {
@@ -413,6 +533,37 @@
       "original": "ja",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "97726",
+          "url": "https://anilist.co/manga/97726"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "inai-boku-wa-hotarumachi-ni-iru",
+          "url": "https://www.anime-planet.com/manga/inai-boku-wa-hotarumachi-ni-iru"
+        },
+        {
+          "site": "Kitsu",
+          "id": "40932",
+          "url": "https://kitsu.app/manga/40932"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "dixa2yr",
+          "url": "https://www.mangaupdates.com/series/dixa2yr"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "102438",
+          "url": "https://myanimelist.net/manga/102438"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic.pixiv.net/works/1257"
+        }
       ]
     },
     {
@@ -469,6 +620,33 @@
       "original": "ja",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "41995",
+          "url": "https://anilist.co/manga/41995"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "zion",
+          "url": "https://www.anime-planet.com/manga/zion"
+        },
+        {
+          "site": "Kitsu",
+          "id": "22188",
+          "url": "https://kitsu.app/manga/22188"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "wbq7pjs",
+          "url": "https://www.mangaupdates.com/series/wbq7pjs"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "11995",
+          "url": "https://myanimelist.net/manga/11995"
+        }
       ]
     },
     {
@@ -527,6 +705,33 @@
       "original": "ja",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "45917",
+          "url": "https://anilist.co/manga/45917"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "shikou-shounen",
+          "url": "https://www.anime-planet.com/manga/shikou-shounen"
+        },
+        {
+          "site": "Kitsu",
+          "id": "1870",
+          "url": "https://kitsu.app/manga/1870"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "xqf3497",
+          "url": "https://www.mangaupdates.com/series/xqf3497"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "15917",
+          "url": "https://myanimelist.net/manga/15917"
+        }
       ]
     },
     {
@@ -579,6 +784,23 @@
       "original": "ja",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "155559",
+          "url": "https://anilist.co/manga/155559"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "amnesia-later-new-world",
+          "url": "https://www.anime-planet.com/manga/amnesia-later-new-world"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "nusb49r",
+          "url": "https://www.mangaupdates.com/series/nusb49r"
+        }
       ],
       "related": [
         {
@@ -647,6 +869,37 @@
       "original": "ja",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "95324",
+          "url": "https://anilist.co/manga/95324"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "c-sword-and-cornett-appendix",
+          "url": "https://www.anime-planet.com/manga/c-sword-and-cornett-appendix"
+        },
+        {
+          "site": "Kitsu",
+          "id": "36074",
+          "url": "https://kitsu.app/manga/36074"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "zk5c3vo",
+          "url": "https://www.mangaupdates.com/series/zk5c3vo"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "90565",
+          "url": "https://myanimelist.net/manga/90565"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic.pixiv.net/works/567"
+        }
       ],
       "related": [
         {
@@ -721,7 +974,24 @@
       "languages": [
         "en"
       ],
-      "direction": "vertical"
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "Anime-Planet",
+          "id": "a-fish-came",
+          "url": "https://www.anime-planet.com/manga/a-fish-came"
+        },
+        {
+          "site": "Kitsu",
+          "id": "39300",
+          "url": "https://kitsu.app/manga/39300"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "5xk4t38",
+          "url": "https://www.mangaupdates.com/series/5xk4t38"
+        }
+      ]
     },
     {
       "ref": "171fec2d-2b47-4871-b90a-b2644995dedb",
@@ -784,6 +1054,37 @@
       "original": "ja",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "34513",
+          "url": "https://anilist.co/manga/34513"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "barairo-my-honey",
+          "url": "https://www.anime-planet.com/manga/barairo-my-honey"
+        },
+        {
+          "site": "Kitsu",
+          "id": "9736",
+          "url": "https://kitsu.app/manga/9736"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "xw3ntzy",
+          "url": "https://www.mangaupdates.com/series/xw3ntzy"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "4513",
+          "url": "https://myanimelist.net/manga/4513"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.shogakukan.co.jp/books/volume/19149"
+        }
       ]
     },
     {
@@ -843,6 +1144,23 @@
       "original": "ja",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "110957",
+          "url": "https://anilist.co/manga/110957"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "erotic-fairy-tales-sweet-going-torn-between-two-lovers",
+          "url": "https://www.anime-planet.com/manga/erotic-fairy-tales-sweet-going-torn-between-two-lovers"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "otb4plq",
+          "url": "https://www.mangaupdates.com/series/otb4plq"
+        }
       ],
       "related": [
         {
@@ -917,6 +1235,33 @@
       "original": "ja",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "93840",
+          "url": "https://anilist.co/manga/93840"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "yuki-onna-gensou-michiyuki-hen",
+          "url": "https://www.anime-planet.com/manga/yuki-onna-gensou-michiyuki-hen"
+        },
+        {
+          "site": "Kitsu",
+          "id": "34480",
+          "url": "https://kitsu.app/manga/34480"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "v3x0a0r",
+          "url": "https://www.mangaupdates.com/series/v3x0a0r"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "86060",
+          "url": "https://myanimelist.net/manga/86060"
+        }
       ],
       "related": [
         {
@@ -1001,6 +1346,33 @@
       "original": "ja",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "42132",
+          "url": "https://anilist.co/manga/42132"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "absorb-ability",
+          "url": "https://www.anime-planet.com/manga/absorb-ability"
+        },
+        {
+          "site": "Kitsu",
+          "id": "22360",
+          "url": "https://kitsu.app/manga/22360"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "pzsel5q",
+          "url": "https://www.mangaupdates.com/series/pzsel5q"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "12132",
+          "url": "https://myanimelist.net/manga/12132"
+        }
       ]
     },
     {
@@ -1060,6 +1432,33 @@
       "original": "ja",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "104799",
+          "url": "https://anilist.co/manga/104799"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "sasagerareta-yoru-no-otome",
+          "url": "https://www.anime-planet.com/manga/sasagerareta-yoru-no-otome"
+        },
+        {
+          "site": "Kitsu",
+          "id": "26936",
+          "url": "https://kitsu.app/manga/26936"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "9k8z1ib",
+          "url": "https://www.mangaupdates.com/series/9k8z1ib"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "78761",
+          "url": "https://myanimelist.net/manga/78761"
+        }
       ]
     },
     {
@@ -1138,6 +1537,37 @@
       "languages": [
         "en"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "85631",
+          "url": "https://anilist.co/manga/85631"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "battle-rabbits",
+          "url": "https://www.anime-planet.com/manga/battle-rabbits"
+        },
+        {
+          "site": "Kitsu",
+          "id": "33032",
+          "url": "https://kitsu.app/manga/33032"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "hlxclxw",
+          "url": "https://www.mangaupdates.com/series/hlxclxw"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "80715",
+          "url": "https://myanimelist.net/manga/80715"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic.pixiv.net/works/1252"
+        }
+      ],
       "related": [
         {
           "ref": "16fea29f-2511-47e0-bdc5-cf73e08c7143",
@@ -1205,6 +1635,33 @@
       "original": "ja",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "32847",
+          "url": "https://anilist.co/manga/32847"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "real-love",
+          "url": "https://www.anime-planet.com/manga/real-love"
+        },
+        {
+          "site": "Kitsu",
+          "id": "6017",
+          "url": "https://kitsu.app/manga/6017"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "r2e2xt4",
+          "url": "https://www.mangaupdates.com/series/r2e2xt4"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "2847",
+          "url": "https://myanimelist.net/manga/2847"
+        }
       ]
     },
     {
@@ -1253,6 +1710,33 @@
       "original": "ja",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "37340",
+          "url": "https://anilist.co/manga/37340"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "mato-chan",
+          "url": "https://www.anime-planet.com/manga/mato-chan"
+        },
+        {
+          "site": "Kitsu",
+          "id": "15113",
+          "url": "https://kitsu.app/manga/15113"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "9j2wn2y",
+          "url": "https://www.mangaupdates.com/series/9j2wn2y"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "7340",
+          "url": "https://myanimelist.net/manga/7340"
+        }
       ],
       "related": [
         {
@@ -1321,6 +1805,37 @@
       "original": "ja",
       "languages": [
         "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "85581",
+          "url": "https://anilist.co/manga/85581"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "saihate-no-ao",
+          "url": "https://www.anime-planet.com/manga/saihate-no-ao"
+        },
+        {
+          "site": "Kitsu",
+          "id": "25914",
+          "url": "https://kitsu.app/manga/25914"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "44cwz9w",
+          "url": "https://www.mangaupdates.com/series/44cwz9w"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "72261",
+          "url": "https://myanimelist.net/manga/72261"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic.pixiv.net/works/1326"
+        }
       ]
     }
   ],

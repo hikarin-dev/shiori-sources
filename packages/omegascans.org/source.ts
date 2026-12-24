@@ -15,7 +15,9 @@ const ORDERS: Record<string, [string, 'asc' | 'desc']> = {
   popular: ['total_views', 'desc'], latest: ['latest', 'desc'], new: ['created_at', 'desc'], title: ['title', 'asc'],
   'popular-last': ['total_views', 'asc'], 'latest-last': ['latest', 'asc'], 'new-last': ['created_at', 'asc'], 'title-desc': ['title', 'desc'],
 };
-const LISTS = new Set(['latest', 'popular', 'new']);
+const LISTS = new Set(['latest', 'popular', 'new', 'official']);
+// The front page's trending series, by the lists' ids: the API's `type`.
+const TRENDING: Record<string, string> = { trending: 'daily', 'trending-week': 'weekly' };
 // The `status` filter's options, as the site's own values.
 const STATUSES: Record<string, string> = { ongoing: 'Ongoing', hiatus: 'Hiatus', dropped: 'Dropped', completed: 'Completed' };
 // The tags the site's own comics page filters by (its `/tags`), by the manifest's id for each: the name in lower case.
@@ -128,11 +130,17 @@ function itemOf(s: Series): Item {
   return item.ref && item.title ? { ...item, extra: keptOf(s) } as Item : fail('changed', 'a series has no slug or no title');
 }
 
+/** What its readers make of a series: the API's own numbers, a list's entry saying fewer. */
+function statsOf(s: unknown): Item['stats'] {
+  const { rating, ratings_count: votes, total_views: views, meta } = isObj(s) ? s : {};
+  return compact({ score: num(rating) || undefined, votes: num(votes) || undefined, views: num(views) || undefined, favourites: isObj(meta) ? num(meta.who_bookmarked_count) || undefined : undefined });
+}
+
 /** A card, from what a list gives of a series. */
 function cardOf(s: unknown): Item {
   if (!isObj(s)) return fail('changed', 'a series isn\'t as expected');
   const { extra: _, ...item } = itemOf(seriesOf(s));
-  return compact<Item>({ ...item, stats: compact({ score: num(s.rating) || undefined, views: num(s.total_views) || undefined }) });
+  return compact<Item>({ ...item, stats: statsOf(s) });
 }
 
 // ── A chapter ──
@@ -186,6 +194,8 @@ export default defineSource((h) => {
 
   /** One part of the site's list of comics: the words, the filters and tags chosen, and an order. */
   const browse = async (query: string, how: How | undefined, kind: string | undefined, next: Json): Promise<Part<Item>> => {
+    // (The official series are the newest first, of its partners' alone.)
+    const official = kind === 'official';
     const page = typeof next === 'number' ? next : 1;
     const tags = new Set<number>();
     for (const value of asList(how?.filters?.genre)) {
@@ -199,7 +209,7 @@ export default defineSource((h) => {
       tags.add(id);
     }
     const chosen = how?.filters?.status;
-    const [orderBy, order] = ORDERS[how?.sort && ORDERS[how.sort] ? how.sort : kind ?? 'popular']!;
+    const [orderBy, order] = ORDERS[how?.sort && ORDERS[how.sort] ? how.sort : official ? 'latest' : kind ?? 'popular']!;
     const q = new URLSearchParams({
       query_string: text(query) ?? '',
       status: typeof chosen === 'string' && STATUSES[chosen] ? STATUSES[chosen] : 'All',
@@ -211,6 +221,7 @@ export default defineSource((h) => {
       tags_ids: `[${[...tags].join(',')}]`,
       adult: 'true',
     });
+    if (official) q.set('partner', 'true');
     const body = await json(`${API}/query?${q}`);
     if (!isObj(body) || !Array.isArray(body.data)) return fail('changed', 'a list has no data');
     const meta = isObj(body.meta) ? body.meta : {};
@@ -218,9 +229,17 @@ export default defineSource((h) => {
     return { items: body.data.map(cardOf), next: last !== undefined && current < last && body.data.length ? current + 1 : null };
   };
 
-  const series = async (slug: string): Promise<Series> => {
+  /** The front page's trending series, a day's or a week's: one part, novels among them, which aren't pictures. */
+  const trending = async (type: string): Promise<Part<Item>> => {
+    const body = await json(`${API}/trending?type=${type}`), all = Array.isArray(body) ? body : isObj(body) ? body.data : null;
+    if (!Array.isArray(all)) return fail('changed', 'the trending list isn\'t a list');
+    return { items: all.filter((s) => isObj(s) && s.series_type !== 'Novel').map(cardOf), next: null };
+  };
+
+  const series = async (slug: string): Promise<{ kept: Series; stats: Item['stats'] }> => {
     if (!SLUG.test(slug)) return fail('not-found', 'not a series\' slug');
-    return seriesOf(await json(`${API}/series/${slug}`));
+    const said = await json(`${API}/series/${slug}`);
+    return { kept: seriesOf(said), stats: statsOf(said) };
   };
 
   /** The series a ref and what was kept name: the slug kept first, as today's galleries rebuild their ref from it. */
@@ -230,23 +249,23 @@ export default defineSource((h) => {
   };
 
   return {
-    list: async (kind, next, how?: How) => (LISTS.has(kind) ? browse('', how, kind, next) : fail('changed', `there is no list "${kind}"`)),
+    list: async (kind, next, how?: How) => (TRENDING[kind] ? trending(TRENDING[kind]) : LISTS.has(kind) ? browse('', how, kind, next) : fail('changed', `there is no list "${kind}"`)),
     search: async (query, next, how?: How) => browse(query, how, undefined, next),
 
     // A list names no series' tags or people: each card's own series is asked.
     detailsOf: (cards) => filled(cards, async ({ ref }) => {
-      const { people, tags } = derivedOf(await series(ref));
+      const { people, tags } = derivedOf((await series(ref)).kept);
       return compact({ people, tags });
     }),
 
-    item: async (ref, kept) => itemOf(await series(slugOf(ref, kept))),
+    item: async (ref, kept) => { const { kept: said, stats } = await series(slugOf(ref, kept)); return compact<Item>({ ...itemOf(said), stats }); },
 
     chapters: async (ref, next, kept): Promise<Part<Chapter>> => {
       const slug = slugOf(ref, kept);
       // The API's id of the series, as what was kept holds it (today's galleries too), else asked.
       const k = isObj(kept) && isObj(kept.series) ? kept.series : {};
       const id = str(k.key) === slug || !str(k.key) ? num(k.id) : undefined;
-      const seriesId = id ?? (await series(slug)).id;
+      const seriesId = id ?? (await series(slug)).kept.id;
       if (seriesId === undefined) return fail('changed', 'a series has no id');
       const page = typeof next === 'number' ? next : 1;
       const body = await json(`${API}/chapter/query?${new URLSearchParams({ page: String(page), perPage: String(ROSTER_SIZE), series_id: String(seriesId) })}`);

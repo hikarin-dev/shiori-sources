@@ -145,7 +145,16 @@
   ],
   "lists": [
     "latest",
-    "popular"
+    "popular",
+    {
+      "id": "popular-new",
+      "name": "Popular new titles"
+    },
+    {
+      "id": "rated",
+      "name": "Highest rated"
+    },
+    "new"
   ],
   "search": {
     "tags": [
@@ -382,7 +391,8 @@
     "chapter.groups",
     "chapter.language",
     "chapter.pages",
-    "chapter.lock"
+    "chapter.lock",
+    "links"
   ],
   "settings": [
     {

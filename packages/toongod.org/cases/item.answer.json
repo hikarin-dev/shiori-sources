@@ -48,6 +48,28 @@
     "chapters": 201
   },
   "direction": "vertical",
+  "related": [
+    {
+      "ref": "the-milfs-in-the-complex",
+      "relation": "similar",
+      "title": "The MILFs in the Complex"
+    },
+    {
+      "ref": "haero",
+      "relation": "similar",
+      "title": "Haero"
+    },
+    {
+      "ref": "the-ace-of-the-physical-education-department",
+      "relation": "similar",
+      "title": "The Ace of the Physical Education Department"
+    },
+    {
+      "ref": "wag-the-dog",
+      "relation": "similar",
+      "title": "Wag the Dog"
+    }
+  ],
   "chapters": [
     {
       "ref": "infinite-mage~chapter-1",
@@ -1059,6 +1081,12 @@
       "posted": 1798044300
     }
   ],
+  "stats": {
+    "score": 4.5,
+    "votes": 476,
+    "favourites": 5100,
+    "views": 5600000
+  },
   "extra": {
     "kind": "title",
     "titleKey": "infinite-mage",
@@ -1084,7 +1112,25 @@
       "year": 2022,
       "cover": "https://www.toongod.org/wp-content/uploads/2022/12/Infinite-Mage.jpg",
       "description": "This is the tale of a boy dreaming about infinity as a human!\n\nFound abandoned in a stable, Shirone is the son of a hunter—and a peasant through and through.\nDespite hardships, he’s a genius that manages to learn to read by himself and becomes obsessed with it.\n\nBrimming with genius talent, he goes to the city with his father, where he learns about magic—\nbeginning his journey as an explosive rising star!",
-      "chapters": 201
+      "chapters": 201,
+      "similar": [
+        {
+          "key": "the-milfs-in-the-complex",
+          "title": "The MILFs in the Complex"
+        },
+        {
+          "key": "haero",
+          "title": "Haero"
+        },
+        {
+          "key": "the-ace-of-the-physical-education-department",
+          "title": "The Ace of the Physical Education Department"
+        },
+        {
+          "key": "wag-the-dog",
+          "title": "Wag the Dog"
+        }
+      ]
     }
   }
 }

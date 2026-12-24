@@ -103,10 +103,14 @@
       "category": "misc",
       "rating": "pornographic",
       "posted": 1796999326,
+      "language": "ja",
       "counts": {
         "pages": 282
       },
       "uploader": "rockmancomic",
+      "stats": {
+        "score": 4
+      },
       "extra": {
         "token": "db6b1b09dc"
       }
@@ -134,10 +138,14 @@
       "category": "misc",
       "rating": "pornographic",
       "posted": 1796976258,
+      "language": "ja",
       "counts": {
         "pages": 723
       },
       "uploader": "灌注红幻喵",
+      "stats": {
+        "score": 4.6
+      },
       "extra": {
         "token": "d26f5639ae"
       }
@@ -176,6 +184,9 @@
         "pages": 1104
       },
       "uploader": "youirsdfy",
+      "stats": {
+        "score": 4.5
+      },
       "extra": {
         "token": "ed05767e4e"
       }
@@ -261,7 +272,16 @@
       "counts": {
         "pages": 59
       },
+      "related": [
+        {
+          "ref": "4397660",
+          "relation": "older"
+        }
+      ],
       "uploader": "orzyn",
+      "stats": {
+        "score": 3.81
+      },
       "extra": {
         "token": "5eac55d119"
       }
@@ -526,6 +546,9 @@
         "pages": 81
       },
       "uploader": "MotherEmperor",
+      "stats": {
+        "score": 4.67
+      },
       "extra": {
         "token": "d7f7346ec8"
       }
@@ -584,6 +607,9 @@
         "pages": 159
       },
       "uploader": "yyyun",
+      "stats": {
+        "score": 3.91
+      },
       "extra": {
         "token": "922ee510c0"
       }
@@ -666,6 +692,9 @@
         "pages": 30
       },
       "uploader": "Akai Namida",
+      "stats": {
+        "score": 4.41
+      },
       "extra": {
         "token": "003344b251"
       }
@@ -804,6 +833,9 @@
         "pages": 1189
       },
       "uploader": "jommer",
+      "stats": {
+        "score": 4.86
+      },
       "extra": {
         "token": "172f4a1608"
       }
@@ -827,10 +859,14 @@
       "category": "misc",
       "rating": "pornographic",
       "posted": 1797026766,
+      "language": "ja",
       "counts": {
         "pages": 501
       },
       "uploader": "-Dist",
+      "stats": {
+        "score": 2
+      },
       "extra": {
         "token": "8d14db73e6"
       }
@@ -864,10 +900,14 @@
       "category": "cosplay",
       "rating": "pornographic",
       "posted": 1797037640,
+      "language": "ja",
       "counts": {
         "pages": 79
       },
       "uploader": "sthhvf",
+      "stats": {
+        "score": 4.86
+      },
       "extra": {
         "token": "0b60e64d85"
       }
@@ -998,6 +1038,9 @@
         "pages": 26
       },
       "uploader": "qW@qqq",
+      "stats": {
+        "score": 4.23
+      },
       "extra": {
         "token": "1f2c4c05d8"
       }
@@ -1058,6 +1101,9 @@
         "pages": 30
       },
       "uploader": "ntc98",
+      "stats": {
+        "score": 4.58
+      },
       "extra": {
         "token": "6f8e45a854"
       }
@@ -1152,6 +1198,9 @@
         "pages": 365
       },
       "uploader": "Altarf990",
+      "stats": {
+        "score": 4.38
+      },
       "extra": {
         "token": "8ef55d837e"
       }
@@ -1213,7 +1262,16 @@
       "counts": {
         "pages": 147
       },
+      "related": [
+        {
+          "ref": "4286579",
+          "relation": "older"
+        }
+      ],
       "uploader": "ghostlevi",
+      "stats": {
+        "score": 2.83
+      },
       "extra": {
         "token": "bf992660a6"
       }
@@ -1236,6 +1294,9 @@
         "pages": 97
       },
       "uploader": "ernie1234",
+      "stats": {
+        "score": 3.71
+      },
       "extra": {
         "token": "246d29d158"
       }
@@ -1300,6 +1361,9 @@
         "pages": 105
       },
       "uploader": "liliming6",
+      "stats": {
+        "score": 2.5
+      },
       "extra": {
         "token": "ea7d6c51d7"
       }
@@ -1398,6 +1462,9 @@
         "pages": 86
       },
       "uploader": "米凯拉的卫兵",
+      "stats": {
+        "score": 2.84
+      },
       "extra": {
         "token": "701b000fa5"
       }
@@ -1439,10 +1506,14 @@
       "category": "misc",
       "rating": "pornographic",
       "posted": 1797028869,
+      "language": "ja",
       "counts": {
         "pages": 272
       },
       "uploader": "Alcikovo",
+      "stats": {
+        "score": 4.18
+      },
       "extra": {
         "token": "1571e038a2"
       }
@@ -1481,6 +1552,9 @@
         "pages": 80
       },
       "uploader": "米凯拉的卫兵",
+      "stats": {
+        "score": 2.94
+      },
       "extra": {
         "token": "4ab629f5f1"
       }
@@ -1554,7 +1628,16 @@
       "counts": {
         "pages": 232
       },
+      "related": [
+        {
+          "ref": "4395380",
+          "relation": "older"
+        }
+      ],
       "uploader": "o1o585",
+      "stats": {
+        "score": 4.68
+      },
       "extra": {
         "token": "47889cdd8f"
       }
@@ -1661,6 +1744,9 @@
         "pages": 18
       },
       "uploader": "a-nashei",
+      "stats": {
+        "score": 4.4
+      },
       "extra": {
         "token": "6ee72704b5"
       }
@@ -1746,10 +1832,14 @@
       "category": "misc",
       "rating": "pornographic",
       "posted": 1796995461,
+      "language": "ja",
       "counts": {
         "pages": 522
       },
       "uploader": "yyzhex",
+      "stats": {
+        "score": 4.6
+      },
       "extra": {
         "token": "26c535c886"
       }
@@ -1783,7 +1873,16 @@
       "counts": {
         "pages": 80
       },
+      "related": [
+        {
+          "ref": "4397539",
+          "relation": "older"
+        }
+      ],
       "uploader": "o1o585",
+      "stats": {
+        "score": 2.63
+      },
       "extra": {
         "token": "b99e36d071"
       }
@@ -1849,10 +1948,14 @@
       "category": "cosplay",
       "rating": "pornographic",
       "posted": 1797003818,
+      "language": "ja",
       "counts": {
         "pages": 70
       },
       "uploader": "b217285",
+      "stats": {
+        "score": 4.81
+      },
       "extra": {
         "token": "100428bac3"
       }
@@ -1886,10 +1989,14 @@
       "category": "cosplay",
       "rating": "pornographic",
       "posted": 1797034867,
+      "language": "ja",
       "counts": {
         "pages": 18
       },
       "uploader": "b217285",
+      "stats": {
+        "score": 4.84
+      },
       "extra": {
         "token": "21aa585727"
       }
@@ -1913,10 +2020,14 @@
       "category": "misc",
       "rating": "pornographic",
       "posted": 1797028716,
+      "language": "ja",
       "counts": {
         "pages": 411
       },
       "uploader": "-Dist",
+      "stats": {
+        "score": 2.59
+      },
       "extra": {
         "token": "2460af3121"
       }
@@ -1942,10 +2053,14 @@
       "category": "misc",
       "rating": "pornographic",
       "posted": 1796995107,
+      "language": "ja",
       "counts": {
         "pages": 679
       },
       "uploader": "hxd1c0764",
+      "stats": {
+        "score": 1.83
+      },
       "extra": {
         "token": "a331368627"
       }
@@ -1996,6 +2111,9 @@
         "pages": 7
       },
       "uploader": "Monkey44",
+      "stats": {
+        "score": 3.91
+      },
       "extra": {
         "token": "2222b449b3"
       }
@@ -2074,6 +2192,9 @@
         "pages": 9
       },
       "uploader": "jommer",
+      "stats": {
+        "score": 2.94
+      },
       "extra": {
         "token": "22d73952db"
       }
@@ -2547,10 +2668,20 @@
       "category": "misc",
       "rating": "pornographic",
       "posted": 1797001082,
+      "language": "ja",
       "counts": {
         "pages": 1177
       },
+      "related": [
+        {
+          "ref": "4379277",
+          "relation": "older"
+        }
+      ],
       "uploader": "114514beastman",
+      "stats": {
+        "score": 4.85
+      },
       "extra": {
         "token": "e958a71303"
       }
@@ -2700,10 +2831,20 @@
       "category": "misc",
       "rating": "pornographic",
       "posted": 1797038301,
+      "language": "ja",
       "counts": {
         "pages": 929
       },
+      "related": [
+        {
+          "ref": "4393108",
+          "relation": "older"
+        }
+      ],
       "uploader": "asesino55544",
+      "stats": {
+        "score": 4.03
+      },
       "extra": {
         "token": "a73c2cbee2"
       }
@@ -2916,6 +3057,9 @@
         "pages": 42
       },
       "uploader": "vexling0",
+      "stats": {
+        "score": 4.52
+      },
       "extra": {
         "token": "f5b325e506"
       }
@@ -2965,10 +3109,14 @@
       "category": "artist cg",
       "rating": "pornographic",
       "posted": 1797037237,
+      "language": "ja",
       "counts": {
         "pages": 9
       },
       "uploader": "ninetydollardoujin",
+      "stats": {
+        "score": 1.5
+      },
       "extra": {
         "token": "8493ce86e3"
       }
@@ -3070,10 +3218,20 @@
       "category": "misc",
       "rating": "pornographic",
       "posted": 1796997530,
+      "language": "ja",
       "counts": {
         "pages": 346
       },
+      "related": [
+        {
+          "ref": "4396592",
+          "relation": "older"
+        }
+      ],
       "uploader": "sdsa123",
+      "stats": {
+        "score": 3.98
+      },
       "extra": {
         "token": "301c08a08b"
       }
@@ -3222,6 +3380,9 @@
         "pages": 85
       },
       "uploader": "C2707413730",
+      "stats": {
+        "score": 4.27
+      },
       "extra": {
         "token": "e137b291a3"
       }
@@ -3416,6 +3577,9 @@
         "pages": 578
       },
       "uploader": "jommer",
+      "stats": {
+        "score": 2.38
+      },
       "extra": {
         "token": "a1a3686f36"
       }
@@ -3494,6 +3658,9 @@
         "pages": 36
       },
       "uploader": "irodori还我本子",
+      "stats": {
+        "score": 4.5
+      },
       "extra": {
         "token": "748f325d27"
       }
@@ -3532,6 +3699,9 @@
         "pages": 28
       },
       "uploader": "鱼纸酱aaa",
+      "stats": {
+        "score": 2.68
+      },
       "extra": {
         "token": "fe9f513db4"
       }
@@ -3580,6 +3750,9 @@
         "pages": 51
       },
       "uploader": "mcsea",
+      "stats": {
+        "score": 4.21
+      },
       "extra": {
         "token": "12a5106e93"
       }
@@ -3625,10 +3798,20 @@
       "category": "misc",
       "rating": "pornographic",
       "posted": 1797036780,
+      "language": "ja",
       "counts": {
         "pages": 1277
       },
+      "related": [
+        {
+          "ref": "4389714",
+          "relation": "older"
+        }
+      ],
       "uploader": "uploader@example.invalid",
+      "stats": {
+        "score": 3.92
+      },
       "extra": {
         "token": "7adc05380a"
       }
@@ -3690,10 +3873,14 @@
       "category": "cosplay",
       "rating": "pornographic",
       "posted": 1796979496,
+      "language": "ja",
       "counts": {
         "pages": 100
       },
       "uploader": "NOMAGA-Steven",
+      "stats": {
+        "score": 4.82
+      },
       "extra": {
         "token": "d61933a224"
       }
@@ -3784,6 +3971,9 @@
         "pages": 60
       },
       "uploader": "jommer",
+      "stats": {
+        "score": 2.64
+      },
       "extra": {
         "token": "8493fddc5d"
       }
@@ -3924,6 +4114,9 @@
         "pages": 43
       },
       "uploader": "ElectricityShit",
+      "stats": {
+        "score": 4.27
+      },
       "extra": {
         "token": "b5e2e06488"
       }
@@ -4129,7 +4322,16 @@
       "counts": {
         "pages": 159
       },
+      "related": [
+        {
+          "ref": "4300316",
+          "relation": "older"
+        }
+      ],
       "uploader": "Overushka",
+      "stats": {
+        "score": 4.52
+      },
       "extra": {
         "token": "8a71b65cdb"
       }
@@ -4203,7 +4405,16 @@
       "counts": {
         "pages": 89
       },
+      "related": [
+        {
+          "ref": "4339253",
+          "relation": "older"
+        }
+      ],
       "uploader": "DoloTFs",
+      "stats": {
+        "score": 2.08
+      },
       "extra": {
         "token": "e7f426a151"
       }
@@ -4281,7 +4492,16 @@
       "counts": {
         "pages": 185
       },
+      "related": [
+        {
+          "ref": "4363134",
+          "relation": "older"
+        }
+      ],
       "uploader": "米凯拉的卫兵",
+      "stats": {
+        "score": 2.76
+      },
       "extra": {
         "token": "9d4ecdf893"
       }
@@ -4395,7 +4615,16 @@
       "counts": {
         "pages": 1728
       },
+      "related": [
+        {
+          "ref": "4114450",
+          "relation": "older"
+        }
+      ],
       "uploader": "XXX048",
+      "stats": {
+        "score": 2.63
+      },
       "extra": {
         "token": "b4f036e519"
       }
@@ -4456,6 +4685,9 @@
         "pages": 17
       },
       "uploader": "wuguijkl",
+      "stats": {
+        "score": 4.14
+      },
       "extra": {
         "token": "489a025202"
       }
@@ -4632,6 +4864,9 @@
         "pages": 109
       },
       "uploader": "cakbjg",
+      "stats": {
+        "score": 4.54
+      },
       "extra": {
         "token": "e8cb0ebae5"
       }
@@ -4677,7 +4912,16 @@
       "counts": {
         "pages": 147
       },
+      "related": [
+        {
+          "ref": "4286581",
+          "relation": "older"
+        }
+      ],
       "uploader": "ghostlevi",
+      "stats": {
+        "score": 3.95
+      },
       "extra": {
         "token": "45d38580b3"
       }
@@ -4755,7 +4999,16 @@
       "counts": {
         "pages": 18
       },
+      "related": [
+        {
+          "ref": "4381832",
+          "relation": "older"
+        }
+      ],
       "uploader": "Scheban",
+      "stats": {
+        "score": 4.24
+      },
       "extra": {
         "token": "c847bf7ea7"
       }
@@ -4773,10 +5026,14 @@
       "category": "misc",
       "rating": "pornographic",
       "posted": 1796986374,
+      "language": "ja",
       "counts": {
         "pages": 141
       },
       "uploader": "sabaoji",
+      "stats": {
+        "score": 4
+      },
       "extra": {
         "token": "d66dc51000"
       }
@@ -4933,6 +5190,9 @@
         "pages": 47
       },
       "uploader": "TMDlixin250",
+      "stats": {
+        "score": 1.29
+      },
       "extra": {
         "token": "4a5fa25707"
       }
@@ -4974,10 +5234,20 @@
       "category": "misc",
       "rating": "pornographic",
       "posted": 1797036775,
+      "language": "ja",
       "counts": {
         "pages": 1853
       },
+      "related": [
+        {
+          "ref": "4389723",
+          "relation": "older"
+        }
+      ],
       "uploader": "uploader@example.invalid",
+      "stats": {
+        "score": 4.2
+      },
       "extra": {
         "token": "7e32db9d32"
       }
@@ -5079,7 +5349,16 @@
       "counts": {
         "pages": 128
       },
+      "related": [
+        {
+          "ref": "4394161",
+          "relation": "older"
+        }
+      ],
       "uploader": "米凯拉的卫兵",
+      "stats": {
+        "score": 4.42
+      },
       "extra": {
         "token": "984fe9547a"
       }
@@ -5158,6 +5437,9 @@
         "pages": 250
       },
       "uploader": "yyyun",
+      "stats": {
+        "score": 2.83
+      },
       "extra": {
         "token": "28ae1bb479"
       }
@@ -5248,6 +5530,9 @@
         "pages": 164
       },
       "uploader": "Kenjaku69",
+      "stats": {
+        "score": 2.27
+      },
       "extra": {
         "token": "cc618f17a9"
       }
@@ -5298,6 +5583,9 @@
         "pages": 33
       },
       "uploader": "勒风风风",
+      "stats": {
+        "score": 2.68
+      },
       "extra": {
         "token": "ccf26a0c46"
       }
@@ -5402,6 +5690,9 @@
         "pages": 1084
       },
       "uploader": "aa4bbbcccbbb",
+      "stats": {
+        "score": 5
+      },
       "extra": {
         "token": "40fd189496"
       }
@@ -5509,10 +5800,20 @@
       "category": "image set",
       "rating": "pornographic",
       "posted": 1797036782,
+      "language": "ja",
       "counts": {
         "pages": 616
       },
+      "related": [
+        {
+          "ref": "4218955",
+          "relation": "older"
+        }
+      ],
       "uploader": "Raiya95",
+      "stats": {
+        "score": 4.37
+      },
       "extra": {
         "token": "5da919e0af"
       }
@@ -5557,6 +5858,9 @@
         "pages": 421
       },
       "uploader": "dscndslcmdslkcskl",
+      "stats": {
+        "score": 1.17
+      },
       "extra": {
         "token": "c418ffff4c"
       }
@@ -5598,10 +5902,14 @@
       "category": "cosplay",
       "rating": "pornographic",
       "posted": 1797003666,
+      "language": "ja",
       "counts": {
         "pages": 31
       },
       "uploader": "b217285",
+      "stats": {
+        "score": 4.63
+      },
       "extra": {
         "token": "5c8120d351"
       }
@@ -5682,6 +5990,9 @@
         "pages": 26
       },
       "uploader": "Rexo1013",
+      "stats": {
+        "score": 3.29
+      },
       "extra": {
         "token": "87b24d4507"
       }
@@ -5867,7 +6178,16 @@
       "counts": {
         "pages": 205
       },
+      "related": [
+        {
+          "ref": "4382202",
+          "relation": "older"
+        }
+      ],
       "uploader": "Floofinator",
+      "stats": {
+        "score": 4.75
+      },
       "extra": {
         "token": "71a410dc1d"
       }
@@ -5893,10 +6213,14 @@
       "category": "misc",
       "rating": "pornographic",
       "posted": 1797038001,
+      "language": "ja",
       "counts": {
         "pages": 190
       },
       "uploader": "Alcikovo",
+      "stats": {
+        "score": 1.94
+      },
       "extra": {
         "token": "e4af9e23a2"
       }
@@ -5938,10 +6262,14 @@
       "category": "cosplay",
       "rating": "pornographic",
       "posted": 1797034885,
+      "language": "ja",
       "counts": {
         "pages": 43
       },
       "uploader": "b217285",
+      "stats": {
+        "score": 4.75
+      },
       "extra": {
         "token": "e861e30761"
       }
@@ -6047,10 +6375,20 @@
       "category": "misc",
       "rating": "pornographic",
       "posted": 1797008666,
+      "language": "ja",
       "counts": {
         "pages": 1183
       },
+      "related": [
+        {
+          "ref": "4389689",
+          "relation": "older"
+        }
+      ],
       "uploader": "uploader@example.invalid",
+      "stats": {
+        "score": 4.39
+      },
       "extra": {
         "token": "08fff8c6a3"
       }
@@ -6121,6 +6459,9 @@
         "pages": 150
       },
       "uploader": "milosharer",
+      "stats": {
+        "score": 2.17
+      },
       "extra": {
         "token": "50265ba7ea"
       }
@@ -6256,10 +6597,20 @@
       "category": "misc",
       "rating": "pornographic",
       "posted": 1796986230,
+      "language": "ja",
       "counts": {
         "pages": 127
       },
+      "related": [
+        {
+          "ref": "4391261",
+          "relation": "older"
+        }
+      ],
       "uploader": "bboo",
+      "stats": {
+        "score": 4.76
+      },
       "extra": {
         "token": "a3605c9089"
       }
@@ -6497,10 +6848,20 @@
       "category": "misc",
       "rating": "pornographic",
       "posted": 1797038196,
+      "language": "ja",
       "counts": {
         "pages": 1858
       },
+      "related": [
+        {
+          "ref": "4393147",
+          "relation": "older"
+        }
+      ],
       "uploader": "asesino55544",
+      "stats": {
+        "score": 4.47
+      },
       "extra": {
         "token": "bae1969fd6"
       }
@@ -6691,6 +7052,9 @@
         "pages": 639
       },
       "uploader": "hobohobo",
+      "stats": {
+        "score": 4.39
+      },
       "extra": {
         "token": "66bb87b2c4"
       }
@@ -6781,6 +7145,9 @@
         "pages": 70
       },
       "uploader": "Yūka",
+      "stats": {
+        "score": 4.23
+      },
       "extra": {
         "token": "dbf33ad8c6"
       }
@@ -6945,6 +7312,9 @@
         "pages": 100
       },
       "uploader": "tempuse",
+      "stats": {
+        "score": 4.52
+      },
       "extra": {
         "token": "b7ba36b65a"
       }
@@ -7112,7 +7482,16 @@
       "counts": {
         "pages": 94
       },
+      "related": [
+        {
+          "ref": "4371516",
+          "relation": "older"
+        }
+      ],
       "uploader": "天帝哥",
+      "stats": {
+        "score": 4.68
+      },
       "extra": {
         "token": "f9e4a79b4a"
       }

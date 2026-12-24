@@ -27,7 +27,12 @@ const ORDERS: Record<string, [string, 'asc' | 'desc']> = {
   new: ['created_at', 'desc'], rated: ['score', 'desc'], rank: ['rank', 'asc'], followed: ['follows_total', 'desc'], title: ['title', 'asc'],
   year: ['year', 'desc'],
 };
-const LISTS = new Set(['latest', 'popular', 'popular-week', 'popular-all', 'trending', 'new']);
+const LISTS = new Set(['latest', 'popular', 'popular-week', 'popular-all', 'trending', 'new', 'rated', 'rank', 'followed']);
+// The front page's own rankings, each one part and no order of the search: what it counts, over how many days.
+const TOPS: Record<string, [string, number]> = {
+  'recent-day': ['popular', 1], 'recent-week': ['popular', 7], 'recent-month': ['popular', 30],
+  'followed-day': ['follows', 1], 'followed-week': ['follows', 7], 'followed-month': ['follows', 30],
+};
 // The filters that choose any of their options, as the site's parameters.
 const MANY: Record<string, string> = {
   genre: 'genres_in', 'not-genre': 'genres_ex', theme: 'theme_ids', demographic: 'demographics', type: 'types',
@@ -134,7 +139,8 @@ function derivedOf(t: Obj, hid = str(either(t, 'hid', 'id'))): Derived {
     : isObj(t.links) ? Object.entries(t.links) : [];
   const links = linked.flatMap(([key, url]) => {
     const site = typeof key === 'string' ? LINKS[key] : undefined, address = typeof url === 'string' && url.startsWith('https://') ? url : undefined;
-    return site && address ? [{ site, url: address }] : [];
+    const id = key === 'mal' ? str(t.mal_id) : key === 'al' ? str(t.anilist_id) : undefined;
+    return site && address ? [compact({ site, id, url: address })] : [];
   });
   // The score out of 10 and its votes: `rating: { average, count }` today, `rating` and `ratingCount` before.
   const rated = isObj(t.rating) ? t.rating : {};
@@ -154,6 +160,8 @@ function derivedOf(t: Obj, hid = str(either(t, 'hid', 'id'))): Derived {
     rating: ratingOf(t),
     status: statusOf(t.status),
     years: yearOf(t),
+    updated: seconds(either(t, 'chapter_updated_at', 'chapterUpdatedAt')),
+    direction: names(t.formats).includes('Long Strip') ? 'vertical' as const : undefined,
     links,
     languages: languagesOf(t),
     stats: compact({ score: votes ? score : undefined, votes, favourites, rank }),
@@ -317,6 +325,7 @@ export default defineSource((h) => {
     const until = num(how?.filters?.['year-to']), most = num(how?.filters?.['chapters-most']);
     if (until && Number.isInteger(until)) params.year_to = until;
     if (most && Number.isInteger(most)) params.max_chap = most;
+    if (how?.filters?.hot === true) params.hot = 1;
     for (const t of how?.tags ?? []) {
       const name = optionId(t.name);
       const id = t.kind === 'genre' || t.kind === 'format' ? ALL_GENRES[name] : t.kind === 'theme' ? THEMES[name]
@@ -344,7 +353,11 @@ export default defineSource((h) => {
   };
 
   return {
-    list: async (kind, next, how?: How) => (LISTS.has(kind) ? browse('', how, kind, next) : fail('changed', `there is no list "${kind}"`)),
+    list: async (kind, next, how?: How) => {
+      const top = TOPS[kind];
+      if (!top) return LISTS.has(kind) ? browse('', how, kind, next) : fail('changed', `there is no list "${kind}"`);
+      return { items: listed(await api('/titles/top', { type: top[0], days: top[1], limit: LIST_SIZE })).list.map(cardOf), next: null };
+    },
     search: async (query, next, how?: How) => browse(query, how, undefined, next),
 
     // A list names no title's tags or people: each card's own title is asked. One that can't be had leaves its card

@@ -3,7 +3,7 @@
 // manifest marks it not applicable, with a reason. The checks here run on every source alike, and no package
 // can switch one off.
 import { createHash } from 'node:crypto';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT } from './build.ts';
 import { caseFaults, stable } from './cases.ts';
@@ -13,6 +13,7 @@ import {
 } from './host.ts';
 import { DECLARABLE } from '../lib/words.ts';
 import { siteReplaces } from './lint.ts';
+import { fieldsFault, listingsFault, readerFault, why, wordsFault, type OfferedMore } from './offered.ts';
 import type { Package } from './store.ts';
 import type { Asked, Case, Loaded, Output, PageCase, PageSeen, PictureSeen, Ran } from './replay/shapes.ts';
 import { givesHere } from './runner/browser.ts';
@@ -22,6 +23,9 @@ export interface Point { id: string; of: 'source' | 'library' | 'host'; owed?: '
 export interface Verdict { is: 'pass' | 'fail' | 'untested' | 'n/a'; why?: string; evidence?: string }
 /** An option's id that names a window of time up to now. */
 const SPANS = /^(?:to)?(?:day|week|month|half-?year|year)s?$/;
+
+/** The failures that are the site turning the source away: what a case met there proves nothing of the source. */
+export const REFUSED = ['check', 'throttled', 'banned', 'quota', 'unavailable'];
 
 /** Thumbnails in one part past which a work is long enough to show the site doesn't split them. */
 const LONG = 60;
@@ -58,7 +62,24 @@ export interface Evidence {
   accepted: string[];
   /** What people's galleries carry today (`today.json`). */
   today: Record<string, Today>;
+  /** The records people's galleries of this site keep, one of each shape (`kept/<id>/`). Left out: none is known. */
+  kept?: { name: string; record: Json }[];
+  /** What the owner has seen of this site by hand (`seen.json`). */
+  seen?: Seen;
 }
+
+/**
+ * What only a person can see of a site, tried by the owner by hand and written down for whoever builds its source
+ * (`seen.json`, by the source's id): `signIn`, the kind its sign-in has to be, its own page failing in Shiori Desktop's
+ * window; `check`, that its check never clears in that window, so its pages need a browser (requests.md).
+ */
+export interface Seen { on: string; saw: string; signIn?: 'cookies'; check?: 'browser' }
+export const seenByOwner = (): Record<string, Seen> => (existsSync(join(ROOT, 'seen.json')) ? JSON.parse(readFileSync(join(ROOT, 'seen.json'), 'utf8')) as Record<string, Seen> : {});
+/** One record of each shape people's galleries of `id` keep (`kept/<id>/<shape>.json`), as today's code or an older one's wrote it. */
+export const keptRecords = (id: string): { name: string; record: Json }[] => {
+  const dir = join(ROOT, 'kept', id);
+  return existsSync(dir) ? readdirSync(dir).filter((file) => file.endsWith('.json')).sort().map((file) => ({ name: file.slice(0, -5), record: JSON.parse(readFileSync(join(dir, file), 'utf8')) as Json })) : [];
+};
 
 /**
  * What people's galleries carry today, by the key they carry (`today.json`): the site's home, one stored page's key
@@ -79,7 +100,7 @@ const homeOf = (address: unknown) => (typeof address === 'string' ? URL.parse(ad
  * filter of the manifest by its id (a filter may instead be the search's `tags`, `people` or `languages`, or a setting,
  * `setting:languages`), or says why it is left out. `lists`: why a list isn't an order of the search too.
  */
-export interface Offered {
+export interface Offered extends OfferedMore {
   seen: string[];
   orders: Record<string, string | { left: string }>;
   filters: Record<string, string | { left: string }>;
@@ -138,7 +159,7 @@ function optionsFault(offered: Offered | undefined, manifest: Manifest): string 
     const unsaid = (kind === 'orders' ? sorts : filters).find((id) => !Object.values(said).includes(id));
     if (unsaid) return `options.json: the manifest's "${unsaid}" is none of the site's ${kind} it names`;
   }
-  const apart = manifest.search && lists.find((id) => !sorts.includes(id) && !offered.lists?.[id]?.trim());
+  const apart = manifest.search && lists.find((id) => !sorts.includes(id) && !(typeof offered.lists?.[id] === 'string' && offered.lists[id].trim()));
   return apart ? `the list "${apart}" isn't an order of the search: make it one, or say in options.json (\`lists\`) why the site's search can't be in that order` : null;
 }
 
@@ -210,6 +231,7 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
   const shown: Record<string, () => string | false | undefined> = {
     'S3.3': () => manifest.search && 'the manifest declares `search`',
     'S3.6': () => (manifest.details || ON_CARDS.some((name) => saidBy('list', 'search', 'detailsOf').has(name))) && 'the manifest declares `details` or a card carries them',
+    'S9.6': () => !!e.kept?.length && `people's galleries keep records (kept/${manifest.id}/)`,
     'S3.10': () => has('thumbs') && 'the source has `thumbs`', 'S3.11': () => has('archive') && 'the source has `archive`', 'S7.2': () => has('account') && 'the source has `account`',
     'S11.1': () => !!e.pages?.some(({ seen }) => seen?.open && seen.pages.length) && 'capture.ts reads its reader', 'S11.2': () => !!e.pages?.some(({ seen }) => seen?.listed?.length) && 'capture.ts reads its lists',
   };
@@ -250,10 +272,10 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
     },
     'S1.13': () => (existing ? pass : each([...items.map((i) => i.ref), ...chapters.map((ch) => ch.ref)], 'no case answers a ref yet', (ref) => { const fault = refFault(ref); return fault ? `the ref "${ref}" ${fault}` : null; })),
     'S1.14': () => each(refs, 'no case answers a ref yet', (ref) => (ref.error ? `${ref.ref || 'a plain call'}: ${ref.error}` : ref.short === undefined || shortIdFault(ref.short) ? `the short id of "${ref.ref}" ${shortIdFault(ref.short ?? '')}` : null)),
-    'S1.15': () => each(refs.filter((ref) => ref.link), 'no ref has a link', (ref) => {
+    'S1.15': () => (has('link') && (['item', ...(manifest.kind === 'works' ? [] : ['chapter'])] as const).every((of) => manifest.refs[of as 'item' | 'chapter']?.link) ? failed('the manifest\'s `refs` has a `link` for every ref, and the source has a `link` too, which nothing calls: a template is used first. Leave the template out where code says more') : each(refs.filter((ref) => ref.link), 'no ref has a link', (ref) => {
       const read = ref.reads as { ref?: string; chapter?: string } | null;
       return (ref.of === 'item' ? read?.ref : read?.chapter) === ref.ref ? null : `the link of "${ref.ref}" (${ref.link}) reads back as ${JSON.stringify(read)}`;
-    }),
+    })),
     'S1.16': () => {
       const declared = [...(manifest.words?.category ?? []).map((w) => ({ w, list: DECLARABLE.category })), ...(manifest.words?.rating ?? []).map((w) => ({ w, list: DECLARABLE.rating }))];
       return each(declared, 'the manifest declares no word', ({ w, list }) => (list.some((known) => known.id === w.id && known.name === w.name) ? null : `"${w.id}" (${w.name}) isn't in the spec's list by that spelling and name`));
@@ -271,6 +293,13 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
         return last ? `${name} lists the last chapter first: a series' chapters come in the order they're read` : null;
       });
       if (rosters.length && !('ok' in turned && turned.ok)) return turned;
+      // With none chosen, a whole roster has every language its series says it has: a site may answer one alone unless asked.
+      const spoken = new Map(items.flatMap((i) => (i.languages?.length ? [[i.ref, i.languages] as const] : [])));
+      for (const { c, r } of of('chapters').filter(({ c }) => c.args[1] == null && !(c.settings?.languages as string[] | undefined)?.length)) {
+        const { items: list, next } = r.value as unknown as { items: Chapter[]; next: Json }, says = spoken.get(String(c.args[0]));
+        const missing = next === null && !why(e.offered?.languages) ? (says ?? []).filter((lang) => !list.some((ch) => ch.language?.toLowerCase() === lang.toLowerCase())) : [];
+        if (missing.length) return failed(`${c.name} lists the whole of "${String(c.args[0])}" with no chapter in ${missing.join(', ')}, which the series says it has: ask the site for every language where none is chosen, or say in options.json (\`languages\`) what showed the site has none to be had`);
+      }
       if (!('ok' in twice && twice.ok) || !manifest.settings?.some((s) => s.id === 'languages' && s.kind === 'many')) return twice;
       const setting = manifest.settings.find((s) => s.id === 'languages')!, options = new Set((setting.options ?? []).map((o) => (typeof o === 'string' ? o : o.id).toLowerCase()));
       if (Array.isArray(setting.default) && setting.default.length) return failed('its setting `languages` has a default: none chosen, which is every language, is where it stands');
@@ -308,6 +337,8 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       });
     },
     'S3.1': () => {
+      const unlisted = listingsFault(e.offered, manifest);
+      if (unlisted) return failed(unlisted);
       const parts = of('list', 'search');
       const lists = new Map<string, typeof parts>();
       for (const part of parts) { const key = stable([part.c.call, part.c.args[0], part.c.args[2] ?? null]); lists.set(key, [...(lists.get(key) ?? []), part]); }
@@ -327,8 +358,9 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
     'S3.4': () => {
       const spans = (f: { options?: (string | { id: string })[] }) => (f.options ?? []).map((o) => (typeof o === 'string' ? o : o.id)).filter((id) => SPANS.test(id));
       const window = manifest.filters?.find((f) => spans(f).length > 1);
-      return window ? failed(`the filter "${window.id}" is a window of time (${spans(window).join(', ')}): each is a list of its own, and an order of the search where that takes it`) : ((fault) => (fault ? failed(fault) : pass))(optionsFault(e.offered, manifest));
+      return window ? failed(`the filter "${window.id}" is a window of time (${spans(window).join(', ')}): each is a list of its own, and an order of the search where that takes it`) : ((fault) => (fault ? failed(fault) : pass))(optionsFault(e.offered, manifest) ?? wordsFault(e.offered, manifest));
     },
+    'S2.13': () => ((fault) => (fault ? failed(fault) : pass))(fieldsFault(e.offered, manifest)),
     'S2.12': () => {
       const by = e.offered?.versions, told = items.flatMap((i) => (i.related ?? []).filter((r) => r.relation === 'translation'));
       if (by !== 'item' && by !== 'chapters' && !by?.left?.trim()) return failed('options.json has no `versions`: the call that tells a title\'s other versions (`item`, `chapters`), or what was opened to know the site links none');
@@ -407,7 +439,10 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
     },
     'S3.12': () => each(out.ran, 'no case yet', (r) => (r.derived?.asked.length ? `${r.name}: derive made ${r.derived.asked.length} request(s)` : r.refs.find((ref) => !ref.ref && ref.error)?.error)),
     'S3.13': () => each(done, 'no case yet', ({ c, faults }) => { const fault = faults.find((f) => f.includes('recorded') || f.includes('recording(s)')); return fault ? `${c.name}: ${fault}` : null; }),
-    'S3.14': () => each(done.filter(({ r }) => r.error), 'no case fails', ({ c, r }) => (!(CODES as readonly string[]).includes(r.error!.code) ? `${c.name} fails with no code` : c.throws !== r.error!.code ? `${c.name} fails as "${r.error!.code}", which its case doesn't expect: ${r.error!.message}` : null)),
+    // (A refusal met while recording is no answer: the case would pass with the source never having read what it asks.)
+    'S3.14': () => each(done.filter(({ r }) => r.error), 'no case fails', ({ c, r }) => (c.throws && REFUSED.includes(c.throws) ? `${c.name} expects "${c.throws}", the site turning the source away: it proves nothing. Record it again once the site answers`
+      : c.throws === 'sign-in' && c.signedIn ? `${c.name} runs signed in and expects "sign-in": the sign-in isn't kept, or isn't the kind the site takes`
+      : !(CODES as readonly string[]).includes(r.error!.code) ? `${c.name} fails with no code` : c.throws !== r.error!.code ? `${c.name} fails as "${r.error!.code}", which its case doesn't expect: ${r.error!.message}` : null)),
     'S4.1': () => {
       const reached = /\b(fetch|XMLHttpRequest|WebSocket|EventSource|setTimeout|setInterval|localStorage|sessionStorage|indexedDB|Worker|importScripts|sendBeacon)\b/;
       const said = out.said.find((line) => /Content Security Policy|Refused to/i.test(line));
@@ -438,8 +473,21 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       });
     },
     'S6.3': () => each(of('page', 'cover'), noPicture, ({ c, r }) => ((r.value as unknown as PictureSeen).type === 'image/jxl' ? `${c.name} answers a JXL` : null)),
-    'S11.1': () => ofPages('no case shows a page of a reader yet', ({ open, pages }) => (!open || !pages.length ? null
-      : manifest.kind === 'series' && !open.chapter ? 'names no chapter of what is read' : 'proves')),
+    'S11.1': () => {
+      const shown = ofPages('no case shows a page of a reader yet', ({ open, pages }) => (!open || !pages.length ? null
+        : manifest.kind === 'series' && !open.chapter ? 'names no chapter of what is read' : 'proves'));
+      const fault = readerFault(e.offered, (e.pages ?? []).filter(({ seen }) => seen?.open && seen.pages.length).map(({ case: c }) => c.name));
+      return 'ok' in shown && shown.ok && fault ? failed(fault) : shown;
+    },
+    // What the owner has seen by hand stands: a sign-in in a window that never lets anyone in, a page behind a check no
+    // window of Shiori Desktop's passes.
+    'S7.1': () => (e.seen?.signIn && manifest.auth && manifest.auth.kind !== e.seen.signIn ? failed(`its sign-in is of the kind "${manifest.auth.kind}", and the owner has seen that only "${e.seen.signIn}" works (seen.json: ${e.seen.saw})`) : pass),
+    'S4.7': () => (e.seen?.check === 'browser' && !manifest.pages?.some((p) => p.check) ? failed(`the owner has seen its check never clear in Shiori Desktop's window (seen.json: ${e.seen.saw}), and no site page of the manifest says \`check\``) : pass),
+    'S9.6': () => {
+      if (!e.kept?.length) return none(`no record people's galleries of it keep is in kept/${manifest.id}/: ask the owner for one of each shape, never write one`);
+      const unread = e.kept.filter(({ record }) => !cases.some((c) => c.call === 'derive' && stable(c.args[0] ?? null) === stable(record)));
+      return unread.length ? failed(`no \`derive\` case is asked with the record people keep in kept/${manifest.id}/: ${unread.map((k) => k.name).join(', ')}`) : pass;
+    },
     'S11.2': () => ofPages('no case shows a page that lists anything yet', ({ listed }) => {
       const bad = listed?.find((card) => refFault(card.ref) || !card.title);
       return !listed?.length ? null : bad ? (refFault(bad.ref) ? `lists the ref "${bad.ref}", which ${refFault(bad.ref)}` : `lists "${bad.ref}" with no title`) : 'proves';
@@ -542,8 +590,9 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
   const proofs: Record<string, (id: string) => Part> = {
     schema: (id) => { const found = schema.filter((f) => f.point === id); return found.length ? failed(found.slice(0, 3).map((f) => `${f.at} ${f.says}`).join('; ')) : pass; },
     lint: (id) => { const found = e.lint.filter((f) => f.point === id && !f.review); return found.length ? failed(found.slice(0, 3).map((f) => `${f.file}${f.line ? `:${f.line}` : ''} ${f.says}`).join('; ')) : pass; },
-    // A manifest that doesn't fit yet can't be read by a check: the point stays unproved, and the schema says why.
-    tester: (id) => { try { return tester[id]?.() ?? none('the tester has no check for it'); } catch (thrown) { return none(`it couldn't be checked: ${thrown instanceof Error ? thrown.message : String(thrown)}`); } },
+    // A manifest that doesn't fit yet can't be read by a check: the point stays unproved, and the schema says why. With one
+    // that fits, what broke the check is something the package holds.
+    tester: (id) => { try { return tester[id]?.() ?? none('the tester has no check for it'); } catch (thrown) { return (schema.length ? none : failed)(`it couldn't be checked: ${thrown instanceof Error ? thrown.message : String(thrown)}`); } },
     case: (id) => {
       const offered = done.filter(({ c }) => c.proves?.includes(id));
       const waits = cases.filter((c) => waitsForOwner(c) && c.proves?.includes(id)).map((c) => c.name);

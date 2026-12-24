@@ -1,0 +1,16 @@
+{
+  "call": "item",
+  "args": [
+    "618395"
+  ],
+  "proves": [
+    "S3.7",
+    "S9.2"
+  ],
+  "asks": [
+    "get-e-hentai-org-913d83dc",
+    "post-api-e-hentai-org-api-php-ada433db",
+    "get-e-hentai-org-g-618395-0439fa3666-2a6d5b98"
+  ],
+  "gives": "item-by-ref.answer.json"
+}

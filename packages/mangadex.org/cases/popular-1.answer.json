@@ -228,6 +228,37 @@
         "my"
       ],
       "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "105398",
+          "url": "https://anilist.co/manga/105398"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "solo-leveling",
+          "url": "https://www.anime-planet.com/manga/solo-leveling"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54114",
+          "url": "https://kitsu.app/manga/54114"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "6z1uqw7",
+          "url": "https://www.mangaupdates.com/series/6z1uqw7"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "121496",
+          "url": "https://myanimelist.net/manga/121496"
+        },
+        {
+          "site": "Original",
+          "url": "https://page.kakao.com/content/50866481"
+        }
+      ],
       "related": [
         {
           "ref": "0e88ed2f-5a70-454c-b189-a115700e7a4f",
@@ -369,6 +400,53 @@
         "tr",
         "hu",
         "it"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "101583",
+          "url": "https://anilist.co/manga/101583"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "my-dress-up-darling",
+          "url": "https://www.anime-planet.com/manga/my-dress-up-darling"
+        },
+        {
+          "site": "Kitsu",
+          "id": "41006",
+          "url": "https://kitsu.app/manga/41006"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "6er8uim",
+          "url": "https://www.mangaupdates.com/series/6er8uim"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B07L1BZQPL"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2283733"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/511186"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "112268",
+          "url": "https://myanimelist.net/manga/112268"
+        },
+        {
+          "site": "Original",
+          "url": "https://magazine.jp.square-enix.com/yg/introduction/sonobisque"
+        },
+        {
+          "site": "Official English",
+          "url": "https://global.manga-up.com/manga/113"
+        }
       ],
       "related": [
         {
@@ -553,6 +631,58 @@
         "de",
         "fa"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "106758",
+          "url": "https://anilist.co/manga/106758"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "the-eminence-in-shadow",
+          "url": "https://www.anime-planet.com/manga/the-eminence-in-shadow"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54238",
+          "url": "https://kitsu.app/manga/54238"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "ug5qy4o",
+          "url": "https://www.mangaupdates.com/series/ug5qy4o"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "to-be-a-power-in-the-shadows-ln",
+          "url": "https://www.novelupdates.com/series/to-be-a-power-in-the-shadows-ln"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B07YCVDDB6"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2511008"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/551817"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "119022",
+          "url": "https://myanimelist.net/manga/119022"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/contents/detail/KDCW_KS04200967010000_68/"
+        },
+        {
+          "site": "Official English",
+          "url": "https://yenpress.com/titles/9781975325183-the-eminence-in-shadow-vol-1-manga"
+        }
+      ],
       "related": [
         {
           "ref": "4a9fb2f2-f1d7-455a-9250-fb8507745cd2",
@@ -697,6 +827,58 @@
         "tr",
         "uk",
         "jv"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "106064",
+          "url": "https://anilist.co/manga/106064"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "chained-soldier",
+          "url": "https://www.anime-planet.com/manga/chained-soldier"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/191215",
+          "url": "https://bookwalker.jp/series/191215"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54417",
+          "url": "https://kitsu.app/manga/54417"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "bfoutw8",
+          "url": "https://www.mangaupdates.com/series/bfoutw8"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B07TFBH966"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-3124275"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/527523/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "116880",
+          "url": "https://myanimelist.net/manga/116880"
+        },
+        {
+          "site": "Original",
+          "url": "https://shonenjumpplus.com/episode/10834108156641784254"
+        },
+        {
+          "site": "Official English",
+          "url": "https://yenpress.com/series/chained-soldier"
+        }
       ],
       "related": [
         {
@@ -867,6 +1049,53 @@
         "el",
         "hi"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "30002",
+          "url": "https://anilist.co/manga/30002"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "berserk",
+          "url": "https://www.anime-planet.com/manga/berserk"
+        },
+        {
+          "site": "Kitsu",
+          "id": "8",
+          "url": "https://kitsu.app/manga/8"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "njeqwry",
+          "url": "https://www.mangaupdates.com/series/njeqwry"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/-/en/dp/B074C597F1"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-3115032"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/127562/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "2",
+          "url": "https://myanimelist.net/manga/2"
+        },
+        {
+          "site": "Original",
+          "url": "https://younganimal.com/series/f68f676b354d4/"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.darkhorsedirect.com/products/berserk-multi-volume-books"
+        }
+      ],
       "related": [
         {
           "ref": "163e2b98-ed3c-4350-ad56-fc8e21b7394c",
@@ -1032,6 +1261,49 @@
         "fr",
         "hi",
         "nl"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "86399",
+          "url": "https://anilist.co/manga/86399"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "that-time-i-got-reincarnated-as-a-slime",
+          "url": "https://www.anime-planet.com/manga/that-time-i-got-reincarnated-as-a-slime"
+        },
+        {
+          "site": "Kitsu",
+          "id": "35483",
+          "url": "https://kitsu.app/manga/35483"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "04gtb06",
+          "url": "https://www.mangaupdates.com/series/04gtb06"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B017TYYQU4"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/all/334900"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "87609",
+          "url": "https://myanimelist.net/manga/87609"
+        },
+        {
+          "site": "Original",
+          "url": "https://shonen-sirius.com/series/sirius/slime"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.omoi.com/series/that-time-i-got-reincarnated-as-a-slime"
+        }
       ],
       "related": [
         {
@@ -1245,6 +1517,53 @@
         "ur",
         "sv"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "105778",
+          "url": "https://anilist.co/manga/105778"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "chainsaw-man",
+          "url": "https://www.anime-planet.com/manga/chainsaw-man"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54139",
+          "url": "https://kitsu.app/manga/54139"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "ylx5wzn",
+          "url": "https://www.mangaupdates.com/series/ylx5wzn"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B07MX551PW"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2326199"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/527520"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "116778",
+          "url": "https://myanimelist.net/manga/116778"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.shonenjump.com/j/rensai/chainsaw.html"
+        },
+        {
+          "site": "Official English",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100037"
+        }
+      ],
       "related": [
         {
           "ref": "192b2c21-e762-4927-8261-dc96adf11b0c",
@@ -1410,6 +1729,49 @@
         "fr",
         "uk",
         "la"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "118586",
+          "url": "https://anilist.co/manga/118586"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "frieren-beyond-journeys-end",
+          "url": "https://www.anime-planet.com/manga/frieren-beyond-journeys-end"
+        },
+        {
+          "site": "Kitsu",
+          "id": "56355",
+          "url": "https://kitsu.app/manga/56355"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "ugf5dzu",
+          "url": "https://www.mangaupdates.com/series/ugf5dzu"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B08KNX1RSQ"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/601441"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "126287",
+          "url": "https://myanimelist.net/manga/126287"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.sunday-webry.com/detail.php?title_id=1093"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.viz.com/vizmanga/chapters/frieren-the-journeys-end"
+        }
       ],
       "related": [
         {
@@ -1604,6 +1966,50 @@
         "zh-Hans",
         "id",
         "es"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "99462",
+          "url": "https://anilist.co/manga/99462"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "harem-in-the-labyrinth-of-another-world",
+          "url": "https://www.anime-planet.com/manga/harem-in-the-labyrinth-of-another-world"
+        },
+        {
+          "site": "Kitsu",
+          "id": "39725",
+          "url": "https://kitsu.app/manga/39725"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "llwjwub",
+          "url": "https://www.mangaupdates.com/series/llwjwub"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "slave-harem-in-the-labyrinth-of-the-other-world-ln",
+          "url": "https://www.novelupdates.com/series/slave-harem-in-the-labyrinth-of-the-other-world-ln"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B07D4FP6XQ"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/431399/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "106608",
+          "url": "https://myanimelist.net/manga/106608"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/detail/KC_001278_S"
+        }
       ]
     },
     {
@@ -1746,6 +2152,59 @@
         "id",
         "fr",
         "pl"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "104503",
+          "url": "https://anilist.co/manga/104503"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "trapped-in-a-dating-sim-the-world-of-otome-games-is-tough-for-mobs",
+          "url": "https://www.anime-planet.com/manga/trapped-in-a-dating-sim-the-world-of-otome-games-is-tough-for-mobs"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/207004",
+          "url": "https://bookwalker.jp/series/207004"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54705",
+          "url": "https://kitsu.app/manga/54705"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "xedkwn7",
+          "url": "https://www.mangaupdates.com/series/xedkwn7"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "the-world-of-otome-games-is-tough-for-mobs",
+          "url": "https://www.novelupdates.com/series/the-world-of-otome-games-is-tough-for-mobs"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B07XTR9SVH"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/545088/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "116157",
+          "url": "https://myanimelist.net/manga/116157"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/detail/KC_000053_S"
+        },
+        {
+          "site": "Official English",
+          "url": "https://sevenseasentertainment.com/series/trapped-in-a-dating-sim-the-world-of-otome-games-is-tough-for-mobs-manga/"
+        }
       ],
       "related": [
         {
@@ -1938,6 +2397,41 @@
         "fr",
         "el",
         "fa"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "74347",
+          "url": "https://anilist.co/manga/74347"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "one-punch-man",
+          "url": "https://www.anime-planet.com/manga/one-punch-man"
+        },
+        {
+          "site": "Kitsu",
+          "id": "24147",
+          "url": "https://kitsu.app/manga/24147"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "e1096mh",
+          "url": "https://www.mangaupdates.com/series/e1096mh"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "44347",
+          "url": "https://myanimelist.net/manga/44347"
+        },
+        {
+          "site": "Original",
+          "url": "https://tonarinoyj.jp/episode/13932016480028985383"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.viz.com/shonenjump/chapters/one-punch-man"
+        }
       ],
       "related": [
         {
@@ -2169,6 +2663,49 @@
         "id",
         "fr",
         "hu"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "85564",
+          "url": "https://anilist.co/manga/85564"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "mushoku-tensei-jobless-reincarnation",
+          "url": "https://www.anime-planet.com/manga/mushoku-tensei-jobless-reincarnation"
+        },
+        {
+          "site": "Kitsu",
+          "id": "25541",
+          "url": "https://kitsu.app/manga/25541"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "n02o45x",
+          "url": "https://www.mangaupdates.com/series/n02o45x"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0753GCX24"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/266834"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "70259",
+          "url": "https://myanimelist.net/manga/70259"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/contents/detail/KDCW_MF01000009010000_68/"
+        },
+        {
+          "site": "Official English",
+          "url": "https://sevenseasentertainment.com/series/mushoku-tensei-jobless-reincarnation/"
+        }
       ],
       "related": [
         {
@@ -2440,6 +2977,54 @@
         "hu",
         "nl"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "97852",
+          "url": "https://anilist.co/manga/97852"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "komi-cant-communicate",
+          "url": "https://www.anime-planet.com/manga/komi-cant-communicate"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/129153",
+          "url": "https://bookwalker.jp/series/129153"
+        },
+        {
+          "site": "Kitsu",
+          "id": "37855",
+          "url": "https://kitsu.app/manga/37855"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "z350eqh",
+          "url": "https://www.mangaupdates.com/series/z350eqh"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/gp/product/B07CBD8DKM"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/382444/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "99007",
+          "url": "https://myanimelist.net/manga/99007"
+        },
+        {
+          "site": "Original",
+          "url": "https://websunday.net/rensai/komisan/"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.viz.com/komi-can-t-communicate"
+        }
+      ],
       "related": [
         {
           "ref": "09806089-7a7d-41c3-a9e6-0f53b43d64ef",
@@ -2611,6 +3196,54 @@
         "cs",
         "id",
         "tr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "107120",
+          "url": "https://anilist.co/manga/107120"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "chillin-in-another-world-with-level-2-super-cheat-powers",
+          "url": "https://www.anime-planet.com/manga/chillin-in-another-world-with-level-2-super-cheat-powers"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54844",
+          "url": "https://kitsu.app/manga/54844"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "951v27f",
+          "url": "https://www.mangaupdates.com/series/951v27f"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "the-laid-back-life-in-another-world-of-the-ex-hero-candidate-who-turned-out-to-be-a-cheat-from-level-2",
+          "url": "https://www.novelupdates.com/series/the-laid-back-life-in-another-world-of-the-ex-hero-candidate-who-turned-out-to-be-a-cheat-from-level-2"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B084NNKR15"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/551865/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "119152",
+          "url": "https://myanimelist.net/manga/119152"
+        },
+        {
+          "site": "Original",
+          "url": "https://over-lap.co.jp/Form/Product/ProductDetail.aspx?shop=0&pid=ZG0026&vid=&cat=CGS&swrd="
+        },
+        {
+          "site": "Official English",
+          "url": "https://sevenseasentertainment.com/series/chillin-in-another-world-with-level-2-super-cheat-powers-manga/"
+        }
       ]
     },
     {
@@ -2736,6 +3369,53 @@
         "vi",
         "ar",
         "fr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "152284",
+          "url": "https://anilist.co/manga/152284"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "tensei-colosseum",
+          "url": "https://www.anime-planet.com/manga/tensei-colosseum"
+        },
+        {
+          "site": "Kitsu",
+          "id": "65569",
+          "url": "https://kitsu.app/manga/65569"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "s5x7u47",
+          "url": "https://www.mangaupdates.com/series/s5x7u47"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0BSKSR2TQ"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2817251"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/741082"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "152415",
+          "url": "https://myanimelist.net/manga/152415"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/detail/KC_001662_S"
+        },
+        {
+          "site": "Official English",
+          "url": "https://yenpress.com/series/reincarnation-coliseum-manga"
+        }
       ],
       "related": [
         {
@@ -2866,6 +3546,63 @@
         "pt-BR",
         "vi",
         "es"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "87225",
+          "url": "https://anilist.co/manga/87225"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "tsukimichi-moonlit-fantasy",
+          "url": "https://www.anime-planet.com/manga/tsukimichi-moonlit-fantasy"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/74772",
+          "url": "https://bookwalker.jp/series/74772"
+        },
+        {
+          "site": "Kitsu",
+          "id": "36470",
+          "url": "https://kitsu.app/manga/36470"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "ixgbdrq",
+          "url": "https://www.mangaupdates.com/series/ixgbdrq"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "tsuki-ga-michibiku-isekai-douchuu",
+          "url": "https://www.novelupdates.com/series/tsuki-ga-michibiku-isekai-douchuu"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B078MHKTJB"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-1922390"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/433004"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "90117",
+          "url": "https://myanimelist.net/manga/90117"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.alphapolis.co.jp/manga/official/48000051"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.alpha-manga.com/manga/48000051"
+        }
       ]
     },
     {
@@ -2982,6 +3719,58 @@
         "hu",
         "es",
         "pt"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "100664",
+          "url": "https://anilist.co/manga/100664"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "dont-toy-with-me-miss-nagatoro",
+          "url": "https://www.anime-planet.com/manga/dont-toy-with-me-miss-nagatoro"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/155089",
+          "url": "https://bookwalker.jp/series/155089"
+        },
+        {
+          "site": "Kitsu",
+          "id": "40324",
+          "url": "https://kitsu.app/manga/40324"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "0vvg24m",
+          "url": "https://www.mangaupdates.com/series/0vvg24m"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/-/en/dp/B07F7QD132"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2958017"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/443422/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "110737",
+          "url": "https://myanimelist.net/manga/110737"
+        },
+        {
+          "site": "Original",
+          "url": "https://pocket.shonenmagazine.com/episode/13932016480029136187"
+        },
+        {
+          "site": "Official English",
+          "url": "https://kodansha.us/series/dont-toy-with-me-miss-nagatoro/"
+        }
       ],
       "related": [
         {
@@ -3160,6 +3949,50 @@
         "nl",
         "it"
       ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "86952",
+          "url": "https://anilist.co/manga/86952"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "so-im-a-spider-so-what",
+          "url": "https://www.anime-planet.com/manga/so-im-a-spider-so-what"
+        },
+        {
+          "site": "Kitsu",
+          "id": "37173",
+          "url": "https://kitsu.app/manga/37173"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "cgzqi7u",
+          "url": "https://www.mangaupdates.com/series/cgzqi7u"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "kumo-desu-ga-nani-ka",
+          "url": "https://www.novelupdates.com/series/kumo-desu-ga-nani-ka"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/-/en/dp/B0753HFC1X"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "95353",
+          "url": "https://myanimelist.net/manga/95353"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/detail/KC_003913_S"
+        },
+        {
+          "site": "Official English",
+          "url": "https://yenpress.com/series/so-i-m-a-spider-so-what-manga"
+        }
+      ],
       "related": [
         {
           "ref": "19e58e5a-4ecc-4f77-8b01-1ba7c615295d",
@@ -3288,6 +4121,54 @@
         "la",
         "mn",
         "he"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "149544",
+          "url": "https://anilist.co/manga/149544"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "the-guy-she-was-interested-in-wasnt-a-guy-at-all",
+          "url": "https://www.anime-planet.com/manga/the-guy-she-was-interested-in-wasnt-a-guy-at-all"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/411030",
+          "url": "https://bookwalker.jp/series/411030"
+        },
+        {
+          "site": "Kitsu",
+          "id": "63232",
+          "url": "https://kitsu.app/manga/63232"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "d86l207",
+          "url": "https://www.mangaupdates.com/series/d86l207"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0C3HDP7DS"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/759188/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "155861",
+          "url": "https://myanimelist.net/manga/155861"
+        },
+        {
+          "site": "Original",
+          "url": "https://twitter.com/agu_knzm/status/1512998788025110532"
+        },
+        {
+          "site": "Official English",
+          "url": "https://yenpress.com/series/the-guy-she-was-interested-in-wasn-t-a-guy-at-all"
+        }
       ]
     },
     {
@@ -3369,6 +4250,55 @@
         "vi",
         "fr",
         "es-419"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "152913",
+          "url": "https://anilist.co/manga/152913"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "anta-to-osananajimitte-dake-demo-iya-nano-ni-zekkou-kara-hajimaru-s-kyuu-bishoujo-to-no-gakuen-nariagaru-seikatsu",
+          "url": "https://www.anime-planet.com/manga/anta-to-osananajimitte-dake-demo-iya-nano-ni-zekkou-kara-hajimaru-s-kyuu-bishoujo-to-no-gakuen-nariagaru-seikatsu"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/534673",
+          "url": "https://bookwalker.jp/series/534673"
+        },
+        {
+          "site": "Kitsu",
+          "id": "74678",
+          "url": "https://kitsu.app/manga/74678"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "71d2als",
+          "url": "https://www.mangaupdates.com/series/71d2als"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "the-self-proclaimed-normal-guy-of-the-s-class-academy",
+          "url": "https://www.novelupdates.com/series/the-self-proclaimed-normal-guy-of-the-s-class-academy"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0FJYTT3VX"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/917758"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "180314",
+          "url": "https://myanimelist.net/manga/180314"
+        },
+        {
+          "site": "Original",
+          "url": "https://magazine.jp.square-enix.com/biggangan/introduction/antato/"
+        }
       ]
     }
   ],

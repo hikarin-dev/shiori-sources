@@ -1,0 +1,14 @@
+{
+  "call": "list",
+  "args": [
+    "recent-week",
+    null
+  ],
+  "asks": [
+    "page-site-get-7f145291"
+  ],
+  "proves": [
+    "S3.1"
+  ],
+  "gives": "recent-week-1.answer.json"
+}

@@ -4,7 +4,7 @@
 // and a page's picture is the address its viewer page shows. A site's own values (`site`): `home`, its front page;
 // `api`, its API's address. Neither site says whose account is signed in on a page a source can read (NOTES.md).
 import {
-  absolute, all, attr, category, compact, defineSource, fail, first, languageCode, namespaced, parse, people, plain, text,
+  absolute, all, attr, category, compact, count, defineSource, fail, first, lines, namespaced, parse, people, plain, text,
   type Derived, type How, type Item, type Json, type Page, type Part, type PictureAnswer, type Read, type Tag,
 } from '../../lib/index.ts';
 
@@ -27,10 +27,17 @@ const FEWEST: Record<string, number> = { 'min-20': 20, 'min-50': 50, 'min-100': 
 // The toplists' numbers (`tl`), by the lists' ids, and how many parts of 50 the site shows of one.
 const TOPLISTS: Record<string, number> = { 'popular-day': 15, 'popular-month': 13, 'popular-year': 12, 'popular-all': 11 };
 const TOPLIST_PARTS = 200;
-// The site's languages, by the model's codes, as its `language:` tags name them.
+// The site's languages, by the model's codes, as its `language:` tags name them (its "creole" and "ndebele" name no one
+// language, and are left out).
 const LANGUAGES: Record<string, string> = {
-  ja: 'japanese', en: 'english', zh: 'chinese', ko: 'korean', nl: 'dutch', fr: 'french', de: 'german', hu: 'hungarian',
-  it: 'italian', pl: 'polish', pt: 'portuguese', ru: 'russian', es: 'spanish', th: 'thai', vi: 'vietnamese',
+  ja: 'japanese', en: 'english', zh: 'chinese', ko: 'korean', es: 'spanish', ru: 'russian', fr: 'french', pt: 'portuguese', vi: 'vietnamese', th: 'thai',
+  de: 'german', it: 'italian', pl: 'polish', id: 'indonesian', hu: 'hungarian', nl: 'dutch', tr: 'turkish', uk: 'ukrainian', ar: 'arabic', cs: 'czech',
+  af: 'afrikaans', sq: 'albanian', arc: 'aramaic', hy: 'armenian', bn: 'bengali', bs: 'bosnian', bg: 'bulgarian', my: 'burmese', ca: 'catalan', ceb: 'cebuano',
+  cr: 'cree', hr: 'croatian', da: 'danish', eo: 'esperanto', et: 'estonian', fi: 'finnish', ka: 'georgian', el: 'greek', gu: 'gujarati', he: 'hebrew', hi: 'hindi',
+  hmn: 'hmong', is: 'icelandic', ga: 'irish', jv: 'javanese', kn: 'kannada', kk: 'kazakh', km: 'khmer', ku: 'kurdish', lad: 'ladino', lo: 'lao', la: 'latin',
+  lv: 'latvian', mr: 'marathi', mn: 'mongolian', ne: 'nepali', no: 'norwegian', om: 'oromo', pap: 'papiamento', ps: 'pashto', fa: 'persian', pa: 'punjabi',
+  ro: 'romanian', sg: 'sango', sa: 'sanskrit', sr: 'serbian', sn: 'shona', sk: 'slovak', sl: 'slovenian', so: 'somali', sw: 'swahili', sv: 'swedish',
+  fil: 'tagalog', ta: 'tamil', te: 'telugu', bo: 'tibetan', ti: 'tigrinya', ur: 'urdu', cy: 'welsh', yi: 'yiddish', zu: 'zulu',
 };
 // `language:` tags that say how a gallery is written, not which language it's in.
 const NOT_LANGUAGES = new Set(['translated', 'rewrite', 'speechless', 'text cleaned']);
@@ -38,9 +45,12 @@ const NOT_LANGUAGES = new Set(['translated', 'rewrite', 'speechless', 'text clea
 const NAMESPACES: Record<string, Tag['kind']> = { temp: 'tag' };
 // The model's tag kinds as the site's namespaces, for a search.
 const SEARCHED: Partial<Record<Tag['kind'], string>> = {
-  'tag:female': 'female', 'tag:male': 'male', 'tag:mixed': 'mixed', parody: 'parody', character: 'character',
-  group: 'group', cosplayer: 'cosplayer', other: 'other',
+  tag: 'tag', 'tag:female': 'female', 'tag:male': 'male', 'tag:mixed': 'mixed', parody: 'parody', character: 'character',
+  group: 'group', cosplayer: 'cosplayer', location: 'location', other: 'other',
 };
+const CODES = new Map(Object.entries(LANGUAGES).map(([code, name]) => [name, code]));
+// What lifts the filters a person set for themselves on the site, by the search's parameter.
+const LIFTED: Record<string, string> = { 'any-language': 'f_sfl', 'any-uploader': 'f_sfu', 'any-tag': 'f_sft' };
 // What a gallery's page says in place of the gallery when it's flagged offensive: a warning a person passes on the site.
 const WARNING = 'Never Warn Me Again';
 
@@ -48,7 +58,10 @@ type Obj = Record<string, unknown>;
 /** A gallery's page link: its page token, and its number. */
 interface Viewer { s: string; n: number; thumb?: Json }
 /** One page of a gallery's thumbnails: their links, and how many such pages the gallery has. */
-interface Sheet { links: Viewer[]; pages: number }
+interface Sheet { links: Viewer[]; pages: number; said?: Said }
+/** What only a gallery's own page says of it: its uploader's words, its later uploads, its first pages' shapes (as wide and
+ * high as their thumbnails), and what its readers made of it. */
+interface Said { comment?: string; newer?: { gid: string; token: string; title?: string }[]; shapes?: [number, number][]; votes?: number; favourites?: number }
 
 const isObj = (v: unknown): v is Obj => typeof v === 'object' && v !== null && !Array.isArray(v);
 const asString = (v: unknown): string | undefined => (typeof v === 'string' ? v : typeof v === 'number' ? String(v) : undefined);
@@ -63,19 +76,22 @@ function derivedOf(entry: Obj, home: string): Derived {
   const title = plain(text(entry.title)) ?? plain(text(entry.title_jpn));
   const ja = plain(text(entry.title_jpn));
   const tags: Tag[] = [], artists: string[] = [], languages: string[] = [];
+  let wordless = false;
   for (const raw of Array.isArray(entry.tags) ? entry.tags : []) {
     const s = text(raw);
     if (!s) continue;
     const colon = s.indexOf(':');
     const space = colon > 0 ? s.slice(0, colon) : '', name = s.slice(colon + 1);
     if (space === 'artist') artists.push(name);
-    else if (space === 'language') { if (!NOT_LANGUAGES.has(name)) languages.push(name); }
+    else if (space === 'language') { if (!NOT_LANGUAGES.has(name)) languages.push(name); else wordless ||= name === 'speechless' || name === 'text cleaned'; }
     else { const t = namespaced(s, NAMESPACES); if (t) tags.push(t); }
   }
-  const kind = text(entry.category);
+  const kind = text(entry.category), shapes = Array.isArray(entry.shapes) ? entry.shapes as [number, number][] : [];
+  const older = asString(entry.parent_gid);
   return compact<Derived>({
     ref,
     title,
+    description: lines(entry.comment),
     altTitles: ja && ja !== title ? [{ lang: 'ja', text: ja }] : undefined,
     cover: typeof entry.thumb === 'string' ? absolute(entry.thumb, home) : undefined,
     people: people(artists, ['art']),
@@ -84,9 +100,15 @@ function derivedOf(entry: Obj, home: string): Derived {
     // Everything the site has is for adults, but its Non-H galleries, which are kept apart by their category.
     rating: kind && kind.toLowerCase() !== 'non-h' ? 'pornographic' : undefined,
     posted: whole(entry.posted),
-    language: languages.map(languageCode).find((code) => code !== undefined),
+    // (A gallery with no language's tag is one the site calls Japanese.)
+    language: languages.map((name) => CODES.get(name)).find((code) => code !== undefined) ?? (tags.length && !languages.length && !wordless ? 'ja' : undefined),
     counts: whole(entry.filecount) ? { pages: whole(entry.filecount)! } : undefined,
     uploader: text(entry.uploader),
+    related: [
+      ...(Array.isArray(entry.newer) ? entry.newer as NonNullable<Said['newer']> : []).map((g) => compact({ ref: g.gid, relation: 'newer' as const, title: g.title })),
+      ...(older && older !== '0' ? [{ ref: older, relation: 'older' as const }] : []),
+    ],
+    pageHints: shapes.map(([width, height]) => ({ width, height })),
   });
 }
 
@@ -111,7 +133,21 @@ function sheetOf(html: string | undefined, gid: string, home: string): Sheet {
     links.push(compact<Viewer>({ s: m[1]!, n: Number(m[3]), thumb: thumbOf(attr(styled, 'style'), home) }));
   }
   const numbers = all(doc, 'table.ptt td a').map((a) => whole(text(a.textContent))).filter((n) => n !== undefined);
-  return { links, pages: Math.max(1, ...numbers) };
+  return { links, pages: Math.max(1, ...numbers), said: saidOf(doc, links, home) };
+}
+
+/** What a gallery's page says of it beside its thumbnails. */
+function saidOf(doc: Document, links: Viewer[], home: string): Said {
+  const facts = new Map(all(doc, '#gdd tr').map((row) => [text(first(row, '.gdt1')?.textContent), text(first(row, '.gdt2')?.textContent)]));
+  const shapes = links.map(({ thumb }) => (isObj(thumb) ? [thumb.w, thumb.h] as [number, number] : undefined));
+  return compact<Said>({
+    comment: plain(first(doc, '#comment_0')),
+    newer: all(doc, '#gnd a[href]').flatMap((a) => { const m = GALLERY.exec(URL.parse(attr(a, 'href')!, home)?.pathname ?? ''); return m ? [compact({ gid: m[1]!, token: m[2]!, title: text(a.textContent) })] : []; }),
+    // (From page 1 on, each with its own: a shape means nothing without its page.)
+    shapes: links[0]?.n === 1 && shapes.every((s) => s !== undefined) ? shapes as [number, number][] : [],
+    votes: count(first(doc, '#rating_count')?.textContent),
+    favourites: facts.get('Favorited:') === 'Once' ? 1 : count(facts.get('Favorited:')),
+  });
 }
 
 /** A thumbnail from its element's style: the picture alone, or its place on a sheet that holds several. */
@@ -142,6 +178,7 @@ function viewerOf(html: string | undefined): { src: string; reload?: string; ori
 export default defineSource((h, site) => {
   const home = typeof site?.home === 'string' ? site.home : fail('changed', 'the site\'s home isn\'t given');
   const api = typeof site?.api === 'string' ? site.api : fail('changed', 'the site\'s API isn\'t given');
+  const tops = typeof site?.tops === 'string' ? site.tops : home;   // the host that has the toplists
   const host = new URL(home).hostname;
 
   const ask = async (body: Json): Promise<Obj> => {
@@ -160,15 +197,16 @@ export default defineSource((h, site) => {
     }
     return out;
   };
-  const card = (entry: Obj): Item => ({ ...itemOf(entry, home), extra: { token: String(entry.token) } });
+  const scored = (entry: Obj, said?: Said) => compact({ score: Number(entry.rating) || undefined, votes: said?.votes, favourites: said?.favourites });
+  const card = (entry: Obj): Item => compact({ ...itemOf(entry, home), stats: scored(entry), extra: { token: String(entry.token) } });
 
   // One page of the site's results: the galleries it links, in order, and its cursor to the next page.
-  const results = async (url: string): Promise<Part<Item>> => {
+  const linked = async (url: string): Promise<{ galleries: [string, string][]; next: string | null }> => {
     const html = (await h.fetch(url)).text ?? '';
     const doc = parse(html);
     const table = first(doc, '.itg');
     if (!table) {
-      if (/No hits found/i.test(html)) return { items: [], next: null };
+      if (/No hits found|No unfiltered results/i.test(html)) return { galleries: [], next: null };
       return fail('changed', 'a page of results has no list of galleries');
     }
     const seen = new Set<string>();
@@ -178,8 +216,11 @@ export default defineSource((h, site) => {
       if (m && !seen.has(m[1]!)) { seen.add(m[1]!); galleries.push([m[1]!, m[2]!]); }
     }
     const after = URL.parse(attr(first(doc, '#unext'), 'href') ?? '', home)?.searchParams.get('next');
-    const items = (await entries(galleries)).map(card);
-    return { items, next: after && /^[\d-]+$/.test(after) && galleries.length ? after : null };
+    return { galleries, next: after && /^[\d-]+$/.test(after) && galleries.length ? after : null };
+  };
+  const results = async (url: string): Promise<Part<Item>> => {
+    const { galleries, next } = await linked(url);
+    return { items: (await entries(galleries)).map(card), next };
   };
   const paged = (url: URL, next: Json): string => {
     if (typeof next === 'string' && /^[\d-]+$/.test(next)) url.searchParams.set('next', next);
@@ -193,6 +234,8 @@ export default defineSource((h, site) => {
     for (const t of how?.tags ?? []) { const space = SEARCHED[t.kind]; const name = text(t.name); if (space && name) terms.push(quoted(space, name.toLowerCase())); }
     for (const p of how?.people ?? []) { const name = text(p.name); if (p.role === 'art' && name) terms.push(quoted('artist', name.toLowerCase())); }
     if (how?.language && LANGUAGES[how.language]) terms.push(quoted('language', LANGUAGES[how.language]!));
+    const uploader = text(how?.filters?.uploader);
+    if (uploader) terms.push(`uploader:"${uploader.replace(/"/g, '')}"`);
     // Tags left out, by commas: in the namespace given (`female:glasses`), else in any.
     const out = how?.filters?.exclude;
     for (const one of typeof out === 'string' ? out.toLowerCase().split(',') : []) {
@@ -202,7 +245,8 @@ export default defineSource((h, site) => {
     return terms.filter(Boolean).join(' ');
   };
 
-  // A gallery's token: kept with its ref, or asked of the API from one of its pages' tokens.
+  // A gallery's token: kept with its ref, asked of the API from one of its pages' tokens, or told by a search for its id
+  // (which answers the later upload in place of one replaced).
   const tokenOf = async (gid: string, kept?: Json): Promise<string> => {
     if (!/^\d+$/.test(gid)) return fail('not-found', 'a gallery\'s ref is its id');
     const k = isObj(kept) ? kept : {};
@@ -213,7 +257,8 @@ export default defineSource((h, site) => {
       if (typeof one?.token === 'string' && TOKEN.test(one.token)) return one.token;
       return fail('not-found', `the API knows no gallery for that page: ${String(one?.error ?? 'no answer')}`);
     }
-    return fail('not-found', 'a gallery is opened with its token, and none was kept');
+    const found = (await linked(`${home}/?f_search=${encodeURIComponent(`gid:${gid}`)}`)).galleries.find(([id]) => id === gid);
+    return found?.[1] ?? fail('not-found', 'the site lists no such gallery');
   };
 
   // One page of a gallery's thumbnails, kept a while so its pages and its thumbnails ask it once.
@@ -240,7 +285,7 @@ export default defineSource((h, site) => {
       if (kind === 'popular') return results(`${home}/popular`);
       if (TOPLISTS[kind]) {
         const p = typeof next === 'number' && next > 0 ? next : 0;
-        const part = await results(`${home}/toplist.php?tl=${TOPLISTS[kind]}${p ? `&p=${p}` : ''}`);
+        const part = await results(`${tops}/toplist.php?tl=${TOPLISTS[kind]}${p ? `&p=${p}` : ''}`);
         return { items: part.items, next: part.items.length && p + 1 < TOPLIST_PARTS ? p + 1 : null };
       }
       return fail('changed', `there is no list "${kind}"`);
@@ -261,15 +306,21 @@ export default defineSource((h, site) => {
       if (most) url.searchParams.set('f_spt', most);
       if (how?.filters?.expunged === true) url.searchParams.set('f_sh', 'on');
       if (how?.filters?.torrent === true) url.searchParams.set('f_sto', 'on');
-      if (fewest || most || how?.filters?.expunged === true || how?.filters?.torrent === true) url.searchParams.set('advsearch', '1');
+      for (const [id, name] of Object.entries(LIFTED)) if (how?.filters?.[id] === true) url.searchParams.set(name, 'on');
+      if ([...url.searchParams.keys()].some((name) => /^f_s[hptf]/.test(name))) url.searchParams.set('advsearch', '1');
+      // From a day back: the site's own "Seek", which counts that day in.
+      const before = /^\s*(\d{4}(?:-\d\d){0,2})\s*$/.exec(String(how?.filters?.before ?? ''))?.[1];
+      if (before && !next) { url.searchParams.set('next', '1'); url.searchParams.set('seek', before); }
       return results(paged(url, next));
     },
 
-    item: async (ref, kept) => {
-      const token = await tokenOf(ref, kept);
+    item: async (ref, had) => {
+      const token = await tokenOf(ref, had);
       const [entry] = await entries([[ref, token]]);
       if (!entry) return fail('not-found', 'the API has no entry for the gallery');
-      return { ...itemOf(entry, home), thumbs: true, extra: { ...entry, id: entry.gid } as Json };
+      const { said } = await sheet(ref, token, 0);   // (the page its thumbnails and its pages are read from too)
+      const { comment, newer, shapes } = said ?? {}, kept = compact({ ...entry, id: entry.gid, comment, newer, shapes });
+      return compact({ ...itemOf(kept, home), thumbs: true, stats: scored(entry, said), extra: kept as unknown as Json });
     },
 
     pages: async (ref, kept) => {

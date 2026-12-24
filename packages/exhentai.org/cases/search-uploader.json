@@ -1,0 +1,28 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "tags": [
+        {
+          "kind": "tag",
+          "name": "goudoushi"
+        }
+      ],
+      "filters": {
+        "uploader": "Pokom"
+      }
+    }
+  ],
+  "proves": [
+    "S3.4",
+    "S3.5"
+  ],
+  "asks": [
+    "get-exhentai-org-68fe84e3",
+    "post-exhentai-org-api-php-956a316c"
+  ],
+  "signedIn": true,
+  "gives": "search-uploader.answer.json"
+}

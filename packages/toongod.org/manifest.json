@@ -389,7 +389,11 @@
     "chapters",
     "chapter.number",
     "chapter.title",
-    "chapter.posted"
+    "chapter.posted",
+    "related",
+    "stats.votes",
+    "stats.favourites",
+    "stats.views"
   ],
   "continuity": {
     "pageKey": "toongod://{title}/{chapter}/{n}.{ext}"

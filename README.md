@@ -38,7 +38,9 @@ Follow [PLAYBOOK.md](PLAYBOOK.md) from top to bottom; [spec/](spec/README.md) is
 | `lib/` | The helpers packed into every package | P2 |
 | `tools/` | The scaffold, the recorder, the lint, the tester and the release job | P2 |
 | `PLAYBOOK.md` | The fixed steps for adding a source | P2 |
-| `accepted.json` | The points the owner has accepted as "not applicable". Only the owner edits it | P2 |
+| `accepted.json` | The points the owner has accepted as "not applicable". Only the owner edits it. There is none until the first | P2 |
+| `seen.json` | What the owner has seen of a site by hand: the kind its sign-in has to be, a check that clears only in a browser. Only what the owner said goes in | P6 |
+| `kept/<id>/` | One record of each shape people's galleries of a site keep, for `derive`. From the owner, never written by a source's author | P6 |
 | `today.json` | What people's galleries carry today, for the sites they already have galleries from: the key, the site's home, one stored page's key, the form of a stored chapter's ref. Read from today's code. A source's author never edits it | P2 |
 
 The plan this follows is `plans/source-spec.md` in the app's checkout. The phases (P1, P2, …) are
@@ -54,7 +56,7 @@ Everything here is TypeScript, run by Node as it stands (Node 24 or later: no bu
 
 ## How a site is asked
 
-`record`, `live`, `look` and `sign-in` run the package in Shiori Desktop's own runner, started for
+`record`, `live`, `look`, `read` and `sign-in` run the package in Shiori Desktop's own runner, started for
 development (`tools/runner/`): the app's Electron, its sender, its site pages and its session,
 with the package loaded as its working folder. A source whose manifest needs what Shiori Desktop
 can't give (a site's check that passes only in a real browser) is run in Edge or Chrome instead, on
@@ -74,7 +76,7 @@ a profile of the tool's own (`tools/runner/browser.ts`). Nothing is shown on the
   the kind `cookies`), or the window a key is entered in, and ends when the window is closed.
   Pasted cookies and keys are kept encrypted in the data folder. An agent never runs it.
 - **Every request that reaches the site counts**, a site page's own included, against 60 live
-  requests for a build. A build whose budget is spent is refused before anything starts.
+  requests for a build, or what the owner granted it (`recordings/<id>/granted.json`). A build whose budget is spent is refused before anything starts.
 
 ## What the tools don't do yet
 
@@ -85,7 +87,7 @@ The spec says what a tool does when it's whole. Until then:
 - **`arrange`** has no check: its point (S6.2) reads "this tester doesn't check … yet".
 - **The app doesn't show a source's report yet.** It's published with each package (`report.json`).
 - **`today.json` has a stored page's key, and a stored chapter ref's form, for the sites rebuilt
-  so far.** Each is added, from the site's continuity sheet, before its source is rebuilt.
+  so far.** Each is added, from today's code, before its source is rebuilt.
 - **There's no `bench`.**
 
 ## Rules of this repository

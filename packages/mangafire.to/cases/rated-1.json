@@ -1,0 +1,14 @@
+{
+  "call": "list",
+  "args": [
+    "rated",
+    null
+  ],
+  "asks": [
+    "page-site-get-1dcbf20e"
+  ],
+  "proves": [
+    "S3.1"
+  ],
+  "gives": "rated-1.answer.json"
+}

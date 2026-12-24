@@ -1,0 +1,17 @@
+{
+  "exhentai.org": {
+    "on": "2026-12-12",
+    "saw": "the forums' sign-in page: its human check never ends in Shiori Desktop's window",
+    "signIn": "cookies"
+  },
+  "koakuma.moe": {
+    "on": "2026-12-22",
+    "saw": "the 18+ page passes there; the reader's daily check (403, \"Quick check\") never clears",
+    "check": "browser"
+  },
+  "toongod.org": {
+    "on": "2026-12-12",
+    "saw": "the site's check never clears there, and does in Chrome",
+    "check": "browser"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://api.e-hentai.org/api.php",
+    "body": "{\"method\":\"gdata\",\"gidlist\":[[2387750,\"f785758f01\"],[2305872,\"0c58309b4f\"]],\"namespace\":1}",
+    "headers": {
+      "content-type": "application/json"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://api.e-hentai.org/api.php",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "1333"
+    },
+    "body": "post-api-e-hentai-org-api-php-512ba248.html"
+  },
+  "at": "2026-12-24T21:25:38.064Z"
+}

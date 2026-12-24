@@ -43,3 +43,6 @@ Read from this source's recordings (`recordings/toongod.org`).
   time stays as it was when its series is read again.
 - **Chapter names** are "Chapter {n}", sometimes with more ("Chapter 65 - Season 1 END"), which is the chapter's title.
 - **Its tags** are the 38 genres its search filters by. A typed tag outside them finds nothing.
+- **Its votes, views and bookmarks** are on a series' own page alone ("out of 476", "it has 5.6M views", "5.1K Users bookmarked"), short
+  for the large ones. A card says its score.
+- **The series like it** are a heading and a list among what the site writes round the summary.

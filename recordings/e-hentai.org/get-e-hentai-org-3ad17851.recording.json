@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://e-hentai.org/?f_search=tag%3A%22goudoushi%24%22+uploader%3A%22Pokom%22",
+    "headers": {
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://e-hentai.org/?f_search=tag%3A%22goudoushi%24%22+uploader%3A%22Pokom%22",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "10934"
+    },
+    "body": "get-e-hentai-org-3ad17851.html"
+  },
+  "at": "2026-12-24T21:25:37.090Z"
+}

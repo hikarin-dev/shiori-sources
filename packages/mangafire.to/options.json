@@ -1,5 +1,6 @@
 {
   "seen": [
+    "https://mangafire.to/",
     "https://mangafire.to/browse"
   ],
   "orders": {
@@ -32,7 +33,8 @@
     "Release year (to)": "year-to",
     "Chapters (min)": "chapters",
     "Chapters (max)": "chapters-most",
-    "Tag links": "tags"
+    "Tag links": "tags",
+    "Hot (the front page's Latest Updates)": "hot"
   },
   "versions": "chapters",
   "quality": {
@@ -50,9 +52,7 @@
       "/titles/{hid}/volumes": "chapters",
       "/chapters/{id}, /volumes/{id}": "pages",
       "/tags (keyword)": "search",
-      "/titles/top": {
-        "left": "the front page's ranks of a day: the lists by views say as much, and go on"
-      },
+      "/titles/top": "list",
       "/titles/random, /recommendations, /titles/{hid}/recommendations, /titles/{hid}/collections": {
         "left": "no call of a source answers a title at random, or titles like another"
       },
@@ -72,5 +72,52 @@
     "key": {
       "left": "it gives out no key, and a sign-in adds a person's own lists alone"
     }
+  },
+  "lists": {
+    "recent-day": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order",
+    "recent-week": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order",
+    "recent-month": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order",
+    "followed-day": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order",
+    "followed-week": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order",
+    "followed-month": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order"
+  },
+  "listings": {
+    "Latest Updates": "latest",
+    "Most Recent Popular, Day": "recent-day",
+    "Most Recent Popular, Week": "recent-week",
+    "Most Recent Popular, Month": "recent-month",
+    "Most Follows, New Comics, Day": "followed-day",
+    "Most Follows, New Comics, Week": "followed-week",
+    "Most Follows, New Comics, Month": "followed-month",
+    "Browse: Recently added": "new",
+    "Browse: Trending": "trending",
+    "Browse: Most viewed (7 days)": "popular-week",
+    "Browse: Most viewed (30 days)": "popular",
+    "Browse: Most viewed (all time)": "popular-all",
+    "Browse: Highest rated": "rated",
+    "Browse: Rank": "rank",
+    "Browse: Most followed": "followed",
+    "Browse: Title, Year": "title",
+    "Random": {
+      "left": "one title by chance, and no list"
+    },
+    "Collections, Bookmarks": {
+      "left": "members' own lists of titles: no source has a person's own list yet"
+    }
+  },
+  "words": {
+    "left": "its search takes a keyword alone, and its Browse page has a control for all the rest: its client sends the words as they are typed, and none of its pages names an operator"
+  },
+  "reader": {
+    "Strip": "reader-strip",
+    "Page by page": "reader",
+    "A volume": "reader-volume"
+  },
+  "fields": {
+    "original": "a title says its type (manga, manhwa, manhua) and the languages of its chapters, never the one it was made in",
+    "related": "\"You may also like\" is a request of its own for each title opened (/titles/{hid}/recommendations), and the library doesn't show titles like another",
+    "stats.views": "its counts by views order its lists, and no answer says one",
+    "schedule": "no answer and no page says a weekday",
+    "chapter.pages": "a chapter's row says its number, name, volume, language, type and date, and no count of pages"
   }
 }

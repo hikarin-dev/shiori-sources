@@ -1,0 +1,18 @@
+{
+  "call": "item",
+  "args": [
+    "4422094",
+    {
+      "token": "b20866907b"
+    }
+  ],
+  "proves": [
+    "S3.7"
+  ],
+  "asks": [
+    "post-exhentai-org-api-php-92dc7a68",
+    "get-exhentai-org-g-4422094-b20866907b-56c1abff"
+  ],
+  "signedIn": true,
+  "gives": "item-newer.answer.json"
+}

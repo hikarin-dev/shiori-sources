@@ -1,0 +1,38 @@
+{
+  "call": "search",
+  "args": [
+    "female:nun or female:miko language:english",
+    null
+  ],
+  "asks": [
+    "get-ltn-gold-usergeneratedcontent-net-index-english-nozomi-d6d772fb",
+    "get-ltn-gold-usergeneratedcontent-net-tag-female-nun-all-nozomi-a467db29",
+    "get-ltn-gold-usergeneratedcontent-net-tag-female-miko-all-nozomi-0a09ef0e",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4427879-js-4d9f2fb6",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4420921-js-a05fd796",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4419947-js-bb49e671",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4419734-js-f3bb570c",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4419208-js-17518d59",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4416266-js-a8cec6aa",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4416059-js-de56561d",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4415731-js-11c75f66",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4410588-js-9e7d888f",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4408898-js-6df5992f",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4402975-js-8cafcfe4",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4402494-js-b6605172",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4402464-js-8684e6cb",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4402385-js-1de30ff2",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4402181-js-b7a59711",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4401147-js-352d57dd",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4401108-js-e73144d1",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4400250-js-b2f54871",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4392334-js-f8204faf",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4390456-js-dbd261da",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4387945-js-2090188b",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4385579-js-f78860bd",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4385303-js-ffbf081c",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4385301-js-5e39b0d0",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4385298-js-5f84826d"
+  ],
+  "gives": "search-either.answer.json"
+}

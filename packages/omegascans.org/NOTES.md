@@ -94,3 +94,7 @@ Read from this source's recordings (`recordings/omegascans.org`).
 - **A chapter's own answer names who bought it** (`who_bought`: other readers' account ids and roles). The
   recorder keeps answers whole, so `recordings/omegascans.org/get-api-omegascans-org-chapter-…` holds those ids
   as the site gave them to anyone.
+- **The front page's trending** series are `/trending?type=daily` and `weekly`: ten each, novels among them, with their bookmarks
+  (`meta.who_bookmarked_count`) and no score.
+- **"Official"** is the lists' own request with `partner=true`, the newest first (read in that page's script, 2026-12-25). The menu's
+  "Event" is badges for members, and "For You" is made from a person's own history.
