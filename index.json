@@ -1,7 +1,7 @@
 {
   "format": 1,
   "spec": "1",
-  "made": "2026-12-24T11:25:24.813Z",
+  "made": "2026-12-24T11:40:21.274Z",
   "packages": [
     {
       "id": "e-hentai.org",
@@ -45,7 +45,7 @@
     },
     {
       "id": "exhentai.org",
-      "version": "1.2",
+      "version": "1.3",
       "spec": "1.0",
       "name": "ExHentai",
       "icon": "https://exhentai.org/favicon.ico",
@@ -76,12 +76,12 @@
         "*.hath.network:*"
       ],
       "needs": [],
-      "path": "packages/exhentai.org/1.2/",
+      "path": "packages/exhentai.org/1.3/",
       "files": {
-        "manifest.json": "91a7654ede0217bc9f6106834b3a0322fe3c694e6ba3176787ecf34a7ed267cb",
-        "source.js": "ce20a1f3411fa749c75249e9c1dadd44a86d9779006f911979434434319dcc64",
-        "capture.js": "ecc30d7e70c48d8206534c543ab2fcdb038c19a36d3a9923712a01ce85c4c753",
-        "report.json": "621645d824dccb49efb55aa1d32905ce0b0e03927b5e0e27006b15e079572a7d"
+        "manifest.json": "1b9351a5a9c1622c2e9cf907f48e6a9eca5c5992f1e0e7d63f828e2ced0c5ec7",
+        "source.js": "6d88ac24d80356790dd983a9cfb86f4f4c369c5713cccfc722b0cbe26f1efe4c",
+        "capture.js": "9b478a3b71d6f261a07b94a515663cea562cd3bc5135248e1d1aaab25007d11b",
+        "report.json": "2b72e9b80901796892f4e2daf10888c4a698acf8b638daef147e4bd8cb36f870"
       }
     },
     {
