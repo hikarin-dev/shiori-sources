@@ -1,10 +1,11 @@
 // koakuma.moe: Koakuma's galleries, one work each. Its lists are the site's own documented API
 // (`/api/v1/openapi.yaml`), which gives a signed-out request a gallery's title, cover, category, language and pages;
 // its search is the site's own search page (`/browse`), which has every order and filter where the API takes words in
-// two orders alone; its tags, people and pages' thumbnails are on the gallery's own page (`/g/{id}`), and its pictures'
-// addresses in the reader (`/g/{id}/read/1`).
+// two orders alone; its cards' tags and people are the API's too, a whole part's galleries asked by their numbers at once;
+// a gallery opened and its pages' thumbnails are its own page's (`/g/{id}`), and its pictures' addresses the reader's
+// (`/g/{id}/read/1`).
 import {
-  absolute, all, attr, category, compact, defineSource, fail, filled, first, keptPage, languageCode, namespaced, parse, people, seconds, text,
+  absolute, all, attr, category, compact, defineSource, fail, first, keptPage, languageCode, namespaced, parse, people, seconds, text,
   type Derived, type How, type Item, type Json, type Page, type Part, type Read, type Tag, type TagKind,
 } from '../../lib/index.ts';
 
@@ -66,6 +67,25 @@ function cardOf(entry: unknown): Item[] {
     language: languageCode(isObj(a.language) ? str(a.language.name) : undefined),
     posted: seconds(str(a.published_at)), counts: pages ? { pages } : undefined,
   })];
+}
+
+/** What the API's answer to several galleries says of each, as a gallery's page is kept (`galleryOf`), by its number. */
+function detailedOf(json: Obj): Map<string, Obj> {
+  const names = new Map<string, string>();
+  for (const one of Array.isArray(json.included) ? json.included : []) {
+    const a = isObj(one) && one.type === 'tags' && isObj(one.attributes) ? one.attributes : null, space = str(a?.namespace), name = str(a?.name);
+    if (a && space && name && space !== 'uploader') names.set(String((one as Obj).id), `${space}:${name}`);
+  }
+  const found = new Map<string, Obj>();
+  for (const one of Array.isArray(json.data) ? json.data : []) {
+    if (!isObj(one) || !str(one.id) || !isObj(one.attributes)) continue;
+    const a = one.attributes, its = isObj(one.relationships) && isObj(one.relationships.tags) ? one.relationships.tags.data : null;
+    found.set(str(one.id)!, compact<Obj>({
+      title: text(a.title), alt: text(a.subtitle), language: isObj(a.language) ? str(a.language.name) : undefined,
+      tags: (Array.isArray(its) ? its : []).flatMap((t) => (isObj(t) ? names.get(String(t.id)) ?? [] : [])),
+    }));
+  }
+  return found;
 }
 
 /** One gallery of the search page's as a card. */
@@ -159,7 +179,7 @@ export default defineSource((h) => {
     if (!cards.length && !first(doc, 'form[action="/browse"]')) return fail('changed', 'the search page isn\'t as expected');
     return { items: cards.flatMap(foundOf), next: cards.length && first(doc, 'a[rel~="next"][href*="page="]') ? page + 1 : null };
   };
-  /** A gallery's page, kept a while: its card, the gallery opened and its thumbnails ask it once. A gallery the site hasn't
+  /** A gallery's page, kept a while: the gallery opened and its thumbnails ask it once. A gallery the site hasn't
    *  is its 404. */
   const gallery = keptPage(h, 'g', async (ref) => galleryOf(ref, (await h.fetch(`${HOME}/g/${refOf(ref)}`)).text ?? ''));
 
@@ -168,11 +188,22 @@ export default defineSource((h) => {
       galleries(WINDOWS[kind] ? { sort: '-popularity', 'filter[window]': WINDOWS[kind] } : { sort: '-published_at' }, next, how),
     search: async (query, next, how) => found(query, next, how),
 
-    // No list says a gallery's tags, nor the search page its language: they're on each card's own page.
-    detailsOf: (cards) => filled(cards, async ({ ref }) => {
-      const { people: by, tags, altTitles, language } = derivedOf((await gallery(ref)).kept);
-      return compact({ people: by, tags, altTitles, language });
-    }),
+    // No list says a gallery's tags, nor the search page its language: the API says them of up to 48 galleries at once,
+    // asked by their numbers. A list's part has 24, a search's 48.
+    detailsOf: async (cards) => {
+      const url = new URL(API);
+      url.searchParams.set('filter[id]', cards.map(({ ref }) => refOf(ref)).join(','));
+      url.searchParams.set('include', 'tags');
+      const { json } = await h.fetch(url.href, { as: 'json', headers: { accept: 'application/vnd.api+json' } });
+      if (!isObj(json) || !Array.isArray(json.data)) return fail('changed', 'the API\'s answer to several galleries has none');
+      const found = detailedOf(json);
+      return cards.map((card) => {
+        const kept = found.get(card.ref);
+        if (!kept) return card;
+        const { people: by, tags, altTitles, language } = derivedOf(kept);
+        return { ...card, ...compact({ people: by, tags, altTitles, language }) };
+      });
+    },
 
     item: async (ref) => {
       const { kept } = await gallery(ref);

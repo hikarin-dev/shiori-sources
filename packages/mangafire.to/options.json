@@ -33,5 +33,40 @@
     "Chapters (min)": "chapters",
     "Chapters (max)": "chapters-most",
     "Tag links": "tags"
+  },
+  "api": {
+    "docs": {
+      "left": "none: the site names no API for others (its footer has App, Request, Contact); the requests were read from its own client's script (2026-12-24)"
+    },
+    "requests": {
+      "/titles": "list",
+      "/titles (keyword)": "search",
+      "/titles/{hid}": "detailsOf",
+      "/titles/{hid}/chapters": "chapters",
+      "/titles/{hid}/volumes": "chapters",
+      "/chapters/{id}, /volumes/{id}": "pages",
+      "/tags (keyword)": "search",
+      "/titles/top": {
+        "left": "the front page's ranks of a day: the lists by views say as much, and go on"
+      },
+      "/titles/random, /recommendations, /titles/{hid}/recommendations, /titles/{hid}/collections": {
+        "left": "no call of a source answers a title at random, or titles like another"
+      },
+      "/tags (ids)": {
+        "left": "tags' names by their ids: the filters' are in the source"
+      },
+      "/user/*": {
+        "left": "an account's own lists"
+      }
+    },
+    "several": {
+      "left": "its client asks titles' details one by one, and its only request by several ids is for tags' names; a list says no tags or people"
+    },
+    "file": {
+      "left": "its client has no download: pages come one by one"
+    },
+    "key": {
+      "left": "it gives out no key, and a sign-in adds a person's own lists alone"
+    }
   }
 }

@@ -19,5 +19,28 @@
     "Author, Artist": "people",
     "A genre's own link": "tags",
     "Genres condition (OR / AND)": "any"
+  },
+  "api": {
+    "docs": {
+      "left": "the site is WordPress, whose own API (`/wp-json/`) answers visitors 401 `rest_login_required`, \"REST API restricted to authenticated users\" (2026-12-24)"
+    },
+    "requests": {
+      "/?s=&post_type=wp-manga": "list",
+      "/page/{n}/?s=&post_type=wp-manga": "search",
+      "/webtoon/{series}/": "detailsOf",
+      "/webtoon/{series}/{chapter}/": "pages",
+      "/wp-json/*": {
+        "left": "closed to visitors"
+      }
+    },
+    "several": {
+      "left": "the API that could is closed to visitors, and a list's page says no type or count of a series"
+    },
+    "file": {
+      "left": "its pages have no download: a chapter's pictures come one by one"
+    },
+    "key": {
+      "left": "it gives out none"
+    }
   }
 }

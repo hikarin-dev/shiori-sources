@@ -16,5 +16,35 @@
     "Status": "status",
     "Tags": "genre",
     "A tag's own link": "tags"
+  },
+  "api": {
+    "docs": {
+      "left": "none: the site's pages link to none, and its \"API Keys\" page is its staff's (role Admin); the requests were read from its own scripts and the references (2026-12-24)"
+    },
+    "requests": {
+      "GET /query": "list",
+      "GET /query (query_string, tags_ids)": "search",
+      "GET /series/{slug}": "detailsOf",
+      "GET /chapter/query": "chapters",
+      "GET /chapter/{series}/{chapter}": "pages",
+      "GET /tags": {
+        "left": "the tags' names and ids, which the manifest's filters hold already"
+      },
+      "GET /trending": {
+        "left": "the front page's ten of a day or a week: no parts that move on"
+      },
+      "comments, bookmarks, purchases, announcements": {
+        "left": "an account's own, or nothing of a series Shiori shows"
+      }
+    },
+    "several": {
+      "left": "its scripts ask series one by one by their slugs, and a list says no tags or people, whatever it is asked"
+    },
+    "file": {
+      "left": "its scripts have no download: pages come one by one"
+    },
+    "key": {
+      "left": "keys are its staff's alone"
+    }
   }
 }

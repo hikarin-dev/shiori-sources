@@ -1,0 +1,21 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://koakuma.moe/api/v1/galleries?filter%5Bid%5D=75394%2C83310&include=tags",
+    "headers": {
+      "accept": "application/vnd.api+json",
+      "referer": "https://koakuma.moe/",
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://koakuma.moe/api/v1/galleries?filter%5Bid%5D=75394%2C83310&include=tags",
+    "headers": {
+      "content-type": "application/vnd.api+json",
+      "content-length": "6851"
+    },
+    "body": "get-koakuma-moe-api-v1-galleries-618dbd8f.json"
+  },
+  "at": "2026-12-24T11:17:22.401Z"
+}

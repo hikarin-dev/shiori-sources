@@ -8,7 +8,7 @@ What was learned about the site while writing this source (2026-12-21 to 2026-12
   through the recorder. Facts taken: `GET /galleries` with `page[number]` (to 10,000), `page[size]` (to 48), `sort` (`-published_at`,
   `-popularity`), `filter[window]` (`day`, `week`, `month`, `halfyear`, `year`, for popularity alone), `filter[q]` (never with
   popularity), `filter[cat]` (Manga 1, Doujinshi 2, Artist CG 4, Non-H 8, Cosplay 16) and `filter[lang]` (ISO 639 codes, by commas);
-  what a gallery is there; that a signed-out request is given no tags; its limits, 120 requests a minute for one address and a
+  what a gallery is there; that a signed-out list is given no tags; `filter[id]` (to 48) and `include=tags`, which are; its limits, 120 requests a minute for one address and a
   search every 3 seconds (the basis of the bucket); 429 with `Retry-After`; and its errors `/api/v1/problems/age-gate` and
   `/api/v1/problems/human-check` (two of the `check` signs).
 - Keiyoushi's Koakuma extension (Apache-2.0), at commit `df1599af46777c1c63f36341fd3fe30560feeb8b`:
@@ -21,12 +21,13 @@ What was learned about the site while writing this source (2026-12-21 to 2026-12
 - **Three things may stand before a page.** A check that passes by itself in a real page ("re not a bot!"), kept in the browser's
   session, so the source declares a page of the site that earns it. An 18+ page (a form posted to `/age`), and in the reader a check
   once a day (a form posted to `/clearance`): a person passes those two, on the site, and the source says so.
-- **The API gives no tags signed out**, and no address of a page's picture. A card's tags and people come of the gallery's own page,
-  each card its own request (`details: each`), and the pictures of the reader.
-- **An API key wouldn't do instead** (read in its description, 2026-12-24): a member's key brings a list's tags in the list's own answer, but
-  only those of the namespaces female, male, mixed, other, tag and location, and only those the member follows until they set another
-  choice on the site; an artist or a group only where followed, a parody or a character never. There is no request for several
-  galleries by their numbers. So the gallery's own page is asked still.
+- **A list of the API's gives no tags signed out; galleries asked by their numbers do.** `GET /galleries?filter[id]=` takes up to 48 and
+  needs no key; with `include=tags` it says every tag of each, its people, its other title and its language. It isn't counted as a search.
+  So a part's cards are one request (`details: apart`): 24 of a list's, 48 of the search's. The tags came out the same as the
+  galleries' own pages' (2026-12-24). A gallery that is gone or merged is left out of the answer, and its card stays as it was.
+  (Until 1.3 this said there was no such request, and each card's page was asked: the API's description hadn't been read whole.)
+- **A key adds nothing a source reads** (the same description): 240 requests a minute for 120, and the member's own favourites, history,
+  ratings, followed tags and saved searches. No request gives an address of a page's picture, or a gallery as one file.
 - **A search reads the site's own search page** (`/browse?q=`), not the API: the page takes nine orders and its categories,
   languages, collections and "only show" with any words, where the API takes few of them and no popularity with words (2026-12-24).
   The lists stay the API's.

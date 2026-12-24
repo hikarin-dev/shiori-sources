@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-24T09:17:03.777Z",
+  "at": "2026-12-24T11:23:38.145Z",
   "sourceHash": "21049924e3e189dd4a20ff8f5ba5f99fb08f2618572afc7bdbf56921aecfe0d0",
-  "requests": 32,
+  "requests": 34,
   "hosts": [
     "i2.nhentai.net",
     "nhentai.net",
@@ -43,7 +43,8 @@
     "search-week": "same",
     "thumb": "same",
     "thumbs": "same",
-    "thumbs-long": "same"
+    "thumbs-long": "same",
+    "details-part": "same"
   },
   "asked": {
     "account-signed-out": "2026-12-22T03:31:59.144Z",
@@ -80,7 +81,8 @@
     "search-week": "2026-12-22T03:31:59.144Z",
     "thumb": "2026-12-22T03:31:59.144Z",
     "thumbs": "2026-12-22T03:31:59.144Z",
-    "thumbs-long": "2026-12-24T09:17:03.777Z"
+    "thumbs-long": "2026-12-24T09:17:03.777Z",
+    "details-part": "2026-12-24T11:23:38.145Z"
   },
   "points": {
     "S3.15": "pass",

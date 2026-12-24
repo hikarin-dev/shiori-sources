@@ -101,6 +101,20 @@ In this order, stopping when the facts are enough:
    examples in `test/results/`), and Kotatsu's parsers (`KotatsuApp/kotatsu-parsers`);
 3. the site's own published API documentation.
 
+**The API is looked for every time, and its documentation read whole,** whatever 1 and 2 gave: they often use
+an old or small part of it. Look for a link on the site (its footer, its help or settings pages, its forum or news),
+and in the references for the usual places (`/api`, `/api/docs`, `openapi.yaml`, `openapi.json`, `swagger`, `/wp-json`, a
+GraphQL address). Documentation behind what the site asks a person first is read through `record`. Then answer,
+in `options.json`'s `api` (S3.16), with every request it has:
+
+- **Can one request answer several items** (ids by commas, a repeated parameter, a batch address, an `include` on a
+  list), and how many at most? Then `detailsOf` asks a part's cards together.
+- **Is there a whole work as one file?** Then `archive` gives it.
+- **What does a key or a sign-in add?** Say it to the owner where it's worth having.
+- **What are its limits?** They're the basis of the pace.
+
+A request named in one place and not in another is looked up, never guessed absent: "there is none" says what was read.
+
 - **Take facts, not code:** addresses, parameters, limits, quirks. Copy nothing and translate
   nothing line by line. The references carry licences, and packages are published.
 - **A source may carry the site's own logic** (a signer, a table, a key, the steps its pages take)
@@ -133,9 +147,10 @@ it. For a site people already have galleries from, it's the key those galleries 
   away once a word is typed is a fault, unless the site's own search is so.
 - **`options.json`**: open the site's own search page and lists, and write down every order and filter
   they show ([spec/package.md](spec/package.md)). Its API often takes fewer: then the search reads the page.
+  Its `api` is step 2's answers.
 - `details`: how Browse's cards come by their tags, people, category, language and page or chapter counts (S3.6):
   `inline` where the list's answer has them, else `detailsOf`: `apart` where a few requests serve a whole part's
-  cards, `each` where every card costs one (`"spec": "1.1"`). The page a card is read from is often the one its
+  cards, `each` only where the site has no request for several items and every card costs one (`"spec": "1.1"`). The page a card is read from is often the one its
   item and thumbnails are read from too: `keptPage` asks it once.
 - A window of time over a popular list (today, this week, this year) is a list of its own, never a filter (S3.4).
 - `settings`: what the person may choose. A site that keeps one series in many languages has
@@ -175,6 +190,7 @@ The cases a source needs, at the least:
 | a card's tags, people and counts, from the list itself or `detailsOf` | details on cards |
 | with a `languages` setting: a series' chapters, choosing a language it lacks | it lists those it has |
 | details at requests of their own (`apart`, `each`): `detailsOf` with two cards or more | which of the two words is right |
+| details `apart`: `detailsOf` with every card of the longest part a list or a search gives | one request takes a whole part |
 | a whole gallery as one file, page thumbnails, who is signed in: each the site has | `archive`, `thumbs`, `account` |
 | page thumbnails of a long work: the first part and the next, or all in one | every page has one |
 | something that isn't there | the call fails as `not-found` |

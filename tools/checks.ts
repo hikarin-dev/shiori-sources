@@ -84,6 +84,40 @@ export interface Offered {
   orders: Record<string, string | { left: string }>;
   filters: Record<string, string | { left: string }>;
   lists?: Record<string, string>;
+  api?: Api;
+}
+/**
+ * `options.json`'s `api`: what the site's API can do for a source, its documentation read whole (calls.md, S3.16). `docs`:
+ * the documentation's addresses, or where it was looked for. `requests`: every request it has that reads something, by its
+ * name there, each with the source's call that makes it or why it is left out. Then the three things that are missed:
+ * `several`, the request that answers several items at once; `file`, the one that gives a whole work as one file (both by
+ * their names in `requests`); `key`, what a key or a sign-in adds. Each says why not where there is none.
+ */
+export interface Api {
+  docs: string[] | { left: string };
+  requests: Record<string, string | { left: string }>;
+  several: string | { left: string };
+  file: string | { left: string };
+  key: string | { left: string };
+}
+/** What of `options.json`'s `api` doesn't hold against the source, or null. `has`: whether the source has a call. */
+function apiFault(api: Api | undefined, manifest: Manifest, has: (call: string) => unknown): string | null {
+  if (!api) return 'options.json has no `api`: whether the site documents an API, every request of it, and what it has for several items at once, for a whole work as one file, and for a key (calls.md, S3.16)';
+  const why = (said: unknown) => typeof said === 'object' && said !== null && !!(said as { left?: string }).left?.trim();
+  if (Array.isArray(api.docs) ? !api.docs.length || !api.docs.every((at) => URL.parse(at)?.protocol === 'https:') : !why(api.docs)) return 'options.json: `api.docs` names neither the API\'s documentation nor where it was looked for';
+  const requests = Object.entries(api.requests ?? {});
+  if (!requests.length) return 'options.json: `api.requests` lists no request';
+  const lost = requests.find(([, as]) => (typeof as === 'string' ? !has(as) : !why(as)));
+  if (lost) return `options.json: the API's "${lost[0]}" ${typeof lost[1] === 'string' ? `is \`${lost[1]}\`, a call the source doesn't have` : 'is left out with no reason'}`;
+  for (const [name, what] of [['several', 'answers several items at once'], ['file', 'gives a whole work as one file']] as const) {
+    const said = api[name];
+    if (typeof said === 'string' ? typeof api.requests[said] !== 'string' : !why(said)) return `options.json: \`api.${name}\` names neither the request of \`api.requests\` a call makes that ${what}, nor why there is none`;
+  }
+  if (typeof api.key === 'string' ? !api.key.trim() : !why(api.key)) return 'options.json: `api.key` says neither what a key or a sign-in adds nor why the source has none';
+  if (typeof api.several === 'string' && manifest.details === 'each') return `"${api.several}" answers several items at once, and \`details\` is \`each\`: ask a part's cards together (\`apart\`)`;
+  if (typeof api.file === 'string' ? api.requests[api.file] !== 'archive' : has('archive')) return typeof api.file === 'string' ? `"${api.file}" gives a whole work as one file, and \`archive\` doesn't make it` : 'options.json: `api.file` says there is no whole-work file, and the source has `archive`';
+  if ((typeof api.key === 'string') !== !!manifest.auth) return manifest.auth ? 'options.json: `api.key` says the source has none, and the manifest declares `auth`' : 'options.json: `api.key` says what a key adds, and the manifest declares no `auth`: declare it, or say why it is left out';
+  return null;
 }
 /** What of `options.json` doesn't hold against the manifest, or null. */
 function optionsFault(offered: Offered | undefined, manifest: Manifest): string | null {
@@ -276,6 +310,7 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       const window = manifest.filters?.find((f) => spans(f).length > 1);
       return window ? failed(`the filter "${window.id}" is a window of time (${spans(window).join(', ')}): each is a list of its own, and an order of the search where that takes it`) : ((fault) => (fault ? failed(fault) : pass))(optionsFault(e.offered, manifest));
     },
+    'S3.16': () => ((fault) => (fault ? failed(fault) : pass))(apiFault(e.offered?.api, manifest, has)),
     'S3.6': () => {
       const bare = bareCards();
       if (bare.length) return failed(`an item says ${bare.join(', ')}, and no card does: a card gives them in the list's own answer (\`details: inline\`), or by \`detailsOf\` (\`apart\`, \`each\`)`);
@@ -286,6 +321,9 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
         const cardsOf = (c: Case) => (c.args[0] as unknown as Item[]).length;
         const dear = several.find(({ c }) => c.asks!.length >= cardsOf(c));
         if (dear && manifest.details === 'apart') return failed(`${dear.c.name}: \`detailsOf\` took ${dear.c.asks!.length} requests for ${cardsOf(dear.c)} cards, so \`details\` is \`each\``);
+        // (A request for several items takes so many and no more: a part of a list's or a search's own length says it is enough.)
+        const longest = Math.max(0, ...of('list', 'search').map(({ r }) => (r.value as unknown as { items: Item[] }).items.length)), most = Math.max(...several.map(({ c }) => cardsOf(c)));
+        if (manifest.details === 'apart' && most < longest) return failed(`a part has up to ${longest} cards, and no case asks \`detailsOf\` of more than ${most}: a case asks it of a whole part's`);
         if (!dear && manifest.details === 'each') return failed('`detailsOf` takes fewer requests than it has cards, so `details` is `apart`');
       }
       return pass;

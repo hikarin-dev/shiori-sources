@@ -59,7 +59,7 @@ test('one verdict per point of the spec: what the cases prove passes, what nothi
   assert.match(all['S1.8']!.why!, /in `gives` and filled by no case: cover/);
   assert.deepEqual([is('S3.9'), is('S6.1'), is('S3.15'), is('S1.10')], ['untested', 'untested', 'untested', 'untested'], 'S1.10 also needs a run against the site');
   assert.deepEqual([is('S9.1'), is('S10.1'), all['S9.1']!.why], ['n/a', 'n/a', 'no one has galleries from it yet']);
-  assert.equal(Object.keys(all).length, 77, 'every point a source owes has a verdict');
+  assert.equal(Object.keys(all).length, 78, 'every point a source owes has a verdict');
   assert.deepEqual(waiting(e, all), []);
 });
 
@@ -381,6 +381,33 @@ test('S3.4 every order and filter the site offers is had or left out with a reas
   assert.match(says({ seen, orders: whole.orders, filters: whole.filters }), /the list "latest" isn't an order of the search/);
   assert.match(says({ ...whole, seen: [] }), /names no page of the site/);
   assert.match(says({ ...whole, orders: { ...whole.orders, Random: { left: 'it has no parts' } } }), /^untested/, 'what holds still waits for its cases');
+});
+
+test('S3.16 what the site\'s API offers is said: every request, several items at once, a whole file, a key; and none it has goes unused', async () => {
+  const e = await evidence();
+  const calls = (...more: string[]): Evidence['out'] => ({ ...e.out, calls: [...new Set([...e.out.calls, 'detailsOf', ...more])] as Evidence['out']['calls'] });
+  const none = { left: 'its documentation, read whole, has none' };
+  const api = { docs: ['https://example.org/api/docs'], requests: { 'GET /works': 'list', 'GET /works?ids=': 'detailsOf', 'GET /comments': none }, several: 'GET /works?ids=', file: none, key: none };
+  const says = (more: Partial<NonNullable<NonNullable<Evidence['offered']>['api']>> | null, m: Partial<Manifest> = {}, out = calls()) => {
+    const offered = { seen: ['https://example.org/search'], orders: {}, filters: {}, ...(more ? { api: { ...api, ...more } } : {}) };
+    const v = verdicts({ ...e, out, offered, pkg: { ...e.pkg, manifest: { ...e.pkg.manifest, ...m } as Manifest } })['S3.16']!;
+    return `${v.is}: ${v.why}`;
+  };
+  assert.match(says({}), /^pass/);
+  assert.match(says(null), /fail: options\.json has no `api`/);
+  assert.match(says({ docs: [] }), /names neither the API's documentation nor where it was looked for/);
+  assert.match(says({ docs: { left: 'none: no link to one, and its scripts ask no address' } }), /^pass/);
+  assert.match(says({ requests: {} }), /lists no request/);
+  assert.match(says({ requests: { ...api.requests, 'GET /related': { left: ' ' } } }), /"GET \/related" is left out with no reason/);
+  assert.match(says({ requests: { ...api.requests, 'GET /me': 'account' } }), /"GET \/me" is `account`, a call the source doesn't have/);
+  assert.match(says({ several: { left: '' } }), /`api\.several` names neither/);
+  assert.match(says({ several: 'GET /comments' }), /`api\.several` names neither/, 'a request that is left out serves no one');
+  assert.match(says({}, { details: 'each' }), /"GET \/works\?ids=" answers several items at once, and `details` is `each`/);
+  assert.match(says({ several: none }, { details: 'each' }), /^pass/);
+  assert.match(says({ file: 'GET /works' }), /"GET \/works" gives a whole work as one file, and `archive` doesn't make it/);
+  assert.match(says({}, {}, calls('archive')), /says there is no whole-work file, and the source has `archive`/);
+  assert.match(says({ requests: { ...api.requests, 'GET /zip': 'archive' }, file: 'GET /zip' }, {}, calls('archive')), /^pass/);
+  assert.match(says({ key: 'twice the requests' }), /declares no `auth`/);
 });
 
 test('S3.10 thumbnails go on to the last page the item says, and a short work proves nothing', async () => {

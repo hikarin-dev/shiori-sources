@@ -31,5 +31,46 @@
     "popular-month": "the API ranks its windows of popularity itself and takes no words with them, and the search page has no such order",
     "popular-halfyear": "the API ranks its windows of popularity itself and takes no words with them, and the search page has no such order",
     "popular-year": "the API ranks its windows of popularity itself and takes no words with them, and the search page has no such order"
+  },
+  "api": {
+    "docs": [
+      "https://koakuma.moe/api/docs",
+      "https://koakuma.moe/api/v1/openapi.yaml"
+    ],
+    "requests": {
+      "GET /galleries": "list",
+      "GET /galleries?filter[id]=": "detailsOf",
+      "/browse?q= (its search page)": "search",
+      "/g/{id} (a gallery's page)": "item",
+      "/g/{id}/read/1 (the reader)": "pages",
+      "GET /galleries?filter[q]=": {
+        "left": "the search page has every order and filter, where this takes few of them (S3.4)"
+      },
+      "GET /galleries/{id}": {
+        "left": "its page says the same, and its first thumbnails in the same request"
+      },
+      "GET /galleries/{id}/versions, /related-list": {
+        "left": "other versions and galleries like it: no call of a source answers them"
+      },
+      "GET /galleries/{id}/chapter-marks": {
+        "left": "names for places inside a gallery: the model has none"
+      },
+      "GET /tags?filter[prefix]=": {
+        "left": "suggestions of tags as a person types: no call of a source answers them"
+      },
+      "GET /collections, a gallery's torrents": {
+        "left": "members' own lists, and another program's files"
+      },
+      "what a key needs (favourites, history, ratings, followed and blocked tags, saved searches)": {
+        "left": "a member's own lists and marks"
+      }
+    },
+    "several": "GET /galleries?filter[id]=",
+    "file": {
+      "left": "its Download page fetches each page and packs them in the browser; the API has no file"
+    },
+    "key": {
+      "left": "a member's key adds twice the requests a minute (240) and the member's own favourites, history, ratings, followed tags and saved searches; no page's address, no file, and a search no more often"
+    }
   }
 }

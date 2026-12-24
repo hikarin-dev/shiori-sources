@@ -18,5 +18,38 @@
     "category:": "category",
     "pages:": "pages",
     "-word": "not"
+  },
+  "api": {
+    "docs": [
+      "https://nhentai.net/api/v2/docs",
+      "https://github.com/Miuzarte/NHentai-go/blob/5522e64480494961913af46602f64dd280f5cb6a/api/openapi.json"
+    ],
+    "requests": {
+      "GET /galleries": "list",
+      "GET /search": "search",
+      "GET /galleries/{id}": "item",
+      "GET /tags/ids": "detailsOf",
+      "GET /config": "page",
+      "POST /galleries/{id}/download": "archive",
+      "GET /user": "account",
+      "GET /galleries/tagged, /galleries/popular": {
+        "left": "the search answers the same, with every order and filter"
+      },
+      "GET /galleries/random, /galleries/{id}/related": {
+        "left": "no call of a source answers a gallery at random, or galleries like another"
+      },
+      "POST /tags/search, GET /tags/{type}": {
+        "left": "suggestions of tags as a person types: no call of a source answers them"
+      },
+      "GET /favorites, /blacklist": {
+        "left": "the key's owner's own lists: no source has a person's own list yet"
+      },
+      "comments, suggestions, taxonomy, accounts, moderation, adverts": {
+        "left": "nothing of a gallery Shiori shows"
+      }
+    },
+    "several": "GET /tags/ids",
+    "file": "POST /galleries/{id}/download",
+    "key": "the whole gallery as one file, and about twice the requests a minute"
   }
 }

@@ -20,5 +20,31 @@
     "tag:, female:, male:, series:, character:, group:": "tags",
     "-tag": "exclude",
     "language of the page": "languages"
+  },
+  "api": {
+    "docs": {
+      "left": "none: the site is files that its own scripts read, as the references do; nothing there or in them names an API"
+    },
+    "requests": {
+      "{area}/{by}/{tag}-{language}.nozomi": "list",
+      "galleriesindex/*": "search",
+      "galleries/{id}.js": "item",
+      "gg.js": "page",
+      "galleryblock/{id}.html": {
+        "left": "a card's markup, a file a gallery too, with less than `galleries/{id}.js` says"
+      },
+      "tagindex/*": {
+        "left": "suggestions of tags as a person types: no call of a source answers them"
+      }
+    },
+    "several": {
+      "left": "each gallery is a file of its own, and no file holds several: the site's own list asks one a card"
+    },
+    "file": {
+      "left": "every client fetches its pages one by one from the picture servers"
+    },
+    "key": {
+      "left": "the site has no accounts"
+    }
   }
 }

@@ -228,8 +228,9 @@ of the points beside it.
 | A list's parts move on: no item twice, and the last `next` is `null` | S3.1 |
 | A window of time (today, this week) is a list or an order, never a filter | S3.4 |
 | `options.json` and the manifest name the same orders and filters, each left out has its reason, and each list is an order of the search or says why not | S3.4 |
+| `options.json` says what the site's API offers: every request by the call that makes it or why it's left out, and whether it answers several items at once, gives a whole work as one file, and what a key adds. A request for several items isn't left unused by `details: each`, nor a file by a source with no `archive` | S3.16 |
 | Thumbnails go on to the last page the item says, shown by a long work | S3.10 |
-| The tags, people, counts, category and language an item says are on a card too, and `details` says `apart` or `each` by what they cost | S3.6 |
+| The tags, people, counts, category and language an item says are on a card too, and `details` says `apart` or `each` by what they cost; `apart` is shown with as many cards as the longest part has | S3.6 |
 | A ref a list gave opens as an item, wherever a case has both | S3.2 |
 | A series' roster took no request a chapter | S3.8 |
 | A work's page count is the number of entries `pages` gave | S3.9 |

@@ -44,6 +44,7 @@
     {"id":"S3.13","of":"source","owed":"required","proof":["tester"],"words":"It asks the site for no more than it needs"},
     {"id":"S3.14","of":"source","owed":"required","proof":["tester"],"words":"Its failures say what went wrong"},
     {"id":"S3.15","of":"source","owed":"required","proof":["live"],"words":"It works against the site itself"},
+    {"id":"S3.16","of":"source","owed":"required","proof":["tester"],"words":"It uses the best its site's API offers"},
     {"id":"S4.1","of":"source","owed":"required","proof":["tester","lint"],"words":"Every request goes through Shiori"},
     {"id":"S4.2","of":"source","owed":"required","proof":["lint"],"words":"It sets only the headers it may"},
     {"id":"S4.3","of":"source","owed":"required","proof":["tester","live"],"words":"What it declares for a site is what it sends"},

@@ -15,5 +15,23 @@
   },
   "lists": {
     "favourites": "the list of the most favourited is a page of its own, and the search has no such order"
+  },
+  "api": {
+    "docs": {
+      "left": "none: no link to one on the site's pages, and its one script (`/static/js/main.js`) asks no address (read 2026-12-24); the references read its pages"
+    },
+    "requests": {
+      "/ and /page/{n}": "list",
+      "/?q= and /page/{n}?q=": "search",
+      "/explore/hot": "list",
+      "/view/{id}": "item",
+      "/read/{id}": "pages",
+      "/zip/{id}": "archive"
+    },
+    "several": {
+      "left": "the site has no API, and its lists carry no tags: a gallery's own page is the one place they are"
+    },
+    "file": "/zip/{id}",
+    "key": "a sign-in: the whole gallery as one file, and the pages' originals"
   }
 }

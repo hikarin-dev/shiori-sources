@@ -170,6 +170,18 @@ Points:
   by `next` until the last page's. A case proves it with a long work.
 - **S3.11** A whole-work archive, where the site offers one.
 
+### What the site's API offers
+
+- **S3.16** A source uses the best way its site gives. Whether the site documents an API is looked for before
+  anything is written, and its documentation is read whole, every request of it, not only the ones a
+  reference already uses. `options.json` (`api`) says what was found ([package.md](package.md)), and three
+  things always, each with why not where there is none:
+  - **Several items in one request** (`several`): by their ids, or a list that carries more when asked to.
+    Where there is one, a part's cards are never asked one by one (S3.6), and one request serves the most
+    cards a part has, a search's too.
+  - **A whole work as one file** (`file`): where there is one, `archive` gives it (S3.11).
+  - **What a key or a sign-in adds** (`key`): more requests a minute, fuller answers, files, lists.
+
 ### The plain functions
 
 `derive`, `link`, `reads`, `shortId` and `moved` make no request and wait for nothing.

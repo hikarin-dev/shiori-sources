@@ -28,5 +28,51 @@
     "Publication Year": "year",
     "Has Translated Chapters": "setting:languages",
     "Authors, Artists": "people"
+  },
+  "api": {
+    "docs": [
+      "https://api.mangadex.org/docs/",
+      "https://api.mangadex.org/docs/static/api.yaml"
+    ],
+    "requests": {
+      "GET /manga (includes[])": "list",
+      "GET /manga (title, includedTags[], …)": "search",
+      "GET /manga/{id}": "item",
+      "GET /chapter/{id}": "item",
+      "GET /author": "search",
+      "GET /manga/{id}/feed": "chapters",
+      "GET /at-home/server/{chapterId}": "pages",
+      "GET /manga (ids[])": {
+        "left": "up to 100 titles by their ids: a list says all of a card already"
+      },
+      "GET /manga/{id}/aggregate": {
+        "left": "the chapters' numbers without their names, groups or dates: the feed says more"
+      },
+      "GET /statistics/manga (manga[])": {
+        "left": "scores and follows of up to 100 titles at once, and nothing else a card or a title lacks: a request more a part, not asked for yet"
+      },
+      "GET /cover (manga[])": {
+        "left": "each volume's cover: a volume's row shows none yet"
+      },
+      "GET /manga/random, /manga/{id}/recommendation, /manga/{mangaId}/relation": {
+        "left": "no call of a source answers a title at random, or titles like another"
+      },
+      "GET /manga/tag": {
+        "left": "the tags' names and ids, which the manifest's filters hold already"
+      },
+      "GET /group, /user, /list, /statistics/chapter, /statistics/group": {
+        "left": "groups, people and their lists: no page of Shiori shows them"
+      },
+      "what a sign-in needs (/user/follows, /manga/read, /rating, /settings, /upload, …)": {
+        "left": "an account's own lists, marks and uploads"
+      }
+    },
+    "several": "GET /manga (includes[])",
+    "file": {
+      "left": "its documentation, read whole (2026-12-24), has no archive of a chapter or a title: pages come one by one"
+    },
+    "key": {
+      "left": "a personal client signs in as its owner, for follows, read marks, ratings and uploads: nothing a source reads is fuller with it"
+    }
   }
 }

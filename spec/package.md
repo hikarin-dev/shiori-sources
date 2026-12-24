@@ -14,25 +14,49 @@ One folder, `packages/<id>/`, written by an author:
 | `page.ts` | Functions that run inside the site's own page ([requests.md](requests.md), Site pages) | only for a source that declares `pages` with `run` |
 | `capture.ts` | What the site's own pages show, as a person browses them ([capture.md](capture.md)) | wherever the site has a reader or lists worth reading |
 | `cases/` | The source's own cases ([tester.md](tester.md)) | always |
-| `options.json` | Every order and filter the site's own search and lists offer, each by what the source has of it (below) | always |
+| `options.json` | Every order and filter the site's own search and lists offer, and every request of its API, each by what the source has of it (below) | always |
 | `NOTES.md` | What was learned about the site: the references read, with their addresses, and what's odd | always |
 | `live.json` | The record of the last run against the real site ([tester.md](tester.md)) | before its first release |
 
-**`options.json`** is for `check` alone, and isn't published. It's written from the site's own search
-page and lists, opened and read, not from its API's documentation, which often takes fewer:
+**`options.json`** is for `check` alone, and isn't published. Its orders and filters are written from the
+site's own search page and lists, opened and read, not from its API's documentation, which often takes
+fewer. Its `api` is written from that documentation, read whole:
 
 ```json
 {
   "seen": ["https://example.org/search"],
   "orders": { "Most viewed": "popular", "Random": { "left": "it has no parts that move on" } },
   "filters": { "Genres": "genre", "Author": "people", "Uploader": { "left": "why" } },
-  "lists": { "featured": "why the site's search can't be in this list's order" }
+  "lists": { "featured": "why the site's search can't be in this list's order" },
+  "api": {
+    "docs": ["https://example.org/api/docs"],
+    "requests": {
+      "GET /works": "list",
+      "GET /works?ids=": "detailsOf",
+      "POST /works/{id}/download": "archive",
+      "GET /works/{id}/comments": { "left": "why" }
+    },
+    "several": "GET /works?ids=",
+    "file": "POST /works/{id}/download",
+    "key": "the file, and twice the requests a minute"
+  }
 }
 ```
 
 Each is named as the site names it, with the id of the manifest's sort or filter (or `tags`,
 `people`, `languages` of its `search`, or `setting:<id>`). `lists` is for a list that isn't an order
 of the search too. `check` fails what's missing on either side (S3.4).
+
+`api` is what the site's API can do for a source (S3.16):
+
+- `docs`: its documentation's addresses. Where the site publishes none, `{ "left": … }` says where it was
+  looked for, and what the requests below were read from instead.
+- `requests`: every request that reads something, by its name there, with the source's call that makes it or why
+  it's left out. Requests that only write, or are for the site's staff, may be one entry together. A site with no API
+  names the pages it reads.
+- `several` and `file`: the request that answers several items at once, and the one that gives a whole work as one
+  file, by their names in `requests`; `key`: what a key or a sign-in adds, where the manifest declares `auth`.
+  Each is `{ "left": … }` where there is none, with what was read to know it.
 
 **Code is written in TypeScript,** against the library's own types: the model, the manifest and
 the handles are the same declarations the library reads answers with. So a source that answers

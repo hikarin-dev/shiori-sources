@@ -24,5 +24,28 @@
   "lists": {
     "latest": "the site's search has one order, the newest first",
     "popular": "the site's search has one order, the newest first"
+  },
+  "api": {
+    "docs": [
+      "https://ehwiki.org/wiki/API"
+    ],
+    "requests": {
+      "POST /api.php gdata": "list",
+      "POST /api.php gtoken": "item",
+      "the results page": "search",
+      "/g/{gid}/{token}/": "thumbs",
+      "/s/{page token}/{gid}-{n}": "page",
+      "archiver.php": {
+        "left": "its archive of a gallery (`archiver.php`) is for a signed-in account, and each one is paid for in the site's own currency (GP): never spent for a person"
+      },
+      "gallerytorrents.php": {
+        "left": "a torrent is another program's to fetch"
+      }
+    },
+    "several": "POST /api.php gdata",
+    "file": {
+      "left": "its archive of a gallery (`archiver.php`) is for a signed-in account, and each one is paid for in the site's own currency (GP): never spent for a person"
+    },
+    "key": "the site itself: it shows a visitor who isn't signed in nothing"
   }
 }
