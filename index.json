@@ -1,7 +1,7 @@
 {
   "format": 1,
   "spec": "1",
-  "made": "2026-12-24T04:37:40.001Z",
+  "made": "2026-12-24T05:18:17.955Z",
   "packages": [
     {
       "id": "e-hentai.org",
@@ -86,7 +86,7 @@
     },
     {
       "id": "hentainexus.com",
-      "version": "1.2",
+      "version": "1.3",
       "spec": "1.0",
       "name": "HentaiNexus",
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PGcgZmlsbD0iI2Y5NzMxNiI+PHJlY3QgeD0iMSIgeT0iNiIgd2lkdGg9IjUiIGhlaWdodD0iMjAiIHJ4PSIxLjI1Ii8+PHJlY3QgeD0iMTAiIHk9IjYiIHdpZHRoPSI1IiBoZWlnaHQ9IjIwIiByeD0iMS4yNSIvPjxyZWN0IHg9IjUiIHk9IjEzLjUiIHdpZHRoPSI2IiBoZWlnaHQ9IjUiLz48cmVjdCB4PSIxNyIgeT0iNiIgd2lkdGg9IjUiIGhlaWdodD0iMjAiIHJ4PSIxLjI1Ii8+PHJlY3QgeD0iMjYiIHk9IjYiIHdpZHRoPSI1IiBoZWlnaHQ9IjIwIiByeD0iMS4yNSIvPjxwYXRoIGQ9Ik0xOC40IDZoMy4zYTEuNCAxLjQgMCAwIDEgMS4yNS43OEwzMC42IDIyLjZWMjZoLTMuM2ExLjQgMS40IDAgMCAxLTEuMjUtLjc4TDE4LjQgOS40eiIvPjwvZz48L3N2Zz4=",
@@ -101,12 +101,12 @@
         "downloads.hentainexus.com"
       ],
       "needs": [],
-      "path": "packages/hentainexus.com/1.2/",
+      "path": "packages/hentainexus.com/1.3/",
       "files": {
-        "manifest.json": "37eff8a459d7ab78f9f4fdacc43895eb4503a304b5f5e524f86276a376b3ad62",
+        "manifest.json": "79787f997c17619c496652ab6af79f676fe9cf34aa2a537a0e482bab19c15c47",
         "source.js": "600cb04a44557a75d724d1f066dff904867099ce6148a3daa2d0b910bead2927",
         "capture.js": "a03d76526eb9770d3078634f603897f130e551eee843cda9c847f2c91bd99b8e",
-        "report.json": "ad7e6154860e18e52348a921f167b3fbfc4b2966ecee5df0d3e151cc7a6c28e6"
+        "report.json": "9322efca25053199dc064f828abe13e88bcfb19bc53cb52d18e30f8d340fd6dd"
       }
     },
     {
@@ -384,7 +384,7 @@
     },
     {
       "id": "toongod.org",
-      "version": "1",
+      "version": "1.1",
       "spec": "1.0",
       "name": "ToonGod",
       "icon": "https://www.toongod.org/favicon.ico",
@@ -401,12 +401,12 @@
         "page",
         "check"
       ],
-      "path": "packages/toongod.org/1/",
+      "path": "packages/toongod.org/1.1/",
       "files": {
-        "manifest.json": "85f6d033812d47542be86609462245a6b804226c60a8c46304a89098ce3a434f",
-        "source.js": "f5ab9b97e2b62075a00882376d5a015d3ce83c7b7fe26df878ab6979af533c12",
-        "capture.js": "24568e0a762953fa27c3ed0391aadace99a6fe069506707fc4e56ec506db43b1",
-        "report.json": "a1489ae9a69427787a54726e6f17b3ad9de383b5b7ac15293fa10afb1a393ada"
+        "manifest.json": "8d71b6fd02b164d65067694ce55f02d3e2aaee7973d24fdabe73a8106064d640",
+        "source.js": "6301c43b793642aa66ccfc4b7743dbde2ab00e9585e8b69e4f1ebe4b4f87e661",
+        "capture.js": "f733117c97175231f67b8ba48178a348408c7037a4fce1117b26640abf61bd9b",
+        "report.json": "1b9d40bf770fcf5565059243bdad8f83e28d5c0101887c5f565e4c06e7636fa1"
       }
     }
   ]
