@@ -255,12 +255,13 @@ source from being ready, and `check` names it under "needs live" with the comman
 
 ## Publishing
 
-On the owner's word alone, asked for each time with what changes in each source. This repository
-is public: `main` holds the sources and their recordings, `repo` what Shiori installs.
+A finished change, to a source or to the SDK, is published without asking (the owner's standing
+word), once `check` and the tests pass, and the owner is told what changed in each source. A look
+that finds something in step 3 stops it: ask then. This repository is public: `main` holds the sources and their recordings, `repo` what Shiori installs.
 
 1. Fill `dist/` with what `repo` holds now, so versions count on from what was last published.
    Never pack onto a trial.
-2. `npm run sources -- release`, and read what it lists as new for the owner.
+2. `npm run sources -- release`, and read what it lists as new. Nothing new: `main` alone is pushed.
 3. Look through every commit to be pushed for what mustn't be public: a picture, a cookie, a token,
    a key, a person's email or address, a path of this computer.
 4. Commit `dist/` as the next commit of `repo`, its files byte for byte (its `.gitattributes` says

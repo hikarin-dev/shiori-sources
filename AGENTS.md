@@ -14,5 +14,5 @@
 - Code is TypeScript that Node runs as it stands: no `enum`, no `namespace`, `import type` for
   types, imports with the `.ts` extension.
 - Commits are plain sentences. No co-author or attribution lines. This repository
-  is public: nothing is pushed or published but on the owner's word, given each time, by the
-  playbook's Publishing steps. No recorded picture, cookie, token, key or person's details go in it.
+  is public. A finished change is published without asking (the owner's standing word), once every
+  check passes and only by the playbook's Publishing steps. No recorded picture, cookie, token, key or person's details go in it.
