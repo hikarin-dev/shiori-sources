@@ -25,6 +25,9 @@
     "latest": "the site's search has one order, the newest first",
     "popular": "the site's search has one order, the newest first"
   },
+  "versions": {
+    "left": "a gallery's page links only its own older and newer uploads (`parent_gid`, `current_gid`: the same gallery, revised), never another translation of it"
+  },
   "api": {
     "docs": [
       "https://ehwiki.org/wiki/API"

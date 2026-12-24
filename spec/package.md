@@ -28,6 +28,7 @@ fewer. Its `api` is written from that documentation, read whole:
   "orders": { "Most viewed": "popular", "Random": { "left": "it has no parts that move on" } },
   "filters": { "Genres": "genre", "Author": "people", "Uploader": { "left": "why" } },
   "lists": { "featured": "why the site's search can't be in this list's order" },
+  "versions": "item",
   "api": {
     "docs": ["https://example.org/api/docs"],
     "requests": {
@@ -46,6 +47,10 @@ fewer. Its `api` is written from that documentation, read whole:
 Each is named as the site names it, with the id of the manifest's sort or filter (or `tags`,
 `people`, `languages` of its `search`, or `setting:<id>`). `lists` is for a list that isn't an order
 of the search too. `check` fails what's missing on either side (S3.4).
+
+`versions` is how the site gives a title's other versions (S2.12), by the call that tells them: `item` where each is
+a work of its own the title's page links, `chapters` where a series' chapters come in several languages or by several
+groups. `{ "left": … }` says what was opened to know it has none.
 
 `api` is what the site's API can do for a source (S3.16):
 

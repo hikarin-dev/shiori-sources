@@ -29,6 +29,7 @@
     {"id":"S2.9","of":"source","owed":"where","proof":["case"],"words":"Chapters not yet out are left out"},
     {"id":"S2.10","of":"source","owed":"required","proof":["tester"],"words":"It keeps what it needs to read a title again"},
     {"id":"S2.11","of":"source","owed":"required","proof":["tester"],"words":"Saved titles gain new details without a request"},
+    {"id":"S2.12","of":"source","owed":"required","proof":["tester"],"words":"A title's other versions are listed"},
     {"id":"S3.1","of":"source","owed":"required","proof":["tester","case"],"words":"Lists"},
     {"id":"S3.2","of":"source","owed":"required","proof":["tester"],"words":"What a list shows can be opened"},
     {"id":"S3.3","of":"source","owed":"where","proof":["case"],"words":"Search"},

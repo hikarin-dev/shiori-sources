@@ -16,6 +16,9 @@
   "lists": {
     "favourites": "the list of the most favourited is a page of its own, and the search has no such order"
   },
+  "versions": {
+    "left": "a gallery's page links no other version of it, and every gallery is in English"
+  },
   "api": {
     "docs": {
       "left": "none: no link to one on the site's pages, and its one script (`/static/js/main.js`) asks no address (read 2026-12-24); the references read its pages"

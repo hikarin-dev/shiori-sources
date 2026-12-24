@@ -52,6 +52,10 @@ function derivedOf(k: Obj): Derived {
     people: people(artists, ['art']), tags, category: category(str(k.category), KINDS),
     language: languageCode(str(k.language)), posted: seconds(str(k.posted)),
     counts: pages ? { pages } : undefined, thumbs: pages ? true : undefined,
+    related: (Array.isArray(k.versions) ? k.versions : []).filter(isObj).flatMap((v) => {
+      const ref = str(v.id);
+      return ref ? [compact({ ref, relation: 'translation' as const, title: str(v.title), language: languageCode(str(v.language)) })] : [];
+    }),
   });
 }
 
@@ -118,6 +122,11 @@ function galleryOf(ref: string, html: string): { kept: Obj; thumbs: { page: numb
       language: tags.find((t) => t.startsWith('language:') && languageCode(t.slice(9)))?.slice(9),
       tags, pages: whole(/^([\d,]+) pages?$/.exec(attr(first(head, '[title$=" pages"], [title="1 page"]'), 'title') ?? '')?.[1]?.replace(/,/g, '')),
       posted: attr(first(head, 'time[datetime]'), 'datetime'),
+      // Its other versions, each a gallery of its own, its language the flag's name.
+      versions: all(doc, '[aria-labelledby="versions-title"] li').flatMap((row) => {
+        const link = first(row, 'a[href^="/g/"]'), id = idIn(attr(link, 'href'));
+        return id && id !== ref ? [compact({ id, title: text(link?.textContent), language: attr(first(row, 'svg[data-flag]'), 'aria-label') })] : [];
+      }),
     }),
     thumbs,
   };

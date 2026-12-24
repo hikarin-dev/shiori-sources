@@ -114,6 +114,11 @@ in `options.json`'s `api` (S3.16), with every request it has:
 - **What does a key or a sign-in add?** Say it to the owner where it's worth having.
 - **What are its limits?** They're the basis of the pace.
 
+**A title's other versions are looked for every time** (S2.12). Open the pages of a few titles that have been
+translated, whole, and look for "other versions", "translations", "other languages", a row of flags, a chapter list with a
+choice of language or group. The library lists them under the title, so what the site links and a source leaves out
+is missed at once. `options.json`'s `versions` says which call tells them, or what was opened to know there are none.
+
 A request named in one place and not in another is looked up, never guessed absent: "there is none" says what was read.
 
 - **Take facts, not code:** addresses, parameters, limits, quirks. Copy nothing and translate
@@ -186,6 +191,7 @@ The cases a source needs, at the least:
 | a list or a search short enough to end | the last part answers `next: null` (a cursor near a long list's end is enough) |
 | a search, with a filter and an order where the site has them | search, filters, orders |
 | an item, by each kind of ref it's reached by | the item, its lasting ref |
+| a title with other versions the site links | each is told, with its language |
 | a series' chapters | the whole roster in the list's own requests, the first chapter first (many sites list the last first) |
 | a work's or a chapter's pages | one entry per page |
 | one page's picture, and one cover's | pictures as served |

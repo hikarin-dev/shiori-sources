@@ -248,19 +248,23 @@
         },
         {
           "ref": "3281599",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ko"
         },
         {
           "ref": "548905",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "en"
         },
         {
           "ref": "3032534",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "fr"
         },
         {
           "ref": "1566058",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "zh"
         }
       ]
     }

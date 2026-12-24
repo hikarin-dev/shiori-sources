@@ -102,7 +102,7 @@ function derivedOf(k: Obj): Derived {
   ].filter((t) => t !== undefined);
   const year = typeof k.datepublished === 'string' ? /^(\d{4})/.exec(k.datepublished)?.[1] : undefined;
   const count = files.length || (typeof k.pages === 'number' ? k.pages : 0);
-  const others = objects(k.languages).map((l) => String(l.galleryid)).filter((other) => /^\d+$/.test(other) && other !== id);
+  const others = objects(k.languages).map((l) => ({ ref: String(l.galleryid), language: languageCode(l.name) })).filter(({ ref }) => /^\d+$/.test(ref) && ref !== id);
   const nh = typeof k.nhentaigalleryid === 'number' || typeof k.nhentaigalleryid === 'string' ? String(k.nhentaigalleryid) : undefined;
   return compact<Derived>({
     ref: id,
@@ -118,7 +118,7 @@ function derivedOf(k: Obj): Derived {
     counts: count ? { pages: count } : undefined,
     related: [
       ...asList(k.related).map(String).filter((r) => /^\d+$/.test(r)).map((r) => ({ ref: r, relation: 'similar' as const })),
-      ...others.map((r) => ({ ref: r, relation: 'translation' as const })),
+      ...others.map((other) => compact({ ...other, relation: 'translation' as const })),
     ],
     links: nh && /^\d+$/.test(nh) ? [{ site: 'nhentai', id: nh, url: `https://nhentai.net/g/${nh}/` }] : undefined,
     pageHints: files.length && files.every((f) => f.width && f.height) ? files.map((f) => ({ width: f.width!, height: f.height! })) : undefined,

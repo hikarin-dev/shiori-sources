@@ -29,6 +29,7 @@
     "Has Translated Chapters": "setting:languages",
     "Authors, Artists": "people"
   },
+  "versions": "chapters",
   "api": {
     "docs": [
       "https://api.mangadex.org/docs/",

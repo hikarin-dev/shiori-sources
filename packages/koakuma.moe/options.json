@@ -32,6 +32,7 @@
     "popular-halfyear": "the API ranks its windows of popularity itself and takes no words with them, and the search page has no such order",
     "popular-year": "the API ranks its windows of popularity itself and takes no words with them, and the search page has no such order"
   },
+  "versions": "item",
   "api": {
     "docs": [
       "https://koakuma.moe/api/docs",
@@ -49,8 +50,8 @@
       "GET /galleries/{id}": {
         "left": "its page says the same, and its first thumbnails in the same request"
       },
-      "GET /galleries/{id}/versions, /related-list": {
-        "left": "other versions and galleries like it: no call of a source answers them"
+      "GET /galleries/{id}/related-list": {
+        "left": "its other versions: a gallery's page, which `item` reads, links them with their languages"
       },
       "GET /galleries/{id}/chapter-marks": {
         "left": "names for places inside a gallery: the model has none"

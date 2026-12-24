@@ -34,6 +34,8 @@ What was learned about the site while writing this source (2026-12-21 to 2026-12
 - **A gallery's page shows its first 24 thumbnails**, and the rest at `?page={n}`, 24 a page: `thumbs` goes on by them.
 - **Popular** is a list for each of the API's windows (`filter[window]`), this week's the site's own first.
 - **A gallery's language** in the API is a flag's code (`jp`), not a language's: its name is read.
+- **A gallery's other versions** (other translations of it) are on its page, "Other versions": each a gallery of its own, with
+  its title, pages and language (the flag's name), and each links the others back. The API's `related-list` says no more.
 - **A gallery replaced by a newer version** links the older one ("Previous version"); one merged into another answers 301 with
   the other's address.
 - **The site took over from two older ones** (`niyaniya.moe`, `hdoujin.org`). An older address of theirs (`/g/{id}/{key}`) answered 404

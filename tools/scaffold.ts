@@ -77,6 +77,7 @@ const OPTIONS = {
   seen: [fill('the address of each page of the site its orders and filters were read from')],
   orders: { [fill('an order, by its name on the site')]: fill('the id of the manifest\'s sort for it, or { "left": "why it is left out" }') },
   filters: { [fill('a filter, by its name on the site')]: fill('the id of the manifest\'s filter for it, or { "left": "why it is left out" }') },
+  versions: fill('how the site gives a title\'s other versions: "item", "chapters", or { "left": "what was opened to know it has none" }'),
   api: {
     docs: [fill('the address of the API\'s documentation, read whole; where there is none, { "left": "where it was looked for" }')],
     requests: { [fill('a request, by its name there')]: fill('the source\'s call that makes it, or { "left": "why it is left out" }') },

@@ -1406,11 +1406,13 @@
         },
         {
           "ref": "768472",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "en"
         },
         {
           "ref": "4225671",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "zh"
         }
       ]
     },

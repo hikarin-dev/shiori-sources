@@ -195,11 +195,13 @@
         },
         {
           "ref": "4273352",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "zh"
         },
         {
           "ref": "3679064",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ja"
         }
       ]
     },
@@ -316,23 +318,28 @@
         },
         {
           "ref": "2745625",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ko"
         },
         {
           "ref": "2744081",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "es"
         },
         {
           "ref": "3548830",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ru"
         },
         {
           "ref": "2748838",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "zh"
         },
         {
           "ref": "2744056",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ja"
         }
       ]
     },
@@ -975,15 +982,18 @@
         },
         {
           "ref": "4002799",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ko"
         },
         {
           "ref": "3797977",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "zh"
         },
         {
           "ref": "3795353",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ja"
         }
       ]
     },
@@ -1409,27 +1419,33 @@
         },
         {
           "ref": "4372656",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ko"
         },
         {
           "ref": "4372672",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "en"
         },
         {
           "ref": "4225575",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "es"
         },
         {
           "ref": "4214902",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "pt"
         },
         {
           "ref": "4377062",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "zh"
         },
         {
           "ref": "4372673",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ja"
         }
       ]
     },
@@ -1724,11 +1740,13 @@
         },
         {
           "ref": "4420841",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "zh"
         },
         {
           "ref": "4419872",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ja"
         }
       ]
     },
@@ -2451,11 +2469,13 @@
         },
         {
           "ref": "4419078",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "zh"
         },
         {
           "ref": "4347238",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ja"
         }
       ]
     },
@@ -2862,11 +2882,13 @@
         },
         {
           "ref": "3736144",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "zh"
         },
         {
           "ref": "3730424",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ja"
         }
       ]
     },
@@ -3261,19 +3283,23 @@
         },
         {
           "ref": "4218086",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ko"
         },
         {
           "ref": "4186387",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "es"
         },
         {
           "ref": "4185342",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "zh"
         },
         {
           "ref": "4173752",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ja"
         }
       ]
     },
@@ -3428,15 +3454,18 @@
         },
         {
           "ref": "4272657",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ko"
         },
         {
           "ref": "4396574",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "zh"
         },
         {
           "ref": "4270150",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ja"
         }
       ]
     },
@@ -3852,19 +3881,23 @@
         },
         {
           "ref": "1899406",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "es"
         },
         {
           "ref": "2417880",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ru"
         },
         {
           "ref": "3954924",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "zh"
         },
         {
           "ref": "2780247",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ja"
         }
       ]
     },
@@ -4262,19 +4295,23 @@
         },
         {
           "ref": "3894202",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ko"
         },
         {
           "ref": "3741307",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "es"
         },
         {
           "ref": "3765956",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "zh"
         },
         {
           "ref": "3719134",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ja"
         }
       ]
     },
@@ -4561,19 +4598,23 @@
         },
         {
           "ref": "4272587",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ko"
         },
         {
           "ref": "4252863",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "es"
         },
         {
           "ref": "4260213",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "zh"
         },
         {
           "ref": "4241085",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ja"
         }
       ]
     },
@@ -4818,7 +4859,8 @@
         },
         {
           "ref": "4403439",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "es"
         }
       ]
     },
@@ -5058,23 +5100,28 @@
         },
         {
           "ref": "4372656",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ko"
         },
         {
           "ref": "4225575",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "es"
         },
         {
           "ref": "4214902",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "pt"
         },
         {
           "ref": "4377062",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "zh"
         },
         {
           "ref": "4372673",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ja"
         }
       ]
     },

@@ -59,7 +59,7 @@ test('one verdict per point of the spec: what the cases prove passes, what nothi
   assert.match(all['S1.8']!.why!, /in `gives` and filled by no case: cover/);
   assert.deepEqual([is('S3.9'), is('S6.1'), is('S3.15'), is('S1.10')], ['untested', 'untested', 'untested', 'untested'], 'S1.10 also needs a run against the site');
   assert.deepEqual([is('S9.1'), is('S10.1'), all['S9.1']!.why], ['n/a', 'n/a', 'no one has galleries from it yet']);
-  assert.equal(Object.keys(all).length, 78, 'every point a source owes has a verdict');
+  assert.equal(Object.keys(all).length, 79, 'every point a source owes has a verdict');
   assert.deepEqual(waiting(e, all), []);
 });
 
@@ -411,6 +411,23 @@ test('S3.4 every order and filter the site offers is had or left out with a reas
   assert.match(says({ seen, orders: whole.orders, filters: whole.filters }), /the list "latest" isn't an order of the search/);
   assert.match(says({ ...whole, seen: [] }), /names no page of the site/);
   assert.match(says({ ...whole, orders: { ...whole.orders, Random: { left: 'it has no parts' } } }), /^untested/, 'what holds still waits for its cases');
+});
+
+test('S2.12 how the site gives a title\'s other versions is said, and proved by a case that answers one with its language', async () => {
+  const e = await evidence();
+  const says = (versions: unknown, related?: { ref: string; relation: string; language?: string }[]) => {
+    const ran = e.out.ran.map((r) => (r.name === 'item' && r.value && related ? { ...r, value: { ...(r.value as object), related } as unknown as Json } : r));
+    const v = verdicts({ ...e, out: { ...e.out, ran }, offered: { seen: ['https://example.org/search'], orders: {}, filters: {}, ...(versions ? { versions } : {}) } as Evidence['offered'] })['S2.12']!;
+    return `${v.is}: ${v.why}`;
+  };
+  const other = { ref: 'b2', relation: 'translation' as const };
+  assert.match(says(undefined), /^fail: options\.json has no `versions`/);
+  assert.match(says({ left: ' ' }), /^fail: options\.json has no `versions`/);
+  assert.match(says({ left: 'a title\'s page links none' }), /^pass/);
+  assert.match(says({ left: 'a title\'s page links none' }, [{ ...other, language: 'en' }]), /^fail: .*left out, and an item answers "b2"/);
+  assert.match(says('item'), /^untested/);
+  assert.match(says('item', [other]), /^fail: the version "b2" .* doesn't say its `language`/);
+  assert.match(says('item', [{ ...other, language: 'en' }]), /^pass/);
 });
 
 test('S3.16 what the site\'s API offers is said: every request, several items at once, a whole file, a key; and none it has goes unused', async () => {

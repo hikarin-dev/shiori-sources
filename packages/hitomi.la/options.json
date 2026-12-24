@@ -21,6 +21,7 @@
     "-tag": "exclude",
     "language of the page": "languages"
   },
+  "versions": "item",
   "api": {
     "docs": {
       "left": "none: the site is files that its own scripts read, as the references do; nothing there or in them names an API"

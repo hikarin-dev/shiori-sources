@@ -20,6 +20,9 @@
     "A genre's own link": "tags",
     "Genres condition (OR / AND)": "any"
   },
+  "versions": {
+    "left": "every series is in English: its page has one list of chapters, with no language or group to choose"
+  },
   "api": {
     "docs": {
       "left": "the site is WordPress, whose own API (`/wp-json/`) answers visitors 401 `rest_login_required`, \"REST API restricted to authenticated users\" (2026-12-24)"

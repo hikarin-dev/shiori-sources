@@ -36,7 +36,7 @@ interface Item {
   direction?: 'rtl' | 'ltr' | 'vertical';    // the reader's first setting for it
   schedule?: Weekday[];                      // 'mon' … 'sun'
   links?: { site: string; id?: string; url: Address }[];        // its page on other sites
-  related?: { ref: string; relation: Relation; title?: string }[];
+  related?: { ref: string; relation: Relation; title?: string; language?: Lang }[];
   uploader?: string;
   chapters?: Chapter[];                      // a series, where the item's own answer lists them
   pageHints?: { width: number; height: number }[];              // a work, where its answer has them
@@ -98,7 +98,8 @@ list's own answer carries. It needs `ref` and `title`.
   and the direction `vertical`.
 - **`related`** names other items of the same source:
   - `similar`: the site recommends it beside this one;
-  - `translation`: the same work in another language. A source leaves the item itself out;
+  - `translation`: the same work in another version the site keeps apart from this one: another language, or the
+    same one by another translator. It says its `language`. A source leaves the item itself out (S2.12);
   - `newer`, `older`: another upload of the same work;
   - `prequel`, `sequel`: story order;
   - `other`: anything else. The site's own word stays in `extra`.
@@ -175,6 +176,15 @@ once a source that offers them is installed: the source declares the word in its
   asks for no locked chapter's pages (L5.5), so a source answers none.
 - **S2.9** A chapter the site lists before it's out is left out. No one can open it by any
   means, which makes it a different thing from a locked one.
+- **S2.12** A title's other versions are told wherever its site links them. The library lists them under the
+  title, so a person sees what there is without going to the site, and loads one when it's picked.
+  - Where a series' chapters come in several languages or by several groups, each chapter says its `language` and
+    `groups` (S2.5).
+  - Where each version is a work of its own ("other versions", "translations", a list of languages on its page), `item`
+    answers the others in `related` as `translation`, each with its `language`.
+  - What the site says of them on the page the item is read from costs no request more. Languages it names by a flag or
+    a word are read from there.
+  - A work uploaded twice with nothing on the site joining the two is two works. A source never guesses by title.
 
 ## Kept, and `derive`
 

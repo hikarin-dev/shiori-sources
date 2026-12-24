@@ -84,6 +84,8 @@ export interface Offered {
   orders: Record<string, string | { left: string }>;
   filters: Record<string, string | { left: string }>;
   lists?: Record<string, string>;
+  /** The call that tells a title's other versions (model.md, S2.12), or why there is none. */
+  versions?: 'item' | 'chapters' | { left: string };
   api?: Api;
 }
 /**
@@ -324,6 +326,16 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       const spans = (f: { options?: (string | { id: string })[] }) => (f.options ?? []).map((o) => (typeof o === 'string' ? o : o.id)).filter((id) => SPANS.test(id));
       const window = manifest.filters?.find((f) => spans(f).length > 1);
       return window ? failed(`the filter "${window.id}" is a window of time (${spans(window).join(', ')}): each is a list of its own, and an order of the search where that takes it`) : ((fault) => (fault ? failed(fault) : pass))(optionsFault(e.offered, manifest));
+    },
+    'S2.12': () => {
+      const by = e.offered?.versions, told = items.flatMap((i) => (i.related ?? []).filter((r) => r.relation === 'translation'));
+      if (by !== 'item' && by !== 'chapters' && !by?.left?.trim()) return failed('options.json has no `versions`: the call that tells a title\'s other versions (`item`, `chapters`), or what was opened to know the site links none');
+      const mute = told.find((r) => !r.language);
+      if (mute) return failed(`the version "${mute.ref}" of a title doesn't say its \`language\``);
+      if (by === 'item') return told.length ? pass : none('no `item` case answers a title with another version (`related`, a `translation`)');
+      if (told.length) return failed(`options.json: \`versions\` is ${by === 'chapters' ? '`chapters`' : 'left out'}, and an item answers "${told[0]!.ref}" as its translation`);
+      if (by === 'chapters') return chapters.some((ch) => ch.language) ? pass : none('no case answers a chapter with its `language`');
+      return pass;
     },
     'S3.16': () => ((fault) => (fault ? failed(fault) : pass))(apiFault(e.offered?.api, manifest, has)),
     'S3.6': () => {

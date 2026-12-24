@@ -1,0 +1,10 @@
+{
+  "call": "item",
+  "args": [
+    "88737"
+  ],
+  "asks": [
+    "get-koakuma-moe-g-88737-bcf806da"
+  ],
+  "gives": "item-version-of.answer.json"
+}

@@ -17,6 +17,9 @@
     "Tags": "genre",
     "A tag's own link": "tags"
   },
+  "versions": {
+    "left": "every series is in English, its chapters by the site's own group: the page and the API name no other"
+  },
   "api": {
     "docs": {
       "left": "none: the site's pages link to none, and its \"API Keys\" page is its staff's (role Admin); the requests were read from its own scripts and the references (2026-12-24)"

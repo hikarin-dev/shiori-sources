@@ -228,6 +228,7 @@ of the points beside it.
 | A series' chapters, and its volumes, run from the first to the last in each language | S2.5 |
 | Where the person chooses `languages`: none by default, every series says the ones it has, each language a chapter says is an option, and a series with no chapter in those chosen lists those it has | S2.5 |
 | `extra` is within its size, `derive(extra)` of each item answers that item with no request, and no case expects derive to fail | S2.10, S2.11, S3.12 |
+| `options.json` says how the site gives a title's other versions. By `item`: a case answers one, and each says its language. By `chapters`: a chapter says its language. None: no item answers one | S2.12 |
 | A list's parts move on: no item twice, and the last `next` is `null` | S3.1 |
 | A window of time (today, this week) is a list or an order, never a filter | S3.4 |
 | `options.json` and the manifest name the same orders and filters, each left out has its reason, and each list is an order of the search or says why not | S3.4 |

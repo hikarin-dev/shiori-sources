@@ -103,7 +103,8 @@
         },
         {
           "ref": "3892838",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ko"
         }
       ]
     },
@@ -466,11 +467,13 @@
         },
         {
           "ref": "4013281",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "en"
         },
         {
           "ref": "3838751",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ja"
         }
       ]
     },
@@ -568,11 +571,13 @@
         },
         {
           "ref": "4198366",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "ko"
         },
         {
           "ref": "4013281",
-          "relation": "translation"
+          "relation": "translation",
+          "language": "en"
         }
       ]
     }
