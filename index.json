@@ -1,11 +1,11 @@
 {
   "format": 1,
   "spec": "1",
-  "made": "2026-12-22T03:40:11.058Z",
+  "made": "2026-12-24T04:37:40.001Z",
   "packages": [
     {
       "id": "e-hentai.org",
-      "version": "1.1",
+      "version": "1.2",
       "spec": "1.0",
       "name": "E-Hentai",
       "icon": "https://e-hentai.org/favicon.ico",
@@ -35,16 +35,17 @@
         "*.hath.network:*"
       ],
       "needs": [],
-      "path": "packages/e-hentai.org/1.1/",
+      "path": "packages/e-hentai.org/1.2/",
       "files": {
-        "manifest.json": "d686260c564455fc6dfd8d86ea637615d530b593992fd4e58a28b9d20d1b4373",
-        "source.js": "d08eb84f7e14dda3380edfd066608c860ed19ee146e29749ac60b90d1bac0a9b",
-        "report.json": "572b5b91e93c98dd52171e2d719595d1d44fbfc3827c193423f808c3144fb489"
+        "manifest.json": "dd057e5d5248a95403220004b5b6266984a4a82384468a5b3d43eba35dd81156",
+        "source.js": "4a7358a354e818a461cdbb478ea6ce4ccadd1f1edd0bee31d261d40882f207d6",
+        "capture.js": "fbd0aeb813fdfdbf7033ad975b25f37ff6768f334c30a9bdf05bb8fccce9b8a7",
+        "report.json": "93c914376cf0e4b839c515c047a12c6b8a0e4edacda52b96c96539aef54d5c5b"
       }
     },
     {
       "id": "exhentai.org",
-      "version": "1.1",
+      "version": "1.2",
       "spec": "1.0",
       "name": "ExHentai",
       "icon": "https://exhentai.org/favicon.ico",
@@ -75,16 +76,17 @@
         "*.hath.network:*"
       ],
       "needs": [],
-      "path": "packages/exhentai.org/1.1/",
+      "path": "packages/exhentai.org/1.2/",
       "files": {
-        "manifest.json": "7ab333261dbb107e204a4e6752f8c69cb16100139dff6198914e37b1b248554d",
-        "source.js": "488a8d50f43c02cc552a76cd2eabd73a1f85f75a131361d221b523bb3addccff",
-        "report.json": "74ba89e0dcd78f130f9241ae4edd2e2b8ebf1196d7f10347db5ae617f7c33883"
+        "manifest.json": "91a7654ede0217bc9f6106834b3a0322fe3c694e6ba3176787ecf34a7ed267cb",
+        "source.js": "ce20a1f3411fa749c75249e9c1dadd44a86d9779006f911979434434319dcc64",
+        "capture.js": "ecc30d7e70c48d8206534c543ab2fcdb038c19a36d3a9923712a01ce85c4c753",
+        "report.json": "621645d824dccb49efb55aa1d32905ce0b0e03927b5e0e27006b15e079572a7d"
       }
     },
     {
       "id": "hentainexus.com",
-      "version": "1.1",
+      "version": "1.2",
       "spec": "1.0",
       "name": "HentaiNexus",
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PGcgZmlsbD0iI2Y5NzMxNiI+PHJlY3QgeD0iMSIgeT0iNiIgd2lkdGg9IjUiIGhlaWdodD0iMjAiIHJ4PSIxLjI1Ii8+PHJlY3QgeD0iMTAiIHk9IjYiIHdpZHRoPSI1IiBoZWlnaHQ9IjIwIiByeD0iMS4yNSIvPjxyZWN0IHg9IjUiIHk9IjEzLjUiIHdpZHRoPSI2IiBoZWlnaHQ9IjUiLz48cmVjdCB4PSIxNyIgeT0iNiIgd2lkdGg9IjUiIGhlaWdodD0iMjAiIHJ4PSIxLjI1Ii8+PHJlY3QgeD0iMjYiIHk9IjYiIHdpZHRoPSI1IiBoZWlnaHQ9IjIwIiByeD0iMS4yNSIvPjxwYXRoIGQ9Ik0xOC40IDZoMy4zYTEuNCAxLjQgMCAwIDEgMS4yNS43OEwzMC42IDIyLjZWMjZoLTMuM2ExLjQgMS40IDAgMCAxLTEuMjUtLjc4TDE4LjQgOS40eiIvPjwvZz48L3N2Zz4=",
@@ -99,16 +101,17 @@
         "downloads.hentainexus.com"
       ],
       "needs": [],
-      "path": "packages/hentainexus.com/1.1/",
+      "path": "packages/hentainexus.com/1.2/",
       "files": {
-        "manifest.json": "26570a6d2aa17acf2ca1b12f03b7c1f62540aa20bab56a86907e4f190f2e71fb",
+        "manifest.json": "37eff8a459d7ab78f9f4fdacc43895eb4503a304b5f5e524f86276a376b3ad62",
         "source.js": "600cb04a44557a75d724d1f066dff904867099ce6148a3daa2d0b910bead2927",
-        "report.json": "84e3550c06a5724a5f5da627cf19e6d53bf8f042969055736f800e0d0999a99e"
+        "capture.js": "a03d76526eb9770d3078634f603897f130e551eee843cda9c847f2c91bd99b8e",
+        "report.json": "ad7e6154860e18e52348a921f167b3fbfc4b2966ecee5df0d3e151cc7a6c28e6"
       }
     },
     {
       "id": "hitomi.la",
-      "version": "1.1",
+      "version": "1.2",
       "spec": "1.0",
       "name": "Hitomi",
       "icon": "https://ltn.gold-usergeneratedcontent.net/favicon-192x192.png",
@@ -165,16 +168,50 @@
         "*.gold-usergeneratedcontent.net"
       ],
       "needs": [],
-      "path": "packages/hitomi.la/1.1/",
+      "path": "packages/hitomi.la/1.2/",
       "files": {
-        "manifest.json": "618f4a4f1ab665cf7a1db23b87d881fedc2312c6d7ba01a03f2917367f5f0dbf",
-        "source.js": "cc7e043453114d6e49df9f88403e42c5cd37aa91ae2e7c675b0dca1a8dcd1504",
-        "report.json": "add3c08373213bcd5f5d3df3d62dade70211ad36490715502c8fc68f737ecf9a"
+        "manifest.json": "cac9b41b6178d4797bc74689eadcb806dd66e0ea2552671a626f9ee5da81bd29",
+        "source.js": "643a4fd37b9e3659e6c76cdf03e95d3dfa6dd0561d2d7781bd9ae0495edd8ff2",
+        "capture.js": "e1f433a607c2256efa2929b6ed251ffac3ed7257fba5b8d53f0cd201fc471d7f",
+        "report.json": "3f1c251d7585b48ca9619a59951a5e374e5f76f2ecc638596d3d1f99c44a213b"
+      }
+    },
+    {
+      "id": "koakuma.moe",
+      "version": "1",
+      "spec": "1.0",
+      "name": "Koakuma",
+      "icon": "https://koakuma.moe/favicon.ico",
+      "kind": "works",
+      "adult": true,
+      "languages": [
+        "ja",
+        "en",
+        "zh",
+        "fr",
+        "it",
+        "ko",
+        "pt"
+      ],
+      "hosts": [
+        "koakuma.moe",
+        "s*.ibarakasen.org"
+      ],
+      "needs": [
+        "page",
+        "check"
+      ],
+      "path": "packages/koakuma.moe/1/",
+      "files": {
+        "manifest.json": "4e25aef7dc90aceb4dbb91e58b88f31bc924c2282a840c6737fcd36abb6e5136",
+        "source.js": "81375d92755cede6fef12c0c9e112262b06060ba1de0a86be360af71110dfb8f",
+        "capture.js": "055c3e0f0e59d8f814a67e93c5c561be0047e4eff884237392d2b5d2c3f5cda3",
+        "report.json": "7c9ca1d5cb9f806d7d6322318109d9aebe07585cd1db48b5845770ee7363dc90"
       }
     },
     {
       "id": "mangadex.org",
-      "version": "1.1",
+      "version": "1.2",
       "spec": "1.0",
       "name": "MangaDex",
       "icon": "https://mangadex.org/edge/challenge-assets/favicon.svg",
@@ -251,16 +288,17 @@
         "*.mangadex.network:*"
       ],
       "needs": [],
-      "path": "packages/mangadex.org/1.1/",
+      "path": "packages/mangadex.org/1.2/",
       "files": {
-        "manifest.json": "3a76616f65f9e099fac59cde1bed03732010da2ca23202f0c3723158a97c1a08",
-        "source.js": "8c11b6fc7ac5693d046364528d5d10a9dc46d15a657371e26c8ae7ae732ff70b",
-        "report.json": "cbbba0c3a1beed507fcb7fb7f977357d9c77ea2438e34c262f05374ddf45acb1"
+        "manifest.json": "b74bb7305982c9112ae9c863f8eb3873d0606d179de69cdcf514bb83ceb1a0e2",
+        "source.js": "a1687187ef8e75dda34525a7c398003719c7d7255ec392e39c5f03bb91e74f0b",
+        "capture.js": "fef5bc84b56289a54748e9e2d29f743fa862c2c2997e4db53edf1e5b7c9b4555",
+        "report.json": "4b960f3a5e2b70693ad1153412f2310cab15cf68faf13fc39ad9f9d1fcc4f8af"
       }
     },
     {
       "id": "mangafire.to",
-      "version": "1.1",
+      "version": "1.2",
       "spec": "1.0",
       "name": "MangaFire",
       "icon": "https://mangafire.to/images/icons/favicon.svg",
@@ -283,17 +321,18 @@
       "needs": [
         "page"
       ],
-      "path": "packages/mangafire.to/1.1/",
+      "path": "packages/mangafire.to/1.2/",
       "files": {
-        "manifest.json": "3cb667831f6225e2e71c7dd46e4a3995baa98a0db357c132959b894167e150f7",
-        "source.js": "3e5ee5feffc5b81435bdbeb9287fcd31655ded1e95829832b78ddd5c2e6c3d50",
+        "manifest.json": "13ccce3b0e67dbc797247afe535ce63e3b5e82ba44ec37af89aae698a33425ba",
+        "source.js": "5b7c5000dcce6e333f04f760b9c199a33b18c2dfeb14711deaca7b8e8193a2d0",
         "page.js": "abcaadbb109b4300196a1977372a4383013b34db0abcac672dee3e338fe9e2e5",
-        "report.json": "901b6f0f6b8464f8549edf29ad37a01e1b987759bec515ce68abd311683200c5"
+        "capture.js": "0da0e0de19f05b44423729e70528d196e4123bbf8000b9fa77437ebc4b5fb693",
+        "report.json": "5b9b0707700f4b277e9dce527072b17ff7bd1a9d216014122013a3d43670ca19"
       }
     },
     {
       "id": "nhentai.net",
-      "version": "1.1",
+      "version": "1.2",
       "spec": "1.0",
       "name": "nhentai",
       "icon": "https://nhentai.net/favicon.png",
@@ -310,16 +349,17 @@
         "t*.nhentai.net"
       ],
       "needs": [],
-      "path": "packages/nhentai.net/1.1/",
+      "path": "packages/nhentai.net/1.2/",
       "files": {
-        "manifest.json": "8b087f4fadde7a32eccb21086eccde4f3b7e844eea990d6d640ee2fb63ceba88",
+        "manifest.json": "d2ceca45fdd0680225e9fc590c0f7350c813d2c9a0d4f9064c5d478d290fa89a",
         "source.js": "6ba93482eb640b20c93096d8da83c0360ee6011d685159c8c28bdf5c2414d010",
-        "report.json": "335f6663c7819fdee1341db064a0d9ef25162715456d807f6a09b0ab8536238c"
+        "capture.js": "779c6413917a1612722a0624e44488a08691210d6518015cd1f5f5aabc7519a9",
+        "report.json": "d995590eccc84ac100b9cede92e0e5646f8c8b8e4f6008ce86cb8dcdf2a544cc"
       }
     },
     {
       "id": "omegascans.org",
-      "version": "1.1",
+      "version": "1.2",
       "spec": "1.0",
       "name": "Omega Scans",
       "icon": "https://omegascans.org/favicon.ico",
@@ -334,11 +374,39 @@
         "media.omegascans.org"
       ],
       "needs": [],
-      "path": "packages/omegascans.org/1.1/",
+      "path": "packages/omegascans.org/1.2/",
       "files": {
-        "manifest.json": "b2fca4149650cdfbbebf6656050b79ac076c183fb81bc874f5a501a61fb2f68b",
+        "manifest.json": "194de7e0585ebcdf13499dc347b9b3b41ef66e80067af2e075433713181c7146",
         "source.js": "a736ded327e1a9f126b34ccf501f96de42712b62053fd37de3265151029347ca",
-        "report.json": "bb91d224e0c6d91c63999d4605b0c14afbb6f51e9184312f15c2c55666ea02f4"
+        "capture.js": "36eea57704a96aa5ccf12a40bfe2522ba1fe093bc99de2bbb915a16143b454b6",
+        "report.json": "bd0c5ca51eb9f8fc81ebe1a9561a836114d9345fc3a9735fbed9b7a8db6cfe59"
+      }
+    },
+    {
+      "id": "toongod.org",
+      "version": "1",
+      "spec": "1.0",
+      "name": "ToonGod",
+      "icon": "https://www.toongod.org/favicon.ico",
+      "kind": "series",
+      "adult": true,
+      "languages": [
+        "en"
+      ],
+      "hosts": [
+        "www.toongod.org",
+        "*.tngcdn.com"
+      ],
+      "needs": [
+        "page",
+        "check"
+      ],
+      "path": "packages/toongod.org/1/",
+      "files": {
+        "manifest.json": "85f6d033812d47542be86609462245a6b804226c60a8c46304a89098ce3a434f",
+        "source.js": "f5ab9b97e2b62075a00882376d5a015d3ce83c7b7fe26df878ab6979af533c12",
+        "capture.js": "24568e0a762953fa27c3ed0391aadace99a6fe069506707fc4e56ec506db43b1",
+        "report.json": "a1489ae9a69427787a54726e6f17b3ad9de383b5b7ac15293fa10afb1a393ada"
       }
     }
   ]

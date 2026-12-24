@@ -1,0 +1,345 @@
+{
+  "spec": "1.0",
+  "id": "koakuma.moe",
+  "name": "Koakuma",
+  "home": "https://koakuma.moe",
+  "icon": "https://koakuma.moe/favicon.ico",
+  "kind": "works",
+  "adult": true,
+  "languages": [
+    "ja",
+    "en",
+    "zh",
+    "fr",
+    "it",
+    "ko",
+    "pt"
+  ],
+  "hosts": [
+    {
+      "host": "koakuma.moe",
+      "referer": "https://koakuma.moe/",
+      "session": true
+    },
+    {
+      "host": "s*.ibarakasen.org",
+      "referer": "https://koakuma.moe/"
+    }
+  ],
+  "signs": [
+    {
+      "is": "check",
+      "on": [
+        "koakuma.moe"
+      ],
+      "text": "re not a bot!"
+    },
+    {
+      "is": "check",
+      "on": [
+        "koakuma.moe"
+      ],
+      "text": "action=\"/age\"",
+      "page": "{url}"
+    },
+    {
+      "is": "check",
+      "on": [
+        "koakuma.moe"
+      ],
+      "text": "action=\"/clearance\"",
+      "page": "{url}"
+    },
+    {
+      "is": "check",
+      "on": [
+        "koakuma.moe"
+      ],
+      "text": "/api/v1/problems/age-gate",
+      "page": "https://koakuma.moe/browse"
+    },
+    {
+      "is": "check",
+      "on": [
+        "koakuma.moe"
+      ],
+      "text": "/api/v1/problems/human-check",
+      "page": "https://koakuma.moe/browse"
+    },
+    {
+      "is": "throttled",
+      "status": 429,
+      "wait": {
+        "header": "retry-after"
+      }
+    }
+  ],
+  "pace": {
+    "interval": 500,
+    "basis": {
+      "from": "reference",
+      "url": "https://github.com/keiyoushi/extensions-source/blob/df1599af46777c1c63f36341fd3fe30560feeb8b/src/all/koakuma/src/eu/kanade/tachiyomi/extension/all/koakuma/Koakuma.kt#L69-L71"
+    }
+  },
+  "buckets": [
+    {
+      "match": "koakuma.moe/api/v1/galleries",
+      "path": "/api/v1/galleries?filter[q]={q}",
+      "interval": 5000,
+      "basis": {
+        "from": "published",
+        "url": "https://koakuma.moe/api/v1/openapi.yaml"
+      }
+    }
+  ],
+  "lists": [
+    "latest",
+    "popular"
+  ],
+  "refs": {
+    "item": {
+      "link": "{home}/g/{ref}"
+    }
+  },
+  "gives": [
+    "altTitles",
+    "cover",
+    "people",
+    "tags",
+    "category",
+    "language",
+    "posted",
+    "counts.pages",
+    "thumbs"
+  ],
+  "pages": [
+    {
+      "name": "site",
+      "url": "https://koakuma.moe/browse",
+      "earns": "session",
+      "check": true
+    }
+  ],
+  "search": {
+    "tags": [
+      "tag",
+      "tag:female",
+      "tag:male",
+      "tag:mixed",
+      "parody",
+      "character",
+      "group",
+      "cosplayer",
+      "other"
+    ],
+    "people": [
+      "art"
+    ],
+    "languages": [
+      "ja",
+      "en",
+      "zh",
+      "fr",
+      "it",
+      "ko",
+      "pt"
+    ],
+    "sorts": [
+      {
+        "id": "relevance",
+        "name": "Best match"
+      },
+      "latest"
+    ]
+  },
+  "filters": [
+    {
+      "id": "period",
+      "name": "Popular in",
+      "kind": "one",
+      "on": [
+        "popular"
+      ],
+      "options": [
+        {
+          "id": "week",
+          "name": "This week"
+        },
+        {
+          "id": "day",
+          "name": "Today"
+        },
+        {
+          "id": "month",
+          "name": "This month"
+        },
+        {
+          "id": "halfyear",
+          "name": "Six months"
+        },
+        {
+          "id": "year",
+          "name": "This year"
+        }
+      ]
+    },
+    {
+      "id": "category",
+      "name": "Categories",
+      "kind": "many",
+      "on": [
+        "latest",
+        "popular",
+        "search"
+      ],
+      "options": [
+        {
+          "id": "manga",
+          "name": "Manga"
+        },
+        {
+          "id": "doujinshi",
+          "name": "Doujinshi"
+        },
+        {
+          "id": "artistcg",
+          "name": "Artist CG"
+        },
+        {
+          "id": "nonh",
+          "name": "Non-H"
+        },
+        {
+          "id": "cosplay",
+          "name": "Cosplay"
+        }
+      ]
+    },
+    {
+      "id": "language",
+      "name": "Language",
+      "kind": "one",
+      "on": [
+        "latest",
+        "popular",
+        "search"
+      ],
+      "options": [
+        {
+          "id": "any",
+          "name": "Any"
+        },
+        {
+          "id": "en",
+          "name": "English"
+        },
+        {
+          "id": "ja",
+          "name": "Japanese"
+        },
+        {
+          "id": "zh",
+          "name": "Chinese"
+        },
+        {
+          "id": "ko",
+          "name": "Korean"
+        },
+        {
+          "id": "fr",
+          "name": "French"
+        },
+        {
+          "id": "it",
+          "name": "Italian"
+        },
+        {
+          "id": "pt",
+          "name": "Portuguese"
+        }
+      ]
+    },
+    {
+      "id": "exclude",
+      "name": "Leave out tags (by commas)",
+      "kind": "text",
+      "on": [
+        "search"
+      ]
+    }
+  ],
+  "details": "apart",
+  "defaults": {
+    "rating": "pornographic"
+  },
+  "words": {
+    "rating": [
+      {
+        "id": "pornographic",
+        "name": "Pornographic"
+      }
+    ]
+  },
+  "na": {
+    "S2.7": {
+      "reason": "A source of works: a gallery is one work with its pages, never chapters or volumes.",
+      "evidence": "https://koakuma.moe/g/75394 (recorded): one reader, `/g/75394/read/1`, and no chapter list"
+    },
+    "S2.8": {
+      "reason": "A source of works: a gallery is one work with its pages, never chapters or volumes, so none is locked.",
+      "evidence": "https://koakuma.moe/g/75394 (recorded): one reader, `/g/75394/read/1`, and no chapter list"
+    },
+    "S2.9": {
+      "reason": "A source of works: a gallery is one work with its pages, never chapters or volumes, so none is listed before it is out.",
+      "evidence": "https://koakuma.moe/g/75394 (recorded): one reader, `/g/75394/read/1`, and no chapter list"
+    },
+    "S3.11": {
+      "reason": "The site serves no gallery as one file: its Download page fetches each page and packs them in the browser, in a worker of its own.",
+      "evidence": "https://koakuma.moe/g/75394/download (looked at 2026-12-24): `<k-download data-revision=\"75394\" data-pages=\"7\" data-zip=\"/static/zip_worker-….js\">`, a form with no address, and the pages listed one by one in its `download-data`"
+    },
+    "S4.6": {
+      "reason": "The site ships no rules a source must fetch: every address is in its API's answers and its own pages as it stands.",
+      "evidence": "https://koakuma.moe/g/75394 (recorded) and https://koakuma.moe/g/75394/read/1 (recorded)"
+    },
+    "S5.1": {
+      "reason": "No page script: the one site page the source declares is opened to earn the pass of the site's check, and nothing is asked of it.",
+      "evidence": "The manifest's `pages` (`earns: session`), and every recording here (plain requests)"
+    },
+    "S5.3": {
+      "reason": "No page script: the one site page the source declares is opened to earn the pass of the site's check, and nothing is asked of it.",
+      "evidence": "The manifest's `pages` (`earns: session`), and every recording here (plain requests)"
+    },
+    "S5.4": {
+      "reason": "No page script: the one site page the source declares is opened to earn the pass of the site's check, and nothing is asked of it.",
+      "evidence": "The manifest's `pages` (`earns: session`), and every recording here (plain requests)"
+    },
+    "S6.2": {
+      "reason": "Pages are served as plain pictures, nothing scrambled.",
+      "evidence": "https://koakuma.moe/g/75394/read/1 (recorded): `data-src`, one address each, and its first picture (recorded)"
+    },
+    "S7.2": {
+      "reason": "No sign-in: every gallery is listed, found and read signed out. An account adds favourites, ratings and comments, which the app does not use.",
+      "evidence": "Every case here was recorded signed out; https://koakuma.moe/api/v1/openapi.yaml (a signed-out request is answered)"
+    },
+    "S7.4": {
+      "reason": "No sign-in: every gallery is listed, found and read signed out. An account adds favourites, ratings and comments, which the app does not use.",
+      "evidence": "Every case here was recorded signed out; https://koakuma.moe/api/v1/openapi.yaml (a signed-out request is answered)"
+    }
+  },
+  "calls": [
+    "list",
+    "search",
+    "detailsOf",
+    "item",
+    "pages",
+    "thumbs",
+    "derive",
+    "reads"
+  ],
+  "needs": [
+    "page",
+    "check"
+  ],
+  "sourceHash": "47aa5da2c160378f8ed81f4a771083f25c9160a3e67c134f7a4e4cbe10f1b581",
+  "version": "1"
+}
