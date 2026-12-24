@@ -1,0 +1,970 @@
+{
+  "spec": "1.1",
+  "id": "mangafire.to",
+  "name": "MangaFire",
+  "home": "https://mangafire.to",
+  "icon": "https://mangafire.to/images/icons/favicon.svg",
+  "kind": "series",
+  "adult": false,
+  "languages": [
+    "en",
+    "es",
+    "es-419",
+    "fr",
+    "ja",
+    "pt",
+    "pt-BR"
+  ],
+  "hosts": [
+    {
+      "host": "mangafire.to"
+    },
+    {
+      "host": "*.mfcdn.nl",
+      "referer": "https://mangafire.to/"
+    },
+    {
+      "host": "*.mfcdn#.xyz",
+      "referer": "https://mangafire.to/"
+    }
+  ],
+  "signs": [
+    {
+      "is": "check",
+      "on": [
+        "mangafire.to"
+      ],
+      "status": 403,
+      "text": "captcha",
+      "page": "https://mangafire.to/"
+    },
+    {
+      "is": "check",
+      "on": [
+        "mangafire.to"
+      ],
+      "status": 403,
+      "text": "challenge",
+      "page": "https://mangafire.to/"
+    },
+    {
+      "is": "check",
+      "on": [
+        "mangafire.to"
+      ],
+      "status": 403,
+      "text": "verif",
+      "page": "https://mangafire.to/"
+    },
+    {
+      "is": "check",
+      "on": [
+        "mangafire.to"
+      ],
+      "status": 403,
+      "header": "content-type",
+      "value": "html",
+      "page": "https://mangafire.to/"
+    },
+    {
+      "is": "throttled",
+      "on": [
+        "mangafire.to"
+      ],
+      "status": 429
+    }
+  ],
+  "pages": [
+    {
+      "name": "site",
+      "url": "https://mangafire.to/",
+      "run": "api",
+      "at": "start",
+      "routes": [
+        "get"
+      ]
+    }
+  ],
+  "pace": {
+    "interval": 500,
+    "basis": {
+      "from": "reference",
+      "url": "https://github.com/keiyoushi/extensions-source/blob/main/src/all/mangafire/src/eu/kanade/tachiyomi/extension/all/mangafire/MangaFire.kt"
+    }
+  },
+  "lists": [
+    "latest",
+    "popular",
+    {
+      "id": "popular-week",
+      "name": "Popular this week"
+    },
+    {
+      "id": "popular-all",
+      "name": "Popular of all time"
+    },
+    {
+      "id": "trending",
+      "name": "Trending"
+    },
+    "new",
+    {
+      "id": "rated",
+      "name": "Highest rated"
+    },
+    {
+      "id": "rank",
+      "name": "Rank"
+    },
+    {
+      "id": "followed",
+      "name": "Most followed"
+    },
+    {
+      "id": "recent-day",
+      "name": "Popular new releases today"
+    },
+    {
+      "id": "recent-week",
+      "name": "Popular new releases this week"
+    },
+    {
+      "id": "recent-month",
+      "name": "Popular new releases this month"
+    },
+    {
+      "id": "followed-day",
+      "name": "Most followed new titles today"
+    },
+    {
+      "id": "followed-week",
+      "name": "Most followed new titles this week"
+    },
+    {
+      "id": "followed-month",
+      "name": "Most followed new titles this month"
+    }
+  ],
+  "search": {
+    "tags": [
+      "genre",
+      "theme",
+      "demographic",
+      "format",
+      "tag"
+    ],
+    "people": [
+      "story",
+      "art"
+    ],
+    "languages": [
+      "en",
+      "es",
+      "es-419",
+      "fr",
+      "ja",
+      "pt",
+      "pt-BR"
+    ],
+    "sorts": [
+      {
+        "id": "relevance",
+        "name": "Best match"
+      },
+      "latest",
+      "popular",
+      {
+        "id": "popular-week",
+        "name": "Popular this week"
+      },
+      {
+        "id": "popular-all",
+        "name": "Popular of all time"
+      },
+      {
+        "id": "trending",
+        "name": "Trending"
+      },
+      "new",
+      {
+        "id": "rated",
+        "name": "Highest rated"
+      },
+      {
+        "id": "rank",
+        "name": "Rank"
+      },
+      {
+        "id": "followed",
+        "name": "Most followed"
+      },
+      {
+        "id": "title",
+        "name": "Title"
+      },
+      {
+        "id": "year",
+        "name": "Year, newest first"
+      }
+    ]
+  },
+  "filters": [
+    {
+      "id": "genre",
+      "name": "Genres",
+      "kind": "many",
+      "options": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "adult",
+          "name": "Adult"
+        },
+        {
+          "id": "adventure",
+          "name": "Adventure"
+        },
+        {
+          "id": "boys-love",
+          "name": "Boys Love"
+        },
+        {
+          "id": "comedy",
+          "name": "Comedy"
+        },
+        {
+          "id": "crime",
+          "name": "Crime"
+        },
+        {
+          "id": "drama",
+          "name": "Drama"
+        },
+        {
+          "id": "ecchi",
+          "name": "Ecchi"
+        },
+        {
+          "id": "fantasy",
+          "name": "Fantasy"
+        },
+        {
+          "id": "girls-love",
+          "name": "Girls Love"
+        },
+        {
+          "id": "hentai",
+          "name": "Hentai"
+        },
+        {
+          "id": "historical",
+          "name": "Historical"
+        },
+        {
+          "id": "horror",
+          "name": "Horror"
+        },
+        {
+          "id": "isekai",
+          "name": "Isekai"
+        },
+        {
+          "id": "magical-girls",
+          "name": "Magical Girls"
+        },
+        {
+          "id": "mature",
+          "name": "Mature"
+        },
+        {
+          "id": "mecha",
+          "name": "Mecha"
+        },
+        {
+          "id": "medical",
+          "name": "Medical"
+        },
+        {
+          "id": "mystery",
+          "name": "Mystery"
+        },
+        {
+          "id": "philosophical",
+          "name": "Philosophical"
+        },
+        {
+          "id": "psychological",
+          "name": "Psychological"
+        },
+        {
+          "id": "romance",
+          "name": "Romance"
+        },
+        {
+          "id": "sci-fi",
+          "name": "Sci-Fi"
+        },
+        {
+          "id": "slice-of-life",
+          "name": "Slice of Life"
+        },
+        {
+          "id": "smut",
+          "name": "Smut"
+        },
+        {
+          "id": "sports",
+          "name": "Sports"
+        },
+        {
+          "id": "superhero",
+          "name": "Superhero"
+        },
+        {
+          "id": "thriller",
+          "name": "Thriller"
+        },
+        {
+          "id": "tragedy",
+          "name": "Tragedy"
+        },
+        {
+          "id": "wuxia",
+          "name": "Wuxia"
+        },
+        {
+          "id": "four-koma",
+          "name": "4-Koma"
+        },
+        {
+          "id": "adaptation",
+          "name": "Adaptation"
+        },
+        {
+          "id": "anthology",
+          "name": "Anthology"
+        },
+        {
+          "id": "award-winning",
+          "name": "Award Winning"
+        },
+        {
+          "id": "doujinshi",
+          "name": "Doujinshi"
+        },
+        {
+          "id": "full-color",
+          "name": "Full Color"
+        },
+        {
+          "id": "long-strip",
+          "name": "Long Strip"
+        },
+        {
+          "id": "oneshot",
+          "name": "Oneshot"
+        },
+        {
+          "id": "web-comic",
+          "name": "Web Comic"
+        }
+      ]
+    },
+    {
+      "id": "not-genre",
+      "name": "Without genres",
+      "kind": "many",
+      "options": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "adult",
+          "name": "Adult"
+        },
+        {
+          "id": "adventure",
+          "name": "Adventure"
+        },
+        {
+          "id": "boys-love",
+          "name": "Boys Love"
+        },
+        {
+          "id": "comedy",
+          "name": "Comedy"
+        },
+        {
+          "id": "crime",
+          "name": "Crime"
+        },
+        {
+          "id": "drama",
+          "name": "Drama"
+        },
+        {
+          "id": "ecchi",
+          "name": "Ecchi"
+        },
+        {
+          "id": "fantasy",
+          "name": "Fantasy"
+        },
+        {
+          "id": "girls-love",
+          "name": "Girls Love"
+        },
+        {
+          "id": "hentai",
+          "name": "Hentai"
+        },
+        {
+          "id": "historical",
+          "name": "Historical"
+        },
+        {
+          "id": "horror",
+          "name": "Horror"
+        },
+        {
+          "id": "isekai",
+          "name": "Isekai"
+        },
+        {
+          "id": "magical-girls",
+          "name": "Magical Girls"
+        },
+        {
+          "id": "mature",
+          "name": "Mature"
+        },
+        {
+          "id": "mecha",
+          "name": "Mecha"
+        },
+        {
+          "id": "medical",
+          "name": "Medical"
+        },
+        {
+          "id": "mystery",
+          "name": "Mystery"
+        },
+        {
+          "id": "philosophical",
+          "name": "Philosophical"
+        },
+        {
+          "id": "psychological",
+          "name": "Psychological"
+        },
+        {
+          "id": "romance",
+          "name": "Romance"
+        },
+        {
+          "id": "sci-fi",
+          "name": "Sci-Fi"
+        },
+        {
+          "id": "slice-of-life",
+          "name": "Slice of Life"
+        },
+        {
+          "id": "smut",
+          "name": "Smut"
+        },
+        {
+          "id": "sports",
+          "name": "Sports"
+        },
+        {
+          "id": "superhero",
+          "name": "Superhero"
+        },
+        {
+          "id": "thriller",
+          "name": "Thriller"
+        },
+        {
+          "id": "tragedy",
+          "name": "Tragedy"
+        },
+        {
+          "id": "wuxia",
+          "name": "Wuxia"
+        },
+        {
+          "id": "four-koma",
+          "name": "4-Koma"
+        },
+        {
+          "id": "adaptation",
+          "name": "Adaptation"
+        },
+        {
+          "id": "anthology",
+          "name": "Anthology"
+        },
+        {
+          "id": "award-winning",
+          "name": "Award Winning"
+        },
+        {
+          "id": "doujinshi",
+          "name": "Doujinshi"
+        },
+        {
+          "id": "full-color",
+          "name": "Full Color"
+        },
+        {
+          "id": "long-strip",
+          "name": "Long Strip"
+        },
+        {
+          "id": "oneshot",
+          "name": "Oneshot"
+        },
+        {
+          "id": "web-comic",
+          "name": "Web Comic"
+        }
+      ]
+    },
+    {
+      "id": "theme",
+      "name": "Themes",
+      "kind": "many",
+      "options": [
+        {
+          "id": "aliens",
+          "name": "Aliens"
+        },
+        {
+          "id": "animals",
+          "name": "Animals"
+        },
+        {
+          "id": "cooking",
+          "name": "Cooking"
+        },
+        {
+          "id": "crossdressing",
+          "name": "Crossdressing"
+        },
+        {
+          "id": "delinquents",
+          "name": "Delinquents"
+        },
+        {
+          "id": "demons",
+          "name": "Demons"
+        },
+        {
+          "id": "genderswap",
+          "name": "Genderswap"
+        },
+        {
+          "id": "ghosts",
+          "name": "Ghosts"
+        },
+        {
+          "id": "gyaru",
+          "name": "Gyaru"
+        },
+        {
+          "id": "harem",
+          "name": "Harem"
+        },
+        {
+          "id": "incest",
+          "name": "Incest"
+        },
+        {
+          "id": "loli",
+          "name": "Loli"
+        },
+        {
+          "id": "mafia",
+          "name": "Mafia"
+        },
+        {
+          "id": "magic",
+          "name": "Magic"
+        },
+        {
+          "id": "martial-arts",
+          "name": "Martial Arts"
+        },
+        {
+          "id": "military",
+          "name": "Military"
+        },
+        {
+          "id": "monster-girls",
+          "name": "Monster Girls"
+        },
+        {
+          "id": "monsters",
+          "name": "Monsters"
+        },
+        {
+          "id": "music",
+          "name": "Music"
+        },
+        {
+          "id": "ninja",
+          "name": "Ninja"
+        },
+        {
+          "id": "office-workers",
+          "name": "Office Workers"
+        },
+        {
+          "id": "police",
+          "name": "Police"
+        },
+        {
+          "id": "post-apocalyptic",
+          "name": "Post-Apocalyptic"
+        },
+        {
+          "id": "reincarnation",
+          "name": "Reincarnation"
+        },
+        {
+          "id": "reverse-harem",
+          "name": "Reverse Harem"
+        },
+        {
+          "id": "samurai",
+          "name": "Samurai"
+        },
+        {
+          "id": "school-life",
+          "name": "School Life"
+        },
+        {
+          "id": "shota",
+          "name": "Shota"
+        },
+        {
+          "id": "supernatural",
+          "name": "Supernatural"
+        },
+        {
+          "id": "survival",
+          "name": "Survival"
+        },
+        {
+          "id": "time-travel",
+          "name": "Time Travel"
+        },
+        {
+          "id": "traditional-games",
+          "name": "Traditional Games"
+        },
+        {
+          "id": "vampires",
+          "name": "Vampires"
+        },
+        {
+          "id": "video-games",
+          "name": "Video Games"
+        },
+        {
+          "id": "villainess",
+          "name": "Villainess"
+        },
+        {
+          "id": "virtual-reality",
+          "name": "Virtual Reality"
+        },
+        {
+          "id": "zombies",
+          "name": "Zombies"
+        }
+      ]
+    },
+    {
+      "id": "any",
+      "name": "Any of the genres and themes, not all",
+      "kind": "toggle"
+    },
+    {
+      "id": "demographic",
+      "name": "Demographic",
+      "kind": "many",
+      "options": [
+        {
+          "id": "josei",
+          "name": "Josei"
+        },
+        {
+          "id": "kodomo",
+          "name": "Kodomo"
+        },
+        {
+          "id": "seinen",
+          "name": "Seinen"
+        },
+        {
+          "id": "shoujo",
+          "name": "Shoujo"
+        },
+        {
+          "id": "shounen",
+          "name": "Shounen"
+        }
+      ]
+    },
+    {
+      "id": "type",
+      "name": "Type",
+      "kind": "many",
+      "options": [
+        {
+          "id": "manga",
+          "name": "Manga"
+        },
+        {
+          "id": "manhwa",
+          "name": "Manhwa"
+        },
+        {
+          "id": "manhua",
+          "name": "Manhua"
+        },
+        {
+          "id": "other",
+          "name": "Other"
+        }
+      ]
+    },
+    {
+      "id": "status",
+      "name": "Status",
+      "kind": "many",
+      "options": [
+        {
+          "id": "releasing",
+          "name": "Releasing"
+        },
+        {
+          "id": "finished",
+          "name": "Finished"
+        },
+        {
+          "id": "on_hiatus",
+          "name": "On hiatus"
+        },
+        {
+          "id": "discontinued",
+          "name": "Discontinued"
+        },
+        {
+          "id": "not_yet_released",
+          "name": "Not yet released"
+        }
+      ]
+    },
+    {
+      "id": "rating",
+      "name": "Content rating",
+      "kind": "many",
+      "options": [
+        {
+          "id": "safe",
+          "name": "Safe"
+        },
+        {
+          "id": "suggestive",
+          "name": "Suggestive"
+        },
+        {
+          "id": "erotica",
+          "name": "Erotica"
+        },
+        {
+          "id": "pornographic",
+          "name": "Pornographic"
+        }
+      ]
+    },
+    {
+      "id": "year",
+      "name": "From year",
+      "kind": "text"
+    },
+    {
+      "id": "year-to",
+      "name": "To year",
+      "kind": "text"
+    },
+    {
+      "id": "chapters",
+      "name": "At least chapters",
+      "kind": "text"
+    },
+    {
+      "id": "chapters-most",
+      "name": "At most chapters",
+      "kind": "text"
+    },
+    {
+      "id": "hot",
+      "name": "Hot",
+      "kind": "toggle",
+      "on": [
+        "search",
+        "latest"
+      ]
+    }
+  ],
+  "details": "each",
+  "refs": {
+    "item": {},
+    "chapter": {
+      "shape": "{title}~{chapter}",
+      "of": "{title}",
+      "short": "{title}-{chapter}"
+    }
+  },
+  "gives": [
+    "languages",
+    "altTitles",
+    "description",
+    "cover",
+    "people",
+    "tags",
+    "category",
+    "rating",
+    "status",
+    "years",
+    "links",
+    "counts.chapters",
+    "stats.score",
+    "stats.votes",
+    "stats.favourites",
+    "stats.rank",
+    "chapter.number",
+    "chapter.title",
+    "chapter.posted",
+    "chapter.groups",
+    "chapter.language",
+    "chapter.volume",
+    "chapter.thumbnail",
+    "chapter.kind",
+    "updated",
+    "direction"
+  ],
+  "settings": [
+    {
+      "id": "languages",
+      "name": "Languages",
+      "kind": "many",
+      "default": [],
+      "options": [
+        {
+          "id": "en",
+          "name": "English"
+        },
+        {
+          "id": "es",
+          "name": "Spanish"
+        },
+        {
+          "id": "es-419",
+          "name": "Spanish (Latin America)"
+        },
+        {
+          "id": "fr",
+          "name": "French"
+        },
+        {
+          "id": "ja",
+          "name": "Japanese"
+        },
+        {
+          "id": "pt",
+          "name": "Portuguese"
+        },
+        {
+          "id": "pt-br",
+          "name": "Portuguese (Brazil)"
+        }
+      ]
+    }
+  ],
+  "continuity": {
+    "pageKey": "mangafire://{title}/{chapter}/{n}.{ext}",
+    "moves": true
+  },
+  "words": {
+    "rating": [
+      {
+        "id": "erotica",
+        "name": "Erotica"
+      },
+      {
+        "id": "pornographic",
+        "name": "Pornographic"
+      }
+    ]
+  },
+  "na": {
+    "S2.8": {
+      "reason": "The site locks no chapter: every chapter it lists is read free, signed out. Its chapter list carries no price, lock or access field.",
+      "evidence": "/api/v2/titles/29rn4/chapters, the site page's exchanges as recorded (recordings/mangafire.to: /titles/29rn4/chapters, /chapters/y4n4ykv, /volumes/yr8zm through the site's own client): each chapter is id, number, name, volume, language, type, created_at, updated_at"
+    },
+    "S2.9": {
+      "reason": "The site lists no chapter before it is out: a chapter appears with the time it was added (created_at), and there is no field for a later release.",
+      "evidence": "/api/v2/titles/29rn4/chapters, the site page's exchanges as recorded (recordings/mangafire.to: /titles/29rn4/chapters, /chapters/y4n4ykv, /volumes/yr8zm through the site's own client)"
+    },
+    "S3.10": {
+      "reason": "The site serves no thumbnails of a chapter's pages: a chapter's answer is its pages' full pictures with their sizes.",
+      "evidence": "/api/v2/chapters/y4n4ykv, the site page's exchanges as recorded (recordings/mangafire.to: /titles/29rn4/chapters, /chapters/y4n4ykv, /volumes/yr8zm through the site's own client): pages are url, width, height"
+    },
+    "S3.11": {
+      "reason": "The site offers no chapter or volume as one file: pages are fetched one by one.",
+      "evidence": "/api/v2/chapters/y4n4ykv and /api/v2/volumes/yr8zm, the site page's exchanges as recorded (recordings/mangafire.to: /titles/29rn4/chapters, /chapters/y4n4ykv, /volumes/yr8zm through the site's own client): a list of page pictures and nothing else to download"
+    },
+    "S4.6": {
+      "reason": "The site ships no rules a source must fetch: every address is in the API's own answers, and the requests are signed and the answers decoded by the site's own client in its own page (page.ts), so nothing of its client is carried.",
+      "evidence": "page.ts, and the site page's exchanges as recorded (recordings/mangafire.to: /titles/29rn4/chapters, /chapters/y4n4ykv, /volumes/yr8zm through the site's own client)"
+    },
+    "S6.2": {
+      "reason": "Pages are served as plain pictures: the site stopped scrambling them when it was rebuilt on its JSON API in July 2026, and its current API (December 2026) serves the same plain page addresses.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/commit/f91a65fb31 (ImageInterceptor.kt removed), and /api/v2/chapters/y4n4ykv as recorded (plain page addresses, the same pictures)"
+    },
+    "S7.2": {
+      "reason": "No sign-in: Every title, chapter and page is read signed out; an account adds follows and reading lists, which the app does not use.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/main/src/all/mangafire/src/eu/kanade/tachiyomi/extension/all/mangafire/MangaFire.kt (reads everything signed out), and every case here was recorded signed out"
+    },
+    "S7.4": {
+      "reason": "No sign-in: nothing the source reads needs one.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/main/src/all/mangafire/src/eu/kanade/tachiyomi/extension/all/mangafire/MangaFire.kt (reads everything signed out), and every case here was recorded signed out"
+    }
+  },
+  "calls": [
+    "list",
+    "search",
+    "detailsOf",
+    "item",
+    "chapters",
+    "pages",
+    "derive",
+    "link",
+    "reads",
+    "moved"
+  ],
+  "needs": [
+    "page"
+  ],
+  "sourceHash": "68aee0c0d3154f48e1f1322a0edf82b6887441f3dd6d5b5e6782c72e997fdf91",
+  "version": "1.6"
+}
