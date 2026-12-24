@@ -1,7 +1,7 @@
 {
   "format": 1,
   "spec": "1",
-  "made": "2026-12-24T10:19:57.415Z",
+  "made": "2026-12-24T11:25:24.813Z",
   "packages": [
     {
       "id": "e-hentai.org",
@@ -178,7 +178,7 @@
     },
     {
       "id": "koakuma.moe",
-      "version": "1.2",
+      "version": "1.3",
       "spec": "1.1",
       "name": "Koakuma",
       "icon": "https://koakuma.moe/favicon.ico",
@@ -207,12 +207,12 @@
         "page",
         "check"
       ],
-      "path": "packages/koakuma.moe/1.2/",
+      "path": "packages/koakuma.moe/1.3/",
       "files": {
-        "manifest.json": "e5a71a224b102972e7d45baba6fda72a26decd336e3d5251fab2f6181ec7be50",
-        "source.js": "d8e8d2e426e5a2b537fba9a11b3613abc825dc20975531ba16d54532c14bbf5e",
-        "capture.js": "772490efe8ec70ab821b07d9efad3cc2f370f91576aed36841a7988b89a6c447",
-        "report.json": "ddc4480075e947c094f3933e50ccded1f6b5588aa7ffc511d8f1d12bb064380d"
+        "manifest.json": "1d806c973ae7d9a3fa95503d408184d26a20aa40872ee7a14f503a8105d93d70",
+        "source.js": "333ce6a0738fb249f662b04b20752a483c32e5bd9e74072e511488e95738b849",
+        "capture.js": "f6a8da71dbb8216c463b209cb3c8e647c8f7a450c91ba47a1fc516f8a0d63945",
+        "report.json": "6fef90061e8d68f5c49537acbda43d1c45c37e8a7a37792e35512b69c18769b5"
       }
     },
     {
