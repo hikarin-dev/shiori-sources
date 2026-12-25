@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://api.mangadex.org/user/d2ae45e0-b5e2-4e7f-a688-17925c2d7d6b/list?limit=100",
+    "headers": {
+      "user-agent": "<client>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://api.mangadex.org/user/d2ae45e0-b5e2-4e7f-a688-17925c2d7d6b/list?limit=100",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "66050"
+    },
+    "body": "get-api-mangadex-org-user-d2ae45e0-b5e2-4e7f-a688-17925c2d7d6b-l-ceb0d58e.json"
+  },
+  "at": "2026-12-25T12:05:11.120Z"
+}

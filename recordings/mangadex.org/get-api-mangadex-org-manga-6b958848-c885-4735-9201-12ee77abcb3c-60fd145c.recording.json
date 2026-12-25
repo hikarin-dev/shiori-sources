@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://api.mangadex.org/manga/6b958848-c885-4735-9201-12ee77abcb3c?includes%5B%5D=author&includes%5B%5D=artist&includes%5B%5D=cover_art&includes%5B%5D=manga",
+    "headers": {
+      "user-agent": "<client>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://api.mangadex.org/manga/6b958848-c885-4735-9201-12ee77abcb3c?includes%5B%5D=author&includes%5B%5D=artist&includes%5B%5D=cover_art&includes%5B%5D=manga",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "44705"
+    },
+    "body": "get-api-mangadex-org-manga-6b958848-c885-4735-9201-12ee77abcb3c-60fd145c.json"
+  },
+  "at": "2026-12-25T12:04:58.598Z"
+}

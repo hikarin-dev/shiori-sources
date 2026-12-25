@@ -1,0 +1,78 @@
+{
+  "address": "https://mangafire.to/",
+  "list": "followed-month",
+  "press": [
+    "Timeframe: Today",
+    "Last 30 days"
+  ],
+  "keep": [
+    "a[href*='/title/']"
+  ],
+  "within": "[data-home-section=follows]",
+  "gives": {
+    "open": null,
+    "pages": [],
+    "listed": [
+      {
+        "ref": "vqq1v",
+        "title": "Living Together with the Queen from My High School Days Who was Arrogant, Surprisingly Isn't That Uncomfortable",
+        "cover": "https://s.mfcdn.nl/images/poster/a/6d/a6d95df6e64260d0a04ab8907362ad12@300.webp"
+      },
+      {
+        "ref": "6xo79",
+        "title": "The Discarded Former Knight Commander Is Taken in by a Single Mother",
+        "cover": "https://s.mfcdn.nl/images/poster/2/ce/2cefacbf4db6d714a9ac03053bc5928e@300.webp"
+      },
+      {
+        "ref": "kx62v",
+        "title": "I Died Protecting My Comrades and Was Reborn Twenty Years Later in the Same World… But This Is My Second Reincarnation?",
+        "cover": "https://s.mfcdn.nl/images/poster/1/c4/1c433b8bd6d836a4ec9ce36d1a2d4482@300.webp"
+      },
+      {
+        "ref": "v8jwv",
+        "title": "A Former Pastor's Guide to Surviving Another World",
+        "cover": "https://s.mfcdn.nl/images/poster/c/f7/cf77c3b4d5e188ad538d571773927188@300.webp"
+      },
+      {
+        "ref": "ro8ro",
+        "title": "All-Class Awakening: God Slayer",
+        "cover": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18@300.webp"
+      },
+      {
+        "ref": "yjvwx",
+        "title": "She's Likely Aiming for My Older Brother",
+        "cover": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2@300.webp"
+      },
+      {
+        "ref": "j20vy",
+        "title": "The Wandering Knight's Survival Manual",
+        "cover": "https://s.mfcdn.nl/images/poster/7/20/7200ef274913c2dfc54ba0c24c45f243@300.webp"
+      },
+      {
+        "ref": "km056",
+        "title": "Rebirth: Monarch of the Dead",
+        "cover": "https://s.mfcdn.nl/images/poster/5/38/538329b4716f90f899cc3c7e95139e64@300.webp"
+      },
+      {
+        "ref": "7x8y6",
+        "title": "The Crazy Villain Regains His Sanity",
+        "cover": "https://s.mfcdn.nl/images/poster/c/53/c5377e603514fea482b91493bf9af252@300.webp"
+      },
+      {
+        "ref": "418lo",
+        "title": "Infinite Evolution Starting from Zero",
+        "cover": "https://s.mfcdn.nl/images/poster/a/1c/a1cabad5610b82b7b954556915b31072@300.webp"
+      },
+      {
+        "ref": "ln78z",
+        "title": "Rise of the Inventory Master: Climbing to the Top With My Niece's Party",
+        "cover": "https://s.mfcdn.nl/images/poster/4/69/4697d379c46ed65d3e9ab707561f775a@300.webp"
+      },
+      {
+        "ref": "17rzm",
+        "title": "I'll Use My Skill Taming to Be the Strongest...",
+        "cover": "https://s.mfcdn.nl/images/poster/c/48/c48510dc1ee5dfdc92759fe0f511975c@300.webp"
+      }
+    ]
+  }
+}

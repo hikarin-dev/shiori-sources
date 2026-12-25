@@ -1,0 +1,38 @@
+{
+  "address": "https://mangadex.org/titles/seasonal",
+  "list": "seasonal",
+  "keep": [
+    "a[href*='/title/']"
+  ],
+  "gives": {
+    "open": null,
+    "pages": [],
+    "listed": [
+      {
+        "ref": "e18fe8c6-f6dc-4f05-8462-7b2083ff9a6c",
+        "title": "Kusuriya no Hitorigoto",
+        "cover": "https://mangadex.org/covers/e18fe8c6-f6dc-4f05-8462-7b2083ff9a6c/530a4ffb-87cb-4156-bdeb-61670532e20f.jpg.256.jpg"
+      },
+      {
+        "ref": "77fd8118-61b0-4b1f-95a6-2b839d754f81",
+        "title": "Tensei Shitara Ken deshita",
+        "cover": "https://mangadex.org/covers/77fd8118-61b0-4b1f-95a6-2b839d754f81/6fa646ad-d971-4579-b1a3-ffa306955b86.jpg.256.jpg"
+      },
+      {
+        "ref": "6a468761-5bd6-4de0-a0cb-47cb456ac2e0",
+        "title": "A Returner's Magic Should Be Special",
+        "cover": "https://mangadex.org/covers/6a468761-5bd6-4de0-a0cb-47cb456ac2e0/98162533-1838-4639-8419-2f19f8af651b.png.256.jpg"
+      },
+      {
+        "ref": "fef2e4da-36f9-48e9-8317-2516f4b6ab14",
+        "title": "Tensei Kizoku, Kantei Skill de Nariagaru: Jakushou Ryouchi o Uketsuida node, Yuushuu na Jinzai o Fuyashiteitara, Saikyou Ryouchi ni Natteta",
+        "cover": "https://mangadex.org/covers/fef2e4da-36f9-48e9-8317-2516f4b6ab14/c4618940-15d0-4997-83df-554d83cad48d.jpg.256.jpg"
+      },
+      {
+        "ref": "cf58401e-91ae-452f-b79a-5c83f34f6804",
+        "title": "Dark Summoner to Dekiteiru",
+        "cover": "https://mangadex.org/covers/cf58401e-91ae-452f-b79a-5c83f34f6804/3f33ed2f-22e4-4132-b57d-654342a6b59e.jpg.256.jpg"
+      }
+    ]
+  }
+}

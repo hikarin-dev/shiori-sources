@@ -62,8 +62,14 @@ no such pages (an API alone) goes without, and marks both not applicable (`na`),
 Each case is `cases/pages/<name>.json`: the `address` of a page of the site, what its snapshot keeps
 besides the reader's pictures (`keep`, selectors: a list's cards), the controls pressed first (`press`, each by the
 words on it, its label or its title, in turn: a menu, then the way of reading in it), and what must be said of it
-(`gives`). At least one is a page of the reader for each way it shows pages, and one a list. A list's case is written by hand first, with its
+(`gives`). A control with no words on it is named by its element's id (`#menu`). At least one is a page of the reader for each way it shows pages, and one a list. A list's case is written by hand first, with its
 `keep`: a snapshot holds at most 12 of what each selector keeps, so fewer cards than the site's page is no fault.
+
+A case with `list`, a list of the manifest by its id, is the site's own page of that list: `live` opens it and holds what the
+source answers against what `capture.ts` lists there, in the same run (S3.1). Each list the search has no order for has one.
+Where the page shows several lists, `within` is a selector of the part this one is in: the rest is taken away before
+anything is pressed, so each list is held against its own and its own menus are the ones pressed. A list no page of the site shows (a sister site's toplists, one its page asks for
+and never draws) has none, and `options.json` (`unshown`) says so.
 
 `npm run sources -- look <id> <name> <address>` opens the page once, in the runner's hidden window,
 and writes both the case's `gives`, for the author to read and accept, and the snapshot:

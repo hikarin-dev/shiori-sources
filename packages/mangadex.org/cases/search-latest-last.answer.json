@@ -1837,7 +1837,1014 @@
           "url": "https://comic.pixiv.net/works/1326"
         }
       ]
+    },
+    {
+      "ref": "fa283a9b-5f72-4fa3-8448-afb8dda4032a",
+      "title": {
+        "ja-Latn": "Primal",
+        "ja": "プライマル",
+        "en": "Primal"
+      },
+      "description": {
+        "en": "Hanabusa Ryouko is an office lady currently living with her boyfriend. As time went on, she slowly got more and more frustrated with him. Aside from that, her work isn't sailing smoothly either. How will their relationship develop from here on out?\n\nPublished in FEEL YOUNG's October 2016 Issue."
+      },
+      "cover": "https://uploads.mangadex.org/covers/fa283a9b-5f72-4fa3-8448-afb8dda4032a/475d799a-9aae-4e46-8e38-7e7835ed5b92.jpg",
+      "people": [
+        {
+          "name": "Shibata Hikari",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "theme",
+          "name": "office workers"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2016
+      },
+      "original": "ja",
+      "languages": [
+        "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "104111",
+          "url": "https://anilist.co/manga/104111"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "primal",
+          "url": "https://www.anime-planet.com/manga/primal"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "l1yjqb6",
+          "url": "https://www.mangaupdates.com/series/l1yjqb6"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "114020",
+          "url": "https://myanimelist.net/manga/114020"
+        }
+      ]
+    },
+    {
+      "ref": "0fdedb00-be0f-422a-88bf-b877e8847164",
+      "title": {
+        "en": "Tomodachi, Nanoni – Friend, Yet",
+        "ja-Latn": "Tomodachi, na no ni",
+        "ja": "ともだち、なのに"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Tomodachi, nano ni"
+        }
+      ],
+      "description": {
+        "en": "\"Last night, I lost my friend.\"\n\nSharp-tongued Sana and blunt Asa have been best friends since high school. They go drinking with each other, live next to each other and know each other better than anyone else. But a fateful summer night leaves their relationship irrevocably changed…"
+      },
+      "cover": "https://uploads.mangadex.org/covers/0fdedb00-be0f-422a-88bf-b877e8847164/c7358a7b-d4f0-45e3-ad56-1746cdc5d701.jpg",
+      "people": [
+        {
+          "name": "Hazuki Megumi",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "erotica",
+      "status": "completed",
+      "original": "ja",
+      "languages": [
+        "pl"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "91821",
+          "url": "https://anilist.co/manga/91821"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "tomodachi-nanoni",
+          "url": "https://www.anime-planet.com/manga/tomodachi-nanoni"
+        },
+        {
+          "site": "Kitsu",
+          "id": "25948",
+          "url": "https://kitsu.app/manga/25948"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "a84bndc",
+          "url": "https://www.mangaupdates.com/series/a84bndc"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "73433",
+          "url": "https://myanimelist.net/manga/73433"
+        }
+      ]
+    },
+    {
+      "ref": "2b194cd0-3d7a-458c-a8d9-73ae788be964",
+      "title": {
+        "en": "Ge~sen Fishing"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Come Over Here"
+        },
+        {
+          "lang": "en",
+          "text": "Connection is Good"
+        },
+        {
+          "lang": "en",
+          "text": "Game Center Fishing"
+        },
+        {
+          "lang": "en",
+          "text": "Ge-sen Fishing"
+        },
+        {
+          "lang": "en",
+          "text": "One Step"
+        },
+        {
+          "lang": "en",
+          "text": "Playground Love"
+        },
+        {
+          "lang": "en",
+          "text": "Rainy Face"
+        },
+        {
+          "lang": "en",
+          "text": "Sweet (NAGAKURA Miyuki)"
+        },
+        {
+          "lang": "en",
+          "text": "ゲーセンフィッシング"
+        },
+        {
+          "lang": "en",
+          "text": "游乐场之恋"
+        },
+        {
+          "lang": "en",
+          "text": "游樂場之戀"
+        }
+      ],
+      "description": {
+        "en": "Collection of 6 separate stories.\n\n1) Game Center Fishing - Saki likes older partners, but has never been successful, even after having four relationships. When she was trying her luck at the plushie catcher in the arcade, she met a cute high schooler. Will her relationship work out this time?\n\n2) Come Over Here - Umi loves to dress up as a highschooler, even though she is 19 years old, ever since a painful separation from her long-time boyfriend, who said that she looks plain without a school uniform. With the return of her childhood friend, she's touched by his effort to show that she is cute just the way she is now. Can she get over her own self doubt?\n\n3) Connection is Good - Komachi's friend recently met a boyfriend, whom the friend had met online, and was seriously disappointed when she met him. Komachi talks online with a woman who is a Makeup Consultant, which Komachi wants to become. But what happens when they meet and Yuki isn't a girl, but a boy?!\n\n4) Sweet - Tooru and Mika spend allot of time together, but when Tooru decides to get a job so he can buy a car, Mika becomes lonely.\n\n5) One Step - Sakura sees her boyfriend's you-know-what.. And compares it to a turtle, a reptile which she doesn't like very much. Follow their relationship as Sakura becomes comfortable with sex.\n\n6) Rainy Face - Kayama and Hidaka work together, talking about each other's lives together. When Hidaka meets with Kayama to buy an Omamori at the temple, Kayama is delighted to find that Hidaka is actually very warm himself, and isn't as cold as she thought he was."
+      },
+      "cover": "https://uploads.mangadex.org/covers/2b194cd0-3d7a-458c-a8d9-73ae788be964/83413ccc-0772-4d8a-91e9-69797caec37e.jpg",
+      "people": [
+        {
+          "name": "Nagakura Miyuki",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "erotica",
+      "status": "completed",
+      "original": "ja",
+      "languages": [
+        "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "35778",
+          "url": "https://anilist.co/manga/35778"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "gesen-fishing",
+          "url": "https://www.anime-planet.com/manga/gesen-fishing"
+        },
+        {
+          "site": "Kitsu",
+          "id": "12692",
+          "url": "https://kitsu.app/manga/12692"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "zo0obz4",
+          "url": "https://www.mangaupdates.com/series/zo0obz4"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "5778",
+          "url": "https://myanimelist.net/manga/5778"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic.pixiv.net/store/products/604222"
+        }
+      ]
+    },
+    {
+      "ref": "7b33003f-2db0-420a-bf1d-b49392909b54",
+      "title": {
+        "en": "Ai Heya",
+        "ru": "Любовное гнездышко",
+        "th": "ห้องกรุ่นไอรัก",
+        "ja": "あい・部屋",
+        "zh-Hant": "愛情小窩",
+        "zh-Hans": "爱情小窝"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Love Nest"
+        },
+        {
+          "lang": "en",
+          "text": "Love♥Chapter (3LComic)"
+        },
+        {
+          "lang": "ja",
+          "text": "あい♥部屋"
+        }
+      ],
+      "description": {
+        "en": "Honoka's fiancé disappeared the day before her wedding, leaving her heartbroken and completely sceptical of men. Oshiro wants nothing to do with women but needs a place to stay. Somehow, they end up living together. Honoka also asks Oshiro to pose as her newlywed husband…\n\nAlso includes one shots \"Pure Love\" and \"Springtime Sleep Remedy.\""
+      },
+      "cover": "https://uploads.mangadex.org/covers/7b33003f-2db0-420a-bf1d-b49392909b54/1f197e8c-278b-4330-9ed8-4fe82fa8fe72.png",
+      "people": [
+        {
+          "name": "Miyazono Izumi",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2008
+      },
+      "original": "ja",
+      "languages": [
+        "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "61495",
+          "url": "https://anilist.co/manga/61495"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "ai-heya",
+          "url": "https://www.anime-planet.com/manga/ai-heya"
+        },
+        {
+          "site": "Kitsu",
+          "id": "2799",
+          "url": "https://kitsu.app/manga/2799"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "in6avbr",
+          "url": "https://www.mangaupdates.com/series/in6avbr"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "31495",
+          "url": "https://myanimelist.net/manga/31495"
+        }
+      ]
+    },
+    {
+      "ref": "6f4d4b30-4f2b-46fa-b27f-3aa1784b1214",
+      "title": {
+        "en": "Ai ja Tarinai?"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Ai Ja Tari Nai ?"
+        },
+        {
+          "lang": "en",
+          "text": "Is Love Not Enough?"
+        },
+        {
+          "lang": "en",
+          "text": "Разве одной любви не достаточно?"
+        },
+        {
+          "lang": "en",
+          "text": "هل الحب غير كافي؟"
+        },
+        {
+          "lang": "en",
+          "text": "愛じゃたりない?"
+        }
+      ],
+      "description": {
+        "en": "A quiet girl falls in love with a fourth year ikagu club member, Koushirou-san, who is a kind, serious, and charming person… But then… why would he…!?"
+      },
+      "cover": "https://uploads.mangadex.org/covers/6f4d4b30-4f2b-46fa-b27f-3aa1784b1214/1019367f-ec6c-4e87-b818-892a4a48dfbd.png",
+      "people": [
+        {
+          "name": "Hori Erio",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "erotica",
+      "status": "completed",
+      "original": "ja",
+      "languages": [
+        "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "43029",
+          "url": "https://anilist.co/manga/43029"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "ai-ja-tarinai",
+          "url": "https://www.anime-planet.com/manga/ai-ja-tarinai"
+        },
+        {
+          "site": "Kitsu",
+          "id": "23577",
+          "url": "https://kitsu.app/manga/23577"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "ft9r9vg",
+          "url": "https://www.mangaupdates.com/series/ft9r9vg"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "13029",
+          "url": "https://myanimelist.net/manga/13029"
+        }
+      ]
+    },
+    {
+      "ref": "a09b6b87-2745-4d74-badf-60fe63e69fad",
+      "title": {
+        "en": "Neither A Long nor Short Walk",
+        "ko-Latn": "Gilji-do Jjalji-do Aneun Sanchaek",
+        "ko": "길지도 짧지도 않은 산책"
+      },
+      "description": {
+        "en": "In a quiet village, Young Seol, an aristocrat, wakes from deep slumber, only to find a young man named Soon Jo Yi trying to kidnap her."
+      },
+      "cover": "https://uploads.mangadex.org/covers/a09b6b87-2745-4d74-badf-60fe63e69fad/5cc66a16-1a52-437c-a87d-f0a201791475.jpg",
+      "people": [
+        {
+          "name": "Go Ara",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2013
+      },
+      "original": "ko",
+      "languages": [
+        "en"
+      ],
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "99107",
+          "url": "https://anilist.co/manga/99107"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "neither-a-long-or-short-walk",
+          "url": "https://www.anime-planet.com/manga/neither-a-long-or-short-walk"
+        },
+        {
+          "site": "Kitsu",
+          "id": "38985",
+          "url": "https://kitsu.app/manga/38985"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "yhx48ic",
+          "url": "https://www.mangaupdates.com/series/yhx48ic"
+        }
+      ]
+    },
+    {
+      "ref": "877aa28e-5c75-469c-84b1-4730bd321f53",
+      "title": {
+        "en": "Moto Hagio's Age of The Beatles Oneshot"
+      },
+      "description": {
+        "en": "A 4 page essay manga about the Beatles band written and illustrated by Moto Hagio,\ntalking about how her life was impacted by their rising."
+      },
+      "cover": "https://uploads.mangadex.org/covers/877aa28e-5c75-469c-84b1-4730bd321f53/04fbf43b-072e-499d-8839-4c8dd81e0ef2.png",
+      "people": [
+        {
+          "name": "Hagio Moto",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "historical"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "music"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 1981
+      },
+      "original": "ja",
+      "languages": [
+        "en"
+      ],
+      "links": [
+        {
+          "site": "MangaUpdates",
+          "id": "3jegy82",
+          "url": "https://www.mangaupdates.com/series/3jegy82"
+        }
+      ],
+      "related": [
+        {
+          "ref": "0ee2b91f-803a-4d0d-b0b4-a5b36b5a7fb8",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "a13b0c38-ea2c-483d-aa1e-95882f19abb6",
+      "title": {
+        "en": "Memories -Life-"
+      },
+      "description": {
+        "en": "Tells a tragic tale of a mother who loses her child to a life-threatening disease."
+      },
+      "cover": "https://uploads.mangadex.org/covers/a13b0c38-ea2c-483d-aa1e-95882f19abb6/630305c7-a23d-47c4-82d5-0ca286fdfdf4.png",
+      "people": [
+        {
+          "name": "Nagahiro Yoko",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2016
+      },
+      "original": "ja",
+      "languages": [
+        "en"
+      ],
+      "links": [
+        {
+          "site": "Kitsu",
+          "id": "40449",
+          "url": "https://kitsu.app/manga/40449"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "7fiinn7",
+          "url": "https://www.mangaupdates.com/series/7fiinn7"
+        }
+      ]
+    },
+    {
+      "ref": "19796d23-c371-4f80-961a-fda048a47578",
+      "title": {
+        "en": "Private Detective Story",
+        "ja-Latn": "(Shiteki) Tantei Monogatari",
+        "ja": "(私的)探偵物語"
+      },
+      "description": {
+        "en": "Rudy is an undercover detective… specializing on stalking a certain noble…\n\nWhen they were kids, he quickly agreed to become Elise’s “detective” on the assumption that detectives were people being relied on. How right he was… because Elise’s seeks for his assistance in almost everything… and her orders mainly involve investigating Albert… who is Rudy’s older brother!\n\nAlbert is good looking, skillful, and wealthy. A lot of women fall for him, including Elise. But not everyone is the same as what they appear. There are rumors about the eldest son of a wealthy family sneaking out and having fun at night. Albert seems to be hiding something and it’s up to Rudy to find out what it is! (Source MU)"
+      },
+      "cover": "https://uploads.mangadex.org/covers/19796d23-c371-4f80-961a-fda048a47578/64d34c62-18a9-4a2b-b1ad-37c0f46db4ea.png",
+      "people": [
+        {
+          "name": "Urushibara Sakurako",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "historical"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2010
+      },
+      "original": "ja",
+      "languages": [
+        "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "56490",
+          "url": "https://anilist.co/manga/56490"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "private-detective-story",
+          "url": "https://www.anime-planet.com/manga/private-detective-story"
+        },
+        {
+          "site": "Kitsu",
+          "id": "19976",
+          "url": "https://kitsu.app/manga/19976"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "bljymn6",
+          "url": "https://www.mangaupdates.com/series/bljymn6"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "26490",
+          "url": "https://myanimelist.net/manga/26490"
+        }
+      ]
+    },
+    {
+      "ref": "2ae32835-9232-4716-9396-de04b2ec888a",
+      "title": {
+        "en": "Tsuzuki wa Mata Ashita",
+        "tr": "Devamı Yarın",
+        "ja": "つづきはまた明日",
+        "zh-Hans": "明天的明天"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "To Be Continued Tomorrow"
+        }
+      ],
+      "description": {
+        "en": "Haruka and Saya spend their days living peacefully with their father in a small town. However, when a new neighbor moves in, unusual events suddenly start taking place. Strangely enough, they all seem to be related to Haruka and Saya's mother who passed away some time ago…"
+      },
+      "cover": "https://uploads.mangadex.org/covers/2ae32835-9232-4716-9396-de04b2ec888a/de67f880-13a4-4bb9-b6e9-40ac43ce40a7.jpg",
+      "people": [
+        {
+          "name": "Konno Kita",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2008
+      },
+      "original": "ja",
+      "languages": [
+        "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "47763",
+          "url": "https://anilist.co/manga/47763"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "tsuzuki-wa-mata-ashita",
+          "url": "https://www.anime-planet.com/manga/tsuzuki-wa-mata-ashita"
+        },
+        {
+          "site": "Kitsu",
+          "id": "5302",
+          "url": "https://kitsu.app/manga/5302"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "n4l2ywh",
+          "url": "https://www.mangaupdates.com/series/n4l2ywh"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "17763",
+          "url": "https://myanimelist.net/manga/17763"
+        }
+      ]
+    },
+    {
+      "ref": "2ea1f529-95db-42ab-9c00-d161cf8c8e28",
+      "title": {
+        "en": "Uwasaya",
+        "ja-Latn": "Uwasa Ya",
+        "ja": "噂屋"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Rumour Shop"
+        }
+      ],
+      "description": {
+        "en": "Uemura Takitarou is a Genius Cosplayer who can change himself from head to toe. One day, he finds his only friend, Asami Kusaka, killed by the Night Blindness Man, a serial murderer who gouges out the eyes of his victims. Tominaga Hana, a model, discovers his talent and recruits him for the company, UC, an office that solves mysteries and crimes by manipulating rumors/urban legends. Can Uemura track down the person who killed Kusaka?"
+      },
+      "cover": "https://uploads.mangadex.org/covers/2ea1f529-95db-42ab-9c00-d161cf8c8e28/47f12ee4-ed4a-4344-b3ca-6fe9b045aea9.jpg",
+      "people": [
+        {
+          "name": "Hosaka Ayumu",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Hasumi Natsume",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "crime"
+        },
+        {
+          "kind": "theme",
+          "name": "crossdressing"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "horror"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "original": "ja",
+      "languages": [
+        "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "34493",
+          "url": "https://anilist.co/manga/34493"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "uwasaya",
+          "url": "https://www.anime-planet.com/manga/uwasaya"
+        },
+        {
+          "site": "Kitsu",
+          "id": "9696",
+          "url": "https://kitsu.app/manga/9696"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "2axhsxp",
+          "url": "https://www.mangaupdates.com/series/2axhsxp"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "4493",
+          "url": "https://myanimelist.net/manga/4493"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic.pixiv.net/works/1730"
+        }
+      ]
+    },
+    {
+      "ref": "921a1059-fbd9-48b8-ac0c-4ef24de64c75",
+      "title": {
+        "en": "Dark Seed"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Dark Seed －ダーク・シード－"
+        },
+        {
+          "lang": "en",
+          "text": "ダーク・シード"
+        }
+      ],
+      "description": {
+        "en": "Wizards are never a single entity. That is, they are composed of a partnership between a \"holder\" and a \"caretaker\" of the stone.\n\nCeleste is the \"holder\" of the stone, and she's in a hurry to become an independent wizard. But her partner, Chris, is not the easiest person to work with, for she holds Celeste's magic and life in her hands."
+      },
+      "cover": "https://uploads.mangadex.org/covers/921a1059-fbd9-48b8-ac0c-4ef24de64c75/306cc375-1a7c-4dcd-bc24-142790319d1d.jpg",
+      "people": [
+        {
+          "name": "Konno Kita",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2006
+      },
+      "original": "ja",
+      "languages": [
+        "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "51266",
+          "url": "https://anilist.co/manga/51266"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "dark-seed",
+          "url": "https://www.anime-planet.com/manga/dark-seed"
+        },
+        {
+          "site": "Kitsu",
+          "id": "10706",
+          "url": "https://kitsu.app/manga/10706"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "j06if04",
+          "url": "https://www.mangaupdates.com/series/j06if04"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "21266",
+          "url": "https://myanimelist.net/manga/21266"
+        }
+      ]
     }
   ],
-  "next": 20
+  "next": 32
 }

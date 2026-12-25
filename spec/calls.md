@@ -87,7 +87,9 @@ Points:
 
 - **S3.1** At least one list, and every list and ranking the site shows a visitor: its front page's parts, its menus', a "top"
   page's, on whichever of its hosts, each window of time a list of its own. `options.json` (`listings`) names each, with
-  the source's list for it or why it's left out. Its parts move on by `next`: no part repeats an item of an earlier
+  the source's list for it or why it's left out, for one of four reasons alone: a list the site's staff keep by hand, or one
+  whose address changes with the season, is owed like any other. A list the search has no order for is held against the
+  site's own page of it by `live`. Its parts move on by `next`: no part repeats an item of an earlier
   one, and the last answers `next: null`.
 - **S3.2** A ref a list or a search gives opens as an item.
 - **S3.3** Search, where the site has one.
@@ -100,9 +102,10 @@ Points:
   each order and filter by its name there, with the manifest's id for it or why it's left out.
   - **What the search box understands counts** (`words`): a word left out, an uploader, a field by its name. Most sites
     have a help page for it. What a person would look for a control for is a filter: leaving tags out is a filter of the
-    kind `text` (`exclude`), its words by commas.
+    kind `text` (`exclude`), its words by commas. Where the site has 200 tags or fewer they are options to tick, each kind the
+    site groups them in a filter with its leave-out (`genre`, `not-genre`, `format`, `not-format`, `warning`, `not-warning`).
   - **How the others combine** (all or any of the genres) is a filter of its own, a `toggle` that says the choice that isn't the
-    site's own; what is left out by a list of choices is a second filter of the kind `many` (`not-genre`).
+    site's own (`any`, for one that asks for all; `not-all`, for one that leaves out by any); what is left out by a list of choices is a second filter of the kind `many` (`not-genre`).
   - **They come in the library's order, not the site's** ([package.md](package.md), Filters), so a person finds the same filter
     in the same place whichever source they browse: what they decide first (the content rating, the type) comes first.
   - **A filter the site itself starts with** (a rating it hides until asked) isn't applied: the source starts with every title,

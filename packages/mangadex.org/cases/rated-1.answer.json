@@ -917,6 +917,7 @@
       "original": "ja",
       "languages": [
         "en",
+        "hu",
         "es-419",
         "pt-BR"
       ],
@@ -2623,166 +2624,6 @@
       ]
     },
     {
-      "ref": "ea47525d-99df-45b5-9103-dd853f49f8c3",
-      "title": {
-        "ja-Latn": "Mairimashita! Iruma-kun - If Episode of Mafia",
-        "ja": "魔入りました！入間くん ｉｆ Ｅｐｉｓｏｄｅ ｏｆ 魔フィア",
-        "en": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
-        "ko": "악마에 입문했습니다! if Episode of 魔fia",
-        "pt-BR": "Bem-vindo a Escola de Demônios! Iruma-kun: if Episode of Mafia",
-        "es-419": "Iruma-kun en la Mafia",
-        "vi": "Iruma Giá Đáo!: IF Episode of MAFIA"
-      },
-      "description": {
-        "en": "The beloved characters of Mairimashita! Iruma-kun star in this Mafia-based spinoff! Young Iruma saves an injured mob boss from death... and then becomes his grandson!?",
-        "ja": "暴力や犯罪は当たり前の貧民街-スラム-で育った心優しい少年・イルマ。瀕死状態で倒れていた、マフィア組織【バビル】のドン・サリバンを助けたことで、イルマの運命の歯車が動き出す！ マフィア組織【バビル】を中心に巻き起こる、マフィア・アクションコメディ！",
-        "vi": "Spin-Off của tác phẩm\"Mairimashita! Iruma-kun\" theo hướng What-If, thế giới của tác phẩm lần này sẽ xoay quanh việc các nhân vật sẽ sống trong thế giới của các Mafia",
-        "es-419": "¡Un spin-off oficial de Mairimashita! Iruma-kun, en un universo alternativo en el que Iruma se convierte en un destacado miembro de la mafia. A pesar de tener sólo cinco años, Iruma ha visto muchas cosas como niño de la calle... ¡la más reciente, a un anciano desangrándose justo delante de donde vive! Como buen chico, Iruma se dedica a curar al anciano y no le da importancia. Sin embargo, cuando el anciano regresa de repente, se revela como Don Sullivan, ¡jefe de la organización clandestina conocida como Babyls! Se ofrece a adoptar a Iruma como su nieto, una oferta que Iruma se ve incapaz de rechazar...",
-        "pt-BR": "Os amados personagens de Mairimashita! Iruma-kun estrela neste spinoff baseado na máfia! O jovem Iruma salva um chefe da máfia ferido da morte... e então se torna seu neto!?"
-      },
-      "cover": "https://uploads.mangadex.org/covers/ea47525d-99df-45b5-9103-dd853f49f8c3/36bf283d-531f-4937-a3a7-2a8a05ccae2e.jpg",
-      "people": [
-        {
-          "name": "Hiroja",
-          "roles": [
-            "story",
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "name": "action"
-        },
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "genre",
-          "name": "crime"
-        },
-        {
-          "kind": "theme",
-          "name": "survival"
-        },
-        {
-          "kind": "theme",
-          "name": "mafia"
-        },
-        {
-          "kind": "genre",
-          "name": "drama"
-        },
-        {
-          "kind": "theme",
-          "name": "delinquents"
-        },
-        {
-          "kind": "theme",
-          "name": "police"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
-        },
-        {
-          "kind": "demographic",
-          "name": "shounen"
-        }
-      ],
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2023
-      },
-      "original": "ja",
-      "languages": [
-        "en",
-        "es-419",
-        "vi",
-        "ar",
-        "id",
-        "pt-BR"
-      ],
-      "links": [
-        {
-          "site": "AniList",
-          "id": "167422",
-          "url": "https://anilist.co/manga/167422"
-        },
-        {
-          "site": "Anime-Planet",
-          "id": "welcome-to-demon-school-iruma-kun-if-episode-of-mafia",
-          "url": "https://www.anime-planet.com/manga/welcome-to-demon-school-iruma-kun-if-episode-of-mafia"
-        },
-        {
-          "site": "BookWalker",
-          "id": "series/444550",
-          "url": "https://bookwalker.jp/series/444550"
-        },
-        {
-          "site": "Kitsu",
-          "id": "72543",
-          "url": "https://kitsu.app/manga/72543"
-        },
-        {
-          "site": "MangaUpdates",
-          "id": "21ufgh0",
-          "url": "https://www.mangaupdates.com/series/21ufgh0"
-        },
-        {
-          "site": "Amazon",
-          "url": "https://www.amazon.co.jp/dp/B0CQK8ZH92"
-        },
-        {
-          "site": "CDJapan",
-          "url": "https://www.cdjapan.co.jp/product/NEOBK-2919509"
-        },
-        {
-          "site": "eBookJapan",
-          "url": "https://ebookjapan.yahoo.co.jp/books/802079"
-        },
-        {
-          "site": "MyAnimeList",
-          "id": "162733",
-          "url": "https://myanimelist.net/manga/162733"
-        },
-        {
-          "site": "Original",
-          "url": "https://www.akitashoten.co.jp/series/12862"
-        }
-      ],
-      "related": [
-        {
-          "ref": "4a904949-da95-4d7d-8b39-9af045ccc25e",
-          "relation": "other"
-        },
-        {
-          "ref": "61526d2c-1a12-402e-9072-76d4a8010cbd",
-          "relation": "other"
-        },
-        {
-          "ref": "6cc9da8e-b1b5-4025-858f-8cfef2e8b241",
-          "relation": "other"
-        },
-        {
-          "ref": "a2263632-9329-4e3d-95d5-ee9022128581",
-          "relation": "other"
-        },
-        {
-          "ref": "c8a49176-cf28-42e5-960e-8efd2d903323",
-          "relation": "other"
-        },
-        {
-          "ref": "d7037b2a-874a-4360-8a7b-07f2899152fd",
-          "relation": "other"
-        }
-      ]
-    },
-    {
       "ref": "3fba42cf-2ad6-4c30-a7ab-46cb8149208a",
       "title": {
         "ja-Latn": "Bungou Stray Dogs",
@@ -3009,7 +2850,2252 @@
           "relation": "other"
         }
       ]
+    },
+    {
+      "ref": "ea47525d-99df-45b5-9103-dd853f49f8c3",
+      "title": {
+        "ja-Latn": "Mairimashita! Iruma-kun - If Episode of Mafia",
+        "ja": "魔入りました！入間くん ｉｆ Ｅｐｉｓｏｄｅ ｏｆ 魔フィア",
+        "en": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+        "ko": "악마에 입문했습니다! if Episode of 魔fia",
+        "pt-BR": "Bem-vindo a Escola de Demônios! Iruma-kun: if Episode of Mafia",
+        "es-419": "Iruma-kun en la Mafia",
+        "vi": "Iruma Giá Đáo!: IF Episode of MAFIA"
+      },
+      "description": {
+        "en": "The beloved characters of Mairimashita! Iruma-kun star in this Mafia-based spinoff! Young Iruma saves an injured mob boss from death... and then becomes his grandson!?",
+        "ja": "暴力や犯罪は当たり前の貧民街-スラム-で育った心優しい少年・イルマ。瀕死状態で倒れていた、マフィア組織【バビル】のドン・サリバンを助けたことで、イルマの運命の歯車が動き出す！ マフィア組織【バビル】を中心に巻き起こる、マフィア・アクションコメディ！",
+        "vi": "Spin-Off của tác phẩm\"Mairimashita! Iruma-kun\" theo hướng What-If, thế giới của tác phẩm lần này sẽ xoay quanh việc các nhân vật sẽ sống trong thế giới của các Mafia",
+        "es-419": "¡Un spin-off oficial de Mairimashita! Iruma-kun, en un universo alternativo en el que Iruma se convierte en un destacado miembro de la mafia. A pesar de tener sólo cinco años, Iruma ha visto muchas cosas como niño de la calle... ¡la más reciente, a un anciano desangrándose justo delante de donde vive! Como buen chico, Iruma se dedica a curar al anciano y no le da importancia. Sin embargo, cuando el anciano regresa de repente, se revela como Don Sullivan, ¡jefe de la organización clandestina conocida como Babyls! Se ofrece a adoptar a Iruma como su nieto, una oferta que Iruma se ve incapaz de rechazar...",
+        "pt-BR": "Os amados personagens de Mairimashita! Iruma-kun estrela neste spinoff baseado na máfia! O jovem Iruma salva um chefe da máfia ferido da morte... e então se torna seu neto!?"
+      },
+      "cover": "https://uploads.mangadex.org/covers/ea47525d-99df-45b5-9103-dd853f49f8c3/36bf283d-531f-4937-a3a7-2a8a05ccae2e.jpg",
+      "people": [
+        {
+          "name": "Hiroja",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "crime"
+        },
+        {
+          "kind": "theme",
+          "name": "survival"
+        },
+        {
+          "kind": "theme",
+          "name": "mafia"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "delinquents"
+        },
+        {
+          "kind": "theme",
+          "name": "police"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "es-419",
+        "vi",
+        "ar",
+        "id",
+        "pt-BR"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "167422",
+          "url": "https://anilist.co/manga/167422"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "welcome-to-demon-school-iruma-kun-if-episode-of-mafia",
+          "url": "https://www.anime-planet.com/manga/welcome-to-demon-school-iruma-kun-if-episode-of-mafia"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/444550",
+          "url": "https://bookwalker.jp/series/444550"
+        },
+        {
+          "site": "Kitsu",
+          "id": "72543",
+          "url": "https://kitsu.app/manga/72543"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "21ufgh0",
+          "url": "https://www.mangaupdates.com/series/21ufgh0"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0CQK8ZH92"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2919509"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/802079"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "162733",
+          "url": "https://myanimelist.net/manga/162733"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.akitashoten.co.jp/series/12862"
+        }
+      ],
+      "related": [
+        {
+          "ref": "4a904949-da95-4d7d-8b39-9af045ccc25e",
+          "relation": "other"
+        },
+        {
+          "ref": "61526d2c-1a12-402e-9072-76d4a8010cbd",
+          "relation": "other"
+        },
+        {
+          "ref": "6cc9da8e-b1b5-4025-858f-8cfef2e8b241",
+          "relation": "other"
+        },
+        {
+          "ref": "a2263632-9329-4e3d-95d5-ee9022128581",
+          "relation": "other"
+        },
+        {
+          "ref": "c8a49176-cf28-42e5-960e-8efd2d903323",
+          "relation": "other"
+        },
+        {
+          "ref": "d7037b2a-874a-4360-8a7b-07f2899152fd",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "bb8310e4-6050-4a43-984e-f7bbdfce23b1",
+      "title": {
+        "ja-Latn": "Kokou no Hito",
+        "fr": "Ascension",
+        "tr": "Dağcı",
+        "en": "The Climber",
+        "id": "Sang Pendaki",
+        "he": "המטפס",
+        "ar": "المتسلق",
+        "ja": "孤高の人",
+        "kk": "Шыңкез",
+        "uz": "Alpinist",
+        "zh-Hans": "孤高之人"
+      },
+      "description": {
+        "en": "On his first day of transferring to a new high school, a loner named Mori Buntarou, is cajoled by a classmate into climbing the school building. Despite knowing that one misstep could send him spiraling to his death, he moves forward, and upon finally reaching the top, Mori experiences a sense of fulfillment. That feeling, which seems to be telling him, \"You're alive!\" gives birth to an adrenaline for rock-climbing.",
+        "ru": "В старшей школе Северной Ёкосуки новый, необычный ученик – Мори Бунтаро. В первый же день он отдает предпочтение крыше здания, чем ее кабинетам, где со всех сторон сыплются расспросы. Чтобы отвязаться от надоедливых одноклассников, лихо спрыгивающих с карниза вниз по веревке, Мори совершает безумный поступок: без страховки забирается на крышу по трубе, да еще в таком месте, где это достаточно проблематично, даже для тренированного человека! Одноклассник Миямото и Ониси-сенсей в ужасе и восторге, ведь они профессиональные скалолазы, а тут появляется такой способный ученик! Но Мори не разделяет их восторга и не принимает помощи. Нелюдимый и гордый, он всего добивается в одиночку, и трудности скалолазания его не пугают. Он собирается покорять вершину за вершиной, с каждый разом поднимаясь все выше.\n\nNote: Sakamoto Shinichi did both the story and the art from Volume 4 onwards.\n\nOfficially Translated:\n- In French by Delcourt",
+        "uz": "Yangi o'rta maktabga ko'chib o'tganining birinchi kuni Mori Buntaru ismli yolg'iz o'quvchini sinfdoshi ko'ndirib maktab binosiga ko'tariladi. Bir xato qadam uni o'limga olib kelishi mumkinligini bilsa ham, u oldinga siljiydi va nihoyat cho'qqiga chiqqandan so'ng, Mori qoniqish hissini boshdan kechiradi. O‘sha tuyg‘u, go‘yo unga: “Sen tiriksan!” qoyaga chiqish uchun adrenalin tug'diradi."
+      },
+      "cover": "https://uploads.mangadex.org/covers/bb8310e4-6050-4a43-984e-f7bbdfce23b1/54b58da7-7172-4548-a3fb-20b71c1882c0.jpg",
+      "people": [
+        {
+          "name": "Sakamoto Shinichi",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "sports"
+        },
+        {
+          "kind": "genre",
+          "name": "philosophical"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2007
+      },
+      "original": "ja",
+      "languages": [
+        "vi",
+        "tr",
+        "pt-BR",
+        "ru",
+        "uk",
+        "es-419",
+        "en",
+        "pl",
+        "uz",
+        "id",
+        "zh-Hant",
+        "el",
+        "it",
+        "fr",
+        "fa"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "37375",
+          "url": "https://anilist.co/manga/37375"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "kokou-no-hito",
+          "url": "https://www.anime-planet.com/manga/kokou-no-hito"
+        },
+        {
+          "site": "Kitsu",
+          "id": "15190",
+          "url": "https://kitsu.app/manga/15190"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "dogu4d4",
+          "url": "https://www.mangaupdates.com/series/dogu4d4"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "7375",
+          "url": "https://myanimelist.net/manga/7375"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.viz.com/climber"
+        }
+      ]
+    },
+    {
+      "ref": "7a9d76c3-42b9-4bcf-81d7-ad307d2ea971",
+      "title": {
+        "ja-Latn": "JoJo no Kimyou na Bouken: Part 8 - JoJolion Color-ban",
+        "en": "JoJo's Bizarre Adventure, Part 8: JoJolion - Digital Colored Comics",
+        "es-419": "JoJo's Bizarre Adventure, Parte 8 : JoJolion - Color Digital",
+        "ru": "Невероятные Приключения ДжоДжо Часть 8: Джоджолион (цветная версия)",
+        "ja": "ジョジョの奇妙な冒険",
+        "pl": "Jojolia"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "JoJo no Kimyou na Bouken Part 8: JoJolion (Official Colored)"
+        },
+        {
+          "lang": "ja",
+          "text": "ジョジョの奇妙な冒険 ジョジョリオン"
+        },
+        {
+          "lang": "ja",
+          "text": "ジョジョの奇妙な冒険 第8部 ジョジョリオン カラー版"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "JoJo no Kimyou na Bouken: JoJolion"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "JoJo no Kimyou na Bouken Dai 8 Bu: JoJolion Color Ban"
+        }
+      ],
+      "description": {
+        "en": "In 2011, childhood friends Yasuho Hirose and Joushuu Higashikata discover a naked man buried in the ground just outside the town of Morioh. The man has no memory of his name or previous life; the only thing he remembers about himself is how to use his Stand, a supernatural ability that takes the form of a humanoid creature. The stranger is quickly given a name, Jousuke, and Joushuu's father Norisuke decides to adopt him into the Higashikata household until he can find his own home. As Jousuke begins to investigate his past, it becomes apparent that he is no ordinary amnesiac. There is much more to his identity than he first suspected, and, as he is thrust into a series of high-stakes Stand battles, he soon begins unravelling a deadly conspiracy that encompasses the entire town.",
+        "hu": "A Jojo no Kimyou na Bouken sorozat nyolcadik történetíve.\n\nA nagy japán földrengést követően Morioh-t hatalmas földkiugrások sújtották, ahogy helyiek nevezik, Szemes falak. A vizsgálat ellenére a szakmai becslések üresen maradtak. Eközben egy fiatal lány, Yasuho Hirose egy férfit talál a földbe temetve,aki jellegzetes csillagalakú anyajeggyel és mélyre hatoló harapásnyomokkal rendelkezik. A férfit, aki az aminézia jeleit mutatja, egy helyi család hozta ide és adta neki a Josuke Higashikata nevet, azonban a különös események nem maradnak abba, egyik a másikat halmozza leginkább és hamarosan a standként ismert talány előbukkan, hogy eloszlassa a zavarságok felhőit.\n\n- 2013-ban a 17-dik Japan Media Arts Festivalon megnyerte a fődíjat a manga kategóriában.",
+        "pl": "Ósma część serii JoJo's Bizarre Adventure.\nPocząwszy od trzęsień ziemi w 2011, w miasteczku Morioh zaczęły występować rozległe uskoki, nazwane Murami Oczu. Pomimo przeprowadzonych badań, przyczyna ich wzniesienia pozostaje nieznana. W międzyczasie młoda dziewczyna imieniem Yasuho Hirose znajduje zakopanego mężczyznę ze znamieniem w kształcie gwiazdy otoczonym śladami ugryzienia. Mężczyzna przyjąwszy łatkę człowieka z amnezją, został przyjęty do mieszkającej w pobliżu rodziny oraz nadano mu imię - Jōsuke Higashikata. Jednakże, tajemnicze wydarzenia wcale nie ustają, a zagadkowe Standy dopełniają poczucie zdezorientowania.\n- Czarno-biała wersja wygrała główną nagrodę w kategorii mangi w 17 edycji Japońskiego Festiwalu Sztuki w 2013 roku.",
+        "es-419": "El arco de la octava historia de la serie: JoJo's Bizarre Adventure.\n\nTras el gran terremoto del este en Japón, Morioh ha sido golpeado por grandes protuberancias de tierra conocidas por los lugareños como Los Muros con Ojos. A pesar de la investigación, las estimaciones profesionales quedan vacías. Mientras tanto, la joven Yasuho Hirose, descubre a un hombre enterrado en la tierra, este posee una distintiva marca de nacimiento en forma de estrella junto con marcas de mordeduras profundas. El hombre, que ha contraído un caso básico de amnesia, es acogido por una familia local y recibe el nombre de Jousuke Higashikata, sin embargo, los eventos misteriosos no pueden evitar que se acumulen unos sobre otros y pronto ese enigma conocido como \"stand\", emerge para complementar la gran nube de confusión.\n\n° Ganó el Gran Premio en la categoría de manga en el 17º Festival de Artes de Medios de Japón en 2013."
+      },
+      "cover": "https://uploads.mangadex.org/covers/7a9d76c3-42b9-4bcf-81d7-ad307d2ea971/d55d3794-6bbb-4a81-ac32-4141b558a83f.jpg",
+      "people": [
+        {
+          "name": "Araki Hirohiko",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "thriller"
+        },
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "format",
+          "name": "official colored"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "tag",
+          "name": "sexual violence"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "horror"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2015
+      },
+      "original": "ja",
+      "languages": [
+        "fr",
+        "mn",
+        "it",
+        "ru",
+        "uk",
+        "en",
+        "pt-BR",
+        "vi",
+        "es-419",
+        "id",
+        "pl",
+        "es",
+        "hu",
+        "tr",
+        "de"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "55515",
+          "url": "https://anilist.co/manga/55515"
+        },
+        {
+          "site": "Kitsu",
+          "id": "18812",
+          "url": "https://kitsu.app/manga/18812"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "mk1719x",
+          "url": "https://www.mangaupdates.com/series/mk1719x"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "25515",
+          "url": "https://myanimelist.net/manga/25515"
+        }
+      ],
+      "related": [
+        {
+          "ref": "1044287a-73df-48d0-b0b2-5327f32dd651",
+          "relation": "prequel"
+        },
+        {
+          "ref": "334019e1-18bb-4ac0-b35c-0e8efb1e481c",
+          "relation": "sequel"
+        },
+        {
+          "ref": "c086153a-0162-412a-9914-a7b2633d0cd3",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "a1c7c817-4e59-43b7-9365-09675a149a6f",
+      "title": {
+        "ja-Latn": "One Piece",
+        "ja": "ワンピース",
+        "uk": "Ван Піс",
+        "ru": "One Piece. Большой куш",
+        "fa": "وان پیس",
+        "hi": "वन पीस",
+        "bn": "ওয়ান পিস",
+        "ne": "वान पिस",
+        "ta": "ஒன் பீஸ்",
+        "th": "วันพีซ",
+        "mn": "Уан Пийс",
+        "kk": "Уан Пис",
+        "he": "וואן פיס",
+        "ar": "ون بيس",
+        "zh-Hans": "海贼王",
+        "zh-Hant": "海賊王",
+        "my": "ဝမ်းပိစ်",
+        "vi": "Đảo Hải Tặc",
+        "ms": "Budak Getah",
+        "ko": "원피스",
+        "te": "వన్ పీస్",
+        "be": "Ўан Піс",
+        "en": "One Piece",
+        "ur": "ون پیس"
+      },
+      "altTitles": [
+        {
+          "lang": "ru",
+          "text": "Ван Пис"
+        },
+        {
+          "lang": "ne",
+          "text": "वान पीस"
+        },
+        {
+          "lang": "kk",
+          "text": "One Piece. Батпан құйрық"
+        },
+        {
+          "lang": "kk",
+          "text": "Бір бөлік"
+        },
+        {
+          "lang": "ar",
+          "text": "قطعة واحدة"
+        },
+        {
+          "lang": "zh-Hans",
+          "text": "海盗路飞"
+        },
+        {
+          "lang": "zh-Hans",
+          "text": "航海王"
+        },
+        {
+          "lang": "vi",
+          "text": "Vua Hải Tặc"
+        },
+        {
+          "lang": "be",
+          "text": "Ўанпіс"
+        },
+        {
+          "lang": "be",
+          "text": "Ўан-Піс"
+        }
+      ],
+      "description": {
+        "en": "From Viz:\nAs a child, Monkey D. Luffy was inspired to become a pirate by listening to the tales of \"Red-Haired\" Shanks. But his life changed when Luffy accidentally ate the Gum-Gum Devil Fruit and gained the power to stretch like rubber at the cost of never being able to swim again. Years later, still vowing to become the king of the pirates, Luffy sets out on his adventure one guy alone in a rowboat, in search of the legendary \"One Piece,\" said to be the greatest treasure in the world.\n\nThe best-selling manga in history and tied with Superman for the best-selling comics in history.\n\nNote:\nBecause a takedown notice was sent to MangaDex from the owners of this series, English fan translations of One Piece are unable to be posted at this time. The series can be read in its entirety at the official Shonen Jump website, with the first and latest three chapters available at any time and the rest accessible with a Shonen Jump membership (which costs about $2 a month and can be accessed via a VPN if you are outside the US). The three most recent chapters can also be read on MangaPlus for free by clicking the chapter links below.\n\n- The Best-Selling Manga in History\n- Won the 41st Japan Cartoonists Association Award Grand Prize alongside Neko Darake in 2012\n- Received the Kumamoto Prefecture Honorary Prize in 2018",
+        "es": "Hace veintidós años, el legendario pirata, Gold D. Roger fue ejecutado. Sus últimas palabras fueron que su tesoro conocido como \"One Piece\" estaba escondido en algún lugar dentro del vasto océano conocido como Grand Line. Esto dio inicio a la Era de los Piratas. Ahora, Monkey D. Luffy, un joven que, inspirado por su ídolo de la infancia emprende su viaje buscando el One Piece y convertirse en el Rey de los Piratas.",
+        "ru": "Последние слова, произнесённые Королем Пиратов Гол Д. Роджером перед казнью, вдохновили многих выйти в море: «Мои сокровища? Я завещаю их тому, кто сможет их найти. Ищите! Я все оставил в одном месте!». Лишённые сна и покоя люди ринулись на Гранд Лайн, самое опасное место в мире. Так началась великая эра пиратов… Но с каждым годом романтиков становилось все меньше, их постепенно вытесняли прагматичные пираты-разбойники, которым награбленное добро было куда ближе, чем какие-то «никчёмные мечты». Но вот, одним прекрасным днем, семнадцатилетний Монки Д. Луффи исполнил заветную мечту детства - отправился в море. Его цель — ни много, ни мало стать новым Королём Пиратов. За достаточно короткий срок юному капитану удаётся собрать команду, состоящую из не менее амбициозных искателей приключений. И пусть ими движут совершенно разные устремления, главное, этим ребятам важны не столько деньги и слава, сколько куда более ценное – принципы и верность друзьям. И ещё – служение Мечте. Что же, пока по Гранд Лайн плавают такие люди, Великая Эра Пиратов всегда будет с нами!",
+        "uk": "Король піратів Ґолд Роджер буде страчений Світовим урядом. Прямо перед смертю він підтвердив існування великого скарбу «Ван Піс», який знаходиться десь на величезному морі Ґранд Лайн. Як тільки Роджер сказав, що будь-хто гідний досягти Ван Пісу може забрати його собі, його стратили, і почалася Велика ера піратів.\n\nДвадцять два роки потому, молодий хлопець на ім’я Монкі Д. Луффі готовий почати свою пригоду по пошуку Ван Пісу та здобуванню титулу Короля піратів. Маючи при собі солом’яну шапку, невеличкий човен та еластичне тіло, він вирушає у неймовірну подорож, щоб зібрати собі команду та хороший корабель, який зможе пронести їх через весь Ґранд Лайн, щоб стати найвеличнішими в усіх морях.",
+        "es-419": "Hace veintidós años, el legendario pirata, Gold D. Roger fue ejecutado. Sus últimas palabras fueron que su tesoro conocido como \"One Piece\" estaba escondido en algún lugar dentro del vasto océano conocido como Grand Line. Esto dio inicio a la Era de los Piratas. Ahora, Monkey D. Luffy, un joven que, inspirado por su ídolo de la infancia emprende su viaje buscando el One Piece y convertirse en el Rey de los Piratas.",
+        "pt-BR": "One Piece começa quando Gol D. Roger, o Rei Dos Piratas que possuiu tudo nesse mundo, antes de ser executado, diz que escondeu o seu tesouro em algum lugar da Grand Line, um oceano extremamente perigoso. Desde então muitos piratas se aventuram pela Grand Line para tentar encontrar o tesouro chamado One Piece. Um deles é Monkey D. Luffy, o garoto que, acidentalmente, comeu uma das Akuma No Mi, a Gomu Gomu No Mi (Fruta da Borracha), e agora ele pode esticar seu corpo como se fosse uma borracha. A jornada dele começa atrás de companheiros e um barco, que ele vai conseguindo pouco a pouco, pois tem um objetivo: Ser o Rei Dos Piratas!!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/a1c7c817-4e59-43b7-9365-09675a149a6f/5d86f87d-c96b-492b-a184-1aa775b3a1a3.jpg",
+      "people": [
+        {
+          "name": "Oda Eiichirou (尾田栄一郎)",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 1997
+      },
+      "original": "ja",
+      "languages": [
+        "ca",
+        "el",
+        "pt-BR",
+        "vi",
+        "es",
+        "uk",
+        "ru",
+        "ar",
+        "de",
+        "es-419",
+        "en",
+        "it",
+        "ro",
+        "he",
+        "pl",
+        "fr",
+        "tr",
+        "id",
+        "hi",
+        "th",
+        "bg",
+        "mn",
+        "eu",
+        "cs"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "30013",
+          "url": "https://anilist.co/manga/30013"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "one-piece",
+          "url": "https://www.anime-planet.com/manga/one-piece"
+        },
+        {
+          "site": "Kitsu",
+          "id": "one-piece",
+          "url": "https://kitsu.app/manga/one-piece"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "pb8uwds",
+          "url": "https://www.mangaupdates.com/series/pb8uwds"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B07CKFRZGW"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2439974"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/145222/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "13",
+          "url": "https://myanimelist.net/manga/13"
+        },
+        {
+          "site": "Original",
+          "url": "https://shonenjumpplus.com/episode/10833519556325021794"
+        },
+        {
+          "site": "Official English",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100020"
+        }
+      ],
+      "related": [
+        {
+          "ref": "00538a07-ca8f-4b45-a913-932da57b3edc",
+          "relation": "other"
+        },
+        {
+          "ref": "064cbe11-3f80-4ba1-b6a5-6f3e3d8fe3e0",
+          "relation": "other"
+        },
+        {
+          "ref": "077c2ea6-864e-4064-b83d-976b060c5a7d",
+          "relation": "other"
+        },
+        {
+          "ref": "0cb42e24-2aba-4681-be4c-d2f0073fbc99",
+          "relation": "other"
+        },
+        {
+          "ref": "0eac77f3-de44-4185-94c4-3b3b06c6e86e",
+          "relation": "other"
+        },
+        {
+          "ref": "10f0cbf6-eb3a-43d0-8a8d-8b9c1a2604af",
+          "relation": "other"
+        },
+        {
+          "ref": "11d5210f-412c-4654-b479-5f457404589c",
+          "relation": "other"
+        },
+        {
+          "ref": "13596834-6c99-4e61-a001-edfbaebe9dc5",
+          "relation": "other"
+        },
+        {
+          "ref": "17534d03-859c-47f2-8f36-0f11f8199ee5",
+          "relation": "other"
+        },
+        {
+          "ref": "177e8c50-e0d7-4960-af18-470ec925f356",
+          "relation": "other"
+        },
+        {
+          "ref": "1c6f277b-d8d4-48ef-a492-87daaef9bd41",
+          "relation": "other"
+        },
+        {
+          "ref": "2cddb9f7-8b27-4116-b0cb-1283306a7144",
+          "relation": "other"
+        },
+        {
+          "ref": "3e80185a-416e-496f-94a3-423efec8cd50",
+          "relation": "other"
+        },
+        {
+          "ref": "3fed8e2c-e44d-4c16-b3b0-2e79b0505e02",
+          "relation": "other"
+        },
+        {
+          "ref": "41a6670c-2eb9-4d15-b41a-c7153e3e5625",
+          "relation": "other"
+        },
+        {
+          "ref": "43ee1d1a-0885-421b-9a30-7aa184a9dc15",
+          "relation": "other"
+        },
+        {
+          "ref": "470ac1ec-c3dd-4dc2-9e5d-0104600ed1a5",
+          "relation": "other"
+        },
+        {
+          "ref": "487f1f04-75f3-4a2e-a4af-76e615e32585",
+          "relation": "other"
+        },
+        {
+          "ref": "4f3f6c04-4a55-42a0-a6da-23b4362f9bfd",
+          "relation": "other"
+        },
+        {
+          "ref": "51e9d8b6-72e7-4202-84a2-5d2dfe107057",
+          "relation": "other"
+        },
+        {
+          "ref": "555d06d1-e3d7-4c77-922a-5cb893e19611",
+          "relation": "other"
+        },
+        {
+          "ref": "5790818b-3088-429b-8dc9-26344d06226b",
+          "relation": "other"
+        },
+        {
+          "ref": "5798b983-2cf3-4858-82aa-51de8e642ecf",
+          "relation": "other"
+        },
+        {
+          "ref": "593ba05f-b575-4bfe-9534-d8562c87f490",
+          "relation": "other"
+        },
+        {
+          "ref": "5d5eab11-c930-4d2f-a669-d9108b4ac7a0",
+          "relation": "other"
+        },
+        {
+          "ref": "65f2e1a9-9a34-4123-a080-b3f34746e4a8",
+          "relation": "other"
+        },
+        {
+          "ref": "6755aa01-76e2-4e33-b21b-cf9b80165de8",
+          "relation": "other"
+        },
+        {
+          "ref": "6c5c45c9-6b7a-472f-ae19-2b8c4e468049",
+          "relation": "prequel"
+        },
+        {
+          "ref": "6c6236b0-0fd7-4926-8a1a-cc346a6627e3",
+          "relation": "other"
+        },
+        {
+          "ref": "6db2750d-dd46-4f1b-b607-8700a7536e1e",
+          "relation": "other"
+        },
+        {
+          "ref": "70d0fcee-a0ae-400b-ba61-431a1e5a4bb3",
+          "relation": "other"
+        },
+        {
+          "ref": "74412a83-fd35-4814-b684-49bbb1643fa9",
+          "relation": "other"
+        },
+        {
+          "ref": "77b55397-d621-462f-8c04-1f450b83fc0d",
+          "relation": "other"
+        },
+        {
+          "ref": "799ca99d-9820-49e5-ac88-bfe31e2803f5",
+          "relation": "other"
+        },
+        {
+          "ref": "7bd37661-c0b1-4166-87c1-7e633adb55ac",
+          "relation": "other"
+        },
+        {
+          "ref": "7d34c0b9-c3ed-44a5-8723-6a15cccf2266",
+          "relation": "other"
+        },
+        {
+          "ref": "80970c99-a289-4e10-9dcc-33489a6fba0d",
+          "relation": "other"
+        },
+        {
+          "ref": "81985e43-5363-44cc-b709-828599da5012",
+          "relation": "other"
+        },
+        {
+          "ref": "826b1ca7-86c7-4d5f-8d20-b0c334bff310",
+          "relation": "other"
+        },
+        {
+          "ref": "8c6ef855-b506-431b-8a69-a254bbea46cd",
+          "relation": "other"
+        },
+        {
+          "ref": "8e159ba5-56fe-4680-ae9a-4aa9504902f3",
+          "relation": "other"
+        },
+        {
+          "ref": "8ee0dcd7-a898-49e6-b083-7aa42ebe1bb0",
+          "relation": "other"
+        },
+        {
+          "ref": "8f8c4f0e-93f5-433e-ba13-017746b485ec",
+          "relation": "other"
+        },
+        {
+          "ref": "8fe239cd-668a-428d-8735-ad85aa486ed5",
+          "relation": "other"
+        },
+        {
+          "ref": "9154c1da-feef-49d1-b903-e07531a005f2",
+          "relation": "other"
+        },
+        {
+          "ref": "9175d86a-0646-41df-9ed7-97b8a36429ca",
+          "relation": "other"
+        },
+        {
+          "ref": "9b33e6ab-2970-426a-b749-e10d5271fe51",
+          "relation": "other"
+        },
+        {
+          "ref": "a0b49136-9f4d-46d4-b5dd-d5393e015009",
+          "relation": "other"
+        },
+        {
+          "ref": "a14176d9-9832-43d2-b98a-f16fa4e82021",
+          "relation": "other"
+        },
+        {
+          "ref": "a2c1d849-af05-4bbc-b2a7-866ebb10331f",
+          "relation": "other"
+        },
+        {
+          "ref": "a5ab3b40-3fc0-40f4-9b45-afb14f90325f",
+          "relation": "other"
+        },
+        {
+          "ref": "a6ebb201-97e2-4b96-b6b9-46b9ec0d354e",
+          "relation": "other"
+        },
+        {
+          "ref": "aab94c3a-34b4-4051-84ff-7ba9cbab0da8",
+          "relation": "other"
+        },
+        {
+          "ref": "ab9fe9e8-e065-4ab4-a48c-252fe3678789",
+          "relation": "other"
+        },
+        {
+          "ref": "b19e23fa-f03e-4698-b5bd-b42cab873d29",
+          "relation": "other"
+        },
+        {
+          "ref": "b6c6aeea-a2c8-427b-9458-a39fab2a3ae2",
+          "relation": "other"
+        },
+        {
+          "ref": "b70113a5-32a3-44e8-a28f-0e88392808ba",
+          "relation": "other"
+        },
+        {
+          "ref": "b70113a5-32a3-44e8-a28f-0e88392808ba",
+          "relation": "other"
+        },
+        {
+          "ref": "b809433a-ab87-4dea-844e-75facdd6e731",
+          "relation": "other"
+        },
+        {
+          "ref": "b8574838-2a52-4bc9-988a-7fb1ed2cc81b",
+          "relation": "other"
+        },
+        {
+          "ref": "b97d2f75-eef7-4476-b1a6-1264effe21c2",
+          "relation": "other"
+        },
+        {
+          "ref": "bb57f9b9-a5d3-4491-a1e4-042611212753",
+          "relation": "other"
+        },
+        {
+          "ref": "c2e76d62-702b-4a8e-a4d0-c7cecd45b8ea",
+          "relation": "other"
+        },
+        {
+          "ref": "c60563d3-15b7-42c2-a0f2-e130b106d7aa",
+          "relation": "other"
+        },
+        {
+          "ref": "c8628320-8d79-4925-82bc-762b2237464d",
+          "relation": "other"
+        },
+        {
+          "ref": "c9ab9a2a-415e-47d8-bc03-0268ee46a57e",
+          "relation": "other"
+        },
+        {
+          "ref": "ca04d204-875f-48bb-8eec-622b7ecd5cfa",
+          "relation": "other"
+        },
+        {
+          "ref": "cc76b063-dc2f-446f-b3eb-be3b56c1b8d6",
+          "relation": "other"
+        },
+        {
+          "ref": "d3ee87c2-40d5-4ab7-9167-430eb83d3710",
+          "relation": "other"
+        },
+        {
+          "ref": "d521d5e5-8cb2-4006-85cc-4f8f19a02fb8",
+          "relation": "other"
+        },
+        {
+          "ref": "d6422b61-76f0-4935-b0d0-84faaf7a63ef",
+          "relation": "other"
+        },
+        {
+          "ref": "d9d2e606-ca85-47a0-a288-04db5dc48432",
+          "relation": "other"
+        },
+        {
+          "ref": "da7f638f-8f76-402b-a0a9-75539c085436",
+          "relation": "other"
+        },
+        {
+          "ref": "db826054-0c1d-4a88-b70e-a65ce5970403",
+          "relation": "other"
+        },
+        {
+          "ref": "dc68edde-1497-4d59-940a-dd3170f752bf",
+          "relation": "other"
+        },
+        {
+          "ref": "f1abab1f-1282-4561-94f6-66d078a79e54",
+          "relation": "other"
+        },
+        {
+          "ref": "f1b82cf6-86f7-4639-aaa6-0f75bbeca0c0",
+          "relation": "other"
+        },
+        {
+          "ref": "f4ae29d1-8f3c-4ab2-af1d-a416337fafc3",
+          "relation": "other"
+        },
+        {
+          "ref": "f71e01a5-3f81-48b9-8fc6-4960878101fa",
+          "relation": "other"
+        },
+        {
+          "ref": "fa3211cf-e8c7-48c4-8d61-68680bdcf447",
+          "relation": "other"
+        },
+        {
+          "ref": "fc4eccf5-5fe6-49de-b12c-4124fcea4e16",
+          "relation": "other"
+        },
+        {
+          "ref": "fcb5111f-be88-4f5a-b456-22135f3eda49",
+          "relation": "prequel"
+        },
+        {
+          "ref": "fcb5111f-be88-4f5a-b456-22135f3eda49",
+          "relation": "other"
+        },
+        {
+          "ref": "fcffdecb-2324-481a-9f41-960dec67e02f",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "8516915a-51a2-44e0-a915-aff325216a26",
+      "title": {
+        "ja-Latn": "Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken: after the rain",
+        "ja": "お隣の天使様にいつの間にか駄目人間にされていた件 after the rain",
+        "pt-BR": "Meu Anjo de Vizinha Me Mima Demais: After the Rain",
+        "ru": "Ангел по соседству: После дождя",
+        "en": "The Angel Next Door Spoils Me Rotten: After the Rain",
+        "uk": "Сусідський ангел сильно мене балує: Бісля дощу",
+        "pl": "Anioł z Sąsiedztwa Niezwykle Mnie Rozpieszcza: After the Rain",
+        "vi": "Thiên sứ nhà bên: Sau cơn Mưa"
+      },
+      "description": {
+        "en": "A spin-off of the series *The Angel Next Door Spoils Me Rotten* which comicalizes the stories from Volume 5.5 of the Light Novel and its special edition booklet, which contains additional short stories.",
+        "ja": "高校生の藤宮周が住むマンションの隣には、「天使様」と呼ばれる学校で一番の美少女・椎名真昼が住んでいる。特に関わり合いのなかった二人だが、雨の中ずぶ濡れになっていた彼女に傘を貸したことから、不思議な交流が始まり二人は少しずつ惹かれあっていく――。",
+        "pl": "Spin-off serii *The Angel Next Door Spoils Me Rotten* który zawiera krótkie historie z tomu 5.5 Light Novel'ki i jego specjalnej edycji, która zawiera dodatkowe krótkie historie."
+      },
+      "cover": "https://uploads.mangadex.org/covers/8516915a-51a2-44e0-a915-aff325216a26/03d27fbc-73aa-4d30-8cbb-22c27c50c739.jpg",
+      "people": [
+        {
+          "name": "Saeki-san",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Puyo",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "original": "ja",
+      "languages": [
+        "vi",
+        "en",
+        "pt-BR",
+        "fr",
+        "es-419",
+        "ru",
+        "it",
+        "pl",
+        "es",
+        "id",
+        "uk"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "176688",
+          "url": "https://anilist.co/manga/176688"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "the-angel-next-door-spoils-me-rotten-after-the-rain",
+          "url": "https://www.anime-planet.com/manga/the-angel-next-door-spoils-me-rotten-after-the-rain"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "cxamsix",
+          "url": "https://www.mangaupdates.com/series/cxamsix"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "otonari-no-tenshi-sama-ni-itsu-no-ma-ni-ka-dame-ningen-ni-sareteita-ken-wn",
+          "url": "https://www.novelupdates.com/series/otonari-no-tenshi-sama-ni-itsu-no-ma-ni-ka-dame-ningen-ni-sareteita-ken-wn"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0CW19FBDT"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-3045709"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/844124/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "165540",
+          "url": "https://myanimelist.net/manga/165540"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.ganganonline.com/title/2019"
+        },
+        {
+          "site": "Official English",
+          "url": "https://global.manga-up.com/manga/649"
+        }
+      ],
+      "related": [
+        {
+          "ref": "2fec6641-beb1-4ae9-a32f-204dd06688ac",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "0fc2cafc-0c2f-419c-a891-5c0745080800",
+      "title": {
+        "ja-Latn": "Bungou Stray Dogs: STORM BRINGER",
+        "en": "Bungou Stray Dogs: STORM BRINGER",
+        "ru": "Великий из Бродячих Псов: Приносящий Шторм",
+        "ja": "文豪ストレイドッグス STORM BRINGER",
+        "vi": "Văn Hào Lưu Lạc: STORM BRINGER",
+        "uk": "Літературні генії: Бродячі пси Буревіст"
+      },
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "文豪ストレイドッグス ＳＴＯＲＭ ＢＲＩＮＧＥＲ"
+        }
+      ],
+      "description": {
+        "en": "It's been roughly one year since Chūya Nakahara joined the Port Mafia, and he's got his sights set on an executive position. But as he makes plans to move up, a man by the name of Paul Verlaine—claiming to be his older brother—appears and vows to assassinate everyone he cares about! Now, Chūya must team up with Adam, a European A.I. investigator, to stop this lunatic before the storm swallows Yokohama once again…",
+        "ru": "Прошёл год с тех пор, как Накахара Чуя присоединился к Портовой мафии, покончив с «инцидентом Арахабаки». Однажды перед ним предстаёт человек, называющий себя Адамом. Его цель – защитить Чую от Короля убийц – Поля Верлена, который называет его своим младшим братом! История про двойной чёрный – уже 16-летних – продолжается!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/0fc2cafc-0c2f-419c-a891-5c0745080800/12d7fd61-2f34-43a0-bde5-1a39dd3817f7.jpg",
+      "people": [
+        {
+          "name": "Asagiri Kafka",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Hoshikawa Shiwasu",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "crime"
+        },
+        {
+          "kind": "theme",
+          "name": "mafia"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "police"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "original": "ja",
+      "languages": [
+        "es-419",
+        "en",
+        "it",
+        "pt-BR",
+        "ru",
+        "vi",
+        "pl",
+        "ar",
+        "fr"
+      ],
+      "links": [
+        {
+          "site": "MangaUpdates",
+          "id": "6m07krt",
+          "url": "https://www.mangaupdates.com/series/6m07krt"
+        },
+        {
+          "site": "Original",
+          "url": "https://web-ace.jp/shonenace/contents/778/"
+        }
+      ],
+      "related": [
+        {
+          "ref": "3fba42cf-2ad6-4c30-a7ab-46cb8149208a",
+          "relation": "other"
+        },
+        {
+          "ref": "61889f95-60b7-4406-a5db-b256d2a742ae",
+          "relation": "other"
+        },
+        {
+          "ref": "d8dcbff1-a8b6-4fcf-88de-3977aa5cef33",
+          "relation": "prequel"
+        }
+      ]
+    },
+    {
+      "ref": "df9be021-ff37-419e-ba6e-dda3e28eb763",
+      "title": {
+        "ja-Latn": "Kono Oto Tomare!",
+        "fr": "Arrête-toi au son !",
+        "tr": "Bu Ses Durdursun!",
+        "en": "Stop at This Sound!",
+        "ru": "Задержите этот звук!",
+        "ja": "この音とまれ！",
+        "zh-Hans": "一弦定音!",
+        "ne": "यो ध्वनि रोक!"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Kono Oto Tomare! Sounds of Life"
+        }
+      ],
+      "description": {
+        "en": "Since the graduation of the senior members of the club, Takezou ends up being the sole member of the \"Koto\" (traditional Japanese string instrument) club. Now that the new school year has begun, Takezou will have to seek out new members for the club, or the club will be terminated. Out of nowhere, a new member barges into the near-abandoned club room, demanding to join the club. How will Takezou be able to keep his club alive and deal with this rascal of a new member?",
+        "pt-BR": "Desde a graduação dos membros seniors do clube de Koto (instrumento de cordas tradicional japonês), Takezou é o único membro que restou. Agora que o novo ano escolar começou, Takezou terá que procurar novos membros para o clube ou ele será fechado. Do nada, um cara invade a sala quase abandonada do clube e pede para se juntar a ele. Como Takezou será capaz de manter o seu clube vivo e lidar com esse novo membro problemático?"
+      },
+      "cover": "https://uploads.mangadex.org/covers/df9be021-ff37-419e-ba6e-dda3e28eb763/128fe354-b955-473a-b620-a1da2e7a715c.jpg",
+      "people": [
+        {
+          "name": "Sakura Amyuu",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "music"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2012
+      },
+      "original": "ja",
+      "languages": [
+        "fr",
+        "vi",
+        "pt-BR",
+        "es-419",
+        "en",
+        "id",
+        "ar",
+        "it",
+        "hu"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "75143",
+          "url": "https://anilist.co/manga/75143"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "kono-oto-tomare",
+          "url": "https://www.anime-planet.com/manga/kono-oto-tomare"
+        },
+        {
+          "site": "Kitsu",
+          "id": "319",
+          "url": "https://kitsu.app/manga/319"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "c6b40j8",
+          "url": "https://www.mangaupdates.com/series/c6b40j8"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/-/en/dp/B074C9FHCY/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "45143",
+          "url": "https://myanimelist.net/manga/45143"
+        }
+      ]
+    },
+    {
+      "ref": "1693697a-783c-4d3c-a2d3-dc069e137a23",
+      "title": {
+        "ko-Latn": "Jib-i Eobs-eo",
+        "en": "I Have No Home",
+        "ko": "집이 없어",
+        "ja": "家がない！",
+        "zh-Hant": "無家可歸",
+        "es-419": "Sin hogar"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "No Home"
+        }
+      ],
+      "description": {
+        "en": "Haejoon Goh, who ran from home, and Eunyung Baek, the problem child who lives in a tent.\nThese two, who met under terrible circumstances, are forced to live together in an abandoned dormitory.\nThis is a story of difficult growth between two people who hate both the dorm and each other.",
+        "ja": "何もかもを捨てて家を飛び出した黒岩健太と テント生活をしている白川玲。 帰る場所が無い二人は廃家と化した寮で一緒に暮らすことになるが… 住む場所も同居人も気に入らない二人が繰り広げるドタバタ成長ストーリ―",
+        "es-419": "Haejoon Goh, quien huyó de casa, y Eunyung Baek, el chico problemático que vive en una tienda de campaña.\nEstos dos, que se conocieron en condiciones terribles, son forzados a vivir juntos en un dormitorio abandonado.\nEsta es una historia de crecimiento difícil entre dos personas que odian tanto el dormitorio como el uno al otro.",
+        "zh-Hant": "離家出走的高海俊，以及住在破爛帳篷裡的問題學生白恩永， 兩人在因緣際會下與彼此相識，並共同住在一間廢棄的舊宿舍裡。 雖然討厭宿舍也討厭對方，卻無家可歸的兩個人共患難的成長故事。"
+      },
+      "cover": "https://uploads.mangadex.org/covers/1693697a-783c-4d3c-a2d3-dc069e137a23/bc55de2a-47dd-41cb-9338-75b3f0650a69.jpg",
+      "people": [
+        {
+          "name": "Wanan",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "theme",
+          "name": "ghosts"
+        },
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "original": "ko",
+      "languages": [
+        "fr",
+        "vi",
+        "pt-BR",
+        "en",
+        "es-419",
+        "id",
+        "tr",
+        "es",
+        "ar",
+        "hu"
+      ],
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "126986",
+          "url": "https://anilist.co/manga/126986"
+        },
+        {
+          "site": "Kitsu",
+          "id": "59561",
+          "url": "https://kitsu.app/manga/59561"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "33ehyvf",
+          "url": "https://www.mangaupdates.com/series/33ehyvf"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "147769",
+          "url": "https://myanimelist.net/manga/147769"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic.naver.com/webtoon/list.nhn?titleId=721433"
+        }
+      ]
+    },
+    {
+      "ref": "9d3d3403-1a87-4737-9803-bc3d99db1424",
+      "title": {
+        "ja-Latn": "Ki ni Natteru Hito ga Otoko ja Nakatta",
+        "ja": "気になってる人が男じゃなかった",
+        "fr": "Le garçon qui l'intéressait n'en était en fait pas un",
+        "ru": "Парень, которым она увлечена, на самом деле не парень",
+        "az": "Onun maraqlandığı oğlan əslində heç oğlan deyilmiş",
+        "tr": "Hoşlandığı Çocuk Meğer Erkek Değilmiş",
+        "zh-Hans": "我在意的人不是异性",
+        "zh-Hant": "我在意的人不是異性",
+        "zh-Latn": "Wǒ zàiyì de rén bùshì yìxìng",
+        "id": "Pria Yang Dia Suka Ternyata Sama Sekali Bukan Pria",
+        "th": "คนที่เธอปิ๊งความจริงไม่ใช่ผู้ชาย",
+        "es-419": "El chico que le gustaba no era un chico",
+        "vi": "Người Mà Tôi Để Ý Đến Không Phải Là Đàn Ông",
+        "uk": "Хлопець, який їй сподобався, — не хлопець",
+        "ca": "El noi en què estava interessada no era en cap cas un noi",
+        "en": "The Guy She Was Interested in Wasn't a Guy at All",
+        "es": "El Chico Que Me Gusta No Es Un Chico",
+        "pt-BR": "O cara de que estou a fim não era um cara?!"
+      },
+      "altTitles": [
+        {
+          "lang": "fr",
+          "text": "She wasn't a guy (Mangetsu)"
+        },
+        {
+          "lang": "en",
+          "text": "The Green Yuri"
+        }
+      ],
+      "description": {
+        "az": "Bu twitter qısa hekayəsi məktəbdən kənarda oğlan kimi səhv saldığı orta məktəbli qızla onun sinif yoldaşı arasındakı sevgi hekayəsini təsvir edir. Nəhayət,qızlar rok musiqisindəki ortaq zövqləri üzərində birləşirlər.",
+        "ca": "L'Aya, una estudiant que va a la moda, perd el cap pel treballador d'una botiga de discos.\nTé un aire de misteri, un gran estil i un gust musical impecable.\nTot i això, ella no sap que aquest treballador és de fet una companya de classe, la Mitsuki!",
+        "en": "Fashionable and upbeat high schooler Aya falls head over heels for an employee at a local CD shop. He’s got an air of mystery about him, always dressed well, and has impeccable taste in music. Little does she know — this supposedly male employee is actually her female classmate Mitsuki!\n\nMitsuki generally keeps to herself, but since her seat is right next to Aya’s, she can't help but be extremely aware of the other’s crush. Revealing the truth is out of the question — but perhaps getting closer to Aya wouldn’t be so bad...\n\n*Overwhelming winner in the Web category of the 2023 Tsugimanga Awards (by Kadokawa).*",
+        "es": "Aya, una estudiante de secundaria alegre y de moda, se enamora perdidamente de un empleado de una tienda de CD local.\nTiene un aire de misterio, un gran estilo y un gusto musical impecable.\nLo que ella no sabe es que...",
+        "fr": "Une histoire très appréciée sur Twitter sur fond de musique de Rock.\n\nAya, une populaire lycéenne tombe sous le charme du discret vendeur du magasin de musique qu'elle fréquente.\n\nRetour en classe, elle raconte toute l'histoire à ses amies et comment elle a un faible pour ce garçon aux airs de prince charmant.\n\nCe qu'elle ne sait pas c'est que ce mystérieux vendeur n'est en fait que sa voisine de bureau, Mitsuki, qu'elle a confondu pour un jeune homme.\n\nComment leur relation va-t-elle évoluer ? Arriveront-elles à expliquer ce quiproquo ?",
+        "id": "Series Pendek Twitter yang menggambarkan cerita tentang Gyaru dan Teman Sekelasnya.\nGyaru yang suka musik rock dan sering mendatangi toko kaset jatuh cinta ke pekerja paruh waktu yang bekerja disitu, tapi sedikit dia tahu ternyata pekerjanya itu perempuan dan teman sekelasnya.",
+        "tr": "Modayı seven ve enerjiyle dolu lise öğrencisi Aya, bir CD mağazasındaki çalışana sırılsıklam âşık oluyor. Âşık olduğu kişinin etrafında bir gizem havası var, her zaman şık kıyafetler giyiyor ve mükemmel bir müzik zevki var. Ancak bilmediği bir şey var: Bu sözde erkek çalışan aslında onun sınıfındaki kızlardan biri olan Mitsuki!\n\nMitsuki genelde kendi hâlinde takılıyor ancak oturduğu sıra Aya'nın hemen yanında olduğu için onun hoşlandığı kişiyi sürekli duymadan edemiyor. Gerçeği ortaya çıkarmak söz konusu bile değil ama belki de Aya ile yakınlaşmak çok da kötü bir fikir olmayabilir...",
+        "uk": "Популярна серія коротких манґ у твіттері, в якій розповідається про історію кохання між ґяру та її однокласницею, яку вона помилково сприймає як хлопця поза школою, через їхню взаємну любов до рок-музики.",
+        "pt-BR": "Uma Gyaru/Gal que não se parece tanto com suas amigas (Gyarus também) frequenta uma loja de CD's e se apaixona pelo funcionário(?) de meio período do local.\nMas mal sabe ela que o funcionário(?) na realidade é uma menina e é uma das suas colegas de classe."
+      },
+      "cover": "https://uploads.mangadex.org/covers/9d3d3403-1a87-4737-9803-bc3d99db1424/fac191d0-96c1-4ebb-bf79-b7616d7162ac.jpg",
+      "people": [
+        {
+          "name": "Arai Sumiko",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "girls' love"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "music"
+        },
+        {
+          "kind": "theme",
+          "name": "gyaru"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2022
+      },
+      "original": "ja",
+      "languages": [
+        "es-419",
+        "pt-BR",
+        "uk",
+        "en",
+        "tr",
+        "id",
+        "pt",
+        "fr",
+        "es",
+        "ru",
+        "cs",
+        "ar",
+        "sr",
+        "ca",
+        "pl",
+        "la",
+        "mn",
+        "he"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "149544",
+          "url": "https://anilist.co/manga/149544"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "the-guy-she-was-interested-in-wasnt-a-guy-at-all",
+          "url": "https://www.anime-planet.com/manga/the-guy-she-was-interested-in-wasnt-a-guy-at-all"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/411030",
+          "url": "https://bookwalker.jp/series/411030"
+        },
+        {
+          "site": "Kitsu",
+          "id": "63232",
+          "url": "https://kitsu.app/manga/63232"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "d86l207",
+          "url": "https://www.mangaupdates.com/series/d86l207"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0C3HDP7DS"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/759188/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "155861",
+          "url": "https://myanimelist.net/manga/155861"
+        },
+        {
+          "site": "Original",
+          "url": "https://twitter.com/agu_knzm/status/1512998788025110532"
+        },
+        {
+          "site": "Official English",
+          "url": "https://yenpress.com/series/the-guy-she-was-interested-in-wasn-t-a-guy-at-all"
+        }
+      ]
+    },
+    {
+      "ref": "b0b721ff-c388-4486-aa0f-c2b0bb321512",
+      "title": {
+        "ja-Latn": "Sousou no Frieren",
+        "en": "Frieren: Beyond Journey's End",
+        "ru": "Фрирен, провожающая в последний путь",
+        "ja": "葬送のフリーレン",
+        "zh-Hant": "葬送的芙莉蓮",
+        "ko": "장송의 프리렌",
+        "th": "คำอธิษฐานในวันที่จากลา Frieren",
+        "el": "Φρίρεν: Πέρα από το Τέλος του Ταξιδιού",
+        "de": "Frieren: Nach dem Ende der Reise",
+        "es-419": "Frieren: Más allá del final",
+        "vi": "Pháp Sư Tiễn Táng Frieren"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Frieren at the Funeral"
+        },
+        {
+          "lang": "en",
+          "text": "Frieren: Remnants Of The Departed"
+        },
+        {
+          "lang": "es-419",
+          "text": "Frieren: Más allá del fin del viaje"
+        }
+      ],
+      "description": {
+        "el": "Έχοντας νικήσει τον βασιλιά των δαιμόνων, το ταξίδι μιας δεκαετίας φτάνει στο τέλος του και μια νέα εποχή ειρήνης ξεκινά. Η ζωή όμως συνεχίζεται, ειδικά για την Φρίρεν, πως ως ξωτικό έχει ακόμα αιώνες ζωής μπροστά της. Με τις δεκαετίες να περνάνε, η Φρίρεν έρχεται αντιμέτωπη με την μεταβλητότητα του κόσμου και την παροδικότητα των ανθρώπων. Μετά από μια τελευταία συνάντηση με όλη την παλιά της ομάδα, συνειδητοποιεί ότι ο χρόνος που πέρασε με τους φίλους της ήταν υπερβολικά σύντομος και ότι δεν θα έχει ποτέ την ευκαιρία να τους μάθει καλύτερα. Έρχοντας αντιμέτωπη με την αλήθεια αυτή, η Φρίρεν αποφασίζει να ξεκινήσει ένα ακόμα ταξίδι αλλά αυτή τη φορά έχοντας σκοπό να μάθει το τι σημαίνει να είσαι άνθρωπος.",
+        "en": "The adventure is over but life goes on for an elf mage just beginning to learn what living is all about. Elf mage Frieren and her courageous fellow adventurers have defeated the Demon King and brought peace to the land. With the great struggle over, they all go their separate ways to live a quiet life. But as an elf, Frieren, nearly immortal, will long outlive the rest of her former party. How will she come to terms with the mortality of her friends? How can she find fulfillment in her own life, and can she learn to understand what life means to the humans around her? Frieren begins a new journey to find the answer.",
+        "es": "Frieren es una elfa, y como para todos los de su raza, los años pasan en un suspiro… pero no es así para sus antiguos compañeros de batalla, a los que Frieren verá morir y envejecer. De repente Frieren se da cuenta de que pese a que la vida avanza a un ritmo más lento para ella, las experiencias con sus seres queridos se le escapan de las manos. Un aire nostálgico envuelve a este manga fantástico tan entrañable que ha vendido ya más de 2,5 millones de copias en Japón.",
+        "fr": "Que deviennent les héros une fois le mal vaincu ?\nDans ce coffret collector : un jeu de 54 cartes entièrement personnalisé aux couleurs de la série et le manga avec une jaquette alternative réversible !\n\nAlors que Frieren et ses compagnons font halte dans la citadelle de Heiß, Stark propose à Fern d'aller en rendez-vous, sur le ton de la plaisanterie... et contre toute attente, la jeune fille accepte ! Sur les conseils de l'elfe, qui n'y connaît pas grand-chose, le guerrier emmène donc son amie faire le tour de la ville, ce qui leur permet de se rapprocher un peu.\n\nAprès cette pause bienvenue, les trois aventuriers repartent sur les routes et arrivent au haut-plateau du Nord, une zone extrêmement dangereuse où pullulent aussi bien des monstres coriaces que des démons retors... Parviendront-ils à survivre dans cette région hostile ?",
+        "vi": "Tổ đội anh hùng đã đánh bại được quỷ vương và kết thúc cuộc hành trình của họ. Nhưng thế chưa phải là hết, cuộc đời của cô nàng pháp sư Elf này sẽ còn rất dài, hơn cả những người đồng đội cũ của cô, một cuộc phiêu lưu mới để cô trải qua nhiều cung bậc cảm xúc, cũng như là học hỏi thêm về con người.",
+        "es-419": "Tras cumplir su misión de derrotar al Rey Demonio, la maga elfo Frieren, el héroe Himmel, el sacerdote Heiter y el guerrero Eisen regresan a casa después de un viaje de una década donde disolverán su grupo y tomarán sus propios caminos. Pero el tiempo pasa de forma distinta para los elfos, Frieren comienza a ser testigo de como sus excompañeros sufren sus estragos y comienzan a morir lentamente y uno a uno. Antes de fallecer, Heiter el sacerdote, le impone a Frieren un aprendiz humana llamada Fern. Llevados por la afición que tiene la alfa por recolectar hechizos mágicos, ambos emprenderán una aventura, llena de magia e introspección, que los llevará a revisitar lugares que había conocido en su anterior travesía, mientras enfrenta el pesar que le causa descubrir todas las posibilidades que ha desperdiciado en su viaje que le hubiesen posibilitado entablar una relación más cercana con sus compañeros ahora fallecidos.",
+        "zh-Hant": "在打倒了魔王的勇者一行人当中，魔法使芙莉莲是精灵，她和其他三人有不一样的地方。 生活在“之后”的世界里，她感受到了什么—— 留下来的人们所编织的葬送与祈祷又意味着什么—— 故事从“冒险的结束”开始。 这是讲述英雄们的活法的，后日谈奇幻作品！"
+      },
+      "cover": "https://uploads.mangadex.org/covers/b0b721ff-c388-4486-aa0f-c2b0bb321512/b9a049b0-186b-4714-a83e-bb965458914a.jpg",
+      "people": [
+        {
+          "name": "Yamada Kanehito",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Abe Tsukasa",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "hiatus",
+      "years": {
+        "start": 2020
+      },
+      "original": "ja",
+      "languages": [
+        "pt-BR",
+        "es-419",
+        "tr",
+        "ar",
+        "vi",
+        "id",
+        "ru",
+        "en",
+        "it",
+        "cs",
+        "th",
+        "el",
+        "fr",
+        "uk",
+        "la"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "118586",
+          "url": "https://anilist.co/manga/118586"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "frieren-beyond-journeys-end",
+          "url": "https://www.anime-planet.com/manga/frieren-beyond-journeys-end"
+        },
+        {
+          "site": "Kitsu",
+          "id": "56355",
+          "url": "https://kitsu.app/manga/56355"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "ugf5dzu",
+          "url": "https://www.mangaupdates.com/series/ugf5dzu"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B08KNX1RSQ"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/601441"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "126287",
+          "url": "https://myanimelist.net/manga/126287"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.sunday-webry.com/detail.php?title_id=1093"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.viz.com/vizmanga/chapters/frieren-the-journeys-end"
+        }
+      ],
+      "related": [
+        {
+          "ref": "03f3f742-e2da-4f3c-b057-0bb9da6757ee",
+          "relation": "other"
+        },
+        {
+          "ref": "11180e45-12ba-47e4-a985-cb88c217195b",
+          "relation": "other"
+        },
+        {
+          "ref": "140458f7-be02-424b-98ac-1aa0cd9f45f9",
+          "relation": "other"
+        },
+        {
+          "ref": "1d55e985-8379-41bc-aeca-acd069bcadd0",
+          "relation": "other"
+        },
+        {
+          "ref": "1e46de27-70a0-4aca-8192-b5a3c589ddfd",
+          "relation": "other"
+        },
+        {
+          "ref": "2062949e-2ff0-402b-9919-e35084208be6",
+          "relation": "other"
+        },
+        {
+          "ref": "48e38031-2e40-43ad-9766-09fe9864e388",
+          "relation": "other"
+        },
+        {
+          "ref": "5d938a16-b45b-4922-b77e-7ccf8dbf38b4",
+          "relation": "other"
+        },
+        {
+          "ref": "64a93898-3c15-4285-b304-3f23a6d825c6",
+          "relation": "other"
+        },
+        {
+          "ref": "72819479-d7c8-4e92-b62b-e58e9c8b4421",
+          "relation": "other"
+        },
+        {
+          "ref": "7c9462f1-dab2-4b1e-913d-55806fe94213",
+          "relation": "other"
+        },
+        {
+          "ref": "81335419-9d87-4a01-a1ea-de6348f19b38",
+          "relation": "other"
+        },
+        {
+          "ref": "829d5943-a4eb-47e3-9dce-ef2d6c519e12",
+          "relation": "other"
+        },
+        {
+          "ref": "8af7e88b-2586-4a89-a6ab-16028c821b1a",
+          "relation": "other"
+        },
+        {
+          "ref": "8edc81f2-bb70-4100-9df7-2552a14e5d75",
+          "relation": "other"
+        },
+        {
+          "ref": "9906dfa8-52c9-40ac-8eef-1099a85c8611",
+          "relation": "other"
+        },
+        {
+          "ref": "a3f81ae7-31b1-4319-9d4c-47d387c8b23e",
+          "relation": "other"
+        },
+        {
+          "ref": "b256dd98-1e69-4348-af24-8df8ddad6db2",
+          "relation": "other"
+        },
+        {
+          "ref": "b5097dd6-a42f-4dba-b281-0609378e939f",
+          "relation": "other"
+        },
+        {
+          "ref": "d1e038c4-d931-4525-9b1b-b943e2a7d7e1",
+          "relation": "other"
+        },
+        {
+          "ref": "e5afc3bc-c054-4b71-a182-a7e5ae9a4417",
+          "relation": "other"
+        },
+        {
+          "ref": "ee794d7d-322e-450f-bff3-1f52ded9a039",
+          "relation": "other"
+        },
+        {
+          "ref": "f90624a8-7964-44da-bd33-78a4c748ef6e",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "85b3504c-62e8-49e7-9a81-fb64a3f51def",
+      "title": {
+        "ja-Latn": "Houkago Kitaku Biyori",
+        "ja": "放課後帰宅びより",
+        "en": "Walking Home with You",
+        "pt-BR": "Viagem para casa depois da escola",
+        "ru": "Дорога домой после школы",
+        "es-419": "El camino a casa después de la escuela",
+        "vi": "Câu lạc bộ siêu cấp về nhà",
+        "fil": "Pag-uwi mula sa paaralan",
+        "fr": "Le Club des flâneurs",
+        "ar": "يوم جيد للعودة إلى المنزل"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "A Perfect Day For Returning Home After School"
+        },
+        {
+          "lang": "en",
+          "text": "Journey Home After School"
+        }
+      ],
+      "description": {
+        "en": "Shun was the star of his middle school's soccer team, until an injury forced him to give up on his dream. Now in high school, he’s adrift, with no real interests or passions… until he meets his oddball upperclassman Naoki. She ropes him into joining her unofficial “Hyper-Epic Heading Home Club”, a club with only one member dedicated to turning every walk home into an adventure. As Shun follows Naoki through her flights of fancy in search of elaborate detours, secret treasures, and anything else that catches her attention, can the Heading Home Club bring color back to his drab everyday life? (Omoi)",
+        "ja": "サッカーの道で将来を嘱望された佐藤瞬は、ケガが原因で夢を断念。なんの希望も見いだせないまま高校１年生になった。そこで出会ったのは「帰りたい」が口癖の佐藤直希。通称「直帰ちゃん」。入部したいなんて一度も言ってないのに、半ば強引な形でなんとも怪しい“ハイパー帰宅部”の活動に参加するハメになった瞬は、直帰ちゃんに振り回されながら、少しずつ毎日が色づいていくことを実感していく。",
+        "fil": "Inimbitahan si Shun sa Klab ng Uwian ni Naoki Satou, na kilala rin bilang \"Chokki-chan\". Kahit na tumanggi siya, napasama pa rin siya sa mga gawain ng klab sa medyo pilit na paraan! Isang romantikong komedya tungkol sa Klab ng Uwian na tampok ang isang hayskul na dalaga na mahilig maglibot at isang bagong estudyante sa hayskul na nawalan ng pangarap.",
+        "tr": "Shun, \"Chokki-chan\" olarak da bilinen Naoki Satou tarafından Eve Gitme Kulübü'ne davet edildi. Teklifi reddetmesine rağmen kulübün etkinliklerine biraz zorlamayla dahil olmak zorunda kalır! Yoldayken farklı yerlere uğramayı seven bir liseli kızın ve hayallerini kaybetmiş bir liseli erkeğin Eve Gitme Kulübü'ndeki romantik komedili maceralarına katılın.",
+        "es-419": "Shun fue invitado al Club de Irse a Casa por Naoki Satou, también conocida como \"Chokki-chan\". A pesar de negarse, acaba involucrándose a la fuerza en las actividades del club. Una comedia romántica del Club de Irse a Casa protagonizada por una chica de preparatoria amante de los desvíos y un nuevo estudiante de preparatoria que ha perdido su sueño.",
+        "pt-BR": "Shun foi convidado para o Clube vá-para casa por Naoki Satou, também conhecido como \"Chokki-chan\". Apesar de recusar, ele acaba se envolvendo de alguma forma nas atividades do clube! Uma comédia romântica do Clube vá-para casa apresentando uma colegial amante de desvios e um novo aluno do ensino médio que perdeu seu sonho."
+      },
+      "cover": "https://uploads.mangadex.org/covers/85b3504c-62e8-49e7-9a81-fb64a3f51def/4f2b076f-4b47-465e-95fb-5a14baf1f0a6.jpg",
+      "people": [
+        {
+          "name": "Matsuda Mai",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "original": "ja",
+      "languages": [
+        "es-419",
+        "id",
+        "vi",
+        "fil",
+        "en",
+        "ru",
+        "pt-BR"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "173062",
+          "url": "https://anilist.co/manga/173062"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "houkago-kitaku-biyori",
+          "url": "https://www.anime-planet.com/manga/houkago-kitaku-biyori"
+        },
+        {
+          "site": "Kitsu",
+          "id": "70966",
+          "url": "https://kitsu.app/manga/70966"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "1210hao",
+          "url": "https://www.mangaupdates.com/series/1210hao"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0CQKJZX8K"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2929413"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/809808/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "165876",
+          "url": "https://myanimelist.net/manga/165876"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-action.com/episode/4856001361584756651"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.omoi.com/series/walking-home-with-you"
+        }
+      ]
+    },
+    {
+      "ref": "f7888782-0727-49b0-95ec-a3530c70f83b",
+      "title": {
+        "ja-Latn": "Hajime no Ippo",
+        "ja": "はじめの一歩",
+        "ko": "더 파이팅",
+        "zh-Hans": "第一神拳",
+        "fr": "Ippo",
+        "id": "Fight!! Ippo",
+        "ru": "Первый шаг!",
+        "th": "ก้าวแรกสู่สังเวียน",
+        "en": "Hajime no Ippo: Fighting Spirit!"
+      },
+      "description": {
+        "en": "From K Manga:\nWhat does it feel like to be strong? That's the question on the mind of Ippo Makunouchi, a clumsy high-school kid who gets bullied a lot. But when he runs into pro boxer Mamoru Takamura, it isn't long before the dynamite in his fists is unleashed! Dreaming of joining Takamura in the pro ranks, Ippo joins him at the Kamogawa Boxing Gym and there his quest for true strength begins, in and out of the ring!\n\nThe oneshot Hajime no Ippo: Gaiden - The Naniwa Tiger was published as chapter 806.5 in Vol 84.\n\nOfficial Release:\n- Indonesian release by Level Comics as Fight!! Ippo (2006-ongoing)",
+        "ja": "ひたむき少年、一歩（いっぽ）登場！！「強いって、一体どんな気持ちですか？」ドジでいじめられっ子の高校生、幕之内（まくのうち）一歩。ボクサー・鷹村（たかむら）との出会いによって、拳（こぶし）にひそむダイナマイトパンチを呼び起こした！プロボクサーへの夢を抱いた一歩は、鴨川（かもがわ）ジムの入門テストに挑戦して……！？",
+        "pt-BR": "Ippo Makunouchi, um tímido estudante de ensino médio, é um dia salvo se der espancado, por Takamura, um boxeador. Encantado pelas habilidade de Takamura e por vídeos de boxe, Ippo decide enfrentar o mundo profissional do boxe!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/f7888782-0727-49b0-95ec-a3530c70f83b/8ebf0c88-0f84-4fa0-abaf-0e2f8ebdf91e.jpg",
+      "people": [
+        {
+          "name": "Morikawa George",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "sports"
+        },
+        {
+          "kind": "theme",
+          "name": "martial arts"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 1989
+      },
+      "original": "ja",
+      "languages": [
+        "pt-BR",
+        "en",
+        "ar",
+        "fr",
+        "es",
+        "id",
+        "ru",
+        "pl",
+        "es-419",
+        "de"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "30007",
+          "url": "https://anilist.co/manga/30007"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "9ft0dv5",
+          "url": "https://www.mangaupdates.com/series/9ft0dv5"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "7",
+          "url": "https://myanimelist.net/manga/7"
+        },
+        {
+          "site": "Official English",
+          "url": "https://kmanga.kodansha.com/title/10071"
+        }
+      ],
+      "related": [
+        {
+          "ref": "207cbe9b-29a7-4499-8228-7f335615b496",
+          "relation": "other"
+        },
+        {
+          "ref": "67bfd1a8-1492-4a05-b169-45f6d4de6e7a",
+          "relation": "prequel"
+        },
+        {
+          "ref": "6baeaf3a-4e85-4d35-939f-199a0b33eac0",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "645ed5e1-9a81-4771-9088-8e8265c4bd42",
+      "title": {
+        "ja-Latn": "Kimi ni Okuru Eien",
+        "ja": "君に贈る永遠",
+        "en": "The Eternity For You",
+        "pl": "Na zawsze Twoja",
+        "vi": "Sự Vĩnh Cửu Dành Cho Cậu",
+        "id": "keabadian Untukmu"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "The Eternity for You: \"The Summer You Were There\""
+        },
+        {
+          "lang": "en",
+          "text": "After Story - \"The Eternity For You\""
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Kimi ni Okoru Eien"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Kimi to Tsuzuru Utakata: Kimi ni Okoru Eien"
+        },
+        {
+          "lang": "ja",
+          "text": "君と綴るうたかた - 君に贈る永遠"
+        }
+      ],
+      "description": {
+        "en": "Short Kimi to Tsuzuru Utakata after story."
+      },
+      "cover": "https://uploads.mangadex.org/covers/645ed5e1-9a81-4771-9088-8e8265c4bd42/39ff539d-a5eb-4fd9-96df-a3efb7e61f99.png",
+      "people": [
+        {
+          "name": "Yuama",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "girls' love"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2024
+      },
+      "original": "ja",
+      "languages": [
+        "es-419",
+        "id",
+        "fr",
+        "pt-BR",
+        "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "174875",
+          "url": "https://anilist.co/manga/174875"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "az5dkyi",
+          "url": "https://www.mangaupdates.com/series/az5dkyi"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0CVN2L1SR"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "180916",
+          "url": "https://myanimelist.net/manga/180916"
+        }
+      ],
+      "related": [
+        {
+          "ref": "6ecc62e4-25ad-4102-b0d8-580a8023d2fb",
+          "relation": "other"
+        }
+      ]
     }
   ],
-  "next": 20
+  "next": 32
 }

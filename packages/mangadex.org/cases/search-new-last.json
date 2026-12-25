@@ -6,7 +6,9 @@
     {
       "sort": "new-last",
       "filters": {
-        "exclude": "comedy, boys' love"
+        "not-genre": [
+          "romance"
+        ]
       }
     }
   ],
@@ -15,7 +17,7 @@
   ],
   "asks": [
     "get-api-mangadex-org-manga-tag-ecc0634c",
-    "get-api-mangadex-org-manga-f737bcc8"
+    "get-api-mangadex-org-manga-9dcef387"
   ],
   "gives": "search-new-last.answer.json"
 }

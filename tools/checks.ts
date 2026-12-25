@@ -13,7 +13,7 @@ import {
 } from './host.ts';
 import { DECLARABLE } from '../lib/words.ts';
 import { siteReplaces } from './lint.ts';
-import { fieldsFault, inOrder, listingsFault, readerFault, togglesFault, why, wordsFault, type OfferedMore } from './offered.ts';
+import { fieldsFault, inOrder, listingsFault, readerFault, tagsFault, togglesFault, unproven, why, wordsFault, type OfferedMore } from './offered.ts';
 import { needsSignIn, type Package } from './store.ts';
 import type { Asked, Case, Loaded, Output, PageCase, PageSeen, PictureSeen, Ran } from './replay/shapes.ts';
 import { givesHere } from './runner/browser.ts';
@@ -42,6 +42,8 @@ export interface LiveRecord {
   cases?: Record<string, string>; asked?: Record<string, string>;
   /** What its icon's address answered: 'same', or what is wrong with it. */
   icon?: string;
+  /** Its lists against the site's own page of each, by the page case: 'same', or how they differ (offered.ts pageFault). */
+  lists?: Record<string, string>;
 }
 
 export interface Evidence {
@@ -163,6 +165,8 @@ function optionsFault(offered: Offered | undefined, manifest: Manifest): string 
   }
   const toggles = togglesFault(manifest.filters ?? []);
   if (toggles) return toggles;
+  const typed = tagsFault(offered, manifest);
+  if (typed) return typed;
   const order = inOrder(filters), moved = filters.findIndex((id, i) => id !== order[i]);
   if (moved >= 0) return `the manifest's filters aren't in the library's order (package.md, Filters): "${filters[moved]}" stands where "${order[moved]}" belongs. In order: ${order.join(', ')}`;
   const apart = manifest.search && lists.find((id) => !sorts.includes(id) && !(typeof offered.lists?.[id] === 'string' && offered.lists[id].trim()));
@@ -307,8 +311,9 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       const spoken = new Map(items.flatMap((i) => (i.languages?.length ? [[i.ref, i.languages] as const] : [])));
       for (const { c, r } of of('chapters').filter(({ c }) => c.args[1] == null && !(c.settings?.languages as string[] | undefined)?.length)) {
         const { items: list, next } = r.value as unknown as { items: Chapter[]; next: Json }, says = spoken.get(String(c.args[0]));
-        const missing = next === null && !why(e.offered?.languages) ? (says ?? []).filter((lang) => !list.some((ch) => ch.language?.toLowerCase() === lang.toLowerCase())) : [];
-        if (missing.length) return failed(`${c.name} lists the whole of "${String(c.args[0])}" with no chapter in ${missing.join(', ')}, which the series says it has: ask the site for every language where none is chosen, or say in options.json (\`languages\`) what showed the site has none to be had`);
+        const known = why(e.offered?.languages) && e.offered!.languages!.titles?.includes(String(c.args[0]));
+        const missing = next === null && !known ? (says ?? []).filter((lang) => !list.some((ch) => ch.language?.toLowerCase() === lang.toLowerCase())) : [];
+        if (missing.length) return failed(`${c.name} lists the whole of "${String(c.args[0])}" with no chapter in ${missing.join(', ')}, which the series says it has: ask the site for every language where none is chosen, or say in options.json (\`languages\`) what showed the site has none to be had, and name the title in its \`titles\``);
       }
       if (!('ok' in twice && twice.ok) || !manifest.settings?.some((s) => s.id === 'languages' && s.kind === 'many')) return twice;
       const setting = manifest.settings.find((s) => s.id === 'languages')!, options = new Set((setting.options ?? []).map((o) => (typeof o === 'string' ? o : o.id).toLowerCase()));
@@ -349,6 +354,9 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
     'S3.1': () => {
       const unlisted = listingsFault(e.offered, manifest);
       if (unlisted) return failed(unlisted);
+      const idOf = (one: string | { id: string }) => (typeof one === 'string' ? one : one.id), sorts = (manifest.search?.sorts ?? []).map(idOf);
+      const apart = e.pages && manifest.search ? unproven(manifest.lists.map(idOf).filter((id) => !sorts.includes(id) && !e.offered?.unshown?.[id]?.trim()), e.pages.map((p) => p.case), e.live?.lists) : null;
+      if (apart) return apart.fault ? failed(apart.fault) : none(apart.none!);
       const parts = of('list', 'search');
       const lists = new Map<string, typeof parts>();
       for (const part of parts) { const key = stable([part.c.call, part.c.args[0], part.c.args[2] ?? null]); lists.set(key, [...(lists.get(key) ?? []), part]); }
@@ -639,7 +647,9 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
     const parts = point.proof.map((proof) => proofs[proof]?.(point.id) ?? none(`nothing here proves by "${proof}"`));
     const broken = parts.find((part): part is { ok: false; why: string } => 'ok' in part && !part.ok);
     const lacking = parts.find((part): part is { none: string } => 'none' in part);
-    all[point.id] = broken ? { is: 'fail', why: broken.why } : lacking ? { is: 'untested', why: lacking.none } : { is: 'pass' };
+    // (Looked for among what the build had, and none found: said so, and not called absent. The site may have one.)
+    const unfound = point.owed === 'where' && !shown[point.id]?.() && e.offered?.unfound?.[point.id]?.trim();
+    all[point.id] = broken ? { is: 'fail', why: broken.why } : lacking && unfound ? { is: 'n/a', why: `no example was found, though the site may have one: ${unfound}` } : lacking ? { is: 'untested', why: lacking.none } : { is: 'pass' };
   }
   return all;
 }

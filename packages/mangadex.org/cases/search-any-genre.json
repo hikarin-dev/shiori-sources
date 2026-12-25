@@ -1,0 +1,25 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "filters": {
+        "genre": [
+          "mystery",
+          "sports"
+        ],
+        "any": true
+      },
+      "sort": "rated"
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-api-mangadex-org-manga-tag-ecc0634c",
+    "get-api-mangadex-org-manga-36c53680"
+  ],
+  "gives": "search-any-genre.answer.json"
+}

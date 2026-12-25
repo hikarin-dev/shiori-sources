@@ -28,7 +28,8 @@ fewer. Its `api` is written from that documentation, read whole:
   "orders": { "Most viewed": "popular", "Random": { "left": "it has no parts that move on" } },
   "filters": { "Genres": "genre", "Author": "people", "Uploader": { "left": "why" } },
   "lists": { "featured": "why the site's search can't be in this list's order" },
-  "listings": { "Front page: Trending": "trending", "Top 100: all time": "top-all", "Random": { "left": "why" } },
+  "listings": { "Front page: Trending": "trending", "Top 100: all time": "top-all", "Random": { "left": "why", "because": "chance" } },
+  "tags": { "count": 5400, "at": "https://example.org/tags" },
   "words": { "-word": "exclude", "\"a phrase\"": "typed", "uploader:": "uploader" },
   "reader": { "Strip": "reader", "Page by page": "reader-paged", "A volume": "reader-volume" },
   "fields": { "description, uploader": "a title's page and the API's answer say neither (https://example.org/work/12)" },
@@ -55,7 +56,25 @@ of the search too. `check` fails what's missing on either side (S3.4).
 
 `listings` is every list and ranking the site shows a visitor (S3.1), by its name there: its front page's parts, its
 menus', a "top" or "popular" page's, each window of time by itself. Each is the manifest's list or the search's order
-that is it, or `{ "left": … }`. A list the manifest has is one of them.
+that is it, or `{ "left": …, "because": … }`, `because` one of these four and nothing else:
+
+| `because` | The list |
+|---|---|
+| `own` | is an account's own, or members make it |
+| `other` | holds no title whose pages are pictures: people, names of tags, files, novels |
+| `chance` | is titles by chance |
+| `filter` | is what a filter of the source gives |
+
+One that is none of them is owed, however it is made: a list the staff pick by hand, one that changes with the season, one
+whose request only the site's own scripts name (`read` writes down what they asked for). A list the manifest has is one of
+the `listings`. One the search has no order for has a page case that shows it (`list`, [capture.md](capture.md)): `live` asks
+the source for it and opens the site's page in the same run, and most of its first ten titles have to be there, in that order.
+
+`unshown` is each list no page of the source's own site shows, by its id, with where it is shown instead (a sister site's
+toplists, by their address) or what was opened: nothing can be held against it.
+
+`tags` is how many tags the site has, or more than how many (`count`), and the address that lists them (`at`): for a source
+whose `exclude` is typed. With 200 or fewer they're ticked instead (S3.4).
 
 `words` is what the site's search box understands beside plain words (S3.4), as a person types it there: a word left
 out, a phrase, a person who uploaded, a field by its name. It's read from the search's own help page. Each is the
@@ -76,8 +95,11 @@ language, rating or direction, needs no answer):
 | works | `language` `posted` `uploader` `counts.pages` `pageHints` |
 | series | `languages` `status` `years` `schedule` `counts.chapters` `chapter.number` `chapter.title` `chapter.posted` `chapter.groups` `chapter.language` `chapter.volume` `chapter.pages` `chapter.thumbnail` |
 
-`languages`, `{ "left": … }`, is only for a site that names a language on a title with no chapter in it to be had: what
-showed that (S2.5).
+`languages`, `{ "left": …, "titles": […] }`, is only for a site that names a language on a title with no chapter in it to be had:
+what showed that, and the refs of the titles it was seen on (S2.5). It excuses those titles alone.
+
+`unfound` is each point the site may well have an example of, by its id, where none was found: what was looked through. The
+point then reads `n/a`, "no example was found", and never that the site has none ([tester.md](tester.md), Verdicts).
 
 `versions` is how the site gives a title's other versions (S2.12), by the call that tells them: `item` where each is
 a work of its own the title's page links, `chapters` where a series' chapters come in several languages or by several
@@ -290,7 +312,7 @@ first comes first, then what narrows less or is used less. `check` holds the man
 |---|---|---|
 | 1. What it is | `rating`, `type`, `category` | the content rating (or adult content, yes or no); manga, manhwa…; doujinshi, artist CG… |
 | 2. Its language | `language`, `original` | what it can be read in; what it was made in |
-| 3. What it's about | `genre`, `not-genre`, `theme`, `not-theme`, `any`, `demographic`, `not-demographic`, `exclude` | each choice with its leave-out right after it; `any`: any of those chosen, not all; `exclude`: tags left out, typed |
+| 3. What it's about | `genre`, `not-genre`, `theme`, `not-theme`, `format`, `not-format`, `warning`, `not-warning`, `any`, `not-all`, `demographic`, `not-demographic`, `exclude` | each choice with its leave-out right after it; `format`: long strip, anthology, oneshot…; `warning`: what a reader is warned of (gore, violence); `any`: any of those chosen, not all; `not-all`: only titles with all of those left out go, not with any; `exclude`: tags left out, typed, where the site has over 200 |
 | 4. When | `status`, `year`, `year-to`, `before` | ongoing, completed…; the years it's from; posted on or before a day |
 | 5. How long | `chapters`, `chapters-most`, `pages`, `pages-most` | at least, at most |
 | 6. How it's liked | `stars`, `hot` | the least score; what is read most now |
@@ -302,7 +324,7 @@ first comes first, then what narrows less or is used less. `check` holds the man
 
 - **Boxes under one name, or that answer one question, are one filter of the kind `many`:** its name is the question
   ("Show only", "Disable custom filters for"), its options the boxes, each by the site's own word and no longer ("Language", not
-  "Lift my own language filter on the site"). Never a `toggle` for each: `check` refuses more than one beside `any`.
+  "Lift my own language filter on the site"). Never a `toggle` for each: `check` refuses more than one beside `any` and `not-all`.
 - **A `toggle` is one box that stands alone:** no other answers its question.
 - **A choice that shuts out the others is `one`,** a drop-down on the site or not. What is typed is `text`.
 

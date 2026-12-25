@@ -1,0 +1,59 @@
+{
+  "address": "https://omegascans.org/",
+  "list": "trending-week",
+  "keep": [
+    "a[href*='/series/']"
+  ],
+  "within": ".col-span-12.container > .flex > .swiper .swiper-slide:nth-child(1)",
+  "gives": {
+    "open": null,
+    "pages": [],
+    "listed": [
+      {
+        "ref": "regressed-warriors-female-dominance-diary",
+        "title": "1Regressed Warrior’s Female Dominance Diary 114 chapters",
+        "cover": "https://omegascans.org/_next/image?url=https%3A%2F%2Fmedia.omegascans.org%2Ffile%2FzFSsXt%2Fjhmgtzcjc39ud8a1yqpoodc2.webp&w=96&q=75"
+      },
+      {
+        "ref": "milf-hunting-in-another-world",
+        "title": "2Milf Hunting in Another World 161 chapters",
+        "cover": "https://omegascans.org/_next/image?url=https%3A%2F%2Fmedia.omegascans.org%2Ffile%2FzFSsXt%2Fpdupxpydqtggl3wlcsri2cz3.webp&w=96&q=75"
+      },
+      {
+        "ref": "wireless-onahole",
+        "title": "3Wireless Onahole 137 chapters",
+        "cover": "https://omegascans.org/_next/image?url=https%3A%2F%2Fmedia.omegascans.org%2Ffile%2FzFSsXt%2Fuaevt4iv4zcoxaxzwalpm3em.webp&w=96&q=75"
+      },
+      {
+        "ref": "haero",
+        "title": "4Haero 8 chapters",
+        "cover": "https://omegascans.org/_next/image?url=https%3A%2F%2Fmedia.omegascans.org%2Ffile%2FzFSsXt%2Fpwila6es631m8clpncu9kwrb.jpg&w=96&q=75"
+      },
+      {
+        "ref": "love-quest",
+        "title": "5Love Quest 47 chapters",
+        "cover": "https://omegascans.org/_next/image?url=https%3A%2F%2Fmedia.omegascans.org%2Ffile%2FzFSsXt%2Fqgqq0uv0ff3w47bwb7hz19j0.webp&w=96&q=75"
+      },
+      {
+        "ref": "the-ace-of-the-physical-education-department",
+        "title": "6The Ace of the Physical Education Department 7 chapters",
+        "cover": "https://omegascans.org/_next/image?url=https%3A%2F%2Fmedia.omegascans.org%2Ffile%2FzFSsXt%2Fyqxpfkyfxv5njorsoethedkh.jpg&w=96&q=75"
+      },
+      {
+        "ref": "the-father-in-law-fucks-them-all",
+        "title": "7The Father-In-Law Fucks Them All 73 chapters",
+        "cover": "https://omegascans.org/_next/image?url=https%3A%2F%2Fmedia.omegascans.org%2Ffile%2FzFSsXt%2Fvtctq2sl90d6eclx7d4qr3i9.webp&w=96&q=75"
+      },
+      {
+        "ref": "teachers-efforts",
+        "title": "8Teacher’s Efforts 125 chapters",
+        "cover": "https://omegascans.org/_next/image?url=https%3A%2F%2Fmedia.omegascans.org%2Ffile%2FzFSsXt%2Fb1kh6zgv3t0sdfo3k0uv9ui0.webp&w=96&q=75"
+      },
+      {
+        "ref": "im-a-vampire",
+        "title": "9I’m a Vampire 56 chapters",
+        "cover": "https://omegascans.org/_next/image?url=https%3A%2F%2Fmedia.omegascans.org%2Ffile%2FzFSsXt%2Fovgl0w5tq29u7k4jrgo5ohtf.webp&w=96&q=75"
+      }
+    ]
+  }
+}

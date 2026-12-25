@@ -19,7 +19,9 @@ export default defineCapture((at) => ({
       if (!read) continue;
       const img = (link.parentElement ?? link).querySelector<HTMLImageElement>('img[src*="/covers/"]');
       const had = cards.get(read.ref);
-      cards.set(read.ref, { ref: read.ref, title: had?.title || (link.title || link.textContent || '').trim(), cover: had?.cover || img?.src || '' });
+      // (A banner of the front page is one link around all of it, its name in a heading.)
+      const named = link.closest('.swiper-slide')?.querySelector('h2, h6') ?? link;
+      cards.set(read.ref, { ref: read.ref, title: had?.title || (link.title || named.textContent || '').trim(), cover: had?.cover || img?.src || '' });
     }
     return cards.size ? [...cards.values()] : null;
   },

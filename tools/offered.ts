@@ -13,7 +13,7 @@ export type Left = { left: string };
 export const FILTER_ORDER = [
   'rating', 'type', 'category',
   'language', 'original',
-  'genre', 'not-genre', 'theme', 'not-theme', 'any', 'demographic', 'not-demographic', 'exclude',
+  'genre', 'not-genre', 'theme', 'not-theme', 'format', 'not-format', 'warning', 'not-warning', 'any', 'not-all', 'demographic', 'not-demographic', 'exclude',
   'status', 'year', 'year-to', 'before',
   'chapters', 'chapters-most', 'pages', 'pages-most',
   'stars', 'hot',
@@ -27,21 +27,36 @@ const placeOf = (id: string) => { const at = (FILTER_ORDER as readonly string[])
 export const inOrder = (filters: string[]): string[] => filters.toSorted((a, b) => placeOf(a) - placeOf(b));
 /**
  * S3.4: several filters that are each only on or off. What a site asks as a row of boxes under one name is one filter (`many`),
- * its boxes the options; `any` alone is of another kind (how the genres chosen combine), and one box by itself is a `toggle`.
+ * its boxes the options; `any` and `not-all` alone are of another kind (how what is chosen, and what is left out, combine), and one box by itself is a `toggle`.
  */
 export function togglesFault(filters: NonNullable<Manifest['filters']>): string | null {
-  const alone = filters.filter((f) => f.kind === 'toggle' && f.id !== 'any').map((f) => f.id);
+  const alone = filters.filter((f) => f.kind === 'toggle' && f.id !== 'any' && f.id !== 'not-all').map((f) => f.id);
   return alone.length > 1 ? `the filters ${alone.map((id) => `"${id}"`).join(', ')} are each a \`toggle\`: boxes to tick are options of one filter of the kind \`many\`, under the question they answer (package.md, Filters: \`only\`, \`hide\`, \`lift\`)` : null;
 }
+/** Why a list the site shows is none of the source's (S3.1): these reasons, and no other. One that fits none is owed. */
+export const LISTS_LEFT = {
+  own: 'a list of an account\'s own, or that members make',
+  other: 'it lists no title whose pages are pictures (people, names of tags, files, novels)',
+  chance: 'titles by chance',
+  filter: 'a filter of the source gives the same',
+} as const;
+/** S3.4: this many tags or fewer are options to tick, never typed. */
+export const TICKED = 200;
 export interface OfferedMore {
   /** Each detail of the model the source doesn't give, by its name in `gives` (several, by commas), with what was opened to know the site doesn't say it. */
   fields?: Record<string, string>;
   /** Every list and ranking the site shows a visitor, by its name there: the manifest's list or the search's order that is it. */
-  listings?: Record<string, string | Left>;
+  listings?: Record<string, string | (Left & { because: keyof typeof LISTS_LEFT })>;
+  /** A list no page of the source's own site shows, so nothing can be held against it (S3.1): where it's shown instead, or what was opened. */
+  unshown?: Record<string, string>;
+  /** How many tags the site has, and the address that lists them: for a source whose `exclude` is typed (S3.4). */
+  tags?: { count: number; at: string };
   /** What the site's search box understands beside plain words, as it is typed there: what of the source says it, or `typed`. */
   words?: Left | Record<string, string | Left>;
-  /** Languages the site names on a title with no chapter in them to be had: what showed that (S2.5). */
-  languages?: Left;
+  /** Languages the site names on a title with no chapter in them to be had: what showed that, and the titles (their refs) it was seen on (S2.5). */
+  languages?: Left & { titles: string[] };
+  /** Points a site may well have an example of, and none was found: what was looked through, by the point's id (tester.md, Verdicts). */
+  unfound?: Record<string, string>;
   /** Each way the site's reader shows pages, by its name there: the case of `capture.ts` that shows it. */
   reader?: Record<string, string | Left>;
 }
@@ -84,8 +99,44 @@ export function listingsFault(offered: OfferedMore | undefined, m: Manifest): st
   const lists = m.lists.map(idOf), orders = (m.search?.sorts ?? []).map(idOf);
   const lost = said.find(([, as]) => (typeof as === 'string' ? !lists.includes(as) && !orders.includes(as) : !why(as)));
   if (lost) return `options.json: the site's list "${lost[0]}" ${typeof lost[1] === 'string' ? `is "${lost[1]}", which is no list and no order of the manifest` : 'is left out with no reason'}`;
+  const weak = said.find(([, as]) => typeof as !== 'string' && !Object.hasOwn(LISTS_LEFT, String((as as { because?: string }).because)));
+  if (weak) return `options.json: the site's list "${weak[0]}" is left out with no \`because\` that holds: ${Object.entries(LISTS_LEFT).map(([id, says]) => `\`${id}\` (${says})`).join(', ')}. One that is none of these is owed`;
   const unsaid = lists.find((id) => !said.some(([, as]) => as === id));
   return unsaid ? `options.json: the manifest's list "${unsaid}" is none of the site's \`listings\`` : null;
+}
+
+/** Of a list's first titles, this many are held against the site's page, and this part of them has to agree. */
+const FIRST = 10, AGREE = .7;
+/**
+ * S3.1: a list the source gives, against what the site's own page of it shows (the refs each names, in their order), asked
+ * at one time: null where they agree. The page may show other lists beside it, and a title may have moved since.
+ */
+export function pageFault(list: string[], page: string[]): string | null {
+  const first = list.slice(0, FIRST), at = first.map((ref) => page.indexOf(ref)).filter((i) => i >= 0);
+  if (!first.length) return 'the source\'s list is empty';
+  if (at.length < first.length * AGREE) return `${first.length - at.length} of its first ${first.length} titles aren't on the site's page of it`;
+  // The longest run of them that is in the page's order.
+  const runs: number[] = [];
+  for (const [i, place] of at.entries()) runs.push(1 + Math.max(0, ...at.slice(0, i).flatMap((before, j) => (before < place ? [runs[j]!] : []))));
+  return Math.max(...runs) < at.length * AGREE ? 'its first titles come in another order than on the site\'s page of it' : null;
+}
+/** S3.1: a list the search has no order for (`apart`) that nothing holds against the site's own page. `pages`: the page cases, each with the list it shows; `live`: what the last run against the site said of each. */
+export function unproven(apart: string[], pages: { name: string; list?: string }[], live: Record<string, string> | undefined): { fault?: string; none?: string } | null {
+  for (const id of apart) {
+    const shows = pages.filter((c) => c.list === id);
+    if (!shows.length) return { none: `no page case shows the list "${id}" as the site does: one with "list": "${id}" (cases/pages/, capture.md) has \`live\` hold the source's list against it` };
+    const wrong = shows.find((c) => live?.[c.name] !== undefined && live[c.name] !== 'same');
+    if (wrong) return { fault: `the list "${id}": ${live![wrong.name]} (${wrong.name})` };
+    if (!shows.some((c) => live?.[c.name] === 'same')) return { none: `the list "${id}" hasn't been held against the site's page of it (npm run sources -- live <id> ${shows[0]!.name})` };
+  }
+  return null;
+}
+/** S3.4: tags left out by typing them, where the site's are few enough to tick. */
+export function tagsFault(offered: OfferedMore | undefined, m: Manifest): string | null {
+  if (!m.filters?.some((f) => f.id === 'exclude' && f.kind === 'text')) return null;
+  const { count, at } = offered?.tags ?? {};
+  if (!Number.isInteger(count) || !URL.canParse(at ?? '')) return 'its filter `exclude` is typed, and options.json has no `tags`: how many tags the site has (`count`), and the address that lists them (`at`)';
+  return count! <= TICKED ? `the site has ${count} tags, few enough to tick: \`genre\` and \`not-genre\` (\`theme\`, \`format\`…) with its tags as options, not \`exclude\` typed` : null;
 }
 
 /** S3.4: something the search box understands that the source neither offers nor explains. */

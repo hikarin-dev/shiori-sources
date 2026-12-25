@@ -57,7 +57,8 @@
   "related": [
     {
       "ref": "6b958848-c885-4735-9201-12ee77abcb3c",
-      "relation": "other"
+      "relation": "other",
+      "title": "SPY×FAMILY"
     }
   ],
   "extra": {
@@ -124,7 +125,10 @@
       "related": [
         {
           "id": "6b958848-c885-4735-9201-12ee77abcb3c",
-          "related": "based_on"
+          "related": "based_on",
+          "title": {
+            "ja-ro": "SPY×FAMILY"
+          }
         }
       ],
       "languages": [

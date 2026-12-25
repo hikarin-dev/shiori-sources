@@ -1,0 +1,73 @@
+{
+  "address": "https://koakuma.moe/popular?window=month",
+  "list": "popular-month",
+  "keep": [
+    "article[data-gallery-card]"
+  ],
+  "gives": {
+    "open": null,
+    "pages": [],
+    "listed": [
+      {
+        "ref": "18508",
+        "title": "[RegDic] Lustrous Secrets",
+        "cover": "https://s2.ibarakasen.org/data/thumbnails/02/9b/029baa8ef76468f8204ba3a339ab1f06b066a04eb0cd920ceed213f148ede753-73ef1601c7520adb.webp"
+      },
+      {
+        "ref": "18499",
+        "title": "[Ogon Shinshi Club] Loner’s Down for My Dick",
+        "cover": "https://s2.ibarakasen.org/data/thumbnails/58/ca/58ca467bac2ee82a5464fcd2afae019e734329200d2473232cf705e7366207ed-fcc5b70e4e20dcbb.webp"
+      },
+      {
+        "ref": "18497",
+        "title": "[Hamao] Foreign (Comic Kairakuten 2026-11)",
+        "cover": "https://s2.ibarakasen.org/data/thumbnails/19/db/19db768615867e424ab0d57a3584c6a0671c16fb81db2e71600e44e89a9bef89-0af858a331698e7c.webp"
+      },
+      {
+        "ref": "18500",
+        "title": "[Nicoby] At Her Target!! (Comic Kairakuten BEAST 2026-10)",
+        "cover": "https://s2.ibarakasen.org/data/thumbnails/f2/b7/f2b7c2c90f60b557db8a29dfd41fbbf6e4745bfe76fdc846a33037f4e47ab3d7-74c17621735fcc54.webp"
+      },
+      {
+        "ref": "18529",
+        "title": "[MEME-YA (MEME50)] Sumire Wants High Calories - I Love Money 5",
+        "cover": "https://s2.ibarakasen.org/data/thumbnails/7c/17/7c17a99775c01822afce7cb269be53f265b6282ddd896e8ca95bf378e46a9bfc-ad63fcd5bbad473d.webp"
+      },
+      {
+        "ref": "18501",
+        "title": "[Shituzhi] Fulfilling Secretarial Dirty Duties 3",
+        "cover": "https://s2.ibarakasen.org/data/thumbnails/8b/d2/8bd2660e5468107d6d519b26c65501b988fab4ff6fcd972bcb2043151be824c4-4867c5281e826456.webp"
+      },
+      {
+        "ref": "18513",
+        "title": "[Ayakawa Riku] Eyeing the Hot Elf in Another World 9",
+        "cover": "https://s2.ibarakasen.org/data/thumbnails/cb/25/cb25e94077b72d486a0ebabe026cdb99163a9a0988aa6b962e1437fa3a346662-442c9c97dc90d300.webp"
+      },
+      {
+        "ref": "31355",
+        "title": "[Norigozen (Norigorou)] Imaizumi Brings All the Gyarus to His House 8",
+        "cover": "https://s2.ibarakasen.org/data/thumbnails/af/57/af57edc8b9bc5d2758c1c91b5d53e0083c6f2ae7e890833b4c9f3ee03956d1da-f05c168786d1f491.webp"
+      },
+      {
+        "ref": "18527",
+        "title": "[Esuke] Black Door ~Remake Version~ (Weekly Kairakuten 2026-08)",
+        "cover": "https://s2.ibarakasen.org/data/thumbnails/f7/ef/f7ef64cb1b94bdd811028e652d4220479ae6711ec1b76872333abfca1463ee7f-5d645fa47ad1ddc1.webp"
+      },
+      {
+        "ref": "18504",
+        "title": "[Aohimo Familia] This Is Common Sense in the Countryside!",
+        "cover": "https://s2.ibarakasen.org/data/thumbnails/fc/3d/fc3d58322601c3ca4bb06a982c9c91e43f5e414f40bd03d810a3587b8aae02ed-1fa4d6a9ea2565b9.webp"
+      },
+      {
+        "ref": "18525",
+        "title": "[Chakamaruya-san] That Time I Stole My First Crush Through NTR (Comic Kairakuten BEAST 2026-10)",
+        "cover": "https://s2.ibarakasen.org/data/thumbnails/6b/f6/6bf6cebd4190f28e9f8d993dcf93cda7958d2e999005a90859214cb5bb30e539-cd7ebc6dc86ddd03.webp"
+      },
+      {
+        "ref": "18493",
+        "title": "[35 Machi] I May Be an Orc, But These Three Take Care of Me Anyway - The Third (Isekairakuten Vol.62)",
+        "cover": "https://s2.ibarakasen.org/data/thumbnails/f9/21/f9214456d0d0cef4afd354674e0d0e3324087daecd0db1932b7f53e9e11485c5-61a05c724e50cc25.webp"
+      }
+    ]
+  }
+}

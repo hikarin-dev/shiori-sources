@@ -65,13 +65,16 @@
     "Search: Popular this month": "popular-month",
     "Search: Popular all time": "popular-all",
     "Random": {
-      "left": "one gallery by chance, and no list"
+      "left": "one gallery by chance, and no list",
+      "because": "chance"
     },
     "Tags, Artists, Characters, Parodies, Groups": {
-      "left": "indexes of names, and no gallery: a name's own galleries are a search by it"
+      "left": "indexes of names, and no gallery: a name's own galleries are a search by it",
+      "because": "other"
     },
     "Taxonomy, GTS Backlog": {
-      "left": "its members' work on the tags, and no gallery"
+      "left": "its members' work on the tags, and no gallery",
+      "because": "other"
     }
   },
   "words": {
@@ -89,5 +92,9 @@
   "fields": {
     "description, original, updated, direction, links, uploader": "neither a gallery's page nor the API's answer to it says any (2026-12-25)",
     "stats.score, stats.votes, stats.views": "it counts favourites alone"
+  },
+  "tags": {
+    "count": 4800,
+    "at": "https://nhentai.net/tags"
   }
 }

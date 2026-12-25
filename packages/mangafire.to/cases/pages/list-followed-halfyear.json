@@ -1,0 +1,78 @@
+{
+  "address": "https://mangafire.to/",
+  "list": "followed-halfyear",
+  "press": [
+    "Timeframe: Today",
+    "Last 6 months"
+  ],
+  "keep": [
+    "a[href*='/title/']"
+  ],
+  "within": "[data-home-section=follows]",
+  "gives": {
+    "open": null,
+    "pages": [],
+    "listed": [
+      {
+        "ref": "ro8ro",
+        "title": "All-Class Awakening: God Slayer",
+        "cover": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18@300.webp"
+      },
+      {
+        "ref": "pm666",
+        "title": "Haimiya Is Scary Cute",
+        "cover": "https://s.mfcdn.nl/images/poster/3/75/375174b4510e0f9f4b34ebbb3910b177@300.webp"
+      },
+      {
+        "ref": "kxozr",
+        "title": "God-Tier Assassin: I Am the Shadow",
+        "cover": "https://s.mfcdn.nl/images/poster/f/0a/f0ac4b1091307c5a1f12dddf0fffb31a@300.webp"
+      },
+      {
+        "ref": "yjvwx",
+        "title": "She's Likely Aiming for My Older Brother",
+        "cover": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2@300.webp"
+      },
+      {
+        "ref": "3xkqy",
+        "title": "I Married the Dragon I Killed",
+        "cover": "https://s.mfcdn.nl/images/poster/4/c9/4c9376245c95c71180729b529698e386@300.webp"
+      },
+      {
+        "ref": "8232v",
+        "title": "The Patron of Villains",
+        "cover": "https://s.mfcdn.nl/images/poster/f/b3/fb3da27ae481fb72e374b91c7d7e1b90@300.webp"
+      },
+      {
+        "ref": "9yq2x",
+        "title": "Shadow Slave",
+        "cover": "https://s.mfcdn.nl/images/poster/4/a4/4a4cb3b0b1ee6d036a201e5e360f1958@300.webp"
+      },
+      {
+        "ref": "30xr8",
+        "title": "Barbarian's Adventure in a Fantasy World",
+        "cover": "https://s.mfcdn.nl/images/poster/9/dd/9dd5c675614a61998e0bc882813d47e5@300.webp"
+      },
+      {
+        "ref": "qq38v",
+        "title": "30 Years Since the Prologue",
+        "cover": "https://s.mfcdn.nl/images/poster/1/e6/1e6beda70f1476e41bbc97bd1d468ac3@300.webp"
+      },
+      {
+        "ref": "rrq2p",
+        "title": "The Warrior's Ballad",
+        "cover": "https://s.mfcdn.nl/images/poster/f/ff/fff7fe27ea9f706e82341c4b001e2d26@300.webp"
+      },
+      {
+        "ref": "703y6",
+        "title": "Perfect Life System: Double Cash for Her Favor",
+        "cover": "https://s.mfcdn.nl/images/poster/6/70/670c064ce7b02d1ce532f50b8a3b8999@300.webp"
+      },
+      {
+        "ref": "vqq1v",
+        "title": "Living Together with the Queen from My High School Days Who was Arrogant, Surprisingly Isn't That Uncomfortable",
+        "cover": "https://s.mfcdn.nl/images/poster/a/6d/a6d95df6e64260d0a04ab8907362ad12@300.webp"
+      }
+    ]
+  }
+}

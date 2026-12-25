@@ -1,0 +1,15 @@
+{
+  "call": "list",
+  "args": [
+    "self-published",
+    null
+  ],
+  "proves": [
+    "S3.1"
+  ],
+  "asks": [
+    "get-api-mangadex-org-user-d2ae45e0-b5e2-4e7f-a688-17925c2d7d6b-l-ceb0d58e",
+    "get-api-mangadex-org-manga-23eb350d"
+  ],
+  "gives": "self-published-1.answer.json"
+}

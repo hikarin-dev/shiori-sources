@@ -1,6 +1,166 @@
 {
   "items": [
     {
+      "ref": "c0ee660b-f9f2-45c3-8068-5123ff53f84a",
+      "title": {
+        "ko-Latn": "Sinui Tap",
+        "ko": "신의 탑",
+        "sv": "Guds Torn",
+        "hu": "Isten Tornya",
+        "el": "Kami no Tou",
+        "id": "Menara Dewa",
+        "ar": "Sin-ui Tab",
+        "fi": "Sinui Tap",
+        "tr": "Tanrının Kulesi",
+        "fr": "Toi La Ai",
+        "pt-BR": "Torre de Deus",
+        "es": "Torre de Dios",
+        "de": "Turm Gottes",
+        "ro": "Turnul lui Dumnezeu",
+        "pl": "Wieża Boga",
+        "ru": "Башня Бога",
+        "ja": "神の塔",
+        "zh-Hant": "神之塔",
+        "lt": "Dievo Bokštas",
+        "zh-Hans": "神之塔",
+        "th": "ทาวเวอร์ออฟก๊อด หอคอยเทพเจ้า",
+        "en": "Tower of God"
+      },
+      "altTitles": [
+        {
+          "lang": "ar",
+          "text": "برج"
+        },
+        {
+          "lang": "ar",
+          "text": "برج الإله"
+        }
+      ],
+      "description": {
+        "en": "Bam, who was alone all his life has entered the tower to chase after his only friend, Rachel, but how will he survive without having any special strength or power?\n\n\"What do you desire? Money and wealth? Honor and pride? Authority and power? Revenge? Or something that transcends them all? Whatever you desire—it's here.\"",
+        "es": "¿Cuál es tu mayor deseo? ¿Dinero y riquezas? ¿Orgullo y honor? ¿Autoridad y poder? ¿Venganza? ¿O quizás algo más trascendente? No importa cuál sea, lo encontrarás aquí.",
+        "fr": "“Que désirez-vous? La richesse? La gloire? Le pouvoir? La vengeance? Ou une chose qui surpasse toutes les autres ? Quel que soit votre désir, il se trouve ici !”",
+        "id": "Harta, kuasa, dan dendam.. Semua yang kamu inginkan, ada di sini!",
+        "ja": "自分の全てだった少女・ラヘルを追いかけ、塔に飛び込んだ少年・夜。 次々と降りかかる試練、塔を目指し集まった猛者たちのあいだで、夜は自分自身の真の姿を知ることになる・・・。",
+        "ko": "자신의 모든 것이었던 소녀를 쫓아 탑에 들어온 소년\n그리고 그런 소년을 시험하는 탑",
+        "ru": "Башня — место, в котором испытывается воля и где исполняются самые невероятные желания. Если Башня избрала тебя, то всё, что надо сделать: покорить её, и тогда всё: богатство, власть, сила — что бы ты ни пожелал станет твоим. Однако покорение может занять годы, если не века. А ты готов покорить Башню?",
+        "th": "พัม หนุ่มน้อยผู้ย่างกรายเข้าไปในหอคอย เพื่อตามหาเพื่อนหญิงที่ตัวเองรักและเทิดทูน แต่การขึ้นไปบนหอคอยนั้นกลับเต็มไปด้วย ความโหดหินและยากลำบาก เพราะในแต่ละชั้นที่เขาไปถึง เขาจำเป็นต้องผ่านด่านการ ทดสอบจากผู้คุ้มกันของแต่ละชั้น เพื่อจะผ่าน ไปยังชั้นต่อไป ในการบรรลุสิ่งที่มุ่งหวังตั้งใจ ทางเลือกของเขามีเพียงทางเดียว และนั่นก็ คือ...?!",
+        "zh-Hans": "无论你想要什么，\n神之塔都能实现。\n只要有了蕾哈尔就什么都不需要的少年夜，追逐蕾哈尔的踪迹闯入神之塔，灿烂的星空、骗局与陷阱都在塔里，为了梦想登塔吧！",
+        "zh-Hant": "憧憬著神之塔塔頂的少女蕾哈爾獨自離開之後，為了尋找她，少年也隨之步入了神之塔。歷經艱險卻突然被蕾哈爾背叛，因此少年差點丟掉性命。蕾哈爾成為神之塔最大犯罪集團FUG的一員之後，少年為了搞清自己被蕾哈爾背叛的理由，決心再次登塔……"
+      },
+      "cover": "https://uploads.mangadex.org/covers/c0ee660b-f9f2-45c3-8068-5123ff53f84a/311cf373-290a-47f6-a3f1-5d7c4085c5b2.jpg",
+      "people": [
+        {
+          "name": "SIU",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "hiatus",
+      "years": {
+        "start": 2010
+      },
+      "original": "ko",
+      "languages": [
+        "en"
+      ],
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "85143",
+          "url": "https://anilist.co/manga/85143"
+        },
+        {
+          "site": "Kitsu",
+          "id": "25436",
+          "url": "https://kitsu.app/manga/25436"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "5z98aus",
+          "url": "https://www.mangaupdates.com/series/5z98aus"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "122663",
+          "url": "https://myanimelist.net/manga/122663"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic.naver.com/webtoon/list.nhn?titleId=183559"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.webtoons.com/en/fantasy/tower-of-god/list?title_no=95"
+        }
+      ],
+      "related": [
+        {
+          "ref": "57e1d491-1dc9-4854-83bf-7a9379566fb2",
+          "relation": "other"
+        },
+        {
+          "ref": "c31927b3-8666-4e1f-a44d-319f3cec77df",
+          "relation": "other"
+        }
+      ]
+    },
+    {
       "ref": "4b9211d5-c33c-49e0-a0fc-5929992e0766",
       "title": {
         "en": "The Bullet Saint",
@@ -94,22 +254,28 @@
       ]
     },
     {
-      "ref": "134005d1-1dba-4b64-afce-ea508eaef7aa",
+      "ref": "8af3ad21-3e7e-4fb5-b344-d0044ec154fc",
       "title": {
-        "ja-Latn": "GE: Good Ending",
-        "en": "GE: Good Ending",
-        "zh-Hans": "GE～恋爱成就",
-        "ja": "ＧＥ～グッドエンディング～",
-        "tr": "Mutlu Son",
-        "ar": "نهاية حسنة"
+        "en": "Beelzebub",
+        "ja-Latn": "Beruzebabu",
+        "ru": "Вельзевул",
+        "th": "เด็กพันธุ์นรกสั่งลุย",
+        "ja": "べるぜバブ",
+        "zh-Hans": "恶魔奶爸",
+        "zh-Hant": "惡魔奶爸",
+        "ko": "바알세불",
+        "ne": "बेलजेबब",
+        "uk": "Вельзевул"
       },
       "description": {
-        "en": "Utsumi is your everyday student. He is also a boy that has always had a strong sense of what is right in the world. With nothing but innocence and a mind that longs for his \"significant other,\" Utsumi takes on one of the toughest subjects: love. With the help of the devious and mysterious Kurokawa Yuki, will Utsumi learn how to be fortunate in the game of love? Only through the ups and downs of real life, and the assistance of his friends, will Utsumi be able to take a bite out of life and learn just what love is.\n\n- Alternative English: Kodansha US"
+        "en": "Ishiyama High is a school populated entirely by delinquents, where nonstop violence and lawlessness are the norm. However, there is one universally acknowledged rule—don't cross first year student Tatsumi Oga, Ishiyama's most vicious fighter.\n\nOne day, Oga is by a riverbed when he encounters a man floating down the river. After being retrieved by Oga, the man splits down the middle to reveal a baby, which crawls onto Oga's back and immediately forms an attachment to him. Though he doesn't know it yet, this baby is named Kaiser de Emperana Beelzebub IV, or \"Baby Beel\" for short—the son of the Demon Lord!\n\nAs if finding the future Lord of the Underworld isn't enough, Oga is also confronted by Hildegard, Beel's demon maid who insists he take responsibility as Beel's guardian. Together they attempt to raise Baby Beel—although surrounded by juvenile delinquents and demonic powers, the two of them may be in for more of a challenge than they can imagine.\n\nOfficial Release:\n- Indonesian release by Elex Media Komputindo as Beelzebub (2013)",
+        "ru": "Сильный хулиган Ога Тацуми, по прозвищу Лютый Ога, Демон или «Чтоб он сдох!» находит ребенка, который оказывается сыном Короля Демонов! Он избранный воспитать ребенка, пока тот не дорастет до того когда будет способен уничтожить мир, вместе с демоном-нянькой Хильдой. Они точно уморят мир …смехом!\n\nLinks:\nAnimeNewsNetwork (anime)",
+        "uk": "У школі \"Ішіяма\" панує хаос серед учнів-правопорушників, у коридорах панують насильство та беззаконня. Але серед цього безладу одне правило стоїть понад усе: ніколи не переходити дорогу першокурснику Тацумі Озі, найзапеклішому бійцю школи.\nОдного доленосного дня Ога натрапляє на таємничого чоловіка, що пливе річкою. На його подив, чоловік розкривається, відкриваючи немовля, яке одразу ж чіпляється до Оги. Він не знає, що це немовля - Кайзер Де Імперана Вельзевул IV, спадкоємець Повелителя Демонів, також відомий як \"Малюк Вельзик\".\nВимушено взявши на себе роль опікуна, Ога опиняється у світі демонічних сил і підліткової злочинності. З появою Хільдегарди, демонічної покоївки Вельзика, Ога мусить долати труднощі виховання Вельзика, водночас борючись за власну репутацію найсильнішого в Ішіямі.\nКоли Ога та Вельзевул разом проходять через випробування шкільного життя, вони дізнаються, що справжнім випробуванням є їхній неймовірний зв'язок на тлі хаосу та надприродних сил."
       },
-      "cover": "https://uploads.mangadex.org/covers/134005d1-1dba-4b64-afce-ea508eaef7aa/f9f4ba04-8f3e-4abc-98c4-7ddc47098f9f.jpg",
+      "cover": "https://uploads.mangadex.org/covers/8af3ad21-3e7e-4fb5-b344-d0044ec154fc/bab3ccbf-7479-4117-ad92-4dedced54ceb.jpg",
       "people": [
         {
-          "name": "Sasuga Kei",
+          "name": "Tamura Ryuuhei",
           "roles": [
             "story",
             "art"
@@ -119,19 +285,185 @@
       "tags": [
         {
           "kind": "genre",
-          "name": "romance"
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
         },
         {
           "kind": "theme",
-          "name": "harem"
+          "name": "martial arts"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2009
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "es-419",
+        "pt-BR",
+        "ru",
+        "es",
+        "pl",
+        "uk"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "40010",
+          "url": "https://anilist.co/manga/40010"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "beelzebub",
+          "url": "https://www.anime-planet.com/manga/beelzebub"
+        },
+        {
+          "site": "Kitsu",
+          "id": "19630",
+          "url": "https://kitsu.app/manga/19630"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "xz47kyy",
+          "url": "https://www.mangaupdates.com/series/xz47kyy"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "10010",
+          "url": "https://myanimelist.net/manga/10010"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.shonenjump.com/j/rensai/beelze.html"
+        }
+      ],
+      "related": [
+        {
+          "ref": "629c0317-b851-46eb-a0d4-d1bd31ced28b",
+          "relation": "other"
+        },
+        {
+          "ref": "72378871-9afc-47bd-902f-0d8116adb390",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "6b1eb93e-473a-4ab3-9922-1a66d2a29a4a",
+      "title": {
+        "en": "Naruto",
+        "ja": "ナルト",
+        "uk": "Наруто",
+        "ru": "Наруто",
+        "bg": "Наруто",
+        "sr": "Нароуто",
+        "bn": "নারুতো",
+        "hi": "नारुतो",
+        "ur": "ناروٹو",
+        "ar": "ناروتو",
+        "he": "נארוטו",
+        "ka": "ნარუტო",
+        "ta": "நருடோ",
+        "ko": "나루토",
+        "zh-Hans": "狐忍",
+        "zh-Hant": "火影忍者",
+        "my": "နာရူတို",
+        "th": "นินจาคาถาโอ้โฮเฮะ",
+        "be": "Нарута"
+      },
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "-ナルト-"
+        },
+        {
+          "lang": "ja",
+          "text": "NARUTO -ナルト-"
+        }
+      ],
+      "description": {
+        "bg": "Тайното село Коноха. Проблемният възпитаник на Нинджа академията Наруто и днес не спира с белите! Огромната мечта на същия този Наруто е да приеме званието на историческия герой Хокаге и да стане нинджа, като надмине всички предишни Хокаге. Ала около раждането на Наруто изглежда витае една тайна...!?",
+        "cs": "Stát se nejlepším nindžou na světě není věc snadná, dokonce ani když nejste obecně zatracovaný outsider, který má v sobě zapečetěného devítiocasého démona, jenž kdysi málem srovnal se zemí celou nindžovskou vesnici. Naruto je však pevně odhodlaný splnit si tento sen a vzdát se za žádných okolností nehodlá. Nejspíš proto, že neví, co to slovo znamená (a prakticky určitě ho nedokáže správně napsat).",
+        "de": "Naruto ist ein berüchtigter Tunichtgut in seinem Dorf, das fast ausschließlich aus Ninja besteht. Er liebt Nudelsuppe und spielt anderen gern Streiche. So ist es kein Wunder, dass er nicht gerade beliebt ist. Doch gerade deshalb will er der beste Ninja seines Dorfes werden. Zu diesem Zweck gehen er und seine Mitschüler Sasuke und Sakura beim großen Meister Kakashi in die Lehre...",
+        "en": "From Viz:\nTwelve years ago the Village Hidden in the Leaves was attacked by a fearsome threat. A nine-tailed fox spirit claimed the life of the village leader, the Hokage, and many others. Today, the village is at peace and a troublemaking kid named Naruto is struggling to graduate from Ninja Academy. His goal may be to become the next Hokage, but his true destiny will be much more complicated. The adventure begins now.",
+        "es": "En la Villa Oculta de la Hoja, un chaval de lo más problemático que estudia en la escuela de ninjas, Naruto, se dedica a urdir gamberrada tras gamberrada. El sueño de Naruto es el de llegar un día a heredar el nombre de Hokage, reservado a los grandes héroes, y de convertirse en el mejor ninja de todos los tiempos. ¿¡Podrá Naruto llegar a cumplir sus anhelos de grandeza...!?\n\nLa aldea escondida entre las hojas está habitada principalmente por ninjas, y entre ellos uno se destaca por sobre todos los demás por ser el más desobediente y quilombero: ¡¡Naruto Uzumaki!! El sueño de Naruto es convertirse en el hokage, el líder de los ninjas, y que todos reconozcan su fuerza; pero el secreto de su verdadero origen puede que sea demasiado difícil de superar.",
+        "fi": "Konohan ninjakylässä ilman vanhempia varttunut Naruto Uzumaki on ninjakoulun heikoimpia oppilaita. Mutta Narutossa piilee voimia, jotka ylittävät inhimilliset rajat... Naruto on vauhdikas seikkailutarina ninjanuorukaisesta ja hänen ystävistään, taisteluista, toveruudesta ja kunniasta. Sekä kotimaassaan että ulkomailla huippusuosittu sarja pohjautuu taruihin Japanin historian mystisistä ninjasotureista.\n\nSarjakuva etenee takakannesta etukanteen ja oikealta vasemmalle. Suositellaan yli 12-vuotiaille.",
+        "fr": "Naruto est un garçon un peu spécial. Il est toujours tout seul et son caractère fougueux ne l'aide pas vraiment à se faire apprécier dans son village. Malgré cela, il garde au fond de lui une ambition: celle de devenir un maître Hokage, la plus haute distinction dans l'ordre des ninjas, et ainsi obtenir la reconnaissance de ses pairs.",
+        "id": "Ini adalah Desa Konohagakure... Naruto adalah salah satu murid di Akademi Ninja yang suka berbuat onar!! Impian Naruto adalah menjadi seorang Hokage. Tetapi, Naruto memiliki rahasia sejak lahir karena di dalam tubuhnya terdapat siluman rubah yang disegel! Inilah petualangan Naruto untuk mewujudkan impiannya...",
+        "it": "\"Naruto\" è incentrato sulle avventure di un ragazzino, Uzumaki Naruto, che vuole diventare un famoso ninja e lasciare un segno nella storia. Gli ostacoli sul suo cammino sono però molti, come le prove che dovrà sostenere e i rivali che dovrà affrontare...\n\nNaruto Uzumaki è un ragazzo dodicenne del Villaggio della Foglia che insegue il sogno di diventare Hokage, cioè il ninja più forte, nonché capo del villaggio. Il giovane custodisce in sé un segreto di cui lui stesso è all'oscuro: all'interno del suo corpo è sigillato un demone, conosciuto come Volpe a Nove Code, che attaccò il villaggio dodici anni prima e fu sigillato dal Quarto Hokage in cambio della vita. Per questo motivo, Naruto è stato sempre associato allo spirito demoniaco ed è cresciuto isolato da tutti. Dopo l'ennesima bocciatura di Naruto all'esame dell'accademia per il diploma di Genin, il suo maestro Iruka Umino lo salva dal maestro traditore Mizuki che lo aveva spinto a rubare un rotolo contenente delle tecniche proibite. In questo frangente, Naruto scopre finalmente il suo segreto. Questo, unito al desiderio di salvare Iruka, gli dà la spinta necessaria a sconfiggere Mizuki con la Tecnica Superiore della Moltiplicazione del Corpo, appresa dal rotolo. Grazie a questa dimostrazione di coraggio, il ragazzo riesce a guadagnarsi la promozione a Genin ed entra a far parte della Squadra 7 insieme a Sakura Haruno e Sasuke Uchiha, sotto la guida del maestro Kakashi Hatake.",
+        "ja": "ここは木ノ葉隠れの里。忍術学校の問題児、ナルトは今日もイタズラ三昧！！ そんなナルトのでっかい夢は歴代の勇者、火影の名を受けついで、先代を越える忍者になることだ。だがナルトには出生の秘密が…！？",
+        "pl": "Osada Konoha-gakure. Naruto, uczeń szkoły dla ninja, rozrabia jak tylko potrafi! Mimo to, jego marzeniem jest pokonanie \"Hokage\", czyli aktualnego przywódcy wojowników. Gdy Naruto się rodził, wydarzyło się coś, o czym on sam wciąż jeszcze nie wie...",
+        "pt": "La aldea escondida entre las hojas está habitada principalmente por ninjas, y entre ellos uno se destaca por sobre todos los demás por ser el más desobediente y quilombero: ¡¡Naruto Uzumaki!! El sueño de Naruto es convertirse en el hokage, el líder de los ninjas, y que todos reconozcan su fuerza; pero el secreto de su verdadero origen puede que sea demasiado difícil de superar.",
+        "ru": "Двенадцать лет назад, мощный Девятихвостый Демон-Лис напал на деревню ниндзя, Коноху. Демон был быстро побежден и запечатан в младенце по имени Наруто Узумаки. Но для этого, главному ниндзя Конохи, четвёртому хокаге пришлось пожертвовать жизнью… Теперь, по прошествии 12-и лет, Наруто является номером один среди придурков ниндзя, который полон решимости стать следующим Хокаге и получить признание всех, кто когда-либо сомневался в нем!",
+        "sr": "Jedan od najpopularnijih naslova širom sveta sada je konačno dostupan i domaćim čitaocima. Serijal prati avanture dečaka Naruta, koji pokušava da postane veliki ratnik i nadmaši sve prethodnike. Ali moraće najpre da se bori sa samim sobom.",
+        "tr": "Naruto, ünlü mangaka Masaşi Kişimoto tarafından yaratılan, 1999 yılından beri Japonya’da yayınlanan dünyaca ünlü manga serisi artık Türkiye’de.\n\nBugüne kadar Japonya’da 100 milyondan fazla satan Naruto serisi, 2002 yılında bu başarısı taçlandırarak animeye uyarlandı. Ülkemizde de gösterilen bu anime, manga kültürünü dünyaya tanıtıp; Naruto’yu dünyadaki en önemli mangalardan biri haline getirdi. Yıllardan beri geniş bir hayran kitlesi tarafından Türkçe’de yayınlanması beklenen bu eser, manganın özünden hiçbir şey kaybetmemesine özen gösterilerek ve Japonya’da olduğu gibi sağdan sola okunacak biçimde hazırlandı. Yediden yetmişe herkese hitap eden Naruto, çizgi roman kültürü ile ilgili olmayanların bile severek okuyabileceği bir eser.",
+        "uk": "Дванадцять років тому, потужний Дев'ятихвостий Демон-Лис напав на селище Коноху. Демон був швидко переможений і запечатаний в дитинку на ім'я Наруто Узумакі. Але для цього, головному ніндзя Конохи, четвертому хокаге довелося пожертвувати життям... Тепер, після 12-и років, Наруто є номером один серед ніндзя, який сповнений рішучості стати наступним Хокаґе та отримати визнання всіх, хто коли-небудь сумнівався в ньому!",
+        "pt-BR": "Antes do nascimento de Naruto, uma grande raposa demoníaca atacou a Vila Oculta da Folha. O 4º Hokage da vila selou o demônio dentro do recém-nascido Naruto, fazendo com que ele crescesse sem saber que era detestado pelos outros moradores da vila. Apesar de sua falta de talento em muitas áreas do ninjutsu, Naruto tem apenas um objetivo: conquistar o título de Hokage, o ninja mais forte de sua vila.\n\nDesejando o respeito que nunca recebeu, Naruto persegue seu sonho ao lado dos amigos Sasuke e Sakura, e do mentor Kakashi, enquanto enfrentam diversas provações e batalhas que acompanham a vida de um ninja."
+      },
+      "cover": "https://uploads.mangadex.org/covers/6b1eb93e-473a-4ab3-9922-1a66d2a29a4a/bb223226-a5ca-457b-8a10-ad3ecaea66be.jpg",
+      "people": [
+        {
+          "name": "Kishimoto Masashi",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "ninja"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "martial arts"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
         },
         {
           "kind": "genre",
           "name": "drama"
         },
         {
-          "kind": "theme",
-          "name": "school life"
+          "kind": "genre",
+          "name": "fantasy"
         },
         {
           "kind": "demographic",
@@ -142,71 +474,607 @@
       "rating": "suggestive",
       "status": "completed",
       "years": {
-        "start": 2009
+        "start": 1999
       },
       "original": "ja",
       "languages": [
-        "es-419",
         "en",
+        "ru",
         "pt-BR",
-        "pl",
-        "de",
-        "es"
+        "tr",
+        "es-419",
+        "ro",
+        "uk",
+        "id",
+        "sr",
+        "bg",
+        "hr",
+        "ar",
+        "es",
+        "nl"
       ],
       "links": [
         {
           "site": "AniList",
-          "id": "45578",
-          "url": "https://anilist.co/manga/45578"
-        },
-        {
-          "site": "Anime-Planet",
-          "id": "ge-good-ending",
-          "url": "https://www.anime-planet.com/manga/ge-good-ending"
-        },
-        {
-          "site": "Kitsu",
-          "id": "1261",
-          "url": "https://kitsu.app/manga/1261"
+          "id": "30011",
+          "url": "https://anilist.co/manga/30011"
         },
         {
           "site": "MangaUpdates",
-          "id": "qgcmbjz",
-          "url": "https://www.mangaupdates.com/series/qgcmbjz"
+          "id": "7z3yqqk",
+          "url": "https://www.mangaupdates.com/series/7z3yqqk"
         },
         {
           "site": "MyAnimeList",
-          "id": "15578",
-          "url": "https://myanimelist.net/manga/15578"
+          "id": "11",
+          "url": "https://myanimelist.net/manga/11"
+        }
+      ],
+      "related": [
+        {
+          "ref": "00d22884-a479-40e6-a8c4-47b3f8f630dc",
+          "relation": "other"
         },
         {
-          "site": "Official English",
-          "url": "https://kmanga.kodansha.com/title/10085"
+          "ref": "02ce7614-982d-4f3a-9adc-03034ef6208a",
+          "relation": "other"
+        },
+        {
+          "ref": "08755746-cc69-40a2-9cdd-e2c3709400d8",
+          "relation": "other"
+        },
+        {
+          "ref": "0c9b5fd4-8eed-4796-a51f-d77c035adfee",
+          "relation": "other"
+        },
+        {
+          "ref": "0d6ad575-0fe3-4b23-ab34-13d6995f7438",
+          "relation": "other"
+        },
+        {
+          "ref": "154fe5e3-461b-4269-8754-fbb2be606c7c",
+          "relation": "other"
+        },
+        {
+          "ref": "158b294b-928a-46cf-a68c-1096f72e9ca0",
+          "relation": "other"
+        },
+        {
+          "ref": "17904b4c-dd7f-4029-a5db-30c03bf153b2",
+          "relation": "other"
+        },
+        {
+          "ref": "1b19e1f6-9beb-475a-a6b1-9faa8b92d2d3",
+          "relation": "other"
+        },
+        {
+          "ref": "1d420a8f-90f2-44a3-ba9b-646dce06fd00",
+          "relation": "other"
+        },
+        {
+          "ref": "1d8dd24a-af82-465b-8da3-32a99574833b",
+          "relation": "other"
+        },
+        {
+          "ref": "1f6ab3bb-ed17-40bb-9ca4-86ee4e52e38d",
+          "relation": "other"
+        },
+        {
+          "ref": "20a29701-a551-4747-a6bc-f72890170223",
+          "relation": "other"
+        },
+        {
+          "ref": "20d9c018-7a70-44fe-90a7-af37697bbbdd",
+          "relation": "other"
+        },
+        {
+          "ref": "228d1c8e-32ec-41e1-8dfb-5347c0d4dbc1",
+          "relation": "other"
+        },
+        {
+          "ref": "2355a333-d58e-454f-9f21-5bc07323f57d",
+          "relation": "other"
+        },
+        {
+          "ref": "24bb1d05-c9d9-4ac6-a368-facad7d9bc34",
+          "relation": "other"
+        },
+        {
+          "ref": "27878f80-07a8-4155-8d2a-8f1a505f4b73",
+          "relation": "other"
+        },
+        {
+          "ref": "279d4d87-832e-4707-9298-2751956cb959",
+          "relation": "other"
+        },
+        {
+          "ref": "2823ca86-e269-496d-b043-bdaa688b9086",
+          "relation": "other"
+        },
+        {
+          "ref": "28a6ac63-9618-4832-aa4a-4c735f002571",
+          "relation": "other"
+        },
+        {
+          "ref": "2c8d5e6d-6b89-4ead-b437-00817b3444bb",
+          "relation": "other"
+        },
+        {
+          "ref": "2de08c73-36c3-49ba-a375-a4089d5d8834",
+          "relation": "other"
+        },
+        {
+          "ref": "2f2f3144-7889-44ac-aed2-086dd6e93edd",
+          "relation": "other"
+        },
+        {
+          "ref": "309c7b73-49fe-42c3-b758-0ca38a0e9d35",
+          "relation": "other"
+        },
+        {
+          "ref": "31506288-f80d-4838-9df2-95475fd4f3e2",
+          "relation": "other"
+        },
+        {
+          "ref": "32f98650-9d09-4b32-bc3e-ad35d4839727",
+          "relation": "other"
+        },
+        {
+          "ref": "33140152-1f76-4ee1-87b3-285f448ee2fa",
+          "relation": "other"
+        },
+        {
+          "ref": "39a8fdc4-6c42-4726-8a53-04383bdc8ca6",
+          "relation": "other"
+        },
+        {
+          "ref": "3cce7ccc-f73f-4173-881b-d159cea54072",
+          "relation": "other"
+        },
+        {
+          "ref": "3f4e659f-7b1a-4fa2-96fd-f30731be94bc",
+          "relation": "other"
+        },
+        {
+          "ref": "41795f6e-b98d-40a5-ac6b-a5c1b4fa8db0",
+          "relation": "other"
+        },
+        {
+          "ref": "43352b84-de8b-434b-b1c0-32446e2bf773",
+          "relation": "other"
+        },
+        {
+          "ref": "46e530ce-0766-4cbd-b005-5e6fb0ba5e71",
+          "relation": "sequel"
+        },
+        {
+          "ref": "47db4c48-0ab1-417d-b58f-bdb9e5f53cb5",
+          "relation": "other"
+        },
+        {
+          "ref": "4882f611-03b3-4784-9db9-6f3f3e7c781e",
+          "relation": "other"
+        },
+        {
+          "ref": "492c5090-f3ca-487c-a297-42ee01fe3221",
+          "relation": "other"
+        },
+        {
+          "ref": "4e494979-ed04-4263-9426-133240fc8e12",
+          "relation": "other"
+        },
+        {
+          "ref": "517814e6-6601-4e2c-927e-73aa80c0b940",
+          "relation": "other"
+        },
+        {
+          "ref": "525a889b-c38a-4f7f-8828-03efca30d3f1",
+          "relation": "other"
+        },
+        {
+          "ref": "52d09ed8-932d-42ea-b293-c3e15fe03af3",
+          "relation": "other"
+        },
+        {
+          "ref": "538f4c0a-02fc-4847-9007-48e5122748d8",
+          "relation": "other"
+        },
+        {
+          "ref": "5a130749-788d-46af-8eff-3df7909b2926",
+          "relation": "other"
+        },
+        {
+          "ref": "5a798981-bb09-467b-b9e1-189cdec90617",
+          "relation": "other"
+        },
+        {
+          "ref": "5b5b94eb-d06d-4385-9f7c-d62c6b25fe9c",
+          "relation": "other"
+        },
+        {
+          "ref": "5b65f494-5cfe-4446-8813-dc1375893166",
+          "relation": "other"
+        },
+        {
+          "ref": "5c56fce4-2259-4218-bf65-53a0f781907f",
+          "relation": "other"
+        },
+        {
+          "ref": "6486f195-2ab2-47f0-a611-7107fdb0b961",
+          "relation": "other"
+        },
+        {
+          "ref": "65125892-8584-4938-b45c-7a4cd9ad67d7",
+          "relation": "other"
+        },
+        {
+          "ref": "65a45094-1875-4ac1-8945-31a273c3846b",
+          "relation": "other"
+        },
+        {
+          "ref": "65e8e0bb-2f5e-4818-888f-5f49d97379e9",
+          "relation": "other"
+        },
+        {
+          "ref": "69423cb0-f99d-4d93-8fd3-f01bed85970a",
+          "relation": "other"
+        },
+        {
+          "ref": "6bff73ab-6e17-497b-ba0c-eed6b898a567",
+          "relation": "other"
+        },
+        {
+          "ref": "6cdd7d8e-ccef-46e4-adad-6a77642e344a",
+          "relation": "other"
+        },
+        {
+          "ref": "70d38cd3-1bb3-4d7a-b636-6a62f0351995",
+          "relation": "other"
+        },
+        {
+          "ref": "748c75af-48cf-425b-8d1d-03fa1d181cc0",
+          "relation": "other"
+        },
+        {
+          "ref": "775d6276-16e3-455f-8ed7-3860ec5fbb52",
+          "relation": "other"
+        },
+        {
+          "ref": "77b6185a-83e3-43bd-ac9d-532eeb2f3db0",
+          "relation": "other"
+        },
+        {
+          "ref": "77fdf1da-c552-4135-80ce-a82761cbdeba",
+          "relation": "other"
+        },
+        {
+          "ref": "79291797-6bdb-4686-9ed2-7d2a319a641b",
+          "relation": "other"
+        },
+        {
+          "ref": "79cb4363-2d24-4019-9384-2e5b6a5aab53",
+          "relation": "other"
+        },
+        {
+          "ref": "7a0823d2-9f1f-4b7a-b2a6-4029218d409b",
+          "relation": "other"
+        },
+        {
+          "ref": "7edddf22-b41b-4c4d-a583-6de27edb6078",
+          "relation": "other"
+        },
+        {
+          "ref": "80b8b1a1-1b4c-4a59-9921-c5b71e90aa7b",
+          "relation": "other"
+        },
+        {
+          "ref": "816b94fc-b575-4741-8913-bb10f8b49d9b",
+          "relation": "other"
+        },
+        {
+          "ref": "826c5378-7b94-4401-a219-f1e83ac00ff4",
+          "relation": "other"
+        },
+        {
+          "ref": "86b8a62a-c8af-4bea-b8d8-936e6a28a02b",
+          "relation": "other"
+        },
+        {
+          "ref": "8c6e9c82-72be-48f1-bad1-a5fbde959581",
+          "relation": "other"
+        },
+        {
+          "ref": "8d134e92-10df-44c9-9a81-f14e28bea3f4",
+          "relation": "other"
+        },
+        {
+          "ref": "8f8c4f0e-93f5-433e-ba13-017746b485ec",
+          "relation": "other"
+        },
+        {
+          "ref": "9385a2a5-9a45-4f35-935e-a8a39bd7ee49",
+          "relation": "other"
+        },
+        {
+          "ref": "93a04759-f931-44a8-bdb5-d747359f4ad9",
+          "relation": "other"
+        },
+        {
+          "ref": "9482a297-1675-4c0f-b612-0d3c30d72219",
+          "relation": "other"
+        },
+        {
+          "ref": "94e069a5-0062-49c9-b9dc-cb5cd9118437",
+          "relation": "other"
+        },
+        {
+          "ref": "9694e581-df6c-483a-942b-9572212c8669",
+          "relation": "other"
+        },
+        {
+          "ref": "97eaef70-9d5b-4853-a658-5da89e57db48",
+          "relation": "other"
+        },
+        {
+          "ref": "99a704b4-e338-464a-8fc7-f67d69caaf22",
+          "relation": "other"
+        },
+        {
+          "ref": "9c164235-ff12-4f59-a5c8-cb2f47bfb12e",
+          "relation": "other"
+        },
+        {
+          "ref": "9d70a52f-8180-49e2-87da-145a25767c1f",
+          "relation": "other"
+        },
+        {
+          "ref": "9efd56f6-7681-44ea-98dc-5efb8b2433e1",
+          "relation": "other"
+        },
+        {
+          "ref": "9f9780ca-68e1-472b-a6c5-caa8156b5d41",
+          "relation": "other"
+        },
+        {
+          "ref": "a12918b7-0581-46a6-9f8f-abbac7b0da08",
+          "relation": "other"
+        },
+        {
+          "ref": "a14176d9-9832-43d2-b98a-f16fa4e82021",
+          "relation": "other"
+        },
+        {
+          "ref": "a25e6fdc-cba4-47af-bd3d-09eabdbde751",
+          "relation": "other"
+        },
+        {
+          "ref": "a47862ce-0e27-42d7-9f3b-5bb581f047e4",
+          "relation": "other"
+        },
+        {
+          "ref": "a6464dfd-6037-443d-a026-ce523753c5f8",
+          "relation": "other"
+        },
+        {
+          "ref": "a787b10a-02d0-46c0-8236-0d01d69ad4a3",
+          "relation": "other"
+        },
+        {
+          "ref": "a83efd3f-415c-40e8-8fe5-22484232be25",
+          "relation": "other"
+        },
+        {
+          "ref": "a85b6949-86d4-4982-aaec-07e0e53becb5",
+          "relation": "other"
+        },
+        {
+          "ref": "a89c12ea-3f74-4556-8b25-522cb617363f",
+          "relation": "other"
+        },
+        {
+          "ref": "aa8de59a-3923-4930-a4c1-3453e73673c1",
+          "relation": "other"
+        },
+        {
+          "ref": "aca675b8-cbb4-47b1-9bce-879da93d29ac",
+          "relation": "other"
+        },
+        {
+          "ref": "acd3e3a1-048c-4a7d-8cfa-5ff2b0015bcb",
+          "relation": "other"
+        },
+        {
+          "ref": "ae544332-861d-462d-b81a-ff0bcec985cb",
+          "relation": "other"
+        },
+        {
+          "ref": "af3b5bcd-9ad4-466a-9f1b-89f0673865fd",
+          "relation": "other"
+        },
+        {
+          "ref": "b02cc76a-9f00-4b13-b1f7-d0cbca9a3260",
+          "relation": "other"
+        },
+        {
+          "ref": "b22c9fe7-00eb-41ce-a7df-d98766d0b25f",
+          "relation": "other"
+        },
+        {
+          "ref": "b31b5a81-3c8c-4c5f-8104-05299656c946",
+          "relation": "other"
+        },
+        {
+          "ref": "b6247ee9-cbac-4d6f-be1d-9026d43d12d5",
+          "relation": "other"
+        },
+        {
+          "ref": "b91b790c-f7b4-4b90-a36e-5981c88c2ab3",
+          "relation": "other"
+        },
+        {
+          "ref": "b93f14e1-35ad-424d-a73d-ab2d12529310",
+          "relation": "other"
+        },
+        {
+          "ref": "bbd121c1-f7e1-4b70-8c97-239dc349d89a",
+          "relation": "other"
+        },
+        {
+          "ref": "bc736f80-8f43-440e-a621-ada97de37c43",
+          "relation": "other"
+        },
+        {
+          "ref": "be36050e-76b5-47fa-9f60-f6399a05bcc4",
+          "relation": "other"
+        },
+        {
+          "ref": "c1b470e1-ba33-4522-9b36-77e079f87bcb",
+          "relation": "other"
+        },
+        {
+          "ref": "c3313555-f52c-4f1f-901f-7c09a03af19c",
+          "relation": "other"
+        },
+        {
+          "ref": "c340a4a5-8c3c-497d-bde2-9010036d2e0a",
+          "relation": "other"
+        },
+        {
+          "ref": "c6d07a79-5db4-4873-8805-ac157141a245",
+          "relation": "other"
+        },
+        {
+          "ref": "c75de038-fef5-4ea2-ae18-8aa5e01c5a7e",
+          "relation": "other"
+        },
+        {
+          "ref": "c7b0826d-d6bc-4867-baf8-d2a5bc3c778a",
+          "relation": "other"
+        },
+        {
+          "ref": "c906567f-311e-4a7c-8ce3-eb1c15fb2742",
+          "relation": "other"
+        },
+        {
+          "ref": "c9752908-ee70-47a0-9c63-95e097894462",
+          "relation": "other"
+        },
+        {
+          "ref": "cc33a2b4-02f0-48d8-97d7-7ba23a06d7e2",
+          "relation": "sequel"
+        },
+        {
+          "ref": "ce7d64f3-5b76-4240-956e-015bd21a5464",
+          "relation": "other"
+        },
+        {
+          "ref": "d1533a3c-acfa-45d7-9d81-4c16876de100",
+          "relation": "other"
+        },
+        {
+          "ref": "d17166f9-fde7-4156-aa92-090680b8373a",
+          "relation": "other"
+        },
+        {
+          "ref": "d5e0431b-3410-4bbe-a147-4ce50fb21bd6",
+          "relation": "other"
+        },
+        {
+          "ref": "d6bb6f3b-caf8-428f-b440-04363a20d59c",
+          "relation": "other"
+        },
+        {
+          "ref": "d818945e-b1cb-497f-9346-e0098dbfcf35",
+          "relation": "other"
+        },
+        {
+          "ref": "d8350c75-9171-45c8-989f-34288f5740bd",
+          "relation": "other"
+        },
+        {
+          "ref": "da541fd8-d936-4c36-a681-a5d5abba1edb",
+          "relation": "other"
+        },
+        {
+          "ref": "dcdb2f4d-9737-4bac-ad59-c661c575460c",
+          "relation": "other"
+        },
+        {
+          "ref": "e0f3ea0a-c502-426f-8aae-dfd54a8031b7",
+          "relation": "other"
+        },
+        {
+          "ref": "e24c90ed-2d7c-42ec-b167-bdaa0b4ac3dd",
+          "relation": "other"
+        },
+        {
+          "ref": "e3c24292-0f04-484c-aad5-52867c8258bf",
+          "relation": "other"
+        },
+        {
+          "ref": "e403e362-529e-4ac3-bacc-cfb3be7d0757",
+          "relation": "other"
+        },
+        {
+          "ref": "e4960c4b-46cd-47f2-9f21-860e0ee03965",
+          "relation": "other"
+        },
+        {
+          "ref": "e7e77e9b-cda8-4f4a-8ad6-ea0019d9a5af",
+          "relation": "other"
+        },
+        {
+          "ref": "e8136a19-50c8-4736-945b-b89e04d8b4e2",
+          "relation": "other"
+        },
+        {
+          "ref": "e9d5052d-6fc2-4a14-b08e-1ed36e3c647a",
+          "relation": "sequel"
+        },
+        {
+          "ref": "ef404ef2-5a87-4807-863d-94b5688b8c73",
+          "relation": "other"
+        },
+        {
+          "ref": "f030008f-4a36-4a9c-8136-c490205cb9d1",
+          "relation": "other"
+        },
+        {
+          "ref": "ffdaa559-c2c1-4d34-a452-b829aed6873d",
+          "relation": "other"
+        },
+        {
+          "ref": "ffeefb3b-04a2-4b8e-9159-e131cfe078ed",
+          "relation": "other"
         }
       ]
     },
     {
-      "ref": "8f551a12-20a6-4e69-ae2b-a491268d5c47",
+      "ref": "f61952ad-63bb-4e81-a03e-9e50b9e23037",
       "title": {
-        "en": "Zusun",
-        "zh-Hans": "诛仙",
-        "ko": "주선"
+        "en": "Noblesse",
+        "ms": "Kaum bangsawan",
+        "ru": "Дворянство",
+        "ar": "النبلاء",
+        "zh-Hant": "大貴族",
+        "zh-Hans": "大贵族",
+        "ko": "노블레스"
       },
-      "altTitles": [
-        {
-          "lang": "en",
-          "text": "Jade Dynasty"
-        }
-      ],
       "description": {
-        "en": "Baek Mu-gyui falls in love with the daughter of his enemy, Maehwa. Together they leave behind their clans only to find that war has broken out since their departure. Hoping to end this war, they return together and find themselves in a battle for power over a mystical sword.\n\n——————\n\nThis comic was created for the purpose of promotion of the game Zusun, based off of a Chinese novel Zhu Xian (Zusun in Korean).\n\nOfficial Game: http://www.zusun.co.kr/main.asp\nOfficial Game in Eng port: http://jd.perfectworld.com/"
+        "en": "Rai wakes up from 820-years long sleep and starts his new life as a student in a high school founded by his loyal servant, Frankenstein. But his peaceful days with other human students are soon interrupted by mysterious attackers known as the \"Unions\".\n\n• Naver Webtoon Fan Translation (English)",
+        "hi": "• Naver Webtoon Fan Translation (Hindi)"
       },
-      "cover": "https://uploads.mangadex.org/covers/8f551a12-20a6-4e69-ae2b-a491268d5c47/222ef8c3-db9a-4ddc-9670-143d9b174225.png",
+      "cover": "https://uploads.mangadex.org/covers/f61952ad-63bb-4e81-a03e-9e50b9e23037/672b802b-92a5-400b-98f8-c0b18bb7b94a.jpg",
       "people": [
         {
-          "name": "Horang",
+          "name": "Son Jae-Ho (손제호)",
           "roles": [
-            "story",
+            "story"
+          ]
+        },
+        {
+          "name": "Lee Kwang-su (이광수)",
+          "roles": [
             "art"
           ]
         }
@@ -222,19 +1090,31 @@
         },
         {
           "kind": "genre",
-          "name": "romance"
-        },
-        {
-          "kind": "theme",
-          "name": "martial arts"
+          "name": "comedy"
         },
         {
           "kind": "genre",
-          "name": "adventure"
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "theme",
+          "name": "vampires"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
         },
         {
           "kind": "theme",
           "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
         },
         {
           "kind": "format",
@@ -249,72 +1129,88 @@
       "rating": "safe",
       "status": "completed",
       "years": {
-        "start": 2010
+        "start": 2007
       },
       "original": "ko",
       "languages": [
-        "en",
-        "fr",
         "it",
-        "de",
         "pl",
-        "pt-BR"
+        "ru",
+        "pt-BR",
+        "ro",
+        "uk",
+        "en"
       ],
       "direction": "vertical",
       "links": [
         {
           "site": "AniList",
-          "id": "86706",
-          "url": "https://anilist.co/manga/86706"
+          "id": "59983",
+          "url": "https://anilist.co/manga/59983"
         },
         {
           "site": "Anime-Planet",
-          "id": "zusun",
-          "url": "https://www.anime-planet.com/manga/zusun"
+          "id": "noblesse",
+          "url": "https://www.anime-planet.com/manga/noblesse"
+        },
+        {
+          "site": "Kitsu",
+          "id": "23815",
+          "url": "https://kitsu.app/manga/23815"
         },
         {
           "site": "MangaUpdates",
-          "id": "822kom3",
-          "url": "https://www.mangaupdates.com/series/822kom3"
+          "id": "snvji36",
+          "url": "https://www.mangaupdates.com/series/snvji36"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "29983",
+          "url": "https://myanimelist.net/manga/29983"
+        }
+      ],
+      "related": [
+        {
+          "ref": "2615295b-f643-45b2-970f-443c9455918e",
+          "relation": "prequel"
+        },
+        {
+          "ref": "77e39c64-b84b-4986-b045-ce5e94ab0a74",
+          "relation": "other"
         }
       ]
     },
     {
-      "ref": "1e47b2c7-0ff0-4bf8-b2cd-f01bdca0c3c4",
+      "ref": "7a29375a-13bc-4dcd-b42b-84bd204be080",
       "title": {
-        "en": "Green Boy",
-        "tr": "Acemi Çocuk",
-        "ko": "Green Boy: 너를 향해 소리쳐",
-        "uk": "Новичок"
+        "en": "Dr. Frost",
+        "ru": "Доктор Фрост",
+        "ko": "닥터 프로스트",
+        "zh-Hant": "Frost醫生",
+        "ar": "الدكتور فروست",
+        "ja": "ドクターフロスト",
+        "zh-Hans": "神探佛斯特"
       },
       "altTitles": [
         {
           "lang": "en",
-          "text": "Green Boy: Shouting Out to You"
+          "text": "Doctor Frost"
         },
         {
-          "lang": "en",
-          "text": "Green Boy: Shouting to You"
-        },
-        {
-          "lang": "ko",
-          "text": "그린보이"
+          "lang": "zh-Hans",
+          "text": "神探佛斯特_NEXT"
         }
       ],
       "description": {
-        "en": "Jae-in is an irrepressible girl who aims to be a champion, and Tae-jin is the innocent boy who loves her.\nThis is the story of their challenges on the road to the championships, and an unlikely summer-time love."
+        "en": "Genius psychologist works as psychologist.",
+        "pt-BR": "Confiamos em profissionais com o nosso dinheiro. Confiamos em profissionais com o nosso corpo. Até mesmo assuntos do nosso cotidiano, como o design da nossa casa ou a educação dos nossos filhos. Em alguns casos, mesmo encontrando uma esposa, deixamos tudo para os profissionais. Mas, e quanto as nossas mentes?A história de um psicólogo gênio, Dr. Frost."
       },
-      "cover": "https://uploads.mangadex.org/covers/1e47b2c7-0ff0-4bf8-b2cd-f01bdca0c3c4/2f8c9bcb-fec2-44a6-9785-7a53e99d4fd1.png",
+      "cover": "https://uploads.mangadex.org/covers/7a29375a-13bc-4dcd-b42b-84bd204be080/f3f9c124-0eed-4c26-af07-139a545ffaa3.png",
       "people": [
         {
-          "name": "Jung Jae-Han",
+          "name": "LEE Jong-bum",
           "roles": [
-            "story"
-          ]
-        },
-        {
-          "name": "Lim Jingook",
-          "roles": [
+            "story",
             "art"
           ]
         }
@@ -322,7 +1218,7 @@
       "tags": [
         {
           "kind": "genre",
-          "name": "action"
+          "name": "psychological"
         },
         {
           "kind": "format",
@@ -330,72 +1226,73 @@
         },
         {
           "kind": "genre",
-          "name": "romance"
-        },
-        {
-          "kind": "genre",
-          "name": "sports"
-        },
-        {
-          "kind": "theme",
-          "name": "martial arts"
+          "name": "comedy"
         },
         {
           "kind": "genre",
           "name": "drama"
         },
         {
-          "kind": "theme",
-          "name": "school life"
+          "kind": "genre",
+          "name": "medical"
         },
         {
-          "kind": "format",
-          "name": "web comic"
+          "kind": "genre",
+          "name": "slice of life"
         },
         {
-          "kind": "format",
-          "name": "full color"
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
         }
       ],
       "category": "manhwa",
       "rating": "safe",
       "status": "completed",
       "years": {
-        "start": 2010
+        "start": 2011
       },
       "original": "ko",
       "languages": [
-        "fr",
-        "pl",
         "en",
-        "tr",
-        "es"
+        "es-419",
+        "pt-BR",
+        "pl",
+        "tr"
       ],
       "direction": "vertical",
       "links": [
         {
           "site": "AniList",
-          "id": "85172",
-          "url": "https://anilist.co/manga/85172"
+          "id": "70345",
+          "url": "https://anilist.co/manga/70345"
         },
         {
           "site": "Anime-Planet",
-          "id": "green-boy-shouting-to-you",
-          "url": "https://www.anime-planet.com/manga/green-boy-shouting-to-you"
+          "id": "dr-frost",
+          "url": "https://www.anime-planet.com/manga/dr-frost"
         },
         {
           "site": "Kitsu",
-          "id": "57835",
-          "url": "https://kitsu.app/manga/57835"
+          "id": "20184",
+          "url": "https://kitsu.app/manga/20184"
         },
         {
           "site": "MangaUpdates",
-          "id": "9q5x0gk",
-          "url": "https://www.mangaupdates.com/series/9q5x0gk"
+          "id": "0c7510q",
+          "url": "https://www.mangaupdates.com/series/0c7510q"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "40345",
+          "url": "https://myanimelist.net/manga/40345"
         },
         {
           "site": "Original",
-          "url": "https://comic.naver.com/webtoon/list?titleId=226807"
+          "url": "https://comic.naver.com/webtoon/list.nhn?titleId=293523"
         }
       ]
     },
@@ -488,6 +1385,101 @@
         {
           "site": "Original",
           "url": "https://comic.naver.com/webtoon/list.nhn?titleId=226806"
+        }
+      ]
+    },
+    {
+      "ref": "dca1e0a8-15b8-4ce8-95ef-a713325e87a0",
+      "title": {
+        "en": "Kaichuu!",
+        "ja-Latn": "Kaichū!",
+        "ja": "カイチュー!",
+        "zh-Hans": "皆中！"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Kaicyu!"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Kaicyuu!"
+        }
+      ],
+      "description": {
+        "en": "Tachikawa Tetsuya in an incoming freshman at a new high school and he’s a great archer. He wants to join the archery club to meet the one they call “Kami no Ko”, better known as Fudou Gonzaburou. Tachikawa is good, but he’s heard that Fudou is even better. The archery team at this school is in fact very good.\n\nTachikawa also meets a pretty girl who is already a member of the club (he accidentally walked in on her while she was changing). She’s not very good from the look of things, but she is his senpai and he defers to her. She takes an immediate liking to him and kisses him after practice.\n\nLet’s try just to get past the fact that this girl is actually a boy, named Fudou Gonzaburou…"
+      },
+      "cover": "https://uploads.mangadex.org/covers/dca1e0a8-15b8-4ce8-95ef-a713325e87a0/5ae4d856-ed2f-40a3-9fec-7694c7049746.jpg",
+      "people": [
+        {
+          "name": "Hayashi Yuuki",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "sports"
+        },
+        {
+          "kind": "theme",
+          "name": "crossdressing"
+        },
+        {
+          "kind": "theme",
+          "name": "harem"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2009
+      },
+      "original": "ja",
+      "languages": [
+        "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "50882",
+          "url": "https://anilist.co/manga/50882"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "kaichuu",
+          "url": "https://www.anime-planet.com/manga/kaichuu"
+        },
+        {
+          "site": "Kitsu",
+          "id": "10112",
+          "url": "https://kitsu.app/manga/10112"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "ke90zsy",
+          "url": "https://www.mangaupdates.com/series/ke90zsy"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "20882",
+          "url": "https://myanimelist.net/manga/20882"
         }
       ]
     },
@@ -667,6 +1659,99 @@
       ]
     },
     {
+      "ref": "897959ff-cc94-4627-a9c5-ac13af5ba89f",
+      "title": {
+        "en": "Reversible!",
+        "ru": "Двуличная школьная жизнь",
+        "ja": "リバーシブル！",
+        "zh-Hant": "一男兩制",
+        "zh-Hans": "可汉可娘"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Reversible School Life"
+        },
+        {
+          "lang": "en",
+          "text": "Reversible! School Life"
+        }
+      ],
+      "description": {
+        "en": "Shuu Kaidou is sent away to an all boys boarding school with a very strange rule: half the students must take turns to dress as girls!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/897959ff-cc94-4627-a9c5-ac13af5ba89f/28659de6-6611-40a7-aef3-b33cd92324c3.jpg",
+      "people": [
+        {
+          "name": "Suemitsu Dicca",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "boys' love"
+        },
+        {
+          "kind": "theme",
+          "name": "crossdressing"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2010
+      },
+      "original": "ja",
+      "languages": [
+        "ru",
+        "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "50424",
+          "url": "https://anilist.co/manga/50424"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "reversible-dicca-suemitsu",
+          "url": "https://www.anime-planet.com/manga/reversible-dicca-suemitsu"
+        },
+        {
+          "site": "Kitsu",
+          "id": "9320",
+          "url": "https://kitsu.app/manga/9320"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "df37gcv",
+          "url": "https://www.mangaupdates.com/series/df37gcv"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "20424",
+          "url": "https://myanimelist.net/manga/20424"
+        }
+      ]
+    },
+    {
       "ref": "071d936f-16bc-4470-829d-ebf8b8c58683",
       "title": {
         "en": "Banquet Box",
@@ -734,153 +1819,199 @@
       ]
     },
     {
-      "ref": "bf92ebc9-946d-4fff-ad58-48d68957b2da",
+      "ref": "17f2c0ea-d798-42d0-8efc-db177bbf2069",
       "title": {
-        "ja-Latn": "Hanbun no Tsuki ga Noboru Sora",
-        "en": "Looking Up At The Half-Moon",
-        "ru": "Ночь восходящей луны",
-        "zh-Hans": "仰望半月的夜空",
-        "ja": "半分の月がのぼる空"
+        "en": "Nam Gi-han To be an Elite",
+        "ko": "남기한 엘리트 만들기"
       },
       "altTitles": [
         {
-          "lang": "ja-Latn",
-          "text": "Hantsuki"
-        },
-        {
           "lang": "en",
-          "text": "The Skies of the Rising Half-Moon"
+          "text": "Nam Gi-han To be an Elite!"
         }
       ],
       "description": {
-        "en": "During the winter, Yuichi was hospitalized due to hepatitis. Randomly he would try to escape from the hospital but would get beat up by the nurse. One day, he happened to meet Rika, a girl of his age, in the next building. He was fascinated by her beauty, but she was very selfish girl. Although she led him by the nose, he began to be attracted by her. However, when Rika told him about her illness, he knew why she acted so selfish; she didn't have long to live."
+        "en": "The main character is a 27 years old civil servant examine, Nam KiHan!\n\nOne morning after waking up he noticed that he travelled back in time by 16 years! A scenario everyone dreamt of at least once; having the chance to relive your life while retaining all the lessons you learned. Watch as Nam KiHan attempts to relive to become an elite of society!"
       },
-      "cover": "https://uploads.mangadex.org/covers/bf92ebc9-946d-4fff-ad58-48d68957b2da/20f16891-9811-45fc-9339-47e3d6bd2ab4.jpg",
+      "cover": "https://uploads.mangadex.org/covers/17f2c0ea-d798-42d0-8efc-db177bbf2069/37f767bb-d0a1-49f4-ae1a-f466a8efd8f0.jpg",
       "people": [
         {
-          "name": "Hashimoto Tsumugu",
+          "name": "Miti (미티)",
           "roles": [
-            "story"
-          ]
-        },
-        {
-          "name": "B. Tarou",
-          "roles": [
+            "story",
             "art"
           ]
         }
       ],
       "tags": [
-        {
-          "kind": "genre",
-          "name": "romance"
-        },
-        {
-          "kind": "genre",
-          "name": "tragedy"
-        },
-        {
-          "kind": "demographic",
-          "name": "shounen"
-        }
-      ],
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2005
-      },
-      "original": "ja",
-      "languages": [
-        "pt-BR",
-        "pl",
-        "ru",
-        "en"
-      ],
-      "links": [
-        {
-          "site": "AniList",
-          "id": "43352",
-          "url": "https://anilist.co/manga/43352"
-        },
-        {
-          "site": "Anime-Planet",
-          "id": "hanbun-no-tsuki-ga-noboru-sora",
-          "url": "https://www.anime-planet.com/manga/hanbun-no-tsuki-ga-noboru-sora"
-        },
-        {
-          "site": "Kitsu",
-          "id": "24001",
-          "url": "https://kitsu.app/manga/24001"
-        },
-        {
-          "site": "MangaUpdates",
-          "id": "neps65o",
-          "url": "https://www.mangaupdates.com/series/neps65o"
-        },
-        {
-          "site": "MyAnimeList",
-          "id": "13352",
-          "url": "https://myanimelist.net/manga/13352"
-        }
-      ]
-    },
-    {
-      "ref": "7a9e7e02-0ac1-4130-b097-4c495e523db0",
-      "title": {
-        "en": "Be Heun",
-        "ko-Latn": "Bi Heun",
-        "zh-Hans": "疤昕",
-        "ko": "비흔"
-      },
-      "altTitles": [
-        {
-          "lang": "ko-Latn",
-          "text": "Bi-Heun"
-        },
-        {
-          "lang": "ko-Latn",
-          "text": "Biheun"
-        },
-        {
-          "lang": "en",
-          "text": "The New Day"
-        }
-      ],
-      "description": {
-        "en": "There are some heroes whose names you do not know, whose faces you have not seen… They operate secretly, and their actions can make a difference in the outcomes of wars. Be Heun is the story of such a man. To follow his story, one must search in the shadows, for that is the only place you could find him…"
-      },
-      "cover": "https://uploads.mangadex.org/covers/7a9e7e02-0ac1-4130-b097-4c495e523db0/d1300125-b519-46af-8e4a-b6e4a7122804.png",
-      "people": [
-        {
-          "name": "Jung Jae-Han",
-          "roles": [
-            "story"
-          ]
-        },
-        {
-          "name": "Hwang Youngchan",
-          "roles": [
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "name": "historical"
-        },
-        {
-          "kind": "genre",
-          "name": "action"
-        },
         {
           "kind": "format",
           "name": "long strip"
         },
         {
           "kind": "genre",
-          "name": "romance"
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2008
+      },
+      "original": "ko",
+      "languages": [
+        "en"
+      ],
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "Anime-Planet",
+          "id": "nam-gi-han-to-be-an-elite",
+          "url": "https://www.anime-planet.com/manga/nam-gi-han-to-be-an-elite"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "u3cvwn3",
+          "url": "https://www.mangaupdates.com/series/u3cvwn3"
+        }
+      ]
+    },
+    {
+      "ref": "4a06a479-9585-4690-a6ea-0a3032966914",
+      "title": {
+        "en": "The Hwarang Next Door",
+        "ko": "옆집화랑"
+      },
+      "cover": "https://uploads.mangadex.org/covers/4a06a479-9585-4690-a6ea-0a3032966914/431bd8d1-d64f-4736-b6e3-d586a100b3b5.png",
+      "people": [
+        {
+          "name": "Choi Nam-sae",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        }
+      ],
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2010
+      },
+      "original": "ko",
+      "languages": [
+        "en"
+      ],
+      "links": [
+        {
+          "site": "MangaUpdates",
+          "id": "n86vf3s",
+          "url": "https://www.mangaupdates.com/series/n86vf3s"
+        }
+      ]
+    },
+    {
+      "ref": "239d6260-d71f-43b0-afff-074e3619e3de",
+      "title": {
+        "en": "Bleach",
+        "vi": "Sứ Mạng Thần Chết",
+        "ru": "Блич",
+        "uk": "Бліч",
+        "he": "בְּלִיץ'",
+        "fa": "بلیچ",
+        "ar": "بليتش",
+        "ko": "블리치",
+        "hi": "ब्लीच",
+        "th": "เทพมรณะ",
+        "zh-Hans": "死神",
+        "ta": "பிளீச்",
+        "ja": "ブリーチ",
+        "be": "Бліч",
+        "ur": "بلیچ"
+      },
+      "description": {
+        "cs": "Ičigo Kurosaki byl normální středoškolský student. Tedy, až na to, že měl dvě šílené sestry, ještě šílenějšího otce, že se rád pral a viděl mrtvé lidi. To poslední byl asi tak nejmenší z jeho problémů. Ičigo s mrtvými vycházel docela dobře - alespoň do chvíle, než se mu v životě objevila záhadná Rukia Kučiki, která mu na krk hodila nebezpečný úkol. Už nestačilo jen mrtvé vidět. Bylo třeba i za ně bojovat.",
+        "de": "»Denn wir fürchten, was wir nicht sehen können« Geister und Dämonen existieren mitten unter uns und Ichigo Kurosaki besitzt die Gabe, sie zu sehen. Alles verläuft normal, bis er in einen Kampf zwischen einem bösen Geist und der Totengöttin Rukia Kuchiki verwickelt wird. Dem Tode nahe überträgt Rukia ihre ganzen Kräfte auf den ahnungslosen Ichigo. Zwischen High School, Geistern und Familienchaos muss Ichigo nun die tägliche Arbeit eines Totengottes erledigen!",
+        "en": "From Viz:\nIchigo Kurosaki has always been able to see ghosts, but this ability doesn't change his life nearly as much as his close encounter with Rukia Kuchiki, a Soul Reaper and member of the mysterious Soul Society. While fighting a Hollow, an evil spirit that preys on humans who display psychic energy, Rukia attempts to lend Ichigo some of her powers so that he can save his family; but much to her surprise, Ichigo absorbs every last drop of her energy. Now a full-fledged Soul Reaper himself, Ichigo quickly learns that the world he inhabits is one full of dangerous spirits and, along with Rukia, who is slowly regaining her powers, it's Ichigo's job to protect the innocent from Hollows and help the spirits themselves find peace.\n\n- Won the 50th Shogakukan Manga Award for Shonen\n\n- Alternate Official English",
+        "fi": "Ichigo on nuorukainen, jolla on erityinen kyky: hän näkee haamuja. Eräänä päivänä Ichigo tapaa shinigamin, \"kuolemanjumalan\", ja saa puolivahingossa tämän voimat. Ja samalla myös työtarjouksen, josta on vaikea kieltäytyä… Tämän- ja tuonpuoleisen rajat ylittävä toiminnantäyteinen seikkailu voi alkaa!\n\nSuositellaan yli 12-vuotiaille. Sarjakuva etenee takakannesta etukanteen ja oikealta vasemmalle. Teksti on suomeksi.",
+        "fr": "Adolescent de quinze ans, Ichigo Kurosaki possède un don particulier: celui de voir les esprits. Un jour, il croise la route d'une belle Shinigami (un être spirituel) en train de pourchasser une «âme perdue,» un esprit maléfique qui hante notre monde et n'arrive pas à trouver le repos.Mise en difficulté par son ennemi, la jeune fille décide alors de prêter une partie de ses pouvoirs à Ichigo, mais ce dernier hérite finalement de toute la puissance du Shinigami. Contraint d'assumer son nouveau statut, Ichigo va devoir gérer ses deux vies: celle de lycéen ordinaire, et celle de chasseur de démons... Bleach est l'oeuvre d'un mangaka prometteur, Taito Kubo, et le dernier succès des Editions Shueisha. Manga d'action au rythme trépidant, au graphisme soigné et à l'intrigue palpitante, Bleach est la nouvelle bonne surprise du manga au pays du Soleil Levant.",
+        "id": "Ichigo Kurosaki (15 tahun) bisa melihat hantu. Ichigo menjalani hari-hari yang damai dengan kemampuan khususnya itu. Tiba-tiba dia bertemu dengan gadis yang menamakan dirinya Shinigami dan diserang roh jahat yang disebut \"Hollow\". Dimulailah pertarungan panjang Ichigo.",
+        "it": "Arriva finalmente in Italia il manga di Tite Kubo, che sta facendo letteralmente impazzire i lettori di tutto il mondo. Premio Shogakukan 2005 come miglior shonen, è la storia di Ichigo Kurosaki, un ragazzo dotato di un’abilità molto particolare: è in grado di vedere i fantasmi. E se la sua vita è già pazzesca a causa di questo dono, immaginate cosa gli potrebbe succedere se diventasse… un dio della morte?! Un intreccio appassionante, animato da un cast di personaggi estremamente variegato e impreziosito da uno stile di disegno attentissimo ai dettagli e originale nella fusione effettuata di vecchie e nuove tendenze, strizzando l’occhio, soprattutto per quanto riguarda l’abbigliamento dei personaggi, alla moda alternativa streetwear. Da “Bleach”, serializzato su “Weekly Shonen Jump”, è stata tratta anche una serie animata, il cui primo episodio è stato trasmesso in Giappone nel 2004 e che sta riscuotendo tutt’ora un grande successo.",
+        "ja": "黒崎一護・15歳・ユウレイの見える男。その特異な体質のわりに安穏とした日々を送っていた一護だが、突如、自らを死神と名乗る少女と遭遇、「虚」と呼ばれる悪霊に襲われる。次々と倒れる家族を前に一護は！？",
+        "pl": "Ichigo Kurosaki, lat 15. Szczególne uzdolnienia: widzi duchy. Poza tym prowadzi względnie normalne życie w spokojnym miasteczku Karakura. Pewnego dnia jednak spotyka dziwną dziewczynę w czarnym kimonie, która określa siebie mianem strażniczki śmierci. Wkrótce rodzina Ichigo zostaje zaatakowana przez potwora zwanego hollow.",
+        "pt": "Intitulado The death and the strawberry, este primeiro volume apresenta a história de Ichigo Kurosaki, um jovem que tem a habilidade tenebrosa de enxergar e conversar com almas penadas.\n\nUm dia, ele recebe a visita de Kaede Rukia, uma shinigami (deusa da morte). A partir daí, sua vida nunca mais será a mesma.",
+        "ru": "Куросаки Ичиго, 15 лет, старшеклассник, способный видеть духов. Но его жизнь изменилась, когда он повстречал Кучики Рукию, шинигами. Всё смешалось и Ичиго сам стал шинигами. Обязанность шинигами – выслеживать пустых и отправлять их в общество душ.",
+        "tr": "Ichigo Kurosaki her zaman hayaletleri görebilmiştir, ancak bu yeteneği onun hayatını, bir Ruh Emici ve gizemli Ruh Topluluğu üyesi olan Rukia Kuchiki ile yakın karşılaşması kadar değiştirmez. Psişik enerji sergileyen insanları avlayan kötü bir ruh olan Hollow ile savaşırken, Rukia ailesini kurtarabilmesi için Ichigo'ya güçlerinin bir kısmını ödünç vermeye çalışır, ancak Ichigo onu şaşırtacak şekilde enerjisinin son damlasına kadar emer. Artık tam teşekküllü bir Ruh Emici olan Ichigo, içinde yaşadığı dünyanın tehlikeli ruhlarla dolu olduğunu çabucak öğrenir ve güçlerini yavaş yavaş geri kazanan Rukia ile birlikte, Ichigo'nun görevi hem masumları Hollow'lardan korumak hem de ruhların kendilerinin huzur bulmasına yardımcı olmaktır.",
+        "uk": "Сучасний японський школяр Ічіґо відрізняється від тисяч інших не тільки рудим волоссям і дивним ім'ям (в перекладі з японської – полуниця). Він змалку здатен бачити і спілкуватися із духами. Та після зустрічі з дівчиною-шініґамі Рукією він отримує нові здібності, а разом з ними і обов'язки захищати світ від злих духів.",
+        "vi": "Kurosaki Ichigo là một học sinh cấp 3 có khả năng nhìn thấy linh hồn. Một ngày nọ, cậu tình cờ gặp Kuchikia Rukia – một cô gái tự xưng là Tử thần đến từ Soul Society. Ichigo không ngờ rằng, cuộc gặp ấy đã hoàn toàn thay đổi cuộc đời cậu.\n\nĐể bảo vệ gia đình mình, Ichigo đã nhận lấy sức mạnh từ Rukia để chiến đấu với Hollow. Tuy nhiên, cậu vô tình chiếm hết toàn bộ sức mạnh của Rukia khiến cô không thể quay về Soul Society. Trong lúc chờ sức mạnh của Rukia phục hồi, Ichigo buộc phải thay cô gánh vác nhiệm vụ của một Tử thần, đó là dẫn độ linh hồn người chết sang thế giới bên kia và tiêu diệt Hollow - những linh hồn xấu đe dọa đến các linh hồn khác và cả con người…",
+        "es-419": "Lo que Ichigo Kurosaki menos hubiera deseado tener, era la habilidad de poder ver fantasmas. Él pensaba que no le iba a servir para nada útil hasta el día que se vio envuelto en una situación de peligro cuando su familia sufrió el ataque de un Hollow, una malévola alma perdida. Una serie de sucesos lo convierten en un Shinigami, dedicando su vida a proteger a los inocentes y ayudando a que los espíritus atormentados encuentren la paz en la Sociedad de Almas. Lo ayudan varios de sus amigos que cuentan con capacidades espirituales. También Urahara y Rukia, la shinigami que le cedió sus poderes.",
+        "pt-BR": "Kurosaki Ichigo é um estudante de 15 anos que tem uma estranha capacidade de ver, tocar e falar com espíritos de pessoas mortas. Logo que o Shinigami (Deus da Morte) Kuchiki Rukia toma conhecimento dos poderes dele ela decide investigá-lo, e acaba em uma luta com um Hollow que foi atraído pelo forte poder espiritual de Ichigo, antes de ser derrotada pela criatura, Rukia passa seus poderes a Ichigo, o qual se torna um Shinigami, e após derrotar o Hollow ingressa em uma jornada para proteger os humanos e os espíritos da ameaça dos Hollows."
+      },
+      "cover": "https://uploads.mangadex.org/covers/239d6260-d71f-43b0-afff-074e3619e3de/032cc781-43eb-4281-956c-7cf991dd0a6a.jpg",
+      "people": [
+        {
+          "name": "Kubo Tite",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "ghosts"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
         },
         {
           "kind": "theme",
@@ -895,134 +2026,8 @@
           "name": "drama"
         },
         {
-          "kind": "genre",
-          "name": "fantasy"
-        },
-        {
-          "kind": "format",
-          "name": "web comic"
-        },
-        {
           "kind": "theme",
           "name": "supernatural"
-        },
-        {
-          "kind": "format",
-          "name": "full color"
-        }
-      ],
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2009
-      },
-      "original": "ko",
-      "languages": [
-        "en",
-        "pt-BR"
-      ],
-      "direction": "vertical",
-      "links": [
-        {
-          "site": "AniList",
-          "id": "112244",
-          "url": "https://anilist.co/manga/112244"
-        },
-        {
-          "site": "Anime-Planet",
-          "id": "be-heun",
-          "url": "https://www.anime-planet.com/manga/be-heun"
-        },
-        {
-          "site": "Kitsu",
-          "id": "38821",
-          "url": "https://kitsu.app/manga/38821"
-        },
-        {
-          "site": "MangaUpdates",
-          "id": "5fulvbd",
-          "url": "https://www.mangaupdates.com/series/5fulvbd"
-        },
-        {
-          "site": "Original",
-          "url": "https://comic.naver.com/webtoon/list.nhn?titleId=72497"
-        }
-      ]
-    },
-    {
-      "ref": "a1d683e0-bc10-46d3-9d33-8f50b3b2b208",
-      "title": {
-        "ja-Latn": "Eden no Ori",
-        "en": "Cage of Eden",
-        "pl": "Klatka Edenu",
-        "ru": "Клетка Эдема",
-        "th": "หนีตายเกาะนรกล้านปี",
-        "ja": "エデンの檻",
-        "zh-Hans": "逃离伊甸园",
-        "zh-Hant": "逃離伊甸園"
-      },
-      "description": {
-        "en": "Akira and his classmates are traveling on a plane when it crashes onto an island inhabited by species thought to have been extinct. The situation becomes increasingly desperate as some of Akira's classmates are eaten alive, while some kill others in desperation. Now Akira and a few other survivors are trying to survive what seems to be a horrible nightmare."
-      },
-      "cover": "https://uploads.mangadex.org/covers/a1d683e0-bc10-46d3-9d33-8f50b3b2b208/0e8d7a15-b352-45cc-84c6-660c52b5f8fe.jpg",
-      "people": [
-        {
-          "name": "Yamada Yoshinobu",
-          "roles": [
-            "story",
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "name": "action"
-        },
-        {
-          "kind": "genre",
-          "name": "psychological"
-        },
-        {
-          "kind": "genre",
-          "name": "romance"
-        },
-        {
-          "kind": "theme",
-          "name": "survival"
-        },
-        {
-          "kind": "genre",
-          "name": "adventure"
-        },
-        {
-          "kind": "tag",
-          "name": "sexual violence"
-        },
-        {
-          "kind": "tag",
-          "name": "gore"
-        },
-        {
-          "kind": "genre",
-          "name": "drama"
-        },
-        {
-          "kind": "genre",
-          "name": "horror"
-        },
-        {
-          "kind": "theme",
-          "name": "supernatural"
-        },
-        {
-          "kind": "genre",
-          "name": "mystery"
-        },
-        {
-          "kind": "genre",
-          "name": "tragedy"
         },
         {
           "kind": "demographic",
@@ -1030,51 +2035,172 @@
         }
       ],
       "category": "manga",
-      "rating": "suggestive",
+      "rating": "safe",
       "status": "completed",
       "years": {
-        "start": 2008
+        "start": 2001
       },
       "original": "ja",
       "languages": [
-        "fr",
-        "vi",
-        "pt-BR",
         "es",
-        "pl",
-        "de",
+        "ro",
         "en",
-        "it"
+        "vi",
+        "hu",
+        "pt-BR",
+        "tr",
+        "ru",
+        "ca",
+        "pl",
+        "id",
+        "bg"
       ],
       "links": [
         {
           "site": "AniList",
-          "id": "42586",
-          "url": "https://anilist.co/manga/42586"
-        },
-        {
-          "site": "Anime-Planet",
-          "id": "cage-of-eden",
-          "url": "https://www.anime-planet.com/manga/cage-of-eden"
+          "id": "30012",
+          "url": "https://anilist.co/manga/30012"
         },
         {
           "site": "Kitsu",
-          "id": "22939",
-          "url": "https://kitsu.app/manga/22939"
+          "id": "37",
+          "url": "https://kitsu.app/manga/37"
         },
         {
           "site": "MangaUpdates",
-          "id": "ljiws7j",
-          "url": "https://www.mangaupdates.com/series/ljiws7j"
+          "id": "wm47jwz",
+          "url": "https://www.mangaupdates.com/series/wm47jwz"
         },
         {
           "site": "MyAnimeList",
-          "id": "12586",
-          "url": "https://myanimelist.net/manga/12586"
+          "id": "12",
+          "url": "https://myanimelist.net/manga/12"
+        }
+      ],
+      "related": [
+        {
+          "ref": "0033cf32-ed14-41fc-9aba-a2bb5946f310",
+          "relation": "other"
         },
         {
-          "site": "Official English",
-          "url": "https://kodansha.us/series/cage-of-eden/"
+          "ref": "05ed3aeb-8b77-4e54-8cd7-8cf09df1beea",
+          "relation": "other"
+        },
+        {
+          "ref": "069aa1d6-1bc6-48dd-adab-e15deee079f6",
+          "relation": "other"
+        },
+        {
+          "ref": "06a37094-b3ba-4f25-bf2b-54c9751e0e91",
+          "relation": "other"
+        },
+        {
+          "ref": "154fe5e3-461b-4269-8754-fbb2be606c7c",
+          "relation": "other"
+        },
+        {
+          "ref": "178a9d6f-e1ec-4036-9797-1da8eb67175e",
+          "relation": "other"
+        },
+        {
+          "ref": "1facd87b-b2d3-4e99-919e-a3aeddfb227c",
+          "relation": "other"
+        },
+        {
+          "ref": "22b66a68-10be-41a2-8fa5-a2a51388df73",
+          "relation": "other"
+        },
+        {
+          "ref": "27878f80-07a8-4155-8d2a-8f1a505f4b73",
+          "relation": "other"
+        },
+        {
+          "ref": "2ab11b28-0203-47cc-8a78-1edf6bd5a3ae",
+          "relation": "other"
+        },
+        {
+          "ref": "318e97f3-992c-4119-86a3-2e7bdabdeba4",
+          "relation": "other"
+        },
+        {
+          "ref": "33a16488-eae0-4889-9538-790c7a7b7b45",
+          "relation": "other"
+        },
+        {
+          "ref": "33d139db-83bb-4270-8517-9358a5582203",
+          "relation": "other"
+        },
+        {
+          "ref": "48910afe-3676-4a64-93c1-066b2cce4aa2",
+          "relation": "other"
+        },
+        {
+          "ref": "65e8e0bb-2f5e-4818-888f-5f49d97379e9",
+          "relation": "other"
+        },
+        {
+          "ref": "6ae732ea-0933-4502-8410-16a8133a23d0",
+          "relation": "other"
+        },
+        {
+          "ref": "701bf046-1528-47ab-8d50-a07cdd3eae8e",
+          "relation": "other"
+        },
+        {
+          "ref": "79f6f0a2-b7e9-4fe9-be94-d22a55d6a6dc",
+          "relation": "other"
+        },
+        {
+          "ref": "8f8c4f0e-93f5-433e-ba13-017746b485ec",
+          "relation": "other"
+        },
+        {
+          "ref": "90655775-77b2-49b1-b711-cb1377c2e2a1",
+          "relation": "other"
+        },
+        {
+          "ref": "951a501a-d527-4e36-b280-e96e5e11218f",
+          "relation": "other"
+        },
+        {
+          "ref": "9ff4548d-6e60-4cec-b85d-1f772131d9c1",
+          "relation": "other"
+        },
+        {
+          "ref": "a460ab18-22c1-47eb-a08a-9ee85fe37ec8",
+          "relation": "other"
+        },
+        {
+          "ref": "ae899d60-2703-4f72-86a2-a6b962bd4826",
+          "relation": "sequel"
+        },
+        {
+          "ref": "af1268b3-50e7-4eb9-b07c-e6cf766852ed",
+          "relation": "other"
+        },
+        {
+          "ref": "cd275293-86e7-451a-aff4-04ff70363a93",
+          "relation": "other"
+        },
+        {
+          "ref": "d02cd305-b816-415b-86d4-f7b986cba33d",
+          "relation": "other"
+        },
+        {
+          "ref": "d152f030-187b-4cd4-a712-a8fe3988a1c7",
+          "relation": "other"
+        },
+        {
+          "ref": "df5287d9-dc88-4c2a-8c8e-514bda98b24a",
+          "relation": "other"
+        },
+        {
+          "ref": "e132e624-bb6f-4aea-88f6-5c0e25396e3f",
+          "relation": "other"
+        },
+        {
+          "ref": "ee2ae2c9-c04d-47c5-b0eb-7c0dec24ed9e",
+          "relation": "other"
         }
       ]
     },
@@ -1183,6 +2309,846 @@
           "site": "MyAnimeList",
           "id": "23058",
           "url": "https://myanimelist.net/manga/23058"
+        }
+      ]
+    },
+    {
+      "ref": "a1c7c817-4e59-43b7-9365-09675a149a6f",
+      "title": {
+        "ja-Latn": "One Piece",
+        "ja": "ワンピース",
+        "uk": "Ван Піс",
+        "ru": "One Piece. Большой куш",
+        "fa": "وان پیس",
+        "hi": "वन पीस",
+        "bn": "ওয়ান পিস",
+        "ne": "वान पिस",
+        "ta": "ஒன் பீஸ்",
+        "th": "วันพีซ",
+        "mn": "Уан Пийс",
+        "kk": "Уан Пис",
+        "he": "וואן פיס",
+        "ar": "ون بيس",
+        "zh-Hans": "海贼王",
+        "zh-Hant": "海賊王",
+        "my": "ဝမ်းပိစ်",
+        "vi": "Đảo Hải Tặc",
+        "ms": "Budak Getah",
+        "ko": "원피스",
+        "te": "వన్ పీస్",
+        "be": "Ўан Піс",
+        "en": "One Piece",
+        "ur": "ون پیس"
+      },
+      "altTitles": [
+        {
+          "lang": "ru",
+          "text": "Ван Пис"
+        },
+        {
+          "lang": "ne",
+          "text": "वान पीस"
+        },
+        {
+          "lang": "kk",
+          "text": "One Piece. Батпан құйрық"
+        },
+        {
+          "lang": "kk",
+          "text": "Бір бөлік"
+        },
+        {
+          "lang": "ar",
+          "text": "قطعة واحدة"
+        },
+        {
+          "lang": "zh-Hans",
+          "text": "海盗路飞"
+        },
+        {
+          "lang": "zh-Hans",
+          "text": "航海王"
+        },
+        {
+          "lang": "vi",
+          "text": "Vua Hải Tặc"
+        },
+        {
+          "lang": "be",
+          "text": "Ўанпіс"
+        },
+        {
+          "lang": "be",
+          "text": "Ўан-Піс"
+        }
+      ],
+      "description": {
+        "en": "From Viz:\nAs a child, Monkey D. Luffy was inspired to become a pirate by listening to the tales of \"Red-Haired\" Shanks. But his life changed when Luffy accidentally ate the Gum-Gum Devil Fruit and gained the power to stretch like rubber at the cost of never being able to swim again. Years later, still vowing to become the king of the pirates, Luffy sets out on his adventure one guy alone in a rowboat, in search of the legendary \"One Piece,\" said to be the greatest treasure in the world.\n\nThe best-selling manga in history and tied with Superman for the best-selling comics in history.\n\nNote:\nBecause a takedown notice was sent to MangaDex from the owners of this series, English fan translations of One Piece are unable to be posted at this time. The series can be read in its entirety at the official Shonen Jump website, with the first and latest three chapters available at any time and the rest accessible with a Shonen Jump membership (which costs about $2 a month and can be accessed via a VPN if you are outside the US). The three most recent chapters can also be read on MangaPlus for free by clicking the chapter links below.\n\n- The Best-Selling Manga in History\n- Won the 41st Japan Cartoonists Association Award Grand Prize alongside Neko Darake in 2012\n- Received the Kumamoto Prefecture Honorary Prize in 2018",
+        "es": "Hace veintidós años, el legendario pirata, Gold D. Roger fue ejecutado. Sus últimas palabras fueron que su tesoro conocido como \"One Piece\" estaba escondido en algún lugar dentro del vasto océano conocido como Grand Line. Esto dio inicio a la Era de los Piratas. Ahora, Monkey D. Luffy, un joven que, inspirado por su ídolo de la infancia emprende su viaje buscando el One Piece y convertirse en el Rey de los Piratas.",
+        "ru": "Последние слова, произнесённые Королем Пиратов Гол Д. Роджером перед казнью, вдохновили многих выйти в море: «Мои сокровища? Я завещаю их тому, кто сможет их найти. Ищите! Я все оставил в одном месте!». Лишённые сна и покоя люди ринулись на Гранд Лайн, самое опасное место в мире. Так началась великая эра пиратов… Но с каждым годом романтиков становилось все меньше, их постепенно вытесняли прагматичные пираты-разбойники, которым награбленное добро было куда ближе, чем какие-то «никчёмные мечты». Но вот, одним прекрасным днем, семнадцатилетний Монки Д. Луффи исполнил заветную мечту детства - отправился в море. Его цель — ни много, ни мало стать новым Королём Пиратов. За достаточно короткий срок юному капитану удаётся собрать команду, состоящую из не менее амбициозных искателей приключений. И пусть ими движут совершенно разные устремления, главное, этим ребятам важны не столько деньги и слава, сколько куда более ценное – принципы и верность друзьям. И ещё – служение Мечте. Что же, пока по Гранд Лайн плавают такие люди, Великая Эра Пиратов всегда будет с нами!",
+        "uk": "Король піратів Ґолд Роджер буде страчений Світовим урядом. Прямо перед смертю він підтвердив існування великого скарбу «Ван Піс», який знаходиться десь на величезному морі Ґранд Лайн. Як тільки Роджер сказав, що будь-хто гідний досягти Ван Пісу може забрати його собі, його стратили, і почалася Велика ера піратів.\n\nДвадцять два роки потому, молодий хлопець на ім’я Монкі Д. Луффі готовий почати свою пригоду по пошуку Ван Пісу та здобуванню титулу Короля піратів. Маючи при собі солом’яну шапку, невеличкий човен та еластичне тіло, він вирушає у неймовірну подорож, щоб зібрати собі команду та хороший корабель, який зможе пронести їх через весь Ґранд Лайн, щоб стати найвеличнішими в усіх морях.",
+        "es-419": "Hace veintidós años, el legendario pirata, Gold D. Roger fue ejecutado. Sus últimas palabras fueron que su tesoro conocido como \"One Piece\" estaba escondido en algún lugar dentro del vasto océano conocido como Grand Line. Esto dio inicio a la Era de los Piratas. Ahora, Monkey D. Luffy, un joven que, inspirado por su ídolo de la infancia emprende su viaje buscando el One Piece y convertirse en el Rey de los Piratas.",
+        "pt-BR": "One Piece começa quando Gol D. Roger, o Rei Dos Piratas que possuiu tudo nesse mundo, antes de ser executado, diz que escondeu o seu tesouro em algum lugar da Grand Line, um oceano extremamente perigoso. Desde então muitos piratas se aventuram pela Grand Line para tentar encontrar o tesouro chamado One Piece. Um deles é Monkey D. Luffy, o garoto que, acidentalmente, comeu uma das Akuma No Mi, a Gomu Gomu No Mi (Fruta da Borracha), e agora ele pode esticar seu corpo como se fosse uma borracha. A jornada dele começa atrás de companheiros e um barco, que ele vai conseguindo pouco a pouco, pois tem um objetivo: Ser o Rei Dos Piratas!!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/a1c7c817-4e59-43b7-9365-09675a149a6f/5d86f87d-c96b-492b-a184-1aa775b3a1a3.jpg",
+      "people": [
+        {
+          "name": "Oda Eiichirou (尾田栄一郎)",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 1997
+      },
+      "original": "ja",
+      "languages": [
+        "ca",
+        "el",
+        "pt-BR",
+        "vi",
+        "es",
+        "uk",
+        "ru",
+        "ar",
+        "de",
+        "es-419",
+        "en",
+        "it",
+        "ro",
+        "he",
+        "pl",
+        "fr",
+        "tr",
+        "id",
+        "hi",
+        "th",
+        "bg",
+        "mn",
+        "eu",
+        "cs"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "30013",
+          "url": "https://anilist.co/manga/30013"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "one-piece",
+          "url": "https://www.anime-planet.com/manga/one-piece"
+        },
+        {
+          "site": "Kitsu",
+          "id": "one-piece",
+          "url": "https://kitsu.app/manga/one-piece"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "pb8uwds",
+          "url": "https://www.mangaupdates.com/series/pb8uwds"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B07CKFRZGW"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2439974"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/145222/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "13",
+          "url": "https://myanimelist.net/manga/13"
+        },
+        {
+          "site": "Original",
+          "url": "https://shonenjumpplus.com/episode/10833519556325021794"
+        },
+        {
+          "site": "Official English",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100020"
+        }
+      ],
+      "related": [
+        {
+          "ref": "00538a07-ca8f-4b45-a913-932da57b3edc",
+          "relation": "other"
+        },
+        {
+          "ref": "064cbe11-3f80-4ba1-b6a5-6f3e3d8fe3e0",
+          "relation": "other"
+        },
+        {
+          "ref": "077c2ea6-864e-4064-b83d-976b060c5a7d",
+          "relation": "other"
+        },
+        {
+          "ref": "0cb42e24-2aba-4681-be4c-d2f0073fbc99",
+          "relation": "other"
+        },
+        {
+          "ref": "0eac77f3-de44-4185-94c4-3b3b06c6e86e",
+          "relation": "other"
+        },
+        {
+          "ref": "10f0cbf6-eb3a-43d0-8a8d-8b9c1a2604af",
+          "relation": "other"
+        },
+        {
+          "ref": "11d5210f-412c-4654-b479-5f457404589c",
+          "relation": "other"
+        },
+        {
+          "ref": "13596834-6c99-4e61-a001-edfbaebe9dc5",
+          "relation": "other"
+        },
+        {
+          "ref": "17534d03-859c-47f2-8f36-0f11f8199ee5",
+          "relation": "other"
+        },
+        {
+          "ref": "177e8c50-e0d7-4960-af18-470ec925f356",
+          "relation": "other"
+        },
+        {
+          "ref": "1c6f277b-d8d4-48ef-a492-87daaef9bd41",
+          "relation": "other"
+        },
+        {
+          "ref": "2cddb9f7-8b27-4116-b0cb-1283306a7144",
+          "relation": "other"
+        },
+        {
+          "ref": "3e80185a-416e-496f-94a3-423efec8cd50",
+          "relation": "other"
+        },
+        {
+          "ref": "3fed8e2c-e44d-4c16-b3b0-2e79b0505e02",
+          "relation": "other"
+        },
+        {
+          "ref": "41a6670c-2eb9-4d15-b41a-c7153e3e5625",
+          "relation": "other"
+        },
+        {
+          "ref": "43ee1d1a-0885-421b-9a30-7aa184a9dc15",
+          "relation": "other"
+        },
+        {
+          "ref": "470ac1ec-c3dd-4dc2-9e5d-0104600ed1a5",
+          "relation": "other"
+        },
+        {
+          "ref": "487f1f04-75f3-4a2e-a4af-76e615e32585",
+          "relation": "other"
+        },
+        {
+          "ref": "4f3f6c04-4a55-42a0-a6da-23b4362f9bfd",
+          "relation": "other"
+        },
+        {
+          "ref": "51e9d8b6-72e7-4202-84a2-5d2dfe107057",
+          "relation": "other"
+        },
+        {
+          "ref": "555d06d1-e3d7-4c77-922a-5cb893e19611",
+          "relation": "other"
+        },
+        {
+          "ref": "5790818b-3088-429b-8dc9-26344d06226b",
+          "relation": "other"
+        },
+        {
+          "ref": "5798b983-2cf3-4858-82aa-51de8e642ecf",
+          "relation": "other"
+        },
+        {
+          "ref": "593ba05f-b575-4bfe-9534-d8562c87f490",
+          "relation": "other"
+        },
+        {
+          "ref": "5d5eab11-c930-4d2f-a669-d9108b4ac7a0",
+          "relation": "other"
+        },
+        {
+          "ref": "65f2e1a9-9a34-4123-a080-b3f34746e4a8",
+          "relation": "other"
+        },
+        {
+          "ref": "6755aa01-76e2-4e33-b21b-cf9b80165de8",
+          "relation": "other"
+        },
+        {
+          "ref": "6c5c45c9-6b7a-472f-ae19-2b8c4e468049",
+          "relation": "prequel"
+        },
+        {
+          "ref": "6c6236b0-0fd7-4926-8a1a-cc346a6627e3",
+          "relation": "other"
+        },
+        {
+          "ref": "6db2750d-dd46-4f1b-b607-8700a7536e1e",
+          "relation": "other"
+        },
+        {
+          "ref": "70d0fcee-a0ae-400b-ba61-431a1e5a4bb3",
+          "relation": "other"
+        },
+        {
+          "ref": "74412a83-fd35-4814-b684-49bbb1643fa9",
+          "relation": "other"
+        },
+        {
+          "ref": "77b55397-d621-462f-8c04-1f450b83fc0d",
+          "relation": "other"
+        },
+        {
+          "ref": "799ca99d-9820-49e5-ac88-bfe31e2803f5",
+          "relation": "other"
+        },
+        {
+          "ref": "7bd37661-c0b1-4166-87c1-7e633adb55ac",
+          "relation": "other"
+        },
+        {
+          "ref": "7d34c0b9-c3ed-44a5-8723-6a15cccf2266",
+          "relation": "other"
+        },
+        {
+          "ref": "80970c99-a289-4e10-9dcc-33489a6fba0d",
+          "relation": "other"
+        },
+        {
+          "ref": "81985e43-5363-44cc-b709-828599da5012",
+          "relation": "other"
+        },
+        {
+          "ref": "826b1ca7-86c7-4d5f-8d20-b0c334bff310",
+          "relation": "other"
+        },
+        {
+          "ref": "8c6ef855-b506-431b-8a69-a254bbea46cd",
+          "relation": "other"
+        },
+        {
+          "ref": "8e159ba5-56fe-4680-ae9a-4aa9504902f3",
+          "relation": "other"
+        },
+        {
+          "ref": "8ee0dcd7-a898-49e6-b083-7aa42ebe1bb0",
+          "relation": "other"
+        },
+        {
+          "ref": "8f8c4f0e-93f5-433e-ba13-017746b485ec",
+          "relation": "other"
+        },
+        {
+          "ref": "8fe239cd-668a-428d-8735-ad85aa486ed5",
+          "relation": "other"
+        },
+        {
+          "ref": "9154c1da-feef-49d1-b903-e07531a005f2",
+          "relation": "other"
+        },
+        {
+          "ref": "9175d86a-0646-41df-9ed7-97b8a36429ca",
+          "relation": "other"
+        },
+        {
+          "ref": "9b33e6ab-2970-426a-b749-e10d5271fe51",
+          "relation": "other"
+        },
+        {
+          "ref": "a0b49136-9f4d-46d4-b5dd-d5393e015009",
+          "relation": "other"
+        },
+        {
+          "ref": "a14176d9-9832-43d2-b98a-f16fa4e82021",
+          "relation": "other"
+        },
+        {
+          "ref": "a2c1d849-af05-4bbc-b2a7-866ebb10331f",
+          "relation": "other"
+        },
+        {
+          "ref": "a5ab3b40-3fc0-40f4-9b45-afb14f90325f",
+          "relation": "other"
+        },
+        {
+          "ref": "a6ebb201-97e2-4b96-b6b9-46b9ec0d354e",
+          "relation": "other"
+        },
+        {
+          "ref": "aab94c3a-34b4-4051-84ff-7ba9cbab0da8",
+          "relation": "other"
+        },
+        {
+          "ref": "ab9fe9e8-e065-4ab4-a48c-252fe3678789",
+          "relation": "other"
+        },
+        {
+          "ref": "b19e23fa-f03e-4698-b5bd-b42cab873d29",
+          "relation": "other"
+        },
+        {
+          "ref": "b6c6aeea-a2c8-427b-9458-a39fab2a3ae2",
+          "relation": "other"
+        },
+        {
+          "ref": "b70113a5-32a3-44e8-a28f-0e88392808ba",
+          "relation": "other"
+        },
+        {
+          "ref": "b70113a5-32a3-44e8-a28f-0e88392808ba",
+          "relation": "other"
+        },
+        {
+          "ref": "b809433a-ab87-4dea-844e-75facdd6e731",
+          "relation": "other"
+        },
+        {
+          "ref": "b8574838-2a52-4bc9-988a-7fb1ed2cc81b",
+          "relation": "other"
+        },
+        {
+          "ref": "b97d2f75-eef7-4476-b1a6-1264effe21c2",
+          "relation": "other"
+        },
+        {
+          "ref": "bb57f9b9-a5d3-4491-a1e4-042611212753",
+          "relation": "other"
+        },
+        {
+          "ref": "c2e76d62-702b-4a8e-a4d0-c7cecd45b8ea",
+          "relation": "other"
+        },
+        {
+          "ref": "c60563d3-15b7-42c2-a0f2-e130b106d7aa",
+          "relation": "other"
+        },
+        {
+          "ref": "c8628320-8d79-4925-82bc-762b2237464d",
+          "relation": "other"
+        },
+        {
+          "ref": "c9ab9a2a-415e-47d8-bc03-0268ee46a57e",
+          "relation": "other"
+        },
+        {
+          "ref": "ca04d204-875f-48bb-8eec-622b7ecd5cfa",
+          "relation": "other"
+        },
+        {
+          "ref": "cc76b063-dc2f-446f-b3eb-be3b56c1b8d6",
+          "relation": "other"
+        },
+        {
+          "ref": "d3ee87c2-40d5-4ab7-9167-430eb83d3710",
+          "relation": "other"
+        },
+        {
+          "ref": "d521d5e5-8cb2-4006-85cc-4f8f19a02fb8",
+          "relation": "other"
+        },
+        {
+          "ref": "d6422b61-76f0-4935-b0d0-84faaf7a63ef",
+          "relation": "other"
+        },
+        {
+          "ref": "d9d2e606-ca85-47a0-a288-04db5dc48432",
+          "relation": "other"
+        },
+        {
+          "ref": "da7f638f-8f76-402b-a0a9-75539c085436",
+          "relation": "other"
+        },
+        {
+          "ref": "db826054-0c1d-4a88-b70e-a65ce5970403",
+          "relation": "other"
+        },
+        {
+          "ref": "dc68edde-1497-4d59-940a-dd3170f752bf",
+          "relation": "other"
+        },
+        {
+          "ref": "f1abab1f-1282-4561-94f6-66d078a79e54",
+          "relation": "other"
+        },
+        {
+          "ref": "f1b82cf6-86f7-4639-aaa6-0f75bbeca0c0",
+          "relation": "other"
+        },
+        {
+          "ref": "f4ae29d1-8f3c-4ab2-af1d-a416337fafc3",
+          "relation": "other"
+        },
+        {
+          "ref": "f71e01a5-3f81-48b9-8fc6-4960878101fa",
+          "relation": "other"
+        },
+        {
+          "ref": "fa3211cf-e8c7-48c4-8d61-68680bdcf447",
+          "relation": "other"
+        },
+        {
+          "ref": "fc4eccf5-5fe6-49de-b12c-4124fcea4e16",
+          "relation": "other"
+        },
+        {
+          "ref": "fcb5111f-be88-4f5a-b456-22135f3eda49",
+          "relation": "prequel"
+        },
+        {
+          "ref": "fcb5111f-be88-4f5a-b456-22135f3eda49",
+          "relation": "other"
+        },
+        {
+          "ref": "fcffdecb-2324-481a-9f41-960dec67e02f",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "165e727a-ba50-47a7-90e3-8c187208550f",
+      "title": {
+        "en": "Crepuscule",
+        "tr": "Alacakaranlık",
+        "pl": "Zmierzch",
+        "ru": "Сумерки",
+        "ja": "黎明",
+        "ko": "크리퍼스큘"
+      },
+      "description": {
+        "en": "Lark is different from the rest of the kids. He has red eyes, just like Vampires do, and he is bullied by the other kids for it. One day he meets Setz, a kid who also has red eyes and is the only one that doesn't call him a monster or bully him. Eventually they become friends, but when Lark finds out he may have to return to the orphanage, Setz decides he does not want to lose his friend and invites him to his home… The world of the Vampires.\n\nNote: This project began as an amateur manhwa on Naver, but became popular enough that Naver chose to turn it into a professional work. The author and artist changed their pen names and restarted the series from the beginning, redesigning the artwork and part of the storyline in the process."
+      },
+      "cover": "https://uploads.mangadex.org/covers/165e727a-ba50-47a7-90e3-8c187208550f/e8302315-9fd6-420c-9c0a-888cac7db7f8.jpg",
+      "people": [
+        {
+          "name": "Mirchi",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "muchi",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "ghosts"
+        },
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "zombies"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "vampires"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        }
+      ],
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2011
+      },
+      "original": "ko",
+      "languages": [
+        "es-419",
+        "en",
+        "fr",
+        "pt-BR",
+        "pl"
+      ],
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "75771",
+          "url": "https://anilist.co/manga/75771"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "crepuscule-yamchi",
+          "url": "https://www.anime-planet.com/manga/crepuscule-yamchi"
+        },
+        {
+          "site": "Kitsu",
+          "id": "1571",
+          "url": "https://kitsu.app/manga/1571"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "uqc72mg",
+          "url": "https://www.mangaupdates.com/series/uqc72mg"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "45771",
+          "url": "https://myanimelist.net/manga/45771"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic.naver.com/webtoon/list?titleId=297795"
+        }
+      ],
+      "related": [
+        {
+          "ref": "d58463a1-265c-4a70-97ed-adaf3d361bbb",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "d8adcc66-b2a3-4c0c-a8b4-c6f2f0538b90",
+      "title": {
+        "ja-Latn": "Azumanga Daioh",
+        "ru": "Адзуманга Дайо",
+        "th": "อาสึมังกะไดโอ",
+        "ja": "あずまんが大王",
+        "zh-Hans": "笑园漫画大王",
+        "zh-Hant": "笑園漫畫大王",
+        "ko": "아즈망가 대왕",
+        "en": "Azumanga Daioh",
+        "ar": "ازومانغا دايوه"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Kiyohiko Azuma's Manga for Dengeki Daioh"
+        }
+      ],
+      "description": {
+        "en": "It's not manga, it's Azumanga! − smart, fun, and totally addictive. Created by the iconoclastic Kiyohiko Azuma, Azumanga Daioh is strongly character driven, taking the reader through the daily tribulations of Miss Kurosawa, Miss Yukari, the wild Tomo, hair-triggered Yomi, ditzy Osaka, brash Kagura, cute Chiyo-chan, and athletic (but girly) Sakaki.\n\nOfficial Release:\n- Indonesian release by Elex Media",
+        "pt-BR": "Não é mangá, é \"Azumangá\"! - curto, engraçado e totalmente viciante. Criado pelo irreverente Kiyohiko Azuma, Azumanga Daioh possui personagens muito marcantes e conduz o leitor através das tribulações diárias da Professora Kurosawa, Professora Yukari, da selvagem Tomo, da cabeça quente Yomi, da desligada Osaka, da impetuosa Kagura, da irresistível Chiyo-chan, e da atlética (mas feminina) Sakaki."
+      },
+      "cover": "https://uploads.mangadex.org/covers/d8adcc66-b2a3-4c0c-a8b4-c6f2f0538b90/dad85ed0-fd62-4dd4-bc34-fac4467f99af.jpg",
+      "people": [
+        {
+          "name": "Azuma Kiyohiko",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "theme",
+          "name": "animals"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "format",
+          "name": "4-koma"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 1999
+      },
+      "original": "ja",
+      "languages": [
+        "vi",
+        "en",
+        "pl",
+        "pt-BR",
+        "zh-Hant",
+        "es-419"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "30085",
+          "url": "https://anilist.co/manga/30085"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "azumanga-daioh",
+          "url": "https://www.anime-planet.com/manga/azumanga-daioh"
+        },
+        {
+          "site": "Kitsu",
+          "id": "224",
+          "url": "https://kitsu.app/manga/224"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "oaxck6a",
+          "url": "https://www.mangaupdates.com/series/oaxck6a"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0DZWYPSND"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "85",
+          "url": "https://myanimelist.net/manga/85"
+        },
+        {
+          "site": "Official English",
+          "url": "https://yenpress.com/series/azumanga-daioh"
+        }
+      ],
+      "related": [
+        {
+          "ref": "107be290-6a4b-4974-a9c5-3761a2514823",
+          "relation": "other"
+        },
+        {
+          "ref": "58be6aa6-06cb-4ca5-bd20-f1392ce451fb",
+          "relation": "other"
+        },
+        {
+          "ref": "6df9969e-317f-46ff-86a9-6ff8664f568c",
+          "relation": "other"
+        },
+        {
+          "ref": "79424f8b-0ead-4394-9033-24c25f709248",
+          "relation": "other"
+        },
+        {
+          "ref": "89b31542-13f4-489a-b46a-afd2303b311d",
+          "relation": "other"
+        },
+        {
+          "ref": "a7b370a7-be03-49c2-a4d4-7f4b7bce4c7b",
+          "relation": "other"
+        },
+        {
+          "ref": "fb08f555-5963-4b90-a411-8dbe13b1d113",
+          "relation": "other"
         }
       ]
     },
@@ -1350,22 +3316,31 @@
       ]
     },
     {
-      "ref": "f433659f-3f20-4017-b4da-c9da4b18ffe9",
+      "ref": "881fccb1-e60c-4c82-b64c-28f709545174",
       "title": {
-        "en": "Genpei Tenshou Emaki Azamaru",
-        "ja-Latn": "Azamaru",
-        "ru": "Азамару",
-        "ja": "源平天照絵巻痣丸"
+        "en": "Medaka Box",
+        "ja": "めだかボックス",
+        "zh-Hans": "最强会长黑神",
+        "zh-Hant": "最強學生會長",
+        "ru": "Ящик Медаки",
+        "tr": "Medaka Kutusu"
       },
       "description": {
-        "en": "1185. After a very bloody war, two heroes, moreover enemies, are reincarnated in order to continue their eternal fight. Who will be the winner: Benkei, the soldier-monk, or Yoshitsune, the dethroned brother of the current shogun? The only spectator of this confrontation is the young girl Tomoe."
+        "en": "Kurokami Medaka, a first year, is elected as Student Council President, and the first thing she does is establish a suggestion box. Since she was just elected as Student Council President, she's holding all the Student Council's responsibilities, and wearing their armbands. So, she asks her childhood friend Hitoyoshi Zenkichi, for help.",
+        "ja": "箱庭学園内に設置された目安箱は、24時間365日、生徒の誰もが、どんな悩みでも投書できる、通称“めだかボックス”！生徒達のあらゆる悩みを解決する為に完全生徒会長・黒神めだかの奮闘の日々が始まった！！",
+        "ru": "Куроками Медака - первокурсница, избранная в качестве Президента школьного совета. Первая вещь, которую она сделала - установила ящик предложений. Через этот ящик учащиеся подают анонимные заявки с различного рода просьбами школьному совету, состоящему пока что из одного единственного человека, из Медаки Куроками. В связи с этим, она просит Хитоеши Дзенкичи, своего друга детства, помочь ей в этом нелегком деле. История начинается."
       },
-      "cover": "https://uploads.mangadex.org/covers/f433659f-3f20-4017-b4da-c9da4b18ffe9/69cddb80-25a3-43fd-a2b3-1294991fb4c9.jpg",
+      "cover": "https://uploads.mangadex.org/covers/881fccb1-e60c-4c82-b64c-28f709545174/c96edaea-9a9b-40d4-823e-16a90cb06109.jpg",
       "people": [
         {
-          "name": "Tamaki Ippei",
+          "name": "NISIOISIN",
           "roles": [
-            "story",
+            "story"
+          ]
+        },
+        {
+          "name": "Akatsuki Akira",
+          "roles": [
             "art"
           ]
         }
@@ -1373,15 +3348,31 @@
       "tags": [
         {
           "kind": "genre",
-          "name": "historical"
-        },
-        {
-          "kind": "genre",
           "name": "action"
         },
         {
           "kind": "genre",
-          "name": "romance"
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "martial arts"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
         },
         {
           "kind": "theme",
@@ -1389,97 +3380,7 @@
         },
         {
           "kind": "demographic",
-          "name": "seinen"
-        }
-      ],
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2003
-      },
-      "original": "ja",
-      "languages": [
-        "en"
-      ],
-      "links": [
-        {
-          "site": "AniList",
-          "id": "37999",
-          "url": "https://anilist.co/manga/37999"
-        },
-        {
-          "site": "Anime-Planet",
-          "id": "genpei-tenshou-emaki-azamaru",
-          "url": "https://www.anime-planet.com/manga/genpei-tenshou-emaki-azamaru"
-        },
-        {
-          "site": "Kitsu",
-          "id": "16344",
-          "url": "https://kitsu.app/manga/16344"
-        },
-        {
-          "site": "MangaUpdates",
-          "id": "yehw80e",
-          "url": "https://www.mangaupdates.com/series/yehw80e"
-        },
-        {
-          "site": "MyAnimeList",
-          "id": "7999",
-          "url": "https://myanimelist.net/manga/7999"
-        }
-      ]
-    },
-    {
-      "ref": "d7ad7bb1-85c0-4077-b839-42a57657a155",
-      "title": {
-        "en": "Zennou no Noa - The World of Lost Memories",
-        "ja": "全能のノア",
-        "ja-Latn": "Zennou no Noa",
-        "it": "Amnesiac Kid'z",
-        "fr": "Amnesia Kids",
-        "ru": "Всемогущий Ноа: Мир без воспоминаний",
-        "uk": "Всемогутній Ноа: Світ загублених спогадів",
-        "zh-Hans": "全能的诺亚",
-        "zh-Hant": "全能的諾亞",
-        "id": "Noah The Almighty"
-      },
-      "altTitles": [
-        {
-          "lang": "ja",
-          "text": "AMNESIAC KID'z"
-        }
-      ],
-      "description": {
-        "en": "In the year 2038, a white light descended on the center of Tokyo and stole the memories of over one million people. The cause of this horrible incident was not determined, and no cure was to be found. The government formed a separate city beneath Tokyo to house and care for the victims of the incident and branded them as \"KIDz.\" Regardless of their age, they truly are like children, and they must be retaught everything they once knew. Noa Ikurumi, who lives in this isolated society, is just taking one day at a time and dreaming of finally being allowed to go back out into the world. But Noa's life will once again change drastically on the day that he is taken hostage by a terrorist with some surprising information about his identity...",
-        "pt-BR": "No ano de 2038, uma luz branca veio do céu para o centro de Tóquio e roubou as memórias de mais de um milhão de pessoas. As causas deste terrível acontecimento não foram determinadas, e nenhuma cura foi encontrada. O governo criou uma cidade abaixo de Tóquio para servir de moradia para as vítimas do incidente, chamadas de \"KIDz\". Noa Ikurumi, um gênio que vive nesta cidade isolada, sonha em um dia recuperar suas memórias e voltar para a superfície. Mas a vida de Noa muda quando ele é tomado como refém por um terrorista e descobre informações surpreendentes sobre seu passado."
-      },
-      "cover": "https://uploads.mangadex.org/covers/d7ad7bb1-85c0-4077-b839-42a57657a155/8800772c-f575-4bbf-a21b-83fb3926835b.jpg",
-      "people": [
-        {
-          "name": "Ono Youichirou",
-          "roles": [
-            "story",
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "name": "psychological"
-        },
-        {
-          "kind": "genre",
-          "name": "romance"
-        },
-        {
-          "kind": "theme",
-          "name": "school life"
-        },
-        {
-          "kind": "demographic",
-          "name": "seinen"
+          "name": "shounen"
         }
       ],
       "category": "manga",
@@ -1490,61 +3391,66 @@
       },
       "original": "ja",
       "languages": [
+        "es",
+        "es-419",
+        "pt-BR",
         "pl",
         "en",
-        "it",
-        "uk",
-        "pt-BR"
+        "de",
+        "vi",
+        "ru"
       ],
       "links": [
         {
           "site": "AniList",
-          "id": "50597",
-          "url": "https://anilist.co/manga/50597"
+          "id": "43949",
+          "url": "https://anilist.co/manga/43949"
         },
         {
           "site": "Anime-Planet",
-          "id": "zennou-no-noa-the-world-of-lostmemories",
-          "url": "https://www.anime-planet.com/manga/zennou-no-noa-the-world-of-lostmemories"
+          "id": "medaka-box",
+          "url": "https://www.anime-planet.com/manga/medaka-box"
         },
         {
           "site": "Kitsu",
-          "id": "9598",
-          "url": "https://kitsu.app/manga/9598"
+          "id": "24594",
+          "url": "https://kitsu.app/manga/24594"
         },
         {
           "site": "MangaUpdates",
-          "id": "vt0az0g",
-          "url": "https://www.mangaupdates.com/series/vt0az0g"
+          "id": "e9d5yw6",
+          "url": "https://www.mangaupdates.com/series/e9d5yw6"
         },
         {
           "site": "MyAnimeList",
-          "id": "20597",
-          "url": "https://myanimelist.net/manga/20597"
+          "id": "13949",
+          "url": "https://myanimelist.net/manga/13949"
+        }
+      ],
+      "related": [
+        {
+          "ref": "47ccd2e7-a6cc-4166-a97f-6a702745a6e0",
+          "relation": "other"
+        },
+        {
+          "ref": "7be1f4cf-2042-4b9b-9bfc-bdc609d52201",
+          "relation": "other"
         }
       ]
     },
     {
-      "ref": "cc70ba46-e0d4-4240-98ba-adb86c82ff6b",
+      "ref": "4dc41e2f-1917-4bce-98e0-771b6c89c2e5",
       "title": {
-        "ja-Latn": "Break Blade",
-        "en": "Broken Blade",
-        "es": "Espada Rota",
-        "ja": "ブレイクブレイド",
-        "zh-Hant": "破刃之劍",
-        "ru": "Сломанный меч",
-        "pt-BR": "Break Blade",
-        "vi": "Kiếm gãy"
+        "en": "Teen Spirit",
+        "ko": "틴 스피릿"
       },
       "description": {
-        "en": "Rygart Arrow is the only one in his world who lacks the inherent ability to power up quartz, the energy source that makes all of the machines run. Nevertheless, he’s pretty well connected. The King and Queen of his country of Krisna happen to be old college friends. But so is Zess, the guy who is leading the army of a neighboring kingdom in an attack on Krisna.\n\nHow did it comes to this? There’s little time to ponder the implications as an army in giant, mechanized battle suits attacks. Arrow just feels like he’s in the way – until he comes across a powerful, ancient mech that no one has yet to be able to figure out how to run. But his natural affinity for the suit’s operating mechanism may just turn Arrow into the most important player of all.\n\nOfficial Release:\n- Indonesian release by Elex Media",
-        "ru": "Континент Крузон. Мир, где правит \"магия\". Здесь не добывают нефть. Здесь не вырабатывают электричество. Основным ресурсом этого мира и двигателем производства стал кварц - добываемый минерал. Люди очищают совместимый кварц и создают кварцевые двигатели и ускорители, которые двигают механизмы. Всё - от движков могучих \"големов\" до поршней пневматических винтовок. У всех была эта сила - отдавать приказы кварцу. Люди называли её \"магией\". В этом мире родиться \"без магии\" равносильно неизлечимой болезни.\nРайгарт - один из немногих несчастных, у кого нет никаких способностей к магии. Но сейчас на маленькое королевство, где он живёт, надвигается война. Крупная западная держава с огромной военной мощью начала военную экспансию на соседние маленькие королевства. Теперь на её пути Крисна - родной дом Райгарта. Чтобы спасти своих друзей и родной дом от захватчиков, Райгарту придётся встретиться со своим школьным другом, Зессом, командиром штурмового отряда \"Валькирии\". Но что может беспомощный \"не маг\"?..\n\n(Source: readmanga)",
-        "pt-BR": "Tudo se passa no continente de Cruzon, onde recentemente começou uma guerra entre a nação de Atenas e o Reino de Krisna. Os robôs (mechas) são as principais armas de combate das duas regiões, independentemente do fato de alguns serem mais evoluídos do que outros. Qualquer piloto que queira assumir o comando de uma dessas poderosas máquinas deve ser capaz de manipular o quartzo à vontade.\n\nDe fato, essa característica, que parece extraordinária e até mesmo proveniente da feitiçaria, é incrivelmente comum entre os humanos, e podemos contar nos dedos aqueles que não foram dotados dessa habilidade. Rygart Arrow, o protagonista da história e amigo íntimo do Rei de Krisna (Hodr), é um deles. No entanto, é justamente essa falta de poder que o leva a assumir o comando de um dos robôs do passado, durante uma de suas raras visitas à capital do reino. Tudo indica que o antiquado - mas fabuloso! - Golem foi projetado especificamente para Rygart. Depois de tentar negar a si mesmo a possibilidade de controlar o Golem, o garoto se dará conta da responsabilidade que recaiu sobre seus ombros e da importância que sua intervenção pode ter na guerra em Cruzon."
+        "en": "Hwee Kang is in a band with all his friends and is recruited by a well-known company called JBL, because they all have the looks of a star there are high expectations. During the audition, what surprise did they give everyone and what will Hwee Kang do?\n\n* Note - Discontinued due to the death of the author."
       },
-      "cover": "https://uploads.mangadex.org/covers/cc70ba46-e0d4-4240-98ba-adb86c82ff6b/9aefd6f6-c201-4285-93a1-a6a1f0924e9b.jpg",
+      "cover": "https://uploads.mangadex.org/covers/4dc41e2f-1917-4bce-98e0-771b6c89c2e5/813ef4da-ad67-4aa5-845a-1cec3be65cc7.jpg",
       "people": [
         {
-          "name": "Yoshinaga Yunosuke",
+          "name": "Kim Jea-eun",
           "roles": [
             "story",
             "art"
@@ -1554,97 +3460,122 @@
       "tags": [
         {
           "kind": "genre",
-          "name": "action"
+          "name": "comedy"
         },
         {
           "kind": "genre",
-          "name": "romance"
+          "name": "drama"
+        }
+      ],
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "cancelled",
+      "years": {
+        "start": 2009
+      },
+      "original": "ko",
+      "languages": [
+        "en",
+        "pl"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "47851",
+          "url": "https://anilist.co/manga/47851"
         },
+        {
+          "site": "Anime-Planet",
+          "id": "teen-spirit",
+          "url": "https://www.anime-planet.com/manga/teen-spirit"
+        },
+        {
+          "site": "Kitsu",
+          "id": "5453",
+          "url": "https://kitsu.app/manga/5453"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "3mmty4f",
+          "url": "https://www.mangaupdates.com/series/3mmty4f"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "17851",
+          "url": "https://myanimelist.net/manga/17851"
+        }
+      ]
+    },
+    {
+      "ref": "ec9b9e86-7245-474e-b945-babcd8a98ea8",
+      "title": {
+        "en": "Wrong Soul",
+        "zh-Latn": "Cuo Hun",
+        "zh-Hans": "错魂"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "The Wrong Spirit"
+        }
+      ],
+      "description": {
+        "en": "A meeting on the bus to the underworld. Fate… Responsibility… To face it all or to run away?"
+      },
+      "cover": "https://uploads.mangadex.org/covers/ec9b9e86-7245-474e-b945-babcd8a98ea8/658ee918-b19a-4471-a308-8b3b08fdf590.jpg",
+      "people": [
+        {
+          "name": "TheSeatotheEast",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
         {
           "kind": "genre",
-          "name": "mecha"
-        },
-        {
-          "kind": "genre",
-          "name": "adventure"
-        },
-        {
-          "kind": "theme",
-          "name": "magic"
-        },
-        {
-          "kind": "theme",
-          "name": "military"
+          "name": "comedy"
         },
         {
           "kind": "genre",
           "name": "drama"
         },
         {
-          "kind": "genre",
-          "name": "fantasy"
-        },
-        {
-          "kind": "demographic",
-          "name": "shounen"
+          "kind": "theme",
+          "name": "supernatural"
         }
       ],
-      "category": "manga",
+      "category": "manhua",
       "rating": "safe",
       "status": "completed",
       "years": {
-        "start": 2006
+        "start": 2009
       },
-      "original": "ja",
+      "original": "zh-Hans",
       "languages": [
-        "pt-BR",
-        "en",
-        "pl",
-        "vi",
-        "fr",
-        "id"
+        "en"
       ],
       "links": [
         {
           "site": "AniList",
-          "id": "34608",
-          "url": "https://anilist.co/manga/34608"
+          "id": "54785",
+          "url": "https://anilist.co/manga/54785"
         },
         {
           "site": "Anime-Planet",
-          "id": "broken-blade",
-          "url": "https://www.anime-planet.com/manga/broken-blade"
+          "id": "wrong-soul",
+          "url": "https://www.anime-planet.com/manga/wrong-soul"
         },
         {
           "site": "Kitsu",
-          "id": "9922",
-          "url": "https://kitsu.app/manga/9922"
+          "id": "17375",
+          "url": "https://kitsu.app/manga/17375"
         },
         {
           "site": "MangaUpdates",
-          "id": "14ugy17",
-          "url": "https://www.mangaupdates.com/series/14ugy17"
-        },
-        {
-          "site": "Amazon",
-          "url": "https://www.amazon.co.jp/dp/B074CM5NYY"
-        },
-        {
-          "site": "CDJapan",
-          "url": "https://www.cdjapan.co.jp/product/NEOBK-2207123"
-        },
-        {
-          "site": "eBookJapan",
-          "url": "https://ebookjapan.yahoo.co.jp/books/129475"
-        },
-        {
-          "site": "MyAnimeList",
-          "id": "4608",
-          "url": "https://myanimelist.net/manga/4608"
-        },
-        {
-          "site": "Original",
-          "url": "https://comic-meteor.jp/breakblade/"
+          "id": "rn1tb1o",
+          "url": "https://www.mangaupdates.com/series/rn1tb1o"
         }
       ]
     },
@@ -1745,32 +3676,36 @@
       ]
     },
     {
-      "ref": "ec113ab6-81a7-4d3e-bae7-c878cf37ca12",
+      "ref": "be182a31-d96f-46c0-b26a-79c3ff8aeaa9",
       "title": {
-        "ja-Latn": "Okujouhime",
-        "en": "Rooftop Princess",
-        "ru": "Принцесса крыши",
-        "ja": "屋上姫",
-        "zh-Hans": "屋上姬"
+        "en": "Kamen no Maid Guy",
+        "ja": "仮面のメイドガイ",
+        "zh-Hans": "假面女佣卫士",
+        "zh-Hant": "假面男僕",
+        "th": "นายเมดสุดแสบ",
+        "ko": "가면의 메이드 가이"
       },
       "altTitles": [
         {
-          "lang": "ja-Latn",
-          "text": "Okujou Hime"
+          "lang": "en",
+          "text": "Maid Guy"
         },
         {
-          "lang": "ja-Latn",
-          "text": "Okujou-Hime"
+          "lang": "en",
+          "text": "Masquerade Maid Guy"
+        },
+        {
+          "lang": "en",
+          "text": "Masquerade MAID-GUY"
         }
       ],
       "description": {
-        "en": "On his first day of high school, Mayuzumi has a fateful encounter with the President of the Student Council - nicknamed \"The Rooftop Princess,\" a girl who manages to spark his interest the second he sees her. This meeting leads to a series of events which turn Mayu's life completely upside down.",
-        "pt": "Mayu e Nobu, dois grandes amigos de infância , contando também com a introvertida Yuiko que sempre foi tratada como uma dama por sempre ajudar os garotos. Ao entrar na nova escola, eles encontram a neta do presidente da escola, ela é a presidente do conselho estudantil e é chamada de \"Princesa do Terraço\", por ser considerada uma garota perfeita em todos os sentidos. Yuiko se mete em problemas com um garoto estranho e é salva pela princesa, a partir desse ponto, Mayu começa admirar a princesa de uma forma diferente. Essas quatro pessoas serão o centro de um belo drama de romance colegial com indícios de um passado trágico."
+        "en": "Fujiwara Naeka is a typical 17 year-old high school student. Or so we thought. She's really one of 2 surviving heirs of a tycoon who has the right to inherit his mass fortune when she turns 18 in half a year. Fubuki, a young and beautiful maid, and Kogarashi, a big burly maid guy with a mask, have been assigned to keep Naeka and her brother Kousuke safe from those who would plot their demise, and to steal the fortune she would inherit."
       },
-      "cover": "https://uploads.mangadex.org/covers/ec113ab6-81a7-4d3e-bae7-c878cf37ca12/1fdad988-c59e-4c27-bd6f-78c7323772b1.jpg",
+      "cover": "https://uploads.mangadex.org/covers/be182a31-d96f-46c0-b26a-79c3ff8aeaa9/1c813d61-cb19-4afa-b4b3-3da0be32159d.jpg",
       "people": [
         {
-          "name": "Tobi",
+          "name": "Akai Maruboro",
           "roles": [
             "story",
             "art"
@@ -1780,15 +3715,11 @@
       "tags": [
         {
           "kind": "genre",
-          "name": "psychological"
+          "name": "action"
         },
         {
           "kind": "genre",
-          "name": "romance"
-        },
-        {
-          "kind": "genre",
-          "name": "drama"
+          "name": "comedy"
         },
         {
           "kind": "theme",
@@ -1804,67 +3735,59 @@
         }
       ],
       "category": "manga",
-      "rating": "safe",
+      "rating": "suggestive",
       "status": "completed",
       "years": {
-        "start": 2010
+        "start": 2004
       },
       "original": "ja",
       "languages": [
-        "ru",
-        "pt-BR",
         "en"
       ],
       "links": [
         {
           "site": "AniList",
-          "id": "54607",
-          "url": "https://anilist.co/manga/54607"
+          "id": "33047",
+          "url": "https://anilist.co/manga/33047"
         },
         {
           "site": "Anime-Planet",
-          "id": "okujouhime",
-          "url": "https://www.anime-planet.com/manga/okujouhime"
+          "id": "kamen-no-maid-guy",
+          "url": "https://www.anime-planet.com/manga/kamen-no-maid-guy"
         },
         {
           "site": "Kitsu",
-          "id": "17061",
-          "url": "https://kitsu.app/manga/17061"
+          "id": "6530",
+          "url": "https://kitsu.app/manga/6530"
         },
         {
           "site": "MangaUpdates",
-          "id": "ggb7bac",
-          "url": "https://www.mangaupdates.com/series/ggb7bac"
+          "id": "4hsq1ss",
+          "url": "https://www.mangaupdates.com/series/4hsq1ss"
         },
         {
           "site": "MyAnimeList",
-          "id": "24607",
-          "url": "https://myanimelist.net/manga/24607"
+          "id": "3047",
+          "url": "https://myanimelist.net/manga/3047"
         }
       ]
     },
     {
-      "ref": "fc3ddc3c-9195-472d-b47b-eeb87d8a412b",
+      "ref": "98c77faa-43da-4da7-a897-2427d22257db",
       "title": {
-        "en": "IO",
-        "ja": "イオ",
-        "zh-Hans": "伊奥冲绳潜水日志",
-        "zh-Hant": "伊奧沖繩潛水日誌"
+        "en": "Fire Fire Fire",
+        "ja": "FIRE FIRE FIRE トリプルファイヤー",
+        "ja-Latn": "Triple Fire",
+        "zh-Hans": "鳥炎"
       },
-      "altTitles": [
-        {
-          "lang": "ja",
-          "text": "伊奥"
-        }
-      ],
       "description": {
-        "en": "Taiyo Nakabiru went to Okinawa on a trip in pursuit of beautiful girls and his wish to go diving. When trying to hit upon a girl, she surprises him by saying that he killed her mother. It appears that she and her two sisters know him, even though he does not remember ever going to Okinawa before. After convincing the three sisters, Nagisa, Shibuki and Mio Miyara, to let him help them out with their work and to let him learn diving from them, Taiyo's childhood with the sisters slowly comes back to him, and certain strange events involving a mystical white whale begins to haunt them.",
-        "pl": "Przyleciał na Okinawę szukając słońca, błękitnego morza… i pięknych kobiet. Nie przemyślał jednak tego do końca i zaraz po wylądowaniu przekonał się jak chłodny w tych rejonach może być luty, pomijając już zamknięte dla turystów plaże. Postanawia choć zaczepić pewną słodką dziewczynę, ale i to mu nie wychodzi. Jedyne więc, co mu pozostaje, to obejrzenie miejsca, w którym zaginął jego ojciec… i zdobycie licencji nurkowania. Pojawiają się jednak trzy panie i ukryte dotąd w pamięci wspomnienia…"
+        "en": "Jiga Kirishima lives in a time where the only sky the people know is the color gray and most of the world is wasteland and ruins, with a few people in power depriving resources from the disorganized weak and poor majority. With his father's sword, Jiga makes friends and enemies and goes on adventures while searching for others who share his bloodline.\n\nJiga's sword happens to be made of a rare material which a powerful organization known as Lost Eagle Nest claims to want in order to rebuild the world, but is that what they really want it for? They'll stop at nothing to take it from him, and Jiga and his friends now have a price on their heads.",
+        "ja": "青き空が無くなり灰色の空へと変わった世界。伴侶を探す放浪少年、流浪のサイボーグ、謎多き美女。運命に導かれるように出会った、奇妙な三人組の旅が始まる!! 失われた文明と幻の民“ニホンジン”をめぐる秘密とは…!?"
       },
-      "cover": "https://uploads.mangadex.org/covers/fc3ddc3c-9195-472d-b47b-eeb87d8a412b/025a8216-7394-4f0c-932b-cce6ad00d4aa.jpg",
+      "cover": "https://uploads.mangadex.org/covers/98c77faa-43da-4da7-a897-2427d22257db/ee959e44-d4e6-4caa-80e8-fff09030489d.jpg",
       "people": [
         {
-          "name": "Koio Minato",
+          "name": "Satou Shouji",
           "roles": [
             "story",
             "art"
@@ -1874,11 +3797,15 @@
       "tags": [
         {
           "kind": "genre",
-          "name": "romance"
+          "name": "sci-fi"
         },
         {
           "kind": "genre",
-          "name": "sports"
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
         },
         {
           "kind": "genre",
@@ -1886,48 +3813,68 @@
         },
         {
           "kind": "theme",
-          "name": "harem"
+          "name": "post-apocalyptic"
+        },
+        {
+          "kind": "tag",
+          "name": "sexual violence"
         },
         {
           "kind": "genre",
-          "name": "fantasy"
+          "name": "drama"
         },
         {
-          "kind": "genre",
-          "name": "slice of life"
+          "kind": "demographic",
+          "name": "seinen"
         }
       ],
       "category": "manga",
-      "rating": "suggestive",
+      "rating": "erotica",
       "status": "completed",
       "years": {
-        "start": 2000
+        "start": 2008
       },
       "original": "ja",
       "languages": [
+        "it",
         "en",
-        "pl"
+        "es-419"
       ],
       "links": [
         {
           "site": "AniList",
-          "id": "30866",
-          "url": "https://anilist.co/manga/30866"
+          "id": "46608",
+          "url": "https://anilist.co/manga/46608"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "fire-fire-fire",
+          "url": "https://www.anime-planet.com/manga/fire-fire-fire"
         },
         {
           "site": "Kitsu",
-          "id": "1888",
-          "url": "https://kitsu.app/manga/1888"
+          "id": "3204",
+          "url": "https://kitsu.app/manga/3204"
         },
         {
           "site": "MangaUpdates",
-          "id": "etfzahp",
-          "url": "https://www.mangaupdates.com/series/etfzahp"
+          "id": "t8taary",
+          "url": "https://www.mangaupdates.com/series/t8taary"
         },
         {
           "site": "MyAnimeList",
-          "id": "866",
-          "url": "https://myanimelist.net/manga/866"
+          "id": "16608",
+          "url": "https://myanimelist.net/manga/16608"
+        }
+      ],
+      "related": [
+        {
+          "ref": "307849b2-b348-4712-8256-9849aaf69c83",
+          "relation": "other"
+        },
+        {
+          "ref": "d316907a-38e2-49a0-868b-4b68e4c6472f",
+          "relation": "sequel"
         }
       ]
     },
@@ -2023,32 +3970,34 @@
       ]
     },
     {
-      "ref": "cb36c723-0f9f-489f-8dc2-3937842e1667",
+      "ref": "0825f988-7267-4bba-87a4-821b67a8a869",
       "title": {
-        "en": "Ginen Shounen",
-        "ru": "Юный Папарации",
-        "ja": "銀塩少年",
-        "zh-Hans": "银盐少年"
+        "ja-Latn": "Oumagadoki Doubutsuen",
+        "ja": "逢魔ヶ刻動物園",
+        "en": "Witching Hour Zoo",
+        "zh-Hans": "逢魔时刻动物园",
+        "th": "โอมากะโดกิ สวนสัตว์หลุดโลก",
+        "id": "Kebun Binatang Oumagadoki",
+        "fr": "Crazy Zoo"
       },
       "altTitles": [
         {
           "lang": "en",
-          "text": "Gelatin Boy"
+          "text": "Twilight Zoo"
         },
         {
           "lang": "en",
-          "text": "Images of You"
+          "text": "Oumagadoki Zoo"
         }
       ],
       "description": {
-        "en": "Matataki is a high school student who enjoys photography. One day, he finds out that he can see the future when he looks through the viewfinder of his camera upon seeing the girl he likes, Mirai, kissing a stranger under a bell that is rumored to bring two people together for eternity…",
-        "ru": "Мататаки - старшеклассник, увлекающийся фотографией. Однажды, он узнаёт, что может увидеть будущее через объектив своей камеры, когда находит девушку, которая ему нравится, целующюся с незнакомцем…",
-        "pt-BR": "Matataki é um colegial que vê o mundo através das lentes de sua câmera fotográfica. Certo dia, ele descobre que a luz capturada pelo obsturador de sua câmera pode não apenas revelar a brevidade de um instante alheio ao tempo, mas também ao futuro. Entretanto, o futuro retratado diante dele é aterrador e funesto. Cabe agora a Matataki sacrificar tudo pelo seu amor e pela sua própria vida para salvar seu futuro."
+        "en": "Aoi Hana is a normal female high school student, though she is extremely clumsy and thus tagged as good-for-nothing. But Hana wants to change herself and decides that finding a part time job would be taking the first step in that direction. Being an animal lover, Hana's job of dreams is encountering animals day-to-day and taking care of them; the zoo sounds like the perfect place for that. So when she happens to see a job offer from a local animal park, it's settled she'll attend a job interview.\n\nWhen Hana arrives at the zoo, everything seems just fine. The Witching Hour Zoo might be going south, but altogether it's your regular animal park. Just a very normal zoo, one might think. But that's only until Hana gets to meet the zoo's director…",
+        "ja": "逢魔ヶ刻—。暗くなり、「魔に逢う」とされる時間。動物好きの蒼井華は、憧れの飼育員になるため、山奥の動物園に初めてのアルバイトへ向かう。しかし、日が暮れ始める頃…!? ようこそ、逢魔ヶ刻動物園へ！"
       },
-      "cover": "https://uploads.mangadex.org/covers/cb36c723-0f9f-489f-8dc2-3937842e1667/17be9df5-dfdc-41d3-afe7-060adaf930ef.jpg",
+      "cover": "https://uploads.mangadex.org/covers/0825f988-7267-4bba-87a4-821b67a8a869/788b31e2-0b84-4aa9-b10b-93fd456997fa.jpg",
       "people": [
         {
-          "name": "Gotou Junpei",
+          "name": "Horikoshi Kouhei",
           "roles": [
             "story",
             "art"
@@ -2058,7 +4007,31 @@
       "tags": [
         {
           "kind": "genre",
-          "name": "romance"
+          "name": "thriller"
+        },
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "animals"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "survival"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
         },
         {
           "kind": "genre",
@@ -2070,11 +4043,142 @@
         },
         {
           "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
           "name": "slice of life"
         },
         {
           "kind": "theme",
           "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2010
+      },
+      "original": "ja",
+      "languages": [
+        "pl",
+        "en",
+        "pt-BR"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "51062",
+          "url": "https://anilist.co/manga/51062"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "oumagadoki-doubutsuen",
+          "url": "https://www.anime-planet.com/manga/oumagadoki-doubutsuen"
+        },
+        {
+          "site": "Kitsu",
+          "id": "10414",
+          "url": "https://kitsu.app/manga/10414"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "z13cozi",
+          "url": "https://www.mangaupdates.com/series/z13cozi"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B074CMS2DM"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-865789"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/259663/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "21062",
+          "url": "https://myanimelist.net/manga/21062"
+        },
+        {
+          "site": "Original",
+          "url": "https://shonenjumpplus.com/episode/10834108156632687314"
+        },
+        {
+          "site": "Official English",
+          "url": "https://mangamillion.shueisha.co.jp/en/title/145"
+        }
+      ]
+    },
+    {
+      "ref": "11a631b8-079e-4cbb-b227-5e2b03659356",
+      "title": {
+        "en": "Shinigami-sama ni Saigo no Onegai wo",
+        "id": "Permintaan Terakhir yang dikabulkan Shinigami",
+        "ja-Latn": "Shinigami-sama ni Saigo no Onegai o",
+        "zh-Hant": "向死神許下最後的願望",
+        "zh-Hans": "向死神许下最后的愿望",
+        "ja": "死神様に最期のお願いを"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Last Wish to the Shinigami"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Shinigami-sama! ni Saigo no Onegai wo"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Shinigamisama ni Saigo"
+        }
+      ],
+      "description": {
+        "en": "Aida Shizuka is three days from being executed for cruelly murdering his family when a shinigami comes to visit him. It's his little sister Hibiki, who has come to make sure his soul goes to hell! Hibiki has another job on this trip as well, granting the final wish of a girl with heart disease, and she drags her condemned brother along with her. Soon, it becomes apparent that people are not as simple as they may seem, and even Shizuka's guilt is uncertain. Hibiki and Shizuka promise to search together for the truth about their family's death, and they won't let life, death, or trouble in the afterlife get in their way!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/11a631b8-079e-4cbb-b227-5e2b03659356/82901c84-00d0-4145-9879-387ab25728a4.jpg",
+      "people": [
+        {
+          "name": "Yamaguchi Mikoto",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
         },
         {
           "kind": "demographic",
@@ -2090,37 +4194,533 @@
       "original": "ja",
       "languages": [
         "en",
-        "pt-BR",
-        "ru"
+        "pl"
       ],
       "links": [
         {
           "site": "AniList",
-          "id": "49098",
-          "url": "https://anilist.co/manga/49098"
+          "id": "47529",
+          "url": "https://anilist.co/manga/47529"
         },
         {
           "site": "Anime-Planet",
-          "id": "ginen-shounen",
-          "url": "https://www.anime-planet.com/manga/ginen-shounen"
+          "id": "shinigami-sama-ni-saigo-no-onegai-wo",
+          "url": "https://www.anime-planet.com/manga/shinigami-sama-ni-saigo-no-onegai-wo"
         },
         {
           "site": "Kitsu",
-          "id": "7144",
-          "url": "https://kitsu.app/manga/7144"
+          "id": "4914",
+          "url": "https://kitsu.app/manga/4914"
         },
         {
           "site": "MangaUpdates",
-          "id": "17amge3",
-          "url": "https://www.mangaupdates.com/series/17amge3"
+          "id": "sd79d3n",
+          "url": "https://www.mangaupdates.com/series/sd79d3n"
         },
         {
           "site": "MyAnimeList",
-          "id": "19098",
-          "url": "https://myanimelist.net/manga/19098"
+          "id": "17529",
+          "url": "https://myanimelist.net/manga/17529"
+        }
+      ],
+      "related": [
+        {
+          "ref": "cf633a4e-d6e2-411f-9f07-5947ac331e85",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "2bc898b7-747b-469e-a3b3-fed87669bab6",
+      "title": {
+        "en": "Sanjin Sadou",
+        "ja": "さんじんさどう"
+      },
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "散人左道"
+        }
+      ],
+      "description": {
+        "en": "Fubuki, a man with silver hair and black eyebrows, is somewhat of an expert at taking care of people's monster problems, for a price of course. Yoru is a strange orphan girl who runs across one of his fights with a demon cat and insists on becoming his student. The two of them make an amazing team, whether they're fighting monsters or (as happens more often than Yoru would like) running from them!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/2bc898b7-747b-469e-a3b3-fed87669bab6/ef7873ee-a216-47b5-aad3-9c74ad229a91.jpg",
+      "people": [
+        {
+          "name": "Mizukami Satoshi",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2002
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "pt-BR"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "47909",
+          "url": "https://anilist.co/manga/47909"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "sanjin-sadou",
+          "url": "https://www.anime-planet.com/manga/sanjin-sadou"
+        },
+        {
+          "site": "Kitsu",
+          "id": "5540",
+          "url": "https://kitsu.app/manga/5540"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "dfnwbjp",
+          "url": "https://www.mangaupdates.com/series/dfnwbjp"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "17909",
+          "url": "https://myanimelist.net/manga/17909"
+        }
+      ],
+      "related": [
+        {
+          "ref": "f9bfc73a-d017-424c-92ed-bb79d67fa881",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "f9bfc73a-d017-424c-92ed-bb79d67fa881",
+      "title": {
+        "ja-Latn": "Mizukami Satoshi Tanpenshuu",
+        "en": "Mizukami Satoshi Short Stories"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Mizukami Satoshi Short Story Collection"
+        }
+      ],
+      "description": {
+        "en": "The collected anthologies of Satoshi Mizukami's oneshots.\n\nVolume 1: Ribbit Ribbit\n- Chapter 1 - Gekogeko:\nAbout a girl whose boyfriend is a frog.\n- Chapter 2 - Yaichirou\n- Chapter 3 - Densetsu no Otoko\n- Chapter 4 - Joreishi\n- Chapter 5 - Dokusho no Jikan\n- Chapter 6 - Kaijin Natsugorou\n- Chapter 7 - High Jump Rabbit\n- Chapter 8 - Koutetsu Shinshou Omega Frog\n- Chapter 9 - Ryuu to Shoujo to Hyakkichou\n\nVolume 2: Cheep Cheep\n- Chapter 1-3 - Piyopiyo\nA tale of a chick which never grows into a chicken.\n- Chapter 4 - Makai Zanyouken: Dokidoki Jigokuhen\n- Chapter 5 - Ganbatte-chan to Yameyouze\n- Chapter 6 - Erabu Michi\n- Chapter 7 - Thunder Girl to Hyakkichou\n- Chapter 8 - Kazaana Atama to Hyakkichou\n\nVolume 3: Galactic Emperor Ginga Thunder's Excellent Adventure\n- Chapter 1 - My Fist\nEarth's ultimate weapon is deployed to face a threat of intergalactic proportions, and learns a little something about life.\n- Chapter 2 - Nell, The Artist of Shambala\n- Chapter 3 - Wedding Bells in Monster Town (Koi no Suzu Hyakki)\n- Chapter 4 - The Awakening\nThe terrible origin tale of the scourge of worlds, Galactic Emperor Ginga Thunder.\n- Chapter 5 - Kare no Tabi ga Owaru\n- Chapter 6 - Wani Onii-san (My Brother is a Crocodile)\nOnii-san has turned into a crocodile! How is his sister, who has a brother complex, going to use love to overcome this forbidden interspecies obstacle?\n- Chapter 7 - Suna no Wakusei no Tami (Denizens of the Sand Planet)\n\nChapter 66 of Lucifer and the Biscuit Hammer was also included in this volume.\n\nVolume 4: Wandering World\n- Chapter 1 - Takeyashiki Shimai, Miyaburareru\n- Chapter 2 - Matsuri Connection:\nAbout a shut-in girl and a dwarf alien, who lives on her head.\n- Chapter 3 - Too Late for Fantasy:\nWhen given a magic lamp, 37-year-old Tohru Sugamo wishes for his childhood dream to come true and gains all the powers he thought up once upon a time as a wannabe novelist, but it turns out an eighth grader's ideas aren't the most original - or the kinds of things you'd want causing havoc in your married life.\n- Chapter 4 - Fantastic Eats (Enigma Viking)\nA monster hunter and his erstwhile apprentice make their living selling unknown delicacies. This stuff is safe to eat, right?\n- Chapter 5 - Walking the Void\nWhen Amada Yuu was a child, the apartments were his entire world. When he learned the truth, the infinte void stretching outside would come to reside inside him as well."
+      },
+      "cover": "https://uploads.mangadex.org/covers/f9bfc73a-d017-424c-92ed-bb79d67fa881/c1f78919-21e0-4b53-950a-db4d48a21376.jpg",
+      "people": [
+        {
+          "name": "Mizukami Satoshi",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "format",
+          "name": "anthology"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2004
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "zh-Hans",
+        "es",
+        "vi",
+        "pt-BR",
+        "fr",
+        "es-419"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "50429",
+          "url": "https://anilist.co/manga/50429"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "mizukami-satoshi-tanpenshuu",
+          "url": "https://www.anime-planet.com/manga/mizukami-satoshi-tanpenshuu"
+        },
+        {
+          "site": "Kitsu",
+          "id": "9328",
+          "url": "https://kitsu.app/manga/9328"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "2mm96fi",
+          "url": "https://www.mangaupdates.com/series/2mm96fi"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "20429",
+          "url": "https://myanimelist.net/manga/20429"
+        }
+      ],
+      "related": [
+        {
+          "ref": "2bc898b7-747b-469e-a3b3-fed87669bab6",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "665443b6-d6a4-4e9b-9556-16b9b0ae1b6c",
+      "title": {
+        "en": "Time Eliminator",
+        "ja-Latn": "Toki no Shoshitsu Ukeoinin",
+        "ja": "ときのしょうしつうけおいにん",
+        "zh-Hans": "时空纠纷调解人",
+        "zh-Hant": "時空糾紛調解人"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Toki no Shoushitsu Ukeoinin"
+        },
+        {
+          "lang": "ja",
+          "text": "時の消失請負人"
+        }
+      ],
+      "description": {
+        "en": "The office of the Time Eliminator offers a unique service, the ability to eliminate an event that happened in the past. Rex, the man with the power to travel through time, may look young, but he's a professional. He goes back in time well-prepared, with various gadgets and even an earpiece for communication with his support in the present. While Rex typically takes on cases for profit, he's also particularly looking for ones that might give him a chance to obtain a magical \"Babylon Item\".\n\n-NOTE- This series is AXED, it has no ending whatsoever, read at your own risk."
+      },
+      "cover": "https://uploads.mangadex.org/covers/665443b6-d6a4-4e9b-9556-16b9b0ae1b6c/00f67036-dfb2-4929-af3d-47ad61202ad9.jpg",
+      "people": [
+        {
+          "name": "Tomozo",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "cancelled",
+      "years": {
+        "start": 2010
+      },
+      "original": "ja",
+      "languages": [
+        "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "48382",
+          "url": "https://anilist.co/manga/48382"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "toki-no-shoushitsu-ukeoinin",
+          "url": "https://www.anime-planet.com/manga/toki-no-shoushitsu-ukeoinin"
+        },
+        {
+          "site": "Kitsu",
+          "id": "6196",
+          "url": "https://kitsu.app/manga/6196"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "q5nv02t",
+          "url": "https://www.mangaupdates.com/series/q5nv02t"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "18382",
+          "url": "https://myanimelist.net/manga/18382"
+        }
+      ]
+    },
+    {
+      "ref": "75ee72ab-c6bf-4b87-badd-de839156934c",
+      "title": {
+        "en": "Death Note",
+        "ro": "Caietul morții",
+        "es": "Cuaderno de la Muerte",
+        "hu": "Death Note - A halállista",
+        "vi": "Quyển Sổ Thiên Mệnh",
+        "ru": "Тетрадь смерти",
+        "he": "מחברת המוות",
+        "th": "สมุดโน๊ตกระชากวิณญาณ",
+        "zh-Hans": "死亡笔记",
+        "ko": "데스 노트",
+        "kk": "Ажал дәптері",
+        "pt": "Caderno da Morte",
+        "pt-BR": "Caderno da Morte",
+        "tr": "Ölüm Defteri",
+        "ja": "デスノート",
+        "ja-Latn": "DEATH NOTE",
+        "bn": "মরণ লিপি",
+        "ur": "دیتھ نوٹ (موت کی کتاب)"
+      },
+      "altTitles": [
+        {
+          "text": "Вилӗм типтерӗ"
+        }
+      ],
+      "description": {
+        "en": "A shinigami, as a god of death, can kill any person—provided they see their victim's face and write their victim's name in a notebook called a Death Note. One day, Ryuk, bored by the shinigami lifestyle and interested in seeing how a human would use a Death Note, drops one into the human realm.\n\nHigh school student and prodigy Light Yagami stumbles upon the Death Note and—since he deplores the state of the world—tests the deadly notebook by writing a criminal's name in it. When the criminal dies immediately following his experiment with the Death Note, Light is greatly surprised and quickly recognizes how devastating the power that has fallen into his hands could be.\n\nWith this divine capability, Light decides to extinguish all criminals in order to build a new world where crime does not exist and people worship him as a god. Police, however, quickly discover that a serial killer is targeting criminals and, consequently, try to apprehend the culprit. To do this, the Japanese investigators count on the assistance of the best detective in the world: a young and eccentric man known only by the name of L.",
+        "kk": "Иәгами Лайт — үлкен болашағы бар оқушы және ол іші пысқаннан шаршап кетті. Бірақ оның бәрі ажал құдайы Рүк тастап кеткен Ажал Дәптерін тапқанда өзгереді. Есімі дәптерге жазылған кез келген адам өледі екен, енді Лайт дүниені зұлымдықтан тазарту үшін Ажал дәптерінің күшін пайдалануға ант етті. Алайда қылмыскерлер өле бастағанда, билік өлтірушіні іздеуге аты аңызға айналған детектив L-ді жібереді. L оның артынан аңди бастағанда, Лайт өзінің асыл мақсатынан ба... әлде өмірінен айырыла ма?",
+        "pt": "A história gira em torno do estudante Yagami Raito que encontra por acaso o caderno de um \"Shinigami\", um \"Deus da Morte, cujo nome é Death Note\". Raito/Light percebe que ao escrever o nome de alguém no caderno, a pessoa literalmente morre, assim, ele pretende criar um mundo perfeito, um novo mundo.",
+        "ru": "Ягами Лайт — образцовый 17-летний выпускник, баллы за экзамены которого находятся в первых строках рейтинга всей Японии. Сидя на уроке, он замечает, что за окном что-то упало. На перемене он поднимает загадочный предмет и им оказывается черная тетрадь с надписью «Тетрадь смерти». Внутри была инструкция по использованию: «Человек, имя которого будет записано в тетради, умрет». Имея свои взгляды на систему наказания, Лайт решает установить собственное правосудие, использовать тетрадь для «очищения» мира от зла — убивать преступников.Когда действия Лайта становятся заметны для мирового правительства, на след неуловимого «Киры» (так мир окрестил нового мессию, решившего искоренить зло на планете) выходит детектив мирового класса, называющий себя «L», который поставил себе цель — разоблачить убийцу.",
+        "pt-BR": "Sem nada de interessante para fazer no Mundo dos Shinigamis, o Deus da Morte Ryuk deixa cair intencionalmente na Terra o seu Death Note.O caderno possui poderes macabros: a pessoa que tem seu nome escrito nele, morre! O Death Note acaba indo parar na mão de Light Yagami. Aluno exemplar, porém entediado, ao descobrir os sinistros poderes do caderno negro, ele decide virar um justiceiro e varrer a criminalidade da face da Terra. As seguidas mortes de criminosos em vários países diferentes acabam chamando a atenção da Interpol, que, por sua vez, pede ajuda ao maior detetive do mundo, conhecido apenas por \"L\", para resolver o caso. Inicia-se assim um frenético jogo de gato e rato entre Light e seu perseguidor implacável , enquanto Ryuk diverte-se com os acontecimentos que se desenrolam em decorrência do uso do Death Note."
+      },
+      "cover": "https://uploads.mangadex.org/covers/75ee72ab-c6bf-4b87-badd-de839156934c/d6555598-8202-477d-acde-303202cb3475.jpg",
+      "people": [
+        {
+          "name": "Ohba Tsugumi",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Obata Takeshi",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "thriller"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "genre",
+          "name": "crime"
+        },
+        {
+          "kind": "theme",
+          "name": "office workers"
+        },
+        {
+          "kind": "genre",
+          "name": "philosophical"
+        },
+        {
+          "kind": "theme",
+          "name": "villainess"
+        },
+        {
+          "kind": "theme",
+          "name": "police"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2003
+      },
+      "original": "ja",
+      "languages": [
+        "pt-BR",
+        "en",
+        "eu",
+        "es",
+        "tr",
+        "kk"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "30021",
+          "url": "https://anilist.co/manga/30021"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "1ljv3bs",
+          "url": "https://www.mangaupdates.com/series/1ljv3bs"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B07572CPGF"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/134328/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "21",
+          "url": "https://myanimelist.net/manga/21"
+        }
+      ],
+      "related": [
+        {
+          "ref": "06d3bc04-4066-4318-b118-022a5b281ab5",
+          "relation": "other"
+        },
+        {
+          "ref": "1fd20767-f5fc-4228-a2fc-c88497eee318",
+          "relation": "other"
+        },
+        {
+          "ref": "25a76aba-e730-4a17-8f77-83c65a51036e",
+          "relation": "sequel"
+        },
+        {
+          "ref": "36bdbf91-5e57-4b81-a813-4c557091dbce",
+          "relation": "other"
+        },
+        {
+          "ref": "3fc5c653-3fac-4ddb-aebf-f2e3d4d4adf6",
+          "relation": "sequel"
+        },
+        {
+          "ref": "49d143d4-52f6-4706-a851-744c27e33f9c",
+          "relation": "other"
+        },
+        {
+          "ref": "5520b5a8-e76a-4d61-b7ae-f33d1cf13d55",
+          "relation": "other"
+        },
+        {
+          "ref": "85b6f4e4-180b-43b0-a0ec-9a9de401aed0",
+          "relation": "other"
+        },
+        {
+          "ref": "8adaa90a-c779-47db-8a9c-c029e352ad97",
+          "relation": "other"
+        },
+        {
+          "ref": "8f8c4f0e-93f5-433e-ba13-017746b485ec",
+          "relation": "other"
+        },
+        {
+          "ref": "e5e79c84-f625-45c8-b4b6-7c53f0d6e1af",
+          "relation": "other"
+        },
+        {
+          "ref": "ee767a2a-20cb-4188-ad47-83730c43dfe8",
+          "relation": "other"
+        },
+        {
+          "ref": "f27c8e31-6cd6-45ea-b1ee-2a9418fac2f1",
+          "relation": "other"
+        },
+        {
+          "ref": "fa83bc33-e906-4a6a-af2f-a6da70a1c585",
+          "relation": "other"
         }
       ]
     }
   ],
-  "next": 20
+  "next": 32
 }

@@ -1,0 +1,29 @@
+{
+  "call": "search",
+  "args": [
+    "vampire",
+    null,
+    {
+      "filters": {
+        "language": [
+          "fr"
+        ],
+        "theme": [
+          "vampires"
+        ],
+        "not-warning": [
+          "gore",
+          "sexual-violence"
+        ]
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-api-mangadex-org-manga-tag-ecc0634c",
+    "get-api-mangadex-org-manga-b0259138"
+  ],
+  "gives": "search-language.answer.json"
+}

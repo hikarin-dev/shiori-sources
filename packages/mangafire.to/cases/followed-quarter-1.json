@@ -1,0 +1,14 @@
+{
+  "call": "list",
+  "args": [
+    "followed-quarter",
+    null
+  ],
+  "asks": [
+    "page-site-get-ad28f2f1"
+  ],
+  "proves": [
+    "S3.1"
+  ],
+  "gives": "followed-quarter-1.answer.json"
+}

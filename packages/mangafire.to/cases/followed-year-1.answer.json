@@ -1,0 +1,545 @@
+{
+  "items": [
+    {
+      "ref": "pm666",
+      "title": "Haimiya Is Scary Cute",
+      "cover": "https://s.mfcdn.nl/images/poster/3/75/375174b4510e0f9f4b34ebbb3910b177@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 51
+      },
+      "stats": {
+        "score": 9.52,
+        "rank": 81
+      }
+    },
+    {
+      "ref": "ro8ro",
+      "title": "All-Class Awakening: God Slayer",
+      "cover": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18@300.webp",
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 176
+      },
+      "stats": {
+        "score": 7.64,
+        "rank": 3
+      }
+    },
+    {
+      "ref": "8232v",
+      "title": "The Patron of Villains",
+      "cover": "https://s.mfcdn.nl/images/poster/f/b3/fb3da27ae481fb72e374b91c7d7e1b90@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 67
+      },
+      "stats": {
+        "score": 9.36,
+        "rank": 123
+      }
+    },
+    {
+      "ref": "yjvwx",
+      "title": "She's Likely Aiming for My Older Brother",
+      "cover": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 42
+      },
+      "stats": {
+        "score": 9.39,
+        "rank": 45
+      }
+    },
+    {
+      "ref": "vqq1v",
+      "title": "Living Together with the Queen from My High School Days Who was Arrogant, Surprisingly Isn't That Uncomfortable",
+      "cover": "https://s.mfcdn.nl/images/poster/a/6d/a6d95df6e64260d0a04ab8907362ad12@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 50
+      },
+      "stats": {
+        "score": 8.9,
+        "rank": 59
+      }
+    },
+    {
+      "ref": "kxozr",
+      "title": "God-Tier Assassin: I Am the Shadow",
+      "cover": "https://s.mfcdn.nl/images/poster/f/0a/f0ac4b1091307c5a1f12dddf0fffb31a@300.webp",
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 165
+      },
+      "stats": {
+        "score": 7.78,
+        "rank": 20
+      }
+    },
+    {
+      "ref": "ro01n",
+      "title": "The Glutton: Devourer of Kings",
+      "cover": "https://s.mfcdn.nl/images/poster/d/7f/d7fc540262c3dd5d5e8986a6b5c53aea@300.webp",
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 59
+      },
+      "stats": {
+        "score": 9.41,
+        "rank": 153
+      }
+    },
+    {
+      "ref": "30xr8",
+      "title": "Barbarian's Adventure in a Fantasy World",
+      "cover": "https://s.mfcdn.nl/images/poster/9/dd/9dd5c675614a61998e0bc882813d47e5@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 79
+      },
+      "stats": {
+        "score": 9.13,
+        "rank": 150
+      }
+    },
+    {
+      "ref": "304l2",
+      "title": "Became the Lout First Prince",
+      "cover": "https://s.mfcdn.nl/images/poster/6/70/670ea75d5984c9c896b4f1212039e979@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "counts": {
+        "chapters": 67
+      },
+      "stats": {
+        "score": 9.35,
+        "rank": 164
+      }
+    },
+    {
+      "ref": "0m2x5",
+      "title": "The Villain's Survival Route",
+      "cover": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 76
+      },
+      "stats": {
+        "score": 9.14,
+        "rank": 65
+      }
+    },
+    {
+      "ref": "ro44q",
+      "title": "Jujutsu Kaisen Modulo",
+      "cover": "https://s.mfcdn.nl/images/poster/7/87/7871faa04b596bcaa0a5f1fb4eb2f89b@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 25
+      },
+      "stats": {
+        "score": 8.04,
+        "rank": 855
+      }
+    },
+    {
+      "ref": "oll35",
+      "title": "My Life Turned Around: After I Was Betrayed and Framed, I Won the Heart of the Most Beautiful Girl at School",
+      "cover": "https://s.mfcdn.nl/images/poster/f/c1/fc161d968e5a25c23d0277d0c5f8a388@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 13
+      },
+      "stats": {
+        "score": 9.16,
+        "rank": 362
+      }
+    },
+    {
+      "ref": "5wn7q",
+      "title": "The Otherworldly Family Man",
+      "cover": "https://s.mfcdn.nl/images/poster/e/f9/ef96ff746587805723a6ec565bf239a9@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "counts": {
+        "chapters": 40
+      },
+      "stats": {
+        "score": 9.35,
+        "rank": 335
+      }
+    },
+    {
+      "ref": "20jx4",
+      "title": "The Demon King Overrun by Heroes",
+      "cover": "https://s.mfcdn.nl/images/poster/a/9d/a9d9f07c689cf0bd152525b9b560d973@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 61
+      },
+      "stats": {
+        "score": 9.32,
+        "rank": 187
+      }
+    },
+    {
+      "ref": "mj5qp",
+      "title": "The Shepherd Wizard",
+      "cover": "https://s.mfcdn.nl/images/poster/c/4a/c4aa03bede93faea8ac6abe05e28f187@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "counts": {
+        "chapters": 48
+      },
+      "stats": {
+        "score": 9.48,
+        "rank": 178
+      }
+    },
+    {
+      "ref": "mj46z",
+      "title": "Fog Land",
+      "cover": "https://s.mfcdn.nl/images/poster/5/8b/58ba4e7ffba2c002102739f082e76d3c@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 69
+      },
+      "stats": {
+        "score": 9.63,
+        "rank": 252
+      }
+    },
+    {
+      "ref": "3xkqy",
+      "title": "I Married the Dragon I Killed",
+      "cover": "https://s.mfcdn.nl/images/poster/4/c9/4c9376245c95c71180729b529698e386@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "counts": {
+        "chapters": 29
+      },
+      "stats": {
+        "score": 9.46,
+        "rank": 269
+      }
+    },
+    {
+      "ref": "vqx02",
+      "title": "There's No Such Thing as a Bad Lady",
+      "cover": "https://s.mfcdn.nl/images/poster/0/24/02453f4a7123f536ded0679630157990@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "counts": {
+        "chapters": 56
+      },
+      "stats": {
+        "score": 9.04,
+        "rank": 229
+      }
+    },
+    {
+      "ref": "1731m",
+      "title": "I Became a Genius at the Academy in a World Where Magic Reigns Supreme",
+      "cover": "https://s.mfcdn.nl/images/poster/7/6f/76f207f311c1cbc4e92752dfb6f075eb@300.webp",
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 143
+      },
+      "stats": {
+        "score": 6.33,
+        "rank": 106
+      }
+    },
+    {
+      "ref": "17w1m",
+      "title": "Streaming My Second Life",
+      "cover": "https://s.mfcdn.nl/images/poster/8/17/817cbcc18882facb548ab1cf0f6e9f22@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 78
+      },
+      "stats": {
+        "score": 9.11,
+        "rank": 162
+      }
+    },
+    {
+      "ref": "j20vy",
+      "title": "The Wandering Knight's Survival Manual",
+      "cover": "https://s.mfcdn.nl/images/poster/7/20/7200ef274913c2dfc54ba0c24c45f243@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 73
+      },
+      "stats": {
+        "score": 8.93,
+        "rank": 42
+      }
+    },
+    {
+      "ref": "703y6",
+      "title": "Perfect Life System: Double Cash for Her Favor",
+      "cover": "https://s.mfcdn.nl/images/poster/6/70/670c064ce7b02d1ce532f50b8a3b8999@300.webp",
+      "category": "manhua",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 140
+      },
+      "stats": {
+        "score": 7.86,
+        "rank": 183
+      }
+    },
+    {
+      "ref": "pm59x",
+      "title": "You're the Only One I Can See",
+      "cover": "https://s.mfcdn.nl/images/poster/c/35/c35ee6d6417bca38601a174de5f84c93@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "counts": {
+        "chapters": 42
+      },
+      "stats": {
+        "score": 9.51,
+        "rank": 308
+      }
+    },
+    {
+      "ref": "vq0w6",
+      "title": "Murim Psychopath",
+      "cover": "https://s.mfcdn.nl/images/poster/2/15/21592f8fc9f04894cd30e4578d8a5d34@300.webp",
+      "category": "manhwa",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 55
+      },
+      "stats": {
+        "score": 9.2,
+        "rank": 302
+      }
+    },
+    {
+      "ref": "20410",
+      "title": "So you weren't into me?!",
+      "cover": "https://s.mfcdn.nl/images/poster/4/65/465ef66b88e951e820241ef63dd17d29@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "counts": {
+        "chapters": 42
+      },
+      "stats": {
+        "score": 8.14,
+        "rank": 401
+      }
+    },
+    {
+      "ref": "9yq2x",
+      "title": "Shadow Slave",
+      "cover": "https://s.mfcdn.nl/images/poster/4/a4/4a4cb3b0b1ee6d036a201e5e360f1958@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "counts": {
+        "chapters": 18
+      },
+      "stats": {
+        "score": 9.51,
+        "rank": 1023
+      }
+    },
+    {
+      "ref": "0m1q9",
+      "title": "The Apocalypse-Level Death Knight Returns",
+      "cover": "https://s.mfcdn.nl/images/poster/c/61/c610c0f501894cf5e1e07f043ecc8dd1@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 102
+      },
+      "stats": {
+        "score": 8.6,
+        "rank": 35
+      }
+    },
+    {
+      "ref": "qq38v",
+      "title": "30 Years Since the Prologue",
+      "cover": "https://s.mfcdn.nl/images/poster/1/e6/1e6beda70f1476e41bbc97bd1d468ac3@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "counts": {
+        "chapters": 30
+      },
+      "stats": {
+        "score": 9.15,
+        "rank": 323
+      }
+    },
+    {
+      "ref": "zkwzm",
+      "title": "Chronicles of the Lazy Sovereign",
+      "cover": "https://s.mfcdn.nl/images/poster/8/9c/89ce115641eda13025e58b7700e41e89@300.webp",
+      "category": "manhwa",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 77
+      },
+      "stats": {
+        "score": 9.1,
+        "rank": 194
+      }
+    },
+    {
+      "ref": "kx8wv",
+      "title": "I Became the Villain the Hero Is Obsessed With",
+      "cover": "https://s.mfcdn.nl/images/poster/a/d4/ad462d4f752901e0fec640dd9cd807df@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "hiatus",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 60
+      },
+      "stats": {
+        "score": 9.24,
+        "rank": 207
+      }
+    }
+  ],
+  "next": null
+}

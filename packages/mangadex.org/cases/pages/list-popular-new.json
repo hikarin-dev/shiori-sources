@@ -1,0 +1,73 @@
+{
+  "address": "https://mangadex.org/",
+  "list": "popular-new",
+  "keep": [
+    ".swiper-slide"
+  ],
+  "gives": {
+    "open": null,
+    "pages": [],
+    "listed": [
+      {
+        "ref": "f1db0537-aadf-40b7-8ab1-4d16152d259a",
+        "title": "Ouritsu Academy no Saikyou de Taida na Kyoushi: Kyoushi o Suru koto ni natta Kuzu Kizoku, Jitsu wa Saikyou Mahoushidan no \"Eiyuu\" deshita",
+        "cover": "https://mangadex.org/covers/f1db0537-aadf-40b7-8ab1-4d16152d259a/f6ef686b-8f1e-4a26-a314-4b55e969416f.jpg"
+      },
+      {
+        "ref": "5e58a871-ae92-41cf-b6e6-315b586ef2f9",
+        "title": "\"Ato de Oitsuku kara, Saki ni Ike!\" to Itte Dungeon ni Nokori Gonen. Outo ni Modoru to Nazeka Taizainin ni Natteita node, Inkyo Suru Koto ni Shimasu. demo, Ketsubutsu-tachi ga Atsumattekuru ndesu kedo......",
+        "cover": "https://mangadex.org/covers/5e58a871-ae92-41cf-b6e6-315b586ef2f9/f916a810-8094-4367-9963-fb008319c8f4.jpg"
+      },
+      {
+        "ref": "ae37d163-0848-4b6c-8652-cd999a60da68",
+        "title": "Daigaku de Ichiban Kawaii Senpai o Tasuketara Nomitomodachi ni Natta Hanashi",
+        "cover": "https://mangadex.org/covers/ae37d163-0848-4b6c-8652-cd999a60da68/e0ead279-8970-4f30-a8a6-7c222ce3fb57.jpg"
+      },
+      {
+        "ref": "680b7a9f-0c26-4ad5-8f01-75854843ba58",
+        "title": "Futari no Kyori no Hakarikata",
+        "cover": "https://mangadex.org/covers/680b7a9f-0c26-4ad5-8f01-75854843ba58/f1e58e30-9188-497d-96df-60d1bc40dffa.png"
+      },
+      {
+        "ref": "4e1d5a24-f056-4c30-ab18-a479f5f72b52",
+        "title": "Gakunen Ichi no Kinpatsu Hekigan Bishoujo ni Benkyou o Oshieru koto ni narimashita",
+        "cover": "https://mangadex.org/covers/4e1d5a24-f056-4c30-ab18-a479f5f72b52/bef244c9-40fc-45be-8e60-7c5ae4989c42.jpg"
+      },
+      {
+        "ref": "a25cd4ce-cde7-4c85-88c3-9d04a9070c16",
+        "title": "Saijaku Maou no Shinimodori Saiseitan",
+        "cover": "https://mangadex.org/covers/a25cd4ce-cde7-4c85-88c3-9d04a9070c16/88bb35ba-6de3-42c5-aa3b-4c8e5e3ebada.jpg"
+      },
+      {
+        "ref": "2fd81fb8-0aa0-4cb8-a9d1-5540562c8ed5",
+        "title": "Yotaka-kun Chi no Rokushimai",
+        "cover": "https://mangadex.org/covers/2fd81fb8-0aa0-4cb8-a9d1-5540562c8ed5/19e16262-a12d-402a-ad06-b573b3173520.jpg"
+      },
+      {
+        "ref": "71aa0efd-8e4e-4ddb-9d9e-72c79d40e5fe",
+        "title": "Inkya Joshi demo Haru Shitai!",
+        "cover": "https://mangadex.org/covers/71aa0efd-8e4e-4ddb-9d9e-72c79d40e5fe/3326a890-67fa-4dc1-9433-59292628feb3.jpg"
+      },
+      {
+        "ref": "a5747cd3-eb10-4e6e-b612-a81462df0623",
+        "title": "Rin Wants To Protect Me",
+        "cover": "https://mangadex.org/covers/a5747cd3-eb10-4e6e-b612-a81462df0623/3745d774-8c1f-4af1-80df-36c151ff608a.jpg"
+      },
+      {
+        "ref": "dd39bf99-74a8-4ee1-ad52-43df6da96aba",
+        "title": "Umanori Sarete Tairyoku ga Nakunaru made Yarareru Akuyaku: Kondo wa Shujinkou no Koukando o Agemakutteitara Zen'in ni Horerareta Ken",
+        "cover": "https://mangadex.org/covers/dd39bf99-74a8-4ee1-ad52-43df6da96aba/e767a05a-46a6-4cbe-8de3-679801e60eb6.jpg"
+      },
+      {
+        "ref": "8a9d2ae3-e896-4308-8c65-21e5e037cbef",
+        "title": "The Forbidden Lust of a Frigid Girl",
+        "cover": "https://mangadex.org/covers/8a9d2ae3-e896-4308-8c65-21e5e037cbef/e287c01e-b182-449d-90b6-86edab4e9eac.png.256.jpg"
+      },
+      {
+        "ref": "c4b1cb49-46e9-405d-8b48-8104de22e659",
+        "title": "Cosmos",
+        "cover": "https://mangadex.org/covers/c4b1cb49-46e9-405d-8b48-8104de22e659/edab09eb-fafd-49bb-9029-e023baeb1600.jpg.256.jpg"
+      }
+    ]
+  }
+}

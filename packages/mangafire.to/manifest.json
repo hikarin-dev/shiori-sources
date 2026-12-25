@@ -133,6 +133,18 @@
       "name": "Popular new releases this month"
     },
     {
+      "id": "recent-quarter",
+      "name": "Popular new releases of the last three months"
+    },
+    {
+      "id": "recent-halfyear",
+      "name": "Popular new releases of the last six months"
+    },
+    {
+      "id": "recent-year",
+      "name": "Popular new releases this year"
+    },
+    {
       "id": "followed-day",
       "name": "Most followed new titles today"
     },
@@ -143,6 +155,18 @@
     {
       "id": "followed-month",
       "name": "Most followed new titles this month"
+    },
+    {
+      "id": "followed-quarter",
+      "name": "Most followed new titles of the last three months"
+    },
+    {
+      "id": "followed-halfyear",
+      "name": "Most followed new titles of the last six months"
+    },
+    {
+      "id": "followed-year",
+      "name": "Most followed new titles this year"
     }
   ],
   "search": {

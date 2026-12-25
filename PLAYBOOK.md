@@ -17,7 +17,7 @@ npm run sources -- <command>
 | `reviewed <id>` | Marks the recordings `check` lists as saying something of people reviewed, as they are now |
 | `live <id> [case…]` | Asks the real site for every case afresh, in the same runner, and writes `live.json`. With cases named, asks those alone again (`icon`: the manifest's icon) |
 | `look <id> [name [address]]` | Opens the site's own pages that `capture.ts`'s cases name (or a new one, at `address`), each counted as a request, and writes the cut-down snapshot and what `capture.ts` says of it ([spec/capture.md](spec/capture.md)) |
-| `read <id> <address> [press…]` | Opens one page of the site whole, for research, counted as a request, presses the controls with those words on them in turn, and writes its markup, its words and a picture of it to `.work/<id>/` (never committed). It needs the manifest's `home` and `hosts` alone |
+| `read <id> <address> [press…]` | Opens one page of the site whole, for research, counted as a request, presses the controls with those words on them in turn, and writes its markup, its words, the requests its scripts made and a picture of it to `.work/<id>/` (never committed). It needs the manifest's `home` and `hosts` alone |
 | `spent <id>` | How many of the build's live requests are used |
 | `sign-in <id>` | The owner's alone: opens the source's sign-in window (for a sign-in by pasting, the window the site's cookies are pasted in; for a key, the window it's entered in) and ends when it is closed. Never run it |
 | `sign-out <id>` | Removes the key the owner entered, or the cookies they pasted |
@@ -140,6 +140,10 @@ source that leaves out what its site offers passes every other check, so this is
 
 - **The front page and every menu:** each list, ranking and shelf, each window of time ("top this week"), on any host of the site (`listings`).
   Each entry is opened before it is left out: a name says nothing sure (one called "Official" was a list of series, by a request no page before it made).
+  One is left out only for one of the four reasons of [spec/package.md](spec/package.md) (`because`). A list its staff keep by hand is owed: the
+  `.asked.txt` that `read` writes names the request the page made for it, and where its id comes from.
+- **What the site keeps apart from the title** (its score, its follows, its views) is often a request of its own in the API, and
+  often takes several titles at once: look through the whole of the documentation before `fields` says a detail isn't there.
 - **A title's page, whole, from top to bottom,** for two titles unlike each other, and the API's answer for them: each thing
   said is a detail of the model or isn't. What the model has a place for is given; `fields` says why for each that isn't.
 - **The search page and its help page:** each control, and each word the box understands (leaving a tag out, an uploader,
@@ -184,7 +188,8 @@ it. For a site people already have galleries from, it's the key those galleries 
   they show ([spec/package.md](spec/package.md)). Its API often takes fewer: then the search reads the page.
   Look at the page as a person sees it, its filters opened: `read <id> <address> "Show filters"` presses the control with
   those words first, and keeps a picture beside the words. Press the gear or menu in the site's header too:
-  some keep filters there. In the manifest each takes the id the table of filters has for it and stands in that table's
+  some keep filters there. A button with no words on it is pressed by its element's id (`"#menu"`). Count the site's tags: 200 or fewer
+  are options to tick, each group a filter with its leave-out, and only more than that are typed (`exclude`, with `tags`). In the manifest each takes the id the table of filters has for it and stands in that table's
   order ([spec/package.md](spec/package.md), Filters), whatever the site's is, and the control its question asks for: a row of
   boxes under one name is one filter of the kind `many`, never a `toggle` for each. Try each menu for what it does twice over (a second press that leaves out).
   Its other parts are step 2's answers: `listings`, `words`, `reader`, `fields`, `versions`, `quality`, `api`.
@@ -249,7 +254,7 @@ Then the site's own pages. **Every source whose site has web pages people read o
 galleries for download, keep what's read, and show kept or translated pages in the site's place.
 
 0. Write each case first, `cases/pages/<name>.json`, with its `address` and what to `keep`: a reader's page for each way it
-   shows pages, and a list.
+   shows pages, a list, and the site's page of each list the search has no order for (`list`: `live` holds the source's list against it).
 1. Write `capture.ts`: the reader's pictures, the page each one is, and what a list page lists.
 2. `look <id> <name> <address>` for a page of the reader, and for a list.
 3. Read each case's `gives` whole, as an answer file, and fix `capture.ts` until it's right.

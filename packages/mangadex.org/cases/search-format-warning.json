@@ -1,0 +1,32 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "filters": {
+        "format": [
+          "long-strip"
+        ],
+        "not-format": [
+          "adaptation"
+        ],
+        "warning": [
+          "gore"
+        ],
+        "not-genre": [
+          "romance"
+        ]
+      },
+      "sort": "popular"
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-api-mangadex-org-manga-tag-ecc0634c",
+    "get-api-mangadex-org-manga-32df4994"
+  ],
+  "gives": "search-format-warning.answer.json"
+}

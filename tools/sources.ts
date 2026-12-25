@@ -189,12 +189,13 @@ async function ranLive(id: string, names: string[]): Promise<number> {
   const { record, said, live: asked, waiting, elsewhere } = await live(pkg, names);
   for (const [name, verdict] of Object.entries(record.cases)) console.log(`${verdict === 'same' ? 'same' : 'FAIL'}  ${name}${verdict === 'same' ? '' : `  ${verdict}`}`);
   if (record.icon) console.log(record.icon === 'same' ? 'same  icon' : `FAIL  icon  ${record.icon}`);
+  for (const [name, verdict] of Object.entries(record.lists ?? {})) console.log(verdict === 'same' ? `same  ${name} (a list against the site's page of it)` : `FAIL  ${name}  ${verdict}`);
   waitingFor(pkg, waiting);
   elsewhereFor(pkg, elsewhere);
   for (const line of said) console.log(`      the page said: ${line}`);
   console.log(`Hosts its requests reached: ${record.hosts.join(', ') || 'none'}`);
   console.log(`${asked} asked of the site now; ${spent(pkg.recordings)} of ${budget(pkg.recordings)} live requests used. Wrote live.json.`);
-  return [...Object.values(record.cases), record.icon ?? 'same'].every((verdict) => verdict === 'same') ? 0 : 1;
+  return [...Object.values(record.cases), ...Object.values(record.lists ?? {}), record.icon ?? 'same'].every((verdict) => verdict === 'same') ? 0 : 1;
 }
 
 // The cases a run left out, since they run signed in and the owner hasn't signed in: no key entered, or no session.
@@ -254,11 +255,12 @@ async function readWhole(id: string, address: string, presses: string[]): Promis
   if (!got?.html) { console.log(`NOTHING SEEN  the page at ${address} didn't open. It answered ${got?.met ?? 'nothing'}`); return 1; }
   const file = join(ROOT, '.work', id, `read-${createHash('sha256').update([address, ...presses].join('\n')).digest('hex').slice(0, 8)}`);
   mkdirSync(join(ROOT, '.work', id), { recursive: true });
-  const { html, words } = JSON.parse(got.html) as { html: string; words: string };
+  const { html, words, asked } = JSON.parse(got.html) as { html: string; words: string; asked: string[] };
   writeFileSync(`${file}.html`, html);
   writeFileSync(`${file}.txt`, `${got.title}\n${got.address}\n\n${words}\n`);
+  writeFileSync(`${file}.asked.txt`, asked.map((url) => `${url}\n`).join(''));
   if (got.picture) writeFileSync(`${file}.png`, Buffer.from(got.picture, 'base64'));
-  console.log(`read  ${got.address}: "${got.title}", ${words.length} characters of words\n      ${relative(ROOT, file)}.html\n      ${relative(ROOT, file)}.txt\n${got.picture ? `      ${relative(ROOT, file)}.png\n` : ''}${spent(pkg.recordings)} of ${budget(pkg.recordings)} live requests used.`);
+  console.log(`read  ${got.address}: "${got.title}", ${words.length} characters of words\n      ${relative(ROOT, file)}.html\n      ${relative(ROOT, file)}.txt\n      ${relative(ROOT, file)}.asked.txt (${asked.length} requests its scripts made)\n${got.picture ? `      ${relative(ROOT, file)}.png\n` : ''}${spent(pkg.recordings)} of ${budget(pkg.recordings)} live requests used.`);
   return 0;
 }
 

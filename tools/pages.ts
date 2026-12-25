@@ -65,10 +65,13 @@ export async function readSnapshots(pkg: Package, cases: PageCase[] = readPageCa
 }
 
 /**
- * What `read` keeps of a page: all of it, once it has loaded and what it is to press is pressed (runner/look.ts: a site's
+ * What `read` keeps of a page: its markup, its words and the requests its scripts made, all of it, once it has loaded and what it is to press is pressed (runner/look.ts: a site's
  * filters are often made only as they're opened), and stands as it was a moment before.
  */
+const FILLS = 3000;   // how long after its load a page that fills itself is given
 export const WHOLE = `globalThis.shioriLook = {
-  seen: () => (document.readyState === 'complete' ? { open: null, pages: [], listed: [{ ref: String(document.documentElement.outerHTML.length) }] } : null),
-  cut: () => JSON.stringify({ html: document.documentElement.outerHTML, words: document.body?.innerText ?? '' }),
+  seen: () => (document.readyState === 'complete' && performance.now() - performance.getEntriesByType('navigation')[0].loadEventEnd > ${FILLS} ? { open: null, pages: [], listed: [{ ref: String(document.documentElement.outerHTML.length) }] } : null),
+  cut: () => JSON.stringify({ html: document.documentElement.outerHTML, words: document.body?.innerText ?? '',
+    // (What its scripts asked for, each once. A long value that is no id may be a token: it stays out.)
+    asked: [...new Set(performance.getEntriesByType('resource').filter((one) => ['fetch', 'xmlhttprequest'].includes(one.initiatorType)).map((one) => one.name.replace(/(=)(?![0-9a-f-]{36}(?:&|$))[^&]{40,}/g, '$1…')))] }),
 };`;

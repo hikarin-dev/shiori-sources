@@ -1,0 +1,14 @@
+{
+  "call": "list",
+  "args": [
+    "recent-quarter",
+    null
+  ],
+  "asks": [
+    "page-site-get-248898ab"
+  ],
+  "proves": [
+    "S3.1"
+  ],
+  "gives": "recent-quarter-1.answer.json"
+}

@@ -1,0 +1,26 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "filters": {
+        "only": true,
+        "original": [
+          "zh-hans"
+        ],
+        "demographic": [
+          "none"
+        ]
+      },
+      "sort": "new"
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-api-mangadex-org-manga-3cc4be4f"
+  ],
+  "gives": "search-only.answer.json"
+}

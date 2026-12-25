@@ -1,6 +1,84 @@
 {
   "items": [
     {
+      "ref": "1cc75d3a-f378-4bb4-8780-083c89adfa6e",
+      "title": {
+        "ja-Latn": "Ura Aru Girl ni Ore dake Shitteru Suki ga Aru",
+        "ja": "ウラあるガールに俺だけ知ってるスキがある",
+        "en": "Ura Girls: \"Only I Know Their True Colors\""
+      },
+      "description": {
+        "en": "Yoshizumi Yukimaru has just enrolled at Shiranami Academy, a prestigious all-girls school that went coed this year. With students opposed to the change calling the shots, Yukimaru starts making his own moves behind the scenes. But as it turns out, each of the girls he meets has a secret side of her own—?!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/1cc75d3a-f378-4bb4-8780-083c89adfa6e/1b2f60c8-cdba-4194-b58c-49b03a0ac790.jpg",
+      "people": [
+        {
+          "name": "Fukuda Shuuto",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Tonokokoro",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "crossdressing"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "id"
+      ],
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/detail/KC_021890_S/episodes/KC_0218900000200011_E?episodeType=latest"
+        }
+      ]
+    },
+    {
       "ref": "7b40ed58-2036-4eb2-a3e2-1fbbed207438",
       "title": {
         "en": "Marinka's Walking Library",
@@ -50,6 +128,11 @@
         "en"
       ],
       "links": [
+        {
+          "site": "MyAnimeList",
+          "id": "198932",
+          "url": "https://myanimelist.net/manga/198932"
+        },
         {
           "site": "Original",
           "url": "https://www.shonengahosha.co.jp/book_Search.php?bookTag=%E3%83%A9%E3%83%A0%E3%83%80"
@@ -143,6 +226,11 @@
       ],
       "links": [
         {
+          "site": "MyAnimeList",
+          "id": "198929",
+          "url": "https://myanimelist.net/manga/198929"
+        },
+        {
           "site": "Original",
           "url": "https://bookwalker.jp/de33d01a23-85d7-48cd-87c2-bfa4cb891ceb/"
         }
@@ -206,6 +294,9 @@
         "ja-Latn": "Baito-saki no Wolf-senpai ga Boku ni dake Natsuite iru",
         "en": "My Wolf-Like Senpai Only Clings to Me",
         "ja": "バイト先のウルフ先輩が僕にだけ懐いている"
+      },
+      "description": {
+        "en": "Small frame, big attitude! A romantic comedy about a part-timer and their senpai at work.\n\nOfficial X"
       },
       "cover": "https://uploads.mangadex.org/covers/dead528c-91e3-46dd-b4cd-0798eb7c7b89/7648da08-672c-46a5-9ee9-a054a5c8b7e6.png",
       "people": [
@@ -306,6 +397,11 @@
           "site": "AniList",
           "id": "220839",
           "url": "https://anilist.co/manga/220839"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "198928",
+          "url": "https://myanimelist.net/manga/198928"
         },
         {
           "site": "Original",
@@ -538,6 +634,58 @@
       "original": "ja",
       "languages": [
         "vi"
+      ]
+    },
+    {
+      "ref": "1b284876-f28f-44b9-bb8b-b417978ae51a",
+      "title": {
+        "en": "Blissfull XX",
+        "ko": "[웅!니가 좋아 단편선] 환희로운 XX"
+      },
+      "description": {
+        "fr": "Lors des funérailles de son mari, une ancienne enseignante veuve est approchée par l'étudiant adulte qui a remboursé ses dettes et qui l'entraîne désormais dans des retrouvailles obsessionnelles méticuleusement planifiées."
+      },
+      "cover": "https://uploads.mangadex.org/covers/1b284876-f28f-44b9-bb8b-b417978ae51a/1e35c6eb-9aee-4f5c-bd86-84c057c11037.jpg",
+      "people": [
+        {
+          "name": "Sang-Deok Jo",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "tag",
+          "name": "sexual violence"
+        },
+        {
+          "kind": "genre",
+          "name": "girls' love"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhwa",
+      "rating": "pornographic",
+      "status": "ongoing",
+      "original": "ko",
+      "languages": [
+        "fr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "221178",
+          "url": "https://anilist.co/manga/221178"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.lezhin.com/ko/comic/joy_xx"
+        }
       ]
     },
     {
@@ -1344,7 +1492,716 @@
           "url": "https://www.sunday-webry.com/episode/12207421983909949999"
         }
       ]
+    },
+    {
+      "ref": "e59c4b11-97ca-480a-bedd-f9d5d6db9467",
+      "title": {
+        "ja-Latn": "Josei ni Nareru Kusuri",
+        "ja": "女性になれる薬",
+        "en": "A Drug That Turns You into a Woman"
+      },
+      "description": {
+        "en": "A professor tests his new drug on himself, convinced it will turn him into a beautiful woman. His assistant points out that the formula only promised the last part. A year later, the professor returns to the lab with a very different research project in mind."
+      },
+      "cover": "https://uploads.mangadex.org/covers/e59c4b11-97ca-480a-bedd-f9d5d6db9467/b974e1ad-e136-468c-b0f2-8a1f5f001ed2.jpg",
+      "people": [
+        {
+          "name": "KOTA",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        },
+        {
+          "kind": "theme",
+          "name": "genderswap"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "en"
+      ],
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://www.pixiv.net/artworks/145089505"
+        }
+      ]
+    },
+    {
+      "ref": "dd39bf99-74a8-4ee1-ad52-43df6da96aba",
+      "title": {
+        "ja-Latn": "Umanori Sarete Tairyoku ga Nakunaru made Yarareru Akuyaku: Kondo wa Shujinkou no Koukando o Agemakutteitara Zen'in ni Horerareta Ken",
+        "ja": "馬乗りされて体力がなくなるまでやられる悪役 今度は主人公の好感度を上げまくっていたら全員に惚れられた件",
+        "en": "A Villain Who Gets Pinned Down and Beaten Until They Run Out of Stamina"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Umanori Sarete Tairyoku ga Nakunaru made Yarareru Akuyaku: Kondo wa Shujinkou no Koukando wo Agemakutteitara Zen'in ni Horerareta Ken"
+        }
+      ],
+      "description": {
+        "en": "One day, it all came back to me. I’d been reincarnated as Kasashima Yuuji, the villain of an eroge who ends up getting straddled and beaten to a pulp by the heroines for bullying the protagonist!\n\nAll I had to do to avoid that bad ending was leave the protagonist alone.\n\nOr so I thought. I started acting like your average high school guy, but now everyone’s affection levels toward me are skyrocketing—the protagonist (who’s a guy!), the gorgeous twin heroines, and even the extras?!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/dd39bf99-74a8-4ee1-ad52-43df6da96aba/e767a05a-46a6-4cbe-8de3-679801e60eb6.jpg",
+      "people": [
+        {
+          "name": "Hinami Yuui",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Kanmi Mitsu",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "harem"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "id"
+      ],
+      "links": [
+        {
+          "site": "MangaUpdates",
+          "id": "nsbxd14",
+          "url": "https://www.mangaupdates.com/series/nsbxd14"
+        },
+        {
+          "site": "Original",
+          "url": "https://mechacomic.jp/books/332223"
+        }
+      ]
+    },
+    {
+      "ref": "82ae20e3-3936-4ec0-bdb3-a5b49a3f6145",
+      "title": {
+        "ja-Latn": "Shouri no Megami: Nikke Dengeki Comic Anthology",
+        "ja": "勝利の女神：NIKKE 電撃コミックアンソロジー",
+        "es-419": "Goddess of Victory: NIKKE - Antología de cómics Dengeki"
+      },
+      "description": {
+        "es-419": "Antología oficial de cómics basada en el juego para móviles *Goddess of Victory: NIKKE*, supervisada por SHIFT UP.\n\nVarios autores retratan a las Nikkes y a su Comandante en historias cortas que van de la comedia cotidiana al drama."
+      },
+      "cover": "https://uploads.mangadex.org/covers/82ae20e3-3936-4ec0-bdb3-a5b49a3f6145/23cb3357-4b7c-48e7-9445-ee20fe87a8b4.jpg",
+      "people": [
+        {
+          "name": "Ishizuki Melocore",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Nezuno Miku",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Jinsei Makegumi",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Mimishiki",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Ichifuji Nitaka",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Dormicum",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Sabu Arare",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Asahina Shiori",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Mikage Baku",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "format",
+          "name": "anthology"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "original": "ja",
+      "languages": [
+        "es-419"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "216561",
+          "url": "https://anilist.co/manga/216561"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "yx737b4",
+          "url": "https://www.mangaupdates.com/series/yx737b4"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.kadokawa.co.jp/product/322410000765/"
+        }
+      ]
+    },
+    {
+      "ref": "dd3b7218-e526-489f-9d07-bf65f9780c7c",
+      "title": {
+        "ja-Latn": "Miketama",
+        "ja": "みけたま"
+      },
+      "cover": "https://uploads.mangadex.org/covers/dd3b7218-e526-489f-9d07-bf65f9780c7c/2692c2df-8162-4698-9953-76be9067b048.jpg",
+      "people": [
+        {
+          "name": "Kagisora Tomiyaki",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "girls' love"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "ko"
+      ]
+    },
+    {
+      "ref": "a9909125-9b56-491a-af91-2299b7fbafc9",
+      "title": {
+        "ja-Latn": "Eroge Zukina Bishoujo wa Eroge Mitaina Koto Zenbu Shite Hoshii",
+        "ja": "好きな美少女は、エロゲみたいなこと全部シてほしい",
+        "en": "The Beautiful Girl Who Loves Eroge Wants to Try Everything That Happens in an Eroge",
+        "id": "Gadis Cantik yang Suka Eroge Ingin Melakukan Semua Hal Seperti di Eroge"
+      },
+      "description": {
+        "en": "Noelle Lambert, a transfer student from France, is beautiful but aloof. Her classmate, Akiba Masato, thought he'd never have anything to do with her, but one day she picks up a drawing he's made and mutters a cryptic remark. The story then takes an unexpected turn, and before Masato knows it, Noelle is taking off her panties right in front of him—!? \"Please make an erotic game with me.\" Kagami Yuu's latest comic adaptation is a romantic comedy where creativity and eroticism intertwine!!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/a9909125-9b56-491a-af91-2299b7fbafc9/cd0825af-4a84-4bf7-b1f5-08d6229c7d91.png",
+      "people": [
+        {
+          "name": "Kagami Yuu",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Meru Hanabe",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "harem"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "id",
+        "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "221502",
+          "url": "https://anilist.co/manga/221502"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "the-beautiful-girl-who-loves-ege-wants-to-do-everything-just-like-in-an-ege",
+          "url": "https://www.novelupdates.com/series/the-beautiful-girl-who-loves-ege-wants-to-do-everything-just-like-in-an-ege"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "198892",
+          "url": "https://myanimelist.net/manga/198892"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/detail/KC_021807_S/episodes/KC_0218070000200011_E?episodeType=first"
+        }
+      ]
+    },
+    {
+      "ref": "8d3e70a0-d94b-400a-9562-c9317985fab2",
+      "title": {
+        "ja-Latn": "Tsukaete! Koharu",
+        "id": "Layanilah! Koharu",
+        "en": "Serving! KOHARU"
+      },
+      "description": {
+        "en": "NekoTofu's commercial debut work comes back 10 years later in digital format! A slice-of-life slapstick 4-panel manga style comedy in a school setting. Featuring samurai admirer Koharu and well meaning meddler Natsuki."
+      },
+      "cover": "https://uploads.mangadex.org/covers/8d3e70a0-d94b-400a-9562-c9317985fab2/3a102166-2a80-4c20-8450-757dae34e97c.png",
+      "people": [
+        {
+          "name": "Nekotoufu",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2009
+      },
+      "original": "ja",
+      "languages": [
+        "id"
+      ],
+      "links": [
+        {
+          "site": "MyAnimeList",
+          "id": "87253",
+          "url": "https://myanimelist.net/manga/87253"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.dlsite.com/home/work/=/product_id/RJ355542.html"
+        }
+      ]
+    },
+    {
+      "ref": "ce955cae-11e5-4c18-af9a-119d762e62e8",
+      "title": {
+        "ja-Latn": "Otto ni Naisho de Omocha no Hanashi",
+        "ja": "夫にないしょで おもちゃの話",
+        "en": "Secrets From Hubby: Toy Edition"
+      },
+      "cover": "https://uploads.mangadex.org/covers/ce955cae-11e5-4c18-af9a-119d762e62e8/7327dd19-e5a9-4a47-b9ca-6ca8b1db7a78.jpg",
+      "people": [
+        {
+          "name": "Mabo",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "theme",
+          "name": "animals"
+        },
+        {
+          "kind": "format",
+          "name": "doujinshi"
+        }
+      ],
+      "category": "doujinshi",
+      "rating": "pornographic",
+      "status": "completed",
+      "years": {
+        "start": 2024
+      },
+      "original": "ja",
+      "languages": [
+        "en"
+      ],
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://book.dmm.co.jp/product/4488752/b129dbnka12711/"
+        }
+      ]
+    },
+    {
+      "ref": "156a2145-8e31-4a1c-8506-61cf5dfbe32f",
+      "title": {
+        "ko-Latn": "Ssamnida Cheollimamateu",
+        "en": "Pegasus Market",
+        "ko": "쌉니다 천리마마트"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Cheap Cheollima Mart"
+        },
+        {
+          "lang": "ko-Latn",
+          "text": "Ssamnida Cheonlimamart"
+        }
+      ],
+      "description": {
+        "en": "\"The customer is not king—the employee is!\" An original webtoon with an unhinged, wild imagination that goes even further than those absurd, over-the-top dramas.\n\nSource: Naver Webtoon",
+        "ko": "\"고객은 왕이 아니다, 직원이 왕이다!\" 병맛 드라마를 뛰어넘는 미친 상상력의 원작 웹툰"
+      },
+      "cover": "https://uploads.mangadex.org/covers/156a2145-8e31-4a1c-8506-61cf5dfbe32f/e270fb33-cff4-4511-988e-9336f7d92143.jpg",
+      "people": [
+        {
+          "name": "Kyusam KIM",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2010
+      },
+      "original": "ko",
+      "languages": [
+        "en"
+      ],
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "Anime-Planet",
+          "id": "pegasus-market",
+          "url": "https://www.anime-planet.com/manga/pegasus-market"
+        },
+        {
+          "site": "Original",
+          "url": "https://naver.me/xkxXodw5"
+        }
+      ]
+    },
+    {
+      "ref": "557f2173-7c3f-4243-b507-68fa5c70d4c6",
+      "title": {
+        "en": "The Egg Project"
+      },
+      "description": {
+        "fr": "Riku et Cherry ne peuvent pas se voir en peinture. Alors devoir élever un œuf ensemble ? Une vraie galère.\n\nAssociés malgré eux pour leur projet de terminale, les étincelles fusent. Entre protéger ce fragile bébé-œuf et gérer ce qu'ils ressentent, les deux lycéens vont devoir éviter la catastrophe."
+      },
+      "cover": "https://uploads.mangadex.org/covers/557f2173-7c3f-4243-b507-68fa5c70d4c6/653717a9-85cc-44f0-87dc-90938baa2ff7.jpg",
+      "people": [
+        {
+          "name": "amyahue!",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "boys' love"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "rating": "safe",
+      "status": "hiatus",
+      "years": {
+        "start": 2025
+      },
+      "original": "en",
+      "languages": [
+        "fr"
+      ],
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "Anime-Planet",
+          "id": "the-egg-project",
+          "url": "https://www.anime-planet.com/manga/the-egg-project"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.webtoons.com/en/romance/the-egg-project/list?title_no=7583"
+        }
+      ]
+    },
+    {
+      "ref": "5a5b21f0-237a-43c1-9881-d44d859fca24",
+      "title": {
+        "ja-Latn": "Imouto-chan no Iu Toori ni Shiteitara Haou ni Nacchatta kedo, Dou Shiyou?",
+        "ja": "妹ちゃんの言うとおりにしていたら覇王になっちゃったけど、どうしよう？",
+        "es-419": "Hice todo lo que mi hermanita me dijo y terminé convirtiéndome en un Rey Supremo"
+      },
+      "description": {
+        "en": "Van Arlengs, known as the \"Kingdom's Strongest Knight,\" achieved so many feats in battle that he earned the Crown Prince's jealousy and was ordered to be demoted to the northern frontier. In times like this, he has no choice but to rely on his little sister, Moa!\n\n\"What should I do, little sister?!\"\n—Wait, we're staging a coup d'état?!\n—And it actually succeeds and I become king?!\n—And somehow my wives just keep multiplying?!\n\nThus begins a world-conquering harem fantasy featuring a physically unmatched (yet timid) older brother and his scheming mastermind of a little sister!",
+        "es-419": "La historia sigue a un joven común que decide vivir su vida siguiendo ciegamente los consejos y planes de su astuta y manipuladora hermana menor. Lo que comienza como una forma de evitar problemas rápidamente se sale de control, ya que las brillantes tácticas de la niña resultan ser tan extraordinarias que, sin quererlo, el protagonista empieza a acumular un poder inmenso. Derrotando enemigos y conquistando territorios accidentalmente, termina siendo venerado y temido como un \"Rey Supremo\" (Haou). Ahora, atrapado en una posición de poder absoluto que nunca pidió, debe lidiar con las cómicas situaciones de liderar un imperio fundado enteramente en las locas directrices de su hermanita."
+      },
+      "cover": "https://uploads.mangadex.org/covers/5a5b21f0-237a-43c1-9881-d44d859fca24/d4c5a555-837e-4997-8678-5ded8909503e.png",
+      "people": [
+        {
+          "name": "LeonarD (レオナールD)",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "theme",
+          "name": "harem"
+        },
+        {
+          "kind": "theme",
+          "name": "military"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "original": "ja",
+      "languages": [
+        "es-419"
+      ],
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://www.123hon.com/nova/web-comic/imouto-chan/"
+        }
+      ]
     }
   ],
-  "next": 20
+  "next": 32
 }

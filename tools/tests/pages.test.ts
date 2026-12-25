@@ -12,7 +12,7 @@ import { readerFault } from '../offered.ts';
 import { verdicts, type Evidence } from '../checks.ts';
 import type { Manifest } from '../host.ts';
 import { WHOLE, lookScript, readSnapshots, writeSnapshot } from '../pages.ts';
-import { pressed } from '../runner/look.ts';
+import { alone, pressed } from '../runner/look.ts';
 import { chromePath } from '../replay/run.ts';
 import type { PageCase, PageSeen } from '../replay/shapes.ts';
 import type { Package } from '../store.ts';
@@ -103,6 +103,8 @@ test('read presses the controls named, in turn, before it keeps the page: what e
     await page.setContent(`<button style="display:none">Filters</button><button onclick="this.insertAdjacentHTML('afterend', '<div role=combobox onclick=\\'this.textContent=&quot;Manga, Manhwa&quot;\\'>Type</div>')">Filters</button>`);
     await page.evaluate(WHOLE);
     const words = async () => (JSON.parse(await page.evaluate('shioriLook.seen() && shioriLook.cut()') as string) as { words: string }).words.replace(/\s+/g, ' ');
+    assert.equal(await page.evaluate('shioriLook.seen()'), null, 'a page just loaded is given time to fill itself');
+    await page.waitForFunction('shioriLook.seen()');
     assert.equal(await words(), 'Filters');
     assert.equal(await page.evaluate(pressed('No such')), false);
     assert.equal(await page.evaluate(pressed('Filters')), true, 'the one in sight');
@@ -111,5 +113,15 @@ test('read presses the controls named, in turn, before it keeps the page: what e
     await page.setContent('<div onclick="this.append(\' open\')"><span>Menu</span></div>');
     assert.equal(await page.evaluate(pressed('Menu')), true, 'one the site made no control of');
     assert.equal(await page.evaluate('document.body.innerText'), 'Menu open');
+    await page.setContent('<div role="option" onmousedown="this.append(\' chosen\')">Week</div>');
+    assert.equal(await page.evaluate(pressed('Week')), true);
+    assert.equal(await page.evaluate('document.body.innerText'), 'Week chosen', 'one that hears the button go down');
+    await page.setContent('<nav>Popular</nav><section id="week"><b>Week</b></section><section id="month">Month</section>');
+    assert.equal(await page.evaluate(alone('#week b')), true);
+    assert.equal(await page.evaluate('document.body.innerText'), 'Week', 'one part of the page alone');
+    assert.equal(await page.evaluate(alone('#year')), false);
+    await page.setContent('<button id="gear" onclick="this.textContent = 1"></button>');
+    assert.equal(await page.evaluate(pressed('#gear')), true, 'one with no words on it, by its id');
+    assert.equal(await page.evaluate('document.body.innerText'), '1');
   } finally { await browser.close(); }
 });

@@ -11,10 +11,11 @@ import { stable } from './cases.ts';
 import { owedLive, keptRecords, points, seenByOwner, signedOutCases, todays, verdicts, waiting, type Evidence, type LiveRecord, type Linted, type Verdict } from './checks.ts';
 import { SPEC, manifestFaults, needsOf, nextVersion, type CallName, type Index, type IndexEntry, type Json, type Manifest, type Published } from './host.ts';
 import { lintSite, siteReplaces } from './lint.ts';
-import { readPageCases, readSnapshots } from './pages.ts';
+import { pageFault } from './offered.ts';
+import { lookScript, readPageCases, readSnapshots } from './pages.ts';
 import { toReview } from './review.ts';
 import { readAnswer, readExchanges, readPackage, readRecordings, spend, unusedRecordings, type Package } from './store.ts';
-import { develop, type Start } from './runner/start.ts';
+import { develop, lookAt, type Start } from './runner/start.ts';
 import type { Result } from './runner/shapes.ts';
 import { withBrowser } from './replay/run.ts';
 import { GIVES } from '../../desktop/source-library/packages.ts';
@@ -185,18 +186,24 @@ export async function iconFault(address: string, ask: typeof fetch = fetch): Pro
  * site pages and its session the host's own. Each call must still answer what its recordings showed, by shape (the
  * site's content moves on; its fields mustn't go missing). With cases named, those alone are asked again and their
  * verdicts replace the old ones, in a record of this same code. Each verdict is kept with when it was given (`asked`),
- * so a case recorded again after it is known to need asking again. The icon is asked too, by the name `icon`.
+ * so a case recorded again after it is known to need asking again. The icon is asked too, by the name `icon`,
+ * and each page case that shows a list (`list`) is opened, with that list asked in the same run, and the two compared (S3.1).
  */
 export async function live(pkg: Package, names: string[] = [], o: Start = {}): Promise<{ record: LiveRecord & { cases: Record<string, string>; asked: Record<string, string> }; live: number; said: string[]; waiting: string[]; elsewhere: string[] }> {
   const before = names.length ? (existsSync(liveFile(pkg)) ? json(liveFile(pkg)) as LiveRecord & { cases: Record<string, string> } : undefined) : undefined;
   if (names.length && before?.sourceHash !== sourceHash(pkg)) throw new Error('there is no record of a whole run against this code to put a case\'s verdict into: run every case');
   const named = names.filter((name) => name !== 'icon');
-  const unknown = named.filter((name) => !pkg.cases.some((c) => c.name === name));
+  const lists = readPageCases(pkg).filter((c) => c.list);
+  const unknown = named.filter((name) => ![...pkg.cases, ...lists].some((c) => c.name === name));
   if (unknown.length) throw new Error(`no case named ${unknown.join(', ')}`);
   // (A family's case not yet recorded for the site has no answer to hold the site's to: it's recorded first.)
   const unrecorded = names.filter((name) => pkg.unrecorded?.includes(name));
   if (unrecorded.length) throw new Error(`${unrecorded.join(', ')} ${unrecorded.length === 1 ? 'is a case' : 'are cases'} of its family not yet recorded for this site: record first (npm run sources -- record ${pkg.id} ${unrecorded.join(' ')})`);
-  const asked = (names.length ? pkg.cases.filter((c) => names.includes(c.name)) : pkg.cases).filter((c) => !pkg.unrecorded?.includes(c.name));
+  const pages = lists.filter((c) => !names.length || names.includes(c.name));
+  const caseOf = (list: string) => pkg.cases.find((c) => c.call === 'list' && c.args[0] === list && c.args[1] == null && c.args[2] == null && !c.throws);
+  const bare = pages.find((c) => !caseOf(c.list!));
+  if (bare) throw new Error(`the page case ${bare.name} shows the list "${bare.list}", and no case asks the source for that list's first part with nothing else chosen`);
+  const asked = (names.length ? pkg.cases.filter((c) => names.includes(c.name) || pages.some((p) => caseOf(p.list!) === c)) : pkg.cases).filter((c) => !pkg.unrecorded?.includes(c.name));
   const out = asked.length ? await develop(pkg, 'live', asked, o) : { ran: [], live: 0, hosts: [], said: [] } as Result;
   const drawn = !pkg.manifest.icon?.startsWith('https:'), icon = !drawn && (!names.length || names.length > named.length);
   if (icon) { spend(pkg.recordings); out.live++; }
@@ -215,6 +222,17 @@ export async function live(pkg: Package, names: string[] = [], o: Start = {}): P
     }
     when[c.name] = at;
   }
+  const shown: Record<string, string> = { ...before?.lists };
+  if (pages.length) {
+    const seen = await lookAt(pkg, pages, (await lookScript(pkg))!, o);
+    out.live += seen.length;
+    for (const c of pages) {
+      const ran = out.ran.find((one) => one.name === caseOf(c.list!)!.name), listed = seen.find((one) => one.name === c.name)?.seen?.listed;
+      if (!ran?.value) continue;   // (its own case says why)
+      const refs = (ran.value as unknown as { items: { ref: string }[] }).items.map((item) => item.ref);
+      shown[c.name] = listed ? pageFault(refs, listed.map((one) => one.ref)) ?? 'same' : 'capture.ts lists nothing on the site\'s page of it';
+    }
+  }
   const verdict = Object.values(cases).every((one) => one === 'same') ? 'pass' as const : 'fail' as const;
   const reached = hosts.size > 0;
   // A site page's script is proved against the site only by a run whose cases asked one (S5.1, S5.4).
@@ -222,6 +240,7 @@ export async function live(pkg: Package, names: string[] = [], o: Start = {}): P
   const record = {
     at, sourceHash: sourceHash(pkg), requests: (before?.requests ?? 0) + out.live, hosts: [...hosts].sort(), cases, asked: when,
     ...(icon ? { icon: await iconFault(pkg.manifest.icon!) ?? 'same' } : before?.icon ? { icon: before.icon } : {}),
+    ...(Object.keys(shown).length ? { lists: shown } : {}),
     // A site of a family passes against its own site by this run alone (S10.3).
     points: {
       'S3.15': verdict, ...(reached ? { 'S1.10': verdict, 'S4.3': verdict } : {}), ...(paged ? { 'S5.1': verdict, 'S5.4': verdict } : {}),

@@ -82,13 +82,16 @@
     "Toplists: Galleries, Past Year": "popular-year",
     "Toplists: Galleries, All-Time": "popular-all",
     "Toplists: Uploaders, Taggers, Hentai@Home and others": {
-      "left": "they rank the site's members, and no gallery"
+      "left": "they rank the site's members, and no gallery",
+      "because": "other"
     },
     "Watched, Favorites": {
-      "left": "a member's own lists: no source has a person's own list yet"
+      "left": "a member's own lists: no source has a person's own list yet",
+      "because": "own"
     },
     "Torrents": {
-      "left": "torrent files, which are another program's to fetch"
+      "left": "torrent files, which are another program's to fetch",
+      "because": "other"
     }
   },
   "words": {
@@ -115,5 +118,15 @@
     "direction": "neither the page nor the API says which way it is read",
     "links": "a gallery's page links its torrents, its archive and the site's own pages, and no other site's",
     "stats.views": "the page and the API count no views"
+  },
+  "tags": {
+    "count": 1390,
+    "at": "https://ehwiki.org/wiki/Fetish_Listing"
+  },
+  "unshown": {
+    "popular-day": "on E-Hentai alone, whose source proves it: https://e-hentai.org/toplist.php?tl=15",
+    "popular-month": "on E-Hentai alone, whose source proves it: https://e-hentai.org/toplist.php?tl=13",
+    "popular-year": "on E-Hentai alone, whose source proves it: https://e-hentai.org/toplist.php?tl=12",
+    "popular-all": "on E-Hentai alone, whose source proves it: https://e-hentai.org/toplist.php?tl=11"
   }
 }

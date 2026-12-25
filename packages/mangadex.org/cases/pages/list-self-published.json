@@ -1,0 +1,42 @@
+{
+  "address": "https://mangadex.org/titles/selfpublished",
+  "list": "self-published",
+  "keep": [
+    "a[href*='/title/']"
+  ],
+  "gives": {
+    "open": null,
+    "pages": [],
+    "listed": [
+      {
+        "ref": "3e11f43e-3d91-47c8-a2ad-e2f23d36ad4c",
+        "title": "Mimi",
+        "cover": "https://mangadex.org/covers/3e11f43e-3d91-47c8-a2ad-e2f23d36ad4c/81904858-24a3-456c-bd03-29eba093645b.png.256.jpg"
+      },
+      {
+        "ref": "d7e6e960-35aa-4748-9d0a-249c552ed505",
+        "title": "This Bug Won't Leave Me Alone!",
+        "cover": "https://mangadex.org/covers/d7e6e960-35aa-4748-9d0a-249c552ed505/a7e531be-56fc-4165-8032-e168c2875734.png.256.jpg"
+      },
+      {
+        "ref": "d0fef7be-d7e7-4b1d-a30f-23702599bd05",
+        "title": "Scarlet Star",
+        "cover": "https://mangadex.org/covers/d0fef7be-d7e7-4b1d-a30f-23702599bd05/ce88b8ea-62fb-4c87-9176-6cd40a1fb3a2.jpg.256.jpg"
+      },
+      {
+        "ref": "90cd8120-74d4-4146-8751-8c0849d1667f",
+        "title": "KANOIN: My Incubus (Girl)Friend",
+        "cover": "https://mangadex.org/covers/90cd8120-74d4-4146-8751-8c0849d1667f/2003704a-df94-47de-abc7-64f352d6cd23.jpg.256.jpg"
+      },
+      {
+        "ref": "0a857679-768f-4fe7-9026-790a01f03bee",
+        "title": "What Makes Purple?",
+        "cover": "https://mangadex.org/covers/0a857679-768f-4fe7-9026-790a01f03bee/a559ab40-c79e-4562-bf7f-07a2b367e87c.jpg.256.jpg"
+      },
+      {
+        "ref": "b802b061-8166-42d0-b2e2-7679c121cfb3",
+        "title": "Ann's Forbidden Memories"
+      }
+    ]
+  }
+}

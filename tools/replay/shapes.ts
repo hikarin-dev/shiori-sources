@@ -167,6 +167,10 @@ export interface PageCase {
   address: string;
   /** The controls pressed first, in turn, each by the words on it: a way of reading only the reader's own menu turns on. */
   press?: string[];
+  /** The source's list this page of the site shows, by its id: `live` holds the list against it (S3.1). */
+  list?: string;
+  /** The part of the page the list is in, as a selector, where the page shows several: the rest is taken away first. */
+  within?: string;
   /** What its snapshot keeps besides the reader's pictures, as selectors. */
   keep?: string[];
   /** What must be said of it. */

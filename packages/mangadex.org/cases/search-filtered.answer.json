@@ -4595,7 +4595,1968 @@
           "relation": "other"
         }
       ]
+    },
+    {
+      "ref": "4301d363-ee02-43f4-ae24-4cbf29a74830",
+      "title": {
+        "ja-Latn": "Oyasumi Punpun",
+        "pt-BR": "Boa noite Punpun!",
+        "fr": "Bonne nuit Punpun",
+        "es": "Buenas noches, Punpun",
+        "it": "Buona notte Punpun",
+        "pl": "Dobranoc Punpun!",
+        "fil": "Good Night Pung Pung",
+        "fi": "Hyvää yötä Punpun",
+        "tr": "İyi Uykular Punpun",
+        "ru": "Спокойной ночи, Пунпун",
+        "ar": "طابت ليلتك پُنپُن",
+        "ja": "おやすみプンプン",
+        "zh-Hans": "晚安，布布",
+        "ko": "잘자 뿡뿡",
+        "ne": "शुभ रात्री पुनपुन",
+        "uk": "Надобраніч, Пунпун",
+        "en": "Goodnight Punpun",
+        "sr": "Laku Noć Punpune",
+        "id": "Selamat Malam, Punpun",
+        "kk": "Қайырлы түн, Пунпун",
+        "de": "Gute Nacht, Punpun"
+      },
+      "altTitles": [
+        {
+          "lang": "uk",
+          "text": "На добраніч, Пунпун"
+        }
+      ],
+      "description": {
+        "en": "Punpun Onodera is a normal 11-year-old boy living in Japan. Hopelessly idealistic and romantic, Punpun begins to see his life take a subtle—though nonetheless startling—turn to the adult when he meets the new girl in his class, Aiko Tanaka. It is then that the quiet boy learns just how fickle maintaining a relationship can be, and the surmounting difficulties of transitioning from a naïve boyhood to a convoluted adulthood. When his father assaults his mother one night, Punpun realizes another thing: those whom he looked up to were not as impressive as he once thought.\n\nAs his problems increase, Punpun's once shy demeanor turns into voluntary reclusiveness. Rather than curing him of his problems and conflicting emotions, this merely intensifies them, sending him down the dark path of maturity in this grim coming-of-age saga.",
+        "sr": "Laku noć, Punpune priča o odrastanju običnog klinca u gradu kao i svakom drugom. Njegova porodica je disfunkcionalna, nije najbistriji ni najmarljiviji đak i jedino što mu ide od ruke je što može da razgovara sa Bogom kada god to poželi. Ipak, sve to će se promeniti kada u njegovo odeljenje dođe Aiko, a iz njegovog doma odu roditelji.\n\nPunpun želi da osvoji Nobelovu nagradu i spasi svet.\nPunpun želi da se njegovi ne svađaju toliko.\nPunpun želi da se dopadne svojoj simpatiji.\nPazi šta želiš, Punpune.\n\n„Laku noć, Punpune je uspeo ono što su retki planetarno popularni serijali doživeli, a to je da prevaziđe svoju nametnutu ciljanu publiku (tinejdžeri i mladići) i postane manga van žanra, manga iz koje mladi upijaju i uče dok se stariji podsećaju i prihvataju.“\n\n– Aleksandar Nešić, sa websajta Lagune",
+        "uk": "Онодера Пунпун — звичайний японський 11-річний хлопчик. Його безнадійно ідеалістичні та наївні погляди на життя починають повільно, та все ж неминуче змінюватися, коли до його класу переходить нова дівчина - Танака Аіко. Пунпун дізнається наскільки непостійними можуть бути стосунки, наскільки важким може бути дорослішання і наскільки сильно світ відрізняється від того, яким він його колись уявляв.",
+        "pt-BR": "Punpun Onodera é um garoto normal de 11 anos que mora no Japão. Inconsequentemente idealista e romântico, Punpun começa a ver sua vida tomar um rumo sutil — embora ao mesmo tempo surpreendente — rumo à vida adulta quando conhece a nova garota da sua turma, Aiko Tanaka. É então que o garoto quieto aprende o quão instável pode ser manter um relacionamento, e as dificuldades crescentes de fazer a transição de uma infância ingênua para uma vida adulta complicada. Quando seu pai agride sua mãe certa noite, Punpun percebe outra coisa: aqueles que ele admirava não eram tão impressionantes quanto ele pensava.\n\nÀ medida que seus problemas aumentam, o comportamento tímido de Punpun se transforma em reclusão voluntária. Em vez de curá-lo de seus problemas e emoções conflitantes, isso apenas os intensifica, levando-o por um caminho sombrio rumo à maturidade nesta sombria história de amadurecimento."
+      },
+      "cover": "https://uploads.mangadex.org/covers/4301d363-ee02-43f4-ae24-4cbf29a74830/f49f1ab8-6e97-4abf-99b9-4e6c7357a53d.jpg",
+      "people": [
+        {
+          "name": "Asano Inio",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "tag",
+          "name": "sexual violence"
+        },
+        {
+          "kind": "genre",
+          "name": "philosophical"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2007
+      },
+      "original": "ja",
+      "languages": [
+        "es-419",
+        "id",
+        "pt-BR",
+        "vi",
+        "tr",
+        "en",
+        "ar",
+        "uk",
+        "it",
+        "es",
+        "sr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "34632",
+          "url": "https://anilist.co/manga/34632"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "goodnight-punpun",
+          "url": "https://www.anime-planet.com/manga/goodnight-punpun"
+        },
+        {
+          "site": "Kitsu",
+          "id": "9964",
+          "url": "https://kitsu.app/manga/9964"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "a2xc67o",
+          "url": "https://www.mangaupdates.com/series/a2xc67o"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "4632",
+          "url": "https://myanimelist.net/manga/4632"
+        },
+        {
+          "site": "Original",
+          "url": "https://bigcomics.jp/series/ed6abb572575e"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.viz.com/goodnight-punpun"
+        }
+      ]
+    },
+    {
+      "ref": "50fc2f0f-aeac-4152-82ba-164b3bb3b5b3",
+      "title": {
+        "en": "The Monstrous Duke's Adopted Daughter",
+        "ko": "괴물 공작가의 계약 공녀",
+        "ko-Latn": "Gwemul Gongjagga'eui Gyeyag Gongnyeo",
+        "pt": "A duquesa monstruosa e a princesa de contrato",
+        "vi": "Bản Khế Ước Với Nữ Công Tước Ác Ma",
+        "tr": "Canavar Düşes ve Sözleşmeli Prenses",
+        "de": "Die Monster-Herzogin und die Vertrags-Prinzessin",
+        "pl": "Księżna Potworów i Księżniczka Kontraktu",
+        "fr": "L'enfant des ténèbres",
+        "es": "La duquesa monstruosa y la princesa del contrato",
+        "id": "Putri Kontrak dan Duchess Monster",
+        "zh-Hans": "魔女的逆袭 Witch's Counterattack",
+        "zh-Hant": "魔女的逆襲",
+        "uk": "Княгиня чудовиськ та принцеса за контрактом",
+        "ru": "Княгиня чудовищ и принцесса по контракту",
+        "fa": "داچس هیولا مانند و شاهزادهی قراردادی",
+        "th": "ดัชเชสปีศาจกับพันธสัญญาบุตรสาว",
+        "ja": "怪物公爵と契約公女",
+        "mn": "Мангас гүнгийн гэрээт гүнж"
+      },
+      "altTitles": [
+        {
+          "lang": "ko-Latn",
+          "text": "Goemul Gongjagui Gyeyang Gongnyeo"
+        },
+        {
+          "lang": "en",
+          "text": "The Monster Duchess and the Contract Princess"
+        },
+        {
+          "lang": "en",
+          "text": "The Monster Duchess and the Contract Lady"
+        },
+        {
+          "lang": "en",
+          "text": "The Monster Duchess and Contract Princess"
+        },
+        {
+          "lang": "vi",
+          "text": "Nữ công tước quái vật và công chúa hợp đồng"
+        },
+        {
+          "lang": "fr",
+          "text": "La duchesse monstrueuse et la dame du contract"
+        },
+        {
+          "lang": "fr",
+          "text": "La duchesse monstrueuse et la princesse par contrat"
+        },
+        {
+          "lang": "zh-Hans",
+          "text": "魔女的逆袭"
+        },
+        {
+          "lang": "zh-Hans",
+          "text": "Witch's Counterattack"
+        }
+      ],
+      "description": {
+        "ar": "كانت حياة ليزلي تستخدم دائما لتحسين شقيقتها إيلي بعد محاولة فاشلة لاستخراج السحر الأسود داخل ليزلي لنقله إلى إيلي تقرع ليزلي على باب الوحش دوقة وتنادي الدوقة لتبنيها",
+        "en": "Leslie’s life as the youngest daughter of the Sperado noble family was always used for the betterment of her sister, Eli, who is betrothed to the Crown Prince of the kingdom. After a failed attempt to extract the black magic within Leslie by sacrificing her to transfer it to Eli, Leslie knocks on the door of the monster Duchess Salvatore and, battered, bruised and desperate, pleads for the Duchess to adopt her?!\n\nThe Speràdo family line possesses a secret: shadow magic. But it's been 100 years since someone last wielded it. When Marquis Speràdo tries to sacrifice Leslie for her favored sister Ellie, little does he know that this awakens the power of darkness in her instead. To escape her family's greed and abuse, Leslie's out to make a deal with the Monstrous Duke: adopt her, and her powers will be at the duke's disposal. Will Leslie escape her parents' cruel grip, or succumb to their evil exploits?\n\nNote: Chapter 130 is marked by the author as the end of the main story, and Chapters 131 to 150 is listed as an epilogue and flashback-origin story for Duchess Salvatore and her family.\n\n- Alternative Raw (Kakao Webtoon)",
+        "es": "La vida de Leslie siendo la hija menor de la familia noble Sperado siempre se centró en ser usada para el beneficio de su hermana Eli, la cual es la prometida del Príncipe Heredero del reino. Tras un intento fallido de extraer la magia oscura dentro de Leslie por medio de un sacrificio para transferírsela a Eli, Leslie toca la puerta de la monstruosa Duquesa Salvatore y golpeada, moreteada y desesperada, ¡¿ y le pide a la Duquesa que la adopte?!",
+        "fr": "Fille cadette d’une lignée aux pouvoirs extraordinaires, elle a été élevée dans l’ombre de sa soeur. Et le jour venu, elle découvre qu’elle doit périr pour elle! Pour échapper au sacrifice, une seule possibilité: se venger coûte que coûte de cette famille qui lui a tout pris. Quitte à s’allier avec une guerrière au sang de dragon.",
+        "hu": "A szörnyeteg hercegné és a szerződéses hercegnő",
+        "it": "La giovane Leslie è la figlia più giovane della nobile famiglia Sperado. Lo scopo della sua vita però è sempre stato quello di far vivere meglio la sorella, Ellie, promessa sposa del principe ereditario del regno. La sua famiglia l'ha cresciuta al solo scopo di agevolare la sorella, e un giorno la sacrifica per tentare di estrarre la magia delle ombre presente all'interno di Leslie per donarla alla sorella. Ma Leslie riesce a salvarsi la vita, solo momentaneamente... Riuscirà a cambiare il suo destino, o dovrà sacrificare la sua vita per il bene della sorella?",
+        "ko": "사랑받을 수 있다면 굶어도, 매를 맞아도 괜찮았다.\n그러나 언니를 위한 제물로 불구덩이에 바쳐졌을 때, 그 기대는 산산조각이 났다.\n\n\"저를 입양해주세요\"\n\n불 속에서 간신히 살아남은 레슬리는 양녀로 삼을 아이를 찾고 있다는 공작을 찾아가\n\n\"제국, 아니 대륙 최고의 어둠술사를 얻으실 테니까요.\"\n\n제국 유일의 공녀이자 어둠술사가 되기로 계약하는데\n\n\"레슬리, 이쪽으로 와\"\n\"아니, 어제는 형이랑 먹었으니까 오늘은 둘째 오라버니랑 먹어야지\"\n\"레슬리, 여기 네가 제일 좋아하는 젤리가 있단다.\"\n\n졸지에 생긴 오빠들이 자기 옆에 앉아 달라며 아침마다 쟁탈전을 벌인다.\n저기, 우리 그냥 계약 관계 아니었나요?",
+        "ru": "Лесли всегда жила в угоду своей сестре, Эли. После неудачной попытки извлечь чёрную магию из превращения Лесли в Эли, Лесли стучится в дверь к Княгине чудовищ и умоляет её удочерить?!",
+        "tr": "Leslie'nin hayatı her zaman kardeşi Eli'in iyileşmesi için kullanılmış. Kara büyüyü Leslie'den çıkarıp Elis'e transfer etme girişimi başarısız olduktan sonra, Leslie canavar Düşes'in kapısını çalar ve onu evlatlık edinmesi için yalvarır?!",
+        "uk": "Народжена для того, щоб віддати життя за світле майбутнє сім'ї, Леслі завжди жила на догоду своїй сестрі Елі. Після невдалої спроби жертвопринесення для вилучення магії для Елі, дівчинка стукає в двері до Княгині Чудовиськ, благаючи удочерити її...",
+        "zh-Hans": "斯佩拉多家族的次女莱斯莉，她的人生完全是为了姐姐而活。莱斯莉忍受着来自家人的冷眼和虐待，以为可以换来关爱，直到父母为了让姐姐的力量暴增，而将她献祭。她决定逃离，并投靠整个帝国力量最强的“怪物公爵”，成为她的养女！ “请收养我吧，您将得到整个大陆最强大的黑暗魔法师！”"
+      },
+      "cover": "https://uploads.mangadex.org/covers/50fc2f0f-aeac-4152-82ba-164b3bb3b5b3/decbdd34-6f18-42aa-bb3b-d443ac7bb14d.jpg",
+      "people": [
+        {
+          "name": "Liaran (리아란)",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "MinJakk",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ko",
+      "languages": [
+        "tr",
+        "pl",
+        "ru",
+        "pt-BR",
+        "es-419",
+        "en",
+        "hu"
+      ],
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "109436",
+          "url": "https://anilist.co/manga/109436"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "the-monstrous-dukes-adopted-daughter",
+          "url": "https://www.anime-planet.com/manga/the-monstrous-dukes-adopted-daughter"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54557",
+          "url": "https://kitsu.app/manga/54557"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "ct8k5nu",
+          "url": "https://www.mangaupdates.com/series/ct8k5nu"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "140136",
+          "url": "https://myanimelist.net/manga/140136"
+        },
+        {
+          "site": "Original",
+          "url": "https://page.kakao.com/home?seriesId=52792529"
+        }
+      ],
+      "related": [
+        {
+          "ref": "5466e212-f015-4dc5-9b21-283ae31c1ee4",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "6d6d9fda-5cd3-40ac-948b-776b1a1a0eb1",
+      "title": {
+        "ja-Latn": "Suki na Ko ga Megane wo Wasureta",
+        "ja": "好きな子がめがねを忘れた",
+        "ru": "Моя возлюбленная забыла свои очки",
+        "tr": "Sevdiğim Kız Gözlüklerini Unuttu",
+        "ko": "좋아하는 애가 안경을 깜빡했다",
+        "zh-Hans": "喜欢的人忘记戴眼镜了",
+        "zh-Hant": "喜歡的女孩把眼鏡忘記了",
+        "vi": "Cô Bạn Tôi Thầm Thích Lại Quên Mang Kính Rồi",
+        "ar": "الفتاة التي أُحب نسيت نظارتها",
+        "de": "The Girl I Like Forgot Her Glasses",
+        "fr": "Tellement flou d'elle",
+        "es-419": "La chica que me gusta olvidó sus lentes",
+        "pt-BR": "A garota que eu gosto vive esquecendo os óculos",
+        "uk": "Моя кохана (дівчинка) забула свої окуляри",
+        "en": "The Girl I Like Forgot Her Glasses"
+      },
+      "description": {
+        "en": "Komura is a middle school boy who is head-over-heels in love with his next-seat neighbor Mie, a girl with terrible eyesight who just can't get used to carrying her glasses, often leaving them at home, or accidentally breaking them. He opts to help her as much as he possibly can, and through those efforts, she begins getting acquainted with his kindness. Will she reciprocate?\n\nA delightfully charming romantic comedy about a boy who only has eyes for the girl who always forgets her glasses!\n\nWith the new school year comes a new homeroom, new classmates, and a new desk for the timid Komura. But any trepidation he might've felt quickly dissipates when he catches sight of Mie, his new seat neighbor.\n\nApt to quietly blurt out the most random things, the quirky Mie wears thick glasses that accentuate her lovely eyes, making Komura’s heart skip a beat!\n\nUnfortunately, Mie is pathologically forgetful and can never seem to remember to bring her glasses to class. It's not all bad, though! Her resulting squinty, mean-girl face sends Komura’s heart into overdrive too!\n\nWhile Komura is keen to help out and share his textbooks with Mie, will his heart give out from the almost daily strain of being up close and personal with his crush?!\n\nAlt. English Official: Square Enix",
+        "fr": "Entre eux deux, c’est l’amour flou !\n\nMie, la voisine de classe de Komura, a oublié ses lunettes. Encore. Déjà troublé rien qu’en la voyant le jeune homme fait de son mieux pour aider sa camarade tête en l’air.Mais, dans un effort désespéré d’y voir plus clair, Mie se retrouve très près de lui… beaucoup trop près ! Komura ne sait plus comment réagir à cette soudaine proximité. Au propre comme au figuré, c’est l’occasion pour lui de se rapprocher !",
+        "ja": "隣の席の女の子がめがねを忘れた。\nフォローしてあげたい小村くんだけど、見ようと一生懸命な彼女の距離が近すぎて ── 。\nTwitterで話題沸騰 のゼロ距離ラブコメ♪",
+        "ru": "Комуре очень нравится его одноклассница Мия-сан, он просто без ума от нее и считает миленькой, несмотря на то, что Мия-сан очень близорука и носит толстенные очки. Но когда она однажды забывает их дома, и становится все ближе к Комуре в буквальном смысле, Комура познает всю силу своей любви к ней.",
+        "uk": "Комура Каеде вчиться в середній школі і з головою закоханий в свою однокласницю, Мію Аі, яка сидить поруч з ним. В дівчинки дуже поганий зір і без окулярів вона нормально не бачить, але часто забуває чи ламає їх. Комура хоче їй допомогти скільки може і так Мія дізнається про його доброту. Чи віддячить вона?",
+        "es-419": "Una historia simple pero agradable... Los días normales de Komura-kun, quien ayuda a su compañera Mie-san, la cual tiene que usar lentes y siempre termina olvidándolos o hay algún suceso que evita su visibilidad... Estos sucesos los llevarán a entablar una amistad y también podría llegar a ser... ¿Amor?",
+        "pt-BR": "Komura é um garoto do fundamental que está perdidamente apaixonado por sua vizinha de cadeira Mie, uma garota com uma visão terrível que simplesmente não consegue se acostumar a carregar seus óculos, muitas vezes deixando eles em casa ou quebrando acidentalmente. Ele opta por ajudá-la tanto quanto possível e, por meio desses esforços, ela começa a se familiarizar com sua bondade."
+      },
+      "cover": "https://uploads.mangadex.org/covers/6d6d9fda-5cd3-40ac-948b-776b1a1a0eb1/e56be766-2872-4edf-a3b3-74d32ecd9096.jpg",
+      "people": [
+        {
+          "name": "Fujichika Koume",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "uk",
+        "id",
+        "pt-BR",
+        "ru",
+        "vi",
+        "es-419",
+        "fr",
+        "ar",
+        "tr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "105641",
+          "url": "https://anilist.co/manga/105641"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "qsb9ov8",
+          "url": "https://www.mangaupdates.com/series/qsb9ov8"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "117332",
+          "url": "https://myanimelist.net/manga/117332"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.manga-up.com/titles/577"
+        },
+        {
+          "site": "Official English",
+          "url": "https://global.manga-up.com/manga/143"
+        }
+      ],
+      "related": [
+        {
+          "ref": "43541d36-7996-472b-aefb-72f640c29eda",
+          "relation": "other"
+        },
+        {
+          "ref": "47c274dc-3abc-48ad-adc7-aefa5fe5c0a3",
+          "relation": "other"
+        },
+        {
+          "ref": "8cb045fe-2f2a-4688-b303-0de6247e2701",
+          "relation": "other"
+        },
+        {
+          "ref": "dc3bce3d-f31f-4380-aa90-415d5a950757",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "722a45c0-5e55-40f2-929b-ff69b0989edb",
+      "title": {
+        "ko-Latn": "Who Made Me a Princess",
+        "ko": "어느 날 공주가 되어버렸다",
+        "en": "Who Made Me a Princess",
+        "de": "Athanasia - Plötzlich Prinzessin",
+        "fr": "Dites-moi, Princesse!",
+        "pt": "Princesa encantadora",
+        "es": "Un dia me converti en una princesa",
+        "cs": "Zničeho Nic Jsem Se Jednoho Dne Stala Princeznou",
+        "pl": "Kto sprawił, że jestem Księżniczką",
+        "uk": "Одного разу я стала принцесою",
+        "ru": "Однажды я стала принцессой",
+        "fa": "ناگهان یک روز تبدیل به یک پرنسس شدم",
+        "ar": "من جعلني أميرة",
+        "tr": "Kim Beni Prenses Yaptı",
+        "id": "Aku menjadi Tuan Putri dalam sehari!",
+        "vi": "Mỗ Thiên Thành Vi Công Chúa",
+        "th": "อยู่ๆ ฉันก็กลายเป็นเจ้าหญิง",
+        "ja": "ある日、お姫様になってしまった件について",
+        "ja-Latn": "Aru Hi, Ohime-sama ni Natte Shimatta Ken ni Tsuite",
+        "zh-Hans": "某天成为公主",
+        "zh-Hant": "某天成為公主",
+        "mn": "Намайг гүнж болгосон нэгэн"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Who Made Me a Princess?"
+        },
+        {
+          "lang": "en",
+          "text": "Suddenly Became a Princess One Day"
+        },
+        {
+          "lang": "en",
+          "text": "One Day, I Became a Princess"
+        },
+        {
+          "lang": "en",
+          "text": "Suddenly, I Became a Princess"
+        }
+      ],
+      "description": {
+        "cs": "Krásná Athanasia byla zabita rukou svého biologického otce, chladnokrevného císaře Clauda de Alger Obelia! Je to jen hloupá pohádka na dobrou noc... dokud se jedna žena neprobudí a náhle nezjistí, že se stala onou nešťastnou princeznou! Potřebuje plán, jak přežít svůj odsouzený osud, a čas se krátí. Bude se řídit plánem A, žít co nejtišeji, aniž by si jí všiml nechvalně proslulý císař? Plán B, shromáždit dostatek peněz na útěk z paláce? Nebo jí zůstane plán C, sladkými řečičkami se dostat do otcovy přízně?!\n\nOriginal Webtoon: KakaoPage, Naver Series, RidiBooks\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* German / Deutsch\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "de": "Wiedergeboren in einer Welt voller magischer Kräfte und als Tochter des Kaisers! Besser hätte es Athanasia kaum treffen können. Wäre nicht der Kaiser ein grausamer Tyrann, der sein Kind ablehnt und vernachlässigt. Noch als Baby wird Athanasia bewusst, dass in ihrem neuen Leben etwas ganz und gar nicht stimmt! Wenn sie nicht eine Überlebensstrategie entwickelt, wird sie an ihrem 18. Geburtstag auf Geheiß ihres eigenen Vaters sterben. So weit darf es nicht kommen. Also macht sich Athanasia daran ihr Schicksal zu verändern...\n\nOriginal Webtoon: KakaoPage, Naver Series, RidiBooks\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* German / Deutsch\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "en": "When I opened my eyes, I had become a princess! But out of all the characters from this romance novel to be reborn into, why must it be the princess whose fate it is to die by the hands of her own blood-related father, the emperor?! If I want to live, I must never enter his sight. However…\n\n\"Since when did this kind of scumbag start living in my castle?\"\n\nWithout a single tear to shed nor a drop of blood to spill, that cruel and cold emperor, Claude! Will I, the Princess Athanasia who was caught by him, survive?\n\n\"I… What should I do…\"\n\nThe beautiful Athanasia was killed at the hands of her own biological father, Claude de Alger Obelia, the cold-blooded emperor! It’s just a silly bedtime story… until one woman wakes up to suddenly find she’s become that unfortunate princess! She needs a plan to survive her doomed fate, and time is running out.\n\nWill she go with Plan A, live as quietly as possible without being noticed by the infamous emperor? Plan B, collect enough money to escape the palace? Or will she be stuck with Plan C, sweet-talking her way into her father’s good graces?!\n\nOriginal Webtoon: KakaoPage, Naver Series, RidiBooks\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* German / Deutsch\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "es": "¡Un día abrí mis ojos y me había convertido en una princesa! ¡Es bueno nacer con una cuchara de oro en la boca, Pero ¿Soy una princesa que muere en manos de su padre? ¡El emperador de sangre fría Claude!\n\nOriginal Webtoon: KakaoPage, Naver Series, RidiBooks\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* German / Deutsch\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "fa": "آتاناسیای زیبا در سن ۱۸ سالگی به دست پدر خودش به قتل میرسه، کلود دِ الگر اوبلیا، یه امپراطور بی احساس! این فقط ی داستان شب بچگونس... تا اینکه دختره از خواب بیدار شد و فهمید به یه شاهزاده بدبخت تبدیل شده! اون برای زنده موندن از دست سرنوشتش به نقشه نیاز داشت، و یکمم زمان برای فرار. بنظرتون اون میتونه با نقشه A راحت زندگی کنه بدون اینکه مورد توجه امپراطور قرار بگیره؟ یا نقشه B، که میخواد پول کافی جمع کنه و بعدش بزنه به چاک؟ یاعم نقشه C؟ با شیرین زبونی و کاوایی بودن خودشو تو دل پدرش جا کنه؟!\n\nOriginal Webtoon: KakaoPage, Naver Series, RidiBooks\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* German / Deutsch\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "fr": "Areu Areu, je dois sauver ma vie! Quand cette femme se réveille dans le corps d'une princesse, elle comprend vite qu’elle n’est pas devenu n’importe qui. Elle est Athanasia, célèbre héroïne de roman, qui meurt à 18 ans entre les mains de son impitoyable père, l'Empereur Obelia (Claude, pour les intimes). Elle n'a donc que quelques années devant elle pour changer le cours du destin. Evidemment, le plus simple serait de réussir à amadouer ce père qui la déteste. A moins de s'enfuir? Bon, pour cela il faudra déjà marcher plus vite qu'à quatre pattes!!\n\nOriginal Webtoon: KakaoPage, Naver Series, RidiBooks\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* German / Deutsch\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "id": "Athanasia yang cantik terbunuh di tangan ayah kandungnya sendiri, Claude de Alger Obelia, kaisar berdarah dingin! Itu hanya cerita pengantar tidur yang konyol ... sampai seorang wanita bangun dan tiba-tiba menemukan dia menjadi putri yang malang itu! Dia membutuhkan rencana untuk bertahan dari nasibnya yang terkutuk, dan waktu hampir habis. Akankah dia pergi dengan Rencana A, hidup setenang mungkin tanpa diketahui oleh kaisar yang terkenal itu? Rencana B, kumpulkan cukup uang untuk kabur dari istana? Atau akankah dia terjebak dengan Rencana C, berbicara manis tentang kebaikan ayahnya?!\n\nOriginal Webtoon: KakaoPage, Naver Series, RidiBooks\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* German / Deutsch\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "it": "La bella Athanasia fu uccisa per mano del suo stesso padre biologico, Claude de Alger Obelia, l'imperatore a sangue freddo! E' solo una sciocca storia della buonanotte... Fino a quando una donna si sveglia e scopre all'improvviso di essere diventata quella sfortunata principessa! Ha bisogno di un piano per sopravvivere al suo destino condannato, e il tempo sta per scadere. Sarà lei andare con il piano. A, vivere il più silenziosamente possibile senza essere notato dal famigerato imperatore? Piano B, raccogliere abbastanza soldi per sfuggire al palazzo? O lei sarà bloccata con il piano. C, parlare dolcemente percorrendo la strada per aggraziarsi il padre?\n\nOriginal Webtoon: KakaoPage, Naver Series, RidiBooks\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* German / Deutsch\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "ja": "目を覚ましたらとあるネット小説の脇役姫、「アタナシア」というお姫様に転生していた。\nしかし、アタナシアは父親の皇帝・クロードに見捨てられた姫で、周囲にも冷たく扱われている。\n小説の中では、妹で主人公姫のジェニットに毒を盛った濡れ衣を着せられ、\n１８歳の誕生日にクロードに殺されてしまう運命のアタナシア。\nなんとしても死亡エンドを回避するため、お城を出る準備をこっそり進めていたアタナシアは、\nある日クロードの住む宮に入ってしまい――？\n\nOriginal Webtoon: KakaoPage, Naver Series, RidiBooks\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* German / Deutsch\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "ko": "어느 날 눈을 떠보니 공주님이 되었다!\n\n금수저를 입에 물고 태어난 건 좋은데,\n하필이면 친아버지의 손에 죽는 비운의 공주라니!\n\n피도 눈물도 없는 냉혈한 황제 클로드!\n죽고 싶지 않다면 그의 눈에 띄어서는 안 된다.\n그런데,\n\n“언제부터 내 성에 이런 버러지가 살았지?”\n\n황제의 눈에 띄어버린 아타나시아.\n과연 그녀는 살아남을 수 있을까?\n\n“나…… 어떡하지……?”\n\nOriginal Webtoon: KakaoPage, Naver Series, RidiBooks\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* German / Deutsch\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "pl": "Piękna Athanasia została zabita przez własnego biologicznego ojca, Claude de Alger Obelia, zimnokrwistego władcę! To zwykła, głupiutka historia do łóżka... do czasu, aż pewna kobieta budzi się i odkrywa, iż jest tą nieszczęsną księżniczką! Potrzebuje planu, by przetrwać w wskazanej przyszłości, gdy czas ucieka. Pójdzie w ślady Planu A, żyć tak cicho jak to jest możliwe bez zauważenia przez niesławnego władcę? Plan B, zebrać wystarczająco pieniędzy żeby uciec z pałacu? Lub może utknie w Planie C, by słodką gadką wkupić się w łaski swego ojca?!\n\nOriginal Webtoon: KakaoPage, Naver Series, RidiBooks\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* German / Deutsch\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "ru": "Когда я открыла глаза, то стала принцессой. Но почему из всех персонажей этой истории именно принцессой, судьба которой тесно переплетена с кровавым Императором? Если я хочу выжить, то должна быть неприметной для его глаз. «Когда это в моём дворце начали жить ничтожные людишки?». Человек, у которого нет ни капли сочувствия, ни слезинки — этот холодный император Клод! Неужели Атанасия, пойманная императором, сможет выжить? «Что… Что мне делать?..»\n\nOriginal Webtoon: KakaoPage, Naver Series, RidiBooks\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* German / Deutsch\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "th": "จะทำอย่างไรถ้าฉันกลายเป็นตัวละครในนิยาย...ที่ต้องตายตอนอายุ 18\n\nOriginal Webtoon: KakaoPage, Naver Series, RidiBooks\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* German / Deutsch\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "uk": "Прекрасна Атанасія загинула від рук власного батька, холоднокровного імператора Клода де Альджео Обелія. Це була просто дурнувата історія, щоб почитати перед сном… поки одна жінка не прокинулась у тілі той бідолашної принцеси! Їй потрібен план, щоб уникнути лихої долі, а час уже спливає. Чи слідуватиме вона плану А, і житиме тихо, не привертаючи уваги сумнозвісного імператора? Чи обере план B: зібрати побільше грошей і втекти з палацу? Чи застрягне на плані C, солодкими словами, добиваючись батьківської турботи.\n\nOriginal Webtoon: KakaoPage, Naver Series, RidiBooks\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* German / Deutsch\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "zh-Hans": "某天醒来,我竟然变成了公主! 而且还是死在自己亲生父亲手里的悲催公主! 铁石心肠的冷血皇帝，如果不想死的话， 就不要在他面前晃悠！ 但是，\"我的王城里什么时候有虫子了?\" 最终还是被他注意到了，我能活下来吗? 我该怎么办？！\n\nOriginal Webtoon: KakaoPage, Naver Series, RidiBooks\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* German / Deutsch\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "zh-Hant": "某天一覺醒來發現自己變成了公主! 含著金湯匙出生是很好啦～ 但怎麼偏偏是注定被親生父親殺掉的悲情公主呢？ 沒血沒淚的殘忍皇帝克洛德! 想活下去就不能被他注意到。 然而， 「我的城裡什麼時候住了這種蟲子?」 被皇帝注意到的阿塔娜西亞。 究竟能不能存活下來呢? 「我……該怎麼辦……?」\n\nOriginal Webtoon: KakaoPage, Naver Series, RidiBooks\n\nOfficial Translations:\n* English\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* German / Deutsch\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย"
+      },
+      "cover": "https://uploads.mangadex.org/covers/722a45c0-5e55-40f2-929b-ff69b0989edb/1b24d6dc-04a2-466b-a5d7-b86dde5087d3.jpg",
+      "people": [
+        {
+          "name": "Spoon (스푼)",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Plutus (플루토스)",
+          "roles": [
+            "story"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "original": "ko",
+      "languages": [
+        "en",
+        "pt-BR",
+        "ru",
+        "tr",
+        "id",
+        "es-419",
+        "ar",
+        "uk",
+        "pl",
+        "it"
+      ],
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "107521",
+          "url": "https://anilist.co/manga/107521"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "who-made-me-a-princess",
+          "url": "https://www.anime-planet.com/manga/who-made-me-a-princess"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54665",
+          "url": "https://kitsu.app/manga/54665"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "18xbor6",
+          "url": "https://www.mangaupdates.com/series/18xbor6"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "suddenly-became-a-princess-one-day",
+          "url": "https://www.novelupdates.com/series/suddenly-became-a-princess-one-day"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "121269",
+          "url": "https://myanimelist.net/manga/121269"
+        },
+        {
+          "site": "Original",
+          "url": "https://ridibooks.com/books/3240000001"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.webtoons.com/en/romance/who-made-me-a-princess/list?title_no=9475"
+        }
+      ],
+      "related": [
+        {
+          "ref": "b4c3330a-5dd8-4b68-b370-02d930706abb",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "6df29d13-2dab-4ca6-a0b5-74070abf3e1d",
+      "title": {
+        "ja-Latn": "Akuyaku Reijou no Naka no Hito",
+        "ja": "悪役令嬢の中の人",
+        "en": "The One Within the Villainess",
+        "fr": "La fille au sein de l'antagoniste",
+        "pt-BR": "A pessoa por trás da vilã nobre",
+        "es": "La persona dentro de la villana",
+        "uk": "Та, що всередині лиходійки",
+        "fa": "فرد درون شرور",
+        "id": "Didalam Diri Seorang Villaness",
+        "mn": "Хорон санаатны доторх нэгэн",
+        "ko": "악역 영애 안의 사람",
+        "zh-Hans": "恶役千金的真面目",
+        "zh-Hant": "惡役千金的真面目",
+        "vi": "Kẻ cư ngụ bên trong ác nữ"
+      },
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "悪役令嬢の中の人～断罪された転生者のため嘘つきヒロインに復讐いたします～"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Akuyaku Reijou no Naka no Hito: Danzai sareta Tenseisha no Tame Usotsuki Heroine ni Fukushuu Itashimasu"
+        },
+        {
+          "lang": "en",
+          "text": "The Villainess Within: Avenging the Reincarnated Girl by Exposing the Heroine's Lies"
+        },
+        {
+          "lang": "fr",
+          "text": "Celle à l'intérieur de la vilaine"
+        },
+        {
+          "lang": "fr",
+          "text": "The One Within the Villainess (Meian)"
+        },
+        {
+          "lang": "zh-Hans",
+          "text": "恶役千金的真面目～为被定罪的转生者向骗子女主报复～"
+        },
+        {
+          "lang": "zh-Hant",
+          "text": "惡役千金的真面目～為被定罪的轉生者向騙子女主報復～"
+        },
+        {
+          "lang": "vi",
+          "text": "Ác Nữ chuyển sinh"
+        }
+      ],
+      "description": {
+        "en": "In order to clear the name of 'Emi', a girl who had reincarnated as Remilia, the villainess of an otome game, the real Remilia who had been watching all along inside awakens.",
+        "fa": "امی کوبایاشی، یک دختر معمولی که عاشق بازیهای اتومه، از خواب بیدار میشه و خودش رو به عنوان رمیلیا، شرور بازی «دوشیزه ستاره و شوالیهی رستگاری» میبینه. امی تلاش میکنه تا از نابودی جهان و سقوط خودش جلوگیری کنه. ولی یک روز دوشیزه ستاره که اون هم تناسخ پیدا کرده ظاهر میشه و...",
+        "id": "Agar bisa membersihkan nama \"Emi\", yaitu nama seorang gadis yang bereinkarnasi menjadi Remilia sang villainess dari sebuah game otome, Remilia asli yang selama ini mengawasi emi dari dalam akhirnya telah tersadar.\n\nSekarang adalah waktunya bagi sang villainess yang asli untuk membalaskan dendamnya!",
+        "ja": "悪役令嬢レミリアに転生した「エミ」の冤罪を晴らすため、中から見守っていた本来のレミリアが目を覚ます――。",
+        "ko": "「에미가 바란 행복을 내가 되찾겠어.」 어느 RPG 여성향 게임의 악역 영애 레밀리아로 빙의한 「에미」는 노력도 허무하게 게임의 히로인 「별의 소녀」에게 단죄당한다. 그때 에미의 누명을 벗기기 위해 나타난 것은 안에서 지켜보던 본래의 레밀리아였다-.",
+        "mn": "Эми бол RPG төрлийн охидын тоглоомын хорон санаат Ремилиа болж дахин төрсөн нэгэн бөгөөд тоглоомын баатар болох Одны охинтой орооцолдон хийгээгүй хэргийхээ төлөө буруутгагджээ. Эмигийн худал гүтгэлгийг арилгахын тулд дотроос нь харж байсан жинхэнэ Ремилиа гарч ирэв. Жинхэнэ хорон санаатны өшөө авалтын түүх эхэллээ!",
+        "vi": "Để minh oan cho ‘Emi’, một cô gái đã tái sinh thành Remilia, nhân vật phản diện của trò chơi otome, Remilia, người đã luôn theo dõi cô, bắt đầu trả thù!",
+        "pt-BR": "Para limpar o nome de 'Emi', uma garota que reencarnou como Remilia, a vilã de um otome game, a verdadeira Remilia — que observava tudo o tempo todo por dentro — desperta. Agora é hora da verdadeira vingança da vilã começar!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/6df29d13-2dab-4ca6-a0b5-74070abf3e1d/86d993ca-f8fe-43e7-bf13-9b331750b428.jpg",
+      "people": [
+        {
+          "name": "Makiburo",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Shiraume Nazuna",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "villainess"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2021
+      },
+      "original": "ja",
+      "languages": [
+        "zh-Hant",
+        "vi",
+        "pt-BR",
+        "id",
+        "en",
+        "pl",
+        "tr",
+        "ga"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "148305",
+          "url": "https://anilist.co/manga/148305"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "akuyaku-reijou-no-naka-no-hito",
+          "url": "https://www.anime-planet.com/manga/akuyaku-reijou-no-naka-no-hito"
+        },
+        {
+          "site": "Kitsu",
+          "id": "62295",
+          "url": "https://kitsu.app/manga/62295"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "kylek6u",
+          "url": "https://www.mangaupdates.com/series/kylek6u"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "148542",
+          "url": "https://myanimelist.net/manga/148542"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic.pixiv.net/works/7926"
+        }
+      ]
+    },
+    {
+      "ref": "60e6eb5e-6798-4614-928f-064e65aabe16",
+      "title": {
+        "ja-Latn": "Jishou Akuyaku Reijou na Kon'yakusha no Kansatsu Kiroku.",
+        "ja": "自称悪役令嬢な婚約者の観察記録。",
+        "en": "An Observation Log of My Fiancée Who Calls Herself a Villainess"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Observation Records of My Fiancée: The Misadventures of a Self-Proclaimed Villainess"
+        }
+      ],
+      "description": {
+        "en": "Because Prince Cecil is extraordinarily intelligent, life is boring for him. His days are without much excitement, but he becomes engaged to Bertia, the daughter of a marquis. The first thing she says to him when they first meet is quite baffling. She claims she is the “villainous heroine” in the story of his life!! According to Bertia, she has memories of her previous life. In a certain “romance game” she played in her life before, she played the character of the “villainess.” Her purpose in her new life is to become an exemplary villainess and ruin the prince’s engagement. In order to achieve this goal, Bertia does one outrageous thing after another and brings chaos and confusion into his life. A unique “love” story with a twist!!\n\n*Source: Alpha Manga*",
+        "pt-BR": "O príncipe herdeiro Cecil era tão brilhante que tudo na vida era fácil a ponto de entediá-lo; então, um dia, sua noiva Bertia disse de repente: \"Príncipe Cecil, eu sou uma vilã!\" Alegando que este mundo é o mesmo de um \"jogo otome\" de sua vida passada e que ela está desempenhando o papel de \"vilã\" nele, ela pretende desempenhar bem seu papel e anular o noivado. Com esse objetivo em mente, ela começa a causar turbulência na vida cotidiana de Cecil."
+      },
+      "cover": "https://uploads.mangadex.org/covers/60e6eb5e-6798-4614-928f-064e65aabe16/db104285-23b5-4d5c-b347-5794d2d834b6.jpg",
+      "people": [
+        {
+          "name": "Shiki (しき) (Author)",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Hasumi Natsume",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "villainess"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shoujo"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "original": "ja",
+      "languages": [
+        "ru",
+        "pt-BR",
+        "en",
+        "es-419"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "103204",
+          "url": "https://anilist.co/manga/103204"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "an-observation-log-of-my-fiancee-who-calls-herself-a-villainess",
+          "url": "https://www.anime-planet.com/manga/an-observation-log-of-my-fiancee-who-calls-herself-a-villainess"
+        },
+        {
+          "site": "Kitsu",
+          "id": "41167",
+          "url": "https://kitsu.app/manga/41167"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "mwemqhg",
+          "url": "https://www.mangaupdates.com/series/mwemqhg"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "observation-record-of-a-self-proclaimed-villainess-fiance",
+          "url": "https://www.novelupdates.com/series/observation-record-of-a-self-proclaimed-villainess-fiance"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "114300",
+          "url": "https://myanimelist.net/manga/114300"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.alphapolis.co.jp/manga/official/44000215"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.alpha-manga.com/manga/44000215"
+        }
+      ],
+      "related": [
+        {
+          "ref": "9f73124c-ecfa-49f7-b4e4-0c699cc65957",
+          "relation": "sequel"
+        }
+      ]
+    },
+    {
+      "ref": "70fe972b-3c88-4165-b9a5-3db96d6d2c14",
+      "title": {
+        "ja-Latn": "Shikkaku-mon no Saikyou Kenja ~Sekai Saikyou no Kenja ga Sarani Tsuyoku Naru Tame ni Tensei Shimashita~",
+        "ja": "失格紋の最強賢者～世界最強の賢者が更に強くなるために転生しました～",
+        "en": "The Strongest Sage with the Weakest Crest: The World's Strongest Sage was Reincarnated to Become Even Stronger",
+        "ko": "실격문장의 최강 현자 ~세계 최강의 현자가 더욱 강해지기 위해 환생했습니다~",
+        "zh-Hans": "失格纹的最强贤者～世界最强的贤者为了变得更强而转生了",
+        "zh-Hant": "失格紋的最強賢者～世界最強的賢者為了變得更強而轉生了～",
+        "ar": "أقوى حكيم مع أضعف قمة",
+        "fr": "Le sage le plus fort avec la plus faible des marques ~ Le sage le plus fort du monde s'est réincarné pour devenir encore plus puissant ~",
+        "de": "Der stärkste Held mit dem Mal der Schwäche",
+        "ru": "Сильнейший мудрец низшей эмблемы",
+        "th": "ปราชญ์หนึ่งในใต้หล้ากับตราสุดอัปยศ-จอมปราชญ์โคตรแกร่ง",
+        "vi": "Hiền Giả Mạnh Nhất Với Dấu Ấn Yếu Nhất"
+      },
+      "altTitles": [
+        {
+          "lang": "ru",
+          "text": "Сиккакумон но сайкё: кэндзя ~Сэкай сайкё: но кэндзя нга сара ни цуёку нару тамэ ни тэнсэйсимасита~"
+        }
+      ],
+      "description": {
+        "en": "His strength limited by the magical crest with which he was born, Mathias, the world's most powerful sage, decides reincarnation is necessary to become the strongest of all. Upon his rebirth as a young boy, Mathias is thrilled to discover he's been born with the optimal crest for magical combat on his first try! Unfortunately, the world he's been born into has abysmally poor standards when it comes to magic, and everyone thinks he's still marked for failure!\n\nLinks:\n- Alternative Official English - MANGA UP!",
+        "fr": "Dans un certain monde, vivait un homme qui excellait dans les combats magiques, les gens l'appelaient [Sage]. Cherchant la plus puissante magie de combat, il dévoua sa vie à rechercher toutes les magies et arts du combat existant. Mais la conclusion à laquelle il parvint fut cruel, [Mon corps n'est pas fait pour la magie de combat]. Pourtant il n'abandonna pas. Il scella son âme grâce à un art magique, et se réincarna à une lointaine époque. Les connaissances magiques de ce monde complètement différentes étaient à ses yeux incroyablement faible.",
+        "ja": "最強の魔法使いになるために未来に転生した魔法使いがいた。少年に転生し手に入れた『魔法戦闘に最適な紋章』。だが、未来でその紋章は「失格紋」扱いされていた！！『魔法戦闘に最適な紋章』を「失格紋」扱いする、低レベルな魔法理論が跋扈する世界。「失格紋」のマティアスはその世界で【賢者】と呼ばれた実力を続々発揮していく──！！",
+        "ru": "Вот мир, а в нём живёт преуспевший в магических битвах человек, которого прозвали «Мудрецом». Стремясь стать сильнее, он посвятил себя изучению всех видов магии и боевых искусств, что только были. И в итоге, пришёл он к печальному выводу: «Моё тело не пригодно к магическим битвам». Но не сдался Мудрец. Запечатал душу свою магией, чтобы возродиться в далёком будущем. И узрел он мир изменившийся, в котором теория магии была невероятно низкого уровня.",
+        "vi": "Trong thế giới ma thuật, sức mạnh và tương lai của một pháp sư được xác định trước khi sinh ra thông qua cái gọi là \"Dấu hiệu\" —của bốn biểu tượng phân loại năng khiếu của con người đối với ma thuật. Than thở về sự thật rằng dấu ấn của anh ta bị coi là không phù hợp cho chiến đấu và chỉ hữu ích cho việc gia tăng ma thuật, một nhà hiền triết vô cùng tài giỏi đã quyết định tái sinh hàng nghìn năm trong tương lai.Tái sinh trong vai Mathias Hildesheimr - một cậu bé sáu tuổi và là con trai thứ ba của gia đình công tước - cậu đạt được dấu hiệu cận chiến mà cậu hằng mong ước. Thật không may, người ta cũng phát hiện ra rằng kiến thức của nhân loại về ma thuật và kiếm thuật đã giảm sút nghiêm trọng trong thời đại này; chỉ những thiết bị ma thuật kém chất lượng mới có thể được tìm thấy lẻ tẻ, trong khi ngay cả những phép thuật cơ bản nhất cũng đã bị lãng quên. Để tăng thêm sự xúc phạm cho chấn thương, dấu ấn hiện tại của anh ấy, từng được ca ngợi là mạnh nhất, giờ bị coi là tồi tệ nhất.Khi Mathias 12 tuổi, kiếm thuật vô song của anh đã đưa anh vào Học viện Hoàng gia thứ hai. Xua tan định kiến, anh ta nhanh chóng tạo nên những gợn sóng trong học viện và hơn thế nữa. Tuy nhiên, nhà hiền triết cũ đã phát hiện ra những dấu hiệu của các thế lực đen tối đang hoạt động trong bóng tối, và với việc nhân loại yếu hơn bao giờ hết, Mathias phải ngăn cản kế hoạch xấu xa của họ."
+      },
+      "cover": "https://uploads.mangadex.org/covers/70fe972b-3c88-4165-b9a5-3db96d6d2c14/e8ddb802-19ae-488b-aa13-27d3be63ccd1.jpg",
+      "people": [
+        {
+          "name": "Shinkou Shotou (進行諸島)",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "POPO",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Liver Jam",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "theme",
+          "name": "harem"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "monster girls"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2017
+      },
+      "original": "ja",
+      "languages": [
+        "es-419",
+        "en",
+        "ru",
+        "it",
+        "fr",
+        "vi",
+        "pt-BR",
+        "id"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "99931",
+          "url": "https://anilist.co/manga/99931"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "the-strongest-sage-with-the-weakest-crest",
+          "url": "https://www.anime-planet.com/manga/the-strongest-sage-with-the-weakest-crest"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/140366",
+          "url": "https://bookwalker.jp/series/140366"
+        },
+        {
+          "site": "Kitsu",
+          "id": "39834",
+          "url": "https://kitsu.app/manga/39834"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "m87h6bi",
+          "url": "https://www.mangaupdates.com/series/m87h6bi"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "shikkaku-mon-no-saikyou-kenja-sekai-saikyou-no-kenja-ga-sarani-tsuyoku-naru-tameni-tenseishimashita",
+          "url": "https://www.novelupdates.com/series/shikkaku-mon-no-saikyou-kenja-sekai-saikyou-no-kenja-ga-sarani-tsuyoku-naru-tameni-tenseishimashita"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B07BP136PY"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/434655/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "107118",
+          "url": "https://myanimelist.net/manga/107118"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.ganganonline.com/contents/shikkaku/"
+        }
+      ],
+      "related": [
+        {
+          "ref": "c2b32bf8-5015-4ef0-9bbf-a4e63033dabb",
+          "relation": "other"
+        },
+        {
+          "ref": "f81026af-1b41-465c-932b-291ce4760c00",
+          "relation": "sequel"
+        }
+      ]
+    },
+    {
+      "ref": "65263bf9-4f87-4513-b72f-ad6436b3911c",
+      "title": {
+        "ja-Latn": "Wotaku ni Koi wa Muzukashii",
+        "ja": "ヲタクに恋は難しい",
+        "en": "Wotakoi: Love Is Hard for Otaku",
+        "tr": "Aşk Bir Otaku İçin Zordur",
+        "id": "Cinta itu Sulit untuk Seorang Otaku",
+        "de": "Keine Cheats für die Liebe",
+        "fr": "♂taku ♀taku",
+        "es": "Qué difícil es el amor para un otaku",
+        "pl": "Wotakoi. Miłość jest trudna dla otaku",
+        "pt-BR": "Wotakoi: O amor é difícil para otakus",
+        "ru": "Так сложно любить отаку",
+        "th": "ยากแท้จริงหนอรักของโอตาคุ",
+        "zh-Hans": "宅男腐女恋爱真难",
+        "zh-Hant": "阿宅的戀愛太難",
+        "ko": "오타쿠에게 사랑은 어려워",
+        "uk": "Так складно кохати отаку",
+        "vi": "Thật Khó Để Yêu Một Otaku"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Otaku ni Koi wa Muzukashii"
+        },
+        {
+          "lang": "fr",
+          "text": "Otaku Otaku"
+        },
+        {
+          "lang": "uk",
+          "text": "Отакої: Складності кохання отаку"
+        }
+      ],
+      "description": {
+        "de": "Narumi ist ein Vollblut-Nerd. Doch ihre Liebe zu Manga und Anime trifft bei Normalo-Männern nicht gerade auf Verständnis – sobald sie hinter ihr Geheimnis kommen, nehmen sie Reißaus! Zum Glück bietet sich ihr alter Kindheitsfreund Hirotaka – selbst hoffnungsloser Game-Nerd – als Freund an. Aber kann die Rechnung Nerd + Nerd = Liebe wirklich aufgehen?\n\nThe Big Bang Theory trifft auf Manga – eine herrlich durchgeknallte Rom-Com nicht nur für Nerds!",
+        "en": "Narumi Momose has had it rough: every boyfriend she’s had dumped her once they found out she was an otaku, so she’s gone to great lengths to hide it. When a chance meeting at her new job with childhood friend, fellow otaku, and now coworker Hirotaka Nifuji almost gets her secret outed at work, she comes up with a plan to make sure he never speaks up. But he comes up with a counter-proposal: why doesn’t she just date him instead? In love, there are no save points. [Kodansha]",
+        "es": "\"Cuando me preguntan qué clase de manga es Qué difícil es el amor para un otaku, como no estoy muy segura de si es un shojo, uno romántico o un manga cómico, al final explico que es un combate de amor entre integrantes de una especie diferente.\"\n\nFujita\n\nÉl, un gamer empedernido. Ella, una fujoshi. Ambos guardan sus secretos bajo su apariencia profesional. ¿Podrán mantener una relación sin revelarlos o sin que sus pasatiempos se interpongan entre ellos?",
+        "fr": "Narumi et Hirotaka travaillent dans la même société. Ce sont tous deux des otaku. Ils ont chacun une passion dévorante pas toujours évidente à faire entendre aux autres. Peut-elle même être compatible avec une relation amoureuse ? Comprendre l'autre, l'accepter tel qu'il est, se montrer tel qu'on est vraiment... Misant sur ce point commun, «des otaku,» ils décident alors de sortir ensemble. Mais comme dans toutes les histoires d'amours, des interrogations et des doutes persistent. Leur passion va-t-elle les rapprocher ou les séparer? Heureusement les amis sont là pour en discuter mais aussi pour partager leur «otaku attitude.»",
+        "id": "Kisah percintaan Narumi Momose amat sulit. Dia diputuskan oleh pacarnya setelah sang pacar tahu kalau Narumi adalah fujoshi. Akhirnya dia memutuskan untuk pindah kerja dan menyembunyikan kenyataan kalau dirinya seorang otaku di kantor barunya. Tapi di tempat kerja barunya dia malah bertemu dengan Hirotaka Nifuji, teman masa kecilnya yang tampan dan terampil tapi otaku gamer kelas berat. Mendengar keluhan Narumi mengenai otaku yang tidak akan berhasil dalam cinta, Hirotaka pun mengajak Narumi berpacaran sebagai sesama otaku!? “Kalau aku pasti akan menemanimu mengumpulkan material atau naik level. Aku nggak akan mengecewakanmu atau membuatmu menangis Ditambah lagi, aku bisa membantumu berjualan di comiket akhir pekan minggu depan.",
+        "it": "L'amore non è un gioco. Nemmeno quando è ad alto tasso nerd.\n\nNarumi e Hirotaka: professione impiegati e... otaku hardcore. Tenere segreta la passione per manga, anime e videogiochi può essere utile per essere considerati normali, ma legarsi a chi la condivide sarà la strada più agevole per trovare il vero amore?",
+        "ja": "隠れ腐女子のOL・成海(なるみ)と、ルックス良く有能だが重度のゲーヲタである宏嵩(ひろたか)とのヲタク同士の不器用な恋愛を描いたラブコメディ。『次にくるマンガ大賞2014』の〝本にして欲しいWebマンガ部門〟第1位、pixiv内オリジナルコミックブックマーク数歴代1位の大人気作品が多数の描き下ろしを加えて待望の書籍化。",
+        "ko": "일본 현지 420만부 돌파!\n이 만화가 대단해 2016 여자편 제1위, 2018년 일본 현지 TV애니메이션 방영 확정\n게임 오타쿠 X 숨덕 부녀자\n\n숨은 부녀자인 나루미는 새로 옮긴 직장에서 잘생기고 능력 있지만 심각한 게임 오타쿠 히로타카와 재회한다. 일단 연인이 되긴 했지만 오타쿠 친구이자 서툰 두 사람에게 연애는 어렵기만 하고. 오타쿠라면 고개를 끄덕일 시추에이션 가득하다. 오타쿠가 아닌 사람이라도 피식피식 웃다가 찡 하게 눈물이 고이게 되는, 픽시브에서 연재되었던 초인기 작품이 마침내 한국 정식 발간했다.",
+        "pl": "Narumi Momose dobrze wie, że bycie sobą nie zawsze sprawdza się w romantycznych związkach. Faceci porzucali ją już z wielu powodów. Gdy jednak jeden z nich zakończył znajomość, bo dowiedział się, że Narumi jest otaku, miarka się przebrała. Nauczona doświadczeniem, w nowej pracy nikomu nie mówi więc o swoich zainteresowaniach. Przypadek sprawia, że w tej samej firmie pracuje jej kolega z gimnazjum, a zarazem zapalony fan gier, Hirotaka Nifuji. Aby upewnić się, że jej sekret jest bezpieczny, Narumi wyciąga go na obiad i przestrzega, aby wiedzę o jej wstydliwych upodobaniach zatrzymał dla siebie. On ma jednak inną propozycję - a może by tak zostali parą?",
+        "pt": "Apesar de Narumi Momose esconder seu gosto por histórias yaoi, seu namorado descobre tal hobby e termina o relacionamento. Para renovar sua vida, ela decide mudar de trabalho e lá acaba encontrando seu amigo de infância, Hirotaka Nifuji, um viciado em video games, que por pouco não revela o segredo de sua amiga. Então, ela decide sugerir um plano para que ele nunca mais fale sobre o assunto, mas não contava com uma contraproposta: por que não começarem a namorar? Obcecados por seus interesses pessoais, será difícil para eles manterem um relacionamento.",
+        "ru": "Наруми — обычная офисная работница... которая втайне ото всех рисует яойную мангу. Хиротака на хорошем счету в своей компании... и в то же время он — интроверт и хардкорный геймер. Читайте историю их неуклюжей любви в романтической комедии «Так сложно любить отаку»!",
+        "th": "นารุมิ และ ฮิโรทากะ อดีตเพื่อนสมัยเด็กที่แต่เดิมทั้งสองนั้นก็มีความชื่นชอบในวัฒนธรรมการ์ตูนและเกมอยู่แล้ว ได้กลับมาพบเจอกันอีกครั้งในฐานะเพื่อนร่วมงาน แต่ทว่าความรู้สึกบางอย่างนั้นกลับไม่เหมือนเดิม... ความสัมพันธ์ของทั้งสองจะเป็นอย่างไร จะสามารถพัฒนาจากเพื่อนสมัยเด็กกลายเป็นคนรักได้หรือไม่ นี่คือเรื่องราวความรักที่สุดแสนจะโรแมนติคคอมเมดี้ ระหว่างหนุ่มสาวโอตาคุที่กำลังเริ่มต้นขึ้น",
+        "uk": "Як же важко будувати стосунки отаку... Багато людей не розуміють нас і цураються, косі погляди чекають на нас практично скрізь, куди б ми не йшли. Тому що ми не такі, як оточуючі, і їх це лякає... Але ж ми теж люди і теж хочемо любові і розуміння, відчувати, що ми не самотні...\n\nМомосе Нарумі, 26 років, отаку, раптово дізнається, що тепер працюватиме з хлопцем, якого знає з початкової школи, але з вступу до старшої вона його не бачила... Що ж принесе це їй - самотній любительці чоловічого кохання та отоме-ігор , а що йому - \"фахівцеві з відеоігор\" Ніфудзі Хіротаке?\n\nАдже... так складно любити отаку...",
+        "es-419": "¿Puede un oficinista que es secretamente un empedernido gamer y una mujer que es en secreto una fujoshi salir sin que sus pasatiempos se entrometan en su relación o sin revelar su secreto? Para Narumi Momose no ha sido fácil encontrar pareja, cada novio la ha dejado cuando se enteran de sus aficiones, eso la ha llevado a ocultar que es una fujoshi. Pero cuando entra a su nuevo trabajo, encuentra a su amigo de la infancia Hirotaka Nifuji quien sabe de su secreta afición. Ella pensará en un plan para que no diga su secreto, pero él le hace una contrapropuesta, ¿Por qué no empiezan a salir?",
+        "zh-Hant": "極力隱瞞自己是個腐女的粉領族‧成海，在新公司與長相帥氣又能幹，但卻是個重度電玩宅的兒時玩伴宏嵩重逢了。為了方便，提議兩人乾脆交往，於是同為阿宅的成海與宏嵩正式成為男女朋友。而公司中的另一對情侶小柳和樺倉也是阿宅，四人經常在一起喝酒聊天。作者以自己身旁的朋友為靈感，描繪出狀況不斷又有趣的阿宅戀愛故事"
+      },
+      "cover": "https://uploads.mangadex.org/covers/65263bf9-4f87-4513-b72f-ad6436b3911c/b7f78e11-c910-48bb-a842-798e04f0f92f.jpg",
+      "people": [
+        {
+          "name": "Fujita",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "office workers"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2014
+      },
+      "original": "ja",
+      "languages": [
+        "ru",
+        "uk",
+        "pt-BR",
+        "id",
+        "es-419",
+        "en",
+        "es",
+        "vi",
+        "tr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "86717",
+          "url": "https://anilist.co/manga/86717"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "wotakoi-love-is-hard-for-otaku",
+          "url": "https://www.anime-planet.com/manga/wotakoi-love-is-hard-for-otaku"
+        },
+        {
+          "site": "Kitsu",
+          "id": "36095",
+          "url": "https://kitsu.app/manga/36095"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "ff8xqtk",
+          "url": "https://www.mangaupdates.com/series/ff8xqtk"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "89087",
+          "url": "https://myanimelist.net/manga/89087"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic.pixiv.net/works/1530"
+        }
+      ],
+      "related": [
+        {
+          "ref": "611576ff-df9b-45da-a47e-50df2ba0302f",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "7960b151-f8a2-4143-bfa7-81e870e0f6a4",
+      "title": {
+        "en": "My New Wife's Fake Smile",
+        "ja": "嫁いできた嫁が愛想笑いばかりしてる",
+        "ja-Latn": "Totsuidekita Yome Aisouwarai Bakari Shiteru",
+        "fr": "Ma nouvelle femme a un sourire forcé",
+        "pt": "Minha recém esposa está se forçando a sorrir",
+        "ru": "Моя жена вынуждает себя улыбаться",
+        "zh-Hans": "嫁过来的妻子整天都在谄笑",
+        "uk": "Сором’язлива дружина самурая",
+        "pt-BR": "Minha recém esposa está se forçando a sorrir",
+        "vi": "Cô Vợ Mới Cưới Của Tôi Luôn Nở Một Nụ Cười Gượng Gạo"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Totsui Dekita Yome Aisouwarai Bakari Shiteru"
+        },
+        {
+          "lang": "en",
+          "text": "The Bride I Married Just Forces a Smile"
+        },
+        {
+          "lang": "vi",
+          "text": "Cô Vợ Mới Cưới Của Tôi Lúc Nào Cũng Mỉm Cười"
+        },
+        {
+          "lang": "en",
+          "text": "My New Wife Is Forcing Herself to Smile"
+        }
+      ],
+      "description": {
+        "en": "A samurai is worried about the fact that his wife always seems to wear a forced smile whenever she's with him.",
+        "fr": "Un samouraï s'inquiète du fait que sa femme semble toujours porter un sourire forcé chaque fois qu'elle est avec lui.",
+        "ja": "武士・由依宗次郎の元に嫁いだお千夜は、いつも愛想笑いを浮かべていた。自分が不甲斐ないから打ち解けてくれない、と思う宗次郎。だけど、お千夜はただただ、旦那様が大好きなだけだった…！！不器用カップルのおしどりコメディ！",
+        "ru": "Самурая беспокоит тот факт, что его жена, кажется, всегда носит вынужденную улыбку, когда она с ним.",
+        "tr": "Bir samuray karısının onun yanındayken zorla gülümsediği için endişe eder ama durum öylemidir? Chiyo aslında eşi çok mükemmel olduğu için şehvetli gülüşünü saklamaya çalışır.",
+        "uk": "Самурая непокоїть думка, що його дружині доводиться посміхатись, коли вони разом.",
+        "vi": "Cuộc sống của đôi vợ chồng mới cưới nhưng cô vợ đi cạnh chồng lúc nào cũng cười rất gượng gạo. Tại sao lại như vậy ta?",
+        "pt-BR": "Um samurai está preocupado com o fato de que sua esposa sempre parece ter um sorriso forçado quando que está com ele."
+      },
+      "cover": "https://uploads.mangadex.org/covers/7960b151-f8a2-4143-bfa7-81e870e0f6a4/8a8b6fba-2f8a-41b2-a2ef-a8fb52baf4ba.jpg",
+      "people": [
+        {
+          "name": "Matsumoto Kengo",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "historical"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "samurai"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "fr",
+        "vi",
+        "en",
+        "uk",
+        "pt-BR",
+        "it",
+        "id",
+        "tr",
+        "pl",
+        "de",
+        "es-419",
+        "ru"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "114164",
+          "url": "https://anilist.co/manga/114164"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "totsuide-kita-yome-aisouwarai-bakari-shiteru",
+          "url": "https://www.anime-planet.com/manga/totsuide-kita-yome-aisouwarai-bakari-shiteru"
+        },
+        {
+          "site": "Kitsu",
+          "id": "56149",
+          "url": "https://kitsu.app/manga/56149"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "z2zvq1t",
+          "url": "https://www.mangaupdates.com/series/z2zvq1t"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "129651",
+          "url": "https://myanimelist.net/manga/129651"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.pixiv.net/user/19965931/series/72696"
+        },
+        {
+          "site": "Official English",
+          "url": "https://tokyopop.com/collections/my-new-wifes-fake-smile"
+        }
+      ]
+    },
+    {
+      "ref": "e7eabe96-aa17-476f-b431-2497d5e9d060",
+      "title": {
+        "ja-Latn": "Black Clover",
+        "ja": "ブラッククローバー",
+        "en": "Black Clover",
+        "es-419": "Black Five Leaf Grass",
+        "pl": "Czarna koniczyna",
+        "hu": "Fekete Lóhere",
+        "tr": "Kara Yonca",
+        "et": "Must ristik",
+        "fr": "Trèfle noir",
+        "de": "Schwarzer Klee",
+        "id": "Semanggi Hitam",
+        "sv": "Svart klöver",
+        "pt": "Trevo negro",
+        "it": "Trifoglio nero",
+        "ro": "Trifoiul negru",
+        "la": "Trifolium nigrum",
+        "ca": "Trèvol negre",
+        "cs": "Černý jetel",
+        "el": "Μαύρο τριφύλλι",
+        "mn": "Хар Хошингор",
+        "ru": "Чёрный клевер",
+        "uk": "Чорна конюшина",
+        "ar": "البرسيم الأسود",
+        "fa": "شبدر سیاه",
+        "hi": "कालो क्लोभर",
+        "ne": "कालो तीनपाते विरुवा",
+        "th": "แบล็กโคลเวอร์",
+        "zh-Hans": "黑色五叶草",
+        "zh-Hant": "黑色五葉草",
+        "ko": "블랙 클로버",
+        "uz": "Qora Klever",
+        "es": "Trébol negro"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Burakku Kurōbā"
+        },
+        {
+          "lang": "fr",
+          "text": "Noir clover"
+        },
+        {
+          "lang": "ru",
+          "text": "Черный клевер"
+        },
+        {
+          "lang": "ar",
+          "text": "بلاك كلوفر"
+        }
+      ],
+      "description": {
+        "en": "Asta and Yuno were abandoned together at the same church, and have been inseparable since. As children, they promised that they would compete against each other to see who would become the next Emperor Magus. However, as they grew up, some differences between them became plain. Yuno was a genius with magic, with amazing power and control, while Asta could not use magic at all, and tried to make up for his lack by training physically. When they received their Grimoires at age 15, Yuno got a spectacular book with a four-leaf clover (most people receive a three-leaf-clover), while Asta received nothing at all. However, when Yuno was threatened, the truth about Asta's power was revealed, he received a five-leaf clover Grimoire, a black clover! Now the two friends are heading out in the world, both seeking the same goal!\n\nOfficial English Volumes: VIZ",
+        "fr": "Asta et Yuno ont été abandonné ensemble à la même église, et sont inséparables depuis. Enfants, ils promirent qu'ils seront en compétition pour voir qui sera le prochain Mage Empereur. Toutefois, en grandissant, quelques différences entre eux émergèrent. Yuno était un génie avec la magie avec un pouvoir et un contrôle incroyable, pendant qu'Asta ne pouvait pas du tout utiliser la magie, et essayait de compenser cela en entrainant son corps. Quand ils reçoivent leur grimoire à 15 ans, Yuno obtient ub kivre spectaculaire avec un trèfle à 4 feuilles (la plupart des gens reçoivent un trèfle à 3 feuilles), pendant qu'Asta ne reçoit rien du tout. Toutefois, quand Yuno fut menaçé, la vérité derrière le pouvoir d'Asta fut révélée. Il reçoit un grimoire avec un trèfle à 5 feuilles, un \"trèfle noir\" *(un \"black clover\")* ! Maintenant, les deux amis s'en vont vers la capitale, les deux cherchant le même objectif !\n\nLiens:\nAnimeNewsNetwork *(special)*\nAnimeNewsNetwork *(anime)*",
+        "pl": "Asta to młody chłopak, który marzy o zostaniu największym magiem w królestwie. Jest tylko jeden problem: nie potrafi używać żadnej magii. Na szczęście otrzymuje Pięciolistną Koniczynę, niesamowicie rzadką księgę czarów, dzięki której chłopak zyskuje moc niwelowania wszelkiej magii. Czy ktoś, kto nie używa magii, może zostać Imperatorem Magii, magiem nad magami? Jedno wiemy na pewno: Asta nigdy się nie podda.Portuguese (BR) / Português (BR)Em um mundo em que até as tarefas mais simples do dia a dia são feitas com o uso de magia, quem não consegue usá-la é tratado como nada! Esta é a vida de Asta, um jovem que mesmo sem um pingo de magia, sonha em se tornar o Mago Imperador, o mais forte de todos os magos! Com muito esforço e trabalho duro, será ele capaz de atingir seus objetivos e superar seu genial rival e amigo de infância, Yuno?!!",
+        "ru": "В мире, где магия – это всё, рождается мальчик Астер, который не в состоянии использовать какую-либо магию. Ещё ребенком он был оставлен у порога бедной церкви. Сейчас ему 15, и, чтобы доказать свою силу и сдержать обещание, данное другу, он стремится стать Королём Чародеев!",
+        "pt-BR": "Em um mundo em que até as tarefas mais simples do dia a dia são feitas com o uso de magia, quem não consegue usá-la é tratado como nada! Esta é a vida de Asta, um jovem que mesmo sem um pingo de magia, sonha em se tornar o Mago Imperador, o mais forte de todos os magos! Com muito esforço e trabalho duro, será ele capaz de atingir seus objetivos e superar seu genial rival e amigo de infância, Yuno?!!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/e7eabe96-aa17-476f-b431-2497d5e9d060/18e47f0f-ccdb-4b1a-87fc-c78722dbb8b8.jpg",
+      "people": [
+        {
+          "name": "Tabata Yuuki",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "theme",
+          "name": "military"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2015
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "es",
+        "pt-BR",
+        "hu",
+        "uz",
+        "es-419",
+        "id",
+        "ru",
+        "it",
+        "uk",
+        "de",
+        "th",
+        "ar",
+        "pl",
+        "fr",
+        "ms",
+        "vi",
+        "ro",
+        "mn",
+        "el"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "86123",
+          "url": "https://anilist.co/manga/86123"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "black-clover",
+          "url": "https://www.anime-planet.com/manga/black-clover"
+        },
+        {
+          "site": "Kitsu",
+          "id": "27527",
+          "url": "https://kitsu.app/manga/27527"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "w8nq9bw",
+          "url": "https://www.mangaupdates.com/series/w8nq9bw"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B074CCXZ8J"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2417633"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/316589/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "86337",
+          "url": "https://myanimelist.net/manga/86337"
+        },
+        {
+          "site": "Original",
+          "url": "https://shonenjumpplus.com/episode/10833519556325021799"
+        },
+        {
+          "site": "Official English",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100003"
+        }
+      ],
+      "related": [
+        {
+          "ref": "74bada5e-5cf6-4ef5-8cd8-7d1b5fe6eef9",
+          "relation": "other"
+        },
+        {
+          "ref": "d0ffc000-d922-48a9-a3ee-39302c4c39f7",
+          "relation": "other"
+        },
+        {
+          "ref": "e30589cb-ff3b-4129-b175-ba163e3694ce",
+          "relation": "other"
+        },
+        {
+          "ref": "e5afdc76-d680-4b1f-bb5e-fab48be364a2",
+          "relation": "other"
+        },
+        {
+          "ref": "f42d4b56-89f3-454a-89b5-125d45e28b70",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "7722cc2c-cc19-4ca6-ac22-81bce771afe8",
+      "title": {
+        "ja-Latn": "Akuyaku Reijou no Shitsuji-sama: Hametsu Flag wa Ore ga Tsubusasete Itadakimasu",
+        "ja": "悪役令嬢の執事様",
+        "en": "The Villainess' Butler: Death Flag Destroyer at Your Service",
+        "id": "Pelayan Putri Villain"
+      },
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "悪役令嬢の執事様 破滅フラグは俺が潰させていただきます"
+        },
+        {
+          "lang": "en",
+          "text": "The Villainous Daughter's Valet: I Raised Her to Be Very Cute"
+        }
+      ],
+      "description": {
+        "en": "Regaining the memories of his previous life, Cyril realised he was reincarnated as the butler of Sophia, an otome game villain. At the rate things were going, Sophia would eventually have the prince stolen away from her by the heroine, fall into darkness, and be executed.\n\nWanting to save the villainous daughter he was so fond of, Cyril moved to eliminate all the factors that would cause her to fall into darkness, raising her up to be a talented and beautiful girl who could win the prince’s love. However...",
+        "ja": "転生執事の悪役令嬢救済ストーリー、華麗に開幕！ 乙女ゲームの世界で、悪役令嬢ソフィアの執事に転生した俺、シリル。闇堕ち→破滅ルートを回避すべくお嬢様を育てたものの、どうやら俺にほれているようで…!? しかも、ゲームヒロインの登場や一緒の学園生活に向けて準備も始まり、破滅フラグはまだまだ健在のご様子。でもお嬢様の幸せのため、この最強執事が邪魔者全てぶっ潰します!!",
+        "pt-BR": "Cyril de repente se vê em um jogo otome (de garota) como o mordomo da vilã do jogo, Sofia. No jogo original Sofia tem seu príncipe roubado pela heroína principal, o que acaba lhe levando para o caminho da escuridão até o dia de sua execução. Para salvar Sofia e também seu próprio pescoço, Cyril terá que eliminar todos os obstáculos e fazer com que ela evolua para uma dama esplêndida para encantar o príncipe! Mas.."
+      },
+      "cover": "https://uploads.mangadex.org/covers/7722cc2c-cc19-4ca6-ac22-81bce771afe8/4342c41f-4766-4af5-a0e4-f5103e2a973e.jpg",
+      "people": [
+        {
+          "name": "Hiiro no Ame",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Shoubu (菖蒲)",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "video games"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "villainess"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2020
+      },
+      "original": "ja",
+      "languages": [
+        "fr",
+        "en",
+        "ru",
+        "es-419",
+        "id"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "126361",
+          "url": "https://anilist.co/manga/126361"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "akuyaku-reijou-no-shitsuji-sama-hametsu-flag-wa-ore-ga-tsubusasete-itadakimasu",
+          "url": "https://www.anime-planet.com/manga/akuyaku-reijou-no-shitsuji-sama-hametsu-flag-wa-ore-ga-tsubusasete-itadakimasu"
+        },
+        {
+          "site": "Kitsu",
+          "id": "57515",
+          "url": "https://kitsu.app/manga/57515"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "1sqtqqs",
+          "url": "https://www.mangaupdates.com/series/1sqtqqs"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "the-villainous-daughters-butler-i-raised-her-to-be-very-cute",
+          "url": "https://www.novelupdates.com/series/the-villainous-daughters-butler-i-raised-her-to-be-very-cute"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0963MMHX1"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2564118"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/620324"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "132424",
+          "url": "https://myanimelist.net/manga/132424"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.ganganonline.com/contents/shitsujisama"
+        },
+        {
+          "site": "Official English",
+          "url": "https://global.manga-up.com/manga/15"
+        }
+      ]
+    },
+    {
+      "ref": "7e020929-65a7-4ece-905a-7e63c52709f8",
+      "title": {
+        "en": "This Villainess Wants a Divorce!",
+        "ko": "양판소 주인공의 아내로 살아남기",
+        "ko-Latn": "Yangpansu Juingong'eui Anero Sar'anamgi",
+        "fr": "Comment survivre quand on est la femme du héros",
+        "pt": "Sobrevivendo como a esposa do doido do herói",
+        "es": "Soy la esposa del héroe",
+        "pl": "Przetrwaj jako żona bohatera",
+        "uk": "Вижити у ролі жінки героя",
+        "ru": "Выжить в качестве жены героя",
+        "th": "รักนี้ชี้ชะตาภรรยานายฮีโร่",
+        "mn": "Баатрын эхнэр болон амьдарсан нь",
+        "ar": "النجاة كزوجة البطل",
+        "ja": "よくあるファンタジー小説で崖っぷち妃として生き残る",
+        "ja-Latn": "Yoku aru Fantasy Shousetsu de Gakeppuchi Hi to shite Ikinokoru",
+        "zh-Hans": "主人公妻子的生存法则",
+        "zh-Hant": "反派女配角生存大作戰",
+        "id": "Putri dalam Dunia Novel",
+        "vi": "Sống lại thành vợ anh hùng"
+      },
+      "altTitles": [
+        {
+          "lang": "ko-Latn",
+          "text": "Yangpanso Ju-ingong-ui Anaelo Sal-anamgi"
+        },
+        {
+          "lang": "en",
+          "text": "Survive as the Hero's Wife"
+        },
+        {
+          "lang": "fr",
+          "text": "Survive comme l'épouse du héros"
+        },
+        {
+          "lang": "es",
+          "text": "Sobreviviendo ante el héroe"
+        },
+        {
+          "lang": "zh-Hans",
+          "text": "恶女保命计划"
+        },
+        {
+          "lang": "zh-Hant",
+          "text": "反派妻子"
+        },
+        {
+          "lang": "id",
+          "text": "Cesar Ngebucin Cana"
+        },
+        {
+          "lang": "vi",
+          "text": "Ác nữ muốn ly hôn"
+        },
+        {
+          "lang": "vi",
+          "text": "Tồn Tại Với Tư Cách Là Vợ Của Nam Chính"
+        },
+        {
+          "lang": "pl",
+          "text": "Ten Złoczyńca Chce Rozwodu!"
+        }
+      ],
+      "description": {
+        "en": "The protagonist has been reincarnated as Canaria, the villain of a popular cliché novel. According to the novel, she is destined to be executed by her husband! Determined to survive, her objective is simple: get a divorce! Will her plans be enough to save her life, or will unexpected circumstances arise to complicate matters even further?\n\nWe all hate the greedy villains hell-bent on sabotage. Enter Carnelia Easter, the awful secondary villainess of the romance I’m reading, who trapped the prince in marriage at the behest of the evil empress.\n\nI didn’t shed a tear when her head was lopped off, but now I'm Carnelia! I gotta play this smart and convince him to divorce me instead! Still, between the prince, the empress, the heroine, the second prince, my terrible health... this story’s getting unpredictable. Will I survive after all?",
+        "fr": "Se réveiller dans un roman populaire, il y a pire comme réincarnation! Mais sa joie est de courte durée quand elle se rend compte qu’elle est dans la peau de la méchante de l’histoire qui doit finir exécutée. Elle va donc devoir faire preuve d’inventivité pour échapper à son destin funeste. Son plan? Divorcer de manière pacifique de celui qui doit la condamner, le prince charismatique et héros de l’histoire.\n\nOfficial Translations:\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "ja": "私の崖っぷちルート、回避しなきゃ!!\n\nピッコマで大人気!! よくあるファンタジー小説の中の、悪の脇役兼悪妻に!処刑ルートを回避するために、良い人を演じなきゃ!今から、私の目標は無事に離婚すること! 果たして幸せな離婚はファンタジー世界で訪れる?\n\nOfficial Translations:\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "ko": "양판소 주인공의 아내로 빙의했다. 음, 그러니까 정확히 말하자면 주인공의 손에 죽는 악역 조연 겸 사치스런 아내로. 그래도 어렸을 때부터 잘 대해주면, 나중에 곱게 이혼해주지 않을까?\n\n“……이혼?”\n“폐하께서도 랭거스터 공작영애와 재혼하길 원하시는 것 같고… 그리고 황비마마께서도… 원하시는 것 같고… 나야 네 앞길에 누가 될 뿐이니 나는 아무래도…….”\n“그래서 내가 이혼해주면 냅다 노아한테 달려가서 아양 부리시겠다?”\n“으, 응?”\n“말도 안 되는 소리 하지 마. 난 내 아내랑 동생이 노닥거리는 꼴 따위를 보려고 전쟁터에서 그 고생을 한 게 아니니까. 내가 수도에 없는 동안 재미 좋았겠군 그래.”\n\n아니 거기서 네 동생 이름이 왜 나와?\n\nOfficial Translations:\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "ru": "Цанария переродилась в злодейку из популярного романа. Основываясь на сюжете, ей суждено быть казненной, но сможет ли она предотвратить то, что должно случиться, пока не стало слишком поздно?\n\nOfficial Translations:\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "uk": "Цанарія переродилася у злодійку з популярного роману. Ґрунтуючись на сюжеті, їй судилося бути страченою, чи зможе вона запобігти те, що повинно статися, поки не стало пізно?\n\nOfficial Translations:\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "vi": "Cô nàng xinh đẹp nhưng bạc mệnh kết thúc cuộc đời của mình bằng một vụ tai nạn giao thông kinh hoàng, nhưng sau đó lại trùng sinh vào một nhân vật phụ độc ác ở trong tiểu thuyết, và kết cục là bị nam chính hành quyết. Số phận của cô sao hẩm hiu đến vậy, vì đã xem trước cái kết của cuốn tiểu thuyết nên cô quyết tâm đối đầu với vận mệnh nghiệt ngã.\n\nĐôi lời tự truyện. Trong nhiều cuốn tiểu thuyết, đó là một thể loại giả tưởng, thường thì tiểu thuyết sẽ theo hướng nhân vật chính được ảo tưởng hoá. Nhân vật phụ trong cuốn tiểu thuyết này là Canaria Ester.\n\nCô tới từ một gia đình quý tộc, chẳng có quyền lực gì, chỉ có nợ. Nhưng bên cạnh đó, cô có thể trở thành công chúa vì âm mưu của hoàng hậu. Trong hoàng cung, có hai hoàng tử, nhân vật chính của tiểu thuyết là con trai của đại nữ hầu - Đại hoàng tử, và con trai của hoàng hậu - nhị hoàng tử và hoàng đế muốn nhị hoàng tử trở thành người thừa kế.\n\nĐiều hoàng hậu lo lắng là đại hoàng tử sẽ có một liên minh mạnh mẽ sau khi kết hôn, nên bà ta chọn Carnia để làm điều đó. Mặc dù Carnia trong cuốn tiểu thuyết rất ngốc, Carnia đã đồng ý với hoàng hậu và lên kế hoạch ly hôn với đại hoàng tử. Sau đó, cô sẽ kết hôn với một người mà hoàng hậu giới thiệu, sống cuộc đời hào nhoáng.\n\nMỗi khi Carnia có thời gian, cô ấy xỉa xói xuất thân của mẹ chồng mình, vung tiền để sống xa xỉ và cư xử ác độc. Và kết cục xảy ra cho cô ta là gì? Một cái chết bởi chính nhân vật nam chính, một cái kết hợp lý cho nhân vật phụ.\n\nNếu có vấn đề, thì đó là tôi đã trở thành Canaria Easter, và nếu còn vấn đề nữa, đó chắc chắn là nam chính của cuốn tiểu thuyết là chồng tôi, Cesar. Đúng vậy, sao mình lại ở trong cuốn tiểu thuyết mà mình đang đọc, mình sẽ là nhân vật bị nam chính giết.\n\nOfficial Translations:\n* Chinese (Simplified) / 汉语\n* Chinese (Traditional) / 漢語\n* French / Français\n* Indonesian / Bahasa Indonesia\n* Japanese / 日本語\n* Thai / ภาษาไทย",
+        "pt-BR": "A protagonista foi reencarnado como Canaria, a vilã de um romance popular do clichê. Segundo o romance, ela está destinada a ser executada pelo marido! Determinada a sobreviver, seu objetivo é simples: se divorciar! Seus planos serão suficientes para salvar sua vida ou surgirão circunstâncias inesperadas para complicar ainda mais as coisas?"
+      },
+      "cover": "https://uploads.mangadex.org/covers/7e020929-65a7-4ece-905a-7e63c52709f8/1e3d8797-da05-4efa-a5a7-2ed2472d15fc.jpg",
+      "people": [
+        {
+          "name": "Nokki",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Ahbin",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "villainess"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "original": "ko",
+      "languages": [
+        "pl",
+        "ru",
+        "en",
+        "hu",
+        "tr",
+        "pt-BR"
+      ],
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "107763",
+          "url": "https://anilist.co/manga/107763"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "this-villainess-wants-a-divorce",
+          "url": "https://www.anime-planet.com/manga/this-villainess-wants-a-divorce"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54456",
+          "url": "https://kitsu.app/manga/54456"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "oekzubc",
+          "url": "https://www.mangaupdates.com/series/oekzubc"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "142596",
+          "url": "https://myanimelist.net/manga/142596"
+        },
+        {
+          "site": "Original",
+          "url": "https://page.kakao.com/home?seriesId=52211789"
+        }
+      ]
     }
   ],
-  "next": 20
+  "next": 32
 }

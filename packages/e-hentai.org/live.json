@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-25T09:54:41.907Z",
+  "at": "2026-12-25T12:30:29.218Z",
   "sourceHash": "52a2c04de516276c483282ab3d4fa3eb826ebdac3f96e2db365b74c3cef79e27",
-  "requests": 57,
+  "requests": 81,
   "hosts": [
     "api.e-hentai.org",
     "e-hentai.org",
@@ -50,14 +50,14 @@
     "item-by-ref": "2026-12-25T09:54:41.907Z",
     "item-lasting": "2026-12-25T09:54:41.907Z",
     "item-newer": "2026-12-25T09:54:41.907Z",
-    "latest-1": "2026-12-25T09:54:41.907Z",
+    "latest-1": "2026-12-25T12:30:29.218Z",
     "latest-2": "2026-12-25T09:54:41.907Z",
     "link": "2026-12-25T09:54:41.907Z",
     "not-found": "2026-12-25T09:54:41.907Z",
     "page": "2026-12-25T09:54:41.907Z",
     "pages": "2026-12-25T09:54:41.907Z",
     "pages-kept-today": "2026-12-25T09:54:41.907Z",
-    "popular": "2026-12-25T09:54:41.907Z",
+    "popular": "2026-12-25T12:30:29.218Z",
     "reads-elsewhere": "2026-12-25T09:54:41.907Z",
     "reads-gallery": "2026-12-25T09:54:41.907Z",
     "reads-page": "2026-12-25T09:54:41.907Z",
@@ -69,13 +69,21 @@
     "search-uploader": "2026-12-25T09:54:41.907Z",
     "thumbs": "2026-12-25T09:54:41.907Z",
     "thumbs-2": "2026-12-25T09:54:41.907Z",
-    "toplist": "2026-12-25T09:54:41.907Z",
+    "toplist": "2026-12-25T12:30:29.218Z",
     "toplist-2": "2026-12-25T09:54:41.907Z",
-    "toplist-all": "2026-12-25T09:54:41.907Z",
-    "toplist-month": "2026-12-25T09:54:41.907Z",
-    "toplist-year": "2026-12-25T09:54:41.907Z"
+    "toplist-all": "2026-12-25T12:30:29.218Z",
+    "toplist-month": "2026-12-25T12:30:29.218Z",
+    "toplist-year": "2026-12-25T12:30:29.218Z"
   },
   "icon": "same",
+  "lists": {
+    "list-popular": "same",
+    "list": "same",
+    "toplist-all": "same",
+    "toplist-day": "same",
+    "toplist-month": "same",
+    "toplist-year": "same"
+  },
   "points": {
     "S3.15": "pass",
     "S1.10": "pass",

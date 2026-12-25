@@ -4300,7 +4300,2890 @@
           "url": "https://magazine.jp.square-enix.com/biggangan/introduction/antato/"
         }
       ]
+    },
+    {
+      "ref": "d7037b2a-874a-4360-8a7b-07f2899152fd",
+      "title": {
+        "ja-Latn": "Mairimashita! Iruma-kun",
+        "ja": "魔入りました！入間くん",
+        "en": "Welcome to Demon School! Iruma-kun",
+        "ko": "마에 들어갔습니다! 이루마 군",
+        "zh-Hans": "入间同学入魔了！",
+        "fr": "Iruma à l’école des démons",
+        "id": "Selamat datang di sekolah iblis! Iruma-kun",
+        "ne": "इरुमालाई डिमन स्कूलमा स्वागत छ!",
+        "pl": "Iruma w Szkole Demonów",
+        "ru": "Приди же в Мир Демонов, Ирума-кун!",
+        "es": "Iruma-kun en el instituto demoníaco",
+        "th": "อิรุมะคุง ผจญในแดนปิศาจ!",
+        "tr": "İşte Şeytan Geliyor! Iruma-kun",
+        "vi": "Vào Ma Giới Rồi Đấy! Iruma-kun",
+        "zh-Hant": "入間同學入魔了！",
+        "ar": "إيروما-كن في مدرسة الشياطين",
+        "fa": "به مدرسه شیاطین خوش اومدی ایروما!"
+      },
+      "altTitles": [
+        {
+          "lang": "tr",
+          "text": "Şeytan Okuluna Hoş Geldin, Iruma-kun"
+        },
+        {
+          "lang": "vi",
+          "text": "Iruma Giá Đáo"
+        }
+      ],
+      "description": {
+        "en": "Hopeless pushover Iruma Suzuki has found himself in a devil of a predicament... His trashy parents have sold off his soul, and he now has to live and attend school in the Netherworld. But with his unique survival skills and doting demon grandfather’s support, Iruma will surely make it through this hellish experience. He'll just need to subjugate rival classmates, summon familiars, and more, all while never revealing that he's human... Easy as *aleph, bet, gimel*, right?",
+        "es": "Con una vida bastante desgraciada y unos padres vagos y avaros, Iruma es arrastrado al infierno contra su voluntad después de que estos lo vendan a un demonio. Pero para su sorpresa, la vida que le depara el inframundo es mucho mejor que la que tenía con su familia.\n\nBajo la tutela de su nuevo dueño, un poderoso, pero solitario demonio que sólo quería cumplir su anhelo de tener un nieto, empieza a asistir a un instituto del que este es director después de firmar cierto contrato con él.\n\nAhora, Iruma tiene que intentar adaptarse al mundo de los demonios mientras esconde su naturaleza humana y se enfrenta a los distintos desafíos que lo esperan en su nuevo instituto. ¡Su nueva vida demoníaca acaba de empezar!",
+        "ja": "両親の私欲で悪魔に売られた不憫な少年・入間くん。孫のいない悪魔に溺愛されて悪魔の学校に通うことになり！？",
+        "ru": "Четырнадцатилетний Судзуки Ирума только что был брошен и продан демону его безответственными родителями! Тем не менее, к своему удивлению, он оказывается теперь живет с демоном, как его приёмный внук. Затем он поступил в школу, где его дед — Салливан, работает в качестве директора. Так начинается необычайная школьная жизнь Ирумы-куна среди потусторонних, встречая много красочных лиц, принимая на себя сложные задачи, и сталкиваясь со своим истинным — я, когда он поднимается, чтобы стать кем-то великим. Уютная волшебная повседневность с случайным городским терроризмом.",
+        "tr": "On dört yaşındaki Iruma Suzuki hiçbir isteğe hayır diyemez. Sorumsuz ailesi, onları geçinmek için onu tehlikeli işlerden tehlikeli işlere koşturtur ve sonra bir gün onu bir iblise satarlar! Ancak iblis, Iruma'yı torunu olarak evlat edinmek isteyince çok şaşırır. Bu isteği reddedemeyen Iruma, büyük iblis Sullivan'ın torunu olur. Yeni sevecen iblis dedesi onu, Sullivan'ın tesadüfen müdürü olduğu İblis Okulu Babyls'e kaydettirir. Böylece Iruma-kun'un diğer dünyadakiler arasındaki sıra dışı okul hayatı başlar; birçok renkli iblisle tanışır, zorlu mücadelelere atılır ve büyük biri olmak için yükselirken gerçek benliğiyle yüzleşir.",
+        "vi": "Mairimashita! Iruma-kun là câu chuyện kể về cậu bé Suzuki Iruma, người đã bị bố mẹ mình kí khế ước bán cho ác ma để đổi lấy tiền tài và bình an. Cậu bé Iruma đáng thương từ lúc mới biết đi (1 tuổi) đã phải \"ra xã hội\" lăn lộn, buôn ba khắp nơi với hai vị phụ huynh \"tưng tửng\" cho đến ngày một Ác Ma đến rước cậu đến Ma giới theo khế ước. Tưởng chừng như sắp vào bụng quỷ thì vị Ác Ma già nua này đã khóc lóc yêu cầu cậu làm cháu trai ông ta, với bản tính lương thiện và tốt bụng đến cả bản thân mình cũng phải kinh ngạc, cậu bất đắc dĩ đã đồng ý lời đề nghị đó và nhập học trường Ác Ma theo ý ông ta. Chuyện gì sẽ xảy ra tiếp theo, mời các bạn theo dõi cuộc sống học đường đầy bất thường của Iruma-kun.",
+        "pt-BR": "Iruma Suzuki, de quatorze anos, não pode dizer não a nenhum pedido. Seus pais irresponsáveis o fazem trabalhar em empregos perigosos para sustentá-los, e então um dia eles o vendem para um demônio! Mas, para sua surpresa, o demônio quer adotar Iruma como seu neto?\n\nIncapaz de recusar seu pedido, Iruma torna-se neto do grande demônio Sullivan. Seu novo avô demônio amoroso o matricula na Demon School Babyls - onde Sullivan é coincidentemente o diretor. Assim começa a extraordinária vida escolar de Iruma-kun entre o outro mundo, encontrando muitos demônios coloridos, enfrentando desafios assustadores e enfrentando seu verdadeiro eu enquanto ele se torna alguém grande.\n\n[ 1° TEMP. DO ANIME ADAPTOU ATÉ: Vol. 7, Cap 44. ]\n[ 2° TEMP. DO ANIME ADAPTOU ATÉ: Vol. 11, Cap 94. ]\n[ 3° TEMP. DO ANIME ADAPTOU ATÉ: Vol. 17, metade do Cap 147.]"
+      },
+      "cover": "https://uploads.mangadex.org/covers/d7037b2a-874a-4360-8a7b-07f2899152fd/8d06b66c-e874-4c19-839a-8ec45ed907a6.jpg",
+      "people": [
+        {
+          "name": "Nishi Osamu",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "crossdressing"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2017
+      },
+      "original": "ja",
+      "languages": [
+        "ru",
+        "es",
+        "id",
+        "pt-BR",
+        "tr",
+        "vi",
+        "en",
+        "ar",
+        "fr",
+        "fa",
+        "fil",
+        "th",
+        "bn",
+        "es-419",
+        "ms",
+        "it",
+        "de",
+        "pl"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "99324",
+          "url": "https://anilist.co/manga/99324"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "welcome-to-demon-school-iruma-kun",
+          "url": "https://www.anime-planet.com/manga/welcome-to-demon-school-iruma-kun"
+        },
+        {
+          "site": "Kitsu",
+          "id": "39700",
+          "url": "https://kitsu.app/manga/39700"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "r4ayzg7",
+          "url": "https://www.mangaupdates.com/series/r4ayzg7"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B077LFF9V4"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/414185/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "104241",
+          "url": "https://myanimelist.net/manga/104241"
+        },
+        {
+          "site": "Original",
+          "url": "https://twitter.com/wc_mairuma"
+        },
+        {
+          "site": "Official English",
+          "url": "https://kodansha.us/series/welcome-to-demon-school-iruma-kun/"
+        }
+      ],
+      "related": [
+        {
+          "ref": "4a904949-da95-4d7d-8b39-9af045ccc25e",
+          "relation": "other"
+        },
+        {
+          "ref": "61526d2c-1a12-402e-9072-76d4a8010cbd",
+          "relation": "other"
+        },
+        {
+          "ref": "a2263632-9329-4e3d-95d5-ee9022128581",
+          "relation": "other"
+        },
+        {
+          "ref": "c8a49176-cf28-42e5-960e-8efd2d903323",
+          "relation": "other"
+        },
+        {
+          "ref": "ea47525d-99df-45b5-9103-dd853f49f8c3",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "bd38c075-8b12-450a-aeee-125e3ac5da4b",
+      "title": {
+        "ja-Latn": "Fukushuu o Koinegau Saikyou Yuusha wa, Yami no Chikara de Senmetsu Musou Suru",
+        "ja": "復讐を希う最強勇者は、闇の力で殲滅無双する",
+        "en": "The Strongest Hero Who Longs For Revenge Will Peerlessly Annihilate With The Power Of Darkness",
+        "es-419": "La oscura masacre del héroe vengativo",
+        "zh-Hant": "渴望復仇的最強勇者、以黑暗之力所向披靡",
+        "ru": "Герой, жаждущий мести, уничтожит врагов Силой Тьмы"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Fukushuu wo Koinegau Saikyou Yuusha ha, Yami no Chikara de Senmetsu Musou Suru"
+        },
+        {
+          "lang": "en",
+          "text": "The Strongest Brave Who Craves for Revenge, Extinguish with the Power of Darkness"
+        },
+        {
+          "lang": "en",
+          "text": "The Dark Massacre of the Vengeful Hero"
+        },
+        {
+          "lang": "ru",
+          "text": "Тёмная резня мстительного героя"
+        }
+      ],
+      "description": {
+        "en": "Raoul, who had defeated the demon king as the strongest hero, should have become the savior of the world. Having his treasured companions and family killed by power-hungry aristocrats, he was executed with false charges brought against him by the princess. Just before his life collapsed, at last, his heart fell into darkness.\n\n“I'll tear those traitors from limb to limb. Burn them at the stake. Sever them to pieces. Skewer them. I'll kill every one of those bastards without mercy and make them taste hell's suffering……!!!”\n\nObtaining the power of darkness, Raoul was revived. Sneering, he vowed revenge. “Oh, I'm looking forward to it. From now on, I'll bask in their blood as I please.” Several days after the hero's revival in the imperial capital where flowers bloomed in profusion, the parade that would advance towards tragedy began.\n\nStoryboarder: Hanji\nCharacter Designer: Araya\n\nAlt Official Raws:\n- Shounen Jump+\n- ynjn.jp",
+        "fr": "Raul qui avait vaincu le roi démon et reconnu comme étant le héros le plus fort aurait dû devenir le sauveur du monde. Mais ses chers compagnons et sa famille ont été tués par des aristocrates affamés de pouvoir, et lui exécuté suite à de fausses accusations portées contre lui par la princesse. Juste avant que sa vie ne s'effondre, son cœur tomba finalement dans les ténèbres. \"Je déchirerai ces traîtres de membre en membre. Brûlez-les sur le bûcher. Coupez-les en morceaux. Embrochez-les. Je tuerai tous ces salauds sans pitié et je leur ferai goûter les souffrances de l'enfer…. ! ! ! !\" ! Ayant obtenu le pouvoir des ténèbres, Raul fut ressuscité. En tout ricanant, il jura de se venger. \"Oh, j'ai hâte d'y être - à partir de maintenant, je me prélasserai dans leur sang comme il me plaira.\" Quelques jours après la renaissance du héros, dans la capitale impériale où les fleurs fleurissaient à profusion, le défilé qui allait mener vers la tragédie débuta.",
+        "ja": "最強の勇者として魔王を倒したラウルは、世界の救世主となる――はずだった。私利私欲を貪る貴族たちにより、仲間や家族を殺されたラウルは、偽りの罪で処刑される。命が潰えるその直前、ついに彼の心は悪に墜ちた。……あの裏切り者どもを、火炙りにして殺す。八つ裂きにして殺す。串刺しにして殺す。地獄のような苦しみの中で、憎き者たちを全員容赦なく殺してやる……!!!! 闇の力を手に入れ蘇生を果たしたラウルは、復讐を誓い、嗤う。「ああ、たのしみだな。――これからあいつらの血を、思う存分浴びることができる」 勇者の復活から数日後。花の咲き乱れる王都で、残虐を極めた復讐無双がはじまるのだった――。"
+      },
+      "cover": "https://uploads.mangadex.org/covers/bd38c075-8b12-450a-aeee-125e3ac5da4b/622d6706-b63c-4a06-b22f-d45be29db955.jpg",
+      "people": [
+        {
+          "name": "Ononata Manimani",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Sakamoto Akira",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "tag",
+          "name": "sexual violence"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "monster girls"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "erotica",
+      "status": "ongoing",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "pt-BR",
+        "es-419",
+        "id",
+        "en",
+        "ru",
+        "fr",
+        "es",
+        "fa"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "107780",
+          "url": "https://anilist.co/manga/107780"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "fukushuu-wo-koinegau-saikyou-yuusha-wa-yami-no-chikara-de-senmetsu-musou-suru",
+          "url": "https://www.anime-planet.com/manga/fukushuu-wo-koinegau-saikyou-yuusha-wa-yami-no-chikara-de-senmetsu-musou-suru"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54353",
+          "url": "https://kitsu.app/manga/54353"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "3p217zx",
+          "url": "https://www.mangaupdates.com/series/3p217zx"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "the-strongest-brave-who-craves-for-revenge-extinguish-with-the-power-of-darkness",
+          "url": "https://www.novelupdates.com/series/the-strongest-brave-who-craves-for-revenge-extinguish-with-the-power-of-darkness"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B08KWNP5J4"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2394297"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/558549"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "118026",
+          "url": "https://myanimelist.net/manga/118026"
+        },
+        {
+          "site": "Original",
+          "url": "https://manga.nicovideo.jp/comic/39335"
+        }
+      ]
+    },
+    {
+      "ref": "9e107c4a-ad46-4fcf-9ca1-98f21c6ec2a3",
+      "title": {
+        "ja-Latn": "Yuusha ni Zenbu Ubawareta Ore wa Yuusha no Hahaoya to Party wo Kumimashita!",
+        "ja": "勇者に全部奪われた俺は勇者の母親とパーティを組みました！",
+        "en": "Betrayed by the Hero, I Formed a MILF Party with His Mom!",
+        "zh-Hans": "被勇者踢出队伍的我，最后和他们的妈妈组队了！",
+        "zh-Hant": "被勇者奪取全部的我，和勇者的母親組成了隊伍！",
+        "id": "Pahlawan Mengambil Segalanya Dariku, Jadi Aku Menikahi Ibunya!",
+        "tr": "Kahraman Her Şeyimi Elimden Çaldı, Ben de Annesiyle Parti Yaptım!",
+        "uk": "Я одружився з матір'ю героя, який забрав у мене все!",
+        "vi": "Sau Khi Bị Dũng Sĩ Cướp Đi Mọi Thứ, Tôi Đã Lập Tổ Đội Cùng Với Mẹ Của Dũng Sĩ!"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Yuusha ni Zenbu Ubawareta Ore wa Yuusha no Hahaoya to Party o Kumimashita!"
+        },
+        {
+          "lang": "en",
+          "text": "The Hero Took Everything from Me, So I Partied with the Hero's Mother!"
+        },
+        {
+          "lang": "vi",
+          "text": "Zú Xệ Đạo Tàn Bụ"
+        }
+      ],
+      "description": {
+        "en": "Ceres thought his life was over after being abruptly kicked out of the Hero’s party by the arrogant Hero Zect. Alone and dejected, he stumbles upon an unusual slave market, where he finds none other than the Hero’s own mother, Shizuko! Ceres has a thing for older women, and realizes that this is his chance to achieve a lifelong dream: Assembling a harem of MILFs!\n\n*Source: Seven Seas Entertainment, Vol. 1*",
+        "id": "Seorang pemuda ingin menikahi ibu dari kelompok pahlawan—\n\nSebagai anggota kelompok pahlawan Ceres sang tokoh utama, berangkat untuk mengalahkan raja iblis.\nNamun suatu hari, dia tiba-tiba di keluarkan dari kelompok pahlawan oleh sang pahlawan,\nSeorang diri, Ceres mencari budak rumah tangga untuk merawatnya. Namun apa yang dia lihat di pasar budak adalah Nyonya Shizuko, ibu dari sang pahlawan, dijual sebagai budak—??\n\nHarem Isekai yang tak masuk akal dari pemuda yang dikeluarkan dari kelompok pahlawan lahir!!",
+        "ja": "勇者パーティの一員である主人公・セレスはある日、勇者ゼクトから突然のクビ宣告を受けてしまう。一人になったセレスは、身の回りの世話役として家事奴隷探しへ。その奴隷市場で見かけたのは、奴隷として売られた勇者の母親である静子さんの姿で――？？",
+        "vi": "Là một thành viên trong nhóm của dũng sĩ, Ceres đã cùng họ lên đường tiêu diệt ma vương. Thế nhưng một ngày nọ, cậu bất ngờ bị dũng sĩ sa thải và buộc phải rời khỏi nhóm. Chỉ còn lại một mình, Ceres quyết định tìm một nô lệ gia đình để chăm sóc cho mình. Và tại chợ nô lệ, điều cậu nhìn thấy là Shizuko, mẹ của dũng sĩ, đang bị rao bán làm nô lệ?!",
+        "pt-BR": "Ceres e seus amigos de infância criaram um grupo de aventureiros nomeado de “luz da esperança”, mas depois que Zect, um de seus amigos, se tornou o grande herói, ele expulsou Ceres do grupo. Agora, só restava ao extasiado Ceres retornar para seu vilarejo. Contudo, quando foi comprar uma escrava para auxiliá-lo, Ceres se deparou com Shizuko, a mãe do grande herói Zect!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/9e107c4a-ad46-4fcf-9ca1-98f21c6ec2a3/363b9f29-927e-4e1f-a6c5-2778cbaf88bb.jpg",
+      "people": [
+        {
+          "name": "Ishino Yassan",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Kuon Makoto",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "theme",
+          "name": "harem"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "erotica",
+      "status": "ongoing",
+      "years": {
+        "start": 2022
+      },
+      "original": "ja",
+      "languages": [
+        "vi",
+        "id",
+        "uk",
+        "en",
+        "tr",
+        "pt-BR",
+        "fr",
+        "es-419",
+        "ru"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "159187",
+          "url": "https://anilist.co/manga/159187"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "yuusha-ni-zenbu-ubawareta-ore-wa-yuusha-no-hahaoya-to-party-wo-kumimashita",
+          "url": "https://www.anime-planet.com/manga/yuusha-ni-zenbu-ubawareta-ore-wa-yuusha-no-hahaoya-to-party-wo-kumimashita"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/416003",
+          "url": "https://bookwalker.jp/series/416003"
+        },
+        {
+          "site": "Kitsu",
+          "id": "65645",
+          "url": "https://kitsu.app/manga/65645"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "ibg136z",
+          "url": "https://www.mangaupdates.com/series/ibg136z"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "the-hero-took-everything-from-me-so-i-partied-with-the-heros-mother",
+          "url": "https://www.novelupdates.com/series/the-hero-took-everything-from-me-so-i-partied-with-the-heros-mother"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0C6PZQBF1"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/764891"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "154528",
+          "url": "https://myanimelist.net/manga/154528"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/detail/KC_004001_S"
+        },
+        {
+          "site": "Official English",
+          "url": "https://sevenseasentertainment.com/series/betrayed-by-the-hero-i-formed-a-milf-party-with-his-mom-manga"
+        }
+      ]
+    },
+    {
+      "ref": "6670ee28-f26d-4b61-b49c-d71149cd5a6e",
+      "title": {
+        "ja-Latn": "Mieruko-chan",
+        "ja": "見える子ちゃん",
+        "en": "Mieruko-chan",
+        "ko": "보이는 여고생",
+        "zh-Hans": "看得见的女孩",
+        "zh-Hant": "陰陽眼見子",
+        "ar": "مييروكو تشان",
+        "fr": "Mieruko-chan : Slice of Horror",
+        "de": "Mieruko-chan - Die Geister, die mich riefen",
+        "ne": "मिएरुको-चान",
+        "ru": "Девочка, которая видит это",
+        "th": "มิเอรุโกะจัง ใครว่าหนูเห็นผี",
+        "uk": "Дівчина, що бачить це"
+      },
+      "description": {
+        "en": "All of a sudden, Miko is able to see grotesque monsters all around her; but no one else can. Rather than trying to run away or face them, she instead musters all of her courage and... ignores them. Join in on her day-to-day life as she keeps up her best poker face despite the supernatural goings-on.\n\nAlt Official Raw: niconico Manga",
+        "fr": "Officially Published:\n- In French by Ototo Manga",
+        "ja": "ある日突然、普通の人には見えない異形な存在が見えるようになってしまった「みこ」。彼女は彼らから逃げるでもなく、立ち向かうでもなく…精一杯シカトしつづける事に。",
+        "ru": "Мико — старшеклассница, проклятая шестым чувством; у нее есть способность видеть призраков- Она пытается жить обычной жизнью, но трудно, когда призраки продолжают преследовать ее- Она также может видеть души людей, и она понимает, что люди — настоящие монстры.В один «прекрасный» день старшеклассница внезапно начала видеть призраков! Она не может от этого избавиться, но изо всех сил старается вести себя так, будто вообще их не видит. История девушки с шестым чувством начинается!",
+        "uk": "В один “прекрасний” день старшокласниця раптово почала бачити привидів! Вона не може від цього позбутися, але з усіх сил намагається поводитися так, ніби взагалі їх не бачить."
+      },
+      "cover": "https://uploads.mangadex.org/covers/6670ee28-f26d-4b61-b49c-d71149cd5a6e/3efd58ff-2ad3-4cc1-9ac7-a5d5bbdc4389.jpg",
+      "people": [
+        {
+          "name": "Izumi Tomoki",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "thriller"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "theme",
+          "name": "ghosts"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "horror"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2018
+      },
+      "original": "ja",
+      "languages": [
+        "ru",
+        "hu",
+        "en",
+        "id",
+        "es-419",
+        "tr",
+        "uk",
+        "pt-BR",
+        "ar",
+        "it",
+        "fr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "105097",
+          "url": "https://anilist.co/manga/105097"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "mieruko-chan",
+          "url": "https://www.anime-planet.com/manga/mieruko-chan"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/200720",
+          "url": "https://bookwalker.jp/series/200720"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54156",
+          "url": "https://kitsu.app/manga/54156"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "400bgix",
+          "url": "https://www.mangaupdates.com/series/400bgix"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B081ZGR3VN"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2339214"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/539407/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "116790",
+          "url": "https://myanimelist.net/manga/116790"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/detail/KC_003960_S"
+        },
+        {
+          "site": "Official English",
+          "url": "https://yenpress.com/series/mieruko-chan"
+        }
+      ],
+      "related": [
+        {
+          "ref": "42950e4b-db4e-4a52-a261-26bc2117f78f",
+          "relation": "other"
+        },
+        {
+          "ref": "80d82c48-4895-43b3-b28f-5ed2b0362067",
+          "relation": "other"
+        },
+        {
+          "ref": "94084da7-bbc3-4549-a21c-9305016d1295",
+          "relation": "other"
+        },
+        {
+          "ref": "c8888fcc-de86-4af5-aec8-0c1a71223495",
+          "relation": "other"
+        },
+        {
+          "ref": "db35d742-8540-4f2f-bc6b-29623c6bbb61",
+          "relation": "other"
+        },
+        {
+          "ref": "e1a8bdd1-eea2-47cd-927e-0f7654c64c7c",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "878634d2-ea39-4001-a4bf-31458020d16a",
+      "title": {
+        "ja-Latn": "Akuyaku Reijou Level 99 ~Watashi wa Ura Boss desuga Maou de wa Arimasen~",
+        "ja": "悪役令嬢レベル９９～私は裏ボスですが魔王ではありません～",
+        "en": "Villainess Level 99: I May Be the Hidden Boss but I’m Not the Demon Lord",
+        "zh-Hans": "恶役千金LV99",
+        "fr": "Villainess level 99 (Soleil Manga)",
+        "id": "Antagonis Level 99~ Aku Memang Bos Rahasia, Tapi Aku Bukanlah Raja Iblis~",
+        "ru": "Злодейка 99 уровня: Я могу быть скрытым боссом, но я не Король демонов",
+        "th": "ยัยตัวร้าย เลเวล99",
+        "vi": "Nữ Phụ Phản Diện Lv99! Tôi Là Trùm Cuối Nhưng Không Phải Là Ma Vương!"
+      },
+      "description": {
+        "en": "I reincarnated as the \"Villainess Eumiella\" from an RPG Otome game. In the main story, Eumiella is merely a side character, but after the ending, she re-enters the story as the Hidden Boss, a character boasting high stats on par with the heroes! Lighting a fire in my gamer's soul, and taking advantage of being left on my own in my parent's territory, I trained, trained, and trained! As a result of my training... by the time I enrolled in the academy, I managed to reach level 99. Though I had planned to live out my days as inconspicuously and peacefully as possible, soon after entering the school, I'm suspected by the Heroine and Love Interests of being the \"Demon Lord\"...?\n\nLinks:\n- Alternative Official Raw - Niconico",
+        "id": "Aku bereinkarnasi menjadi antagonis \"Dolkness Eumelia\" dari gim otome RPG. Di cerita utamanya, Eumelia hanyalah seorang karakter sampingan, tapi setelah ending, ia memasuki cerita lagi dengan menjadi bos rahasia, menjadi karakter yang mempunyai status lebih tinggi daripada pahlawan!!\n\nMemantik jiwa gamer-ku, lalu mengambil kesempatan karena ditinggal oleh keluargaku di wilayah mereka, aku berlatih! Berlatih! Lalu pada akhir pelatihanku saat aku baru memasuki akademi, ternyata levelku mencapai 99.\n\nWalaupun aku sudah membuat rencana untuk hidup tanpa mencolok dan damai, beberapa saat setelah masuk sekolah, aku disangka \"Raja Iblis\" oleh si Heroine dan Para Target Cintanya …?\n\nDiangkat dari Web Novel yang populer yang mencari kehidupan damai, sebuah cerita fantasi tentang antagonis terkuat!",
+        "ja": "ＲＰＧ系乙女ゲームの世界に「悪役令嬢ユミエラ」として転生した私。本編ではショボキャラのユミエラだが、実はエンディング後には裏ボスとして再登場し、勇者と渡り合う超絶ハイスペックキャラなのだ！！ついゲーマー魂に火がつき、両親に領地で放置されているのを利用して、鍛えて！鍛えて！！鍛えまくった結果……学園入学時に私はレベル９９に達してしまっていた。目立たず平穏に過ごすつもりが、入学早々ヒロインや攻略対象たちに『魔王』と疑われてしまい…？",
+        "vi": "Yumiera Dorkness là con gái của một Bá tước, bị mọi người và cả chính cha mẹ mình ghẻ lạnh chỉ vì màu tóc, nguyên nhân là do Ma Vương tóc cũng màu đen giống hệt cô. Một hôm cô chợt nhớ ra được kí ức kiếp trước và cô đã trọng sinh vào một Otome game, cô không trọng sinh vào nữ chính mà lại là nữ phụ phản diện – người mà sau này trở thành trùm cuối của game!? Đây chính là một cuộc hành trình kể về một cô gái chống lại số phận nghiệt ngã, sống một cuộc đời yên bình và tránh trở thành trùm cuối để rồi dính bad end!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/878634d2-ea39-4001-a4bf-31458020d16a/4d34538d-e76b-44db-ba7e-f7e7d13c9ade.jpg",
+      "people": [
+        {
+          "name": "Tanabata Satori",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Nokomi (のこみ)",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "video games"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "villainess"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "josei"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2020
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "vi",
+        "id",
+        "tr",
+        "pt-BR",
+        "fr",
+        "th"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "118519",
+          "url": "https://anilist.co/manga/118519"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "villainess-level-99-i-may-be-the-hidden-boss-but-im-not-the-demon-lord",
+          "url": "https://www.anime-planet.com/manga/villainess-level-99-i-may-be-the-hidden-boss-but-im-not-the-demon-lord"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/265215",
+          "url": "https://bookwalker.jp/series/265215"
+        },
+        {
+          "site": "Kitsu",
+          "id": "56186",
+          "url": "https://kitsu.app/manga/56186"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "ku6gyxp",
+          "url": "https://www.mangaupdates.com/series/ku6gyxp"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "level-99-villainous-daughter",
+          "url": "https://www.novelupdates.com/series/level-99-villainous-daughter"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B09KB87JMD"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2531958"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/606925"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "124305",
+          "url": "https://myanimelist.net/manga/124305"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/detail/KC_003695_S"
+        },
+        {
+          "site": "Official English",
+          "url": "https://onepeacebooks.com/jt/Akurei.html"
+        }
+      ]
+    },
+    {
+      "ref": "418791c0-35cf-4f87-936b-acd9cddf0989",
+      "title": {
+        "ja-Latn": "Kaoru Hana wa Rin to Saku",
+        "ja": "薫る花は凛と咲く",
+        "en": "The Fragrant Flower Blooms with Dignity",
+        "ko": "향기로운 꽃은 늠름하게 핀다",
+        "zh-Hant": "薰香花朵凛然綻放",
+        "fr": "Bloom",
+        "de": "Kaoru und Rin",
+        "id": "Kesuma Harum Merekah Anggun",
+        "pl": "Kaoru i Rin. Rozkwitając z tobą",
+        "pt-BR": "A Nobreza das Flores",
+        "ru": "Благоухающий цветок расцветает с достоинством",
+        "es": "La nobleza de las flores",
+        "es-419": "La fragante flor florece con dignidad",
+        "th": "ดอกรักผลิบานที่กลางใจ",
+        "tr": "Güzel Kokulu Çiçekler Zarafetle Açar",
+        "vi": "Hoa Thơm Kiêu Hãnh"
+      },
+      "altTitles": [
+        {
+          "lang": "ru",
+          "text": "Очаровательный цветок расцветает с достоинством"
+        },
+        {
+          "lang": "es-419",
+          "text": "La elegante flor florece con dignidad"
+        },
+        {
+          "lang": "vi",
+          "text": "Những đóa hoa thơm nở diễm kiều"
+        }
+      ],
+      "description": {
+        "en": "In a certain place, there are two neighboring high schools. Chidori High School, a bottom-feeder boys' school where idiots gather, and Kikyo Girls' School, a well-established girls' school. Rintaro Tsumugi, a strong and quiet second year student at Chidori High School, meets Kaoruko Waguri, a girl who comes as a customer while helping out at his family's cake shop. Rintaro feels comfortable spending time with Kaoruko, but she is a student at Kikyo Girls, a neighboring school that thoroughly dislikes Chidori High.\n\nLinks:\n- Official Twitter (JP)\n- Official English - K MANGA (Simulpub)",
+        "fr": "Au cœur d'une banlieue japonaise, se dressent face à face deux établissements que tout oppose : Chidori, le lycée public pour garçons, réunit les pires cancres de la ville, tandis que le prestigieux Kikyô rassemble les esprits les plus brillants des filles de bonne famille.\n\nDonnant régulièrement un coup de main à la pâtisserie familiale, Rintarô Tsumugi, élève à Chidori, sympathise avec l'une de ses clientes régulières, Kaoruko Waguri. Alors qu'il sent peu à peu un lien se tisser entre eux, le lycéen apprend que la jeune fille fréquente Kikyô et que comme tous les élèves de ces établissements, ils sont supposés se haïr mutuellement ! La rivalité entre leurs lycées est-elle forcément signe de fatalité ?",
+        "ja": "とある場所に、隣接するふたつの高校がある。バカが集まる底辺男子校・千鳥高校と、由緒正しきお嬢様校・桔梗女子。強面で物静かな千鳥高校２年・紬 凛太郎は、実家のケーキ屋の手伝い中にお客として来ていた少女・和栗薫子と出会う。薫子との時間を心地よく感じる凛太郎だったが、彼女は徹底して千鳥を嫌う桔梗女子の生徒で……！？",
+        "vi": "Ở một nơi nào đó, có 2 trường cao trung lân cận. Cao trung Chidori, một trường nam sinh cấp thấp hội tụ đủ những thằng đần, trường nữ sinh Kikyo, một trường nữ sinh danh giá . Rintaro Tsugumi, một nam sinh năm 2 to khỏe và trầm tính tại trường Chidori, bắt gặp Kaoruko Waguri, một khách hàng khi cậu đang giúp việc tại cửa hàng bánh nhà mình . Rintaro cảm thấy thoải mái khi dành thời gian bên Kaoruko, nhưng cô lại là học sinh của trường Kikyo, ngôi trường hàng xóm cực kì căm ghét trường Chidori. Đây là câu chuyện về 2 con người ở rất gần nhưng lại rất xa",
+        "es-419": "En cierto lugar, hay dos escuelas secundarias vecinas. El instituto Chidori, una escuela masculina de mala muerte en la que se reúnen los idiotas, y el instituto femenino Kikyo, una escuela femenina bien establecida. Rintaro Tsumugi, un fuerte y tranquilo estudiante de segundo curso del instituto Chidori, conoce a Kaoruko Wakuri, una chica que llega como cliente mientras ayuda en la pastelería de su familia. Rintaro se siente cómodo pasando tiempo con Kaoruko, pero ella es alumna de las chicas de Kikyo, una escuela vecina a la que no le gusta nada el instituto Chidori. Esta es la historia de dos personas que están tan cerca y a la vez tan lejos.\n\n- Twitter Oficial (JA)",
+        "pt-BR": "Em um lugar específico, existem duas escolas secundárias vizinhas. A Escola Secundária Chidori, uma escola para rapazes considerada de nível inferior, onde se reúnem estudantes menos dedicados, e a Escola para Meninas Kikyo, uma instituição bem estabelecida. Rintaro Tsumugi, um estudante do segundo ano forte e tranquilo da Escola Secundária Chidori, conhece Kaoruko Waguri, uma garota que aparece como cliente enquanto ajuda na confeitaria da sua família. Rintaro se sente à vontade passando tempo com Kaoruko, mas ela é uma aluna da Escola para Meninas Kikyo, uma escola vizinha que tem aversão à Escola Secundária Chidori. Esta é a história de duas pessoas que estão tão próximas e, ao mesmo tempo, tão distantes."
+      },
+      "cover": "https://uploads.mangadex.org/covers/418791c0-35cf-4f87-936b-acd9cddf0989/53f2bd4a-641d-4259-b710-52bcbbaecc71.jpg",
+      "people": [
+        {
+          "name": "Mikami Saka",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2021
+      },
+      "original": "ja",
+      "languages": [
+        "pt-BR",
+        "ru",
+        "en",
+        "fr",
+        "vi",
+        "es-419",
+        "id",
+        "tr",
+        "he",
+        "ar",
+        "hi",
+        "sl"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "140475",
+          "url": "https://anilist.co/manga/140475"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "the-fragrant-flower-blooms-with-dignity",
+          "url": "https://www.anime-planet.com/manga/the-fragrant-flower-blooms-with-dignity"
+        },
+        {
+          "site": "Kitsu",
+          "id": "63153",
+          "url": "https://kitsu.app/manga/63153"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "efg5tyb",
+          "url": "https://www.mangaupdates.com/series/efg5tyb"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "144267",
+          "url": "https://myanimelist.net/manga/144267"
+        },
+        {
+          "site": "Original",
+          "url": "https://pocket.shonenmagazine.com/episode/3269754496548746310"
+        },
+        {
+          "site": "Official English",
+          "url": "https://kodansha.us/series/the-fragrant-flower-blooms-with-dignity/"
+        }
+      ],
+      "related": [
+        {
+          "ref": "7deb02d0-a14a-431f-9310-180c282b81ba",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "c52b2ce3-7f95-469c-96b0-479524fb7a1a",
+      "title": {
+        "ja-Latn": "Jujutsu Kaisen",
+        "ja": "呪術廻戦",
+        "en": "Jujutsu Kaisen",
+        "uk": "Магічна битва",
+        "ru": "Магическая битва",
+        "fa": "جوجوتسو کایسن",
+        "bn": "জুজুৎসু কাইসেন",
+        "hi": "जादुई लडाई",
+        "ka": "ჯუჯუცუ კაისენი",
+        "he": "ג'וג'וטסו קאייזן",
+        "ar": "جوجوتسو كايسن",
+        "mn": "Жүжүцү Кайсэн",
+        "tr": "Lanet Savaşları",
+        "kk": "Сиқырлы шайқас",
+        "zh-Hans": "咒术回战",
+        "zh-Hant": "咒術回戰",
+        "vi": "Chú Thuật Hồi Chiến",
+        "ko": "주술회전",
+        "th": "มหาเวทย์ผนึกมาร",
+        "bg": "Магическа Битка",
+        "id": "Perang Santet",
+        "uz": "Jodugarlar Jangi",
+        "it": "Jujutsu kaisen: Sorcery Fight",
+        "pt-BR": "Jujutsu Kaisen: Batalha de feiticeiros",
+        "es": "Jujutsu Kaisen: Contiendas de brujería",
+        "az": "Jujutsu Kaisen",
+        "ca": "Jujutsu Kaisen: La guerra màgica",
+        "sr": "Џуџуцу каисен",
+        "cs": "Jujutsu Kaisen – Prokleté války"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Revolving Battles Of Sorcery"
+        },
+        {
+          "lang": "en",
+          "text": "Revolving Battles Of Curse Arts"
+        },
+        {
+          "lang": "en",
+          "text": "Sorcery Fight"
+        },
+        {
+          "lang": "fa",
+          "text": "ججك"
+        },
+        {
+          "lang": "ar",
+          "text": "مكافحة السحر"
+        },
+        {
+          "lang": "tr",
+          "text": "Büyülü Dövüş Sanatları"
+        },
+        {
+          "lang": "kk",
+          "text": "Алас талас"
+        },
+        {
+          "lang": "es",
+          "text": "Batalla de hechiceros"
+        },
+        {
+          "lang": "es",
+          "text": "Jujutsu Kaisen: Guerra de hechiceros"
+        }
+      ],
+      "description": {
+        "az": "Nədənsə, inanılmaz atletik qabiliyyətlərə sahib olan İtadori Yuji vaxtını İdman Klubunda keçirməkdənsə, Gizli Tətqiqat Klubunda dostları ilə əylənməyi üstün tutur. Lakin klub yoldaşları hücuma məruz qalanda fövqəltəbii hadisələrin düşündüyündən də real olduğunu anlayır!\n\nBu arada, müəmmalı Fuşiquro Mequmi xüsusi dərəcəli lənətli bir əşyanın izinə düşür və axtarışları onu İtadorinin yanına gətirib çıxarır…",
+        "en": "For some strange reason, Itadori Yuuji, despite his insane athleticism, would rather just hang out with the Occult Club. However, he soon finds out that the occult is as real as it gets when his fellow club members are attacked!\n\nMeanwhile, the mysterious Fushiguro Megumi is tracking down a special-grade cursed object, and his search leads him to Itadori…\n\nOfficial English Volumes: VIZ",
+        "fr": "Yuuji est un jeune étudiant qui excelle dans le sport, notamment dans l'athlétisme, mais qui a un immense poil dans la main. Du coup, au lieu de parfaire ses capacités physiques qui pourraient lui permettre de devenir le meilleur de l'établissement, il s'est inscrit au club de recherches occultes du lycée. Son petit train-train va changer du tout au tout lorsqu'un véritable esprit malfaiteur vient menacer son école…\n\nMaison d'édition FR : Ki-oon",
+        "ja": "類稀な身体能力を持つ高校生・虎杖悠仁（いたどりゆうじ）は、病床に伏せる祖父の見舞いを日課にしていた。だがある日学校に眠る「呪物」の封印が解かれ、化物が現れてしまう。取り残された先輩を救う為、校舎へ乗り込む虎杖だが!?",
+        "ru": "Юдзи гений на поле! Вот только школьная активность его мало чем привлекает. Став частью клуба оккультных исследований он решает зажить тихой жизнью, но все меняется, когда в школе объявляются духи.",
+        "tr": "Yuuji bir atletizm dehasıdır ama koşuya hiç ilgisi yoktur. Bilinmezleri Araştırma Kulübünde çok mutludur. Her ne kadar kulüpte eğlencesine bulunsa bile, okulda gerçek bir ruh ortaya çıkınca işler ciddiye biner! Hayat, Sugisawa Şehrindeki 3 Numaralı Lisedeki çocuklar için tuhaflaşmaya başlamak üzere!",
+        "uk": "Ітадорі Юуджі - надзвичайно талановитий старшокласник із Сендаю. Утім, хоч він і вправний спортсмен, його не цікавлять спортивні клуби: він піклується про свого дідуся, що лежить у місцевій лікарні. Все змінюється, коли через жартівливий спіритичний сеанс на Юуджі та його друзів раптово нападають моторошні чудовиська, яких дивакуватий незнайомець, Фушіґуро Меґумі, чомусь називає прокляттями. Аби врятувати себе та друзів, Юуджі змушений ризикнути - і так випадково стати вмістилищем легендарного, наймогутнішого короля проклять. А потім на тобі - вирок: \"тебе мають стратити\". Ну і що робити? Тяжкий вибір, магічна школа, нові друзі й нові проблеми - так починається його шлях...",
+        "pt-BR": "Itadori Yuuji, um estudante do colegial com uma capacidade física única, tem como rotina visitar seu avô que está hospitalizado. Porém, um dia, o selo de um \"objeto amaldiçoado\" escondido em sua escola é rompido, fazendo surgir criaturas assustadoras. Para salvar seus colegas ele parte em direção ao colégio, quando algo inesperado acontece...!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/c52b2ce3-7f95-469c-96b0-479524fb7a1a/6d9134b2-21ea-4d02-ac2b-7c0d1c6a2aaa.jpg",
+      "people": [
+        {
+          "name": "Akutami Gege",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "ghosts"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "horror"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "original": "ja",
+      "languages": [
+        "it",
+        "en",
+        "hu",
+        "pt-BR",
+        "es-419",
+        "ru",
+        "cs",
+        "ar",
+        "kk",
+        "vi",
+        "ro",
+        "uk",
+        "he",
+        "id",
+        "zh-Hant",
+        "az",
+        "es",
+        "fr",
+        "de",
+        "ka",
+        "sr",
+        "pt",
+        "mn",
+        "ms",
+        "tr",
+        "th"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "101517",
+          "url": "https://anilist.co/manga/101517"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "jujutsu-kaisen",
+          "url": "https://www.anime-planet.com/manga/jujutsu-kaisen"
+        },
+        {
+          "site": "Kitsu",
+          "id": "jujutsu-kaisen",
+          "url": "https://kitsu.app/manga/jujutsu-kaisen"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "axmopy6",
+          "url": "https://www.mangaupdates.com/series/axmopy6"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B07H67D98B"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-3078471"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/464912/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "113138",
+          "url": "https://myanimelist.net/manga/113138"
+        },
+        {
+          "site": "Original",
+          "url": "https://shonenjumpplus.com/episode/10834108156650001170"
+        },
+        {
+          "site": "Official English",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100034"
+        }
+      ],
+      "related": [
+        {
+          "ref": "00456118-6474-4121-8c00-7f1184dd34e7",
+          "relation": "other"
+        },
+        {
+          "ref": "013d5c2c-ee65-4545-9891-fabea3a743a5",
+          "relation": "other"
+        },
+        {
+          "ref": "02af5ba5-5c2f-4cb5-a9be-c500bd199e04",
+          "relation": "other"
+        },
+        {
+          "ref": "0669b5e8-269b-4ad2-b8c3-0c777b81d881",
+          "relation": "other"
+        },
+        {
+          "ref": "08842540-ebb4-4fb5-9216-4a738d4e882f",
+          "relation": "other"
+        },
+        {
+          "ref": "098e3e42-69ae-4a7a-bff9-686417a4ee22",
+          "relation": "other"
+        },
+        {
+          "ref": "0bf66865-4791-4119-866d-6cb7cc8dfd86",
+          "relation": "other"
+        },
+        {
+          "ref": "0c144e35-cf4f-42fb-8582-ebacc8c21828",
+          "relation": "other"
+        },
+        {
+          "ref": "0d7a502d-3e4e-47fb-805f-6cd2f7898762",
+          "relation": "other"
+        },
+        {
+          "ref": "105c3103-b9e8-4d14-a390-9ec87e394eae",
+          "relation": "other"
+        },
+        {
+          "ref": "133cf996-d092-4629-a2e0-453b68d76e70",
+          "relation": "other"
+        },
+        {
+          "ref": "140458f7-be02-424b-98ac-1aa0cd9f45f9",
+          "relation": "other"
+        },
+        {
+          "ref": "1aa90628-741f-458a-a0b0-3bae33d4297b",
+          "relation": "other"
+        },
+        {
+          "ref": "1b6262cd-19ad-4fbb-b592-acf733ca9456",
+          "relation": "other"
+        },
+        {
+          "ref": "1fbb9027-1350-4302-b5a4-2c14587a4ebe",
+          "relation": "other"
+        },
+        {
+          "ref": "22fa9b4c-505e-4bf8-9cab-ff66c84443e4",
+          "relation": "other"
+        },
+        {
+          "ref": "2347dec6-6385-432a-b7ae-a5500c473da9",
+          "relation": "other"
+        },
+        {
+          "ref": "27d7e82d-5257-4d75-a9b0-83123950d5e5",
+          "relation": "other"
+        },
+        {
+          "ref": "2b0af2d2-a766-4753-a8f7-e008c00865e9",
+          "relation": "other"
+        },
+        {
+          "ref": "2b4c2cdf-b3f3-4041-bc3f-78feb3699f68",
+          "relation": "other"
+        },
+        {
+          "ref": "2f97312b-982e-425c-b1ed-f4f8dad84470",
+          "relation": "other"
+        },
+        {
+          "ref": "31397254-82f7-445f-a906-5405ff447b97",
+          "relation": "other"
+        },
+        {
+          "ref": "3457df18-7a75-4d56-8784-463d29783895",
+          "relation": "other"
+        },
+        {
+          "ref": "349a7817-71a9-4dc8-b446-fdb03650fdcc",
+          "relation": "other"
+        },
+        {
+          "ref": "35731f33-27fa-4794-b6ee-3b60da8b994d",
+          "relation": "other"
+        },
+        {
+          "ref": "371587f9-d4bf-4383-8036-26a8ebe62e4a",
+          "relation": "other"
+        },
+        {
+          "ref": "3a0a0811-6317-48fc-82a3-6c66cbed36e5",
+          "relation": "other"
+        },
+        {
+          "ref": "3b78a961-5f98-41f8-b329-555e43fc5c4f",
+          "relation": "other"
+        },
+        {
+          "ref": "45b58568-0ba9-4e9d-88f0-bc54cc70b07b",
+          "relation": "other"
+        },
+        {
+          "ref": "46415e92-6a73-4f38-8009-aa0c57d3dba7",
+          "relation": "other"
+        },
+        {
+          "ref": "48275eb6-0327-4f84-a6c2-b234e895e859",
+          "relation": "other"
+        },
+        {
+          "ref": "48b3eefb-f8dd-47d7-af08-2d2d39857bf2",
+          "relation": "other"
+        },
+        {
+          "ref": "496a8b31-dcf9-4306-87b0-3cf4ff720cec",
+          "relation": "other"
+        },
+        {
+          "ref": "4b843685-ca16-41f7-8ad5-eb29a163f2e0",
+          "relation": "other"
+        },
+        {
+          "ref": "54ae00e1-6d62-453d-ab65-f9d8a0f92321",
+          "relation": "other"
+        },
+        {
+          "ref": "5afa8629-8582-462a-a9cc-f41a71c50b1b",
+          "relation": "other"
+        },
+        {
+          "ref": "5be5c574-5a2a-4cf9-9599-d4af30f824f3",
+          "relation": "other"
+        },
+        {
+          "ref": "61740fce-b314-4522-b6c5-22d0fb01c979",
+          "relation": "other"
+        },
+        {
+          "ref": "66caf56e-d7ac-4f78-9ddb-edfaabf77a2a",
+          "relation": "other"
+        },
+        {
+          "ref": "674eae7f-489f-4bcf-9b27-f09fbd3b2b97",
+          "relation": "other"
+        },
+        {
+          "ref": "67fb7e2e-95bd-4cd0-9341-0b64fd22944c",
+          "relation": "other"
+        },
+        {
+          "ref": "6e1d8778-9bbc-41ee-b6c9-39f97b0f81bb",
+          "relation": "other"
+        },
+        {
+          "ref": "6eaab3b8-11d6-40e7-966b-bb9b8bc4f14f",
+          "relation": "other"
+        },
+        {
+          "ref": "7081c8c9-227f-4f00-8b26-0e56f0a1a475",
+          "relation": "other"
+        },
+        {
+          "ref": "71c3e592-d328-4668-9ef8-71a2b332dd5c",
+          "relation": "other"
+        },
+        {
+          "ref": "73e9bd96-40b0-4682-842e-b80b648399d0",
+          "relation": "other"
+        },
+        {
+          "ref": "76142c38-a34a-450c-9d3c-ad5697ee5bf4",
+          "relation": "other"
+        },
+        {
+          "ref": "7a8a8f81-34e6-4d2a-958b-84ddd71b7aae",
+          "relation": "other"
+        },
+        {
+          "ref": "7b6d7cd8-6506-4cf8-a75d-6296ecb95737",
+          "relation": "other"
+        },
+        {
+          "ref": "7bdc4f9c-5575-49f0-b39b-936fd7c4ccfd",
+          "relation": "other"
+        },
+        {
+          "ref": "7c1c58dd-5364-42f3-9fea-8ff4e0707176",
+          "relation": "other"
+        },
+        {
+          "ref": "7fa5e0e8-2ae1-4566-80e2-6818d191516e",
+          "relation": "other"
+        },
+        {
+          "ref": "8287d5f8-d96c-4cad-9ee9-348aa2c25c36",
+          "relation": "other"
+        },
+        {
+          "ref": "8700df63-92ef-446c-8cbb-b4077263c535",
+          "relation": "other"
+        },
+        {
+          "ref": "872109d5-e699-46da-919c-d35898167745",
+          "relation": "other"
+        },
+        {
+          "ref": "87c8e79b-64d8-403f-8e9f-084b2f7a8e91",
+          "relation": "other"
+        },
+        {
+          "ref": "8b58f452-4d8a-4aad-a050-349e83fecccb",
+          "relation": "prequel"
+        },
+        {
+          "ref": "8b58f452-4d8a-4aad-a050-349e83fecccb",
+          "relation": "other"
+        },
+        {
+          "ref": "8bb6c8df-c9fc-4c9d-a6c0-a78813a23e96",
+          "relation": "other"
+        },
+        {
+          "ref": "9781e700-62e4-4913-89af-8120d338773e",
+          "relation": "other"
+        },
+        {
+          "ref": "979920eb-5a86-4536-bc9a-8decd889eec1",
+          "relation": "other"
+        },
+        {
+          "ref": "998a7f60-35c0-4cf4-a7c5-c92a25a4109a",
+          "relation": "other"
+        },
+        {
+          "ref": "9bcc73d9-cb0d-4000-aa5d-d01ac0063937",
+          "relation": "other"
+        },
+        {
+          "ref": "9d316b3b-e83d-4722-92e9-a9bbb7af7826",
+          "relation": "other"
+        },
+        {
+          "ref": "9db0566f-cfe4-4975-bc1b-b941b0f59b4f",
+          "relation": "other"
+        },
+        {
+          "ref": "a048183d-f95b-4b73-ab92-616d8ea5200b",
+          "relation": "other"
+        },
+        {
+          "ref": "a136da1b-ca6c-4bb5-afb5-89c837ae9c42",
+          "relation": "other"
+        },
+        {
+          "ref": "a1f63d53-53af-4ffd-ab7a-7a97a0d03d1c",
+          "relation": "other"
+        },
+        {
+          "ref": "a375d20a-6eb4-4e71-95a3-48d8a9847d26",
+          "relation": "other"
+        },
+        {
+          "ref": "a5678da4-1709-4212-9a67-991c4378f03d",
+          "relation": "other"
+        },
+        {
+          "ref": "a8ee1d8c-43e9-485f-9651-265e94d6b4e6",
+          "relation": "other"
+        },
+        {
+          "ref": "abb2d08f-f193-4b01-9ed7-7bbeb19f04c6",
+          "relation": "other"
+        },
+        {
+          "ref": "ac5cf087-318c-4fa8-b91e-8a3c72d4ff6d",
+          "relation": "other"
+        },
+        {
+          "ref": "b16e8dcb-158a-4bda-9f2c-7126efda80ed",
+          "relation": "other"
+        },
+        {
+          "ref": "b1f8a5e9-6796-40d5-82c5-80c4ac059bca",
+          "relation": "other"
+        },
+        {
+          "ref": "b5606c34-8ba9-4dfc-964a-fb1453f8ac71",
+          "relation": "other"
+        },
+        {
+          "ref": "b904faf7-51a8-476a-8d0f-f9a4a60c9336",
+          "relation": "other"
+        },
+        {
+          "ref": "babf17a0-e262-4d38-893b-07cc0f16e888",
+          "relation": "other"
+        },
+        {
+          "ref": "bb295305-6929-4376-9b90-f8030c81419f",
+          "relation": "other"
+        },
+        {
+          "ref": "bbc3de65-f236-42a7-80be-0f350845c5b1",
+          "relation": "other"
+        },
+        {
+          "ref": "bc60b26c-0300-4e15-80c4-b48bff445c11",
+          "relation": "other"
+        },
+        {
+          "ref": "bea7ef2b-30cf-4066-9fbd-71423ca9bb6d",
+          "relation": "other"
+        },
+        {
+          "ref": "c13e3486-e175-4dec-bc8e-faea5fcf69c0",
+          "relation": "other"
+        },
+        {
+          "ref": "c14168da-9354-4559-99fb-33bb35b6f6ca",
+          "relation": "other"
+        },
+        {
+          "ref": "cbb44b36-e9f3-4001-8ef3-4e775394e449",
+          "relation": "other"
+        },
+        {
+          "ref": "cd673835-148f-4939-901c-e2f69d38e5a2",
+          "relation": "other"
+        },
+        {
+          "ref": "ceec0c49-f243-4c18-9421-21e6164b584c",
+          "relation": "other"
+        },
+        {
+          "ref": "d2f11fef-b607-4051-a0d6-12ae9e5e2f08",
+          "relation": "other"
+        },
+        {
+          "ref": "d54cbe66-401d-45c0-9787-8a191116e3e8",
+          "relation": "other"
+        },
+        {
+          "ref": "d60fceda-e3c8-4194-b214-a0d790769652",
+          "relation": "other"
+        },
+        {
+          "ref": "d9ef31b4-8076-4f76-959a-0413b1f31654",
+          "relation": "other"
+        },
+        {
+          "ref": "dc1a0e60-460e-4fa1-a7c9-9e12d6b3cf06",
+          "relation": "other"
+        },
+        {
+          "ref": "dced4bef-6057-4526-9d60-bd33e9d4e7b2",
+          "relation": "other"
+        },
+        {
+          "ref": "e600c6fb-3ac3-4789-a1f7-70d5f0340e9f",
+          "relation": "other"
+        },
+        {
+          "ref": "e63c6e4a-6360-4bcc-9c1a-ea5c35143a82",
+          "relation": "other"
+        },
+        {
+          "ref": "eb351c8b-8341-4260-8669-b236ccef9d19",
+          "relation": "other"
+        },
+        {
+          "ref": "ee887cb3-890d-4514-940a-873b244dc6e4",
+          "relation": "other"
+        },
+        {
+          "ref": "eefece92-39a1-436c-b03e-60a4b444b361",
+          "relation": "other"
+        },
+        {
+          "ref": "f3f59f12-351a-4de7-bd51-696d0764d64e",
+          "relation": "sequel"
+        },
+        {
+          "ref": "f48ef0c6-9ac3-49ad-a75b-6f0931358125",
+          "relation": "other"
+        },
+        {
+          "ref": "f99a1e4b-595a-453d-b911-42704327753c",
+          "relation": "other"
+        },
+        {
+          "ref": "fba45ee6-bd1c-44b6-9289-910b1b7da0dc",
+          "relation": "other"
+        },
+        {
+          "ref": "fccbee84-a5b8-49f3-8f27-be841a710299",
+          "relation": "other"
+        },
+        {
+          "ref": "ffeb900c-c7eb-43dc-8df8-b798fcd9ce05",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "e18fe8c6-f6dc-4f05-8462-7b2083ff9a6c",
+      "title": {
+        "ja-Latn": "Kusuriya no Hitorigoto",
+        "en": "The Apothecary Diaries",
+        "de": "Die Tagebücher der Apothekerin - Geheimnisse am Kaiserhof",
+        "es": "Los Diarios de La Boticaria",
+        "it": "I diari della speziale",
+        "fr": "Les carnets de l'apothicaire",
+        "pl": "Zapiski zielarki",
+        "ru": "Монолог в аптечной лавке",
+        "uk": "Щоденник травникарки",
+        "ar": "يوميات الصيدلة",
+        "th": "สืบคดีปริศนา หมอยาตำรับโคมแดง เล่ม",
+        "ko": "약사의 혼잣말",
+        "zh-Hans": "药屋少女的呢喃",
+        "zh-Hant": "藥師少女的獨語",
+        "vi": "Dược Sư Tự Sự",
+        "id": "Keseharian sang Apoteker",
+        "ka": "ფარმაცევტის მონოლოგი",
+        "ja": "薬屋のひとりごと",
+        "pt-BR": "Diários de uma apotecária",
+        "hu": "A gyógyszerész naplója",
+        "eu": "Farmazialariaren Monologoa"
+      },
+      "altTitles": [
+        {
+          "lang": "it",
+          "text": "Il monologo della speziale"
+        },
+        {
+          "lang": "es",
+          "text": "El Monólogo del Farmacéutico"
+        }
+      ],
+      "description": {
+        "de": "Maomao ist eine unscheinbare Dienerin am Kaiserlichen kaiserlichen Hof. Zumindest bemüht sie sich, so gesehen zu werden. Denn seit sie in den Dienst des Kaisers verkauft wurde, hat die junge Apothekerin alles darangesetzt, ihre Schuld abzuarbeiten, ohne weiteres Aufsehen zu erregen, damit sie bald nach Hause zurückkehren kann. Aber Maomao ist schlau – und viel zu neugierig. Als die Kronprinzen einer nach dem anderen einem mysteriösen „Fluch“ erliegen, mischt sie sich heimlich ein, um das Rätsel zu lösen. Dabei erregt sie die Aufmerksamkeit des Eunuchen Jinshi – und eh sie sichs versieht, wird sie mitten in die Intrigen am Kaiserhof hineingezogen…",
+        "en": "Maomao, a young woman trained in the art of herbal medicine, is forced to work as a lowly servant in the inner palace. Though she yearns for life outside its perfumed halls, she isn’t long for a life of drudgery! Using her wits to break a “curse” afflicting the imperial heirs, Maomao attracts the attentions of the handsome eunuch Jinshi and is promoted to attendant food taster. But Jinshi has other plans for the erstwhile apothecary, and soon Maomao is back to brewing potions and…solving mysteries?!\n\nWinner of the Tsugi ni Kuru Manga Award 2019",
+        "fr": "À 17 ans, Mao Mao a une vie compliquée. Formée dès son jeune âge par un apothicaire du quartier des plaisirs, elle se retrouve enlevée et vendue comme servante dans le quartier des femmes du palais impérial! Entouré de hauts murs, il est coupé du monde extérieur. Afin de survivre dans cette prison de luxe grouillant de complots et de basses manœuvres, la jeune fille tente de cacher ses connaissances pour se fondre dans la masse.\n\nMais, quand les morts suspectes de princes nouveau-nés mettent la cour en émoi, sa passion pour les poisons prend le dessus. Elle observe, enquête… et trouve la solution! En voulant bien faire, la voilà repérée… Jinshi, haut fonctionnaire aussi beau que calculateur, devine son talent et la promeut goûteuse personnelle d’une des favorites de l’empereur. Au beau milieu de ce nid de serpents, le moindre faux pas peut lui être fatal!\n\nMaison d'édition FR : Ki-oon",
+        "hu": "Maomao, egy fiatal nő, akit a gyógynövénytan művészetére képeztek ki, kénytelen alantas szolgálóként dolgozni a belső palotában. Bár a parfümillatú termeken kívüli életre vágyik, nem sokáig marad meg a robotolásban! Eszét használva megtöri a császári örökösöket sújtó „átkot”, amivel felkelti a jóképű eunuch, Jinshi figyelmét, és előléptetik udvari ételkóstolóvá. Jinshinek azonban más tervei is vannak az egykori gyógyszerésszel, így Maomao hamarosan újra főzeteket készít... és rejtélyeket old meg?!",
+        "id": "Diculik dan dijual ke harem, Maomao berusaha bertahan dengan kemampuannya beradaptasi. Wawasan yang luas tentang obat-obatan membuat karirnya melompat tinggi, langsung menjadi pelayan pribadi selir kesayangan kaisar!",
+        "it": "Maomao, una giovane farmacista del quartiere a luci rosse della capitale, viene venduta suo malgrado come sguattera alla corte imperiale. Anche se desidera ardentemente tornare libera, si ritrova a non disdegnare la vita tutto sommato comoda che è riuscita a ritagliarsi a palazzo, dove, senza farsi notare, riesce a proseguire i suoi studi di fitoterapia e sulla preparazione dei veleni. Di fronte a un male che affligge i figli dell’imperatore, Maomao sente tuttavia di farsi avanti e, sfruttando le sue conoscenze, riesce a salvare loro la vita. La ragazza attira così le attenzioni del bel eunuco Jinshi, che ha in mente per lei dei piani ben precisi.\n\nGiovani donne vengono spesso vendute per lavorare per un breve periodo nell'harem dell'imperatore. È questo il caso di Maomao, farmacista presso il quartiere a luci rosse. Non ha alcun interesse nel farsi notare a palazzo e preferisce starsene per conto suo a preparare medicine, studiare veleni o fare esperimenti su se stessa. Ma quando a corte si diffonde la voce che i figli dell'imperatore sono destinati a una morte prematura, Maomao non riesce a rimanere indifferente. Mentre cerca di indagare, cattura l'attenzione di misterioso e affascinante ufficiale di alto rango. Ha così inizio la sua particolare carriera.",
+        "ja": "宮中に名探偵誕生!?\n\n「小説家になろう」発!\nヒーロー文庫の大人気タイトル『薬屋のひとりごと』が、待望のコミカライズ!\n中世の宮中で下働きをする少女・猫猫(マオマオ)。\n花街で薬師をやっていた彼女が、帝の御子たちが皆短命であるこという噂を聞いてしまったところから、物語は動き始める。\n持ち前の好奇心と知識欲に突き動かされ、興味本位でその原因を調べ始める猫猫の運命は――…!?\n「小説家になろう」は株式会社ヒナプロジェクトの登録商標です。",
+        "pl": "Maomao, ambitna młoda zielarka, zostaje porwana i trafia do haremu cesarza jako służąca. Aby nie pogarszać sytuacji, w której się znalazła, zataja swoje umiejętności, a nawet fakt, że potrafi czytać i pisać. Tymczasem nowo narodzone dzieci władcy umierają na skutek tajemniczej klątwy. Zielarka szybko orientuje się, że to nie magia, ale trucizna jest przyczyną śmierci niemowląt. Decyduje się ostrzec księżniczki, podrzucając do ich komnat wiadomość o powodach niezwykłej choroby ich dzieci. Dziewczyna nie przypuszcza nawet, jak bardzo ta decyzja zaważy na jej losie. Tym bardziej, że znalazła się w miejscu, w którym nikt nie może czuć się bezpieczny...",
+        "ru": "В императорский двор была доставлена молодая девушка Маомао. История её берёт начало в районе красных фонарей, где начали ходить слухи о том, что жизни детей императора под угрозой. Ею движут любопытство и жажда знаний. Чтобы удовлетворить своё любопытство, молодая целительница будет докапываться до истины! Что же изменится при императорском дворе?! Адаптация одноимённого ранобэ.\n\n- Won the Grand Prize in the Printed Manga category at the Tsugi ni Kuru Manga Award 2019.\n\nLinks:\n- Mangaka's Twitter\n- Japanese Light Novel Bookwalker\n- Official English Light Novel Translation\n- Official French Translation\n- Official Chinese (Simplified) Translation",
+        "th": "ณ อาณาจักรใหญ่ยักษ์แห่งหนึ่งซึ่งตั้งอยู่ใจกลางทวีป เด็กสาวนางหนึ่งผู้ทำงานเป็นหมอยาในสถานเริงรมย์ย่านโคมแดงอันมีนามว่า ‘เมาเมา’ บัดนี้เกิดจับพลัดจับผลูต้องมาทำงานรับใช้อยู่ในวังหลัง\n\nเธอทำได้เพียงเฝ้ารอให้หมดวาระการทำงานอย่างสงบเสงี่ยมเจียมตัว ด้วยรูปร่างหน้าตาที่ไม่สะสวยจึงมั่นใจเป็นนักหนาว่าตนจะไม่มีวันโดนจักรพรรดิเรียกไปเป็น ‘คู่นอน’ อย่างแน่แท้\n\nแต่ในขณะนั้นเอง โอรสธิดาของจักรพรรดิกลับมีเหตุให้อายุสั้น\nพอรู้ว่าสองทารกน้อยที่ยังเหลือรอดกำลังป่วยหนัก เมาเมาจึงลงมือขุดคุ้ยหาสาเหตุ—",
+        "uk": "Ще зовсым юна Мамао досліджує мистецтво лікування травами, мріючи відкрити ліки від усіх недуг. Однак проти своєї волі вона потрапляє в імператорський гарем як служниця. Вона вирішує приховати набуті знання, тому прикидається однією з багатьох неписьменних дівчат. Тим часом діти правителя гинуть за загадкових обставин. Коли весь двір говорить про таємниче прокляття, Маомао розпізнає симптоми отруєння. Але як застерегти зневірених матерів від небезпеки, коли в оточенні імператора голос простого слуги нічого не означає? За воротами Внутрішнього палацу будь-якої миті може статися чергова трагедія. Чи знайде Маомао своє місце в цьому світі, повному інтриг?",
+        "vi": "Miêu Miêu là một cô gái làm công việc hầu hạ trong cung đình thời phong kiến.\nCâu chuyện của chúng ta bắt đầu với việc cô gái từng hành nghề dược sư ở phố hoa này nghe thấy người ta đồn thổi rằng: tất cả những đứa con của Hoàng đế đều đoản mệnh.\nBị thúc đẩy bởi niềm khát khao tri thức và tính hiếu kì cố hữu, Miêu Miêu bắt tay vào tìm hiểu nguyên nhân, xem đó như một cách giải khuây không hơn không kém.",
+        "pt-BR": "Em uma certa corte imperial, já faz alguns meses desde que uma garota de 17 anos conhecida como Maomao foi sequestrada e forçada a trabalhar como uma serva de baixo escalão no palácio do imperador. Ainda assim, ela consegue manter seu espírito curioso e pragmático, planejando trabalhar até que seus anos de servidão acabem. Um dia, no entanto, ela descobre que os dois bebês do imperador ficaram gravemente doentes. Ela decide agir secretamente, aproveitando sua experiência como farmacêutica criada no pobre distrito da luz vermelha.\n\nApesar das tentativas de Maomao de permanecer anônima, ela logo chama a atenção de Jinshi, um eunuco influente que reconhece seus talentos. Maomao logo se encontra na corte interna do imperador, onde gradualmente faz seu nome ao utilizar seu conhecimento e personalidade excêntrica para resolver vários mistérios médicos.\n\n[ 1° TEMP. DO ANIME ADAPTOU ATÉ: Vol. 5, Cap 40. ]",
+        "zh-Hant": "時值中世紀，位處大陸中央的某個大國，有位姑娘名喚貓貓，原本在煙花巷擔任藥師，現在則在後宮當下女。其間，貓貓無意間聽說皇子皆年幼早夭的傳聞，並得知連尚在人世的皇子皇女也身染重病，她於是開始調查其病因──廣獲讚譽的酣暢淋漓推理之作，眾所期盼的第一集終於出版。以中世紀東方為舞臺，「試毒」少女將一一解決宮中發生的懸疑案件！"
+      },
+      "cover": "https://uploads.mangadex.org/covers/e18fe8c6-f6dc-4f05-8462-7b2083ff9a6c/530a4ffb-87cb-4156-bdeb-61670532e20f.jpg",
+      "people": [
+        {
+          "name": "Hyuuga Natsu",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Nanao Itsuki",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Nekokurage",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "genre",
+          "name": "historical"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "medical"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2017
+      },
+      "original": "ja",
+      "languages": [
+        "hu",
+        "en",
+        "tr",
+        "pt-BR",
+        "fr",
+        "es-419",
+        "vi",
+        "ar",
+        "pt",
+        "ru",
+        "de",
+        "it",
+        "uk",
+        "id"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "99022",
+          "url": "https://anilist.co/manga/99022"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "the-apothecary-diaries",
+          "url": "https://www.anime-planet.com/manga/the-apothecary-diaries"
+        },
+        {
+          "site": "Kitsu",
+          "id": "39631",
+          "url": "https://kitsu.app/manga/39631"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "6y4x7mq",
+          "url": "https://www.mangaupdates.com/series/6y4x7mq"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "kusuriya-no-hitorigoto",
+          "url": "https://www.novelupdates.com/series/kusuriya-no-hitorigoto"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B07BHZ7W3S"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-3045807"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/423421"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "107562",
+          "url": "https://myanimelist.net/manga/107562"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.manga-up.com/titles/356"
+        },
+        {
+          "site": "Official English",
+          "url": "https://global.manga-up.com/manga/164"
+        }
+      ],
+      "related": [
+        {
+          "ref": "5446b906-bb90-404e-bb68-6703c90bcf71",
+          "relation": "other"
+        },
+        {
+          "ref": "80a64000-a9af-4b19-8b37-0024030934d4",
+          "relation": "other"
+        },
+        {
+          "ref": "8c1d7d0c-e0b7-4170-941d-29f652c3c19d",
+          "relation": "other"
+        },
+        {
+          "ref": "ad6b90bd-24fa-4cff-be61-2e87ebb59384",
+          "relation": "other"
+        },
+        {
+          "ref": "bef2a2d4-2ff5-437d-bc6c-8ec49c452a36",
+          "relation": "other"
+        },
+        {
+          "ref": "cd61630f-1efa-44b9-957d-371f856714ec",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "a1c7c817-4e59-43b7-9365-09675a149a6f",
+      "title": {
+        "ja-Latn": "One Piece",
+        "ja": "ワンピース",
+        "uk": "Ван Піс",
+        "ru": "One Piece. Большой куш",
+        "fa": "وان پیس",
+        "hi": "वन पीस",
+        "bn": "ওয়ান পিস",
+        "ne": "वान पिस",
+        "ta": "ஒன் பீஸ்",
+        "th": "วันพีซ",
+        "mn": "Уан Пийс",
+        "kk": "Уан Пис",
+        "he": "וואן פיס",
+        "ar": "ون بيس",
+        "zh-Hans": "海贼王",
+        "zh-Hant": "海賊王",
+        "my": "ဝမ်းပိစ်",
+        "vi": "Đảo Hải Tặc",
+        "ms": "Budak Getah",
+        "ko": "원피스",
+        "te": "వన్ పీస్",
+        "be": "Ўан Піс",
+        "en": "One Piece",
+        "ur": "ون پیس"
+      },
+      "altTitles": [
+        {
+          "lang": "ru",
+          "text": "Ван Пис"
+        },
+        {
+          "lang": "ne",
+          "text": "वान पीस"
+        },
+        {
+          "lang": "kk",
+          "text": "One Piece. Батпан құйрық"
+        },
+        {
+          "lang": "kk",
+          "text": "Бір бөлік"
+        },
+        {
+          "lang": "ar",
+          "text": "قطعة واحدة"
+        },
+        {
+          "lang": "zh-Hans",
+          "text": "海盗路飞"
+        },
+        {
+          "lang": "zh-Hans",
+          "text": "航海王"
+        },
+        {
+          "lang": "vi",
+          "text": "Vua Hải Tặc"
+        },
+        {
+          "lang": "be",
+          "text": "Ўанпіс"
+        },
+        {
+          "lang": "be",
+          "text": "Ўан-Піс"
+        }
+      ],
+      "description": {
+        "en": "From Viz:\nAs a child, Monkey D. Luffy was inspired to become a pirate by listening to the tales of \"Red-Haired\" Shanks. But his life changed when Luffy accidentally ate the Gum-Gum Devil Fruit and gained the power to stretch like rubber at the cost of never being able to swim again. Years later, still vowing to become the king of the pirates, Luffy sets out on his adventure one guy alone in a rowboat, in search of the legendary \"One Piece,\" said to be the greatest treasure in the world.\n\nThe best-selling manga in history and tied with Superman for the best-selling comics in history.\n\nNote:\nBecause a takedown notice was sent to MangaDex from the owners of this series, English fan translations of One Piece are unable to be posted at this time. The series can be read in its entirety at the official Shonen Jump website, with the first and latest three chapters available at any time and the rest accessible with a Shonen Jump membership (which costs about $2 a month and can be accessed via a VPN if you are outside the US). The three most recent chapters can also be read on MangaPlus for free by clicking the chapter links below.\n\n- The Best-Selling Manga in History\n- Won the 41st Japan Cartoonists Association Award Grand Prize alongside Neko Darake in 2012\n- Received the Kumamoto Prefecture Honorary Prize in 2018",
+        "es": "Hace veintidós años, el legendario pirata, Gold D. Roger fue ejecutado. Sus últimas palabras fueron que su tesoro conocido como \"One Piece\" estaba escondido en algún lugar dentro del vasto océano conocido como Grand Line. Esto dio inicio a la Era de los Piratas. Ahora, Monkey D. Luffy, un joven que, inspirado por su ídolo de la infancia emprende su viaje buscando el One Piece y convertirse en el Rey de los Piratas.",
+        "ru": "Последние слова, произнесённые Королем Пиратов Гол Д. Роджером перед казнью, вдохновили многих выйти в море: «Мои сокровища? Я завещаю их тому, кто сможет их найти. Ищите! Я все оставил в одном месте!». Лишённые сна и покоя люди ринулись на Гранд Лайн, самое опасное место в мире. Так началась великая эра пиратов… Но с каждым годом романтиков становилось все меньше, их постепенно вытесняли прагматичные пираты-разбойники, которым награбленное добро было куда ближе, чем какие-то «никчёмные мечты». Но вот, одним прекрасным днем, семнадцатилетний Монки Д. Луффи исполнил заветную мечту детства - отправился в море. Его цель — ни много, ни мало стать новым Королём Пиратов. За достаточно короткий срок юному капитану удаётся собрать команду, состоящую из не менее амбициозных искателей приключений. И пусть ими движут совершенно разные устремления, главное, этим ребятам важны не столько деньги и слава, сколько куда более ценное – принципы и верность друзьям. И ещё – служение Мечте. Что же, пока по Гранд Лайн плавают такие люди, Великая Эра Пиратов всегда будет с нами!",
+        "uk": "Король піратів Ґолд Роджер буде страчений Світовим урядом. Прямо перед смертю він підтвердив існування великого скарбу «Ван Піс», який знаходиться десь на величезному морі Ґранд Лайн. Як тільки Роджер сказав, що будь-хто гідний досягти Ван Пісу може забрати його собі, його стратили, і почалася Велика ера піратів.\n\nДвадцять два роки потому, молодий хлопець на ім’я Монкі Д. Луффі готовий почати свою пригоду по пошуку Ван Пісу та здобуванню титулу Короля піратів. Маючи при собі солом’яну шапку, невеличкий човен та еластичне тіло, він вирушає у неймовірну подорож, щоб зібрати собі команду та хороший корабель, який зможе пронести їх через весь Ґранд Лайн, щоб стати найвеличнішими в усіх морях.",
+        "es-419": "Hace veintidós años, el legendario pirata, Gold D. Roger fue ejecutado. Sus últimas palabras fueron que su tesoro conocido como \"One Piece\" estaba escondido en algún lugar dentro del vasto océano conocido como Grand Line. Esto dio inicio a la Era de los Piratas. Ahora, Monkey D. Luffy, un joven que, inspirado por su ídolo de la infancia emprende su viaje buscando el One Piece y convertirse en el Rey de los Piratas.",
+        "pt-BR": "One Piece começa quando Gol D. Roger, o Rei Dos Piratas que possuiu tudo nesse mundo, antes de ser executado, diz que escondeu o seu tesouro em algum lugar da Grand Line, um oceano extremamente perigoso. Desde então muitos piratas se aventuram pela Grand Line para tentar encontrar o tesouro chamado One Piece. Um deles é Monkey D. Luffy, o garoto que, acidentalmente, comeu uma das Akuma No Mi, a Gomu Gomu No Mi (Fruta da Borracha), e agora ele pode esticar seu corpo como se fosse uma borracha. A jornada dele começa atrás de companheiros e um barco, que ele vai conseguindo pouco a pouco, pois tem um objetivo: Ser o Rei Dos Piratas!!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/a1c7c817-4e59-43b7-9365-09675a149a6f/5d86f87d-c96b-492b-a184-1aa775b3a1a3.jpg",
+      "people": [
+        {
+          "name": "Oda Eiichirou (尾田栄一郎)",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 1997
+      },
+      "original": "ja",
+      "languages": [
+        "ca",
+        "el",
+        "pt-BR",
+        "vi",
+        "es",
+        "uk",
+        "ru",
+        "ar",
+        "de",
+        "es-419",
+        "en",
+        "it",
+        "ro",
+        "he",
+        "pl",
+        "fr",
+        "tr",
+        "id",
+        "hi",
+        "th",
+        "bg",
+        "mn",
+        "eu",
+        "cs"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "30013",
+          "url": "https://anilist.co/manga/30013"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "one-piece",
+          "url": "https://www.anime-planet.com/manga/one-piece"
+        },
+        {
+          "site": "Kitsu",
+          "id": "one-piece",
+          "url": "https://kitsu.app/manga/one-piece"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "pb8uwds",
+          "url": "https://www.mangaupdates.com/series/pb8uwds"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B07CKFRZGW"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2439974"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/145222/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "13",
+          "url": "https://myanimelist.net/manga/13"
+        },
+        {
+          "site": "Original",
+          "url": "https://shonenjumpplus.com/episode/10833519556325021794"
+        },
+        {
+          "site": "Official English",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100020"
+        }
+      ],
+      "related": [
+        {
+          "ref": "00538a07-ca8f-4b45-a913-932da57b3edc",
+          "relation": "other"
+        },
+        {
+          "ref": "064cbe11-3f80-4ba1-b6a5-6f3e3d8fe3e0",
+          "relation": "other"
+        },
+        {
+          "ref": "077c2ea6-864e-4064-b83d-976b060c5a7d",
+          "relation": "other"
+        },
+        {
+          "ref": "0cb42e24-2aba-4681-be4c-d2f0073fbc99",
+          "relation": "other"
+        },
+        {
+          "ref": "0eac77f3-de44-4185-94c4-3b3b06c6e86e",
+          "relation": "other"
+        },
+        {
+          "ref": "10f0cbf6-eb3a-43d0-8a8d-8b9c1a2604af",
+          "relation": "other"
+        },
+        {
+          "ref": "11d5210f-412c-4654-b479-5f457404589c",
+          "relation": "other"
+        },
+        {
+          "ref": "13596834-6c99-4e61-a001-edfbaebe9dc5",
+          "relation": "other"
+        },
+        {
+          "ref": "17534d03-859c-47f2-8f36-0f11f8199ee5",
+          "relation": "other"
+        },
+        {
+          "ref": "177e8c50-e0d7-4960-af18-470ec925f356",
+          "relation": "other"
+        },
+        {
+          "ref": "1c6f277b-d8d4-48ef-a492-87daaef9bd41",
+          "relation": "other"
+        },
+        {
+          "ref": "2cddb9f7-8b27-4116-b0cb-1283306a7144",
+          "relation": "other"
+        },
+        {
+          "ref": "3e80185a-416e-496f-94a3-423efec8cd50",
+          "relation": "other"
+        },
+        {
+          "ref": "3fed8e2c-e44d-4c16-b3b0-2e79b0505e02",
+          "relation": "other"
+        },
+        {
+          "ref": "41a6670c-2eb9-4d15-b41a-c7153e3e5625",
+          "relation": "other"
+        },
+        {
+          "ref": "43ee1d1a-0885-421b-9a30-7aa184a9dc15",
+          "relation": "other"
+        },
+        {
+          "ref": "470ac1ec-c3dd-4dc2-9e5d-0104600ed1a5",
+          "relation": "other"
+        },
+        {
+          "ref": "487f1f04-75f3-4a2e-a4af-76e615e32585",
+          "relation": "other"
+        },
+        {
+          "ref": "4f3f6c04-4a55-42a0-a6da-23b4362f9bfd",
+          "relation": "other"
+        },
+        {
+          "ref": "51e9d8b6-72e7-4202-84a2-5d2dfe107057",
+          "relation": "other"
+        },
+        {
+          "ref": "555d06d1-e3d7-4c77-922a-5cb893e19611",
+          "relation": "other"
+        },
+        {
+          "ref": "5790818b-3088-429b-8dc9-26344d06226b",
+          "relation": "other"
+        },
+        {
+          "ref": "5798b983-2cf3-4858-82aa-51de8e642ecf",
+          "relation": "other"
+        },
+        {
+          "ref": "593ba05f-b575-4bfe-9534-d8562c87f490",
+          "relation": "other"
+        },
+        {
+          "ref": "5d5eab11-c930-4d2f-a669-d9108b4ac7a0",
+          "relation": "other"
+        },
+        {
+          "ref": "65f2e1a9-9a34-4123-a080-b3f34746e4a8",
+          "relation": "other"
+        },
+        {
+          "ref": "6755aa01-76e2-4e33-b21b-cf9b80165de8",
+          "relation": "other"
+        },
+        {
+          "ref": "6c5c45c9-6b7a-472f-ae19-2b8c4e468049",
+          "relation": "prequel"
+        },
+        {
+          "ref": "6c6236b0-0fd7-4926-8a1a-cc346a6627e3",
+          "relation": "other"
+        },
+        {
+          "ref": "6db2750d-dd46-4f1b-b607-8700a7536e1e",
+          "relation": "other"
+        },
+        {
+          "ref": "70d0fcee-a0ae-400b-ba61-431a1e5a4bb3",
+          "relation": "other"
+        },
+        {
+          "ref": "74412a83-fd35-4814-b684-49bbb1643fa9",
+          "relation": "other"
+        },
+        {
+          "ref": "77b55397-d621-462f-8c04-1f450b83fc0d",
+          "relation": "other"
+        },
+        {
+          "ref": "799ca99d-9820-49e5-ac88-bfe31e2803f5",
+          "relation": "other"
+        },
+        {
+          "ref": "7bd37661-c0b1-4166-87c1-7e633adb55ac",
+          "relation": "other"
+        },
+        {
+          "ref": "7d34c0b9-c3ed-44a5-8723-6a15cccf2266",
+          "relation": "other"
+        },
+        {
+          "ref": "80970c99-a289-4e10-9dcc-33489a6fba0d",
+          "relation": "other"
+        },
+        {
+          "ref": "81985e43-5363-44cc-b709-828599da5012",
+          "relation": "other"
+        },
+        {
+          "ref": "826b1ca7-86c7-4d5f-8d20-b0c334bff310",
+          "relation": "other"
+        },
+        {
+          "ref": "8c6ef855-b506-431b-8a69-a254bbea46cd",
+          "relation": "other"
+        },
+        {
+          "ref": "8e159ba5-56fe-4680-ae9a-4aa9504902f3",
+          "relation": "other"
+        },
+        {
+          "ref": "8ee0dcd7-a898-49e6-b083-7aa42ebe1bb0",
+          "relation": "other"
+        },
+        {
+          "ref": "8f8c4f0e-93f5-433e-ba13-017746b485ec",
+          "relation": "other"
+        },
+        {
+          "ref": "8fe239cd-668a-428d-8735-ad85aa486ed5",
+          "relation": "other"
+        },
+        {
+          "ref": "9154c1da-feef-49d1-b903-e07531a005f2",
+          "relation": "other"
+        },
+        {
+          "ref": "9175d86a-0646-41df-9ed7-97b8a36429ca",
+          "relation": "other"
+        },
+        {
+          "ref": "9b33e6ab-2970-426a-b749-e10d5271fe51",
+          "relation": "other"
+        },
+        {
+          "ref": "a0b49136-9f4d-46d4-b5dd-d5393e015009",
+          "relation": "other"
+        },
+        {
+          "ref": "a14176d9-9832-43d2-b98a-f16fa4e82021",
+          "relation": "other"
+        },
+        {
+          "ref": "a2c1d849-af05-4bbc-b2a7-866ebb10331f",
+          "relation": "other"
+        },
+        {
+          "ref": "a5ab3b40-3fc0-40f4-9b45-afb14f90325f",
+          "relation": "other"
+        },
+        {
+          "ref": "a6ebb201-97e2-4b96-b6b9-46b9ec0d354e",
+          "relation": "other"
+        },
+        {
+          "ref": "aab94c3a-34b4-4051-84ff-7ba9cbab0da8",
+          "relation": "other"
+        },
+        {
+          "ref": "ab9fe9e8-e065-4ab4-a48c-252fe3678789",
+          "relation": "other"
+        },
+        {
+          "ref": "b19e23fa-f03e-4698-b5bd-b42cab873d29",
+          "relation": "other"
+        },
+        {
+          "ref": "b6c6aeea-a2c8-427b-9458-a39fab2a3ae2",
+          "relation": "other"
+        },
+        {
+          "ref": "b70113a5-32a3-44e8-a28f-0e88392808ba",
+          "relation": "other"
+        },
+        {
+          "ref": "b70113a5-32a3-44e8-a28f-0e88392808ba",
+          "relation": "other"
+        },
+        {
+          "ref": "b809433a-ab87-4dea-844e-75facdd6e731",
+          "relation": "other"
+        },
+        {
+          "ref": "b8574838-2a52-4bc9-988a-7fb1ed2cc81b",
+          "relation": "other"
+        },
+        {
+          "ref": "b97d2f75-eef7-4476-b1a6-1264effe21c2",
+          "relation": "other"
+        },
+        {
+          "ref": "bb57f9b9-a5d3-4491-a1e4-042611212753",
+          "relation": "other"
+        },
+        {
+          "ref": "c2e76d62-702b-4a8e-a4d0-c7cecd45b8ea",
+          "relation": "other"
+        },
+        {
+          "ref": "c60563d3-15b7-42c2-a0f2-e130b106d7aa",
+          "relation": "other"
+        },
+        {
+          "ref": "c8628320-8d79-4925-82bc-762b2237464d",
+          "relation": "other"
+        },
+        {
+          "ref": "c9ab9a2a-415e-47d8-bc03-0268ee46a57e",
+          "relation": "other"
+        },
+        {
+          "ref": "ca04d204-875f-48bb-8eec-622b7ecd5cfa",
+          "relation": "other"
+        },
+        {
+          "ref": "cc76b063-dc2f-446f-b3eb-be3b56c1b8d6",
+          "relation": "other"
+        },
+        {
+          "ref": "d3ee87c2-40d5-4ab7-9167-430eb83d3710",
+          "relation": "other"
+        },
+        {
+          "ref": "d521d5e5-8cb2-4006-85cc-4f8f19a02fb8",
+          "relation": "other"
+        },
+        {
+          "ref": "d6422b61-76f0-4935-b0d0-84faaf7a63ef",
+          "relation": "other"
+        },
+        {
+          "ref": "d9d2e606-ca85-47a0-a288-04db5dc48432",
+          "relation": "other"
+        },
+        {
+          "ref": "da7f638f-8f76-402b-a0a9-75539c085436",
+          "relation": "other"
+        },
+        {
+          "ref": "db826054-0c1d-4a88-b70e-a65ce5970403",
+          "relation": "other"
+        },
+        {
+          "ref": "dc68edde-1497-4d59-940a-dd3170f752bf",
+          "relation": "other"
+        },
+        {
+          "ref": "f1abab1f-1282-4561-94f6-66d078a79e54",
+          "relation": "other"
+        },
+        {
+          "ref": "f1b82cf6-86f7-4639-aaa6-0f75bbeca0c0",
+          "relation": "other"
+        },
+        {
+          "ref": "f4ae29d1-8f3c-4ab2-af1d-a416337fafc3",
+          "relation": "other"
+        },
+        {
+          "ref": "f71e01a5-3f81-48b9-8fc6-4960878101fa",
+          "relation": "other"
+        },
+        {
+          "ref": "fa3211cf-e8c7-48c4-8d61-68680bdcf447",
+          "relation": "other"
+        },
+        {
+          "ref": "fc4eccf5-5fe6-49de-b12c-4124fcea4e16",
+          "relation": "other"
+        },
+        {
+          "ref": "fcb5111f-be88-4f5a-b456-22135f3eda49",
+          "relation": "prequel"
+        },
+        {
+          "ref": "fcb5111f-be88-4f5a-b456-22135f3eda49",
+          "relation": "other"
+        },
+        {
+          "ref": "fcffdecb-2324-481a-9f41-960dec67e02f",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "1fc3d326-c037-43fa-8953-ed52a56caa18",
+      "title": {
+        "ja-Latn": "Osoraku Kanojo wa Ore no Aniki o Neratteru",
+        "ja": "おそらくカノジョは俺の兄貴を狙ってる",
+        "en": "She's Likely Aiming for My Older Brother",
+        "pt-BR": "Ela provavelmente está mirando no meu irmão mais velho",
+        "ru": "Она наверняка влюблена в моего старшего брата",
+        "vi": "Hình như cậu ấy đang nhắm tới anh trai tôi thì phải?",
+        "es-419": "Probablemente Tambien va tras mi Hermano"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Osoraku Kanojo wa Ore no Aniki wo Neratteru"
+        },
+        {
+          "lang": "en",
+          "text": "She Have a Crush on My Elder Brother, Maybe"
+        }
+      ],
+      "description": {
+        "en": "A high school guy who doesn't trust girls anymore has been tricked too many times by girls who just wanted to get close to his good-looking older brother. After all that, he decides he'll never trust a girl again. But then, a pretty girl in his class suddenly starts talking to him a lot. Is she just trying to get to his brother too...? Or does she actually mean something else?",
+        "ja": "女性不信の男子高校生・遠野陽太。イケメンの兄貴と近づきたい女子たちに幾度となく利用され騙されてきた彼はもう二度と女性を信じないと決めていた。そんな中、やたらと陽太に話しかけてくるクラスの美少女・北条泉が現れて――！？兄貴狙い…？気になる泉の心中とは――。",
+        "tr": "İyi görünümlü abisine yaklaşmak için kendisini pek çok kez kandıran kızlar yüzünden artık kızlara güvenmeyen bir lise öğrencisi. Bütün olanlardan sonra artık hiçbir kıza güvenmemeye karar veriyor.\n\nAma sonra sınıfındaki güzel bir kız bir anda onunla konuşmaya başlıyor. O da sadece abisine yakınlaşmaya mı çalışıyor...? Yoksa tamamen başka bir şeyi mi hedefliyor?",
+        "es-419": "Un chico de preparatoria que ya no confía en las chicas ha sido engañado demasiadas veces por chicas que solo querían acercarse a su guapo hermano mayor. Después de todo eso, decide que nunca volverá a confiar en una chica. Pero entonces, una chica guapa de su clase de repente empieza a hablarle mucho. ¿Acaso solo intenta conquistar a su hermano también...? ¿O en realidad hay algo más?",
+        "pt-BR": "Um estudante do ensino médio que não confia mais em garotas foi enganado muitas vezes por garotas que só queriam se aproximar de seu belo irmão mais velho. Depois de tudo isso, ele decide que nunca mais confiará em uma garota.\n\nMas então, uma garota bonita da turma dele de repente começa a falar demais com ele. Será que ela está só tentando atingir o irmão dele também...? Ou será que ela quer dizer outra coisa?"
+      },
+      "cover": "https://uploads.mangadex.org/covers/1fc3d326-c037-43fa-8953-ed52a56caa18/6b720dc9-f6e3-4a6d-bd51-f5c822b592e7.jpg",
+      "people": [
+        {
+          "name": "Ise Maruno",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "vi",
+        "es",
+        "tr",
+        "pt-BR",
+        "id",
+        "fr",
+        "es-419",
+        "ru",
+        "pt"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "191203",
+          "url": "https://anilist.co/manga/191203"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "osoraku-kanojo-oreno-anikiwo-neratteru",
+          "url": "https://www.anime-planet.com/manga/osoraku-kanojo-oreno-anikiwo-neratteru"
+        },
+        {
+          "site": "Kitsu",
+          "id": "75159",
+          "url": "https://kitsu.app/manga/75159"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "6x2b5wp",
+          "url": "https://www.mangaupdates.com/series/6x2b5wp"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0G813GRNW"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-3156128"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/938085"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "181162",
+          "url": "https://myanimelist.net/manga/181162"
+        },
+        {
+          "site": "Original",
+          "url": "https://hanayume.com/episodes/aec412b773f68"
+        }
+      ]
+    },
+    {
+      "ref": "b0dc2f88-4e89-4e30-8d68-20116db788ff",
+      "title": {
+        "ja-Latn": "Taida na Akujoku Kizoku ni Tensei shita Ore, Scenario wo Bukkowashitara Kikakugai no Maryoku de Saikyou ni Natta",
+        "ja": "怠惰な悪辱貴族に転生した俺、シナリオをぶっ壊したら規格外の魔力で最凶になった",
+        "en": "Reborn as an Aristocratic Scoundrel, I Broke the Game and Mastered Magic Beyond Limits!",
+        "ko": "나태한 악욕 귀족으로 전생한 나, 시나리오를 박살 냈더니 월등한 마력으로 최흉이 되었다",
+        "zh-Hans": "转生成怠惰恶辱贵族的我，颠覆剧本并以超凡魔力成为世界最凶",
+        "zh-Hant": "轉生成怠惰惡辱貴族的我，顛覆劇本並以超凡魔力成為世界最凶",
+        "id": "Aku Terlahir Kembali Sebagai Bangsawan Pemalas yang Terhina, Tapi Setelah Merusak Alur Cerita, Aku Menjadi yang Terkuat Berkat Kekuatan Mana yang Tak Terkalahkan",
+        "pt-BR": "Reencarnado como o nobre preguiçoso e vilão, quebrei o cenário e me tornei o mais formidável com magia extraordinária",
+        "ru": "Перерождение в антигероя",
+        "es": "Me reencarné en un noble perezoso, malvado y humillado, y cuando destruí el escenario, me convertí en el más poderoso con poderes mágicos inferiores",
+        "th": "เกิดใหม่กลายเป็นขุนนางชั่วจอมเกียจคร้าน หลังจากได้ทำลายเนื้อเรื่องเกมไปแล้วก็ดันกลายเป็นสุดแกร่งด้วยพลังเวทสุดโกงซะงั้น",
+        "uk": "Я перевтілився у Дворянина-Лиходія, проте змінив сценарій і став найбільш грізним магом",
+        "vi": "Chuyển sinh thành quý tộc phản diện và lười biếng, tôi trở thành kẻ mạnh nhất học viện"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Reincarnated as the Lazy and Villainous Noble, I Broke the Scenario and Became the Most Formidable with Extraordinary Magic"
+        },
+        {
+          "lang": "id",
+          "text": "Aku Dadi Bangsawan Males sing Digunjing, Pas Ngrusak Plot Cerita, Malah Dadi Manungsa Paling Gagah Amarga Kekuatan Mana Sakti"
+        }
+      ],
+      "description": {
+        "en": "I don't know how it happened, but somehow I've died and reincarnated into my favorite academy game. And if that wasn't weird enough, I'm now the depraved and lazy villain, Weiss Fansent, whose misdeeds lead him to a deadly end. Something I'm determined to avoid at all costs. With little time left until the academy's entrance exams, I have no choice but to dive headfirst into serious and grueling training. Which means swordsmanship with the S-rank adventurer Miruku Abitas, followed by intense magic practice. It was demanding and exhausting, but getting stronger means I have a better chance of avoiding my disastrous end.\n\nBut I seriously underestimated just how powerful Weiss truly is, and I wind up stunning everyone at the exams! Have I somehow become more powerful than the hero?\n\n*Source: Seven Seas Entertainent, Vol. 1*\n\nLinks:\n- Alternative Official Raw - Niconico",
+        "ja": "大好きな学園ゲームに登場する悪役貴族・ヴァイスに転生してしまった…。やがてこの身に待ち受けるのは、救いなしの最悪な破滅エンド。それだけはなんとしてでも回避したい！だったらこのゲームの主人公すら遠く及ばない、圧倒的な力を身につけて最強になるしかない！",
+        "ru": "«Да как так-то?! Я что, переродился в чёртового Вайса – жестокого аристократа из моей любимой игры?! Да его же ждут мучения и бесславный конец! Этого необходимо избежать.\nПохоже, придётся обрести невероятную силу, которая неподвластна даже главгерою игры!»",
+        "vi": "Tôi đã tái sinh vào vai một quý tộc phản diện tên Weiss trong game học viện mà tôi thích nhất, và số phận chờ đợi tôi chẳng khác nào thảm họa tồi tệ nhất, không có lối thoát. Tôi nhất định phải tránh điều đó bằng mọi giá! Vậy nên cách duy nhất là có được sức mạnh áp đảo, thậm chí còn vượt xa cả nhân vật chính trong game và trở thành kẻ mạnh nhất!",
+        "pt-BR": "Eu reencarnei como *Weiss*, o nobre que é um vilãozinho secundário do meu jogo favorito, e que está destinado a própria ruína e morte.\n\nEu definitivamente preciso evitar isso de qualquer jeito!\n\nEntão, o que me sobra é conseguir um poder tão apelão que nem mesmo o protagonista ousará me enfrentar."
+      },
+      "cover": "https://uploads.mangadex.org/covers/b0dc2f88-4e89-4e30-8d68-20116db788ff/c111a0b6-1782-480a-92c3-de5f9697e7f6.jpg",
+      "people": [
+        {
+          "name": "Kikuchi Kousei",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Douma Oda",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "theme",
+          "name": "harem"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "original": "ja",
+      "languages": [
+        "id",
+        "en",
+        "vi",
+        "es-419",
+        "pt-BR",
+        "ru",
+        "uk",
+        "tr",
+        "fr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "182970",
+          "url": "https://anilist.co/manga/182970"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "taida-na-akujoku-kizoku-ni-tensei-shita-ore-scenario-wo-bukkowashitara-kikakugai-no-maryoku-de-saikyou-ni-natta",
+          "url": "https://www.anime-planet.com/manga/taida-na-akujoku-kizoku-ni-tensei-shita-ore-scenario-wo-bukkowashitara-kikakugai-no-maryoku-de-saikyou-ni-natta"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/523550",
+          "url": "https://bookwalker.jp/series/523550"
+        },
+        {
+          "site": "Kitsu",
+          "id": "73458",
+          "url": "https://kitsu.app/manga/73458"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "dohh2lf",
+          "url": "https://www.mangaupdates.com/series/dohh2lf"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "i-have-been-reincarnated-as-a-lazy-arrogant-noble-but-when-i-destroyed-the-scenario-through-effort-i-became-the-most-powerful-with-extraordinary-magical-power",
+          "url": "https://www.novelupdates.com/series/i-have-been-reincarnated-as-a-lazy-arrogant-noble-but-when-i-destroyed-the-scenario-through-effort-i-became-the-most-powerful-with-extraordinary-magical-power"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0FZTFP8YJ"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/895170"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "174451",
+          "url": "https://myanimelist.net/manga/174451"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/detail/KC_005844_S"
+        },
+        {
+          "site": "Official English",
+          "url": "https://sevenseasentertainment.com/series/reborn-as-an-aristocratic-scoundrel-i-broke-the-game-and-mastered-magic-beyond-limits-manga/"
+        }
+      ]
+    },
+    {
+      "ref": "ea0e7020-2b2f-4f17-9251-fee3632dc135",
+      "title": {
+        "ja-Latn": "Dungeon ni Hisomu Yandere na Kanojo ni Ore wa Nandomo Korosareru",
+        "ja": "ダンジョンに潜むヤンデレな彼女に俺は何度も殺される",
+        "en": "My Yandere Girlfriend Lurks in the Dungeon and Kills Me Over and Over Again",
+        "ko": "던전에 숨어든 얀데레 그녀에게 나는 몇 번이고 죽는다",
+        "pl": "Moja obsesyjna dziewczyna czai się w lochu i zabija mnie raz za razem",
+        "pt-BR": "Minha namorada Yandere espreita na masmorra e me mata repetidamente",
+        "ru": "Моя Девушка-Яндере, Прячущаяся в Подземелье, Убивает Меня Снова и Снова",
+        "vi": "Tôi bị bạn gái đâm chết hết lần này đến khác",
+        "th": "ผมโดนสาวยันเดเระที่หลบซ่อนอยู่ในดันเจี้ยนฆ่าทิ้งซ้ำแล้วซ้ำเล่า",
+        "zh-Hant": "我被潛伏在地下城的有病女人殺死無數次",
+        "zh-Hans": "我被潜伏在地下城的有病女人杀死无数次"
+      },
+      "description": {
+        "en": "Kiska, a boy who was mistreated by the villagers, was able to get by thanks to his childhood friend, Namia, who was the only one who stood by him. One day, Namia is found murdered in the village. Kiska is framed for the murder by the other villagers, and banished to an inescapable S-class dungeon…?\n\nCharacter Designer: Tomo",
+        "ja": "何度死んだって、何度倒れたって、やり直す――！\n\n冤罪により脱出不可能な高難易度ダンジョンの奥地へ追放された、なんの変哲もない男・キスカ。絶望する間もなく、突然モンスターに殺されるその寸前、＜セーブ＆リセット＞のスキルが付与されて……！？",
+        "pl": "Kiska - zwyczajny chłopak, zostaje niesłusznie wrzucony do lochu, z którego nikt jeszcze nie uciekł. Kiedy już wydaje się, że to koniec, dostaje dziwną moc – Zapis i Reset. Od tej pory każda śmierć staje się dla niego nowym początkiem, a loch zamienia się w grę o życie bez końca.",
+        "pt-BR": "Kiska, um garoto que foi maltratado pelos moradores, conseguiu sobreviver graças à sua amiga de infância, Namia, que foi a única que o apoiou. Um dia, Namia é encontrada assassinada na vila. Kiska é incriminado pelo assassinato pelos outros moradores e banido para uma masmorra de classe S inescapável...?"
+      },
+      "cover": "https://uploads.mangadex.org/covers/ea0e7020-2b2f-4f17-9251-fee3632dc135/4979315b-7bbd-4d17-9e61-d49f07d1245d.jpg",
+      "people": [
+        {
+          "name": "Kitagawa Nikita",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Nomura Eiji",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "theme",
+          "name": "time travel"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "theme",
+          "name": "survival"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "theme",
+          "name": "harem"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "vampires"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "pt-BR",
+        "id",
+        "fr",
+        "pl",
+        "vi",
+        "ar",
+        "ru"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "162941",
+          "url": "https://anilist.co/manga/162941"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "dungeon-ni-hisomu-yandere-na-kanojo-ni-ore-wa-nando-mo-korosareru",
+          "url": "https://www.anime-planet.com/manga/dungeon-ni-hisomu-yandere-na-kanojo-ni-ore-wa-nando-mo-korosareru"
+        },
+        {
+          "site": "Kitsu",
+          "id": "67748",
+          "url": "https://kitsu.app/manga/67748"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "eid3qwi",
+          "url": "https://www.mangaupdates.com/series/eid3qwi"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "my-yandere-girlfriend-hiding-in-the-dungeon-kills-me-over-and-over-again",
+          "url": "https://www.novelupdates.com/series/my-yandere-girlfriend-hiding-in-the-dungeon-kills-me-over-and-over-again"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0CHMJ4XPF"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2891910"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/781075/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "160129",
+          "url": "https://myanimelist.net/manga/160129"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/detail/KC_004603_S?episodeType=first"
+        }
+      ]
     }
   ],
-  "next": 20
+  "next": 32
 }

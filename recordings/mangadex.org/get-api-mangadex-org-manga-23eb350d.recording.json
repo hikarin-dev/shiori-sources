@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://api.mangadex.org/manga?limit=100&includes%5B%5D=author&includes%5B%5D=artist&includes%5B%5D=cover_art&ids%5B%5D=3e11f43e-3d91-47c8-a2ad-e2f23d36ad4c&ids%5B%5D=b802b061-8166-42d0-b2e2-7679c121cfb3&ids%5B%5D=6bc92700-2696-4ffe-a64a-6a3b479396e7&ids%5B%5D=90cd8120-74d4-4146-8751-8c0849d1667f&ids%5B%5D=d0fef7be-d7e7-4b1d-a30f-23702599bd05&ids%5B%5D=42c5d096-3410-4718-be54-aa6b4e903fce&ids%5B%5D=d7e6e960-35aa-4748-9d0a-249c552ed505&ids%5B%5D=463fa8b3-5ebf-43df-9ed0-773d82157601&ids%5B%5D=76f3f3d6-2cdb-4aba-a80a-907e43bb6d31&ids%5B%5D=32089bd4-9e96-446a-a6b2-d37296ae348f&ids%5B%5D=0a857679-768f-4fe7-9026-790a01f03bee&ids%5B%5D=396db045-15f2-4227-8cf1-46b7f936a7ac&contentRating%5B%5D=safe&contentRating%5B%5D=suggestive&contentRating%5B%5D=erotica&contentRating%5B%5D=pornographic",
+    "headers": {
+      "user-agent": "<client>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://api.mangadex.org/manga?limit=100&includes%5B%5D=author&includes%5B%5D=artist&includes%5B%5D=cover_art&ids%5B%5D=3e11f43e-3d91-47c8-a2ad-e2f23d36ad4c&ids%5B%5D=b802b061-8166-42d0-b2e2-7679c121cfb3&ids%5B%5D=6bc92700-2696-4ffe-a64a-6a3b479396e7&ids%5B%5D=90cd8120-74d4-4146-8751-8c0849d1667f&ids%5B%5D=d0fef7be-d7e7-4b1d-a30f-23702599bd05&ids%5B%5D=42c5d096-3410-4718-be54-aa6b4e903fce&ids%5B%5D=d7e6e960-35aa-4748-9d0a-249c552ed505&ids%5B%5D=463fa8b3-5ebf-43df-9ed0-773d82157601&ids%5B%5D=76f3f3d6-2cdb-4aba-a80a-907e43bb6d31&ids%5B%5D=32089bd4-9e96-446a-a6b2-d37296ae348f&ids%5B%5D=0a857679-768f-4fe7-9026-790a01f03bee&ids%5B%5D=396db045-15f2-4227-8cf1-46b7f936a7ac&contentRating%5B%5D=safe&contentRating%5B%5D=suggestive&contentRating%5B%5D=erotica&contentRating%5B%5D=pornographic",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "56338"
+    },
+    "body": "get-api-mangadex-org-manga-23eb350d.json"
+  },
+  "at": "2026-12-25T12:05:34.698Z"
+}

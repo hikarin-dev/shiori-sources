@@ -64,14 +64,17 @@
     "Comics: Created at": "new",
     "Comics: Title": "title",
     "Novels": {
-      "left": "their chapters are text, and a source answers pictures"
+      "left": "their chapters are text, and a source answers pictures",
+      "because": "other"
     },
     "For You (AI)": {
-      "left": "made from a person's own reading history and bookmarks"
+      "left": "made from a person's own reading history and bookmarks",
+      "because": "own"
     },
     "Official": "official",
     "Event": {
-      "left": "the season's badges for members, and no series"
+      "left": "the season's badges for members, and no series",
+      "because": "other"
     }
   },
   "words": {
@@ -87,5 +90,8 @@
     "links": "the API has a place for one (`nu_link`), read where it's filled: no series asked had it",
     "chapter.groups": "the site's own group makes them all, and no chapter names it",
     "chapter.volume, chapter.pages": "neither the chapter list nor a chapter's own answer says them"
+  },
+  "unshown": {
+    "trending": "the front page asks for it (`/trending?type=daily`) beside the week's, and draws the week's alone (https://omegascans.org/, read whole 2026-12-25)"
   }
 }

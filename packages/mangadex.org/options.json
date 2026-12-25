@@ -1,6 +1,10 @@
 {
   "seen": [
+    "https://mangadex.org/",
     "https://mangadex.org/titles",
+    "https://mangadex.org/titles/recommended",
+    "https://mangadex.org/titles/selfpublished",
+    "https://mangadex.org/titles/seasonal",
     "https://api.mangadex.org/docs/redoc.html"
   ],
   "orders": {
@@ -19,15 +23,25 @@
     "Year Descending": "year"
   },
   "filters": {
-    "Filter tags (include)": "tags",
-    "Filter tags (exclude)": "exclude",
+    "Filter tags: Genre": "genre",
+    "Filter tags: Genre, pressed twice (left out)": "not-genre",
+    "Filter tags: Theme": "theme",
+    "Filter tags: Theme, pressed twice (left out)": "not-theme",
+    "Filter tags: Format": "format",
+    "Filter tags: Format, pressed twice (left out)": "not-format",
+    "Filter tags: Content": "warning",
+    "Filter tags: Content, pressed twice (left out)": "not-warning",
+    "Inclusion Mode: And / Or": "any",
+    "Exclusion Mode: Or / And": "not-all",
+    "A tag on a title's page": "tags",
     "Content Rating": "rating",
     "Magazine Demographic": "demographic",
     "Authors, Artists": "people",
     "Original Languages": "original",
     "Publication Year": "year",
     "Publication Status": "status",
-    "Has Translated Chapters": "setting:languages"
+    "Has Translated Chapters": "only",
+    "Has Translated Chapters: Any language": "language"
   },
   "versions": "chapters",
   "quality": {
@@ -47,9 +61,8 @@
       "GET /author": "search",
       "GET /manga/{id}/feed": "chapters",
       "GET /at-home/server/{chapterId}": "pages",
-      "GET /manga (ids[])": {
-        "left": "up to 100 titles by their ids: a list says all of a card already"
-      },
+      "GET /manga (ids[])": "list",
+      "GET /user/{id}/list": "list",
       "GET /manga/{id}/aggregate": {
         "left": "the chapters' numbers without their names, groups or dates: the feed says more"
       },
@@ -62,11 +75,9 @@
       "GET /manga/random, /manga/{id}/recommendation, /manga/{mangaId}/relation": {
         "left": "no call of a source answers a title at random, or titles like another"
       },
-      "GET /manga/tag": {
-        "left": "the tags' names and ids, which the manifest's filters hold already"
-      },
-      "GET /group, /user, /list, /statistics/chapter, /statistics/group": {
-        "left": "groups, people and their lists: no page of Shiori shows them"
+      "GET /manga/tag": "search",
+      "GET /group, /user/{id}, /list/{id}, /statistics/chapter, /statistics/group": {
+        "left": "groups, people and one list by its id: `GET /user/{id}/list` says all the staff's with their titles, so a new season's is found by its name"
       },
       "what a sign-in needs (/user/follows, /manga/read, /rating, /settings, /upload, …)": {
         "left": "an account's own lists, marks and uploads"
@@ -86,14 +97,20 @@
     "Advanced Search: Most Follows": "popular",
     "Advanced Search: Highest Rating": "rated",
     "Popular New Titles": "popular-new",
-    "Recommended, Self-Published, Seasonal": {
-      "left": "lists its staff keep by hand, each by an id only its client holds and the staff change with the season"
-    },
+    "Recommended": "recommended",
+    "Self-Published": "self-published",
+    "Seasonal": "seasonal",
     "Random": {
-      "left": "one title by chance, and no list"
+      "left": "one title by chance, and no list",
+      "because": "chance"
     },
     "Updates, Library, MDLists, Reading History": {
-      "left": "a member's own lists: no source has a person's own list yet"
+      "left": "a member's own lists: no source has a person's own list yet",
+      "because": "own"
+    },
+    "Groups": {
+      "left": "the groups that translate, and no title",
+      "because": "other"
     }
   },
   "words": {
@@ -113,9 +130,15 @@
     "chapter.thumbnail": "no chapter has one"
   },
   "languages": {
-    "left": "the title named cs, it, ar, zh-hk, kk, uk, hu, lt and ne in `availableTranslatedLanguages`, and its feed, asked with no language chosen, had no chapter in them that opens (2026-12-25)"
+    "left": "the title named cs, it, ar, zh-hk, kk, uk, hu, lt and ne in `availableTranslatedLanguages`, and its feed, asked with no language chosen, had no chapter in them that opens (2026-12-25)",
+    "titles": [
+      "6b958848-c885-4735-9201-12ee77abcb3c"
+    ]
   },
   "lists": {
-    "popular-new": "the titles added in the last month alone: a window the search has no control for"
+    "popular-new": "the titles added in the last month alone: a window the search has no control for",
+    "recommended": "its staff choose the titles: no order of the search gives them",
+    "self-published": "its staff choose the titles: no order of the search gives them",
+    "seasonal": "its staff choose the titles: no order of the search gives them"
   }
 }

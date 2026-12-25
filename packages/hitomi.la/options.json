@@ -59,10 +59,12 @@
     "Popular: Month": "popular-month",
     "Popular: Year": "popular-year",
     "Random": {
-      "left": "it has no parts that move on: each asking is another order"
+      "left": "it has no parts that move on: each asking is another order",
+      "because": "chance"
     },
     "tags, artists, series, characters": {
-      "left": "indexes of names, and no gallery: a name's own galleries are a search by it"
+      "left": "indexes of names, and no gallery: a name's own galleries are a search by it",
+      "because": "other"
     }
   },
   "reader": {
@@ -83,5 +85,9 @@
     "orderby:, orderbykey:, orderbydirection:": {
       "left": "the order is the search's own here, and its page's control says each"
     }
+  },
+  "tags": {
+    "count": 427,
+    "at": "https://hitomi.la/alltags-a.html"
   }
 }

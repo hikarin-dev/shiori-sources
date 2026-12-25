@@ -1,0 +1,78 @@
+{
+  "address": "https://mangafire.to/",
+  "list": "recent-month",
+  "press": [
+    "Timeframe: Today",
+    "Last 30 days"
+  ],
+  "keep": [
+    "a[href*='/title/']"
+  ],
+  "within": "[data-home-section=popular]",
+  "gives": {
+    "open": null,
+    "pages": [],
+    "listed": [
+      {
+        "ref": "ro8ro",
+        "title": "All-Class Awakening: God Slayer",
+        "cover": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18@300.webp"
+      },
+      {
+        "ref": "418lo",
+        "title": "Infinite Evolution Starting from Zero",
+        "cover": "https://s.mfcdn.nl/images/poster/a/1c/a1cabad5610b82b7b954556915b31072@300.webp"
+      },
+      {
+        "ref": "kxozr",
+        "title": "God-Tier Assassin: I Am the Shadow",
+        "cover": "https://s.mfcdn.nl/images/poster/f/0a/f0ac4b1091307c5a1f12dddf0fffb31a@300.webp"
+      },
+      {
+        "ref": "0m1q9",
+        "title": "The Apocalypse-Level Death Knight Returns",
+        "cover": "https://s.mfcdn.nl/images/poster/c/61/c610c0f501894cf5e1e07f043ecc8dd1@300.webp"
+      },
+      {
+        "ref": "j20vy",
+        "title": "The Wandering Knight's Survival Manual",
+        "cover": "https://s.mfcdn.nl/images/poster/7/20/7200ef274913c2dfc54ba0c24c45f243@300.webp"
+      },
+      {
+        "ref": "yjvwx",
+        "title": "She's Likely Aiming for My Older Brother",
+        "cover": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2@300.webp"
+      },
+      {
+        "ref": "17rzm",
+        "title": "I'll Use My Skill Taming to Be the Strongest...",
+        "cover": "https://s.mfcdn.nl/images/poster/c/48/c48510dc1ee5dfdc92759fe0f511975c@300.webp"
+      },
+      {
+        "ref": "vqq1v",
+        "title": "Living Together with the Queen from My High School Days Who was Arrogant, Surprisingly Isn't That Uncomfortable",
+        "cover": "https://s.mfcdn.nl/images/poster/a/6d/a6d95df6e64260d0a04ab8907362ad12@300.webp"
+      },
+      {
+        "ref": "0m2x5",
+        "title": "The Villain's Survival Route",
+        "cover": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27@300.webp"
+      },
+      {
+        "ref": "j2non",
+        "title": "The Regressed Genius Player's Mythical-Rank Weapon Creation",
+        "cover": "https://s.mfcdn.nl/images/poster/1/b4/1b43bd12cf567bf0c95ffd5f2f7c7576@300.webp"
+      },
+      {
+        "ref": "pm666",
+        "title": "Haimiya Is Scary Cute",
+        "cover": "https://s.mfcdn.nl/images/poster/3/75/375174b4510e0f9f4b34ebbb3910b177@300.webp"
+      },
+      {
+        "ref": "km056",
+        "title": "Rebirth: Monarch of the Dead",
+        "cover": "https://s.mfcdn.nl/images/poster/5/38/538329b4716f90f899cc3c7e95139e64@300.webp"
+      }
+    ]
+  }
+}

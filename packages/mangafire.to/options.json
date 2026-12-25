@@ -23,8 +23,10 @@
     "Genres AND / OR": "any",
     "Tag links": "tags",
     "Genres (include)": "genre",
-    "Genres (exclude)": "not-genre", "Themes (include)": "theme",
-    "Themes (exclude)": "not-theme", "Demographics (include)": "demographic",
+    "Genres (exclude)": "not-genre",
+    "Themes (include)": "theme",
+    "Themes (exclude)": "not-theme",
+    "Demographics (include)": "demographic",
     "Demographics (exclude)": "not-demographic",
     "Status": "status",
     "Languages": "languages",
@@ -79,16 +81,28 @@
     "recent-month": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order",
     "followed-day": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order",
     "followed-week": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order",
-    "followed-month": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order"
+    "followed-month": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order",
+    "recent-quarter": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order",
+    "followed-quarter": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order",
+    "recent-halfyear": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order",
+    "followed-halfyear": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order",
+    "recent-year": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order",
+    "followed-year": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order"
   },
   "listings": {
+    "Most Recent Popular, Today": "recent-day",
+    "Most Recent Popular, Last 7 days": "recent-week",
+    "Most Recent Popular, Last 30 days": "recent-month",
+    "Most Recent Popular, Last 3 months": "recent-quarter",
+    "Most Recent Popular, Last 6 months": "recent-halfyear",
+    "Most Recent Popular, Last year": "recent-year",
+    "Most Follows, New Comics, Today": "followed-day",
+    "Most Follows, New Comics, Last 7 days": "followed-week",
+    "Most Follows, New Comics, Last 30 days": "followed-month",
+    "Most Follows, New Comics, Last 3 months": "followed-quarter",
+    "Most Follows, New Comics, Last 6 months": "followed-halfyear",
+    "Most Follows, New Comics, Last year": "followed-year",
     "Latest Updates": "latest",
-    "Most Recent Popular, Day": "recent-day",
-    "Most Recent Popular, Week": "recent-week",
-    "Most Recent Popular, Month": "recent-month",
-    "Most Follows, New Comics, Day": "followed-day",
-    "Most Follows, New Comics, Week": "followed-week",
-    "Most Follows, New Comics, Month": "followed-month",
     "Browse: Recently added": "new",
     "Browse: Trending": "trending",
     "Browse: Most viewed (7 days)": "popular-week",
@@ -99,10 +113,12 @@
     "Browse: Most followed": "followed",
     "Browse: Title, Year": "title",
     "Random": {
-      "left": "one title by chance, and no list"
+      "left": "one title by chance, and no list",
+      "because": "chance"
     },
     "Collections, Bookmarks": {
-      "left": "members' own lists of titles: no source has a person's own list yet"
+      "left": "members' own lists of titles: no source has a person's own list yet",
+      "because": "own"
     }
   },
   "words": {

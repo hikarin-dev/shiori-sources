@@ -136,9 +136,9 @@
     "kk",
     "de",
     "th",
+    "id",
     "uk",
     "hu",
-    "id",
     "lt",
     "hi",
     "ne"
@@ -194,51 +194,63 @@
   "related": [
     {
       "ref": "004ae1de-8a05-494b-b8ff-2f3e0ef4ea89",
-      "relation": "other"
+      "relation": "other",
+      "title": "Spy x Family — trick or treat!! (Doujinshi)"
     },
     {
       "ref": "0eaaecb5-8a8f-46f5-b7b3-293b7aeb9b49",
-      "relation": "other"
+      "relation": "other",
+      "title": "Spy x Family - Spy x Sex (Doujinshi)"
     },
     {
       "ref": "0ffc192d-fa0e-414e-a3c4-bc3eb9dd2d15",
-      "relation": "other"
+      "relation": "other",
+      "title": "Sweet Peanuts"
     },
     {
       "ref": "20879317-6acd-480a-8e54-86f160ef32c5",
-      "relation": "other"
+      "relation": "other",
+      "title": "Spy x Family - Spy x Sex (Doujinshi) (Fan Colored)"
     },
     {
       "ref": "326a6ed7-383b-44f7-ac76-5a607bdee11e",
-      "relation": "other"
+      "relation": "other",
+      "title": "SPY x FAMILY - Sex Hypnosis Plan (Doujinshi)"
     },
     {
       "ref": "41a0cb7f-3c25-4b40-89b9-ca68447c2ad3",
-      "relation": "other"
+      "relation": "other",
+      "title": "Shishunki Bakuhatsu Damianya to Foojaa Fusai (Doujinshi)"
     },
     {
       "ref": "6feb755d-34a4-4bd4-a642-652977db4552",
-      "relation": "other"
+      "relation": "other",
+      "title": "Spy x Family - Anya and Damian (Doujinshi)"
     },
     {
       "ref": "76eb5273-5869-4f5a-8b43-853f55efd6cd",
-      "relation": "other"
+      "relation": "other",
+      "title": "Spy × Family (Official Colored)"
     },
     {
       "ref": "9c414cc0-9e4e-412c-872c-eb8fe00b3e41",
-      "relation": "other"
+      "relation": "other",
+      "title": "SPY×FAMILY - Whether Asleep or Awake"
     },
     {
       "ref": "af0d84bf-9751-4412-9ae5-3d9e76691163",
-      "relation": "other"
+      "relation": "other",
+      "title": "Inu mo Family"
     },
     {
       "ref": "e45950fb-5e0f-4fd2-b1af-7380c7f8b735",
-      "relation": "other"
+      "relation": "other",
+      "title": "SPY×FAMILY: The Official Guide—Eyes Only"
     },
     {
       "ref": "f76a2f73-6f9c-4c23-85f1-4a59505615f4",
-      "relation": "other"
+      "relation": "other",
+      "title": "Spy x Family — Utatane Loid-san (Doujinshi)"
     }
   ],
   "extra": {
@@ -416,51 +428,87 @@
       "related": [
         {
           "id": "004ae1de-8a05-494b-b8ff-2f3e0ef4ea89",
-          "related": "doujinshi"
+          "related": "doujinshi",
+          "title": {
+            "en": "Spy x Family — trick or treat!! (Doujinshi)"
+          }
         },
         {
           "id": "0eaaecb5-8a8f-46f5-b7b3-293b7aeb9b49",
-          "related": "doujinshi"
+          "related": "doujinshi",
+          "title": {
+            "en": "Spy x Family - Spy x Sex (Doujinshi)"
+          }
         },
         {
           "id": "0ffc192d-fa0e-414e-a3c4-bc3eb9dd2d15",
-          "related": "doujinshi"
+          "related": "doujinshi",
+          "title": {
+            "ja-ro": "Sweet Peanuts"
+          }
         },
         {
           "id": "20879317-6acd-480a-8e54-86f160ef32c5",
-          "related": "doujinshi"
+          "related": "doujinshi",
+          "title": {
+            "en": "Spy x Family - Spy x Sex (Doujinshi) (Fan Colored)"
+          }
         },
         {
           "id": "326a6ed7-383b-44f7-ac76-5a607bdee11e",
-          "related": "doujinshi"
+          "related": "doujinshi",
+          "title": {
+            "en": "SPY x FAMILY - Sex Hypnosis Plan (Doujinshi)"
+          }
         },
         {
           "id": "41a0cb7f-3c25-4b40-89b9-ca68447c2ad3",
-          "related": "doujinshi"
+          "related": "doujinshi",
+          "title": {
+            "ja-ro": "Shishunki Bakuhatsu Damianya to Foojaa Fusai (Doujinshi)"
+          }
         },
         {
           "id": "6feb755d-34a4-4bd4-a642-652977db4552",
-          "related": "doujinshi"
+          "related": "doujinshi",
+          "title": {
+            "en": "Spy x Family - Anya and Damian (Doujinshi)"
+          }
         },
         {
           "id": "76eb5273-5869-4f5a-8b43-853f55efd6cd",
-          "related": "colored"
+          "related": "colored",
+          "title": {
+            "en": "Spy × Family (Official Colored)"
+          }
         },
         {
           "id": "9c414cc0-9e4e-412c-872c-eb8fe00b3e41",
-          "related": "doujinshi"
+          "related": "doujinshi",
+          "title": {
+            "en": "SPY×FAMILY - Whether Asleep or Awake"
+          }
         },
         {
           "id": "af0d84bf-9751-4412-9ae5-3d9e76691163",
-          "related": "doujinshi"
+          "related": "doujinshi",
+          "title": {
+            "en": "Inu mo Family"
+          }
         },
         {
           "id": "e45950fb-5e0f-4fd2-b1af-7380c7f8b735",
-          "related": "side_story"
+          "related": "side_story",
+          "title": {
+            "en": "SPY×FAMILY: The Official Guide—Eyes Only"
+          }
         },
         {
           "id": "f76a2f73-6f9c-4c23-85f1-4a59505615f4",
-          "related": "doujinshi"
+          "related": "doujinshi",
+          "title": {
+            "en": "Spy x Family — Utatane Loid-san (Doujinshi)"
+          }
         }
       ],
       "languages": [
@@ -479,9 +527,9 @@
         "kk",
         "de",
         "th",
+        "id",
         "uk",
         "hu",
-        "id",
         "lt",
         "hi",
         "ne"

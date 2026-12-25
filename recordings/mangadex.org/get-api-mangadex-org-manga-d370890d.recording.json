@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://api.mangadex.org/manga?limit=100&includes%5B%5D=author&includes%5B%5D=artist&includes%5B%5D=cover_art&ids%5B%5D=8a9d2ae3-e896-4308-8c65-21e5e037cbef&ids%5B%5D=c4b1cb49-46e9-405d-8b48-8104de22e659&ids%5B%5D=4141c5dc-c525-4df5-afd7-cc7d192a832f&ids%5B%5D=d6643b6b-5a2e-4f94-8f30-13d4f5e4299a&ids%5B%5D=b80ee683-85a7-48ab-b57a-c9a3316653fe&ids%5B%5D=a711f7e2-d42e-4026-a2ff-03657d5bc6d2&ids%5B%5D=6df29d13-2dab-4ca6-a0b5-74070abf3e1d&ids%5B%5D=78a664a7-2f4e-464b-b925-92984012f00c&ids%5B%5D=178d3cd8-4624-4afc-81b0-b2f260a1b28b&ids%5B%5D=6aca5618-378d-42a1-af2e-6f308890ab30&ids%5B%5D=11ac676c-15c1-48ec-a289-91f798826ac5&ids%5B%5D=84cb7ca0-78a8-4b7a-8a20-6fa9e67809d1&ids%5B%5D=19daf6ef-6d95-46e5-9e1a-f4e5b655902f&ids%5B%5D=b2aab7a6-59be-4270-b942-5d7965ebcb19&ids%5B%5D=dc22c201-a2a8-40aa-a23f-69852b0c8d0f&ids%5B%5D=f7b62193-bdfb-4953-a6c6-0bd1b9a872f9&ids%5B%5D=792e28fb-27be-425d-b92a-64e2d5474657&contentRating%5B%5D=safe&contentRating%5B%5D=suggestive&contentRating%5B%5D=erotica&contentRating%5B%5D=pornographic",
+    "headers": {
+      "user-agent": "<client>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://api.mangadex.org/manga?limit=100&includes%5B%5D=author&includes%5B%5D=artist&includes%5B%5D=cover_art&ids%5B%5D=8a9d2ae3-e896-4308-8c65-21e5e037cbef&ids%5B%5D=c4b1cb49-46e9-405d-8b48-8104de22e659&ids%5B%5D=4141c5dc-c525-4df5-afd7-cc7d192a832f&ids%5B%5D=d6643b6b-5a2e-4f94-8f30-13d4f5e4299a&ids%5B%5D=b80ee683-85a7-48ab-b57a-c9a3316653fe&ids%5B%5D=a711f7e2-d42e-4026-a2ff-03657d5bc6d2&ids%5B%5D=6df29d13-2dab-4ca6-a0b5-74070abf3e1d&ids%5B%5D=78a664a7-2f4e-464b-b925-92984012f00c&ids%5B%5D=178d3cd8-4624-4afc-81b0-b2f260a1b28b&ids%5B%5D=6aca5618-378d-42a1-af2e-6f308890ab30&ids%5B%5D=11ac676c-15c1-48ec-a289-91f798826ac5&ids%5B%5D=84cb7ca0-78a8-4b7a-8a20-6fa9e67809d1&ids%5B%5D=19daf6ef-6d95-46e5-9e1a-f4e5b655902f&ids%5B%5D=b2aab7a6-59be-4270-b942-5d7965ebcb19&ids%5B%5D=dc22c201-a2a8-40aa-a23f-69852b0c8d0f&ids%5B%5D=f7b62193-bdfb-4953-a6c6-0bd1b9a872f9&ids%5B%5D=792e28fb-27be-425d-b92a-64e2d5474657&contentRating%5B%5D=safe&contentRating%5B%5D=suggestive&contentRating%5B%5D=erotica&contentRating%5B%5D=pornographic",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "109201"
+    },
+    "body": "get-api-mangadex-org-manga-d370890d.json"
+  },
+  "at": "2026-12-25T12:05:11.799Z"
+}

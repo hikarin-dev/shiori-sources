@@ -1,0 +1,14 @@
+{
+  "call": "list",
+  "args": [
+    "followed-year",
+    null
+  ],
+  "asks": [
+    "page-site-get-c7f46612"
+  ],
+  "proves": [
+    "S3.1"
+  ],
+  "gives": "followed-year-1.answer.json"
+}

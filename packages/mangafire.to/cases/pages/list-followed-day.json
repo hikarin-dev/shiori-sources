@@ -1,0 +1,74 @@
+{
+  "address": "https://mangafire.to/",
+  "list": "followed-day",
+  "keep": [
+    "a[href*='/title/']"
+  ],
+  "within": "[data-home-section=follows]",
+  "gives": {
+    "open": null,
+    "pages": [],
+    "listed": [
+      {
+        "ref": "4vlzk",
+        "title": "A villain who gets pinned down and beaten until they run out of stamina.",
+        "cover": "https://s.mfcdn.nl/images/poster/f/7b/f7b271d4ab9906c2064c4a5352a5ecc2@300.webp"
+      },
+      {
+        "ref": "molyv",
+        "title": "The Retired Most Powerful Assassin Wants to Live Quietly on a Remote Island",
+        "cover": "https://s.mfcdn.nl/images/poster/a/c7/ac7c7325121135e046493d52a8ce22cc@300.webp"
+      },
+      {
+        "ref": "x8zoq",
+        "title": "A Villain Who Gets Pinned Down and Beaten Until They Run Out of Stamina",
+        "cover": "https://s.mfcdn.nl/images/poster/1/b8/1b8b7f42abf6d9fb900ec8bd40f88977@300.webp"
+      },
+      {
+        "ref": "8ypqy",
+        "title": "I Want to Stop Being a Holy Hero Who Came Back from the Dead, Make a Harem, and Just Thrust My Hips",
+        "cover": "https://s.mfcdn.nl/images/poster/a/df/adf7e402403d7fd23c0ffb2972ec1e8b@300.webp"
+      },
+      {
+        "ref": "9yrjx",
+        "title": "After Reincarnating as a Villain, Saving the World, and Being Betrayed and Banished, My Former Companions Somehow Came Chasing After Me With Yandere Eyes…",
+        "cover": "https://s.mfcdn.nl/images/poster/1/7d/17dcd20d2fce9997d86f2494ce030682@300.webp"
+      },
+      {
+        "ref": "lx243",
+        "title": "How the Banished, Unpopular Profession \"Color Master\" Repainted the World",
+        "cover": "https://s.mfcdn.nl/images/poster/d/60/d6061d6bef6e5f0de18b980dda2ce43d@300.webp"
+      },
+      {
+        "ref": "qv363",
+        "title": "The Story of How I Helped the Cutest Senior at University and Became Drinking Buddies",
+        "cover": "https://s.mfcdn.nl/images/poster/2/0f/20f375045bf73dafbc9bf7d74b3ff197@300.webp"
+      },
+      {
+        "ref": "0xxk9",
+        "title": "The Eldest Son of a Poor Family's Rise as the Wizard King",
+        "cover": "https://s.mfcdn.nl/images/poster/f/f9/ff9a628981a247fa7688b8e1d63c0c53@300.webp"
+      },
+      {
+        "ref": "mj40p",
+        "title": "Job Switch Log",
+        "cover": "https://s.mfcdn.nl/images/poster/b/f1/bf194202e3c33382e0cb59db82449776@300.webp"
+      },
+      {
+        "ref": "v8jwv",
+        "title": "A Former Pastor's Guide to Surviving Another World",
+        "cover": "https://s.mfcdn.nl/images/poster/c/f7/cf77c3b4d5e188ad538d571773927188@300.webp"
+      },
+      {
+        "ref": "pmq0q",
+        "title": "You Get Dumb When You're in Love",
+        "cover": "https://s.mfcdn.nl/images/poster/3/4a/34a604d663cff315c08c3aceb889ca4a@300.webp"
+      },
+      {
+        "ref": "zkwzm",
+        "title": "Chronicles of the Lazy Sovereign",
+        "cover": "https://s.mfcdn.nl/images/poster/8/9c/89ce115641eda13025e58b7700e41e89@300.webp"
+      }
+    ]
+  }
+}

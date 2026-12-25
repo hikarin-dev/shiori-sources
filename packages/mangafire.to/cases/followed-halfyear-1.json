@@ -1,0 +1,14 @@
+{
+  "call": "list",
+  "args": [
+    "followed-halfyear",
+    null
+  ],
+  "asks": [
+    "page-site-get-12f542ce"
+  ],
+  "proves": [
+    "S3.1"
+  ],
+  "gives": "followed-halfyear-1.answer.json"
+}

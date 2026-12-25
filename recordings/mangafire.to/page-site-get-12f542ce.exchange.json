@@ -1,0 +1,596 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/titles/top",
+      "params": {
+        "type": "follows",
+        "days": 180,
+        "limit": 30
+      }
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": [
+          {
+            "chapter_updated_at": 1797634800,
+            "content_rating": "safe",
+            "id": "ro8ro",
+            "latest_chapter": 176,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18@100.webp"
+            },
+            "rank": 3,
+            "rated_avg": 7.64,
+            "slug": "all-class-awakening-god-slayer",
+            "status": "releasing",
+            "title": "All-Class Awakening: God Slayer",
+            "type": "manhua",
+            "url": "/title/ro8ro-all-class-awakening-god-slayer",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798049641,
+            "content_rating": "safe",
+            "id": "pm666",
+            "latest_chapter": 51.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/3/75/375174b4510e0f9f4b34ebbb3910b177.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/3/75/375174b4510e0f9f4b34ebbb3910b177@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/3/75/375174b4510e0f9f4b34ebbb3910b177@100.webp"
+            },
+            "rank": 81,
+            "rated_avg": 9.52,
+            "slug": "haimiya-senpai-wa-kowakute-kawaii",
+            "status": "releasing",
+            "title": "Haimiya Is Scary Cute",
+            "type": "manga",
+            "url": "/title/pm666-haimiya-senpai-wa-kowakute-kawaii",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798002001,
+            "content_rating": "safe",
+            "id": "kxozr",
+            "latest_chapter": 165,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/0a/f0ac4b1091307c5a1f12dddf0fffb31a.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/0a/f0ac4b1091307c5a1f12dddf0fffb31a@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/0a/f0ac4b1091307c5a1f12dddf0fffb31a@100.webp"
+            },
+            "rank": 20,
+            "rated_avg": 7.78,
+            "slug": "god-level-assassin-im-the-shadow",
+            "status": "releasing",
+            "title": "God-Tier Assassin: I Am the Shadow",
+            "type": "manhua",
+            "url": "/title/kxozr-god-level-assassin-im-the-shadow",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797697814,
+            "content_rating": "safe",
+            "id": "yjvwx",
+            "latest_chapter": 42.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2@100.webp"
+            },
+            "rank": 45,
+            "rated_avg": 9.39,
+            "slug": "osoraku-kanojo-wa-ore-no-aniki-o-neratteru",
+            "status": "releasing",
+            "title": "She's Likely Aiming for My Older Brother",
+            "type": "manga",
+            "url": "/title/yjvwx-osoraku-kanojo-wa-ore-no-aniki-o-neratteru",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798070667,
+            "content_rating": "safe",
+            "id": "3xkqy",
+            "latest_chapter": 29,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/c9/4c9376245c95c71180729b529698e386.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/c9/4c9376245c95c71180729b529698e386@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/c9/4c9376245c95c71180729b529698e386@100.webp"
+            },
+            "rank": 269,
+            "rated_avg": 9.46,
+            "slug": "i-married-the-dragon-i-killed",
+            "status": "releasing",
+            "title": "I Married the Dragon I Killed",
+            "type": "manhwa",
+            "url": "/title/3xkqy-i-married-the-dragon-i-killed",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798131601,
+            "content_rating": "safe",
+            "id": "8232v",
+            "latest_chapter": 67,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/b3/fb3da27ae481fb72e374b91c7d7e1b90.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/b3/fb3da27ae481fb72e374b91c7d7e1b90@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/b3/fb3da27ae481fb72e374b91c7d7e1b90@100.webp"
+            },
+            "rank": 123,
+            "rated_avg": 9.36,
+            "slug": "the-patron-of-villains",
+            "status": "releasing",
+            "title": "The Patron of Villains",
+            "type": "manhwa",
+            "url": "/title/8232v-the-patron-of-villains",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1795608003,
+            "content_rating": "safe",
+            "id": "9yq2x",
+            "latest_chapter": 18.6,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/a4/4a4cb3b0b1ee6d036a201e5e360f1958.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/a4/4a4cb3b0b1ee6d036a201e5e360f1958@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/a4/4a4cb3b0b1ee6d036a201e5e360f1958@100.webp"
+            },
+            "rank": 1023,
+            "rated_avg": 9.51,
+            "slug": "shadow-slave",
+            "status": "releasing",
+            "title": "Shadow Slave",
+            "type": "manhwa",
+            "url": "/title/9yq2x-shadow-slave",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "safe",
+            "id": "30xr8",
+            "latest_chapter": 79,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/9/dd/9dd5c675614a61998e0bc882813d47e5.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/9/dd/9dd5c675614a61998e0bc882813d47e5@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/9/dd/9dd5c675614a61998e0bc882813d47e5@100.webp"
+            },
+            "rank": 150,
+            "rated_avg": 9.13,
+            "slug": "surviving-as-a-barbarian-in-a-fantasy-world",
+            "status": "releasing",
+            "title": "Barbarian's Adventure in a Fantasy World",
+            "type": "manhwa",
+            "url": "/title/30xr8-surviving-as-a-barbarian-in-a-fantasy-world",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798070667,
+            "content_rating": "safe",
+            "id": "qq38v",
+            "latest_chapter": 30,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/e6/1e6beda70f1476e41bbc97bd1d468ac3.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/e6/1e6beda70f1476e41bbc97bd1d468ac3@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/e6/1e6beda70f1476e41bbc97bd1d468ac3@100.webp"
+            },
+            "rank": 323,
+            "rated_avg": 9.15,
+            "slug": "30-years-have-passed-since-the-prologue",
+            "status": "releasing",
+            "title": "30 Years Since the Prologue",
+            "type": "manhwa",
+            "url": "/title/qq38v-30-years-have-passed-since-the-prologue",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1797714001,
+            "content_rating": "safe",
+            "id": "rrq2p",
+            "latest_chapter": 24,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/ff/fff7fe27ea9f706e82341c4b001e2d26.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/ff/fff7fe27ea9f706e82341c4b001e2d26@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/ff/fff7fe27ea9f706e82341c4b001e2d26@100.webp"
+            },
+            "rank": 389,
+            "rated_avg": 9.49,
+            "slug": "heros-ballad",
+            "status": "releasing",
+            "title": "The Warrior's Ballad",
+            "type": "manhwa",
+            "url": "/title/rrq2p-heros-ballad",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798012801,
+            "content_rating": "suggestive",
+            "id": "703y6",
+            "latest_chapter": 140,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/70/670c064ce7b02d1ce532f50b8a3b8999.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/70/670c064ce7b02d1ce532f50b8a3b8999@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/70/670c064ce7b02d1ce532f50b8a3b8999@100.webp"
+            },
+            "rank": 183,
+            "rated_avg": 7.86,
+            "slug": "perfect-life-system-double-cash-for-her-favor",
+            "status": "releasing",
+            "title": "Perfect Life System: Double Cash for Her Favor",
+            "type": "manhua",
+            "url": "/title/703y6-perfect-life-system-double-cash-for-her-favor",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797606001,
+            "content_rating": "suggestive",
+            "id": "vqq1v",
+            "latest_chapter": 50,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/6d/a6d95df6e64260d0a04ab8907362ad12.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/6d/a6d95df6e64260d0a04ab8907362ad12@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/6d/a6d95df6e64260d0a04ab8907362ad12@100.webp"
+            },
+            "rank": 59,
+            "rated_avg": 8.9,
+            "slug": "living-together-with-the-queen-from-my-high-school-days-who-was-arrogant-surprisingly-isnt-that-uncomfortable",
+            "status": "releasing",
+            "title": "Living Together with the Queen from My High School Days Who was Arrogant, Surprisingly Isn't That Uncomfortable",
+            "type": "manga",
+            "url": "/title/vqq1v-living-together-with-the-queen-from-my-high-school-days-who-was-arrogant-surprisingly-isnt-that-uncomfortable",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1796515387,
+            "content_rating": "safe",
+            "id": "ro01n",
+            "latest_chapter": 59,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/7f/d7fc540262c3dd5d5e8986a6b5c53aea.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/7f/d7fc540262c3dd5d5e8986a6b5c53aea@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/7f/d7fc540262c3dd5d5e8986a6b5c53aea@100.webp"
+            },
+            "rank": 153,
+            "rated_avg": 9.41,
+            "slug": "the-glutton-devourer-of-kings",
+            "status": "releasing",
+            "title": "The Glutton: Devourer of Kings",
+            "type": "manhua",
+            "url": "/title/ro01n-the-glutton-devourer-of-kings",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798070596,
+            "content_rating": "safe",
+            "id": "j20vy",
+            "latest_chapter": 73,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/20/7200ef274913c2dfc54ba0c24c45f243.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/20/7200ef274913c2dfc54ba0c24c45f243@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/20/7200ef274913c2dfc54ba0c24c45f243@100.webp"
+            },
+            "rank": 42,
+            "rated_avg": 8.93,
+            "slug": "how-to-survive-as-a-wandering-knight",
+            "status": "finished",
+            "title": "The Wandering Knight's Survival Manual",
+            "type": "manhwa",
+            "url": "/title/j20vy-how-to-survive-as-a-wandering-knight",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797793201,
+            "content_rating": "safe",
+            "id": "1731m",
+            "latest_chapter": 143,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/6f/76f207f311c1cbc4e92752dfb6f075eb.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/6f/76f207f311c1cbc4e92752dfb6f075eb@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/6f/76f207f311c1cbc4e92752dfb6f075eb@100.webp"
+            },
+            "rank": 106,
+            "rated_avg": 6.33,
+            "slug": "i-became-a-genius-at-the-academy-in-a-world-where-magic-reigns-supreme",
+            "status": "releasing",
+            "title": "I Became a Genius at the Academy in a World Where Magic Reigns Supreme",
+            "type": "manhua",
+            "url": "/title/1731m-i-became-a-genius-at-the-academy-in-a-world-where-magic-reigns-supreme",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797984197,
+            "content_rating": "safe",
+            "id": "304l2",
+            "latest_chapter": 67,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/70/670ea75d5984c9c896b4f1212039e979.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/70/670ea75d5984c9c896b4f1212039e979@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/70/670ea75d5984c9c896b4f1212039e979@100.webp"
+            },
+            "rank": 164,
+            "rated_avg": 9.35,
+            "slug": "became-the-lout-first-prince",
+            "status": "releasing",
+            "title": "Became the Lout First Prince",
+            "type": "manhwa",
+            "url": "/title/304l2-became-the-lout-first-prince",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798102800,
+            "content_rating": "safe",
+            "id": "nkkw8",
+            "latest_chapter": 179,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/e1/1e14707823875ebbfe8b26efee300109.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/e1/1e14707823875ebbfe8b26efee300109@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/e1/1e14707823875ebbfe8b26efee300109@100.webp"
+            },
+            "rank": 192,
+            "rated_avg": 6.88,
+            "slug": "the-summoner-apocalypse-rewinds",
+            "status": "releasing",
+            "title": "The Summoner: Apocalypse Rewinds",
+            "type": "manhua",
+            "url": "/title/nkkw8-the-summoner-apocalypse-rewinds",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798070668,
+            "content_rating": "safe",
+            "id": "km056",
+            "latest_chapter": 48,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/38/538329b4716f90f899cc3c7e95139e64.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/38/538329b4716f90f899cc3c7e95139e64@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/38/538329b4716f90f899cc3c7e95139e64@100.webp"
+            },
+            "rank": 97,
+            "rated_avg": 8.62,
+            "slug": "rebirth-monarch-of-the-dead",
+            "status": "releasing",
+            "title": "Rebirth: Monarch of the Dead",
+            "type": "manhua",
+            "url": "/title/km056-rebirth-monarch-of-the-dead",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1797768000,
+            "content_rating": "safe",
+            "id": "mj46z",
+            "latest_chapter": 69,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/8b/58ba4e7ffba2c002102739f082e76d3c.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/8b/58ba4e7ffba2c002102739f082e76d3c@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/8b/58ba4e7ffba2c002102739f082e76d3c@100.webp"
+            },
+            "rank": 252,
+            "rated_avg": 9.63,
+            "slug": "fog-land",
+            "status": "releasing",
+            "title": "Fog Land",
+            "type": "manhwa",
+            "url": "/title/mj46z-fog-land",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797724974,
+            "content_rating": "safe",
+            "id": "0m2x5",
+            "latest_chapter": 76,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27@100.webp"
+            },
+            "rank": 65,
+            "rated_avg": 9.14,
+            "slug": "the-villains-survival-route",
+            "status": "releasing",
+            "title": "The Villain's Survival Route",
+            "type": "manhwa",
+            "url": "/title/0m2x5-the-villains-survival-route",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798070669,
+            "content_rating": "safe",
+            "id": "oq534",
+            "latest_chapter": 19,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/b7/6b75bc3a0df62e21387ebbebf375362d.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/b7/6b75bc3a0df62e21387ebbebf375362d@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/b7/6b75bc3a0df62e21387ebbebf375362d@100.webp"
+            },
+            "rank": 742,
+            "rated_avg": 9.19,
+            "slug": "copy-skills-with-affinity",
+            "status": "releasing",
+            "title": "Copying Skills with Affinity!",
+            "type": "manhwa",
+            "url": "/title/oq534-copy-skills-with-affinity",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1796124155,
+            "content_rating": "safe",
+            "id": "z5nmw",
+            "latest_chapter": 35,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/5c/05c29348c992183452dc4f12b5512cb2.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/5c/05c29348c992183452dc4f12b5512cb2@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/5c/05c29348c992183452dc4f12b5512cb2@100.webp"
+            },
+            "rank": 759,
+            "rated_avg": 9.75,
+            "slug": "the-painter-who-draws-dungeons",
+            "status": "on_hiatus",
+            "title": "The Painter Who Draws Dungeons",
+            "type": "manhwa",
+            "url": "/title/z5nmw-the-painter-who-draws-dungeons",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1797700212,
+            "content_rating": "safe",
+            "id": "pm59x",
+            "latest_chapter": 42,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/35/c35ee6d6417bca38601a174de5f84c93.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/35/c35ee6d6417bca38601a174de5f84c93@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/35/c35ee6d6417bca38601a174de5f84c93@100.webp"
+            },
+            "rank": 308,
+            "rated_avg": 9.51,
+            "slug": "youre-the-only-one-i-can-see",
+            "status": "releasing",
+            "title": "You're the Only One I Can See",
+            "type": "manhwa",
+            "url": "/title/pm59x-youre-the-only-one-i-can-see",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798070599,
+            "content_rating": "safe",
+            "id": "mj5qp",
+            "latest_chapter": 48,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/4a/c4aa03bede93faea8ac6abe05e28f187.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/4a/c4aa03bede93faea8ac6abe05e28f187@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/4a/c4aa03bede93faea8ac6abe05e28f187@100.webp"
+            },
+            "rank": 178,
+            "rated_avg": 9.48,
+            "slug": "the-shepherd-wizard",
+            "status": "releasing",
+            "title": "The Shepherd Wizard",
+            "type": "manhwa",
+            "url": "/title/mj5qp-the-shepherd-wizard",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1797537320,
+            "content_rating": "safe",
+            "id": "20jx4",
+            "latest_chapter": 61,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/9d/a9d9f07c689cf0bd152525b9b560d973.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/9d/a9d9f07c689cf0bd152525b9b560d973@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/9d/a9d9f07c689cf0bd152525b9b560d973@100.webp"
+            },
+            "rank": 187,
+            "rated_avg": 9.32,
+            "slug": "too-many-heroes-for-the-demon-lord",
+            "status": "releasing",
+            "title": "The Demon King Overrun by Heroes",
+            "type": "manhwa",
+            "url": "/title/20jx4-too-many-heroes-for-the-demon-lord",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798070667,
+            "content_rating": "safe",
+            "id": "4xlxo",
+            "latest_chapter": 28,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/f0/ff016f4cb05b73d6aa0a34b163519634.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/f0/ff016f4cb05b73d6aa0a34b163519634@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/f0/ff016f4cb05b73d6aa0a34b163519634@100.webp"
+            },
+            "rank": 533,
+            "rated_avg": 9.62,
+            "slug": "chronicles-of-the-demon-slaying-cultivator",
+            "status": "releasing",
+            "title": "Until No Demon Remains",
+            "type": "manhwa",
+            "url": "/title/4xlxo-chronicles-of-the-demon-slaying-cultivator",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798138801,
+            "content_rating": "safe",
+            "id": "pmq0q",
+            "latest_chapter": 37,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/3/4a/34a604d663cff315c08c3aceb889ca4a.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/3/4a/34a604d663cff315c08c3aceb889ca4a@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/3/4a/34a604d663cff315c08c3aceb889ca4a@100.webp"
+            },
+            "rank": 160,
+            "rated_avg": 9.79,
+            "slug": "you-become-dumb-if-you-like-someone",
+            "status": "releasing",
+            "title": "You Get Dumb When You're in Love",
+            "type": "manhwa",
+            "url": "/title/pmq0q-you-become-dumb-if-you-like-someone",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1797951601,
+            "content_rating": "safe",
+            "id": "0m1q9",
+            "latest_chapter": 102,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/61/c610c0f501894cf5e1e07f043ecc8dd1.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/61/c610c0f501894cf5e1e07f043ecc8dd1@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/61/c610c0f501894cf5e1e07f043ecc8dd1@100.webp"
+            },
+            "rank": 35,
+            "rated_avg": 8.6,
+            "slug": "the-apocalypse-level-death-knight-returns",
+            "status": "releasing",
+            "title": "The Apocalypse-Level Death Knight Returns",
+            "type": "manhwa",
+            "url": "/title/0m1q9-the-apocalypse-level-death-knight-returns",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798070602,
+            "content_rating": "safe",
+            "id": "5wn7q",
+            "latest_chapter": 40,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/e/f9/ef96ff746587805723a6ec565bf239a9.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/e/f9/ef96ff746587805723a6ec565bf239a9@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/e/f9/ef96ff746587805723a6ec565bf239a9@100.webp"
+            },
+            "rank": 335,
+            "rated_avg": 9.35,
+            "slug": "i-became-a-married-man-in-another-world",
+            "status": "releasing",
+            "title": "The Otherworldly Family Man",
+            "type": "manhwa",
+            "url": "/title/5wn7q-i-became-a-married-man-in-another-world",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1795964402,
+            "content_rating": "safe",
+            "id": "17rwq",
+            "latest_chapter": 77,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/1e/01ec263be727f964929c76fe8da74ff4.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/1e/01ec263be727f964929c76fe8da74ff4@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/1e/01ec263be727f964929c76fe8da74ff4@100.webp"
+            },
+            "rank": 368,
+            "rated_avg": 8.22,
+            "slug": "the-unorthodox-genius-of-the-house-of-darkness",
+            "status": "on_hiatus",
+            "title": "The Unorthodox Genius of the House of Darkness",
+            "type": "manhwa",
+            "url": "/title/17rwq-the-unorthodox-genius-of-the-house-of-darkness",
+            "year": 2025
+          }
+        ]
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-25T12:11:59.065Z"
+}

@@ -1,0 +1,14 @@
+{
+  "call": "list",
+  "args": [
+    "popular-month",
+    null
+  ],
+  "asks": [
+    "get-koakuma-moe-api-v1-galleries-50de5c21"
+  ],
+  "proves": [
+    "S3.1"
+  ],
+  "gives": "whole-popular-month.answer.json"
+}

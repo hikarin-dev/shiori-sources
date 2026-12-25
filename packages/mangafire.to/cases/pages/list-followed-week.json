@@ -1,0 +1,78 @@
+{
+  "address": "https://mangafire.to/",
+  "list": "followed-week",
+  "press": [
+    "Timeframe: Today",
+    "Last 7 days"
+  ],
+  "keep": [
+    "a[href*='/title/']"
+  ],
+  "within": "[data-home-section=follows]",
+  "gives": {
+    "open": null,
+    "pages": [],
+    "listed": [
+      {
+        "ref": "v8jwv",
+        "title": "A Former Pastor's Guide to Surviving Another World",
+        "cover": "https://s.mfcdn.nl/images/poster/c/f7/cf77c3b4d5e188ad538d571773927188@300.webp"
+      },
+      {
+        "ref": "molyv",
+        "title": "The Retired Most Powerful Assassin Wants to Live Quietly on a Remote Island",
+        "cover": "https://s.mfcdn.nl/images/poster/a/c7/ac7c7325121135e046493d52a8ce22cc@300.webp"
+      },
+      {
+        "ref": "4vlzk",
+        "title": "A villain who gets pinned down and beaten until they run out of stamina.",
+        "cover": "https://s.mfcdn.nl/images/poster/f/7b/f7b271d4ab9906c2064c4a5352a5ecc2@300.webp"
+      },
+      {
+        "ref": "x8lvz",
+        "title": "Surviving the Northern Front with Gukbap",
+        "cover": "https://s.mfcdn.nl/images/poster/d/2f/d2f4451b6606c6dbc2d762a6b30c1e41@300.webp"
+      },
+      {
+        "ref": "mj40p",
+        "title": "Job Switch Log",
+        "cover": "https://s.mfcdn.nl/images/poster/b/f1/bf194202e3c33382e0cb59db82449776@300.webp"
+      },
+      {
+        "ref": "yj60x",
+        "title": "A Stepmom's Love Can't Replace the Real Mom's!",
+        "cover": "https://s.mfcdn.nl/images/poster/a/af/aaf641db9dc7a6b7c896c643222591a8@300.webp"
+      },
+      {
+        "ref": "5vyrj",
+        "title": "The Strongest Outcast Spatial Mage Just Wants a Quiet Slow Life With His Wife",
+        "cover": "https://s.mfcdn.nl/images/poster/a/fd/afd580e96d13930da84e1bd901fd4f45@300.webp"
+      },
+      {
+        "ref": "v8jo6",
+        "title": "Thrown Into Murim With an Instant-Kill Skill",
+        "cover": "https://s.mfcdn.nl/images/poster/9/c1/9c161f03e172818a4c3299285614ba67@300.webp"
+      },
+      {
+        "ref": "vqq1v",
+        "title": "Living Together with the Queen from My High School Days Who was Arrogant, Surprisingly Isn't That Uncomfortable",
+        "cover": "https://s.mfcdn.nl/images/poster/a/6d/a6d95df6e64260d0a04ab8907362ad12@300.webp"
+      },
+      {
+        "ref": "418lo",
+        "title": "Infinite Evolution Starting from Zero",
+        "cover": "https://s.mfcdn.nl/images/poster/a/1c/a1cabad5610b82b7b954556915b31072@300.webp"
+      },
+      {
+        "ref": "8ypqy",
+        "title": "I Want to Stop Being a Holy Hero Who Came Back from the Dead, Make a Harem, and Just Thrust My Hips",
+        "cover": "https://s.mfcdn.nl/images/poster/a/df/adf7e402403d7fd23c0ffb2972ec1e8b@300.webp"
+      },
+      {
+        "ref": "yjvwx",
+        "title": "She's Likely Aiming for My Older Brother",
+        "cover": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2@300.webp"
+      }
+    ]
+  }
+}

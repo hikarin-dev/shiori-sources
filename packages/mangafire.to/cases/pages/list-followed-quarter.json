@@ -1,0 +1,78 @@
+{
+  "address": "https://mangafire.to/",
+  "list": "followed-quarter",
+  "press": [
+    "Timeframe: Today",
+    "Last 3 months"
+  ],
+  "keep": [
+    "a[href*='/title/']"
+  ],
+  "within": "[data-home-section=follows]",
+  "gives": {
+    "open": null,
+    "pages": [],
+    "listed": [
+      {
+        "ref": "ro8ro",
+        "title": "All-Class Awakening: God Slayer",
+        "cover": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18@300.webp"
+      },
+      {
+        "ref": "oq534",
+        "title": "Copying Skills with Affinity!",
+        "cover": "https://s.mfcdn.nl/images/poster/6/b7/6b75bc3a0df62e21387ebbebf375362d@300.webp"
+      },
+      {
+        "ref": "rrq2p",
+        "title": "The Warrior's Ballad",
+        "cover": "https://s.mfcdn.nl/images/poster/f/ff/fff7fe27ea9f706e82341c4b001e2d26@300.webp"
+      },
+      {
+        "ref": "vqq1v",
+        "title": "Living Together with the Queen from My High School Days Who was Arrogant, Surprisingly Isn't That Uncomfortable",
+        "cover": "https://s.mfcdn.nl/images/poster/a/6d/a6d95df6e64260d0a04ab8907362ad12@300.webp"
+      },
+      {
+        "ref": "pm666",
+        "title": "Haimiya Is Scary Cute",
+        "cover": "https://s.mfcdn.nl/images/poster/3/75/375174b4510e0f9f4b34ebbb3910b177@300.webp"
+      },
+      {
+        "ref": "7x8y6",
+        "title": "The Crazy Villain Regains His Sanity",
+        "cover": "https://s.mfcdn.nl/images/poster/c/53/c5377e603514fea482b91493bf9af252@300.webp"
+      },
+      {
+        "ref": "j20vy",
+        "title": "The Wandering Knight's Survival Manual",
+        "cover": "https://s.mfcdn.nl/images/poster/7/20/7200ef274913c2dfc54ba0c24c45f243@300.webp"
+      },
+      {
+        "ref": "n95wn",
+        "title": "My Girlfriend Returned as a Dragon",
+        "cover": "https://s.mfcdn.nl/images/poster/1/c8/1c84ab3cfb58b4a7732e412110284aa2@300.webp"
+      },
+      {
+        "ref": "yjvwx",
+        "title": "She's Likely Aiming for My Older Brother",
+        "cover": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2@300.webp"
+      },
+      {
+        "ref": "8232v",
+        "title": "The Patron of Villains",
+        "cover": "https://s.mfcdn.nl/images/poster/f/b3/fb3da27ae481fb72e374b91c7d7e1b90@300.webp"
+      },
+      {
+        "ref": "6xo79",
+        "title": "The Discarded Former Knight Commander Is Taken in by a Single Mother",
+        "cover": "https://s.mfcdn.nl/images/poster/2/ce/2cefacbf4db6d714a9ac03053bc5928e@300.webp"
+      },
+      {
+        "ref": "kxozr",
+        "title": "God-Tier Assassin: I Am the Shadow",
+        "cover": "https://s.mfcdn.nl/images/poster/f/0a/f0ac4b1091307c5a1f12dddf0fffb31a@300.webp"
+      }
+    ]
+  }
+}

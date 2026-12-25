@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://api.mangadex.org/manga?limit=32&offset=0&includes%5B%5D=author&includes%5B%5D=artist&includes%5B%5D=cover_art&title=vampire&includedTags%5B%5D=d7d1730f-6eb0-4ba6-9437-602cac38664c&excludedTags%5B%5D=b29d6a3d-1569-4e7a-8caf-7557bc92cd5d&excludedTags%5B%5D=97893a4c-12af-4dac-b6be-0dffb353568e&availableTranslatedLanguage%5B%5D=fr&contentRating%5B%5D=safe&contentRating%5B%5D=suggestive&contentRating%5B%5D=erotica&contentRating%5B%5D=pornographic",
+    "headers": {
+      "user-agent": "<client>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://api.mangadex.org/manga?limit=32&offset=0&includes%5B%5D=author&includes%5B%5D=artist&includes%5B%5D=cover_art&title=vampire&includedTags%5B%5D=d7d1730f-6eb0-4ba6-9437-602cac38664c&excludedTags%5B%5D=b29d6a3d-1569-4e7a-8caf-7557bc92cd5d&excludedTags%5B%5D=97893a4c-12af-4dac-b6be-0dffb353568e&availableTranslatedLanguage%5B%5D=fr&contentRating%5B%5D=safe&contentRating%5B%5D=suggestive&contentRating%5B%5D=erotica&contentRating%5B%5D=pornographic",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "136663"
+    },
+    "body": "get-api-mangadex-org-manga-b0259138.json"
+  },
+  "at": "2026-12-25T12:05:18.052Z"
+}

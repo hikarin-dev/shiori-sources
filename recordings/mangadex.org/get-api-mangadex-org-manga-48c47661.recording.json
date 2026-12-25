@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://api.mangadex.org/manga?limit=32&offset=0&includes%5B%5D=author&includes%5B%5D=artist&includes%5B%5D=cover_art&authors%5B%5D=832a0f92-2cf4-4131-ac38-9c5c69d3f388&order%5Brating%5D=desc&contentRating%5B%5D=safe&contentRating%5B%5D=suggestive&contentRating%5B%5D=erotica&contentRating%5B%5D=pornographic",
+    "headers": {
+      "user-agent": "<client>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://api.mangadex.org/manga?limit=32&offset=0&includes%5B%5D=author&includes%5B%5D=artist&includes%5B%5D=cover_art&authors%5B%5D=832a0f92-2cf4-4131-ac38-9c5c69d3f388&order%5Brating%5D=desc&contentRating%5B%5D=safe&contentRating%5B%5D=suggestive&contentRating%5B%5D=erotica&contentRating%5B%5D=pornographic",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "62887"
+    },
+    "body": "get-api-mangadex-org-manga-48c47661.json"
+  },
+  "at": "2026-12-25T12:05:24.934Z"
+}

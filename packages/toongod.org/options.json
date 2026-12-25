@@ -57,13 +57,16 @@
     "Webtoons: Rating": "rated",
     "Webtoons: A-Z": "title",
     "Completed": {
-      "left": "the `status` filter's Completed, which every list takes"
+      "left": "the `status` filter's Completed, which every list takes",
+      "because": "filter"
     },
     "18+ Filter": {
-      "left": "the `content` filter, which every list takes"
+      "left": "the `content` filter, which every list takes",
+      "because": "filter"
     },
     "Bookmark, History": {
-      "left": "a member's own lists: no source has a person's own list yet"
+      "left": "a member's own lists: no source has a person's own list yet",
+      "because": "own"
     }
   },
   "words": {

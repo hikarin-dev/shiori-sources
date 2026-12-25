@@ -1,0 +1,1074 @@
+{
+  "items": [
+    {
+      "ref": "3e11f43e-3d91-47c8-a2ad-e2f23d36ad4c",
+      "title": {
+        "en": "Mimi"
+      },
+      "description": {
+        "en": "Her name is Mimi, she's a completely normal and well adjusted human being.\nThis is her story.",
+        "es": "Su nombre es Mimi, y es una persona completamente normal y equilibrada.\nEsta es su historia.",
+        "fr": "Elle s'appelle Mimi, c'est une personne tout à fait normale et équilibrée.\n\nVoici son histoire.",
+        "tr": "Bu kızıl gözlü kızımızın ismi Mimi. O, tamamen normal bir insan.\nVe bu seriyse onun günlük hayatında yaşadığı olayların karikatürü.",
+        "es-419": "Su nombre es Mimi, y es una persona completamente normal y equilibrada.\nEsta es su historia.",
+        "pt-BR": "O nome dela é Mimi, ela é um ser humano completamente normal e bem ajustado.\nEsta é a história dela."
+      },
+      "cover": "https://uploads.mangadex.org/covers/3e11f43e-3d91-47c8-a2ad-e2f23d36ad4c/81904858-24a3-456c-bd03-29eba093645b.png",
+      "people": [
+        {
+          "name": "Nhim",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "theme",
+          "name": "animals"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "format",
+          "name": "self-published"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        }
+      ],
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "original": "en",
+      "languages": [
+        "pt-BR",
+        "en",
+        "fr",
+        "tr",
+        "vi",
+        "sl",
+        "es-419",
+        "ru",
+        "id",
+        "fil",
+        "pl"
+      ],
+      "links": [
+        {
+          "site": "Kitsu",
+          "id": "mimi",
+          "url": "https://kitsu.app/manga/mimi"
+        },
+        {
+          "site": "Original",
+          "url": "https://twitter.com/Nhim_Art"
+        },
+        {
+          "site": "Official English",
+          "url": "https://vastmanga.com/mimi-volume-1/"
+        }
+      ]
+    },
+    {
+      "ref": "d7e6e960-35aa-4748-9d0a-249c552ed505",
+      "title": {
+        "en": "This Bug Won't Leave Me Alone!",
+        "pt-BR": "Esse inseto não me deixa em paz!",
+        "tr": "Bu Böcek Beni Rahat Bırakmıyor!"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Mayu the Bug"
+        },
+        {
+          "lang": "tr",
+          "text": "Böcek Mayu"
+        }
+      ],
+      "description": {
+        "en": "A daily life with an eccentric bug",
+        "tr": "Eksantrik bir böcekle günlük yaşam",
+        "pt-BR": "O dia a dia com um inseto excêntrico"
+      },
+      "cover": "https://uploads.mangadex.org/covers/d7e6e960-35aa-4748-9d0a-249c552ed505/a7e531be-56fc-4165-8032-e168c2875734.png",
+      "people": [
+        {
+          "name": "NeitheYAGI",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "format",
+          "name": "self-published"
+        },
+        {
+          "kind": "format",
+          "name": "4-koma"
+        },
+        {
+          "kind": "theme",
+          "name": "monster girls"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        }
+      ],
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "en",
+      "languages": [
+        "pt-BR",
+        "en",
+        "tr",
+        "es-419",
+        "fr"
+      ],
+      "links": [
+        {
+          "site": "Official English",
+          "url": "https://x.com/NeitheYAGI"
+        }
+      ],
+      "related": [
+        {
+          "ref": "256cfa77-3698-4f5b-8ff0-5eb39cd6bd6c",
+          "relation": "other"
+        },
+        {
+          "ref": "6a8a10f6-b56e-47b4-8a36-951bec3900f0",
+          "relation": "prequel"
+        },
+        {
+          "ref": "ba374563-1fff-49dd-80b3-24904d1922ce",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "d0fef7be-d7e7-4b1d-a30f-23702599bd05",
+      "title": {
+        "en": "Scarlet Star",
+        "id": "Bintang Scarlet",
+        "es": "Estrella Escarlata",
+        "es-419": "Estrella Escarlata"
+      },
+      "description": {
+        "en": "In New Pantheon City, monstrous \"Voids\" have plagued the people for over 500 years.\n\nHowever, they are not without their protectors - Immortal Magical guardians are also there to fight back against them.\n\nLiving in New Pantheon City is Mars Hino - a troubled outcast. Because of his reputation, vulgar personality, and lack of social finesse, he has found himself entering high school alone. That is before he meets the hero of the Blunbell district, the magical girl Scarlet Star - who chooses him for a higher duty",
+        "id": "Di Kota New Pantheon, makhluk mengerikan bernama “Void” telah menghantui penduduknya selama lebih dari 500 tahun.\n\nNamun, mereka tidak sepenuhnya tanpa pelindung — para penjaga magis abadi juga hadir untuk melawan ancaman tersebut.\n\nTinggal di Kota New Pantheon adalah Mars Hino — seorang penyendiri bermasalah. Karena reputasinya, kepribadiannya yang kasar, serta kurangnya kecakapan sosial, ia harus memasuki masa SMA sendirian. Namun semuanya berubah sebelum itu, ketika ia bertemu dengan pahlawan Distrik Blunbell, gadis penyihir Scarlet Star — yang memilihnya untuk menjalankan tugas yang lebih besar."
+      },
+      "cover": "https://uploads.mangadex.org/covers/d0fef7be-d7e7-4b1d-a30f-23702599bd05/ce88b8ea-62fb-4c87-9176-6cd40a1fb3a2.jpg",
+      "people": [
+        {
+          "name": "Kimjdav",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "genderswap"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "superhero"
+        },
+        {
+          "kind": "genre",
+          "name": "magical girls"
+        },
+        {
+          "kind": "format",
+          "name": "self-published"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        }
+      ],
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "original": "en",
+      "languages": [
+        "es",
+        "en",
+        "pt-BR",
+        "id"
+      ],
+      "links": [
+        {
+          "site": "Official English",
+          "url": "https://Scarletstar.Net"
+        }
+      ]
+    },
+    {
+      "ref": "90cd8120-74d4-4146-8751-8c0849d1667f",
+      "title": {
+        "en": "KANOIN: My Incubus (Girl)Friend",
+        "ja": "かのじょはインキュバス"
+      },
+      "description": {
+        "en": "This is a love story between a man and an incubus."
+      },
+      "cover": "https://uploads.mangadex.org/covers/90cd8120-74d4-4146-8751-8c0849d1667f/2003704a-df94-47de-abc7-64f352d6cd23.jpg",
+      "people": [
+        {
+          "name": "Jiisuri",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "boys' love"
+        },
+        {
+          "kind": "format",
+          "name": "self-published"
+        },
+        {
+          "kind": "theme",
+          "name": "crossdressing"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "monster girls"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        }
+      ],
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "original": "en",
+      "languages": [
+        "en"
+      ],
+      "links": [
+        {
+          "site": "Official English",
+          "url": "https://namicomi.com/t/LfAz5JU6?utm_source=md"
+        }
+      ]
+    },
+    {
+      "ref": "0a857679-768f-4fe7-9026-790a01f03bee",
+      "title": {
+        "en": "What Makes Purple?",
+        "fr": "Qu'est-ce qui fait violet?"
+      },
+      "description": {
+        "en": "A romance about two stubborn people that like each other."
+      },
+      "cover": "https://uploads.mangadex.org/covers/0a857679-768f-4fe7-9026-790a01f03bee/a559ab40-c79e-4562-bf7f-07a2b367e87c.jpg",
+      "people": [
+        {
+          "name": "Kirbee",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "format",
+          "name": "self-published"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        }
+      ],
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "original": "en",
+      "languages": [
+        "en",
+        "fr",
+        "es-419"
+      ],
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "Official English",
+          "url": "https://namicomi.com/t/9mBJV8t3?utm_source=md"
+        }
+      ]
+    },
+    {
+      "ref": "b802b061-8166-42d0-b2e2-7679c121cfb3",
+      "title": {
+        "en": "Ann's Forbidden Memories",
+        "pt-BR": "As Memórias Proibidas de Ann",
+        "de": "Anns verbotene Erinnerungen",
+        "fr": "Les souvenirs interdits d'Anne",
+        "it": "I Ricordi Proibiti di Ann",
+        "ja": "アンの封じられた思い出",
+        "ko": "앤의 금지된 기억들",
+        "es-419": "Los recuerdos prohibidos de Ann",
+        "zh-Hant": "安的禁忌記憶",
+        "ja-Latn": "Ann no Fuujirareta Omoide"
+      },
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "アン禁じられた想い出"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Ann Kinjirareta Omoide"
+        }
+      ],
+      "description": {
+        "de": "In einem kleinen Dort, das unter Hungersnot leidet, versucht ein junges, lebensfrohes Mädchen namens Ann alles, um die Herausforderungen, die ihr das Leben in den Weg stellt, zu meistern.",
+        "en": "In a small village that suffers from famine, a young girl full of life named Ann does her best to face the challenges life throws at her.\n\nYou can find chapter previews and sketches on the author's Twitter.",
+        "fr": "Dans un petit village ravagé par la famine, une petite fille pleine de vie nommée Anne fait tout son possible relever les défis que la vie lui réserve.",
+        "it": "In un piccolo villaggio colpito da una carestia, una ragazzina piena di energie di nome Ann affronta le sfide della vita come meglio può.",
+        "ja": "飢饉に苦しむ小さな村で暮らす元気な少女、アンが自分に降りかかる試練に立ち向かっていく。",
+        "ko": "기근에 시달리는 작은 마을에서 살아가는 활발한 소녀 앤. 삶이 부여한 갖은 고난에 맞서 최선을 다하는 앤의 인생은 과연 어떻게 전개될까요?",
+        "es-419": "En una aldea pequeña que sufre de hambruna, una joven chica llamada Ann hace su mejor esfuerzo para enfrentarse a los desafíos de la vida.",
+        "pt-BR": "Em uma pequena vila que sofre com a escassez de comida, uma jovem cheia de vida chamada Ann dá seu melhor para enfrentar os desafios de sua vida.",
+        "zh-Hant": "在一個飽受飢荒的小村莊裡，充滿活力的小女孩安竭盡所能面對生活帶給她的挑戰。"
+      },
+      "cover": "https://uploads.mangadex.org/covers/b802b061-8166-42d0-b2e2-7679c121cfb3/8304e702-38cc-49d8-a844-d75b552ee779.png",
+      "people": [
+        {
+          "name": "Pokoro",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "loli"
+        },
+        {
+          "kind": "genre",
+          "name": "historical"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "survival"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "format",
+          "name": "self-published"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        }
+      ],
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "original": "en",
+      "languages": [
+        "zh-Hant",
+        "ko",
+        "es-419",
+        "en",
+        "it",
+        "ja",
+        "pt-BR",
+        "de",
+        "fr"
+      ],
+      "links": [
+        {
+          "site": "Official English",
+          "url": "https://namicomi.com/t/NTzfj5Nm?utm_source=md"
+        }
+      ]
+    },
+    {
+      "ref": "32089bd4-9e96-446a-a6b2-d37296ae348f",
+      "title": {
+        "en": "Blazes"
+      },
+      "description": {
+        "en": "Follow the story of Charlene, the Fire Mage, in this High Fantasy world full of magic and myths. Learning the same steps from her mother, a great adventurer who died in the hands of an unknown individual, Charlene embarks on an odyssey to achieve her goals of greatness and vengeance."
+      },
+      "cover": "https://uploads.mangadex.org/covers/32089bd4-9e96-446a-a6b2-d37296ae348f/b47bce08-518c-4ab9-8c29-1daa20d47868.png",
+      "people": [
+        {
+          "name": "apollo11",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "DAC Studio",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Gabika Comics",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "format",
+          "name": "self-published"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        }
+      ],
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "original": "en",
+      "languages": [
+        "zh-Hant",
+        "en"
+      ],
+      "links": [
+        {
+          "site": "Official English",
+          "url": "https://namicomi.com/t/NqAR4vwS?utm_source=md"
+        }
+      ]
+    },
+    {
+      "ref": "6bc92700-2696-4ffe-a64a-6a3b479396e7",
+      "title": {
+        "en": "Change Your Fate"
+      },
+      "description": {
+        "en": "Nia receives devastating news: Noah, her favorite band’s vocalist, has taken his own life, canceling the concert she was waiting for. Heartbroken, she wishes to go back in time… and wakes up ten years earlier, sharing a classroom with him. But saving him turns into something far more complicated as emotional dependency starts to grow between them."
+      },
+      "cover": "https://uploads.mangadex.org/covers/6bc92700-2696-4ffe-a64a-6a3b479396e7/8b08a8af-f906-47d3-9a7a-5a81aec2fe98.png",
+      "people": [
+        {
+          "name": "lmampel",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "format",
+          "name": "self-published"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "en",
+      "languages": [
+        "en"
+      ],
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "Official English",
+          "url": "https://namicomi.com/t/8cmJbQR9?utm_source=md"
+        }
+      ]
+    },
+    {
+      "ref": "396db045-15f2-4227-8cf1-46b7f936a7ac",
+      "title": {
+        "en": "Ongoing Rhapsody"
+      },
+      "description": {
+        "en": "Levou, the half human and half dryar who can communicate with crows, tells of their life story. Tis a tale which tells of their adventures throughout their stormy youth.\n\nWarning! The series will contain mature elements! eg. Violence, nudity, very sensitive topics, etc. These themes won't be the main focus nor do I intend to belittle the severity of these topics, nor do I desire to offend any individuals."
+      },
+      "cover": "https://uploads.mangadex.org/covers/396db045-15f2-4227-8cf1-46b7f936a7ac/6169cbdb-1a2b-46b6-b69f-755abcdd3dcd.jpg",
+      "people": [
+        {
+          "name": "Fingie",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "theme",
+          "name": "ghosts"
+        },
+        {
+          "kind": "theme",
+          "name": "animals"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "format",
+          "name": "self-published"
+        },
+        {
+          "kind": "tag",
+          "name": "sexual violence"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "philosophical"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "music"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        }
+      ],
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "original": "en",
+      "languages": [
+        "en"
+      ],
+      "links": [
+        {
+          "site": "Official English",
+          "url": "https://namicomi.com/t/KgqsQCg9?utm_source=md"
+        }
+      ]
+    },
+    {
+      "ref": "42c5d096-3410-4718-be54-aa6b4e903fce",
+      "title": {
+        "en": "FREEBODY"
+      },
+      "description": {
+        "en": "Max Tani is a broke girl from a wasteland town trying to make it in Pacific Meridian, a neon megacity ruled by bureaucrats and artificial gods. After her first night, Max loses her job, her future, and her freedom, but with the \"Freebody\" tech her father implanted in her years ago, she just might make it.\n\nDISCLAIMER: This series is set in a futuristic DYSTOPIA. It is a profoundly MATURE and GRAPHIC series.\n\nThere is graphic nudity, graphic violence, sexual content, hard and controversial topics, and more.\n\nPlease don't let the artwork fool you. If you have any triggers please take care of yourself and find the right help and the right series right for you. There are NO sensitive topics off the table in FREEBODY as Max navigates this (at times horrifying) world, so please be responsible with your mental health. Rooting hard for you all! 💪"
+      },
+      "cover": "https://uploads.mangadex.org/covers/42c5d096-3410-4718-be54-aa6b4e903fce/4c5095a1-df20-4f86-899b-f31f8e47ec6a.png",
+      "people": [
+        {
+          "name": "T.K. Thomas",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        },
+        {
+          "kind": "theme",
+          "name": "time travel"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "survival"
+        },
+        {
+          "kind": "genre",
+          "name": "superhero"
+        },
+        {
+          "kind": "theme",
+          "name": "martial arts"
+        },
+        {
+          "kind": "genre",
+          "name": "magical girls"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "format",
+          "name": "self-published"
+        },
+        {
+          "kind": "theme",
+          "name": "post-apocalyptic"
+        },
+        {
+          "kind": "tag",
+          "name": "sexual violence"
+        },
+        {
+          "kind": "theme",
+          "name": "military"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "delinquents"
+        },
+        {
+          "kind": "theme",
+          "name": "police"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "aliens"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "theme",
+          "name": "music"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        },
+        {
+          "kind": "theme",
+          "name": "gyaru"
+        }
+      ],
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "en",
+      "languages": [
+        "en"
+      ],
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "Official English",
+          "url": "https://namicomi.com/t/czhALFXq?utm_source=md"
+        }
+      ]
+    },
+    {
+      "ref": "463fa8b3-5ebf-43df-9ed0-773d82157601",
+      "title": {
+        "en": "Tavern Quest"
+      },
+      "description": {
+        "en": "With human blood coursing through her elven veins, Karma isn't highly regarded by the druids of the Grove. She struggles with maintaining a mana pool that's far more limited compared to her elven peers. However, she doesn't let this stop her as it is her life's goal to become a recognized druid. Unbeknownst to her, Karma will encounter a plethora of side quests along the way. Hopefully with the party she travels with, Karma will achieve that dream...that is, if her stubborn pride even allows them."
+      },
+      "cover": "https://uploads.mangadex.org/covers/463fa8b3-5ebf-43df-9ed0-773d82157601/2227610e-83ce-468e-b9aa-7a5093d5da0d.png",
+      "people": [
+        {
+          "name": "ZinyaWolf",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "animals"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "format",
+          "name": "self-published"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "en",
+      "languages": [
+        "en"
+      ],
+      "links": [
+        {
+          "site": "Official English",
+          "url": "https://namicomi.com/t/49CvYxwM?utm_source=md"
+        }
+      ]
+    },
+    {
+      "ref": "76f3f3d6-2cdb-4aba-a80a-907e43bb6d31",
+      "title": {
+        "en": "Rotten Petal",
+        "vi": "Cánh hồng ố xanh",
+        "pl": "Zgniły Płatek"
+      },
+      "description": {
+        "en": "They often say “Love is a game of heart and mind”.\n\nThey also say that when you fall in love, you become stupid.\n\nBut what if both sides participating in the game are fools? Then no one will have the upper hand right? It's so obvious, yet only the outsider can see it.\n\nThat is why Hà and Ngân can only blame themselves for being friends for 11 years straight. Who knows when it will end? Definitely not these two dumbasses."
+      },
+      "cover": "https://uploads.mangadex.org/covers/76f3f3d6-2cdb-4aba-a80a-907e43bb6d31/735b9d76-a441-4ac5-965e-da3e9cba8df7.png",
+      "people": [
+        {
+          "name": "Glutamat",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "HuangLan",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Senukin",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "format",
+          "name": "self-published"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        }
+      ],
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2024
+      },
+      "original": "vi",
+      "languages": [
+        "en",
+        "pl",
+        "es-419",
+        "vi"
+      ],
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://www.facebook.com/media/set/?vanity=senukin.69&set=a.1028169308866002"
+        },
+        {
+          "site": "Official English",
+          "url": "https://twitter.com/senukin69/status/1815755779766665219"
+        }
+      ]
+    }
+  ],
+  "next": null
+}

@@ -6,7 +6,7 @@ import { join } from 'node:path';
 import { bootScript, sourceScript } from '../build.ts';
 import { owedLive, signedOutCases, verdicts, waiting, type Evidence, type LiveRecord } from '../checks.ts';
 import type { Chapter, Json, Manifest } from '../host.ts';
-import { FILTER_ORDER, fieldsFault, listingsFault, owedFields, readerFault, togglesFault, wordsFault } from '../offered.ts';
+import { FILTER_ORDER, fieldsFault, listingsFault, owedFields, pageFault, readerFault, tagsFault, togglesFault, unproven, wordsFault } from '../offered.ts';
 import { reportOf } from '../release.ts';
 import { nameOf, siteValues } from '../store.ts';
 import { withBrowser } from '../replay/run.ts';
@@ -306,7 +306,7 @@ test('S2.5 a series with no chapter in the languages chosen lists those it has: 
   assert.match(verdicts({ ...e, pkg: { ...e.pkg, manifest: { ...e.pkg.manifest, settings: [{ ...languages, default: ['en'] }] } } })['S2.5']!.why!, /has a default/);
   for (const r of e.out.ran.filter((r) => e.pkg.cases.some((c) => c.name === r.name && c.call === 'item'))) { r.value = { ...(r.value as object), languages: ['en', 'fr'] } as unknown as Json; e.answers.set(r.name, r.value); }
   assert.match(list('one', one).why!, /with no chapter in fr, which the series says it has/);
-  e.offered = { ...offered, languages: { left: 'its French chapters are the publisher\'s, at addresses of its own' } };
+  e.offered = { ...offered, languages: { left: 'its French chapters are the publisher\'s, at addresses of its own', titles: ['a1'] } };
   assert.match(list('other', { items: [{ ref: 'a1-9', number: 1, language: 'de' }], next: null }).why!, /"de" is no option of `languages`/);
   e.pkg.cases = e.pkg.cases.filter((c) => c.name !== 'other');
   assert.match(list('chapters', one).why!, /^no case chooses `languages` a series has no chapter in/);
@@ -460,6 +460,29 @@ test('S3.4 boxes to tick are options of one filter, never a toggle each', () => 
   assert.equal(on('any', 'hot'), null, 'how the genres combine is a question of its own, and one box stands alone');
 });
 
+test('S3.4 tags are typed only where the site has too many to tick', () => {
+  const m = { ...manifest, filters: [{ id: 'exclude', name: 'Exclude tags', kind: 'text' }] } as Manifest, tags = (count: number) => ({ tags: { count, at: 'https://example.org/tags' } });
+  assert.match(tagsFault({}, m)!, /has no `tags`/);
+  assert.match(tagsFault(tags(77), m)!, /has 77 tags, few enough to tick/);
+  assert.equal(tagsFault(tags(5400), m), null);
+  assert.equal(tagsFault({}, manifest), null, 'a source that has none typed');
+});
+
+test('S3.1 a list the search has no order for is held against the site\'s own page of it', () => {
+  const list = Array.from({ length: 12 }, (_, i) => `t${i}`);
+  assert.equal(pageFault(list, ['other', ...list]), null, 'another list may stand beside it');
+  assert.equal(pageFault(list, [list[1]!, list[0]!, ...list.slice(2, 9)]), null, 'a title may have moved since');
+  assert.match(pageFault(list, ['x', 'y', 't3'])!, /^9 of its first 10 titles aren't on/);
+  assert.match(pageFault(list, list.toReversed())!, /in another order/);
+  assert.equal(pageFault([], list), 'the source\'s list is empty');
+  const pages = [{ name: 'list' }, { name: 'week', list: 'popular-week' }];
+  assert.equal(unproven([], pages, undefined), null, 'no such list, or one no page of the site shows');
+  assert.match(unproven(['picks'], pages, {})!.none!, /^no page case shows the list "picks"/);
+  assert.match(unproven(['popular-week'], pages, undefined)!.none!, /hasn't been held against the site's page/);
+  assert.match(unproven(['popular-week'], pages, { week: 'its first titles come in another order' })!.fault!, /another order .*\(week\)/);
+  assert.equal(unproven(['popular-week'], pages, { week: 'same' }), null);
+});
+
 test('S2.13, S3.1, S3.4, S11.1 what the site offers is had or left out in words: details, lists, the search box, the reader', () => {
   const m = { ...manifest, lists: ['popular'], search: { sorts: ['rated'], tags: ['genre'] }, filters: [{ id: 'exclude', name: 'Exclude tags', kind: 'text' }] } as unknown as Manifest;
   const lost = owedFields('series').filter((name) => !m.gives.includes(name));
@@ -473,9 +496,10 @@ test('S2.13, S3.1, S3.4, S11.1 what the site offers is had or left out in words:
   assert.ok(!owedFields('works').includes('chapter.number') && !owedFields('series').includes('uploader'));
 
   assert.match(listingsFault({}, m)!, /has no `listings`/);
-  assert.equal(listingsFault({ listings: { Popular: 'popular', 'Best of all time': 'rated', Random: { left: 'one title, by chance' } } }, m), null, 'a list is a list or an order of the search');
+  assert.equal(listingsFault({ listings: { Popular: 'popular', 'Best of all time': 'rated', Random: { left: 'one title, by chance', because: 'chance' } } }, m), null, 'a list is a list or an order of the search');
   assert.match(listingsFault({ listings: { Popular: 'popular', 'Best of the week': 'week' } }, m)!, /"Best of the week" is "week", which is no list/);
-  assert.match(listingsFault({ listings: { Popular: 'popular', Random: { left: '' } } }, m)!, /"Random" is left out with no reason/);
+  assert.match(listingsFault({ listings: { Popular: 'popular', Random: { left: '', because: 'chance' } } }, m)!, /"Random" is left out with no reason/);
+  assert.match(listingsFault({ listings: { Popular: 'popular', 'Staff picks': { left: 'its staff change it' } as never } }, m)!, /"Staff picks" is left out with no `because` that holds/);
   assert.match(listingsFault({ listings: { Best: 'rated' } }, m)!, /the manifest's list "popular" is none/);
 
   assert.match(wordsFault({}, m)!, /has no `words`/);
@@ -487,6 +511,18 @@ test('S2.13, S3.1, S3.4, S11.1 what the site offers is had or left out in words:
   assert.match(readerFault({}, ['reader'])!, /has no `reader`/);
   assert.equal(readerFault({ reader: { Strip: 'reader', Volume: { left: 'the site has it for no title a visitor opens' } } }, ['reader']), null);
   assert.match(readerFault({ reader: { Strip: 'reader', 'Page by page': 'paged' } }, ['reader'])!, /"Page by page" is the case "paged", which shows no page/);
+});
+
+test('an example looked for and not found is said as that, only of a point owed where the site has it, and only while nothing proves it', async () => {
+  const e = await evidence();
+  const says = (id: string) => { const v = verdicts({ ...e, offered: { ...offered, unfound: { [id]: 'forty titles of its lists' } } })[id]!; return `${v.is}: ${v.why ?? ''}`; };
+  assert.equal(says('S2.7'), 'n/a: no example was found, though the site may have one: forty titles of its lists');
+  assert.match(says('S2.5'), /^untested/, 'a point every series owes');
+  e.pkg.cases = [...e.pkg.cases, { name: 'volumes', call: 'chapters', args: ['a1', null], asks: [], gives: 'x', proves: ['S2.7'] }];
+  const one = e.out.ran.find((r) => r.name === 'list-1')!, value: Json = { items: [{ ref: 'a1-v1', kind: 'volume', volume: 1 }], next: null };
+  e.answers = new Map(e.answers).set('volumes', value);
+  e.out.ran = [...e.out.ran, { ...one, name: 'volumes', value, again: { ...one.again, value }, asked: [], refs: [], findings: [], exchanged: [], told: [] }];
+  assert.equal(says('S2.7'), 'pass: ');
 });
 
 test('S3.14 a case that expects the site to turn the source away proves nothing', async () => {

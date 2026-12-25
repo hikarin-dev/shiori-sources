@@ -31,7 +31,9 @@ const LISTS = new Set(['latest', 'popular', 'popular-week', 'popular-all', 'tren
 // The front page's own rankings, each one part and no order of the search: what it counts, over how many days.
 const TOPS: Record<string, [string, number]> = {
   'recent-day': ['popular', 1], 'recent-week': ['popular', 7], 'recent-month': ['popular', 30],
+  'recent-quarter': ['popular', 90], 'recent-halfyear': ['popular', 180], 'recent-year': ['popular', 365],
   'followed-day': ['follows', 1], 'followed-week': ['follows', 7], 'followed-month': ['follows', 30],
+  'followed-quarter': ['follows', 90], 'followed-halfyear': ['follows', 180], 'followed-year': ['follows', 365],
 };
 // The filters that choose any of their options, as the site's parameters.
 const MANY: Record<string, string> = {

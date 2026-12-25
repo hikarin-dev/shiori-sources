@@ -1,0 +1,38 @@
+{
+  "address": "https://mangadex.org/titles/recommended",
+  "list": "recommended",
+  "keep": [
+    "a[href*='/title/']"
+  ],
+  "gives": {
+    "open": null,
+    "pages": [],
+    "listed": [
+      {
+        "ref": "84cb7ca0-78a8-4b7a-8a20-6fa9e67809d1",
+        "title": "Tetsunabe no Jan! R: Choujou Sakusen",
+        "cover": "https://mangadex.org/covers/84cb7ca0-78a8-4b7a-8a20-6fa9e67809d1/85fce8ab-75c4-4404-994c-0dabce02b129.jpg.256.jpg"
+      },
+      {
+        "ref": "6aca5618-378d-42a1-af2e-6f308890ab30",
+        "title": "Kimi ni Koisuru Sanshimai",
+        "cover": "https://mangadex.org/covers/6aca5618-378d-42a1-af2e-6f308890ab30/66af361f-d01d-49df-af2e-266eb1fd3283.jpg.256.jpg"
+      },
+      {
+        "ref": "19daf6ef-6d95-46e5-9e1a-f4e5b655902f",
+        "title": "Lily",
+        "cover": "https://mangadex.org/covers/19daf6ef-6d95-46e5-9e1a-f4e5b655902f/2fc5e9cb-0464-4f4e-a7d9-85d86a93d7c4.png.256.jpg"
+      },
+      {
+        "ref": "4141c5dc-c525-4df5-afd7-cc7d192a832f",
+        "title": "Blue Lock",
+        "cover": "https://mangadex.org/covers/4141c5dc-c525-4df5-afd7-cc7d192a832f/617e530b-aed4-4825-a05a-75c656429d1f.jpg.256.jpg"
+      },
+      {
+        "ref": "792e28fb-27be-425d-b92a-64e2d5474657",
+        "title": "Akane-banashi",
+        "cover": "https://mangadex.org/covers/792e28fb-27be-425d-b92a-64e2d5474657/570a8946-b62c-4b29-9052-6f51038f3a03.jpg.256.jpg"
+      }
+    ]
+  }
+}

@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-25T09:57:51.059Z",
+  "at": "2026-12-25T12:21:40.400Z",
   "sourceHash": "35db63a6c47ca0b5ffbf00f8afffda9fec434058ac2705c4b3f8dab418a904a2",
-  "requests": 26,
+  "requests": 28,
   "hosts": [
     "hentainexus.com",
     "images.hentainexus.com"
@@ -49,7 +49,7 @@
     "derive-today-bare": "2026-12-25T09:57:51.059Z",
     "derive-today": "2026-12-25T09:57:51.059Z",
     "details": "2026-12-25T09:57:51.059Z",
-    "favourites-1": "2026-12-25T09:57:51.059Z",
+    "favourites-1": "2026-12-25T12:21:40.400Z",
     "item-month": "2026-12-25T09:57:51.059Z",
     "item-old": "2026-12-25T09:57:51.059Z",
     "item-older": "2026-12-25T09:57:51.059Z",
@@ -71,6 +71,9 @@
     "search-tags": "2026-12-25T09:57:51.059Z",
     "search": "2026-12-25T09:57:51.059Z",
     "thumbs": "2026-12-25T09:57:51.059Z"
+  },
+  "lists": {
+    "list-favourites": "same"
   },
   "points": {
     "S3.15": "pass",

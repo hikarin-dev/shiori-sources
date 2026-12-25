@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://api.mangadex.org/manga?limit=32&offset=0&includes%5B%5D=author&includes%5B%5D=artist&includes%5B%5D=cover_art&status%5B%5D=completed&contentRating%5B%5D=safe&order%5BfollowedCount%5D=desc",
+    "headers": {
+      "user-agent": "<client>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://api.mangadex.org/manga?limit=32&offset=0&includes%5B%5D=author&includes%5B%5D=artist&includes%5B%5D=cover_art&status%5B%5D=completed&contentRating%5B%5D=safe&order%5BfollowedCount%5D=desc",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "604811"
+    },
+    "body": "get-api-mangadex-org-manga-b11f8a47.json"
+  },
+  "at": "2026-12-25T12:05:15.729Z"
+}

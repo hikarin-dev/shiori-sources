@@ -87,13 +87,16 @@
     "Popular, half a year": "popular-halfyear",
     "Popular, year": "popular-year",
     "Collections": {
-      "left": "members' own lists: no source has a person's own list yet"
+      "left": "members' own lists: no source has a person's own list yet",
+      "because": "own"
     },
     "Torrents": {
-      "left": "torrent files, which are another program's to fetch"
+      "left": "torrent files, which are another program's to fetch",
+      "because": "other"
     },
     "Leaderboards": {
-      "left": "they rank the site's members, and no gallery"
+      "left": "they rank the site's members, and no gallery",
+      "because": "other"
     }
   },
   "fields": {
@@ -115,5 +118,9 @@
     "Paged": "reader",
     "Long strip": "reader-long-strip",
     "Horizontal strip": "reader-horizontal-strip"
+  },
+  "tags": {
+    "count": 30000,
+    "at": "https://koakuma.moe/tags"
   }
 }

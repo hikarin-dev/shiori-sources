@@ -235,12 +235,12 @@ of the points beside it.
 | A series' chapters, and its volumes, run from the first to the last in each language | S2.5 |
 | Where the person chooses `languages`: none by default, every series says the ones it has, each language a chapter says is an option, and a series with no chapter in those chosen lists those it has | S2.5 |
 | `options.json` (`fields`) says why each detail of the model the source doesn't give is left out, and none it does give | S2.13 |
-| With no languages chosen, a whole roster has a chapter in every language its series says it has | S2.5 |
+| With no languages chosen, a whole roster has a chapter in every language its series says it has, bar a title `options.json` (`languages`) names | S2.5 |
 | `extra` is within its size, `derive(extra)` of each item answers that item with no request, and no case expects derive to fail | S2.10, S2.11, S3.12 |
 | `options.json` says how the site gives a title's other versions. By `item`: a case answers one, and each says its language. By `chapters`: a chapter says its language. None: no item answers one | S2.12 |
-| A list's parts move on: no item twice, and the last `next` is `null`. `options.json` (`listings`) names every list the site shows, each a list or an order of the source or left out for a reason | S3.1 |
+| A list's parts move on: no item twice, and the last `next` is `null`. `options.json` (`listings`) names every list the site shows, each a list or an order of the source or left out for one of the four reasons ([package.md](package.md)). Each list the search has no order for has a page case that shows it (`list`), and `live` found most of its first ten titles on the site's page, in that order | S3.1 |
 | A window of time (today, this week) is a list or an order, never a filter | S3.4 |
-| `options.json` and the manifest name the same orders and filters, each left out has its reason, the manifest's filters come in the library's order ([package.md](package.md), Filters), and each list is an order of the search or says why not; `words` says what the search box understands, each a filter, a part of the search, typed, or left out for a reason | S3.4 |
+| `options.json` and the manifest name the same orders and filters, each left out has its reason, the manifest's filters come in the library's order ([package.md](package.md), Filters), and each list is an order of the search or says why not; `words` says what the search box understands, each a filter, a part of the search, typed, or left out for a reason. `exclude` is typed only where the site has over 200 tags (`tags`) | S3.4 |
 | `options.json` says what the site's API offers: every request by the call that makes it or why it's left out, and whether it answers several items at once, gives a whole work as one file, and what a key adds. A request for several items isn't left unused by `details: each`, nor a file by a source with no `archive` | S3.16 |
 | Thumbnails go on to the last page the item says, shown by a long work | S3.10 |
 | The tags, people, counts, category and language an item says are on a card too, and `details` says `apart` or `each` by what they cost; `apart` is shown with as many cards as the longest part has | S3.6 |
@@ -289,7 +289,8 @@ Each point of a source is one of:
   - A declaration with no case is named there by what it is: `list:popular`, `search`,
     `filter:period`, `sort:popular` (every order but the site's own first one), `person:art`
     (a role `search.people` names), `language` (`search.languages`). `check` lists each one until a case asks it or the owner accepts it.
-  - A `where` point the site lacks is `n/a` with its evidence, listed, and the release goes on.
+  - A `where` point the site lacks is `n/a` with its evidence, listed, and the release goes on. One the site may have with no
+    example found is named in `options.json` (`unfound`), and reads `n/a` saying that.
   - A release lists every `n/a` that's new since the last, so the owner can send any back.
 
 ## The three modes

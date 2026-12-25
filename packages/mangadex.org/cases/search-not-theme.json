@@ -1,0 +1,27 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "filters": {
+        "not-theme": [
+          "magic",
+          "monsters"
+        ],
+        "rating": [
+          "safe"
+        ]
+      },
+      "sort": "popular"
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-api-mangadex-org-manga-tag-ecc0634c",
+    "get-api-mangadex-org-manga-c0f41482"
+  ],
+  "gives": "search-not-theme.answer.json"
+}

@@ -10,7 +10,7 @@ import type { BrowserHost } from './browser.ts';
 import type { PageSeen } from '../replay/shapes.ts';
 import type { Job, Result } from './shapes.ts';
 
-const LONGEST = 25_000, AGAIN = 700, BETWEEN = 2000;
+const LONGEST = 25_000, AGAIN = 700, BETWEEN = 2000, FETCHES = 3000;   // (FETCHES: what the page is given to fetch what the last press asked for)
 const WORLD = 996;
 
 export async function look(job: Job, session: Session, Window: typeof BrowserWindow, browser: BrowserHost | null = null): Promise<Partial<Result>> {
@@ -20,10 +20,12 @@ export async function look(job: Job, session: Session, Window: typeof BrowserWin
   const read = async (c: (typeof pages)[number], run: <T>(code: string) => Promise<T>, met: () => string, shot: () => Promise<string>) => {
     let last = '', seen: PageSeen | null = null, missing: string | undefined;
     const kept = c.press?.length ? await until(() => run<string | null>(KEPT)) : null;
-    for (const words of c.press ?? []) {
+    if (c.within && !await until(() => run<boolean>(alone(c.within!)))) missing = c.within;
+    for (const words of missing ? [] : c.press ?? []) {
       if (!await until(() => run<boolean>(pressed(words)))) { missing = words; break; }
       await wait(AGAIN);
     }
+    if (c.press?.length && !missing) await wait(FETCHES);
     for (const until = Date.now() + LONGEST; !missing && Date.now() < until; await wait(AGAIN)) {
       // (Put in again where the page has gone on to another document.)
       seen = await run<PageSeen | null>(`globalThis.shioriLook ? shioriLook.seen() : (() => { ${script}\n; return shioriLook.seen(); })()`).catch(() => null);
@@ -69,12 +71,21 @@ async function until<T>(ask: () => Promise<T>): Promise<T | null> {
 }
 // What the site keeps in the page's storage, once the page has loaded.
 const KEPT = `document.readyState === 'complete' ? JSON.stringify({ ...localStorage }) : null`;
-/** Presses the first control in sight with those words on it, by its text, its label or its title (or, where no control has them, the innermost element that does): whether there was one. */
+/** Presses the first control in sight with those words on it, by its text, its label or its title (or, where no control has them, the innermost element that does), or by its id (`#menu`) where it has none: whether there was one. */
 export const pressed = (words: string) => `(() => {
   const says = (one) => one.checkVisibility() && [one.innerText, one.getAttribute('aria-label'), one.title].some((said) => said?.trim() === ${JSON.stringify(words)});
-  const on = [...document.querySelectorAll('button, [role=button], [role=combobox], [role=tab], [role=radio], [role=menuitemradio], [role=option], summary, a, label')].find(says)
-    ?? [...document.querySelectorAll('body *')].findLast(says);
+  const on = ${words.startsWith('#') ? `document.getElementById(${JSON.stringify(words.slice(1))})` : `[...document.querySelectorAll('button, [role=button], [role=combobox], [role=tab], [role=radio], [role=menuitemradio], [role=option], summary, a, label')].find(says)
+    ?? [...document.querySelectorAll('body *')].findLast(says)`};
+  // (A menu may choose as the button goes down, and hear no click.)
+  for (const [Kind, type] of [[PointerEvent, 'pointerdown'], [MouseEvent, 'mousedown'], [PointerEvent, 'pointerup'], [MouseEvent, 'mouseup']]) on?.dispatchEvent(new Kind(type, { bubbles: true, cancelable: true, composed: true, button: 0 }));
   on?.click();
+  return !!on;
+})()`;
+
+/** Takes away all of the page but the first element the selector fits, and what it stands in: whether there was one. */
+export const alone = (part: string) => `(() => {
+  const on = document.querySelector(${JSON.stringify(part)});
+  for (let one = on; one && one !== document.body; one = one.parentElement) for (const other of [...one.parentElement.children]) if (other !== one) other.remove();
   return !!on;
 })()`;
 

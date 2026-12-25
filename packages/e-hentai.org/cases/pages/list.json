@@ -1,5 +1,6 @@
 {
   "address": "https://e-hentai.org/",
+  "list": "latest",
   "keep": [
     ".itg .glname",
     ".itg .glthumb img"

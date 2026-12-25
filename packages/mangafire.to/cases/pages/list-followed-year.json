@@ -1,0 +1,78 @@
+{
+  "address": "https://mangafire.to/",
+  "list": "followed-year",
+  "press": [
+    "Timeframe: Today",
+    "Last year"
+  ],
+  "keep": [
+    "a[href*='/title/']"
+  ],
+  "within": "[data-home-section=follows]",
+  "gives": {
+    "open": null,
+    "pages": [],
+    "listed": [
+      {
+        "ref": "pm666",
+        "title": "Haimiya Is Scary Cute",
+        "cover": "https://s.mfcdn.nl/images/poster/3/75/375174b4510e0f9f4b34ebbb3910b177@300.webp"
+      },
+      {
+        "ref": "ro8ro",
+        "title": "All-Class Awakening: God Slayer",
+        "cover": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18@300.webp"
+      },
+      {
+        "ref": "8232v",
+        "title": "The Patron of Villains",
+        "cover": "https://s.mfcdn.nl/images/poster/f/b3/fb3da27ae481fb72e374b91c7d7e1b90@300.webp"
+      },
+      {
+        "ref": "yjvwx",
+        "title": "She's Likely Aiming for My Older Brother",
+        "cover": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2@300.webp"
+      },
+      {
+        "ref": "vqq1v",
+        "title": "Living Together with the Queen from My High School Days Who was Arrogant, Surprisingly Isn't That Uncomfortable",
+        "cover": "https://s.mfcdn.nl/images/poster/a/6d/a6d95df6e64260d0a04ab8907362ad12@300.webp"
+      },
+      {
+        "ref": "kxozr",
+        "title": "God-Tier Assassin: I Am the Shadow",
+        "cover": "https://s.mfcdn.nl/images/poster/f/0a/f0ac4b1091307c5a1f12dddf0fffb31a@300.webp"
+      },
+      {
+        "ref": "ro01n",
+        "title": "The Glutton: Devourer of Kings",
+        "cover": "https://s.mfcdn.nl/images/poster/d/7f/d7fc540262c3dd5d5e8986a6b5c53aea@300.webp"
+      },
+      {
+        "ref": "30xr8",
+        "title": "Barbarian's Adventure in a Fantasy World",
+        "cover": "https://s.mfcdn.nl/images/poster/9/dd/9dd5c675614a61998e0bc882813d47e5@300.webp"
+      },
+      {
+        "ref": "304l2",
+        "title": "Became the Lout First Prince",
+        "cover": "https://s.mfcdn.nl/images/poster/6/70/670ea75d5984c9c896b4f1212039e979@300.webp"
+      },
+      {
+        "ref": "0m2x5",
+        "title": "The Villain's Survival Route",
+        "cover": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27@300.webp"
+      },
+      {
+        "ref": "ro44q",
+        "title": "Jujutsu Kaisen Modulo",
+        "cover": "https://s.mfcdn.nl/images/poster/7/87/7871faa04b596bcaa0a5f1fb4eb2f89b@300.webp"
+      },
+      {
+        "ref": "oll35",
+        "title": "My Life Turned Around: After I Was Betrayed and Framed, I Won the Heart of the Most Beautiful Girl at School",
+        "cover": "https://s.mfcdn.nl/images/poster/f/c1/fc161d968e5a25c23d0277d0c5f8a388@300.webp"
+      }
+    ]
+  }
+}

@@ -12,7 +12,8 @@ const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 const RATINGS = ['safe', 'suggestive', 'erotica', 'pornographic'];
 // The "no group" placeholder left over from the site's previous version: it names nobody.
 const NO_GROUP = '00e03853-1b96-4f41-9542-c71b8692033b';
-const LIST_SIZE = 20;      // titles a list's part, as the reference asks
+const LIST_SIZE = 32;      // titles a list's part, as the site's own page asks
+const IDS = 100;           // titles one request may name
 const FEED_SIZE = 500;     // chapters a feed request, the most the feed gives
 const MOST = 10000;        // the API refuses an offset and a limit past this together
 const AT_HOME_SECONDS = 300;   // a node's base address is reused this long, as the reference does
@@ -32,6 +33,13 @@ const LISTS: Record<string, [string, string]> = {
   new: ['order[createdAt]', 'desc'],
   'popular-new': ['order[followedCount]', 'desc'],
 };
+// The lists the site's staff keep, on an account of the site's own, by the name each has there. A season's list stays
+// when the next one is made: the newest is the one the site shows.
+const STAFF = 'd2ae45e0-b5e2-4e7f-a688-17925c2d7d6b';
+const PICKED: Record<string, RegExp> = { recommended: /^recommended$/i, 'self-published': /^self-published$/i, seasonal: /^seasonal: (winter|spring|summer|fall) (\d{4})$/i };
+const SEASONS = ['winter', 'spring', 'summer', 'fall'];
+// What the filters of tags are called, each with its leave-out.
+const TAG_FILTERS = ['genre', 'theme', 'format', 'warning'];
 // A title's links, by the API's key for each: the site's name and its page of a title there, where the API gives an id
 // alone (an address is taken as it is).
 const LINKS: Record<string, [site: string, page?: string]> = {
@@ -66,7 +74,7 @@ interface Manga {
   authors?: Person[];
   artists?: Person[];
   cover?: string;
-  related?: { id: string; related: string }[];
+  related?: { id: string; related: string; title?: Obj }[];
   languages?: string[];
   links?: Obj;
 }
@@ -137,7 +145,7 @@ function mangaOf(entity: unknown): Manga {
     authors: named('author'),
     artists: named('artist'),
     cover: rels.filter((r) => r.type === 'cover_art').map((r) => (isObj(r.attributes) ? str(r.attributes.fileName) : undefined)).find(Boolean),
-    related: rels.filter((r) => r.type === 'manga' && str(r.related)).map((r) => ({ id: String(r.id).toLowerCase(), related: String(r.related) })),
+    related: rels.filter((r) => r.type === 'manga' && str(r.related)).map((r) => compact({ id: String(r.id).toLowerCase(), related: String(r.related), title: isObj(r.attributes) && isObj(r.attributes.title) ? r.attributes.title : undefined })),
     languages: asList(a.availableTranslatedLanguages).filter((l): l is string => typeof l === 'string'),
     links: isObj(a.links) && Object.keys(a.links).length ? a.links : undefined,
   });
@@ -202,11 +210,17 @@ function derivedOf(m: Manga): Derived {
     years: typeof m.year === 'number' && m.year > 0 ? { start: m.year } : undefined,
     original,
     direction: has('long strip') ? 'vertical' : undefined,
-    related: asList(m.related).filter(isObj).map((r) => ({ ref: String(r.id), relation: r.related === 'prequel' || r.related === 'sequel' ? r.related : 'other' })),
+    related: asList(m.related).filter(isObj).map((r) => compact({
+      ref: String(r.id), relation: r.related === 'prequel' || r.related === 'sequel' ? r.related : 'other' as const,
+      title: words(Object.values(isObj(r.title) ? r.title : {})[0]),
+    })),
     links: linksOf(m.links),
     languages: [...new Set(asList(m.languages).map(lang).filter((l) => l !== undefined))],
   });
 }
+
+/** A tag by its name as the manifest's filters write it ("Boys' Love": `boys-love`; an id starts with a letter, "4-Koma": `n4-koma`). */
+const slug = (name: string): string => name.toLowerCase().replace(/'/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^(?=\d)/, 'n');
 
 /** The item a title read from the API says. */
 function itemOf(m: Manga): Item {
@@ -227,7 +241,7 @@ function chapterOf(entity: unknown): Chapter {
   const volume = numberOf(a.volume);
   const own = numberOf(a.chapter);
   const whole = a.chapter == null && volume !== undefined;
-  const title = words(a.title);
+  const title = words(a.title) ?? (a.chapter == null && !whole ? 'Oneshot' : undefined);   // (as the site calls one with no number)
   const groups = asList(entity.relationships).filter(isObj)
     .filter((r) => r.type === 'scanlation_group' && r.id !== NO_GROUP && isObj(r.attributes))
     .map((r) => words((r.attributes as Obj).name));
@@ -237,7 +251,7 @@ function chapterOf(entity: unknown): Chapter {
     number: whole ? volume : own ?? chapterNumber(title).number,
     volume: whole ? undefined : volume,
     title,
-    posted: seconds(a.publishAt),
+    posted: seconds(a.readableAt) ?? seconds(a.publishAt),   // (since when it can be read here, as the site shows it)
     groups: groups.filter((g): g is string => !!g),
     language: lang(a.translatedLanguage),
     pages: !external && pages > 0 ? pages : undefined,
@@ -257,11 +271,13 @@ export default defineSource((h) => {
     const chosen = await h.setting('languages');
     return Array.isArray(chosen) ? chosen.filter((l): l is string => typeof l === 'string').map((l) => SITE_CODES[l] ?? l) : [];
   };
+  const ratings: Params = RATINGS.map((r) => ['contentRating[]', r]);
   const includes: Params = [['includes[]', 'author'], ['includes[]', 'artist'], ['includes[]', 'cover_art']];
 
-  // One part of a list of titles, from an offset.
-  const titles = async (params: Params, next: Json): Promise<Part<Item>> => {
+  // One part of a list of titles, from an offset. (The most mature rating is left out unless every one is named.)
+  const titles = async (asked: Params, next: Json): Promise<Part<Item>> => {
     const offset = typeof next === 'number' ? next : 0;
+    const params: Params = asked.some(([name]) => name === 'contentRating[]') ? asked : [...asked, ...ratings];
     const { body } = await json(address('/manga', [['limit', LIST_SIZE], ['offset', offset], ...includes, ...params]));
     if (!Array.isArray(body.data)) return fail('changed', 'a list has no data');
     const after = offset + LIST_SIZE;
@@ -273,18 +289,30 @@ export default defineSource((h) => {
   };
   const translated = async (): Promise<Params> => (await languages()).map((l) => ['availableTranslatedLanguage[]', l]);
 
+  // The titles of a list the site's staff keep, at most as many as one request names. Its lists are kept an hour.
+  const picked = async (kind: string): Promise<string[]> => {
+    const had = await h.cache.get('picked');
+    if (isObj(had)) return asList(had[kind]) as string[];
+    const { body } = await json(address(`/user/${STAFF}/list`, [['limit', IDS]]));
+    const lists = asList(body.data).filter(isObj).map((l) => ({ name: isObj(l.attributes) ? str(l.attributes.name) ?? '' : '', titles: asList(l.relationships).filter(isObj).filter((r) => r.type === 'manga').map((r) => String(r.id)) }));
+    const season = (called: RegExp, name: string): number => { const [, when, year] = called.exec(name) ?? []; return when ? Number(year) * 4 + SEASONS.indexOf(when.toLowerCase()) : 0; };
+    const found = Object.fromEntries(Object.entries(PICKED).map(([id, called]) => [id, lists.filter((l) => called.test(l.name)).sort((a, b) => season(called, b.name) - season(called, a.name))[0]?.titles.slice(0, IDS) ?? []]));
+    await h.cache.set('picked', found, 3600);
+    return found[kind]!;
+  };
+
   // Each tag's id by its name, from the site's own list of tags, kept an hour.
   const tagIds = async (): Promise<Record<string, string>> => {
-    const had = await h.cache.get('tags');
+    const had = await h.cache.get('tags-by-slug');
     if (isObj(had)) return had as Record<string, string>;
     const { body } = await json(address('/manga/tag'));
     const ids: Record<string, string> = {};
     for (const t of asList(body.data).filter(isObj)) {
       const name = isObj(t.attributes) && isObj(t.attributes.name) ? str(t.attributes.name.en) : undefined;
-      if (name && typeof t.id === 'string') ids[name.toLowerCase()] = t.id;
+      if (name && typeof t.id === 'string') ids[slug(name)] = t.id;
     }
     if (!Object.keys(ids).length) return fail('changed', 'the site lists no tags');
-    await h.cache.set('tags', ids, 3600);
+    await h.cache.set('tags-by-slug', ids, 3600);
     return ids;
   };
 
@@ -300,7 +328,7 @@ export default defineSource((h) => {
   };
 
   const manga = async (id: string): Promise<Manga | null> => {
-    const { status: code, body } = await json(address(`/manga/${id}`, includes), [404]);
+    const { status: code, body } = await json(address(`/manga/${id}`, [...includes, ['includes[]', 'manga']]), [404]);
     return code === 404 ? null : mangaOf(body.data);
   };
   const seriesOfChapter = async (id: string): Promise<string | null> => {
@@ -345,6 +373,13 @@ export default defineSource((h) => {
 
   return {
     list: async (kind, next) => {
+      if (Object.hasOwn(PICKED, kind)) {
+        const ids = await picked(kind);
+        if (!ids.length) return fail('changed', `the site's staff keep no list "${kind}"`);
+        // (A season's page starts with the most followed, the others' with no order chosen.)
+        const { body } = await json(address('/manga', [['limit', IDS], ...includes, ...ids.map((id): [string, string] => ['ids[]', id]), ...ratings, ...(kind === 'seasonal' ? [ORDERS.popular!] : [])]));
+        return { items: asList(body.data).map((entity) => itemOf(mangaOf(entity))), next: null };
+      }
       const order = LISTS[kind];
       if (!order) return fail('changed', `there is no list "${kind}"`);
       // (Its front page's "Popular New Titles": of those added in the last month, counted in whole days.)
@@ -359,7 +394,7 @@ export default defineSource((h) => {
       for (const value of asList(how?.filters?.status)) params.push(['status[]', String(value)]);
       for (const value of asList(how?.filters?.rating)) params.push(['contentRating[]', String(value)]);
       for (const value of asList(how?.filters?.demographic)) params.push(['publicationDemographic[]', String(value)]);
-      for (const value of asList(how?.filters?.original)) params.push(['originalLanguage[]', String(value)], ...(value === 'zh' ? [['originalLanguage[]', 'zh-hk']] as Params : []));
+      for (const value of asList(how?.filters?.original)) params.push(['originalLanguage[]', SITE_CODES[String(value)] ?? String(value)]);
       const year = /^\s*(\d{4})\s*$/.exec(String(how?.filters?.year ?? ''))?.[1];
       if (year) params.push(['year', year]);
       // (Its search takes people by id: each name's is asked for once.) A name the site doesn't have finds nothing.
@@ -368,23 +403,23 @@ export default defineSource((h) => {
         if (!id) return { items: [], next: null };
         params.push([role === 'art' ? 'artists[]' : 'authors[]', id]);
       }
+      const chosen = (id: string) => asList(how?.filters?.[id]).map(String);
       const wanted = how?.tags ?? [];
       const demographics = wanted.filter((t) => t.kind === 'demographic');
-      const others = wanted.filter((t) => t.kind !== 'demographic');
+      const tagged = [...TAG_FILTERS.flatMap(chosen), ...wanted.filter((t) => t.kind !== 'demographic').map((t) => slug(t.name))];
+      const out = TAG_FILTERS.flatMap((id) => chosen(`not-${id}`));
       for (const t of demographics) params.push(['publicationDemographic[]', t.name.toLowerCase()]);
-      if (others.length) {
+      if (tagged.length || out.length) {
         const ids = await tagIds();
-        for (const t of others) {
-          const id = ids[t.name.toLowerCase()];
-          // A tag the site doesn't have finds nothing.
-          if (!id) return { items: [], next: null };
-          params.push(['includedTags[]', id]);
-        }
+        // A tag the site doesn't have finds nothing, and there is nothing of it to leave out.
+        if (tagged.some((name) => !ids[name])) return { items: [], next: null };
+        params.push(...tagged.map((name): [string, string] => ['includedTags[]', ids[name]!]), ...out.flatMap((name): Params => (ids[name] ? [['excludedTags[]', ids[name]]] : [])));
+        if (tagged.length && how?.filters?.any === true) params.push(['includedTagsMode', 'OR']);
+        if (out.length && how?.filters?.['not-all'] === true) params.push(['excludedTagsMode', 'AND']);
       }
-      // (A tag the site doesn't have is on none, so there is nothing of it to leave out.)
-      const out = String(how?.filters?.exclude ?? '').split(',').map((name) => name.trim().toLowerCase()).filter(Boolean);
-      if (out.length) { const ids = await tagIds(); for (const name of out) if (ids[name]) params.push(['excludedTags[]', ids[name]]); }
-      params.push(...(await translated()));
+      if (how?.filters?.only === true) params.push(['hasAvailableChapters', 'true']);
+      const spoken = chosen('language');
+      params.push(...(spoken.length ? spoken.map((l): [string, string] => ['availableTranslatedLanguage[]', SITE_CODES[l] ?? l]) : await translated()));
       const order = how?.sort ? ORDERS[how.sort] : undefined;
       if (order) params.push(order);
       return titles(params, next);
@@ -420,7 +455,8 @@ export default defineSource((h) => {
         ['order[volume]', 'asc'], ['order[chapter]', 'asc'],
       ]));
       if (!Array.isArray(body.data)) return fail('changed', 'a chapter list has no data');
-      const all = body.data.map(chapterOf);
+      // (One with no pages, and read nowhere else, isn't up yet: nothing opens it.)
+      const all = body.data.filter((c) => !isObj(c) || !isObj(c.attributes) || c.attributes.pages !== 0 || str(c.attributes.externalUrl)).map(chapterOf);
       const after = offset + FEED_SIZE;
       const total = typeof body.total === 'number' ? body.total : 0;
       if (!total && !offset && wanted.length) return { items: [], next: { every: true, offset: 0 } };

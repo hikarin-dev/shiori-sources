@@ -2,10 +2,10 @@
   "call": "list",
   "args": [
     "popular",
-    20
+    32
   ],
   "asks": [
-    "get-api-mangadex-org-manga-ee58cce2"
+    "get-api-mangadex-org-manga-709e67c8"
   ],
   "proves": [
     "S3.1"

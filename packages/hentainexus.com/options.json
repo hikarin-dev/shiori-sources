@@ -45,16 +45,20 @@
     "Popular": "popular",
     "Most favourited (`sort:popular`)": "favourites",
     "Recommended for You": {
-      "left": "made from a member's own favourites"
+      "left": "made from a member's own favourites",
+      "because": "own"
     },
     "Categories": {
-      "left": "indexes of names, and no gallery: a name's own galleries are a search by it"
+      "left": "indexes of names, and no gallery: a name's own galleries are a search by it",
+      "because": "other"
     },
     "Random": {
-      "left": "one gallery by chance, and no list"
+      "left": "one gallery by chance, and no list",
+      "because": "chance"
     },
     "Favorites": {
-      "left": "a member's own lists: no source has a person's own list yet"
+      "left": "a member's own lists: no source has a person's own list yet",
+      "because": "own"
     }
   },
   "words": {
@@ -74,5 +78,9 @@
     "altTitles, category, original, updated, direction, links, related, uploader": "a gallery's page has no row for any (its rows are read whole: see NOTES.md)",
     "stats.score, stats.votes, stats.views": "it counts favourites alone",
     "pageHints": "neither its thumbnails nor its reader's list says a page's size"
+  },
+  "tags": {
+    "count": 229,
+    "at": "https://hentainexus.com/explore/categories/tag"
   }
 }

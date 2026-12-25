@@ -1,0 +1,78 @@
+{
+  "address": "https://mangafire.to/",
+  "list": "recent-quarter",
+  "press": [
+    "Timeframe: Today",
+    "Last 3 months"
+  ],
+  "keep": [
+    "a[href*='/title/']"
+  ],
+  "within": "[data-home-section=popular]",
+  "gives": {
+    "open": null,
+    "pages": [],
+    "listed": [
+      {
+        "ref": "k20j9",
+        "title": "Tsugai no unaji ni todokanai!!",
+        "cover": "https://s.mfcdn.nl/images/poster/5/01/50193393089c85bde98ad0e96941278e@300.webp"
+      },
+      {
+        "ref": "jz082",
+        "title": "Ura Aru Girl ni Ore Dake Shitteru Suki ga Aru",
+        "cover": "https://s.mfcdn.nl/images/poster/a/55/a552ed5e1efdd57b546eb23f523406be@300.webp"
+      },
+      {
+        "ref": "9mq40",
+        "title": "Ura Girls: \"Only I Know Their True Colors\"",
+        "cover": "https://s.mfcdn.nl/images/poster/f/ed/fedbc41fa4f317b926d23938505e5a1c@300.webp"
+      },
+      {
+        "ref": "8lp4n",
+        "title": "Kusoge Akuyaku Reijo Metsubō Endo Shika Naisekai ni Tensei Shitakedo, Shibutoku Ikinokotte Yarimasuwa!",
+        "cover": "https://s.mfcdn.nl/images/poster/6/b7/6b7036ed01885911211e8cff489efb9f@300.webp"
+      },
+      {
+        "ref": "6jn49",
+        "title": "Yua-san wa Kakko Kawaii",
+        "cover": "https://s.mfcdn.nl/images/poster/a/ba/aba35b9a2e60bfe72ccaba67d76f864d@300.webp"
+      },
+      {
+        "ref": "5vmm0",
+        "title": "The Overwhelmingly Quirky SS-Rank Party Schemes in the Shadows for Their Former Leader",
+        "cover": "https://s.mfcdn.nl/images/poster/3/e4/3e4e483e7672f8d3955d3dc05d42256b@300.webp"
+      },
+      {
+        "ref": "3vkk2",
+        "title": "The Sword Saint Who Once Saved the World Lives as an Unknown Mob",
+        "cover": "https://s.mfcdn.nl/images/poster/7/93/79320b3a8466a6d5f6d50b0bee58509d@300.webp"
+      },
+      {
+        "ref": "2vjjl",
+        "title": "Snowdrop: Desire for Death",
+        "cover": "https://s.mfcdn.nl/images/poster/1/68/168ad680fca8adf83cadbe6d6774e22f@300.webp"
+      },
+      {
+        "ref": "1vwwm",
+        "title": "I'm Super in Love With You, Mr. Manager!",
+        "cover": "https://s.mfcdn.nl/images/poster/1/f4/1f4268d4ef3576a7482d3239bacc0c10@300.webp"
+      },
+      {
+        "ref": "z8zzp",
+        "title": "Space Between Names",
+        "cover": "https://s.mfcdn.nl/images/poster/5/ce/5ce4ab7d6c7b1945a0e51897bffd2ae1@300.webp"
+      },
+      {
+        "ref": "y866x",
+        "title": "Maknae on Top",
+        "cover": "https://s.mfcdn.nl/images/poster/8/aa/8aa2131e9b26c092ff3fef1f4dcffcb4@300.webp"
+      },
+      {
+        "ref": "w8zz4",
+        "title": "Here Is Kagari's Territory",
+        "cover": "https://s.mfcdn.nl/images/poster/b/d4/bd4165835ecfe134ce4444d43a69f8bd@300.webp"
+      }
+    ]
+  }
+}
