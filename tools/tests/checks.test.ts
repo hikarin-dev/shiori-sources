@@ -6,7 +6,7 @@ import { join } from 'node:path';
 import { bootScript, sourceScript } from '../build.ts';
 import { owedLive, signedOutCases, verdicts, waiting, type Evidence, type LiveRecord } from '../checks.ts';
 import type { Chapter, Json, Manifest } from '../host.ts';
-import { FILTER_ORDER, fieldsFault, listingsFault, owedFields, readerFault, wordsFault } from '../offered.ts';
+import { FILTER_ORDER, fieldsFault, listingsFault, owedFields, readerFault, togglesFault, wordsFault } from '../offered.ts';
 import { reportOf } from '../release.ts';
 import { nameOf, siteValues } from '../store.ts';
 import { withBrowser } from '../replay/run.ts';
@@ -206,8 +206,23 @@ test('S9.3 a match moved answers is held to its series\' chapter list, as the ca
 test('S1.17 a source names its icon', async () => {
   const e = await evidence();
   assert.match(verdicts(e)['S1.17']!.why!, /names no `icon`/);
+  e.pkg.manifest = { ...manifest, icon: 'data:image/svg+xml;base64,PHN2Zy8+' };
+  assert.equal(verdicts(e)['S1.17']!.is, 'pass', 'one drawn for the package');
   e.pkg.manifest = { ...manifest, icon: 'https://example.org/icon.png' };
+  assert.match(verdicts(e)['S1.17']!.why!, /hasn't been asked for as the app asks/);
+  const live = { at: '2026-01-01T00:00:00Z', sourceHash: '', points: {}, hosts: [], requests: 1 };
+  e.live = { ...live, icon: 'its icon answers 302' };
+  assert.deepEqual([verdicts(e)['S1.17']!.is, verdicts(e)['S1.17']!.why], ['fail', 'its icon answers 302: give an address that answers it, or a small mark drawn for the package']);
+  e.live = { ...live, icon: 'same' };
   assert.equal(verdicts(e)['S1.17']!.is, 'pass');
+});
+
+test('S1.9 evidence is what a reader can open: no working note, no file that isn\'t here', async () => {
+  const e = await evidence();
+  const s19 = (evidence: string) => { e.pkg.manifest = { ...manifest, na: { 'S6.2': { reason: 'plain', evidence } } }; const said = verdicts(e)['S1.9']!; return said.why ?? said.is; };
+  assert.match(s19('.work/sheet.md ("none")'), /S6\.2's evidence is \.work\/sheet\.md, which isn't in this repository/);
+  assert.match(s19('tools/no-such.ts'), /tools\/no-such\.ts/);
+  for (const fine of ['https://example.org/tools/none.md (plain)', 'spec/package.md says so.', 'signed in/out, and every case']) assert.equal(s19(fine), 'pass', fine);
 });
 
 test('S3.6 what an item says of its tags, people and counts a card says too; a point the package itself shows can\'t be marked not applicable', async () => {
@@ -437,6 +452,12 @@ test('S3.4 the order of the filters is the one the spec\'s table has', () => {
   const table = readFileSync(join(import.meta.dirname, '../../spec/package.md'), 'utf8').split('| | In this order |')[1]!.split('\n\n')[0]!;
   const rows = table.split('\n').filter((row) => /^\| \d\. /.test(row)).map((row) => row.split('|')[2]!);
   assert.deepEqual(rows.flatMap((ids) => [...ids.matchAll(/`([^`]+)`/g)].map((m) => m[1])), [...FILTER_ORDER]);
+});
+
+test('S3.4 boxes to tick are options of one filter, never a toggle each', () => {
+  const on = (...ids: string[]) => togglesFault(ids.map((id) => ({ id, name: id, kind: 'toggle' })) as never);
+  assert.match(on('expunged', 'torrent')!, /"expunged", "torrent" are each a `toggle`: boxes to tick are options of one filter/);
+  assert.equal(on('any', 'hot'), null, 'how the genres combine is a question of its own, and one box stands alone');
 });
 
 test('S2.13, S3.1, S3.4, S11.1 what the site offers is had or left out in words: details, lists, the search box, the reader', () => {

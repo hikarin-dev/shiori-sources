@@ -13,8 +13,8 @@ import {
 } from './host.ts';
 import { DECLARABLE } from '../lib/words.ts';
 import { siteReplaces } from './lint.ts';
-import { fieldsFault, inOrder, listingsFault, readerFault, why, wordsFault, type OfferedMore } from './offered.ts';
-import type { Package } from './store.ts';
+import { fieldsFault, inOrder, listingsFault, readerFault, togglesFault, why, wordsFault, type OfferedMore } from './offered.ts';
+import { needsSignIn, type Package } from './store.ts';
 import type { Asked, Case, Loaded, Output, PageCase, PageSeen, PictureSeen, Ran } from './replay/shapes.ts';
 import { givesHere } from './runner/browser.ts';
 import { PICTURE_AWAY, declaredHeaders, hostWait, neededElsewhere, picturesAway, requestKey, waitsForHost, waitsForOwner } from './replay/shapes.ts';
@@ -40,6 +40,8 @@ export interface Linted { point: string; file: string; line?: number; says: stri
 export interface LiveRecord {
   at: string; sourceHash: string; points: Record<string, 'pass' | 'fail'>; hosts: string[]; requests: number;
   cases?: Record<string, string>; asked?: Record<string, string>;
+  /** What its icon's address answered: 'same', or what is wrong with it. */
+  icon?: string;
 }
 
 export interface Evidence {
@@ -159,6 +161,8 @@ function optionsFault(offered: Offered | undefined, manifest: Manifest): string 
     const unsaid = (kind === 'orders' ? sorts : filters).find((id) => !Object.values(said).includes(id));
     if (unsaid) return `options.json: the manifest's "${unsaid}" is none of the site's ${kind} it names`;
   }
+  const toggles = togglesFault(manifest.filters ?? []);
+  if (toggles) return toggles;
   const order = inOrder(filters), moved = filters.findIndex((id, i) => id !== order[i]);
   if (moved >= 0) return `the manifest's filters aren't in the library's order (package.md, Filters): "${filters[moved]}" stands where "${order[moved]}" belongs. In order: ${order.join(', ')}`;
   const apart = manifest.search && lists.find((id) => !sorts.includes(id) && !(typeof offered.lists?.[id] === 'string' && offered.lists[id].trim()));
@@ -282,7 +286,11 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       const declared = [...(manifest.words?.category ?? []).map((w) => ({ w, list: DECLARABLE.category })), ...(manifest.words?.rating ?? []).map((w) => ({ w, list: DECLARABLE.rating }))];
       return each(declared, 'the manifest declares no word', ({ w, list }) => (list.some((known) => known.id === w.id && known.name === w.name) ? null : `"${w.id}" (${w.name}) isn't in the spec's list by that spelling and name`));
     },
-    'S1.17': () => (manifest.icon ? pass : failed('the manifest names no `icon`: the site\'s own at a lasting address, or a small mark drawn for the package where it has none')),
+    'S1.9': () => {
+      const lost = Object.entries(manifest.na ?? {}).flatMap(([id, { evidence }]) => { const file = lostFile(evidence); return file ? [`${id}'s evidence is ${file}, which isn't in this repository`] : []; });
+      return lost.length ? failed(`${lost.join('; ')}: name what a reader can open, an address, a case or a file that is here`) : pass;
+    },
+    'S1.17': () => (manifest.icon ? iconAsked(manifest, e.live) : failed('the manifest names no `icon`: the site\'s own at a lasting address, or a small mark drawn for the package where it has none')),
     'S2.1': () => noted('S2.1'), 'S2.2': () => noted('S2.2'), 'S2.3': () => noted('S2.3'), 'S2.4': () => noted('S2.4'),
     'S2.5': () => {
       const twice = each(rosters, 'no case answers a chapter list yet', ({ chapters: list, name }) => (new Set(list.map((ch) => ch.ref)).size === list.length ? null : `${name} gives a chapter's ref twice`));
@@ -636,12 +644,8 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
   return all;
 }
 
-/**
- * The cases of a source that shows nothing without a sign-in (`auth.unlocks` has `all`) that run signed out: only one that
- * proves it says a sign-in is needed (S7.4) does. Another records the site's refusal in place of its answer.
- */
-export const signedOutCases = (manifest: Manifest, cases: Case[]): string[] => (manifest.auth?.unlocks.includes('all')
-  ? cases.filter((c) => !['derive', 'link', 'reads', 'shortId', 'moved'].includes(c.call) && !c.signedIn && !c.proves?.includes('S7.4')).map((c) => c.name) : []);
+/** The cases that run signed out and have to run signed in (needsSignIn): each records the site's refusal in place of its answer. */
+export const signedOutCases = (manifest: Manifest, cases: Case[]): string[] => cases.filter((c) => !c.signedIn && needsSignIn(manifest, c)).map((c) => c.name);
 
 /**
  * The cases that ask the site and have no verdict against it of their own since they were recorded: not asked in the
@@ -665,6 +669,19 @@ function worksLive(e: Evidence): Part {
   if (failing.length) return failed(failing.slice(0, 3).map(([name, verdict]) => `${name}: ${verdict}`).join('; '));
   if (owed.length) return none(`${owed.join(', ')} ${owed.length === 1 ? 'asks the site and has' : 'ask the site and have'} no verdict against it since recorded`);
   return pass;
+}
+
+// S1.17: a drawn icon stands; the site's own is asked for as the app asks (release.ts iconFault).
+function iconAsked(m: Manifest, live: LiveRecord | undefined): Part {
+  if (!m.icon!.startsWith('https:')) return pass;
+  return live?.icon === 'same' ? pass : live?.icon ? failed(`${live.icon}: give an address that answers it, or a small mark drawn for the package`) : none(`its icon hasn't been asked for as the app asks (npm run sources -- live ${m.id} icon)`);
+}
+// The first file an `evidence` names that isn't here: one in a folder of this repository that has none by that name, or one
+// of the working notes (`.work/`), which no one else has.
+function lostFile(evidence: string): string | undefined {
+  const folders = readdirSync(ROOT);
+  return evidence.replace(/https?:\S+/g, '').match(/[\w.-]+\/[\w./<>-]*/g)?.map((path) => path.replace(/\.$/, ''))
+    .find((path) => path.startsWith('.work/') || (folders.includes(path.split('/')[0]!) && !existsSync(join(ROOT, path))));
 }
 
 /** What a case that runs signed in waits for: the owner's key, or their sign-in in the site's window. */

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { caseFaults, stable } from '../cases.ts';
-import { lacks } from '../release.ts';
+import { iconFault, lacks } from '../release.ts';
 import { readPicture } from '../host.ts';
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
@@ -9,7 +9,7 @@ import { mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'n
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { ROOT } from '../build.ts';
-import { LIVE_REQUESTS, budget, exchangeName, madeUp, nameOf, pictureFile, pruneRecordings, readRecordings, recordedPicture, spend, spent, standIn, unusedRecordings, writeExchange, writeRecording } from '../store.ts';
+import { LIVE_REQUESTS, budget, exchangeName, familyCases, madeUp, nameOf, pictureFile, pruneRecordings, readRecordings, recordedPicture, spend, spent, standIn, unusedRecordings, writeExchange, writeRecording } from '../store.ts';
 import { picturesAway, type Asked, type Case, type Exchanged, type Ran, type Recording } from '../replay/shapes.ts';
 
 test('a picture\'s stand-in is a made-up file the library reads as the same type and size, and whole', () => {
@@ -55,6 +55,27 @@ test('a case\'s exchanges with site pages are recordings it lists, in their plac
   const name = exchangeName({ page: 'reader', route: 'list', value: 'popular' });
   assert.match(name, /^page-reader-list-[0-9a-f]{8}$/);
   assert.notEqual(name, exchangeName({ page: 'reader', route: 'list', value: 'latest' }));
+});
+
+test('S1.17 the icon is asked for as the app asks: a picture, at that address, with no cookies', async () => {
+  const site = (status: number, body: string, headers = {}) => (async (_url: unknown, o?: RequestInit) => { assert.deepEqual([o?.credentials, o?.redirect], ['omit', 'manual']); return new Response(status === 302 ? null : body, { status, headers }); }) as typeof fetch;
+  const at = 'https://example.org/icon.png';
+  assert.equal(await iconFault(at, site(200, '<svg xmlns="http://www.w3.org/2000/svg"/>')), null);
+  assert.match((await iconFault(at, site(200, '<!doctype html><title>Just a moment</title>')))!, /no picture/);
+  assert.match((await iconFault(at, site(302, '', { location: '/other.png' })))!, /answers 302, a redirect/);
+  assert.match((await iconFault(at, site(403, 'no')))!, /answers 403$/);
+  assert.match((await iconFault(at, site(200, `<svg>${' '.repeat(200_000)}`)))!, /over 128 KB/);
+});
+
+test('S10.2 a family\'s case runs signed in on a site that shows nothing signed out, but one that proves the site says so', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'sources-family-'));
+  try {
+    for (const [name, c] of Object.entries({ item: { call: 'item' }, link: { call: 'link' }, refused: { call: 'item', proves: ['S7.4'] } })) writeFileSync(join(dir, `${name}.json`), JSON.stringify({ ...c, args: ['{home}/a'], asks: [] }));
+    const auth = { kind: 'cookies', page: 'https://example.org/', cookies: ['example.org'], asks: ['s'] };
+    const of = (unlocks: string[]) => familyCases(dir, { home: 'https://example.org', auth: { ...auth, unlocks } } as never).filter((c) => c.signedIn).map((c) => c.name);
+    assert.deepEqual(of(['all']), ['item']);
+    assert.deepEqual(of(['original']), []);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
 });
 
 test('a case that must fail passes only on that code', () => {

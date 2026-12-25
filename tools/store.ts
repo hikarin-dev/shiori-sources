@@ -82,11 +82,18 @@ export function readPackage(id: string): Package {
   };
 }
 /**
- * A family's cases (`dir`, its `cases/`) as they are for one of its sites: each its call and arguments, with the site's
- * values put in (siteValues). What a case asks and gives is each site's, never the family's.
+ * Whether a case of `m` has to run signed in: its site shows nothing without a sign-in (`auth.unlocks` has `all`), and the
+ * case asks the site for something else than the proof that it says so (S7.4).
  */
-export function familyCases(dir: string, m: Pick<Manifest, 'home' | 'site'>): Case[] {
-  return readCases(dir).map(({ asks: _asks, gives: _gives, throws: _throws, ...c }) => ({ ...c, args: siteValues(c.args ?? [], m) as Json[], asks: [] }));
+export const needsSignIn = (m: Pick<Manifest, 'auth'>, c: Pick<Case, 'call' | 'proves'>): boolean => !!m.auth?.unlocks.includes('all')
+  && !['derive', 'link', 'reads', 'shortId', 'moved'].includes(c.call) && !c.proves?.includes('S7.4');
+/**
+ * A family's cases (`dir`, its `cases/`) as they are for one of its sites: each its call and arguments, with the site's
+ * values put in (siteValues), and run signed in where the site shows nothing signed out. What a case asks and gives is
+ * each site's, never the family's.
+ */
+export function familyCases(dir: string, m: Pick<Manifest, 'home' | 'site' | 'auth'>): Case[] {
+  return readCases(dir).map(({ asks: _asks, gives: _gives, throws: _throws, ...c }) => ({ ...c, args: siteValues(c.args ?? [], m) as Json[], asks: [], ...(needsSignIn(m, c) ? { signedIn: true } : {}) }));
 }
 /**
  * A family case's arguments with a site's values put in: `{home}` (its home, with no slash at its end) and

@@ -7,7 +7,7 @@
 //
 // (Google Chrome loads no extension from its command line, so it can't be this host.)
 import { spawn } from 'node:child_process';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { createServer } from 'node:net';
 import { join } from 'node:path';
 import type { Asked } from '../../../desktop/source-library/sender.ts';
@@ -49,6 +49,17 @@ export interface BrowserHost {
 /** Starts the host for `manifest` on `profile`. `reached` is told of every address that leaves for the network; after
  *  `allowed` of them nothing more leaves. */
 export async function browserHost(o: { manifest: Manifest; profile: string; allowed: number; reached(url: string): void; args?: string[] }): Promise<BrowserHost> {
+  // One a run killed outright left open still holds the profile: it is closed first, by its own address, which no other
+  // program answers at. (One run at a time holds the profile, start.ts.)
+  const note = `${o.profile}-open.txt`;
+  const left = existsSync(note) ? readFileSync(note, 'utf8') : '';
+  if (left) await new Promise<void>((done) => {
+    const socket = new WebSocket(left);
+    socket.onopen = () => socket.send('{"id":1,"method":"Browser.close"}');
+    socket.onclose = () => done();
+    socket.onerror = () => done();
+    setTimeout(done, 5000);
+  }).then(() => wait(1000));
   const port = await freePort();
   // (The process started here may hand over to another and end, so the browser is known by its port, then by the
   // process id it says it has.)
@@ -62,6 +73,7 @@ export async function browserHost(o: { manifest: Manifest; profile: string; allo
     if (failed || Date.now() > until) { child.kill(); throw new Error('the browser host didn\'t start'); }
     address = await fetch(`http://127.0.0.1:${port}/json/version`).then(async (r) => ((await r.json()) as { webSocketDebuggerUrl: string }).webSocketDebuggerUrl, () => '');
   }
+  writeFileSync(note, address);
   const socket = new WebSocket(address);
   await new Promise<void>((resolve, reject) => { socket.onopen = () => resolve(); socket.onerror = () => reject(new Error('the browser host didn\'t answer')); });
   const over = new Promise<void>((resolve) => { socket.addEventListener('close', () => resolve()); });
@@ -92,6 +104,7 @@ export async function browserHost(o: { manifest: Manifest; profile: string; allo
     // (Its last writes to the profile come after the port is shut.)
     await wait(500);
     kill();
+    rmSync(note, { force: true });
   };
   try { return await host({ manifest: o.manifest, allowed: o.allowed, reached: o.reached, call, gone, close }); } catch (e) { await close(); throw e; }
 }
@@ -193,7 +206,9 @@ async function host({ manifest, allowed, reached, call, gone, close }: { manifes
         for (const until = Date.now() + 30_000; Date.now() < until && await run(session, 'document.readyState').catch(() => '') !== 'complete'; await wait(200));
         const { frameTree } = await call<{ frameTree: { frame: { id: string } } }>('Page.getFrameTree', {}, session);
         const { executionContextId } = await call<{ executionContextId: number }>('Page.createIsolatedWorld', { frameId: frameTree.frame.id }, session);
-        return await read((code) => run(session, code, executionContextId), async () => (await call<{ data: string }>('Page.captureScreenshot', { format: 'png' }, session)).data);
+        return await read((code) => run(session, code, executionContextId), 
+          // (A page shown nowhere may never paint, and its picture never come: it is read without one then.)
+          () => Promise.race([call<{ data: string }>('Page.captureScreenshot', { format: 'png' }, session).then(({ data }) => data), wait(10_000).then(() => '')]));
       } finally { await counted(call('Target.closeTarget', { targetId })); }
     },
     async show(url) {

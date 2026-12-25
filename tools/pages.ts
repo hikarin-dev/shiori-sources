@@ -65,20 +65,10 @@ export async function readSnapshots(pkg: Package, cases: PageCase[] = readPageCa
 }
 
 /**
- * What `read` keeps of a page: all of it, once it has loaded and each of `presses` is pressed, in turn: the first control
- * in sight with those words on it (a site's filters are often made only as they're opened).
+ * What `read` keeps of a page: all of it, once it has loaded and what it is to press is pressed (runner/look.ts: a site's
+ * filters are often made only as they're opened), and stands as it was a moment before.
  */
-export const whole = (presses: string[]) => `globalThis.shioriLook = {
-  left: ${JSON.stringify(presses)},
-  seen() {
-    if (document.readyState !== 'complete') return null;
-    if (this.left.length) {
-      const on = [...document.querySelectorAll('button, [role=button], [role=combobox], [role=tab], summary, a, label')]
-        .find((one) => one.checkVisibility() && [one.innerText, one.getAttribute('aria-label'), one.title].some((words) => words?.trim() === this.left[0]));
-      if (on) { this.left.shift(); on.click(); }
-      return null;
-    }
-    return { open: null, pages: [], listed: [{ ref: 'page' }] };
-  },
+export const WHOLE = `globalThis.shioriLook = {
+  seen: () => (document.readyState === 'complete' ? { open: null, pages: [], listed: [{ ref: String(document.documentElement.outerHTML.length) }] } : null),
   cut: () => JSON.stringify({ html: document.documentElement.outerHTML, words: document.body?.innerText ?? '' }),
 };`;

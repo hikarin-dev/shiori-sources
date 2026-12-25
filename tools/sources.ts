@@ -14,7 +14,7 @@ import { record } from './record.ts';
 import { markReviewed } from './review.ts';
 import { scaffold } from './scaffold.ts';
 import { LIVE_REQUESTS, budget, packageDir, pruneRecordings, readAnswer, readExchanges, readPackage, readRecordings, recordingsDir, spent, writeAnswer, type Package } from './store.ts';
-import { lookScript, readPageCases, readSnapshots, writePageCase, writeSnapshot, whole } from './pages.ts';
+import { lookScript, readPageCases, readSnapshots, writePageCase, writeSnapshot, WHOLE } from './pages.ts';
 import { lookAt, notSignedIn, otherKept, pass, signIn, signOut } from './runner/start.ts';
 import { withBrowser } from './replay/run.ts';
 import { givesHere } from './runner/browser.ts';
@@ -38,7 +38,7 @@ const USAGE = `npm run sources -- <command>
                         store, which every checkout shares).
   live <id> [case…]     ask the real site for every case afresh, in the host's runner (counted), and write
                         live.json. With cases named, ask those alone again and put their verdicts into the
-                        record of this code.
+                        record of this code (\`icon\`: the manifest's icon, as the app asks for it).
   sign-in <id>          the owner's alone: open the source's sign-in window, on the runner's own session, and
                         end when it is closed. For a sign-in by pasting, Shiori Desktop's window the site's
                         cookies are pasted into: they're kept encrypted in the runner's profile, and set on its
@@ -52,7 +52,8 @@ const USAGE = `npm run sources -- <command>
   look <id> [name [address]]
                         open the pages of the site that capture.ts's cases name (or one alone; or a new one, at
                         \`address\`), each counted as a request, cut each down to what capture.ts reads of it, and
-                        write the snapshot and what it says, for the author to read and accept.
+                        write the snapshot and what it says, for the author to read and accept. A case's \`press\` is
+                        pressed first: a way of reading only the reader's own menu turns on.
   read <id> <address> [press…]
                         open one page of the site whole, for research: what it says and links and how it looks,
                         written to .work/<id>/ (never committed), counted as a request. Each \`press\` is the words on
@@ -187,12 +188,13 @@ async function ranLive(id: string, names: string[]): Promise<number> {
   const pkg = readPackage(id);
   const { record, said, live: asked, waiting, elsewhere } = await live(pkg, names);
   for (const [name, verdict] of Object.entries(record.cases)) console.log(`${verdict === 'same' ? 'same' : 'FAIL'}  ${name}${verdict === 'same' ? '' : `  ${verdict}`}`);
+  if (record.icon) console.log(record.icon === 'same' ? 'same  icon' : `FAIL  icon  ${record.icon}`);
   waitingFor(pkg, waiting);
   elsewhereFor(pkg, elsewhere);
   for (const line of said) console.log(`      the page said: ${line}`);
   console.log(`Hosts its requests reached: ${record.hosts.join(', ') || 'none'}`);
   console.log(`${asked} asked of the site now; ${spent(pkg.recordings)} of ${budget(pkg.recordings)} live requests used. Wrote live.json.`);
-  return Object.values(record.cases).every((verdict) => verdict === 'same') ? 0 : 1;
+  return [...Object.values(record.cases), record.icon ?? 'same'].every((verdict) => verdict === 'same') ? 0 : 1;
 }
 
 // The cases a run left out, since they run signed in and the owner hasn't signed in: no key entered, or no session.
@@ -248,8 +250,8 @@ async function looked(id: string, name?: string, address?: string): Promise<numb
 // A page of the site as it stands, for research: its markup, its words and how it looks, in `.work/<id>/`.
 async function readWhole(id: string, address: string, presses: string[]): Promise<number> {
   const pkg = readPackage(id);
-  const [got] = await lookAt(pkg, [{ name: 'read', address }], whole(presses), { picture: true });
-  if (!got?.html) { console.log(`NOTHING SEEN  the page at ${address} didn't open${presses.length ? ', or has no such control to press' : ''}. It answered ${got?.met ?? 'nothing'}`); return 1; }
+  const [got] = await lookAt(pkg, [{ name: 'read', address, press: presses }], WHOLE, { picture: true });
+  if (!got?.html) { console.log(`NOTHING SEEN  the page at ${address} didn't open. It answered ${got?.met ?? 'nothing'}`); return 1; }
   const file = join(ROOT, '.work', id, `read-${createHash('sha256').update([address, ...presses].join('\n')).digest('hex').slice(0, 8)}`);
   mkdirSync(join(ROOT, '.work', id), { recursive: true });
   const { html, words } = JSON.parse(got.html) as { html: string; words: string };

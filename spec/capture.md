@@ -51,7 +51,7 @@ answer is, and one that doesn't fit is no answer.
 
 - **S11.1** On a page of the site's reader it says what is open, and the page of each picture, in every way that reader shows
   pages: a strip, page by page, a volume. Each has other elements, so each has a case, named in `options.json` (`reader`).
-  A way only the reader's own menu turns on, at the same address, is left there with how a picture is read whichever way it's laid out.
+  A way only the reader's own menu turns on, at the same address, is a case that presses it (`press`), never left out for that.
 - **S11.2** On a page of the site that lists galleries it says each one's ref and title.
 
 Every source whose site has web pages people read on has a `capture.ts`. Only a source of a site with
@@ -60,7 +60,8 @@ no such pages (an API alone) goes without, and marks both not applicable (`na`),
 ## How it's proved
 
 Each case is `cases/pages/<name>.json`: the `address` of a page of the site, what its snapshot keeps
-besides the reader's pictures (`keep`, selectors: a list's cards), and what must be said of it
+besides the reader's pictures (`keep`, selectors: a list's cards), the controls pressed first (`press`, each by the
+words on it, its label or its title, in turn: a menu, then the way of reading in it), and what must be said of it
 (`gives`). At least one is a page of the reader for each way it shows pages, and one a list. A list's case is written by hand first, with its
 `keep`: a snapshot holds at most 12 of what each selector keeps, so fewer cards than the site's page is no fault.
 

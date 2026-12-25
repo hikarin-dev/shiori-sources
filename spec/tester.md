@@ -219,7 +219,9 @@ of the points beside it.
 | The check | Points |
 |---|---|
 | The manifest fits the schema, and its patterns are well made | S1.1, S1.6, S1.7, S1.9, S1.11, S4.7, S7.1, S7.5, S8.1, S8.3 |
-| It has an icon | S1.17 |
+| It has an icon, which answered as the app asks for it in the last `live`, or is drawn in the manifest | S1.17 |
+| Its filters ask as every source's do: boxes to tick are one filter's options, never a `toggle` each | S3.4 |
+| What an `na`'s evidence names in this repository is there | S1.9 |
 | Every word the manifest declares is in the spec's list, by its spelling and name | S1.16 |
 | The package's files and their lint | S1.2, S1.3, S1.5, S4.1, S4.2, S4.5, S5.1, S5.2, S7.3 |
 | Each case runs in a fresh frame, and again in a used one, with the same answer | S1.4 |

@@ -15,7 +15,7 @@ npm run sources -- <command>
 | `check <id>` | The lint, the type check, replay, and every check the tester owns: one verdict per point. Lists the recordings no case asks |
 | `prune <id>` | Removes the recordings and exchanges no case asks |
 | `reviewed <id>` | Marks the recordings `check` lists as saying something of people reviewed, as they are now |
-| `live <id> [case…]` | Asks the real site for every case afresh, in the same runner, and writes `live.json`. With cases named, asks those alone again |
+| `live <id> [case…]` | Asks the real site for every case afresh, in the same runner, and writes `live.json`. With cases named, asks those alone again (`icon`: the manifest's icon) |
 | `look <id> [name [address]]` | Opens the site's own pages that `capture.ts`'s cases name (or a new one, at `address`), each counted as a request, and writes the cut-down snapshot and what `capture.ts` says of it ([spec/capture.md](spec/capture.md)) |
 | `read <id> <address> [press…]` | Opens one page of the site whole, for research, counted as a request, presses the controls with those words on them in turn, and writes its markup, its words and a picture of it to `.work/<id>/` (never committed). It needs the manifest's `home` and `hosts` alone |
 | `spent <id>` | How many of the build's live requests are used |
@@ -145,7 +145,7 @@ source that leaves out what its site offers passes every other check, so this is
 - **The search page and its help page:** each control, and each word the box understands (leaving a tag out, an uploader,
   a field by its name) (`orders`, `filters`, `words`). The help is often on a wiki: that is a reference, read freely.
 - **The reader and its settings:** each way it shows pages (`reader`), each with a case of its own for `capture.ts`.
-  A way that only the reader's own menu turns on has no address for a case: it's left, with how a picture is read whichever way it's laid out.
+  A way that only the reader's own menu turns on has a case too, which presses it (`press`, spec/capture.md): `read <id> <address> <press…>` shows the words on each control.
 
 A request named in one place and not in another is looked up, never guessed absent: "there is none" says what was read.
 
@@ -171,7 +171,8 @@ it. For a site people already have galleries from, it's the key those galleries 
 
 [spec/package.md](spec/package.md) has every field. In particular:
 
-- `icon`: the site's own, at a lasting address, or a small mark drawn as an SVG `data:` address.
+- `icon`: the site's own, at a lasting address, or a small mark drawn as an SVG `data:` address where the site has none, or
+  its own is behind a check or a redirect (`live <id> icon` asks for it as the app does).
 - `hosts`: every host a request reaches, each with what it must be sent (`referer`, `origin`,
   `session`, `as`). Nothing a request doesn't need.
 - `pace`, `buckets`, `shares`, with their basis and its evidence ([spec/traffic.md](spec/traffic.md)).
@@ -184,7 +185,8 @@ it. For a site people already have galleries from, it's the key those galleries 
   Look at the page as a person sees it, its filters opened: `read <id> <address> "Show filters"` presses the control with
   those words first, and keeps a picture beside the words. Press the gear or menu in the site's header too:
   some keep filters there. In the manifest each takes the id the table of filters has for it and stands in that table's
-  order ([spec/package.md](spec/package.md), Filters), whatever the site's is. Try each menu for what it does twice over (a second press that leaves out).
+  order ([spec/package.md](spec/package.md), Filters), whatever the site's is, and the control its question asks for: a row of
+  boxes under one name is one filter of the kind `many`, never a `toggle` for each. Try each menu for what it does twice over (a second press that leaves out).
   Its other parts are step 2's answers: `listings`, `words`, `reader`, `fields`, `versions`, `quality`, `api`.
 - `details`: how Browse's cards come by their tags, people, category, language and page or chapter counts (S3.6):
   `inline` where the list's answer has them, else `detailsOf`: `apart` where a few requests serve a whole part's

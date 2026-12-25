@@ -18,13 +18,21 @@ export const FILTER_ORDER = [
   'chapters', 'chapters-most', 'pages', 'pages-most',
   'stars', 'hot',
   'collection', 'uploader',
-  'only', 'hide', 'expunged', 'torrent',
-  'any-language', 'any-uploader', 'any-tag',
+  'only', 'hide',
+  'lift',
 ] as const;
-const OTHERS = FILTER_ORDER.indexOf('any-language') - .5;
+const OTHERS = FILTER_ORDER.indexOf('lift') - .5;
 const placeOf = (id: string) => { const at = (FILTER_ORDER as readonly string[]).indexOf(id); return at < 0 ? OTHERS : at; };
 /** `filters` as they belong. */
 export const inOrder = (filters: string[]): string[] => filters.toSorted((a, b) => placeOf(a) - placeOf(b));
+/**
+ * S3.4: several filters that are each only on or off. What a site asks as a row of boxes under one name is one filter (`many`),
+ * its boxes the options; `any` alone is of another kind (how the genres chosen combine), and one box by itself is a `toggle`.
+ */
+export function togglesFault(filters: NonNullable<Manifest['filters']>): string | null {
+  const alone = filters.filter((f) => f.kind === 'toggle' && f.id !== 'any').map((f) => f.id);
+  return alone.length > 1 ? `the filters ${alone.map((id) => `"${id}"`).join(', ')} are each a \`toggle\`: boxes to tick are options of one filter of the kind \`many\`, under the question they answer (package.md, Filters: \`only\`, \`hide\`, \`lift\`)` : null;
+}
 export interface OfferedMore {
   /** Each detail of the model the source doesn't give, by its name in `gives` (several, by commas), with what was opened to know the site doesn't say it. */
   fields?: Record<string, string>;
@@ -96,6 +104,8 @@ export function wordsFault(offered: OfferedMore | undefined, m: Manifest): strin
 export function readerFault(offered: OfferedMore | undefined, cases: string[]): string | null {
   const said = entries(offered?.reader);
   if (!said.length) return 'options.json has no `reader`: each way the site\'s reader shows pages (a strip, page by page, a volume), by its name there, with the case in cases/pages/ that shows it';
+  const menu = said.find(([, as]) => typeof as !== 'string' && /\bmenu\b|same address/i.test((as as { left?: string }).left ?? ''));
+  if (menu) return `options.json: the reader's "${menu[0]}" is left out because a menu turns it on: a case turns it on with \`press\` (capture.md)`;
   const lost = said.find(([, as]) => (typeof as === 'string' ? !cases.includes(as) : !why(as)));
   return lost ? `options.json: the reader's "${lost[0]}" ${typeof lost[1] === 'string' ? `is the case "${lost[1]}", which shows no page of a reader` : 'is left out with no reason'}` : null;
 }

@@ -8,9 +8,11 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import puppeteer from 'puppeteer-core';
 import { captureScriptOf } from '../build.ts';
+import { readerFault } from '../offered.ts';
 import { verdicts, type Evidence } from '../checks.ts';
 import type { Manifest } from '../host.ts';
-import { lookScript, readSnapshots, whole, writeSnapshot } from '../pages.ts';
+import { WHOLE, lookScript, readSnapshots, writeSnapshot } from '../pages.ts';
+import { pressed } from '../runner/look.ts';
 import { chromePath } from '../replay/run.ts';
 import type { PageCase, PageSeen } from '../replay/shapes.ts';
 import type { Package } from '../store.ts';
@@ -45,6 +47,12 @@ test('S11.1, S11.2: what is open, which page each picture is, and what a page li
   assert.deepEqual(seen.get('reader'), read);
   assert.deepEqual(seen.get('list'), listed, 'a card listed twice is one, and what is no ref is none');
   assert.deepEqual(verdictOf(cases.map((c) => ({ case: c, seen: seen.get(c.name)! }))).map((v) => v.is), ['pass', 'pass']);
+});
+
+test('S11.1 a way of reading a menu turns on is a case that presses it, never left out for that', () => {
+  const reason = (left: string) => readerFault({ reader: { Strip: 'reader', 'Page by page': { left } } }, ['reader']);
+  assert.match(reason('the reader\'s own menu turns it on, at the same address')!, /a case turns it on with `press`/);
+  assert.equal(reason('a perk an account buys: no visitor\'s page shows it'), null);
 });
 
 test('what isn\'t proved says why: no capture.ts, no snapshot, another answer, a page changed, a chapter not named', async () => {
@@ -93,16 +101,15 @@ test('read presses the controls named, in turn, before it keeps the page: what e
   try {
     const page = await browser.newPage();
     await page.setContent(`<button style="display:none">Filters</button><button onclick="this.insertAdjacentHTML('afterend', '<div role=combobox onclick=\\'this.textContent=&quot;Manga, Manhwa&quot;\\'>Type</div>')">Filters</button>`);
-    const keeps = async (presses: string[]) => {
-      await page.evaluate(whole(presses));
-      for (let i = 0; i <= presses.length; i++) {
-        const got = await page.evaluate('shioriLook.seen() && shioriLook.cut()') as string | null;
-        if (got) return (JSON.parse(got) as { words: string }).words.replace(/\s+/g, ' ');
-      }
-      return null;
-    };
-    assert.equal(await keeps([]), 'Filters');
-    assert.equal(await keeps(['No such']), null);
-    assert.equal(await keeps(['Filters', 'Type']), 'Filters Manga, Manhwa');
+    await page.evaluate(WHOLE);
+    const words = async () => (JSON.parse(await page.evaluate('shioriLook.seen() && shioriLook.cut()') as string) as { words: string }).words.replace(/\s+/g, ' ');
+    assert.equal(await words(), 'Filters');
+    assert.equal(await page.evaluate(pressed('No such')), false);
+    assert.equal(await page.evaluate(pressed('Filters')), true, 'the one in sight');
+    assert.equal(await page.evaluate(pressed('Type')), true);
+    assert.equal(await words(), 'Filters Manga, Manhwa');
+    await page.setContent('<div onclick="this.append(\' open\')"><span>Menu</span></div>');
+    assert.equal(await page.evaluate(pressed('Menu')), true, 'one the site made no control of');
+    assert.equal(await page.evaluate('document.body.innerText'), 'Menu open');
   } finally { await browser.close(); }
 });

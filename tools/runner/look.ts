@@ -1,7 +1,8 @@
 // tools/runner/look.ts — pages of the site opened for `look` (sources.ts), on the runner's own session: each in a hidden
 // window, as a visit to it is, but for its sounds and fonts. (Its pictures are loaded: a reader whose pictures fail shows
 // something else in their place.) The script that reads it runs in a world of its own, as a host puts it there, once the page has loaded, and is
-// asked until it says the same twice, or LONGEST has passed. Each page counts as one request of the build's budget. (Where
+// asked until it says the same twice, or LONGEST has passed. What a case presses first (`press`) is pressed as a person
+// would, and what the site then keeps of it in the page's storage is put back after, so the next page opens as before. Each page counts as one request of the build's budget. (Where
 // the browser host asks the site, `browser`, it opens the page, and what leaves for it is counted there.)
 import type { BrowserWindow, Session } from 'electron';
 import { budget, spend, spent } from '../store.ts';
@@ -17,17 +18,23 @@ export async function look(job: Job, session: Session, Window: typeof BrowserWin
   const looked: NonNullable<Result['looked']> = [];
   const wait = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
   const read = async (c: (typeof pages)[number], run: <T>(code: string) => Promise<T>, met: () => string, shot: () => Promise<string>) => {
-    let last = '', seen: PageSeen | null = null;
-    for (const until = Date.now() + LONGEST; Date.now() < until; await wait(AGAIN)) {
+    let last = '', seen: PageSeen | null = null, missing: string | undefined;
+    const kept = c.press?.length ? await until(() => run<string | null>(KEPT)) : null;
+    for (const words of c.press ?? []) {
+      if (!await until(() => run<boolean>(pressed(words)))) { missing = words; break; }
+      await wait(AGAIN);
+    }
+    for (const until = Date.now() + LONGEST; !missing && Date.now() < until; await wait(AGAIN)) {
       // (Put in again where the page has gone on to another document.)
       seen = await run<PageSeen | null>(`globalThis.shioriLook ? shioriLook.seen() : (() => { ${script}\n; return shioriLook.seen(); })()`).catch(() => null);
       const now = JSON.stringify(seen);
       if (now === last && (seen?.pages.length || seen?.listed?.length)) break;
       last = now;
     }
+    if (kept) await run(`localStorage.clear(); Object.assign(localStorage, ${kept});`).catch(() => {});
     const found = !!(seen?.pages.length || seen?.listed?.length);
     const [title, address] = await run<[string, string]>('[document.title, location.href]');
-    looked.push({ name: c.name, title, address, ...(found ? { seen: seen!, html: await run<string>(`shioriLook.cut(${JSON.stringify(c.keep ?? [])})`), ...(picture ? { picture: await shot() } : {}) } : { met: `${met()} ${await run<string>(MET).catch(String)}` }) });
+    looked.push({ name: c.name, title, address, ...(found ? { seen: seen!, html: await run<string>(`shioriLook.cut(${JSON.stringify(c.keep ?? [])})`), ...(picture ? { picture: await shot() } : {}) } : { met: `${missing ? `with no control in sight that says "${missing}": ` : ''}${met()} ${await run<string>(MET).catch(String)}` }) });
   };
   session.webRequest.onBeforeRequest((details, answer) => answer({ cancel: ['media', 'font'].includes(details.resourceType) }));
   let status = 0;
@@ -51,6 +58,25 @@ export async function look(job: Job, session: Session, Window: typeof BrowserWin
   }
   return { looked, live: looked.length };
 }
+
+// Asks until something is answered, or LONGEST has passed (null then).
+async function until<T>(ask: () => Promise<T>): Promise<T | null> {
+  for (const end = Date.now() + LONGEST; Date.now() < end; await new Promise((resolve) => setTimeout(resolve, AGAIN))) {
+    const got = await ask().catch(() => null);
+    if (got) return got;
+  }
+  return null;
+}
+// What the site keeps in the page's storage, once the page has loaded.
+const KEPT = `document.readyState === 'complete' ? JSON.stringify({ ...localStorage }) : null`;
+/** Presses the first control in sight with those words on it, by its text, its label or its title (or, where no control has them, the innermost element that does): whether there was one. */
+export const pressed = (words: string) => `(() => {
+  const says = (one) => one.checkVisibility() && [one.innerText, one.getAttribute('aria-label'), one.title].some((said) => said?.trim() === ${JSON.stringify(words)});
+  const on = [...document.querySelectorAll('button, [role=button], [role=combobox], [role=tab], [role=radio], [role=menuitemradio], [role=option], summary, a, label')].find(says)
+    ?? [...document.querySelectorAll('body *')].findLast(says);
+  on?.click();
+  return !!on;
+})()`;
 
 // What a page that showed nothing is, for the author: its first words, and its first pictures as written.
 const MET = `JSON.stringify({ words: (document.body?.innerText ?? '').replace(/\\s+/g, ' ').slice(0, 300), pictures: [...document.images].slice(0, 6).map((i) => i.cloneNode().outerHTML.slice(0, 300)) })`;

@@ -259,10 +259,13 @@ interface Words {
 - **S1.8** `gives` is exactly the set of model fields the source's cases fill. A field declared
   and never filled fails, and so does a field filled and not declared.
 - **S1.9** Every point marked "not applicable" is in `na` with a reason and its evidence: the
-  address or the reference that shows the site lacks the thing.
+  address or the reference that shows the site lacks the thing. A reader can open it: an address, a case, or a
+  file of this repository, never a working note.
 - **S1.16** A category or a rating outside the app's own is declared in `words`, by the spec's
   spelling and name for it.
-- **S1.17** It has an `icon`: the site's own, or for a site with none the mark drawn for the package.
+- **S1.17** It has an `icon`: the site's own, or for a site with none the mark drawn for the package. The app asks for it
+  by its address alone, with no cookies, and follows no redirect: one behind a check or led elsewhere never shows, so
+  that site's is drawn. `live` asks for it that way.
 
 A filter and an order are owed only where the site serves the filtered answer in the same single
 request as the list or search itself, or where the answer already fetched carries what it filters
@@ -292,8 +295,16 @@ first comes first, then what narrows less or is used less. `check` holds the man
 | 5. How long | `chapters`, `chapters-most`, `pages`, `pages-most` | at least, at most |
 | 6. How it's liked | `stars`, `hot` | the least score; what is read most now |
 | 7. Where it's from | `collection`, `uploader` | a part of the site; who posted it |
-| 8. What else it has or lacks | `only`, `hide`, `expunged`, `torrent` | and any filter this table doesn't name |
-| 9. The account's own settings | `any-language`, `any-uploader`, `any-tag` | each lifts one the person set on the site |
+| 8. What else it has or lacks | `only`, `hide` | boxes to tick: show only those that… (expunged, with a torrent), leave out those that… (duplicates); and any filter this table doesn't name |
+| 9. The account's own settings | `lift` | boxes to tick: which of the filters a person set on the site don't count here (its language, uploader, tags) |
+
+**The control follows the question, not the site's markup**, so the same thing is asked the same way in every source:
+
+- **Boxes under one name, or that answer one question, are one filter of the kind `many`:** its name is the question
+  ("Show only", "Disable custom filters for"), its options the boxes, each by the site's own word and no longer ("Language", not
+  "Lift my own language filter on the site"). Never a `toggle` for each: `check` refuses more than one beside `any`.
+- **A `toggle` is one box that stands alone:** no other answers its question.
+- **A choice that shuts out the others is `one`,** a drop-down on the site or not. What is typed is `text`.
 
 A filter takes the id the table has for what it does, though the site calls it something else (its name says the site's word).
 One it has none for takes an id of its own, and stands at the end of the eighth. A filter's options come as a person looks through them: a scale
@@ -426,7 +437,8 @@ share.
   - What a case asks and gives is each site's, since a site's recordings and answers are its
     own. `record <site>` writes the site's record of a family's case into the site's `cases/`,
     under the same name, and replay runs that. A site's record may add `signedIn`, where the
-    site needs a sign-in the family doesn't.
+    site needs a sign-in the family doesn't. On a site that shows nothing signed out (`auth.unlocks` has `all`)
+    each runs signed in by itself, but one that proves the site says so (S7.4).
   - A family's case not yet recorded for a site is left out of its replay and its `live`, and
     waits to be recorded.
   - A site has cases of its own besides, for what only it has (its own galleries, its account).

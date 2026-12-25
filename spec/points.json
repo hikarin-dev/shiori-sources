@@ -9,7 +9,7 @@
     {"id":"S1.6","of":"source","owed":"required","proof":["schema"],"words":"Its id is its own and never changes"},
     {"id":"S1.7","of":"source","owed":"required","proof":["schema"],"words":"What it says of the whole site is well made"},
     {"id":"S1.8","of":"source","owed":"required","proof":["tester"],"words":"It gives every detail it says it gives"},
-    {"id":"S1.9","of":"source","owed":"required","proof":["schema"],"words":"What it lacks is explained, with evidence"},
+    {"id":"S1.9","of":"source","owed":"required","proof":["schema","tester"],"words":"What it lacks is explained, with evidence"},
     {"id":"S1.10","of":"source","owed":"required","proof":["tester","live"],"words":"Its requests reach only the sites it names"},
     {"id":"S1.11","of":"source","owed":"required","proof":["schema"],"words":"It names its sites exactly"},
     {"id":"S1.12","of":"source","owed":"required","proof":["tester"],"words":"Each title has one lasting reference"},

@@ -13,10 +13,12 @@ import { SPEC, manifestFaults, needsOf, nextVersion, type CallName, type Index, 
 import { lintSite, siteReplaces } from './lint.ts';
 import { readPageCases, readSnapshots } from './pages.ts';
 import { toReview } from './review.ts';
-import { readAnswer, readExchanges, readPackage, readRecordings, unusedRecordings, type Package } from './store.ts';
+import { readAnswer, readExchanges, readPackage, readRecordings, spend, unusedRecordings, type Package } from './store.ts';
 import { develop, type Start } from './runner/start.ts';
+import type { Result } from './runner/shapes.ts';
 import { withBrowser } from './replay/run.ts';
 import { GIVES } from '../../desktop/source-library/packages.ts';
+import { ICON_MOST, iconType } from '../../src/sources/repositories.ts';
 import { givesHere } from './runner/browser.ts';
 import { hostWait, neededElsewhere, picturesAway, waitsForHost, waitsForOwner, type Case, type Input, type Loaded } from './replay/shapes.ts';
 
@@ -166,22 +168,38 @@ function usual(value: unknown): unknown {
 }
 
 /**
+ * What is wrong with the icon at `address`, or null: asked as the app asks for it (src/sources/repositories.ts), by its
+ * address alone, with no cookies, and led nowhere else.
+ */
+export async function iconFault(address: string, ask: typeof fetch = fetch): Promise<string | null> {
+  try {
+    const res = await ask(address, { credentials: 'omit', redirect: 'manual', signal: AbortSignal.timeout(30_000) });
+    if (res.status !== 200) return `its icon answers ${res.status}${res.headers.get('location') ? `, a redirect, which the app doesn't follow for an icon` : ''}`;
+    const bytes = new Uint8Array(await res.arrayBuffer());
+    return bytes.length > ICON_MOST ? `its icon is over ${ICON_MOST / 1024} KB` : iconType(bytes) ? null : 'what its icon\'s address answers is no picture the app shows';
+  } catch (thrown) { return `its icon didn't come: ${(thrown as Error).message}`; }
+}
+
+/**
  * The run against the real site, in the host's runner: every case asked afresh, at the source's pace, counted, its
  * site pages and its session the host's own. Each call must still answer what its recordings showed, by shape (the
  * site's content moves on; its fields mustn't go missing). With cases named, those alone are asked again and their
  * verdicts replace the old ones, in a record of this same code. Each verdict is kept with when it was given (`asked`),
- * so a case recorded again after it is known to need asking again.
+ * so a case recorded again after it is known to need asking again. The icon is asked too, by the name `icon`.
  */
 export async function live(pkg: Package, names: string[] = [], o: Start = {}): Promise<{ record: LiveRecord & { cases: Record<string, string>; asked: Record<string, string> }; live: number; said: string[]; waiting: string[]; elsewhere: string[] }> {
   const before = names.length ? (existsSync(liveFile(pkg)) ? json(liveFile(pkg)) as LiveRecord & { cases: Record<string, string> } : undefined) : undefined;
   if (names.length && before?.sourceHash !== sourceHash(pkg)) throw new Error('there is no record of a whole run against this code to put a case\'s verdict into: run every case');
-  const unknown = names.filter((name) => !pkg.cases.some((c) => c.name === name));
+  const named = names.filter((name) => name !== 'icon');
+  const unknown = named.filter((name) => !pkg.cases.some((c) => c.name === name));
   if (unknown.length) throw new Error(`no case named ${unknown.join(', ')}`);
   // (A family's case not yet recorded for the site has no answer to hold the site's to: it's recorded first.)
   const unrecorded = names.filter((name) => pkg.unrecorded?.includes(name));
   if (unrecorded.length) throw new Error(`${unrecorded.join(', ')} ${unrecorded.length === 1 ? 'is a case' : 'are cases'} of its family not yet recorded for this site: record first (npm run sources -- record ${pkg.id} ${unrecorded.join(' ')})`);
   const asked = (names.length ? pkg.cases.filter((c) => names.includes(c.name)) : pkg.cases).filter((c) => !pkg.unrecorded?.includes(c.name));
-  const out = await develop(pkg, 'live', asked, o);
+  const out = asked.length ? await develop(pkg, 'live', asked, o) : { ran: [], live: 0, hosts: [], said: [] } as Result;
+  const drawn = !pkg.manifest.icon?.startsWith('https:'), icon = !drawn && (!names.length || names.length > named.length);
+  if (icon) { spend(pkg.recordings); out.live++; }
   const cases: Record<string, string> = { ...before?.cases };
   // (A record made before verdicts were kept with their time gives each its own.)
   const when: Record<string, string> = { ...Object.fromEntries(Object.keys(cases).map((name) => [name, before!.at])), ...before?.asked };
@@ -203,6 +221,7 @@ export async function live(pkg: Package, names: string[] = [], o: Start = {}): P
   const paged = out.ran.some((ran) => ran.pages > 0) || before?.points['S5.4'] !== undefined;
   const record = {
     at, sourceHash: sourceHash(pkg), requests: (before?.requests ?? 0) + out.live, hosts: [...hosts].sort(), cases, asked: when,
+    ...(icon ? { icon: await iconFault(pkg.manifest.icon!) ?? 'same' } : before?.icon ? { icon: before.icon } : {}),
     // A site of a family passes against its own site by this run alone (S10.3).
     points: {
       'S3.15': verdict, ...(reached ? { 'S1.10': verdict, 'S4.3': verdict } : {}), ...(paged ? { 'S5.1': verdict, 'S5.4': verdict } : {}),

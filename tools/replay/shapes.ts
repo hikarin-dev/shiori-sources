@@ -165,6 +165,8 @@ export interface PageSeen {
 export interface PageCase {
   name: string;
   address: string;
+  /** The controls pressed first, in turn, each by the words on it: a way of reading only the reader's own menu turns on. */
+  press?: string[];
   /** What its snapshot keeps besides the reader's pictures, as selectors. */
   keep?: string[];
   /** What must be said of it. */
