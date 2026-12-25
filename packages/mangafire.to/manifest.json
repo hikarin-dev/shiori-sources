@@ -233,6 +233,29 @@
       ]
     },
     {
+      "id": "type",
+      "name": "Type",
+      "kind": "many",
+      "options": [
+        {
+          "id": "manga",
+          "name": "Manga"
+        },
+        {
+          "id": "manhwa",
+          "name": "Manhwa"
+        },
+        {
+          "id": "manhua",
+          "name": "Manhua"
+        },
+        {
+          "id": "other",
+          "name": "Other"
+        }
+      ]
+    },
+    {
       "id": "any",
       "name": "Any of the genres and themes, not all",
       "kind": "toggle"
@@ -924,29 +947,6 @@
         {
           "id": "shounen",
           "name": "Shounen"
-        }
-      ]
-    },
-    {
-      "id": "type",
-      "name": "Type",
-      "kind": "many",
-      "options": [
-        {
-          "id": "manga",
-          "name": "Manga"
-        },
-        {
-          "id": "manhwa",
-          "name": "Manhwa"
-        },
-        {
-          "id": "manhua",
-          "name": "Manhua"
-        },
-        {
-          "id": "other",
-          "name": "Other"
         }
       ]
     },

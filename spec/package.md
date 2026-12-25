@@ -51,8 +51,8 @@ fewer. Its `api` is written from that documentation, read whole:
 
 Each is named as the site names it, with the id of the manifest's sort or filter (or `tags`,
 `people`, `languages` of its `search`, or `setting:<id>`). `lists` is for a list that isn't an order
-of the search too. `check` fails what's missing on either side (S3.4). `filters` is in the order the site's search page shows
-them, from its top, row by row, with what is only typed in its search box last; `check` fails a manifest whose filters come in
+of the search too. `check` fails what's missing on either side (S3.4). `filters` is in the site's order (S3.4): a filter
+panel it opens over any page first, then its search page from the top, row by row, with what is only typed in its search box last; `check` fails a manifest whose filters come in
 another.
 
 `listings` is every list and ranking the site shows a visitor (S3.1), by its name there: its front page's parts, its

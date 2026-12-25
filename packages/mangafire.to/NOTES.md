@@ -124,7 +124,8 @@ source gives the same refs, character for character.
   kept an hour), and by a language. A name the site doesn't have finds nothing. With no words, relevance is the
   latest order, as the site's page has it. Several genres or themes chosen are all required (`*_mode=and`), as the
   site's page asks; its switch to any of them is a filter (`any`).
-- **Filters,** in its Browse page's order: genres (and formats), themes and demographics chosen and left out (all it leaves out goes
+- **Filters,** the content rating and type first, as in the Settings window its gear opens over any page, then in its Browse
+  page's order: genres (and formats), themes and demographics chosen and left out (all it leaves out goes
   as `genres_ex[]`, whichever they are: its own script sends the three so), type, status, content rating, a first and a
   last year, a least and a most number of chapters. The site's order by rank is an order too. Their option ids are the names in lower case; the site's ids are in the
   source.
