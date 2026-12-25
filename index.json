@@ -1,7 +1,7 @@
 {
   "format": 1,
   "spec": "1",
-  "made": "2026-12-25T14:29:18.734Z",
+  "made": "2026-12-25T15:30:03.254Z",
   "packages": [
     {
       "id": "e-hentai.org",
@@ -500,7 +500,7 @@
     },
     {
       "id": "omegascans.org",
-      "version": "1.9",
+      "version": "1.10",
       "spec": "1.1",
       "name": "Omega Scans",
       "icon": "https://omegascans.org/favicon.ico",
@@ -515,12 +515,12 @@
         "media.omegascans.org"
       ],
       "needs": [],
-      "path": "packages/omegascans.org/1.9/",
+      "path": "packages/omegascans.org/1.10/",
       "files": {
-        "manifest.json": "c5b7012a656b73742c46274eed14ecf8bcea4c329ece0534c2598f53372a7b98",
-        "source.js": "9fc8840fe2af093d09a96551775368c231cfd5807c5eeff98ff8437373ace552",
-        "capture.js": "b894a64cd8f5ee172cc38f4ce149727159264938d989bac52a735cf4e5262ad6",
-        "report.json": "01158d2058a6b2069d6f73cf32cd65d97c233fde5eeca2cba47cc8e53543f0b5"
+        "manifest.json": "c4863d99027aef2929f02e6fe4671310565a518290bc49a5da8efabf7ea7c776",
+        "source.js": "2998b9975b52d07e6278ac2d225980ca2e57636de42fcf342373f155c595667d",
+        "capture.js": "1471f9d4c74f77d252dca99d5a8a4f626c9b3a5842b409347671f8a57228e70d",
+        "report.json": "60452811beee8d7fbcda0e249e2de86e2e4c0013dbdf50b9069b46ee6540d37e"
       }
     },
     {
