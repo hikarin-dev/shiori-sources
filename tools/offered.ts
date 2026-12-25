@@ -5,6 +5,26 @@
 import type { Manifest } from './host.ts';
 
 export type Left = { left: string };
+
+/**
+ * A search's filters in the order every source gives them (package.md, Filters): what a person decides first comes first, a
+ * filter that leaves out right after the one that chooses the same. One the table doesn't name stands where `OTHERS` is.
+ */
+export const FILTER_ORDER = [
+  'rating', 'type', 'category',
+  'language', 'original',
+  'genre', 'not-genre', 'theme', 'not-theme', 'any', 'demographic', 'not-demographic', 'exclude',
+  'status', 'year', 'year-to', 'before',
+  'chapters', 'chapters-most', 'pages', 'pages-most',
+  'stars', 'hot',
+  'collection', 'uploader',
+  'only', 'hide', 'expunged', 'torrent',
+  'any-language', 'any-uploader', 'any-tag',
+] as const;
+const OTHERS = FILTER_ORDER.indexOf('any-language') - .5;
+const placeOf = (id: string) => { const at = (FILTER_ORDER as readonly string[]).indexOf(id); return at < 0 ? OTHERS : at; };
+/** `filters` as they belong. */
+export const inOrder = (filters: string[]): string[] => filters.toSorted((a, b) => placeOf(a) - placeOf(b));
 export interface OfferedMore {
   /** Each detail of the model the source doesn't give, by its name in `gives` (several, by commas), with what was opened to know the site doesn't say it. */
   fields?: Record<string, string>;

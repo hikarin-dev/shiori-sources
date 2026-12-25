@@ -5,7 +5,7 @@
     null,
     {
       "filters": {
-        "content": "none",
+        "rating": "none",
         "year": "2023"
       },
       "sort": "rated"

@@ -51,9 +51,7 @@ fewer. Its `api` is written from that documentation, read whole:
 
 Each is named as the site names it, with the id of the manifest's sort or filter (or `tags`,
 `people`, `languages` of its `search`, or `setting:<id>`). `lists` is for a list that isn't an order
-of the search too. `check` fails what's missing on either side (S3.4). `filters` is in the site's order (S3.4): a filter
-panel it opens over any page first, then its search page from the top, row by row, with what is only typed in its search box last; `check` fails a manifest whose filters come in
-another.
+of the search too. `check` fails what's missing on either side (S3.4).
 
 `listings` is every list and ranking the site shows a visitor (S3.1), by its name there: its front page's parts, its
 menus', a "top" or "popular" page's, each window of time by itself. Each is the manifest's list or the search's order
@@ -281,6 +279,26 @@ that hides the rest there: only where the site's search truly can't take it.
 | `many` | any of `options` | the ids chosen, in their order | none |
 | `toggle` | on or off | `true` or `false` | `false` |
 | `text` | words, in the site's own terms | the words, trimmed | `''` |
+
+**Every source gives its filters in one order, by the same ids** (S3.4), whatever order the site has: what a person decides
+first comes first, then what narrows less or is used less. `check` holds the manifest to it.
+
+| | In this order | What they are |
+|---|---|---|
+| 1. What it is | `rating`, `type`, `category` | the content rating (or adult content, yes or no); manga, manhwa…; doujinshi, artist CG… |
+| 2. Its language | `language`, `original` | what it can be read in; what it was made in |
+| 3. What it's about | `genre`, `not-genre`, `theme`, `not-theme`, `any`, `demographic`, `not-demographic`, `exclude` | each choice with its leave-out right after it; `any`: any of those chosen, not all; `exclude`: tags left out, typed |
+| 4. When | `status`, `year`, `year-to`, `before` | ongoing, completed…; the years it's from; posted on or before a day |
+| 5. How long | `chapters`, `chapters-most`, `pages`, `pages-most` | at least, at most |
+| 6. How it's liked | `stars`, `hot` | the least score; what is read most now |
+| 7. Where it's from | `collection`, `uploader` | a part of the site; who posted it |
+| 8. What else it has or lacks | `only`, `hide`, `expunged`, `torrent` | and any filter this table doesn't name |
+| 9. The account's own settings | `any-language`, `any-uploader`, `any-tag` | each lifts one the person set on the site |
+
+A filter takes the id the table has for what it does, though the site calls it something else (its name says the site's word).
+One it has none for takes an id of its own, and stands at the end of the eighth. A filter's options come as a person looks through them: a scale
+from its mild end (`safe` first), a long list of names by the alphabet, languages and categories the most common first, and
+"none" or "other" last.
 
 ### What the release job adds
 

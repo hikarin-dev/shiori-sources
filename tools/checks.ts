@@ -13,7 +13,7 @@ import {
 } from './host.ts';
 import { DECLARABLE } from '../lib/words.ts';
 import { siteReplaces } from './lint.ts';
-import { fieldsFault, listingsFault, readerFault, why, wordsFault, type OfferedMore } from './offered.ts';
+import { fieldsFault, inOrder, listingsFault, readerFault, why, wordsFault, type OfferedMore } from './offered.ts';
 import type { Package } from './store.ts';
 import type { Asked, Case, Loaded, Output, PageCase, PageSeen, PictureSeen, Ran } from './replay/shapes.ts';
 import { givesHere } from './runner/browser.ts';
@@ -159,9 +159,8 @@ function optionsFault(offered: Offered | undefined, manifest: Manifest): string 
     const unsaid = (kind === 'orders' ? sorts : filters).find((id) => !Object.values(said).includes(id));
     if (unsaid) return `options.json: the manifest's "${unsaid}" is none of the site's ${kind} it names`;
   }
-  const there = [...new Set(Object.values(offered.filters!))].filter((as) => typeof as === 'string' && filters.includes(as));
-  const moved = filters.findIndex((id, i) => id !== there[i]);
-  if (moved >= 0) return `the manifest's filters aren't in the site's order: "${filters[moved]}" stands where options.json (\`filters\`, in the order the site's search page shows them) has "${there[moved]}"`;
+  const order = inOrder(filters), moved = filters.findIndex((id, i) => id !== order[i]);
+  if (moved >= 0) return `the manifest's filters aren't in the library's order (package.md, Filters): "${filters[moved]}" stands where "${order[moved]}" belongs. In order: ${order.join(', ')}`;
   const apart = manifest.search && lists.find((id) => !sorts.includes(id) && !(typeof offered.lists?.[id] === 'string' && offered.lists[id].trim()));
   return apart ? `the list "${apart}" isn't an order of the search: make it one, or say in options.json (\`lists\`) why the site's search can't be in that order` : null;
 }

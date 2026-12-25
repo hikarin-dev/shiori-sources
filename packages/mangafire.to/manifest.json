@@ -256,11 +256,6 @@
       ]
     },
     {
-      "id": "any",
-      "name": "Any of the genres and themes, not all",
-      "kind": "toggle"
-    },
-    {
       "id": "genre",
       "name": "Genres",
       "kind": "many",
@@ -895,6 +890,11 @@
           "name": "Zombies"
         }
       ]
+    },
+    {
+      "id": "any",
+      "name": "Any of the genres and themes, not all",
+      "kind": "toggle"
     },
     {
       "id": "demographic",

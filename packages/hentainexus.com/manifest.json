@@ -87,6 +87,16 @@
   },
   "filters": [
     {
+      "id": "exclude",
+      "name": "Leave out tags (by commas)",
+      "kind": "text",
+      "on": [
+        "latest",
+        "favourites",
+        "search"
+      ]
+    },
+    {
       "id": "pages",
       "name": "Pages",
       "kind": "one",
@@ -116,16 +126,6 @@
           "id": "min-200",
           "name": "200+"
         }
-      ]
-    },
-    {
-      "id": "not",
-      "name": "Tags left out",
-      "kind": "text",
-      "on": [
-        "latest",
-        "favourites",
-        "search"
       ]
     }
   ],

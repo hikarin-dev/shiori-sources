@@ -17,7 +17,7 @@
     "language: (one)": "languages",
     "category:": "category",
     "pages:": "pages",
-    "-word": "not"
+    "-word": "exclude"
   },
   "versions": {
     "left": "a gallery's page and the API join it to no other version: each translation is an upload of its own, and `related` is galleries like it"
@@ -75,7 +75,7 @@
     }
   },
   "words": {
-    "-term": "not",
+    "-term": "exclude",
     "tag:, parody:, character:, group:": "tags",
     "artist:": "people",
     "language:": "languages",

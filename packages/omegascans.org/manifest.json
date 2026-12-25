@@ -78,40 +78,6 @@
   },
   "filters": [
     {
-      "id": "status",
-      "name": "Status",
-      "kind": "one",
-      "on": [
-        "search",
-        "latest",
-        "popular",
-        "new",
-        "official"
-      ],
-      "options": [
-        {
-          "id": "all",
-          "name": "All"
-        },
-        {
-          "id": "ongoing",
-          "name": "Ongoing"
-        },
-        {
-          "id": "hiatus",
-          "name": "On hiatus"
-        },
-        {
-          "id": "dropped",
-          "name": "Dropped"
-        },
-        {
-          "id": "completed",
-          "name": "Completed"
-        }
-      ]
-    },
-    {
       "id": "genre",
       "name": "Genres",
       "kind": "many",
@@ -142,6 +108,40 @@
         {
           "id": "romance",
           "name": "Romance"
+        }
+      ]
+    },
+    {
+      "id": "status",
+      "name": "Status",
+      "kind": "one",
+      "on": [
+        "search",
+        "latest",
+        "popular",
+        "new",
+        "official"
+      ],
+      "options": [
+        {
+          "id": "all",
+          "name": "All"
+        },
+        {
+          "id": "ongoing",
+          "name": "Ongoing"
+        },
+        {
+          "id": "hiatus",
+          "name": "On hiatus"
+        },
+        {
+          "id": "dropped",
+          "name": "Dropped"
+        },
+        {
+          "id": "completed",
+          "name": "Completed"
         }
       ]
     }

@@ -92,6 +92,32 @@
   },
   "filters": [
     {
+      "id": "rating",
+      "name": "Adult content",
+      "kind": "one",
+      "on": [
+        "search",
+        "latest",
+        "popular",
+        "trending",
+        "new"
+      ],
+      "options": [
+        {
+          "id": "any",
+          "name": "Any"
+        },
+        {
+          "id": "none",
+          "name": "None"
+        },
+        {
+          "id": "only",
+          "name": "Only"
+        }
+      ]
+    },
+    {
       "id": "genre",
       "name": "Genres",
       "kind": "many",
@@ -270,44 +296,6 @@
       ]
     },
     {
-      "id": "year",
-      "name": "Year of release",
-      "kind": "text",
-      "on": [
-        "search",
-        "latest",
-        "popular",
-        "trending",
-        "new"
-      ]
-    },
-    {
-      "id": "content",
-      "name": "Adult content",
-      "kind": "one",
-      "on": [
-        "search",
-        "latest",
-        "popular",
-        "trending",
-        "new"
-      ],
-      "options": [
-        {
-          "id": "any",
-          "name": "Any"
-        },
-        {
-          "id": "none",
-          "name": "None"
-        },
-        {
-          "id": "only",
-          "name": "Only"
-        }
-      ]
-    },
-    {
       "id": "status",
       "name": "Status",
       "kind": "many",
@@ -328,17 +316,29 @@
           "name": "Completed"
         },
         {
-          "id": "cancelled",
-          "name": "Canceled"
-        },
-        {
           "id": "hiatus",
           "name": "On hold"
+        },
+        {
+          "id": "cancelled",
+          "name": "Canceled"
         },
         {
           "id": "upcoming",
           "name": "Upcoming"
         }
+      ]
+    },
+    {
+      "id": "year",
+      "name": "Year of release",
+      "kind": "text",
+      "on": [
+        "search",
+        "latest",
+        "popular",
+        "trending",
+        "new"
       ]
     }
   ],

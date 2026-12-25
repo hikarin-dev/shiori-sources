@@ -49,6 +49,18 @@
   },
   "filters": [
     {
+      "id": "category",
+      "name": "Category",
+      "kind": "one",
+      "on": ["latest", "popular", "popular-week", "popular-month", "popular-all", "search"],
+      "options": [
+        { "id": "all", "name": "All" },
+        { "id": "doujinshi", "name": "Doujinshi" },
+        { "id": "manga", "name": "Manga" },
+        { "id": "misc", "name": "Misc" }
+      ]
+    },
+    {
       "id": "language",
       "name": "Language",
       "kind": "one",
@@ -61,16 +73,10 @@
       ]
     },
     {
-      "id": "category",
-      "name": "Category",
-      "kind": "one",
-      "on": ["latest", "popular", "popular-week", "popular-month", "popular-all", "search"],
-      "options": [
-        { "id": "all", "name": "All" },
-        { "id": "doujinshi", "name": "Doujinshi" },
-        { "id": "manga", "name": "Manga" },
-        { "id": "misc", "name": "Misc" }
-      ]
+      "id": "exclude",
+      "name": "Leave out tags (by commas)",
+      "kind": "text",
+      "on": ["latest", "popular", "popular-week", "popular-month", "popular-all", "search"]
     },
     {
       "id": "pages",
@@ -84,12 +90,6 @@
         { "id": "min-100", "name": "100+" },
         { "id": "min-200", "name": "200+" }
       ]
-    },
-    {
-      "id": "not",
-      "name": "Tags left out",
-      "kind": "text",
-      "on": ["latest", "popular", "popular-week", "popular-month", "popular-all", "search"]
     }
   ],
   "details": "apart",

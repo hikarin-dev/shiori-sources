@@ -16,7 +16,7 @@
     "Genres condition (OR / AND)": "any",
     "Author, Artist": "people",
     "Year of Released": "year",
-    "Adult content": "content",
+    "Adult content": "rating",
     "Status": "status",
     "A genre's own link": "tags"
   },

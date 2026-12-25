@@ -298,7 +298,7 @@ export default defineSource((h, site) => {
       const chosen = how?.filters?.category;
       const kept = Array.isArray(chosen) ? chosen.filter((c): c is string => typeof c === 'string' && c in BITS) : [];
       if (kept.length) url.searchParams.set('f_cats', String(ALL_BITS - kept.reduce((sum, c) => sum + BITS[c]!, 0)));
-      const stars = STARS[String(how?.filters?.rating ?? '')];
+      const stars = STARS[String(how?.filters?.stars ?? '')];
       if (stars) { url.searchParams.set('f_srdd', String(stars)); url.searchParams.set('f_sr', 'on'); }
       const fewest = FEWEST[String(how?.filters?.pages ?? '')];
       if (fewest) url.searchParams.set('f_spf', String(fewest));

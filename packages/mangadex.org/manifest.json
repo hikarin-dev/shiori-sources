@@ -216,11 +216,6 @@
   },
   "filters": [
     {
-      "id": "exclude",
-      "name": "Leave out tags (by commas)",
-      "kind": "text"
-    },
-    {
       "id": "rating",
       "name": "Content rating",
       "kind": "many",
@@ -240,33 +235,6 @@
         {
           "id": "pornographic",
           "name": "Pornographic"
-        }
-      ]
-    },
-    {
-      "id": "demographic",
-      "name": "Demographic",
-      "kind": "many",
-      "options": [
-        {
-          "id": "shounen",
-          "name": "Shounen"
-        },
-        {
-          "id": "shoujo",
-          "name": "Shoujo"
-        },
-        {
-          "id": "seinen",
-          "name": "Seinen"
-        },
-        {
-          "id": "josei",
-          "name": "Josei"
-        },
-        {
-          "id": "none",
-          "name": "None"
         }
       ]
     },
@@ -318,8 +286,35 @@
       ]
     },
     {
-      "id": "year",
-      "name": "Year",
+      "id": "demographic",
+      "name": "Demographic",
+      "kind": "many",
+      "options": [
+        {
+          "id": "shounen",
+          "name": "Shounen"
+        },
+        {
+          "id": "shoujo",
+          "name": "Shoujo"
+        },
+        {
+          "id": "seinen",
+          "name": "Seinen"
+        },
+        {
+          "id": "josei",
+          "name": "Josei"
+        },
+        {
+          "id": "none",
+          "name": "None"
+        }
+      ]
+    },
+    {
+      "id": "exclude",
+      "name": "Leave out tags (by commas)",
       "kind": "text"
     },
     {
@@ -344,6 +339,11 @@
           "name": "Cancelled"
         }
       ]
+    },
+    {
+      "id": "year",
+      "name": "Year",
+      "kind": "text"
     }
   ],
   "details": "inline",

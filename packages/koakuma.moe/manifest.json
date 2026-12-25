@@ -226,34 +226,6 @@
   },
   "filters": [
     {
-      "id": "collection",
-      "name": "Partitions",
-      "kind": "many",
-      "on": [
-        "latest",
-        "popular",
-        "popular-day",
-        "popular-month",
-        "popular-halfyear",
-        "popular-year",
-        "search"
-      ],
-      "options": [
-        {
-          "id": "koharu",
-          "name": "Koharu"
-        },
-        {
-          "id": "sukebe",
-          "name": "Sukebe"
-        },
-        {
-          "id": "koakuma",
-          "name": "Koakuma"
-        }
-      ]
-    },
-    {
       "id": "category",
       "name": "Categories",
       "kind": "many",
@@ -304,20 +276,20 @@
       ],
       "options": [
         {
-          "id": "none",
-          "name": "No text"
+          "id": "en",
+          "name": "English"
         },
         {
           "id": "ja",
           "name": "Japanese"
         },
         {
-          "id": "en",
-          "name": "English"
-        },
-        {
           "id": "zh",
           "name": "Chinese"
+        },
+        {
+          "id": "ko",
+          "name": "Korean"
         },
         {
           "id": "fr",
@@ -326,10 +298,6 @@
         {
           "id": "it",
           "name": "Italian"
-        },
-        {
-          "id": "ko",
-          "name": "Korean"
         },
         {
           "id": "pt",
@@ -362,6 +330,46 @@
         {
           "id": "uk",
           "name": "Ukrainian"
+        },
+        {
+          "id": "none",
+          "name": "No text"
+        }
+      ]
+    },
+    {
+      "id": "exclude",
+      "name": "Leave out tags (by commas)",
+      "kind": "text",
+      "on": [
+        "search"
+      ]
+    },
+    {
+      "id": "collection",
+      "name": "Partitions",
+      "kind": "many",
+      "on": [
+        "latest",
+        "popular",
+        "popular-day",
+        "popular-month",
+        "popular-halfyear",
+        "popular-year",
+        "search"
+      ],
+      "options": [
+        {
+          "id": "koharu",
+          "name": "Koharu"
+        },
+        {
+          "id": "sukebe",
+          "name": "Sukebe"
+        },
+        {
+          "id": "koakuma",
+          "name": "Koakuma"
         }
       ]
     },
@@ -403,14 +411,6 @@
           "id": "rough",
           "name": "Rough or machine translations"
         }
-      ]
-    },
-    {
-      "id": "exclude",
-      "name": "Leave out tags (by commas)",
-      "kind": "text",
-      "on": [
-        "search"
       ]
     }
   ],

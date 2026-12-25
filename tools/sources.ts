@@ -268,7 +268,8 @@ async function released(ids: string[]): Promise<number> {
   return Object.keys(result.stopped).length ? 1 : 0;
 }
 
-const [command, id, ...rest] = process.argv.slice(2);
+// (A package's folder, as a shell completes it, ends in a slash.)
+const [command, id, ...rest] = process.argv.slice(2).map((said) => (said.startsWith('http') ? said : said.replace(/[\\/]+$/, '')));
 try {
   if (command === 'record' && id) process.exitCode = await recorded(id, rest);
   else if (command === 'replay' && id) process.exitCode = await replay(id);

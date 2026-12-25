@@ -226,11 +226,11 @@ export default defineSource((h) => {
     }
     const word = how?.language ? LANGUAGE_WORDS[how.language] : undefined;
     if (word) terms.push(`language:${word}`);
-    const { language, category: kind, pages, not } = how?.filters ?? {};
+    const { language, category: kind, pages, exclude } = how?.filters ?? {};
     if (typeof language === 'string' && LANGUAGES.includes(language)) terms.push(`language:${language}`);
     if (typeof kind === 'string' && CATEGORY_WORDS.includes(kind)) terms.push(`category:${kind}`);
     if (typeof pages === 'string' && LEAST_PAGES[pages]) terms.push(`pages:>=${LEAST_PAGES[pages]}`);
-    for (const left of (typeof not === 'string' ? not.split(',') : []).map((t) => t.trim().replace(/"/g, '')).filter(Boolean)) terms.push(`-tag:"${left}"`);
+    for (const left of (typeof exclude === 'string' ? exclude.split(',') : []).map((t) => t.trim().replace(/"/g, '')).filter(Boolean)) terms.push(`-tag:"${left}"`);
     return terms;
   };
   // The site's search: its words as typed (the site's own syntax) and the terms chosen, in an order.

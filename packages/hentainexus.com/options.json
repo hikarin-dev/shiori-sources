@@ -11,7 +11,7 @@
     "tag:, magazine:, publisher:, event:, circle:, parody:": "tags",
     "artist:": "people",
     "pages:": "pages",
-    "-word": "not"
+    "-word": "exclude"
   },
   "lists": {
     "favourites": "the list of the most favourited is a page of its own, and the search has no such order"
@@ -58,7 +58,7 @@
     }
   },
   "words": {
-    "-tag:": "not",
+    "-tag:": "exclude",
     "tag:, magazine:, publisher:, event:, circle:, parody:": "tags",
     "artist:, author:": "people",
     "pages:": "pages",

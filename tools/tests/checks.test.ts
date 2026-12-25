@@ -1,12 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { bootScript, sourceScript } from '../build.ts';
 import { owedLive, signedOutCases, verdicts, waiting, type Evidence, type LiveRecord } from '../checks.ts';
 import type { Chapter, Json, Manifest } from '../host.ts';
-import { fieldsFault, listingsFault, owedFields, readerFault, wordsFault } from '../offered.ts';
+import { FILTER_ORDER, fieldsFault, listingsFault, owedFields, readerFault, wordsFault } from '../offered.ts';
 import { reportOf } from '../release.ts';
 import { nameOf, siteValues } from '../store.ts';
 import { withBrowser } from '../replay/run.ts';
@@ -425,10 +425,18 @@ test('S3.4 every order and filter the site offers is had or left out with a reas
   assert.match(says({ ...whole, seen: [] }), /names no page of the site/);
   assert.match(says({ ...whole, orders: { ...whole.orders, Random: { left: 'it has no parts' } } }), /^untested/, 'what holds still waits for its cases');
   assert.match(says({ ...whole, words: undefined } as Evidence['offered']), /^fail: options\.json has no `words`/);
-  // In the site's own order, whatever stands between.
-  e.pkg.manifest = { ...m, filters: [...m.filters!, { id: 'type', name: 'Type', kind: 'one', options: ['manga'] }] } as unknown as Manifest;
-  assert.match(says({ ...whole, filters: { Status: 'status', Genres: 'tags', Type: 'type' } }), /^untested/);
-  assert.match(says({ ...whole, filters: { Type: 'type', Genres: 'tags', Status: 'status' } }), /aren't in the site's order: "status" stands where .* has "type"/);
+  // In the library's order, whatever the site's is; one the order doesn't name comes after those it does.
+  const filters = { Status: 'status', Genres: 'tags', Colour: 'colour', Type: 'type' };
+  const having = (...ids: string[]) => { e.pkg.manifest = { ...m, filters: ids.map((id) => ({ id, name: id, kind: 'one', options: ['a'] })) } as unknown as Manifest; return says({ ...whole, filters }); };
+  assert.match(having('type', 'status', 'colour'), /^untested/);
+  assert.match(having('status', 'type', 'colour'), /aren't in the library's order .*: "status" stands where "type" belongs\. In order: type, status, colour$/);
+  assert.match(having('colour', 'type', 'status'), /"colour" stands where "type" belongs/);
+});
+
+test('S3.4 the order of the filters is the one the spec\'s table has', () => {
+  const table = readFileSync(join(import.meta.dirname, '../../spec/package.md'), 'utf8').split('| | In this order |')[1]!.split('\n\n')[0]!;
+  const rows = table.split('\n').filter((row) => /^\| \d\. /.test(row)).map((row) => row.split('|')[2]!);
+  assert.deepEqual(rows.flatMap((ids) => [...ids.matchAll(/`([^`]+)`/g)].map((m) => m[1])), [...FILTER_ORDER]);
 });
 
 test('S2.13, S3.1, S3.4, S11.1 what the site offers is had or left out in words: details, lists, the search box, the reader', () => {

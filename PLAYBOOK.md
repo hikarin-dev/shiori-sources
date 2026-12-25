@@ -183,8 +183,8 @@ it. For a site people already have galleries from, it's the key those galleries 
   they show ([spec/package.md](spec/package.md)). Its API often takes fewer: then the search reads the page.
   Look at the page as a person sees it, its filters opened: `read <id> <address> "Show filters"` presses the control with
   those words first, and keeps a picture beside the words. Press the gear or menu in the site's header too:
-  a panel of filters there comes first. Write the filters in the order they stand, and each one's
-  options in theirs; the manifest follows. Try each menu for what it does twice over (a second press that leaves out).
+  some keep filters there. In the manifest each takes the id the table of filters has for it and stands in that table's
+  order ([spec/package.md](spec/package.md), Filters), whatever the site's is. Try each menu for what it does twice over (a second press that leaves out).
   Its other parts are step 2's answers: `listings`, `words`, `reader`, `fields`, `versions`, `quality`, `api`.
 - `details`: how Browse's cards come by their tags, people, category, language and page or chapter counts (S3.6):
   `inline` where the list's answer has them, else `detailsOf`: `apart` where a few requests serve a whole part's

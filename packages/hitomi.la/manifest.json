@@ -39,6 +39,21 @@
   },
   "filters": [
     {
+      "id": "category",
+      "name": "Category",
+      "kind": "one",
+      "on": ["latest", "published", "popular", "popular-week", "popular-month", "popular-year", "search"],
+      "options": [
+        { "id": "all", "name": "All" },
+        { "id": "doujinshi", "name": "Doujinshi" },
+        { "id": "manga", "name": "Manga" },
+        { "id": "artistcg", "name": "Artist CG" },
+        { "id": "gamecg", "name": "Game CG" },
+        { "id": "imageset", "name": "Image set" },
+        { "id": "anime", "name": "Anime" }
+      ]
+    },
+    {
       "id": "language",
       "name": "Language",
       "kind": "one",
@@ -89,21 +104,6 @@
         { "id": "korean", "name": "Korean" },
         { "id": "chinese", "name": "Chinese" },
         { "id": "japanese", "name": "Japanese" }
-      ]
-    },
-    {
-      "id": "category",
-      "name": "Category",
-      "kind": "one",
-      "on": ["latest", "published", "popular", "popular-week", "popular-month", "popular-year", "search"],
-      "options": [
-        { "id": "all", "name": "All" },
-        { "id": "doujinshi", "name": "Doujinshi" },
-        { "id": "manga", "name": "Manga" },
-        { "id": "artistcg", "name": "Artist CG" },
-        { "id": "gamecg", "name": "Game CG" },
-        { "id": "imageset", "name": "Image set" },
-        { "id": "anime", "name": "Anime" }
       ]
     },
     {

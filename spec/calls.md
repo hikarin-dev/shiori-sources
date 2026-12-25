@@ -103,13 +103,8 @@ Points:
     kind `text` (`exclude`), its words by commas.
   - **How the others combine** (all or any of the genres) is a filter of its own, a `toggle` that says the choice that isn't the
     site's own; what is left out by a list of choices is a second filter of the kind `many` (`not-genre`).
-  - **They come in the site's own order,** so a person finds each where they know it: the filters as the site's search page
-    shows them, from its top, row by row, and each one's options as the site lists them. Several the site keeps in one menu
-    stay together, where that menu stands. Where the site has a panel of filters that opens over any of its pages and holds
-    on all of them (a gear's "Content filter", "Types"), what that panel shows comes before the rest, in the panel's order:
-    it's the one people know best. (A page of an account's preferences is no such panel.) A filter that leaves out stands beside the one that
-    chooses the same. What is only typed in its search box comes last. `options.json` lists them in
-    that order, and the manifest follows it.
+  - **They come in the library's order, not the site's** ([package.md](package.md), Filters), so a person finds the same filter
+    in the same place whichever source they browse: what they decide first (the content rating, the type) comes first.
   - **A filter the site itself starts with** (a rating it hides until asked) isn't applied: the source starts with every title,
     and the person chooses.
   - **An account's own settings on the site** (categories it hides, a language it filters) change what the site answers.

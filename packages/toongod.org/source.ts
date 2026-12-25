@@ -192,7 +192,7 @@ export default defineSource((h) => {
     if (genres.size > 1 && how?.filters?.any !== true) q.set('op', '1');
     for (const { name, role } of asked) q.set(role === 'art' ? 'artist' : 'author', name);
     if (str(filters.year)) q.set('release', str(filters.year)!);
-    if (filters.content === 'none') q.set('adult', '0'); else if (filters.content === 'only') q.set('adult', '1');
+    if (filters.rating === 'none') q.set('adult', '0'); else if (filters.rating === 'only') q.set('adult', '1');
     for (const s of chosen('status')) if (STATUSES[s]) q.append('status[]', STATUSES[s]);
     const by = ORDERS[how?.sort ?? order ?? ''];
     if (by) q.set('m_orderby', by);

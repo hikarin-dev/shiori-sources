@@ -251,17 +251,17 @@
       ]
     },
     {
-      "id": "expunged",
-      "name": "Show expunged galleries",
-      "kind": "toggle",
+      "id": "exclude",
+      "name": "Leave out tags (by commas)",
+      "kind": "text",
       "on": [
         "search"
       ]
     },
     {
-      "id": "torrent",
-      "name": "Only with a torrent",
-      "kind": "toggle",
+      "id": "before",
+      "name": "Posted on or before (YYYY-MM-DD)",
+      "kind": "text",
       "on": [
         "search"
       ]
@@ -305,7 +305,7 @@
       ]
     },
     {
-      "id": "rating",
+      "id": "stars",
       "name": "Minimum rating",
       "kind": "one",
       "on": [
@@ -335,6 +335,30 @@
       ]
     },
     {
+      "id": "uploader",
+      "name": "Uploader",
+      "kind": "text",
+      "on": [
+        "search"
+      ]
+    },
+    {
+      "id": "expunged",
+      "name": "Show expunged galleries",
+      "kind": "toggle",
+      "on": [
+        "search"
+      ]
+    },
+    {
+      "id": "torrent",
+      "name": "Only with a torrent",
+      "kind": "toggle",
+      "on": [
+        "search"
+      ]
+    },
+    {
       "id": "any-language",
       "name": "Lift my own language filter on the site",
       "kind": "toggle",
@@ -354,30 +378,6 @@
       "id": "any-tag",
       "name": "Lift my own tag filter on the site",
       "kind": "toggle",
-      "on": [
-        "search"
-      ]
-    },
-    {
-      "id": "before",
-      "name": "Posted on or before (YYYY-MM-DD)",
-      "kind": "text",
-      "on": [
-        "search"
-      ]
-    },
-    {
-      "id": "exclude",
-      "name": "Leave out tags (by commas)",
-      "kind": "text",
-      "on": [
-        "search"
-      ]
-    },
-    {
-      "id": "uploader",
-      "name": "Uploader",
-      "kind": "text",
       "on": [
         "search"
       ]

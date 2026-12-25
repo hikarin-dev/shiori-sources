@@ -6,7 +6,7 @@
     {
       "filters": {
         "pages": "min-200",
-        "not": "vanilla, big dick"
+        "exclude": "vanilla, big dick"
       }
     }
   ],
