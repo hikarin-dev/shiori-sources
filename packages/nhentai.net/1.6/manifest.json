@@ -1,0 +1,509 @@
+{
+  "spec": "1.0",
+  "id": "nhentai.net",
+  "name": "nhentai",
+  "home": "https://nhentai.net",
+  "icon": "https://nhentai.net/favicon.png",
+  "kind": "works",
+  "adult": true,
+  "languages": [
+    "en",
+    "ja",
+    "zh",
+    "uk",
+    "ar"
+  ],
+  "hosts": [
+    {
+      "host": "nhentai.net",
+      "as": "client"
+    },
+    {
+      "host": "i*.nhentai.net",
+      "as": "client"
+    },
+    {
+      "host": "t*.nhentai.net",
+      "as": "client"
+    }
+  ],
+  "signs": [
+    {
+      "is": "check",
+      "status": 403,
+      "header": "cf-mitigated",
+      "value": "challenge",
+      "page": "https://nhentai.net/"
+    },
+    {
+      "is": "throttled",
+      "status": 429,
+      "wait": {
+        "header": "retry-after"
+      }
+    }
+  ],
+  "pace": {
+    "interval": 1000,
+    "basis": {
+      "from": "reference",
+      "url": "https://github.com/yuzono/cursed-manga-extensions/blob/21c69787b53f9922fd449fcc531cdef9229dd852/src/all/nhentai/src/eu/kanade/tachiyomi/extension/all/nhentai/NHentai.kt#L81-L83"
+    }
+  },
+  "buckets": [
+    {
+      "match": "nhentai.net/api/v2/galleries/",
+      "method": "POST",
+      "path": "/api/v2/galleries/{id}/download",
+      "perMinute": 2,
+      "basis": {
+        "from": "published",
+        "url": "https://nhentai.net/api/v2/docs"
+      }
+    },
+    {
+      "match": "nhentai.net/api/v2/galleries/",
+      "method": "GET",
+      "path": "/api/v2/galleries/{id}",
+      "perMinute": 20,
+      "basis": {
+        "from": "published",
+        "url": "https://nhentai.net/api/v2/docs"
+      }
+    },
+    {
+      "match": "nhentai.net/api/v2/galleries",
+      "method": "GET",
+      "path": "/api/v2/galleries",
+      "perMinute": 15,
+      "basis": {
+        "from": "published",
+        "url": "https://nhentai.net/api/v2/docs"
+      }
+    },
+    {
+      "match": "nhentai.net/api/v2/search",
+      "perMinute": 10,
+      "basis": {
+        "from": "published",
+        "url": "https://nhentai.net/api/v2/docs"
+      }
+    },
+    {
+      "match": "nhentai.net/api/v2/tags/ids",
+      "perMinute": 15,
+      "basis": {
+        "from": "published",
+        "url": "https://nhentai.net/api/v2/docs"
+      }
+    },
+    {
+      "match": "nhentai.net/api/v2/user",
+      "perMinute": 45,
+      "basis": {
+        "from": "published",
+        "url": "https://nhentai.net/api/v2/docs"
+      }
+    }
+  ],
+  "lists": [
+    "latest",
+    {
+      "id": "popular-now",
+      "name": "Popular now"
+    },
+    "popular",
+    {
+      "id": "popular-week",
+      "name": "Popular this week"
+    },
+    {
+      "id": "popular-month",
+      "name": "Popular this month"
+    },
+    {
+      "id": "popular-all",
+      "name": "Popular of all time"
+    }
+  ],
+  "search": {
+    "tags": [
+      "tag",
+      "parody",
+      "character",
+      "group"
+    ],
+    "people": [
+      "art"
+    ],
+    "languages": [
+      "en",
+      "ja",
+      "zh",
+      "uk",
+      "ar"
+    ],
+    "sorts": [
+      "latest",
+      "popular",
+      {
+        "id": "popular-week",
+        "name": "Popular this week"
+      },
+      {
+        "id": "popular-month",
+        "name": "Popular this month"
+      },
+      {
+        "id": "popular-all",
+        "name": "Popular of all time"
+      }
+    ]
+  },
+  "filters": [
+    {
+      "id": "category",
+      "name": "Category",
+      "kind": "one",
+      "on": [
+        "latest",
+        "popular",
+        "popular-week",
+        "popular-month",
+        "popular-all",
+        "search"
+      ],
+      "options": [
+        {
+          "id": "all",
+          "name": "All"
+        },
+        {
+          "id": "doujinshi",
+          "name": "Doujinshi"
+        },
+        {
+          "id": "manga",
+          "name": "Manga"
+        },
+        {
+          "id": "misc",
+          "name": "Misc"
+        }
+      ]
+    },
+    {
+      "id": "language",
+      "name": "Language",
+      "kind": "one",
+      "on": [
+        "latest",
+        "popular",
+        "popular-week",
+        "popular-month",
+        "popular-all",
+        "search"
+      ],
+      "options": [
+        {
+          "id": "all",
+          "name": "All"
+        },
+        {
+          "id": "english",
+          "name": "English"
+        },
+        {
+          "id": "japanese",
+          "name": "Japanese"
+        },
+        {
+          "id": "chinese",
+          "name": "Chinese"
+        },
+        {
+          "id": "ukrainian",
+          "name": "Ukrainian"
+        },
+        {
+          "id": "arabic",
+          "name": "Arabic"
+        }
+      ]
+    },
+    {
+      "id": "exclude",
+      "name": "Leave out tags (by commas)",
+      "kind": "text",
+      "on": [
+        "latest",
+        "popular",
+        "popular-week",
+        "popular-month",
+        "popular-all",
+        "search"
+      ]
+    },
+    {
+      "id": "after",
+      "name": "Posted on or after (YYYY-MM-DD)",
+      "kind": "text",
+      "on": [
+        "latest",
+        "popular",
+        "popular-week",
+        "popular-month",
+        "popular-all",
+        "search"
+      ]
+    },
+    {
+      "id": "before",
+      "name": "Posted on or before (YYYY-MM-DD)",
+      "kind": "text",
+      "on": [
+        "latest",
+        "popular",
+        "popular-week",
+        "popular-month",
+        "popular-all",
+        "search"
+      ]
+    },
+    {
+      "id": "pages",
+      "name": "Pages",
+      "kind": "one",
+      "on": [
+        "latest",
+        "popular",
+        "popular-week",
+        "popular-month",
+        "popular-all",
+        "search"
+      ],
+      "options": [
+        {
+          "id": "any",
+          "name": "Any"
+        },
+        {
+          "id": "min-20",
+          "name": "20+"
+        },
+        {
+          "id": "min-50",
+          "name": "50+"
+        },
+        {
+          "id": "min-100",
+          "name": "100+"
+        },
+        {
+          "id": "min-200",
+          "name": "200+"
+        }
+      ]
+    },
+    {
+      "id": "pages-most",
+      "name": "At most pages",
+      "kind": "text",
+      "on": [
+        "latest",
+        "popular",
+        "popular-week",
+        "popular-month",
+        "popular-all",
+        "search"
+      ]
+    },
+    {
+      "id": "favourites",
+      "name": "At least favourites (5000 at most)",
+      "kind": "text",
+      "on": [
+        "latest",
+        "popular",
+        "popular-week",
+        "popular-month",
+        "popular-all",
+        "search"
+      ]
+    }
+  ],
+  "details": "apart",
+  "refs": {
+    "item": {
+      "link": "{home}/g/{ref}/"
+    }
+  },
+  "words": {
+    "category": [
+      {
+        "id": "asian porn",
+        "name": "Asian Porn"
+      }
+    ],
+    "rating": [
+      {
+        "id": "pornographic",
+        "name": "Pornographic"
+      }
+    ]
+  },
+  "gives": [
+    "altTitles",
+    "cover",
+    "people",
+    "tags",
+    "category",
+    "rating",
+    "language",
+    "posted",
+    "counts.pages",
+    "related",
+    "pageHints",
+    "thumbs",
+    "stats.favourites"
+  ],
+  "auth": {
+    "kind": "key",
+    "unlocks": [
+      "archive",
+      "limits"
+    ],
+    "key": {
+      "setting": "key",
+      "header": "authorization",
+      "format": "Key {key}",
+      "on": [
+        "nhentai.net"
+      ]
+    },
+    "pace": {
+      "interval": 250,
+      "basis": {
+        "from": "reference",
+        "url": "https://github.com/yuzono/cursed-manga-extensions/blob/21c69787b53f9922fd449fcc531cdef9229dd852/src/all/nhentai/src/eu/kanade/tachiyomi/extension/all/nhentai/NHentai.kt#L81-L83"
+      }
+    },
+    "buckets": [
+      {
+        "match": "nhentai.net/api/v2/galleries/",
+        "method": "POST",
+        "path": "/api/v2/galleries/{id}/download",
+        "perMinute": 2,
+        "basis": {
+          "from": "published",
+          "url": "https://nhentai.net/api/v2/docs"
+        }
+      },
+      {
+        "match": "nhentai.net/api/v2/galleries/",
+        "method": "GET",
+        "path": "/api/v2/galleries/{id}",
+        "perMinute": 45,
+        "basis": {
+          "from": "published",
+          "url": "https://nhentai.net/api/v2/docs"
+        }
+      },
+      {
+        "match": "nhentai.net/api/v2/galleries",
+        "method": "GET",
+        "path": "/api/v2/galleries",
+        "perMinute": 30,
+        "basis": {
+          "from": "published",
+          "url": "https://nhentai.net/api/v2/docs"
+        }
+      },
+      {
+        "match": "nhentai.net/api/v2/search",
+        "perMinute": 20,
+        "basis": {
+          "from": "published",
+          "url": "https://nhentai.net/api/v2/docs"
+        }
+      },
+      {
+        "match": "nhentai.net/api/v2/tags/ids",
+        "perMinute": 15,
+        "basis": {
+          "from": "published",
+          "url": "https://nhentai.net/api/v2/docs"
+        }
+      },
+      {
+        "match": "nhentai.net/api/v2/user",
+        "perMinute": 45,
+        "basis": {
+          "from": "published",
+          "url": "https://nhentai.net/api/v2/docs"
+        }
+      }
+    ]
+  },
+  "settings": [
+    {
+      "id": "key",
+      "name": "API key",
+      "kind": "secret"
+    }
+  ],
+  "continuity": {
+    "pageKey": "https://i.nhentai.net/galleries/{extra.media_id}/{n}.{ext}"
+  },
+  "na": {
+    "S2.7": {
+      "reason": "A source of works: a gallery is one work with its pages, never chapters or volumes.",
+      "evidence": "https://github.com/yuzono/cursed-manga-extensions/blob/21c69787b53f9922fd449fcc531cdef9229dd852/src/all/nhentai/src/eu/kanade/tachiyomi/extension/all/nhentai/Dto.kt (toSChapter: one chapter a gallery)"
+    },
+    "S2.8": {
+      "reason": "A source of works: no chapters, so none is locked.",
+      "evidence": "https://github.com/yuzono/cursed-manga-extensions/blob/21c69787b53f9922fd449fcc531cdef9229dd852/src/all/nhentai/src/eu/kanade/tachiyomi/extension/all/nhentai/Dto.kt (toSChapter: one chapter a gallery)"
+    },
+    "S2.9": {
+      "reason": "A source of works: no chapters, so none is listed before it's out.",
+      "evidence": "https://github.com/yuzono/cursed-manga-extensions/blob/21c69787b53f9922fd449fcc531cdef9229dd852/src/all/nhentai/src/eu/kanade/tachiyomi/extension/all/nhentai/Dto.kt (toSChapter: one chapter a gallery)"
+    },
+    "S5.1": {
+      "reason": "No site page: the site publishes an API, read as JSON.",
+      "evidence": "https://github.com/YuzuharaYuka/koishi-plugin-nhentai-downloader/blob/52f07fd598376ca0fd3b2b04b84dd6de252207e2/docs/nhentai-api-v2.md (every endpoint is plain JSON over HTTP; pictures are fetched by their path as they are)"
+    },
+    "S5.3": {
+      "reason": "No site page: the site publishes an API, read as JSON.",
+      "evidence": "https://github.com/YuzuharaYuka/koishi-plugin-nhentai-downloader/blob/52f07fd598376ca0fd3b2b04b84dd6de252207e2/docs/nhentai-api-v2.md (every endpoint is plain JSON over HTTP; pictures are fetched by their path as they are)"
+    },
+    "S5.4": {
+      "reason": "No site page: the site publishes an API, read as JSON.",
+      "evidence": "https://github.com/YuzuharaYuka/koishi-plugin-nhentai-downloader/blob/52f07fd598376ca0fd3b2b04b84dd6de252207e2/docs/nhentai-api-v2.md (every endpoint is plain JSON over HTTP; pictures are fetched by their path as they are)"
+    },
+    "S6.2": {
+      "reason": "Pages are served as plain pictures, not scrambled.",
+      "evidence": "https://github.com/YuzuharaYuka/koishi-plugin-nhentai-downloader/blob/52f07fd598376ca0fd3b2b04b84dd6de252207e2/docs/nhentai-api-v2.md (every endpoint is plain JSON over HTTP; pictures are fetched by their path as they are)"
+    },
+    "S9.3": {
+      "reason": "Today's galleries keep one form of ref only: the gallery's number as a string. No older form is found.",
+      "evidence": "kept/nhentai.net/ (a record of each shape galleries of it keep: every one has that one form of ref)"
+    }
+  },
+  "calls": [
+    "list",
+    "search",
+    "detailsOf",
+    "item",
+    "pages",
+    "page",
+    "cover",
+    "thumbs",
+    "archive",
+    "account",
+    "derive",
+    "reads"
+  ],
+  "needs": [],
+  "sourceHash": "2ba90bf1478af521b86010c5c0a5c8c26ed8e176e3c9dcbe5b19903011dc7f66",
+  "version": "1.6"
+}
