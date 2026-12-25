@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "ref": "808lq",
-      "title": "#ImLookingForZombies",
-      "cover": "https://s.mfcdn.nl/images/poster/b/f3/bf3eea7664986ef24556bc43fe3dcb0f@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2022
-      },
-      "counts": {
-        "chapters": 18
-      },
-      "stats": {
-        "score": 7.4,
-        "rank": 8978
-      }
-    },
-    {
       "ref": "olmvz",
       "title": "2013 - Dawn of the World",
       "cover": "https://s.mfcdn.nl/images/poster/6/c8/6c8af49896bd34170b956eebdf43f208@300.webp",
@@ -135,24 +117,6 @@
       },
       "stats": {
         "score": 6,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "prx69",
-      "title": "A Pretty's Super Zombie",
-      "cover": "https://s.mfcdn.nl/images/poster/d/48/d48725bea1b88c2f9784fafeb0895310@300.webp",
-      "category": "manhua",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2017
-      },
-      "counts": {
-        "chapters": 171
-      },
-      "stats": {
-        "score": 7,
         "rank": 0
       }
     },
@@ -304,43 +268,7 @@
       },
       "stats": {
         "score": 10,
-        "rank": 7043
-      }
-    },
-    {
-      "ref": "qnklv",
-      "title": "All Purpose Apocalyptic Upgrade System",
-      "cover": "https://s.mfcdn.nl/images/poster/3/fb/3fb51b351b49ceb3f7a78c1fb9e1d5b8@300.webp",
-      "category": "manhua",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2023
-      },
-      "counts": {
-        "chapters": 32
-      },
-      "stats": {
-        "score": 8.67,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "l3vy6",
-      "title": "All Rounder",
-      "cover": "https://s.mfcdn.nl/images/poster/5/0e/50e05c2c3ae716d4abf83114967d3fff@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2021
-      },
-      "counts": {
-        "chapters": 118
-      },
-      "stats": {
-        "score": 9.5,
-        "rank": 8834
+        "rank": 7104
       }
     },
     {
@@ -380,78 +308,6 @@
       }
     },
     {
-      "ref": "jjoj2",
-      "title": "Apocalypse Mechanic",
-      "cover": "https://s.mfcdn.nl/images/poster/f/69/f699f6b5f4b6c4097862e4cfb227adf2@300.webp",
-      "category": "manhua",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2022
-      },
-      "counts": {
-        "chapters": 43
-      },
-      "stats": {
-        "score": 10,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "vv64v",
-      "title": "Apocalypse Savior",
-      "cover": "https://s.mfcdn.nl/images/poster/c/e9/ce9a741df42ccd0598b0ec5ef14d33af@300.webp",
-      "category": "manhua",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2018
-      },
-      "counts": {
-        "chapters": 664
-      },
-      "stats": {
-        "score": 10,
-        "rank": 3115
-      }
-    },
-    {
-      "ref": "9jl00",
-      "title": "Apocalypse Throne: All Disciples, Answer My Call",
-      "cover": "https://s.mfcdn.nl/images/poster/6/5a/65aad2d0d57e04a47956f7b772f1e6d8@300.webp",
-      "category": "manhua",
-      "rating": "suggestive",
-      "status": "completed",
-      "years": {
-        "start": 2025
-      },
-      "counts": {
-        "chapters": 75
-      },
-      "stats": {
-        "score": 6.25,
-        "rank": 7486
-      }
-    },
-    {
-      "ref": "l36n",
-      "title": "Apocalypse Zero",
-      "cover": "https://s.mfcdn.nl/images/poster/9/ab/9ab24dbc87c575aa8d1a3afbcf8d2099@300.webp",
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "completed",
-      "years": {
-        "start": 1994
-      },
-      "counts": {
-        "chapters": 100
-      },
-      "stats": {
-        "score": 6.75,
-        "rank": 0
-      }
-    },
-    {
       "ref": "lr25n",
       "title": "Apocalyptic Chef Awakening",
       "cover": "https://s.mfcdn.nl/images/poster/b/21/b211e3c36d58c1237a5f9fc9df1f8c7e@300.webp",
@@ -466,61 +322,184 @@
       },
       "stats": {
         "score": 9.3,
-        "rank": 1507
+        "rank": 1498
       }
     },
     {
-      "ref": "rlyqq",
-      "title": "Apocalyptic Organs",
-      "cover": "https://s.mfcdn.nl/images/poster/a/d0/ad09e84c19653dc0ad3acc93e8b25db5@300.webp",
+      "ref": "91ox",
+      "title": "Arthur Pyuty the Night Witch",
+      "cover": "https://s.mfcdn.nl/images/poster/d/10/d1033ffd6e834e7356257482e868b0ed@300.webp",
       "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2009
+      },
+      "counts": {
+        "chapters": 4
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "52yj0",
+      "title": "Assault Girls After School",
+      "cover": "https://s.mfcdn.nl/images/poster/f/b3/fb3a95a0d1a187cc667ceb639ea57891@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2015
+      },
+      "counts": {
+        "chapters": 12
+      },
+      "stats": {
+        "score": 9,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "801qy",
+      "title": "B's-LOVEY Anthology: BL of the Dead",
+      "cover": "https://s.mfcdn.nl/images/poster/5/52/552e37d6d8c5231fe9915b82d016b7b9@300.webp",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2016
+      },
+      "counts": {
+        "chapters": 8
+      },
+      "stats": {
+        "score": 9,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "52n09",
+      "title": "Baegopeun Jadeurui Dosi",
+      "cover": "https://s.mfcdn.nl/images/poster/c/76/c76a2fa59f89f95d47b2091dc65014f9@300.webp",
+      "category": "manhwa",
       "rating": "safe",
       "status": "completed",
       "years": {
         "start": 2018
       },
       "counts": {
-        "chapters": 13
+        "chapters": 16
       },
       "stats": {
-        "score": 9.67,
+        "score": 8,
         "rank": 0
       }
     },
     {
-      "ref": "ox41j",
-      "title": "Apocalyptic Payback System",
-      "cover": "https://s.mfcdn.nl/images/poster/c/b4/cb4e4687aa9d319162db3d47af453a80@300.webp",
-      "category": "manhua",
+      "ref": "mv2jz",
+      "title": "Bandit King",
+      "cover": "https://s.mfcdn.nl/images/poster/6/1c/61ce713d1d202f2151d3c53a482f2154@300.webp",
       "rating": "safe",
-      "status": "completed",
+      "status": "ongoing",
       "years": {
-        "start": 2023
+        "start": 2021
       },
       "counts": {
-        "chapters": 27
+        "chapters": 40
       },
       "stats": {
-        "score": 6.8,
+        "score": 10,
         "rank": 0
       }
     },
     {
-      "ref": "ojp25",
-      "title": "Apocalyptic Super System",
-      "cover": "https://s.mfcdn.nl/images/poster/4/60/4606e9f1a420eacee3f1728d5e11edf1@300.webp",
-      "category": "manhua",
+      "ref": "z59z2",
+      "title": "BanG Dream! - THE SOMEDAY EVENING POST (doujinshi)",
+      "cover": "https://s.mfcdn.nl/images/poster/9/b2/9b23f0b9626d7a73917eb2ae155c6d41@300.webp",
+      "rating": "safe",
+      "status": "completed",
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "6vky7",
+      "title": "Beautiful Demise",
+      "cover": "https://s.mfcdn.nl/images/poster/a/ff/afff6b75f8b217674dea07dc273448df@300.webp",
       "rating": "safe",
       "status": "completed",
       "years": {
-        "start": 2019
-      },
-      "counts": {
-        "chapters": 472
+        "start": 2017
       },
       "stats": {
-        "score": 6.24,
-        "rank": 3947
+        "score": 7.5,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "wooq4",
+      "title": "Become a Zombie",
+      "cover": "https://s.mfcdn.nl/images/poster/a/c8/ac8c23b67ab863499e24559c9e9b87ed@300.webp",
+      "rating": "safe",
+      "status": "completed",
+      "counts": {
+        "chapters": 2
+      },
+      "stats": {
+        "rank": 0
+      }
+    },
+    {
+      "ref": "2p280",
+      "title": "Believe My Sign",
+      "cover": "https://s.mfcdn.nl/images/poster/a/a2/aa2bdcf7a429a61ea7c9802107a02492@300.webp",
+      "category": "manhwa",
+      "rating": "erotica",
+      "status": "completed",
+      "years": {
+        "start": 2022
+      },
+      "counts": {
+        "chapters": 41
+      },
+      "stats": {
+        "score": 9,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "vv844",
+      "title": "Beyond the Bad Dream...",
+      "cover": "https://s.mfcdn.nl/images/poster/7/40/74039e50fca9d50db7c121481b380e7f@300.webp",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2009
+      },
+      "counts": {
+        "chapters": 10
+      },
+      "stats": {
+        "score": 7,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "60o0",
+      "title": "Biomega",
+      "cover": "https://s.mfcdn.nl/images/poster/f/43/f43cb77a6262eff7ce21f1e404083573@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2004
+      },
+      "counts": {
+        "chapters": 42
+      },
+      "stats": {
+        "score": 8.08,
+        "rank": 8772
       }
     }
   ],

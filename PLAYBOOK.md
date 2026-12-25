@@ -17,7 +17,7 @@ npm run sources -- <command>
 | `reviewed <id>` | Marks the recordings `check` lists as saying something of people reviewed, as they are now |
 | `live <id> [case…]` | Asks the real site for every case afresh, in the same runner, and writes `live.json`. With cases named, asks those alone again |
 | `look <id> [name [address]]` | Opens the site's own pages that `capture.ts`'s cases name (or a new one, at `address`), each counted as a request, and writes the cut-down snapshot and what `capture.ts` says of it ([spec/capture.md](spec/capture.md)) |
-| `read <id> <address>` | Opens one page of the site whole, for research, counted as a request, and writes its markup and its words to `.work/<id>/` (never committed). It needs the manifest's `home` and `hosts` alone |
+| `read <id> <address> [press…]` | Opens one page of the site whole, for research, counted as a request, presses the controls with those words on them in turn, and writes its markup, its words and a picture of it to `.work/<id>/` (never committed). It needs the manifest's `home` and `hosts` alone |
 | `spent <id>` | How many of the build's live requests are used |
 | `sign-in <id>` | The owner's alone: opens the source's sign-in window (for a sign-in by pasting, the window the site's cookies are pasted in; for a key, the window it's entered in) and ends when it is closed. Never run it |
 | `sign-out <id>` | Removes the key the owner entered, or the cookies they pasted |
@@ -181,6 +181,9 @@ it. For a site people already have galleries from, it's the key those galleries 
   away once a word is typed is a fault, unless the site's own search is so.
 - **`options.json`**: open the site's own search page and lists, and write down every order and filter
   they show ([spec/package.md](spec/package.md)). Its API often takes fewer: then the search reads the page.
+  Look at the page as a person sees it, its filters opened: `read <id> <address> "Show filters"` presses the control with
+  those words first, and keeps a picture beside the words. Write the filters in the order they stand there, and each one's
+  options in theirs; the manifest follows. Try each menu for what it does twice over (a second press that leaves out).
   Its other parts are step 2's answers: `listings`, `words`, `reader`, `fields`, `versions`, `quality`, `api`.
 - `details`: how Browse's cards come by their tags, people, category, language and page or chapter counts (S3.6):
   `inline` where the list's answer has them, else `detailsOf`: `apart` where a few requests serve a whole part's

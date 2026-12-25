@@ -13,12 +13,12 @@
   },
   "filters": {
     "Genres": "genre",
-    "Status": "status",
-    "Adult content": "content",
-    "Year of Released": "year",
+    "Genres condition (OR / AND)": "any",
     "Author, Artist": "people",
-    "A genre's own link": "tags",
-    "Genres condition (OR / AND)": "any"
+    "Year of Released": "year",
+    "Adult content": "content",
+    "Status": "status",
+    "A genre's own link": "tags"
   },
   "versions": {
     "left": "every series is in English: its page has one list of chapters, with no language or group to choose"

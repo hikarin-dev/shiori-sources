@@ -425,6 +425,10 @@ test('S3.4 every order and filter the site offers is had or left out with a reas
   assert.match(says({ ...whole, seen: [] }), /names no page of the site/);
   assert.match(says({ ...whole, orders: { ...whole.orders, Random: { left: 'it has no parts' } } }), /^untested/, 'what holds still waits for its cases');
   assert.match(says({ ...whole, words: undefined } as Evidence['offered']), /^fail: options\.json has no `words`/);
+  // In the site's own order, whatever stands between.
+  e.pkg.manifest = { ...m, filters: [...m.filters!, { id: 'type', name: 'Type', kind: 'one', options: ['manga'] }] } as unknown as Manifest;
+  assert.match(says({ ...whole, filters: { Status: 'status', Genres: 'tags', Type: 'type' } }), /^untested/);
+  assert.match(says({ ...whole, filters: { Type: 'type', Genres: 'tags', Status: 'status' } }), /aren't in the site's order: "status" stands where .* has "type"/);
 });
 
 test('S2.13, S3.1, S3.4, S11.1 what the site offers is had or left out in words: details, lists, the search box, the reader', () => {

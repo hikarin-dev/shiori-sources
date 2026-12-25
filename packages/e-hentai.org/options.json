@@ -15,23 +15,23 @@
   },
   "filters": {
     "Categories": "category",
-    "Search words with a tag's namespace": "tags",
-    "artist:": "people",
-    "language:": "languages",
-    "-tag": "exclude",
+    "File Search": {
+      "left": "it finds the galleries that hold a picture the person sends: a search here has words, and no file"
+    },
     "Show Expunged Galleries": "expunged",
     "Require Gallery Torrent": "torrent",
     "Pages between (from)": "pages",
     "Pages between (to)": "pages-most",
     "Minimum Rating": "rating",
-    "Jump/Seek": "before",
-    "uploader:": "uploader",
     "Disable custom filters for: Language": "any-language",
     "Disable custom filters for: Uploader": "any-uploader",
     "Disable custom filters for: Tags": "any-tag",
-    "File Search": {
-      "left": "it finds the galleries that hold a picture the person sends: a search here has words, and no file"
-    }
+    "Jump/Seek": "before",
+    "Search words with a tag's namespace": "tags",
+    "artist:": "people",
+    "language:": "languages",
+    "-tag": "exclude",
+    "uploader:": "uploader"
   },
   "lists": {
     "latest": "the site's search has one order, the newest first",

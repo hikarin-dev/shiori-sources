@@ -7,13 +7,19 @@
       "filters": {
         "theme": [
           "zombies"
+        ],
+        "not-theme": [
+          "harem"
+        ],
+        "not-demographic": [
+          "shounen"
         ]
       },
       "sort": "title"
     }
   ],
   "asks": [
-    "page-site-get-691a2abe"
+    "page-site-get-907ca2cb"
   ],
   "proves": [
     "S3.4"

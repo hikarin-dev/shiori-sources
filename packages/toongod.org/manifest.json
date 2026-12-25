@@ -270,37 +270,15 @@
       ]
     },
     {
-      "id": "status",
-      "name": "Status",
-      "kind": "many",
+      "id": "year",
+      "name": "Year of release",
+      "kind": "text",
       "on": [
         "search",
         "latest",
         "popular",
         "trending",
         "new"
-      ],
-      "options": [
-        {
-          "id": "ongoing",
-          "name": "Ongoing"
-        },
-        {
-          "id": "completed",
-          "name": "Completed"
-        },
-        {
-          "id": "hiatus",
-          "name": "On hold"
-        },
-        {
-          "id": "cancelled",
-          "name": "Canceled"
-        },
-        {
-          "id": "upcoming",
-          "name": "Upcoming"
-        }
       ]
     },
     {
@@ -330,15 +308,37 @@
       ]
     },
     {
-      "id": "year",
-      "name": "Year of release",
-      "kind": "text",
+      "id": "status",
+      "name": "Status",
+      "kind": "many",
       "on": [
         "search",
         "latest",
         "popular",
         "trending",
         "new"
+      ],
+      "options": [
+        {
+          "id": "ongoing",
+          "name": "Ongoing"
+        },
+        {
+          "id": "completed",
+          "name": "Completed"
+        },
+        {
+          "id": "cancelled",
+          "name": "Canceled"
+        },
+        {
+          "id": "hiatus",
+          "name": "On hold"
+        },
+        {
+          "id": "upcoming",
+          "name": "Upcoming"
+        }
       ]
     }
   ],

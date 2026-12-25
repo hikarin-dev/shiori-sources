@@ -19,11 +19,12 @@
   },
   "filters": {
     "Content rating": "rating",
+    "Genres AND / OR": "any",
+    "Tag links": "tags",
     "Genres (include)": "genre",
     "Genres (exclude)": "not-genre",
-    "Genres AND / OR": "any",
-    "Themes": "theme",
-    "Demographics": "demographic",
+    "Themes (include)": "theme", "Themes (exclude)": "not-theme",
+    "Demographics (include)": "demographic", "Demographics (exclude)": "not-demographic",
     "Type": "type",
     "Status": "status",
     "Languages": "languages",
@@ -33,7 +34,6 @@
     "Release year (to)": "year-to",
     "Chapters (min)": "chapters",
     "Chapters (max)": "chapters-most",
-    "Tag links": "tags",
     "Hot (the front page's Latest Updates)": "hot"
   },
   "versions": "chapters",

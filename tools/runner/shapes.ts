@@ -16,7 +16,7 @@ export interface Job {
   mode: 'record' | 'live' | 'sign-in' | 'pass' | 'look';
   page?: string;
   /** For `look`: the pages of the site to read, and the script that reads them (pages.ts lookScript). */
-  looks?: { pages: PageCase[]; script: string };
+  looks?: { pages: PageCase[]; script: string; /** Whether how each looks is kept too. */ picture?: boolean };
   id: string;
   /** The package's manifest, as the tools read it. */
   manifest: Manifest;
@@ -63,7 +63,7 @@ export interface Result {
   /** Why the run didn't go through its cases. */
   failed?: string;
   /** What a `look` saw of each page: what `capture.ts` says (nothing where it saw no reader and no list in time), and the page cut down. */
-  looked?: { name: string; title: string; address: string; seen?: PageSeen; html?: string; /** What a page that showed nothing is: its status, its first words and pictures. */ met?: string }[];
+  looked?: { name: string; title: string; address: string; seen?: PageSeen; html?: string; /** How it looks: a PNG, in base64. */ picture?: string; /** What a page that showed nothing is: its status, its first words and pictures. */ met?: string }[];
   /** A sign-in by a key, or by pasting: whether a key, or the cookies, are kept. */
   kept?: boolean;
   /** The cases left out because they run signed in and the owner hasn't signed in: no key entered, no session (start.ts). */

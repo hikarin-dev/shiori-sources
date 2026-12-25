@@ -16,10 +16,10 @@
     "Title Z-A": "title-desc"
   },
   "filters": {
+    "Partitions": "collection",
     "Categories": "category",
     "Languages": "language",
-    "Collections": "collection",
-    "Only show": "only",
+    "Show only": "only",
     "Hide": "hide",
     "Search words with a tag's namespace": "tags",
     "artist:": "people",

@@ -226,6 +226,34 @@
   },
   "filters": [
     {
+      "id": "collection",
+      "name": "Partitions",
+      "kind": "many",
+      "on": [
+        "latest",
+        "popular",
+        "popular-day",
+        "popular-month",
+        "popular-halfyear",
+        "popular-year",
+        "search"
+      ],
+      "options": [
+        {
+          "id": "koharu",
+          "name": "Koharu"
+        },
+        {
+          "id": "sukebe",
+          "name": "Sukebe"
+        },
+        {
+          "id": "koakuma",
+          "name": "Koakuma"
+        }
+      ]
+    },
+    {
       "id": "category",
       "name": "Categories",
       "kind": "many",
@@ -240,12 +268,12 @@
       ],
       "options": [
         {
-          "id": "manga",
-          "name": "Manga"
-        },
-        {
           "id": "doujinshi",
           "name": "Doujinshi"
+        },
+        {
+          "id": "manga",
+          "name": "Manga"
         },
         {
           "id": "artistcg",
@@ -276,20 +304,20 @@
       ],
       "options": [
         {
-          "id": "en",
-          "name": "English"
+          "id": "none",
+          "name": "No text"
         },
         {
           "id": "ja",
           "name": "Japanese"
         },
         {
-          "id": "zh",
-          "name": "Chinese"
+          "id": "en",
+          "name": "English"
         },
         {
-          "id": "ko",
-          "name": "Korean"
+          "id": "zh",
+          "name": "Chinese"
         },
         {
           "id": "fr",
@@ -298,6 +326,10 @@
         {
           "id": "it",
           "name": "Italian"
+        },
+        {
+          "id": "ko",
+          "name": "Korean"
         },
         {
           "id": "pt",
@@ -330,44 +362,12 @@
         {
           "id": "uk",
           "name": "Ukrainian"
-        },
-        {
-          "id": "none",
-          "name": "No text"
-        }
-      ]
-    },
-    {
-      "id": "collection",
-      "name": "Collections",
-      "kind": "many",
-      "on": [
-        "latest",
-        "popular",
-        "popular-day",
-        "popular-month",
-        "popular-halfyear",
-        "popular-year",
-        "search"
-      ],
-      "options": [
-        {
-          "id": "koharu",
-          "name": "Koharu"
-        },
-        {
-          "id": "sukebe",
-          "name": "Sukebe"
-        },
-        {
-          "id": "koakuma",
-          "name": "Koakuma"
         }
       ]
     },
     {
       "id": "only",
-      "name": "Only show",
+      "name": "Show only",
       "kind": "many",
       "on": [
         "search"

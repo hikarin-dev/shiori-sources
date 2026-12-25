@@ -40,7 +40,7 @@ export interface BrowserHost {
   /** Opens page `name`, which earns a pass, till the site's check has passed in it. */
   pass(name: string): Promise<PageAnswer>;
   /** Opens `url`, hidden, and hands `read` a way to run code there in a world of its own; closed when it's done. */
-  look<T>(url: string, read: (run: <R>(code: string) => Promise<R>) => Promise<T>): Promise<T>;
+  look<T>(url: string, read: (run: <R>(code: string) => Promise<R>, shot: () => Promise<string>) => Promise<T>): Promise<T>;
   /** Shows the owner the site's page at `url`, till they close its window. */
   show(url: string): Promise<void>;
   close(): Promise<void>;
@@ -193,7 +193,7 @@ async function host({ manifest, allowed, reached, call, gone, close }: { manifes
         for (const until = Date.now() + 30_000; Date.now() < until && await run(session, 'document.readyState').catch(() => '') !== 'complete'; await wait(200));
         const { frameTree } = await call<{ frameTree: { frame: { id: string } } }>('Page.getFrameTree', {}, session);
         const { executionContextId } = await call<{ executionContextId: number }>('Page.createIsolatedWorld', { frameId: frameTree.frame.id }, session);
-        return await read((code) => run(session, code, executionContextId));
+        return await read((code) => run(session, code, executionContextId), async () => (await call<{ data: string }>('Page.captureScreenshot', { format: 'png' }, session)).data);
       } finally { await counted(call('Target.closeTarget', { targetId })); }
     },
     async show(url) {

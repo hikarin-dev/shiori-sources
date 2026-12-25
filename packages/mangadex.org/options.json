@@ -23,11 +23,11 @@
     "Filter tags (exclude)": "exclude",
     "Content Rating": "rating",
     "Magazine Demographic": "demographic",
-    "Publication Status": "status",
+    "Authors, Artists": "people",
     "Original Languages": "original",
     "Publication Year": "year",
-    "Has Translated Chapters": "setting:languages",
-    "Authors, Artists": "people"
+    "Publication Status": "status",
+    "Has Translated Chapters": "setting:languages"
   },
   "versions": "chapters",
   "quality": {

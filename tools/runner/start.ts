@@ -161,8 +161,8 @@ function alive(pid: number): boolean {
 }
 
 /** Opens each of `pages` on the site, one after another, counted, and gives what `script` (pages.ts lookScript) saw of each. */
-export async function lookAt(pkg: Package, pages: PageCase[], script: string, o: Start = {}): Promise<NonNullable<Result['looked']>> {
-  const result = await holding(o, () => run(pkg, 'look', [], { timeout: LONGEST, ...o }, undefined, { pages, script }));
+export async function lookAt(pkg: Package, pages: PageCase[], script: string, { picture, ...o }: Start & { picture?: boolean } = {}): Promise<NonNullable<Result['looked']>> {
+  const result = await holding(o, () => run(pkg, 'look', [], { timeout: LONGEST, ...o }, undefined, { pages, script, ...(picture ? { picture } : {}) }));
   if (result.failed) throw new Error(result.failed);
   return result.looked ?? [];
 }

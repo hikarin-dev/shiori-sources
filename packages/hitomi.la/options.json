@@ -14,8 +14,8 @@
     }
   },
   "filters": {
-    "type:": "category",
     "language:": "language",
+    "type:": "category",
     "artist:": "people",
     "tag:, female:, male:, series:, character:, group:": "tags",
     "-tag": "exclude",

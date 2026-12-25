@@ -14,7 +14,7 @@ import { record } from './record.ts';
 import { markReviewed } from './review.ts';
 import { scaffold } from './scaffold.ts';
 import { LIVE_REQUESTS, budget, packageDir, pruneRecordings, readAnswer, readExchanges, readPackage, readRecordings, recordingsDir, spent, writeAnswer, type Package } from './store.ts';
-import { lookScript, readPageCases, readSnapshots, writePageCase, writeSnapshot } from './pages.ts';
+import { lookScript, readPageCases, readSnapshots, writePageCase, writeSnapshot, whole } from './pages.ts';
 import { lookAt, notSignedIn, otherKept, pass, signIn, signOut } from './runner/start.ts';
 import { withBrowser } from './replay/run.ts';
 import { givesHere } from './runner/browser.ts';
@@ -53,8 +53,10 @@ const USAGE = `npm run sources -- <command>
                         open the pages of the site that capture.ts's cases name (or one alone; or a new one, at
                         \`address\`), each counted as a request, cut each down to what capture.ts reads of it, and
                         write the snapshot and what it says, for the author to read and accept.
-  read <id> <address>   open one page of the site whole, for research: what it says and links, written to .work/<id>/
-                        (never committed), counted as a request. It needs the manifest's \`home\` and \`hosts\` alone.
+  read <id> <address> [press…]
+                        open one page of the site whole, for research: what it says and links and how it looks,
+                        written to .work/<id>/ (never committed), counted as a request. Each \`press\` is the words on
+                        a control to press first, in turn (a "Show filters"). It needs the manifest's \`home\` and \`hosts\` alone.
   spent <id>            how many live requests the build has used.
   release [id…]         the release job: pack every package that passes, and write the index.`;
 
@@ -243,22 +245,18 @@ async function looked(id: string, name?: string, address?: string): Promise<numb
   return missed ? 1 : 0;
 }
 
-// What `read` keeps of a page: all of it, once it has loaded.
-const WHOLE = `globalThis.shioriLook = {
-  seen: () => (document.readyState === 'complete' ? { open: null, pages: [], listed: [{ ref: 'page' }] } : null),
-  cut: () => JSON.stringify({ html: document.documentElement.outerHTML, words: document.body?.innerText ?? '' }),
-};`;
-// A page of the site as it stands, for research: its markup and its words, in `.work/<id>/`.
-async function readWhole(id: string, address: string): Promise<number> {
+// A page of the site as it stands, for research: its markup, its words and how it looks, in `.work/<id>/`.
+async function readWhole(id: string, address: string, presses: string[]): Promise<number> {
   const pkg = readPackage(id);
-  const [got] = await lookAt(pkg, [{ name: 'read', address }], WHOLE);
-  if (!got?.html) { console.log(`NOTHING SEEN  the page at ${address} didn't open. It answered ${got?.met ?? 'nothing'}`); return 1; }
-  const file = join(ROOT, '.work', id, `read-${createHash('sha256').update(address).digest('hex').slice(0, 8)}`);
+  const [got] = await lookAt(pkg, [{ name: 'read', address }], whole(presses), { picture: true });
+  if (!got?.html) { console.log(`NOTHING SEEN  the page at ${address} didn't open${presses.length ? ', or has no such control to press' : ''}. It answered ${got?.met ?? 'nothing'}`); return 1; }
+  const file = join(ROOT, '.work', id, `read-${createHash('sha256').update([address, ...presses].join('\n')).digest('hex').slice(0, 8)}`);
   mkdirSync(join(ROOT, '.work', id), { recursive: true });
   const { html, words } = JSON.parse(got.html) as { html: string; words: string };
   writeFileSync(`${file}.html`, html);
   writeFileSync(`${file}.txt`, `${got.title}\n${got.address}\n\n${words}\n`);
-  console.log(`read  ${got.address}: "${got.title}", ${words.length} characters of words\n      ${relative(ROOT, file)}.html\n      ${relative(ROOT, file)}.txt\n${spent(pkg.recordings)} of ${budget(pkg.recordings)} live requests used.`);
+  if (got.picture) writeFileSync(`${file}.png`, Buffer.from(got.picture, 'base64'));
+  console.log(`read  ${got.address}: "${got.title}", ${words.length} characters of words\n      ${relative(ROOT, file)}.html\n      ${relative(ROOT, file)}.txt\n${got.picture ? `      ${relative(ROOT, file)}.png\n` : ''}${spent(pkg.recordings)} of ${budget(pkg.recordings)} live requests used.`);
   return 0;
 }
 
@@ -285,7 +283,7 @@ try {
   else if (command === 'sign-out' && id) process.exitCode = await signedOut(id);
   else if (command === 'pass' && id) { const pkg = readPackage(id); await pass(pkg, rest[0] ?? pkg.manifest.home); console.log('The window was closed.'); }
   else if (command === 'look' && id) process.exitCode = await looked(id, rest[0], rest[1]);
-  else if (command === 'read' && id && rest[0]) process.exitCode = await readWhole(id, rest[0]);
+  else if (command === 'read' && id && rest[0]) process.exitCode = await readWhole(id, rest[0], rest.slice(1));
   else if (command === 'spent' && id) console.log(`${spent(recordingsDir(id))} of ${budget(recordingsDir(id))} live requests used.`);
   else console.log(USAGE);
 } catch (thrown) {

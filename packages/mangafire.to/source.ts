@@ -36,6 +36,8 @@ const TOPS: Record<string, [string, number]> = {
 // The filters that choose any of their options, as the site's parameters.
 const MANY: Record<string, string> = {
   genre: 'genres_in', 'not-genre': 'genres_ex', theme: 'theme_ids', demographic: 'demographics', type: 'types',
+  // (What is left out is one list there, whatever it is.)
+  'not-theme': 'genres_ex', 'not-demographic': 'genres_ex',
   status: 'statuses', rating: 'content_ratings',
 };
 // The site's genres (formats among them: its search takes both as genres), themes and demographics, as its own
@@ -70,7 +72,7 @@ const DEMOGRAPHICS: Record<string, string> = {
 const optionId = (name: string) => { const s = name.toLowerCase().replace(/[^a-z0-9]+/g, '-'); return s === '4-koma' ? 'four-koma' : s; };
 const ALL_GENRES: Record<string, string> = { ...GENRES, ...FORMATS };
 // The filters choosing any of their options by the site's id, and the table that says it.
-const BY_ID: Record<string, Record<string, string>> = { genre: ALL_GENRES, 'not-genre': ALL_GENRES, theme: THEMES, demographic: DEMOGRAPHICS };
+const BY_ID: Record<string, Record<string, string>> = { genre: ALL_GENRES, 'not-genre': ALL_GENRES, theme: THEMES, demographic: DEMOGRAPHICS, 'not-theme': THEMES, 'not-demographic': DEMOGRAPHICS };
 
 type Obj = Record<string, unknown>;
 type Params = Record<string, string | number | (string | number)[] | Record<string, string>>;

@@ -210,6 +210,34 @@
   },
   "filters": [
     {
+      "id": "rating",
+      "name": "Content rating",
+      "kind": "many",
+      "options": [
+        {
+          "id": "safe",
+          "name": "Safe"
+        },
+        {
+          "id": "suggestive",
+          "name": "Suggestive"
+        },
+        {
+          "id": "erotica",
+          "name": "Erotica"
+        },
+        {
+          "id": "pornographic",
+          "name": "Pornographic"
+        }
+      ]
+    },
+    {
+      "id": "any",
+      "name": "Any of the genres and themes, not all",
+      "kind": "toggle"
+    },
+    {
       "id": "genre",
       "name": "Genres",
       "kind": "many",
@@ -691,13 +719,190 @@
       ]
     },
     {
-      "id": "any",
-      "name": "Any of the genres and themes, not all",
-      "kind": "toggle"
+      "id": "not-theme",
+      "name": "Without themes",
+      "kind": "many",
+      "options": [
+        {
+          "id": "aliens",
+          "name": "Aliens"
+        },
+        {
+          "id": "animals",
+          "name": "Animals"
+        },
+        {
+          "id": "cooking",
+          "name": "Cooking"
+        },
+        {
+          "id": "crossdressing",
+          "name": "Crossdressing"
+        },
+        {
+          "id": "delinquents",
+          "name": "Delinquents"
+        },
+        {
+          "id": "demons",
+          "name": "Demons"
+        },
+        {
+          "id": "genderswap",
+          "name": "Genderswap"
+        },
+        {
+          "id": "ghosts",
+          "name": "Ghosts"
+        },
+        {
+          "id": "gyaru",
+          "name": "Gyaru"
+        },
+        {
+          "id": "harem",
+          "name": "Harem"
+        },
+        {
+          "id": "incest",
+          "name": "Incest"
+        },
+        {
+          "id": "loli",
+          "name": "Loli"
+        },
+        {
+          "id": "mafia",
+          "name": "Mafia"
+        },
+        {
+          "id": "magic",
+          "name": "Magic"
+        },
+        {
+          "id": "martial-arts",
+          "name": "Martial Arts"
+        },
+        {
+          "id": "military",
+          "name": "Military"
+        },
+        {
+          "id": "monster-girls",
+          "name": "Monster Girls"
+        },
+        {
+          "id": "monsters",
+          "name": "Monsters"
+        },
+        {
+          "id": "music",
+          "name": "Music"
+        },
+        {
+          "id": "ninja",
+          "name": "Ninja"
+        },
+        {
+          "id": "office-workers",
+          "name": "Office Workers"
+        },
+        {
+          "id": "police",
+          "name": "Police"
+        },
+        {
+          "id": "post-apocalyptic",
+          "name": "Post-Apocalyptic"
+        },
+        {
+          "id": "reincarnation",
+          "name": "Reincarnation"
+        },
+        {
+          "id": "reverse-harem",
+          "name": "Reverse Harem"
+        },
+        {
+          "id": "samurai",
+          "name": "Samurai"
+        },
+        {
+          "id": "school-life",
+          "name": "School Life"
+        },
+        {
+          "id": "shota",
+          "name": "Shota"
+        },
+        {
+          "id": "supernatural",
+          "name": "Supernatural"
+        },
+        {
+          "id": "survival",
+          "name": "Survival"
+        },
+        {
+          "id": "time-travel",
+          "name": "Time Travel"
+        },
+        {
+          "id": "traditional-games",
+          "name": "Traditional Games"
+        },
+        {
+          "id": "vampires",
+          "name": "Vampires"
+        },
+        {
+          "id": "video-games",
+          "name": "Video Games"
+        },
+        {
+          "id": "villainess",
+          "name": "Villainess"
+        },
+        {
+          "id": "virtual-reality",
+          "name": "Virtual Reality"
+        },
+        {
+          "id": "zombies",
+          "name": "Zombies"
+        }
+      ]
     },
     {
       "id": "demographic",
       "name": "Demographic",
+      "kind": "many",
+      "options": [
+        {
+          "id": "josei",
+          "name": "Josei"
+        },
+        {
+          "id": "kodomo",
+          "name": "Kodomo"
+        },
+        {
+          "id": "seinen",
+          "name": "Seinen"
+        },
+        {
+          "id": "shoujo",
+          "name": "Shoujo"
+        },
+        {
+          "id": "shounen",
+          "name": "Shounen"
+        }
+      ]
+    },
+    {
+      "id": "not-demographic",
+      "name": "Without demographics",
       "kind": "many",
       "options": [
         {
@@ -769,29 +974,6 @@
         {
           "id": "not_yet_released",
           "name": "Not yet released"
-        }
-      ]
-    },
-    {
-      "id": "rating",
-      "name": "Content rating",
-      "kind": "many",
-      "options": [
-        {
-          "id": "safe",
-          "name": "Safe"
-        },
-        {
-          "id": "suggestive",
-          "name": "Suggestive"
-        },
-        {
-          "id": "erotica",
-          "name": "Erotica"
-        },
-        {
-          "id": "pornographic",
-          "name": "Pornographic"
         }
       ]
     },

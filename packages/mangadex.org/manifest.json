@@ -216,27 +216,9 @@
   },
   "filters": [
     {
-      "id": "status",
-      "name": "Status",
-      "kind": "many",
-      "options": [
-        {
-          "id": "ongoing",
-          "name": "Ongoing"
-        },
-        {
-          "id": "completed",
-          "name": "Completed"
-        },
-        {
-          "id": "hiatus",
-          "name": "Hiatus"
-        },
-        {
-          "id": "cancelled",
-          "name": "Cancelled"
-        }
-      ]
+      "id": "exclude",
+      "name": "Leave out tags (by commas)",
+      "kind": "text"
     },
     {
       "id": "rating",
@@ -341,9 +323,27 @@
       "kind": "text"
     },
     {
-      "id": "exclude",
-      "name": "Leave out tags (by commas)",
-      "kind": "text"
+      "id": "status",
+      "name": "Status",
+      "kind": "many",
+      "options": [
+        {
+          "id": "ongoing",
+          "name": "Ongoing"
+        },
+        {
+          "id": "completed",
+          "name": "Completed"
+        },
+        {
+          "id": "hiatus",
+          "name": "Hiatus"
+        },
+        {
+          "id": "cancelled",
+          "name": "Cancelled"
+        }
+      ]
     }
   ],
   "details": "inline",

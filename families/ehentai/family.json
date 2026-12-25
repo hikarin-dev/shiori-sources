@@ -251,33 +251,19 @@
       ]
     },
     {
-      "id": "rating",
-      "name": "Minimum rating",
-      "kind": "one",
+      "id": "expunged",
+      "name": "Show expunged galleries",
+      "kind": "toggle",
       "on": [
         "search"
-      ],
-      "options": [
-        {
-          "id": "any",
-          "name": "Any"
-        },
-        {
-          "id": "two",
-          "name": "2 stars"
-        },
-        {
-          "id": "three",
-          "name": "3 stars"
-        },
-        {
-          "id": "four",
-          "name": "4 stars"
-        },
-        {
-          "id": "five",
-          "name": "5 stars"
-        }
+      ]
+    },
+    {
+      "id": "torrent",
+      "name": "Only with a torrent",
+      "kind": "toggle",
+      "on": [
+        "search"
       ]
     },
     {
@@ -319,43 +305,33 @@
       ]
     },
     {
-      "id": "expunged",
-      "name": "Show expunged galleries",
-      "kind": "toggle",
+      "id": "rating",
+      "name": "Minimum rating",
+      "kind": "one",
       "on": [
         "search"
-      ]
-    },
-    {
-      "id": "torrent",
-      "name": "Only with a torrent",
-      "kind": "toggle",
-      "on": [
-        "search"
-      ]
-    },
-    {
-      "id": "exclude",
-      "name": "Leave out tags (by commas)",
-      "kind": "text",
-      "on": [
-        "search"
-      ]
-    },
-    {
-      "id": "uploader",
-      "name": "Uploader",
-      "kind": "text",
-      "on": [
-        "search"
-      ]
-    },
-    {
-      "id": "before",
-      "name": "Posted on or before (YYYY-MM-DD)",
-      "kind": "text",
-      "on": [
-        "search"
+      ],
+      "options": [
+        {
+          "id": "any",
+          "name": "Any"
+        },
+        {
+          "id": "two",
+          "name": "2 stars"
+        },
+        {
+          "id": "three",
+          "name": "3 stars"
+        },
+        {
+          "id": "four",
+          "name": "4 stars"
+        },
+        {
+          "id": "five",
+          "name": "5 stars"
+        }
       ]
     },
     {
@@ -378,6 +354,30 @@
       "id": "any-tag",
       "name": "Lift my own tag filter on the site",
       "kind": "toggle",
+      "on": [
+        "search"
+      ]
+    },
+    {
+      "id": "before",
+      "name": "Posted on or before (YYYY-MM-DD)",
+      "kind": "text",
+      "on": [
+        "search"
+      ]
+    },
+    {
+      "id": "exclude",
+      "name": "Leave out tags (by commas)",
+      "kind": "text",
+      "on": [
+        "search"
+      ]
+    },
+    {
+      "id": "uploader",
+      "name": "Uploader",
+      "kind": "text",
       "on": [
         "search"
       ]

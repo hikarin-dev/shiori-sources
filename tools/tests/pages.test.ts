@@ -10,7 +10,7 @@ import puppeteer from 'puppeteer-core';
 import { captureScriptOf } from '../build.ts';
 import { verdicts, type Evidence } from '../checks.ts';
 import type { Manifest } from '../host.ts';
-import { lookScript, readSnapshots, writeSnapshot } from '../pages.ts';
+import { lookScript, readSnapshots, whole, writeSnapshot } from '../pages.ts';
 import { chromePath } from '../replay/run.ts';
 import type { PageCase, PageSeen } from '../replay/shapes.ts';
 import type { Package } from '../store.ts';
@@ -86,4 +86,23 @@ test('a snapshot keeps the reader\'s pictures and what the case names, inside ba
 test('capture.js leaves the capture and its source at `__capture`, and a package with no capture.ts has none', async () => {
   assert.match((await captureScriptOf(dir))!, /^var __capture = /);
   assert.equal(captureScriptOf(join(import.meta.dirname, 'fixtures/example')), null);
+});
+
+test('read presses the controls named, in turn, before it keeps the page: what each opened is in it, and one not there is waited for', async () => {
+  const browser = await puppeteer.launch({ executablePath: chromePath()!, headless: true });
+  try {
+    const page = await browser.newPage();
+    await page.setContent(`<button style="display:none">Filters</button><button onclick="this.insertAdjacentHTML('afterend', '<div role=combobox onclick=\\'this.textContent=&quot;Manga, Manhwa&quot;\\'>Type</div>')">Filters</button>`);
+    const keeps = async (presses: string[]) => {
+      await page.evaluate(whole(presses));
+      for (let i = 0; i <= presses.length; i++) {
+        const got = await page.evaluate('shioriLook.seen() && shioriLook.cut()') as string | null;
+        if (got) return (JSON.parse(got) as { words: string }).words.replace(/\s+/g, ' ');
+      }
+      return null;
+    };
+    assert.equal(await keeps([]), 'Filters');
+    assert.equal(await keeps(['No such']), null);
+    assert.equal(await keeps(['Filters', 'Type']), 'Filters Manga, Manhwa');
+  } finally { await browser.close(); }
 });

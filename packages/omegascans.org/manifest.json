@@ -78,40 +78,6 @@
   },
   "filters": [
     {
-      "id": "genre",
-      "name": "Genres",
-      "kind": "many",
-      "on": [
-        "search",
-        "latest",
-        "popular",
-        "new",
-        "official"
-      ],
-      "options": [
-        {
-          "id": "drama",
-          "name": "Drama"
-        },
-        {
-          "id": "fantasy",
-          "name": "Fantasy"
-        },
-        {
-          "id": "harem",
-          "name": "Harem"
-        },
-        {
-          "id": "milf",
-          "name": "MILF"
-        },
-        {
-          "id": "romance",
-          "name": "Romance"
-        }
-      ]
-    },
-    {
       "id": "status",
       "name": "Status",
       "kind": "one",
@@ -142,6 +108,40 @@
         {
           "id": "completed",
           "name": "Completed"
+        }
+      ]
+    },
+    {
+      "id": "genre",
+      "name": "Genres",
+      "kind": "many",
+      "on": [
+        "search",
+        "latest",
+        "popular",
+        "new",
+        "official"
+      ],
+      "options": [
+        {
+          "id": "drama",
+          "name": "Drama"
+        },
+        {
+          "id": "fantasy",
+          "name": "Fantasy"
+        },
+        {
+          "id": "harem",
+          "name": "Harem"
+        },
+        {
+          "id": "milf",
+          "name": "MILF"
+        },
+        {
+          "id": "romance",
+          "name": "Romance"
         }
       ]
     }
