@@ -1,0 +1,492 @@
+{
+  "spec": "1.2",
+  "id": "toongod.org",
+  "name": "ToonGod",
+  "home": "https://www.toongod.org",
+  "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2Utd2lkdGg9IjUiPjxwYXRoIHN0cm9rZT0iIzM4YmRmOCIgZD0iTTMuNSA4LjVoMTJNOS41IDguNXYxNSIvPjxwYXRoIHN0cm9rZT0iI2Y1OWUwYiIgZD0iTTI4LjUgMTEuMjAwYTcuNSA3LjUgMCAxIDAgMCA5LjYwMHYtNC4zMDBoLTUiLz48L2c+PC9zdmc+",
+  "kind": "series",
+  "adult": true,
+  "languages": [
+    "en"
+  ],
+  "hosts": [
+    {
+      "host": "www.toongod.org",
+      "session": true,
+      "referer": "https://www.toongod.org/"
+    },
+    {
+      "host": "*.tngcdn.com",
+      "referer": "https://www.toongod.org/"
+    }
+  ],
+  "signs": [
+    {
+      "is": "check",
+      "on": [
+        "www.toongod.org"
+      ],
+      "header": "cf-mitigated",
+      "value": "challenge"
+    },
+    {
+      "is": "check",
+      "on": [
+        "www.toongod.org"
+      ],
+      "status": 403,
+      "text": "Just a moment"
+    },
+    {
+      "is": "check",
+      "on": [
+        "www.toongod.org"
+      ],
+      "status": 503,
+      "text": "Just a moment"
+    }
+  ],
+  "pages": [
+    {
+      "name": "site",
+      "url": "https://www.toongod.org/?s=no-title-has-this-name&post_type=wp-manga",
+      "earns": "session",
+      "check": true
+    }
+  ],
+  "pace": {
+    "basis": {
+      "from": "default"
+    }
+  },
+  "lists": [
+    "latest",
+    "popular",
+    {
+      "id": "trending",
+      "name": "Trending"
+    },
+    "new"
+  ],
+  "search": {
+    "tags": [
+      "genre"
+    ],
+    "people": [
+      "author",
+      "art"
+    ],
+    "sorts": [
+      {
+        "id": "relevance",
+        "name": "Relevance"
+      },
+      "latest",
+      "popular",
+      {
+        "id": "trending",
+        "name": "Trending"
+      },
+      "new",
+      {
+        "id": "oldest",
+        "name": "Oldest"
+      },
+      {
+        "id": "rated",
+        "name": "Top rated"
+      },
+      {
+        "id": "title",
+        "name": "Title, A to Z"
+      }
+    ]
+  },
+  "filters": [
+    {
+      "id": "rating",
+      "name": "Adult content",
+      "kind": "one",
+      "on": [
+        "search",
+        "latest",
+        "popular",
+        "trending",
+        "new"
+      ],
+      "options": [
+        {
+          "id": "any",
+          "name": "Any"
+        },
+        {
+          "id": "none",
+          "name": "None"
+        },
+        {
+          "id": "only",
+          "name": "Only"
+        }
+      ],
+      "look": "segments"
+    },
+    {
+      "id": "year",
+      "name": "Year of release",
+      "kind": "number",
+      "on": [
+        "search",
+        "latest",
+        "popular",
+        "trending",
+        "new"
+      ],
+      "of": "year"
+    },
+    {
+      "id": "tags",
+      "name": "Genres",
+      "kind": "tags",
+      "on": [
+        "search",
+        "latest",
+        "popular",
+        "trending",
+        "new"
+      ],
+      "match": [
+        "all",
+        "any"
+      ],
+      "groups": [
+        {
+          "id": "genre",
+          "name": "Genres",
+          "options": [
+            {
+              "id": "action",
+              "name": "Action"
+            },
+            {
+              "id": "adventure",
+              "name": "Adventure"
+            },
+            {
+              "id": "bl",
+              "name": "BL"
+            },
+            {
+              "id": "borderline-h",
+              "name": "Borderline H"
+            },
+            {
+              "id": "comedy",
+              "name": "Comedy"
+            },
+            {
+              "id": "crime",
+              "name": "Crime"
+            },
+            {
+              "id": "drama",
+              "name": "Drama"
+            },
+            {
+              "id": "ecchi",
+              "name": "Ecchi"
+            },
+            {
+              "id": "explicit-sex",
+              "name": "Explicit Sex"
+            },
+            {
+              "id": "fantasy",
+              "name": "Fantasy"
+            },
+            {
+              "id": "full-color",
+              "name": "Full Color"
+            },
+            {
+              "id": "ghosts",
+              "name": "Ghosts"
+            },
+            {
+              "id": "gl",
+              "name": "GL"
+            },
+            {
+              "id": "harem",
+              "name": "Harem"
+            },
+            {
+              "id": "historical",
+              "name": "Historical"
+            },
+            {
+              "id": "horror",
+              "name": "Horror"
+            },
+            {
+              "id": "incest",
+              "name": "Incest"
+            },
+            {
+              "id": "isekai",
+              "name": "Isekai"
+            },
+            {
+              "id": "josei",
+              "name": "Josei"
+            },
+            {
+              "id": "magical",
+              "name": "Magical"
+            },
+            {
+              "id": "martial-arts",
+              "name": "Martial Arts"
+            },
+            {
+              "id": "mature",
+              "name": "Mature"
+            },
+            {
+              "id": "mystery",
+              "name": "Mystery"
+            },
+            {
+              "id": "psychological",
+              "name": "Psychological"
+            },
+            {
+              "id": "romance",
+              "name": "Romance"
+            },
+            {
+              "id": "school-life",
+              "name": "School Life"
+            },
+            {
+              "id": "sci-fi",
+              "name": "Sci-Fi"
+            },
+            {
+              "id": "shoujo",
+              "name": "Shoujo"
+            },
+            {
+              "id": "shounen",
+              "name": "Shounen"
+            },
+            {
+              "id": "slice-of-life",
+              "name": "Slice of Life"
+            },
+            {
+              "id": "smut",
+              "name": "Smut"
+            },
+            {
+              "id": "sport",
+              "name": "Sport"
+            },
+            {
+              "id": "supernatural",
+              "name": "Supernatural"
+            },
+            {
+              "id": "thriller",
+              "name": "Thriller"
+            },
+            {
+              "id": "uncensored",
+              "name": "Uncensored"
+            },
+            {
+              "id": "vampire",
+              "name": "Vampire"
+            },
+            {
+              "id": "yuri",
+              "name": "Yuri"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "status",
+      "name": "Status",
+      "kind": "many",
+      "on": [
+        "search",
+        "latest",
+        "popular",
+        "trending",
+        "new"
+      ],
+      "options": [
+        {
+          "id": "ongoing",
+          "name": "Ongoing"
+        },
+        {
+          "id": "completed",
+          "name": "Completed"
+        },
+        {
+          "id": "hiatus",
+          "name": "On hold"
+        },
+        {
+          "id": "cancelled",
+          "name": "Canceled"
+        },
+        {
+          "id": "upcoming",
+          "name": "Upcoming"
+        }
+      ],
+      "columns": 5
+    }
+  ],
+  "layout": [
+    [
+      "rating",
+      "year"
+    ],
+    [
+      "tags"
+    ],
+    [
+      "status"
+    ]
+  ],
+  "details": "each",
+  "refs": {
+    "item": {
+      "link": "{home}/webtoon/{ref}/",
+      "reads": [
+        "{home}/webtoon/{ref}/",
+        "{home}/webtoons/{ref}/"
+      ]
+    },
+    "chapter": {
+      "shape": "{title}~{chapter}",
+      "of": "{title}",
+      "link": "{home}/webtoon/{title}/{chapter}/",
+      "reads": [
+        "{home}/webtoon/{title}/{chapter}/",
+        "{home}/webtoons/{title}/{chapter}/"
+      ]
+    }
+  },
+  "defaults": {
+    "language": "en",
+    "title": "en"
+  },
+  "words": {
+    "rating": [
+      {
+        "id": "pornographic",
+        "name": "Pornographic"
+      }
+    ]
+  },
+  "gives": [
+    "altTitles",
+    "description",
+    "cover",
+    "people",
+    "tags",
+    "category",
+    "rating",
+    "status",
+    "years",
+    "updated",
+    "direction",
+    "counts.chapters",
+    "stats.score",
+    "chapters",
+    "chapter.number",
+    "chapter.title",
+    "chapter.posted",
+    "related",
+    "stats.votes",
+    "stats.favourites",
+    "stats.views"
+  ],
+  "continuity": {
+    "pageKey": "toongod://{title}/{chapter}/{n}.{ext}"
+  },
+  "na": {
+    "S2.7": {
+      "reason": "The site releases no volumes: a series is one list of chapters.",
+      "evidence": "https://www.toongod.org/webtoon/infinite-mage/ (recorded): its chapter list is `version-chap no-volumn`, one list with no volume heading"
+    },
+    "S2.8": {
+      "reason": "The site locks no chapter: every chapter it lists has its address and is read free, signed out.",
+      "evidence": "https://www.toongod.org/webtoon/infinite-mage/ (recorded): every row of the chapter list is a plain link, none premium or locked"
+    },
+    "S2.9": {
+      "reason": "The site lists no chapter before it is out: each has the date it was posted, or how long ago, and none a later one.",
+      "evidence": "https://www.toongod.org/webtoon/infinite-mage/ (recorded): 201 rows, none dated after the time it was asked"
+    },
+    "S3.10": {
+      "reason": "The site serves no thumbnails of a chapter's pages: a chapter's page holds its full pictures alone.",
+      "evidence": "https://www.toongod.org/webtoon/infinite-mage/chapter-2/ (recorded): `img.wp-manga-chapter-img`, one address each"
+    },
+    "S3.11": {
+      "reason": "The site offers no chapter as one file: pages are fetched one by one.",
+      "evidence": "https://www.toongod.org/webtoon/infinite-mage/chapter-2/ (recorded): pictures and nothing to download"
+    },
+    "S4.6": {
+      "reason": "The site ships no rules a source must fetch: every address is in its own pages as it stands.",
+      "evidence": "https://www.toongod.org/webtoon/infinite-mage/ (recorded) and https://www.toongod.org/webtoon/infinite-mage/chapter-2/ (recorded)"
+    },
+    "S5.1": {
+      "reason": "No page script: the one site page the source declares is opened to earn the pass of the site's check, and runs nothing.",
+      "evidence": "The manifest's `pages` (`earns: session`), and every recording here (plain requests)"
+    },
+    "S5.3": {
+      "reason": "No page script: the one site page the source declares earns the pass of the site's check, and nothing is asked of it.",
+      "evidence": "The manifest's `pages` (`earns: session`), and every recording here (plain requests)"
+    },
+    "S5.4": {
+      "reason": "No page script: the one site page the source declares earns the pass of the site's check, and runs nothing.",
+      "evidence": "The manifest's `pages` (`earns: session`), and every recording here (plain requests)"
+    },
+    "S6.2": {
+      "reason": "Pages are served as plain pictures, nothing scrambled.",
+      "evidence": "https://www.toongod.org/webtoon/infinite-mage/chapter-2/ (recorded) and its first picture (recorded); https://github.com/keiyoushi/extensions-source/blob/main/lib-multisrc/madara/src/eu/kanade/tachiyomi/multisrc/madara/MadaraBase.kt (pages fetched as they are)"
+    },
+    "S7.2": {
+      "reason": "No sign-in: every series and every chapter is read signed out. An account adds bookmarks and ratings, which the app does not use.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/main/lib-multisrc/madara/src/eu/kanade/tachiyomi/multisrc/madara/MadaraBase.kt (reads everything signed out), and every case here was recorded signed out"
+    },
+    "S7.4": {
+      "reason": "No sign-in: nothing the source reads needs one.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/main/lib-multisrc/madara/src/eu/kanade/tachiyomi/multisrc/madara/MadaraBase.kt (reads everything signed out), and every case here was recorded signed out"
+    },
+    "S9.3": {
+      "reason": "There is one form of ref: a series' slug, and `{series}~{chapter}` for a chapter's, since the site's first galleries.",
+      "evidence": "The site's entry in today.json (its `chapter`), and the addresses the site has always had (/webtoon/{series}/{chapter}/)"
+    }
+  },
+  "calls": [
+    "list",
+    "search",
+    "detailsOf",
+    "item",
+    "pages",
+    "derive",
+    "shortId"
+  ],
+  "needs": [
+    "page",
+    "check"
+  ],
+  "sourceHash": "39c1a7aa9d7a885e8eaf9d66292f29f22f5323c03832a7f99a5cea24e0fa028a",
+  "version": "1.9"
+}
