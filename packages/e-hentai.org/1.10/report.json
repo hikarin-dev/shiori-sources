@@ -1,0 +1,303 @@
+{
+  "spec": "1.2",
+  "id": "e-hentai.org",
+  "version": "1.10",
+  "made": "2026-12-25T19:03:13.207Z",
+  "mode": "replay",
+  "points": {
+    "S1.1": {
+      "is": "pass"
+    },
+    "S1.2": {
+      "is": "pass"
+    },
+    "S1.3": {
+      "is": "pass"
+    },
+    "S1.4": {
+      "is": "pass"
+    },
+    "S1.5": {
+      "is": "pass"
+    },
+    "S1.6": {
+      "is": "pass"
+    },
+    "S1.7": {
+      "is": "pass"
+    },
+    "S1.8": {
+      "is": "pass"
+    },
+    "S1.9": {
+      "is": "pass"
+    },
+    "S1.10": {
+      "is": "pass"
+    },
+    "S1.11": {
+      "is": "pass"
+    },
+    "S1.12": {
+      "is": "pass"
+    },
+    "S1.13": {
+      "is": "pass"
+    },
+    "S1.14": {
+      "is": "pass"
+    },
+    "S1.15": {
+      "is": "pass"
+    },
+    "S1.16": {
+      "is": "pass"
+    },
+    "S1.17": {
+      "is": "pass"
+    },
+    "S2.1": {
+      "is": "pass"
+    },
+    "S2.2": {
+      "is": "pass"
+    },
+    "S2.3": {
+      "is": "pass"
+    },
+    "S2.4": {
+      "is": "pass"
+    },
+    "S2.5": {
+      "is": "n/a",
+      "why": "not a source of series"
+    },
+    "S2.6": {
+      "is": "n/a",
+      "why": "not a source of series"
+    },
+    "S2.7": {
+      "is": "n/a",
+      "why": "A source of works: a gallery is one work with its pages, never chapters or volumes.",
+      "evidence": "https://ehwiki.org/wiki/API (a gallery is one gid with its filecount)"
+    },
+    "S2.8": {
+      "is": "n/a",
+      "why": "A source of works: no chapters, so none is locked.",
+      "evidence": "https://ehwiki.org/wiki/API (a gallery is one gid with its filecount)"
+    },
+    "S2.9": {
+      "is": "n/a",
+      "why": "A source of works: no chapters, so none is listed before it's out.",
+      "evidence": "https://ehwiki.org/wiki/API (a gallery is one gid with its filecount)"
+    },
+    "S2.10": {
+      "is": "pass"
+    },
+    "S2.11": {
+      "is": "pass"
+    },
+    "S2.12": {
+      "is": "pass"
+    },
+    "S2.13": {
+      "is": "pass"
+    },
+    "S3.1": {
+      "is": "pass"
+    },
+    "S3.2": {
+      "is": "pass"
+    },
+    "S3.3": {
+      "is": "pass"
+    },
+    "S3.4": {
+      "is": "pass"
+    },
+    "S3.5": {
+      "is": "pass"
+    },
+    "S3.6": {
+      "is": "pass"
+    },
+    "S3.7": {
+      "is": "pass"
+    },
+    "S3.8": {
+      "is": "n/a",
+      "why": "not a source of series"
+    },
+    "S3.9": {
+      "is": "pass"
+    },
+    "S3.10": {
+      "is": "pass"
+    },
+    "S3.11": {
+      "is": "n/a",
+      "why": "The site's archive of a gallery (archiver.php) is only for a signed-in account, and each one is paid for in the account's GP, by the gallery's size. A download never spends what the person pays with, so a gallery is read page by page.",
+      "evidence": "https://github.com/Difegue/LANraragi/blob/e1b35132b1c9032de1d39c49c80fee0363dddbfd/lib/LANraragi/Plugin/Download/EHentai.pm (archiver.php: \"This page requires you to log on\", \"This uses GP to call the archiver\", \"Insufficient funds\")"
+    },
+    "S3.12": {
+      "is": "pass"
+    },
+    "S3.13": {
+      "is": "pass"
+    },
+    "S3.14": {
+      "is": "pass"
+    },
+    "S3.15": {
+      "is": "pass"
+    },
+    "S3.16": {
+      "is": "pass"
+    },
+    "S4.1": {
+      "is": "pass"
+    },
+    "S4.2": {
+      "is": "pass"
+    },
+    "S4.3": {
+      "is": "pass"
+    },
+    "S4.4": {
+      "is": "pass"
+    },
+    "S4.5": {
+      "is": "pass"
+    },
+    "S4.6": {
+      "is": "n/a",
+      "why": "The source copies no rules a site ships and changes: every value it uses (a gallery's token, its pages' tokens, a picture's server and its reload key) is read from the answer that gives it, each time.",
+      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/4d1e521aef7e4d9f41c65adda5e274509e93807c/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/ExHentaiParser.kt (no script or rules file is read: lists, gallery pages and viewers only)"
+    },
+    "S4.7": {
+      "is": "pass"
+    },
+    "S5.1": {
+      "is": "n/a",
+      "why": "No site page: lists, galleries and page viewers are plain pages read as HTML, and the metadata is the site's JSON API.",
+      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/4d1e521aef7e4d9f41c65adda5e274509e93807c/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/ExHentaiParser.kt (plain requests only)"
+    },
+    "S5.2": {
+      "is": "pass"
+    },
+    "S5.3": {
+      "is": "n/a",
+      "why": "No site page: lists, galleries and page viewers are plain pages read as HTML, and the metadata is the site's JSON API.",
+      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/4d1e521aef7e4d9f41c65adda5e274509e93807c/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/ExHentaiParser.kt (plain requests only)"
+    },
+    "S5.4": {
+      "is": "n/a",
+      "why": "No site page: lists, galleries and page viewers are plain pages read as HTML, and the metadata is the site's JSON API.",
+      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/4d1e521aef7e4d9f41c65adda5e274509e93807c/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/ExHentaiParser.kt (plain requests only)"
+    },
+    "S6.1": {
+      "is": "pass"
+    },
+    "S6.2": {
+      "is": "n/a",
+      "why": "Pages are served as plain pictures, not scrambled.",
+      "evidence": "https://github.com/jiangtian616/JHenTai/blob/f6996bb9ef6f18a695c512b58f9d94c757d5ec52/lib/src/utils/eh_spider_parser.dart (imagePage2GalleryImage: the page's #img address is the picture as it is)"
+    },
+    "S6.3": {
+      "is": "pass"
+    },
+    "S6.4": {
+      "is": "pass"
+    },
+    "S7.1": {
+      "is": "pass"
+    },
+    "S7.2": {
+      "is": "n/a",
+      "why": "No sign-in: everything this source reads, E-Hentai shows signed out, so it offers none (the account it would sign in to is ExHentai's, a source of its own).",
+      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/4d1e521aef7e4d9f41c65adda5e274509e93807c/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/ExHentaiParser.kt (DOMAIN_UNAUTHORIZED = \"e-hentai.org\": the site read with no account), and every case here was recorded signed out"
+    },
+    "S7.3": {
+      "is": "pass"
+    },
+    "S7.4": {
+      "is": "n/a",
+      "why": "No sign-in: everything this source reads, E-Hentai shows signed out, so nothing it asks needs one.",
+      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/4d1e521aef7e4d9f41c65adda5e274509e93807c/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/ExHentaiParser.kt (DOMAIN_UNAUTHORIZED = \"e-hentai.org\": the site read with no account), and every case here was recorded signed out"
+    },
+    "S7.5": {
+      "is": "pass"
+    },
+    "S8.1": {
+      "is": "pass"
+    },
+    "S8.2": {
+      "is": "pass"
+    },
+    "S8.3": {
+      "is": "pass"
+    },
+    "S8.4": {
+      "is": "pass"
+    },
+    "S9.1": {
+      "is": "pass"
+    },
+    "S9.2": {
+      "is": "pass"
+    },
+    "S9.3": {
+      "is": "n/a",
+      "why": "Today's galleries keep one form of ref only: the gallery's id (gid) as a string. No older form is found.",
+      "evidence": "kept/e-hentai.org/ (a record of each shape galleries of it keep: every one has that one form of ref)"
+    },
+    "S9.4": {
+      "is": "pass"
+    },
+    "S9.5": {
+      "is": "pass"
+    },
+    "S9.6": {
+      "is": "pass"
+    },
+    "S10.1": {
+      "is": "pass"
+    },
+    "S10.2": {
+      "is": "pass"
+    },
+    "S10.3": {
+      "is": "pass"
+    },
+    "S11.1": {
+      "is": "pass"
+    },
+    "S11.2": {
+      "is": "pass"
+    }
+  },
+  "gives": [
+    "altTitles",
+    "description",
+    "cover",
+    "people",
+    "tags",
+    "category",
+    "rating",
+    "posted",
+    "language",
+    "counts.pages",
+    "uploader",
+    "thumbs",
+    "related",
+    "pageHints",
+    "stats.score",
+    "stats.votes",
+    "stats.favourites"
+  ],
+  "replaces": [],
+  "live": {
+    "at": "2026-12-25T18:52:19.775Z",
+    "current": true
+  }
+}
