@@ -1,0 +1,1887 @@
+{
+  "spec": "1.0",
+  "id": "mangadex.org",
+  "name": "MangaDex",
+  "home": "https://mangadex.org",
+  "icon": "https://mangadex.org/edge/challenge-assets/favicon.svg",
+  "kind": "series",
+  "adult": false,
+  "languages": [
+    "af",
+    "sq",
+    "ar",
+    "az",
+    "eu",
+    "be",
+    "bn",
+    "bg",
+    "my",
+    "ca",
+    "zh-Hans",
+    "zh-Hant",
+    "cv",
+    "hr",
+    "cs",
+    "da",
+    "nl",
+    "en",
+    "eo",
+    "et",
+    "fil",
+    "fi",
+    "fr",
+    "ka",
+    "de",
+    "el",
+    "he",
+    "hi",
+    "hu",
+    "ga",
+    "id",
+    "it",
+    "ja",
+    "jv",
+    "kk",
+    "ko",
+    "la",
+    "lt",
+    "ms",
+    "mn",
+    "ne",
+    "no",
+    "fa",
+    "pl",
+    "pt-BR",
+    "pt",
+    "ro",
+    "ru",
+    "sr",
+    "sk",
+    "es-419",
+    "es",
+    "sv",
+    "ta",
+    "te",
+    "th",
+    "tr",
+    "uk",
+    "ur",
+    "uz",
+    "vi"
+  ],
+  "hosts": [
+    "mangadex.org",
+    {
+      "host": "api.mangadex.org",
+      "as": "client"
+    },
+    {
+      "host": "uploads.mangadex.org",
+      "as": "client",
+      "referer": "https://mangadex.org/"
+    },
+    {
+      "host": "api.mangadex.network",
+      "as": "client"
+    },
+    {
+      "host": "*.mangadex.network:*",
+      "as": "client",
+      "referer": "https://mangadex.org/",
+      "origin": "https://mangadex.org",
+      "sees": [
+        "x-cache"
+      ]
+    }
+  ],
+  "signs": [
+    {
+      "is": "throttled",
+      "on": [
+        "*.mangadex.org"
+      ],
+      "status": 429,
+      "wait": {
+        "header": "x-ratelimit-retry-after"
+      }
+    },
+    {
+      "is": "check",
+      "on": [
+        "api.mangadex.org"
+      ],
+      "status": 403,
+      "text": "captcha_required_exception",
+      "page": "https://mangadex.org"
+    },
+    {
+      "is": "unavailable",
+      "on": [
+        "*.mangadex.org"
+      ],
+      "status": 403,
+      "header": "content-type",
+      "value": "json"
+    },
+    {
+      "is": "banned",
+      "on": [
+        "*.mangadex.org"
+      ],
+      "status": 403
+    }
+  ],
+  "pace": {
+    "interval": 334,
+    "basis": {
+      "from": "reference",
+      "url": "https://github.com/keiyoushi/extensions-source/blob/main/src/all/mangadex/src/eu/kanade/tachiyomi/extension/all/mangadex/MangaDex.kt"
+    }
+  },
+  "buckets": [
+    {
+      "match": "api.mangadex.org/at-home/",
+      "perMinute": 40,
+      "hold": {
+        "remaining": "x-ratelimit-remaining",
+        "resume": "x-ratelimit-retry-after"
+      },
+      "basis": {
+        "from": "published",
+        "url": "https://api.mangadex.org/docs/2-limitations/"
+      }
+    }
+  ],
+  "lists": [
+    "latest",
+    "popular",
+    {
+      "id": "popular-new",
+      "name": "Popular new titles"
+    },
+    {
+      "id": "recommended",
+      "name": "Recommended"
+    },
+    {
+      "id": "self-published",
+      "name": "Self-published"
+    },
+    {
+      "id": "seasonal",
+      "name": "Seasonal"
+    },
+    {
+      "id": "rated",
+      "name": "Highest rated"
+    },
+    "new"
+  ],
+  "search": {
+    "tags": [
+      "genre",
+      "theme",
+      "format",
+      "tag",
+      "demographic"
+    ],
+    "sorts": [
+      "latest",
+      {
+        "id": "latest-last",
+        "name": "Oldest upload"
+      },
+      {
+        "id": "relevance",
+        "name": "Best match"
+      },
+      "popular",
+      {
+        "id": "popular-last",
+        "name": "Fewest follows"
+      },
+      {
+        "id": "rated",
+        "name": "Highest rated"
+      },
+      {
+        "id": "rated-last",
+        "name": "Lowest rated"
+      },
+      "new",
+      {
+        "id": "new-last",
+        "name": "Oldest added"
+      },
+      {
+        "id": "title",
+        "name": "Title, A to Z"
+      },
+      {
+        "id": "title-desc",
+        "name": "Title, Z to A"
+      },
+      {
+        "id": "year",
+        "name": "Year, newest first"
+      },
+      {
+        "id": "year-last",
+        "name": "Year, oldest first"
+      }
+    ],
+    "people": [
+      "story",
+      "art"
+    ]
+  },
+  "filters": [
+    {
+      "id": "rating",
+      "name": "Content rating",
+      "kind": "many",
+      "options": [
+        {
+          "id": "safe",
+          "name": "Safe"
+        },
+        {
+          "id": "suggestive",
+          "name": "Suggestive"
+        },
+        {
+          "id": "erotica",
+          "name": "Erotica"
+        },
+        {
+          "id": "pornographic",
+          "name": "Pornographic"
+        }
+      ]
+    },
+    {
+      "id": "language",
+      "name": "Has chapters in",
+      "kind": "many",
+      "options": [
+        {
+          "id": "en",
+          "name": "English"
+        },
+        {
+          "id": "ja",
+          "name": "Japanese"
+        },
+        {
+          "id": "ko",
+          "name": "Korean"
+        },
+        {
+          "id": "zh-hans",
+          "name": "Chinese (Simplified)"
+        },
+        {
+          "id": "zh-hant",
+          "name": "Chinese (Traditional)"
+        },
+        {
+          "id": "es",
+          "name": "Spanish"
+        },
+        {
+          "id": "es-419",
+          "name": "Spanish (Latin America)"
+        },
+        {
+          "id": "pt-br",
+          "name": "Portuguese (Brazil)"
+        },
+        {
+          "id": "pt",
+          "name": "Portuguese"
+        },
+        {
+          "id": "fr",
+          "name": "French"
+        },
+        {
+          "id": "ru",
+          "name": "Russian"
+        },
+        {
+          "id": "id",
+          "name": "Indonesian"
+        },
+        {
+          "id": "vi",
+          "name": "Vietnamese"
+        },
+        {
+          "id": "it",
+          "name": "Italian"
+        },
+        {
+          "id": "de",
+          "name": "German"
+        },
+        {
+          "id": "pl",
+          "name": "Polish"
+        },
+        {
+          "id": "tr",
+          "name": "Turkish"
+        },
+        {
+          "id": "th",
+          "name": "Thai"
+        },
+        {
+          "id": "ar",
+          "name": "Arabic"
+        },
+        {
+          "id": "uk",
+          "name": "Ukrainian"
+        },
+        {
+          "id": "af",
+          "name": "Afrikaans"
+        },
+        {
+          "id": "sq",
+          "name": "Albanian"
+        },
+        {
+          "id": "az",
+          "name": "Azerbaijani"
+        },
+        {
+          "id": "eu",
+          "name": "Basque"
+        },
+        {
+          "id": "be",
+          "name": "Belarusian"
+        },
+        {
+          "id": "bn",
+          "name": "Bengali"
+        },
+        {
+          "id": "bg",
+          "name": "Bulgarian"
+        },
+        {
+          "id": "my",
+          "name": "Burmese"
+        },
+        {
+          "id": "ca",
+          "name": "Catalan"
+        },
+        {
+          "id": "cv",
+          "name": "Chuvash"
+        },
+        {
+          "id": "hr",
+          "name": "Croatian"
+        },
+        {
+          "id": "cs",
+          "name": "Czech"
+        },
+        {
+          "id": "da",
+          "name": "Danish"
+        },
+        {
+          "id": "nl",
+          "name": "Dutch"
+        },
+        {
+          "id": "eo",
+          "name": "Esperanto"
+        },
+        {
+          "id": "et",
+          "name": "Estonian"
+        },
+        {
+          "id": "fil",
+          "name": "Filipino"
+        },
+        {
+          "id": "fi",
+          "name": "Finnish"
+        },
+        {
+          "id": "ka",
+          "name": "Georgian"
+        },
+        {
+          "id": "el",
+          "name": "Greek"
+        },
+        {
+          "id": "he",
+          "name": "Hebrew"
+        },
+        {
+          "id": "hi",
+          "name": "Hindi"
+        },
+        {
+          "id": "hu",
+          "name": "Hungarian"
+        },
+        {
+          "id": "ga",
+          "name": "Irish"
+        },
+        {
+          "id": "jv",
+          "name": "Javanese"
+        },
+        {
+          "id": "kk",
+          "name": "Kazakh"
+        },
+        {
+          "id": "la",
+          "name": "Latin"
+        },
+        {
+          "id": "lt",
+          "name": "Lithuanian"
+        },
+        {
+          "id": "ms",
+          "name": "Malay"
+        },
+        {
+          "id": "mn",
+          "name": "Mongolian"
+        },
+        {
+          "id": "ne",
+          "name": "Nepali"
+        },
+        {
+          "id": "no",
+          "name": "Norwegian"
+        },
+        {
+          "id": "fa",
+          "name": "Persian"
+        },
+        {
+          "id": "ro",
+          "name": "Romanian"
+        },
+        {
+          "id": "sr",
+          "name": "Serbian"
+        },
+        {
+          "id": "sk",
+          "name": "Slovak"
+        },
+        {
+          "id": "sl",
+          "name": "Slovenian"
+        },
+        {
+          "id": "sv",
+          "name": "Swedish"
+        },
+        {
+          "id": "ta",
+          "name": "Tamil"
+        },
+        {
+          "id": "te",
+          "name": "Telugu"
+        },
+        {
+          "id": "ur",
+          "name": "Urdu"
+        },
+        {
+          "id": "uz",
+          "name": "Uzbek"
+        }
+      ]
+    },
+    {
+      "id": "original",
+      "name": "Original language",
+      "kind": "many",
+      "options": [
+        {
+          "id": "ja",
+          "name": "Japanese"
+        },
+        {
+          "id": "ko",
+          "name": "Korean"
+        },
+        {
+          "id": "zh-hans",
+          "name": "Chinese (Simplified)"
+        },
+        {
+          "id": "zh-hant",
+          "name": "Chinese (Traditional)"
+        },
+        {
+          "id": "en",
+          "name": "English"
+        },
+        {
+          "id": "es",
+          "name": "Spanish"
+        },
+        {
+          "id": "es-419",
+          "name": "Spanish (Latin America)"
+        },
+        {
+          "id": "pt-br",
+          "name": "Portuguese (Brazil)"
+        },
+        {
+          "id": "pt",
+          "name": "Portuguese"
+        },
+        {
+          "id": "fr",
+          "name": "French"
+        },
+        {
+          "id": "ru",
+          "name": "Russian"
+        },
+        {
+          "id": "id",
+          "name": "Indonesian"
+        },
+        {
+          "id": "vi",
+          "name": "Vietnamese"
+        },
+        {
+          "id": "it",
+          "name": "Italian"
+        },
+        {
+          "id": "de",
+          "name": "German"
+        },
+        {
+          "id": "pl",
+          "name": "Polish"
+        },
+        {
+          "id": "tr",
+          "name": "Turkish"
+        },
+        {
+          "id": "th",
+          "name": "Thai"
+        },
+        {
+          "id": "ar",
+          "name": "Arabic"
+        },
+        {
+          "id": "uk",
+          "name": "Ukrainian"
+        },
+        {
+          "id": "af",
+          "name": "Afrikaans"
+        },
+        {
+          "id": "sq",
+          "name": "Albanian"
+        },
+        {
+          "id": "az",
+          "name": "Azerbaijani"
+        },
+        {
+          "id": "eu",
+          "name": "Basque"
+        },
+        {
+          "id": "be",
+          "name": "Belarusian"
+        },
+        {
+          "id": "bn",
+          "name": "Bengali"
+        },
+        {
+          "id": "bg",
+          "name": "Bulgarian"
+        },
+        {
+          "id": "my",
+          "name": "Burmese"
+        },
+        {
+          "id": "ca",
+          "name": "Catalan"
+        },
+        {
+          "id": "cv",
+          "name": "Chuvash"
+        },
+        {
+          "id": "hr",
+          "name": "Croatian"
+        },
+        {
+          "id": "cs",
+          "name": "Czech"
+        },
+        {
+          "id": "da",
+          "name": "Danish"
+        },
+        {
+          "id": "nl",
+          "name": "Dutch"
+        },
+        {
+          "id": "eo",
+          "name": "Esperanto"
+        },
+        {
+          "id": "et",
+          "name": "Estonian"
+        },
+        {
+          "id": "fil",
+          "name": "Filipino"
+        },
+        {
+          "id": "fi",
+          "name": "Finnish"
+        },
+        {
+          "id": "ka",
+          "name": "Georgian"
+        },
+        {
+          "id": "el",
+          "name": "Greek"
+        },
+        {
+          "id": "he",
+          "name": "Hebrew"
+        },
+        {
+          "id": "hi",
+          "name": "Hindi"
+        },
+        {
+          "id": "hu",
+          "name": "Hungarian"
+        },
+        {
+          "id": "ga",
+          "name": "Irish"
+        },
+        {
+          "id": "jv",
+          "name": "Javanese"
+        },
+        {
+          "id": "kk",
+          "name": "Kazakh"
+        },
+        {
+          "id": "la",
+          "name": "Latin"
+        },
+        {
+          "id": "lt",
+          "name": "Lithuanian"
+        },
+        {
+          "id": "ms",
+          "name": "Malay"
+        },
+        {
+          "id": "mn",
+          "name": "Mongolian"
+        },
+        {
+          "id": "ne",
+          "name": "Nepali"
+        },
+        {
+          "id": "no",
+          "name": "Norwegian"
+        },
+        {
+          "id": "fa",
+          "name": "Persian"
+        },
+        {
+          "id": "ro",
+          "name": "Romanian"
+        },
+        {
+          "id": "sr",
+          "name": "Serbian"
+        },
+        {
+          "id": "sk",
+          "name": "Slovak"
+        },
+        {
+          "id": "sl",
+          "name": "Slovenian"
+        },
+        {
+          "id": "sv",
+          "name": "Swedish"
+        },
+        {
+          "id": "ta",
+          "name": "Tamil"
+        },
+        {
+          "id": "te",
+          "name": "Telugu"
+        },
+        {
+          "id": "ur",
+          "name": "Urdu"
+        },
+        {
+          "id": "uz",
+          "name": "Uzbek"
+        }
+      ]
+    },
+    {
+      "id": "genre",
+      "name": "Genres",
+      "kind": "many",
+      "options": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "adventure",
+          "name": "Adventure"
+        },
+        {
+          "id": "boys-love",
+          "name": "Boys' Love"
+        },
+        {
+          "id": "comedy",
+          "name": "Comedy"
+        },
+        {
+          "id": "crime",
+          "name": "Crime"
+        },
+        {
+          "id": "drama",
+          "name": "Drama"
+        },
+        {
+          "id": "fantasy",
+          "name": "Fantasy"
+        },
+        {
+          "id": "girls-love",
+          "name": "Girls' Love"
+        },
+        {
+          "id": "historical",
+          "name": "Historical"
+        },
+        {
+          "id": "horror",
+          "name": "Horror"
+        },
+        {
+          "id": "isekai",
+          "name": "Isekai"
+        },
+        {
+          "id": "magical-girls",
+          "name": "Magical Girls"
+        },
+        {
+          "id": "mecha",
+          "name": "Mecha"
+        },
+        {
+          "id": "medical",
+          "name": "Medical"
+        },
+        {
+          "id": "mystery",
+          "name": "Mystery"
+        },
+        {
+          "id": "philosophical",
+          "name": "Philosophical"
+        },
+        {
+          "id": "psychological",
+          "name": "Psychological"
+        },
+        {
+          "id": "romance",
+          "name": "Romance"
+        },
+        {
+          "id": "sci-fi",
+          "name": "Sci-Fi"
+        },
+        {
+          "id": "slice-of-life",
+          "name": "Slice of Life"
+        },
+        {
+          "id": "sports",
+          "name": "Sports"
+        },
+        {
+          "id": "superhero",
+          "name": "Superhero"
+        },
+        {
+          "id": "thriller",
+          "name": "Thriller"
+        },
+        {
+          "id": "tragedy",
+          "name": "Tragedy"
+        },
+        {
+          "id": "wuxia",
+          "name": "Wuxia"
+        }
+      ]
+    },
+    {
+      "id": "not-genre",
+      "name": "Without genres",
+      "kind": "many",
+      "options": [
+        {
+          "id": "action",
+          "name": "Action"
+        },
+        {
+          "id": "adventure",
+          "name": "Adventure"
+        },
+        {
+          "id": "boys-love",
+          "name": "Boys' Love"
+        },
+        {
+          "id": "comedy",
+          "name": "Comedy"
+        },
+        {
+          "id": "crime",
+          "name": "Crime"
+        },
+        {
+          "id": "drama",
+          "name": "Drama"
+        },
+        {
+          "id": "fantasy",
+          "name": "Fantasy"
+        },
+        {
+          "id": "girls-love",
+          "name": "Girls' Love"
+        },
+        {
+          "id": "historical",
+          "name": "Historical"
+        },
+        {
+          "id": "horror",
+          "name": "Horror"
+        },
+        {
+          "id": "isekai",
+          "name": "Isekai"
+        },
+        {
+          "id": "magical-girls",
+          "name": "Magical Girls"
+        },
+        {
+          "id": "mecha",
+          "name": "Mecha"
+        },
+        {
+          "id": "medical",
+          "name": "Medical"
+        },
+        {
+          "id": "mystery",
+          "name": "Mystery"
+        },
+        {
+          "id": "philosophical",
+          "name": "Philosophical"
+        },
+        {
+          "id": "psychological",
+          "name": "Psychological"
+        },
+        {
+          "id": "romance",
+          "name": "Romance"
+        },
+        {
+          "id": "sci-fi",
+          "name": "Sci-Fi"
+        },
+        {
+          "id": "slice-of-life",
+          "name": "Slice of Life"
+        },
+        {
+          "id": "sports",
+          "name": "Sports"
+        },
+        {
+          "id": "superhero",
+          "name": "Superhero"
+        },
+        {
+          "id": "thriller",
+          "name": "Thriller"
+        },
+        {
+          "id": "tragedy",
+          "name": "Tragedy"
+        },
+        {
+          "id": "wuxia",
+          "name": "Wuxia"
+        }
+      ]
+    },
+    {
+      "id": "theme",
+      "name": "Themes",
+      "kind": "many",
+      "options": [
+        {
+          "id": "aliens",
+          "name": "Aliens"
+        },
+        {
+          "id": "animals",
+          "name": "Animals"
+        },
+        {
+          "id": "cooking",
+          "name": "Cooking"
+        },
+        {
+          "id": "crossdressing",
+          "name": "Crossdressing"
+        },
+        {
+          "id": "delinquents",
+          "name": "Delinquents"
+        },
+        {
+          "id": "demons",
+          "name": "Demons"
+        },
+        {
+          "id": "genderswap",
+          "name": "Genderswap"
+        },
+        {
+          "id": "ghosts",
+          "name": "Ghosts"
+        },
+        {
+          "id": "gyaru",
+          "name": "Gyaru"
+        },
+        {
+          "id": "harem",
+          "name": "Harem"
+        },
+        {
+          "id": "incest",
+          "name": "Incest"
+        },
+        {
+          "id": "loli",
+          "name": "Loli"
+        },
+        {
+          "id": "mafia",
+          "name": "Mafia"
+        },
+        {
+          "id": "magic",
+          "name": "Magic"
+        },
+        {
+          "id": "mahjong",
+          "name": "Mahjong"
+        },
+        {
+          "id": "martial-arts",
+          "name": "Martial Arts"
+        },
+        {
+          "id": "military",
+          "name": "Military"
+        },
+        {
+          "id": "monster-girls",
+          "name": "Monster Girls"
+        },
+        {
+          "id": "monsters",
+          "name": "Monsters"
+        },
+        {
+          "id": "music",
+          "name": "Music"
+        },
+        {
+          "id": "ninja",
+          "name": "Ninja"
+        },
+        {
+          "id": "office-workers",
+          "name": "Office Workers"
+        },
+        {
+          "id": "police",
+          "name": "Police"
+        },
+        {
+          "id": "post-apocalyptic",
+          "name": "Post-Apocalyptic"
+        },
+        {
+          "id": "reincarnation",
+          "name": "Reincarnation"
+        },
+        {
+          "id": "reverse-harem",
+          "name": "Reverse Harem"
+        },
+        {
+          "id": "samurai",
+          "name": "Samurai"
+        },
+        {
+          "id": "school-life",
+          "name": "School Life"
+        },
+        {
+          "id": "shota",
+          "name": "Shota"
+        },
+        {
+          "id": "supernatural",
+          "name": "Supernatural"
+        },
+        {
+          "id": "survival",
+          "name": "Survival"
+        },
+        {
+          "id": "time-travel",
+          "name": "Time Travel"
+        },
+        {
+          "id": "traditional-games",
+          "name": "Traditional Games"
+        },
+        {
+          "id": "vampires",
+          "name": "Vampires"
+        },
+        {
+          "id": "video-games",
+          "name": "Video Games"
+        },
+        {
+          "id": "villainess",
+          "name": "Villainess"
+        },
+        {
+          "id": "virtual-reality",
+          "name": "Virtual Reality"
+        },
+        {
+          "id": "zombies",
+          "name": "Zombies"
+        }
+      ]
+    },
+    {
+      "id": "not-theme",
+      "name": "Without themes",
+      "kind": "many",
+      "options": [
+        {
+          "id": "aliens",
+          "name": "Aliens"
+        },
+        {
+          "id": "animals",
+          "name": "Animals"
+        },
+        {
+          "id": "cooking",
+          "name": "Cooking"
+        },
+        {
+          "id": "crossdressing",
+          "name": "Crossdressing"
+        },
+        {
+          "id": "delinquents",
+          "name": "Delinquents"
+        },
+        {
+          "id": "demons",
+          "name": "Demons"
+        },
+        {
+          "id": "genderswap",
+          "name": "Genderswap"
+        },
+        {
+          "id": "ghosts",
+          "name": "Ghosts"
+        },
+        {
+          "id": "gyaru",
+          "name": "Gyaru"
+        },
+        {
+          "id": "harem",
+          "name": "Harem"
+        },
+        {
+          "id": "incest",
+          "name": "Incest"
+        },
+        {
+          "id": "loli",
+          "name": "Loli"
+        },
+        {
+          "id": "mafia",
+          "name": "Mafia"
+        },
+        {
+          "id": "magic",
+          "name": "Magic"
+        },
+        {
+          "id": "mahjong",
+          "name": "Mahjong"
+        },
+        {
+          "id": "martial-arts",
+          "name": "Martial Arts"
+        },
+        {
+          "id": "military",
+          "name": "Military"
+        },
+        {
+          "id": "monster-girls",
+          "name": "Monster Girls"
+        },
+        {
+          "id": "monsters",
+          "name": "Monsters"
+        },
+        {
+          "id": "music",
+          "name": "Music"
+        },
+        {
+          "id": "ninja",
+          "name": "Ninja"
+        },
+        {
+          "id": "office-workers",
+          "name": "Office Workers"
+        },
+        {
+          "id": "police",
+          "name": "Police"
+        },
+        {
+          "id": "post-apocalyptic",
+          "name": "Post-Apocalyptic"
+        },
+        {
+          "id": "reincarnation",
+          "name": "Reincarnation"
+        },
+        {
+          "id": "reverse-harem",
+          "name": "Reverse Harem"
+        },
+        {
+          "id": "samurai",
+          "name": "Samurai"
+        },
+        {
+          "id": "school-life",
+          "name": "School Life"
+        },
+        {
+          "id": "shota",
+          "name": "Shota"
+        },
+        {
+          "id": "supernatural",
+          "name": "Supernatural"
+        },
+        {
+          "id": "survival",
+          "name": "Survival"
+        },
+        {
+          "id": "time-travel",
+          "name": "Time Travel"
+        },
+        {
+          "id": "traditional-games",
+          "name": "Traditional Games"
+        },
+        {
+          "id": "vampires",
+          "name": "Vampires"
+        },
+        {
+          "id": "video-games",
+          "name": "Video Games"
+        },
+        {
+          "id": "villainess",
+          "name": "Villainess"
+        },
+        {
+          "id": "virtual-reality",
+          "name": "Virtual Reality"
+        },
+        {
+          "id": "zombies",
+          "name": "Zombies"
+        }
+      ]
+    },
+    {
+      "id": "format",
+      "name": "Formats",
+      "kind": "many",
+      "options": [
+        {
+          "id": "n4-koma",
+          "name": "4-Koma"
+        },
+        {
+          "id": "adaptation",
+          "name": "Adaptation"
+        },
+        {
+          "id": "anthology",
+          "name": "Anthology"
+        },
+        {
+          "id": "award-winning",
+          "name": "Award Winning"
+        },
+        {
+          "id": "doujinshi",
+          "name": "Doujinshi"
+        },
+        {
+          "id": "fan-colored",
+          "name": "Fan Colored"
+        },
+        {
+          "id": "full-color",
+          "name": "Full Color"
+        },
+        {
+          "id": "long-strip",
+          "name": "Long Strip"
+        },
+        {
+          "id": "official-colored",
+          "name": "Official Colored"
+        },
+        {
+          "id": "oneshot",
+          "name": "Oneshot"
+        },
+        {
+          "id": "self-published",
+          "name": "Self-Published"
+        },
+        {
+          "id": "web-comic",
+          "name": "Web Comic"
+        }
+      ]
+    },
+    {
+      "id": "not-format",
+      "name": "Without formats",
+      "kind": "many",
+      "options": [
+        {
+          "id": "n4-koma",
+          "name": "4-Koma"
+        },
+        {
+          "id": "adaptation",
+          "name": "Adaptation"
+        },
+        {
+          "id": "anthology",
+          "name": "Anthology"
+        },
+        {
+          "id": "award-winning",
+          "name": "Award Winning"
+        },
+        {
+          "id": "doujinshi",
+          "name": "Doujinshi"
+        },
+        {
+          "id": "fan-colored",
+          "name": "Fan Colored"
+        },
+        {
+          "id": "full-color",
+          "name": "Full Color"
+        },
+        {
+          "id": "long-strip",
+          "name": "Long Strip"
+        },
+        {
+          "id": "official-colored",
+          "name": "Official Colored"
+        },
+        {
+          "id": "oneshot",
+          "name": "Oneshot"
+        },
+        {
+          "id": "self-published",
+          "name": "Self-Published"
+        },
+        {
+          "id": "web-comic",
+          "name": "Web Comic"
+        }
+      ]
+    },
+    {
+      "id": "warning",
+      "name": "Content",
+      "kind": "many",
+      "options": [
+        {
+          "id": "gore",
+          "name": "Gore"
+        },
+        {
+          "id": "sexual-violence",
+          "name": "Sexual Violence"
+        }
+      ]
+    },
+    {
+      "id": "not-warning",
+      "name": "Without content",
+      "kind": "many",
+      "options": [
+        {
+          "id": "gore",
+          "name": "Gore"
+        },
+        {
+          "id": "sexual-violence",
+          "name": "Sexual Violence"
+        }
+      ]
+    },
+    {
+      "id": "any",
+      "name": "Any of the tags chosen, not all of them",
+      "kind": "toggle"
+    },
+    {
+      "id": "not-all",
+      "name": "Leave out only titles with all of the tags left out",
+      "kind": "toggle"
+    },
+    {
+      "id": "demographic",
+      "name": "Magazine demographic",
+      "kind": "many",
+      "options": [
+        {
+          "id": "shounen",
+          "name": "Shounen"
+        },
+        {
+          "id": "shoujo",
+          "name": "Shoujo"
+        },
+        {
+          "id": "seinen",
+          "name": "Seinen"
+        },
+        {
+          "id": "josei",
+          "name": "Josei"
+        },
+        {
+          "id": "none",
+          "name": "None"
+        }
+      ]
+    },
+    {
+      "id": "status",
+      "name": "Status",
+      "kind": "many",
+      "options": [
+        {
+          "id": "ongoing",
+          "name": "Ongoing"
+        },
+        {
+          "id": "completed",
+          "name": "Completed"
+        },
+        {
+          "id": "hiatus",
+          "name": "Hiatus"
+        },
+        {
+          "id": "cancelled",
+          "name": "Cancelled"
+        }
+      ]
+    },
+    {
+      "id": "year",
+      "name": "Year",
+      "kind": "text"
+    },
+    {
+      "id": "only",
+      "name": "Has translated chapters",
+      "kind": "toggle"
+    }
+  ],
+  "details": "inline",
+  "refs": {
+    "item": {
+      "link": "{home}/title/{ref}",
+      "short": "{ref:8}"
+    },
+    "chapter": {
+      "link": "{home}/chapter/{ref}",
+      "short": "{ref:8}"
+    }
+  },
+  "words": {
+    "rating": [
+      {
+        "id": "erotica",
+        "name": "Erotica"
+      },
+      {
+        "id": "pornographic",
+        "name": "Pornographic"
+      }
+    ]
+  },
+  "gives": [
+    "languages",
+    "altTitles",
+    "description",
+    "cover",
+    "people",
+    "tags",
+    "category",
+    "rating",
+    "status",
+    "years",
+    "original",
+    "direction",
+    "related",
+    "chapter.kind",
+    "chapter.number",
+    "chapter.volume",
+    "chapter.title",
+    "chapter.posted",
+    "chapter.groups",
+    "chapter.language",
+    "chapter.pages",
+    "chapter.lock",
+    "links"
+  ],
+  "settings": [
+    {
+      "id": "quality",
+      "name": "Picture quality",
+      "kind": "one",
+      "options": [
+        {
+          "id": "original",
+          "name": "Original"
+        },
+        {
+          "id": "data-saver",
+          "name": "Data saver"
+        }
+      ],
+      "default": "original"
+    },
+    {
+      "id": "languages",
+      "name": "Chapter languages",
+      "kind": "many",
+      "default": [],
+      "options": [
+        {
+          "id": "af",
+          "name": "Afrikaans"
+        },
+        {
+          "id": "sq",
+          "name": "Albanian"
+        },
+        {
+          "id": "ar",
+          "name": "Arabic"
+        },
+        {
+          "id": "az",
+          "name": "Azerbaijani"
+        },
+        {
+          "id": "eu",
+          "name": "Basque"
+        },
+        {
+          "id": "be",
+          "name": "Belarusian"
+        },
+        {
+          "id": "bn",
+          "name": "Bengali"
+        },
+        {
+          "id": "bg",
+          "name": "Bulgarian"
+        },
+        {
+          "id": "my",
+          "name": "Burmese"
+        },
+        {
+          "id": "ca",
+          "name": "Catalan"
+        },
+        {
+          "id": "zh-hans",
+          "name": "Chinese (Simplified)"
+        },
+        {
+          "id": "zh-hant",
+          "name": "Chinese (Traditional)"
+        },
+        {
+          "id": "cv",
+          "name": "Chuvash"
+        },
+        {
+          "id": "hr",
+          "name": "Croatian"
+        },
+        {
+          "id": "cs",
+          "name": "Czech"
+        },
+        {
+          "id": "da",
+          "name": "Danish"
+        },
+        {
+          "id": "nl",
+          "name": "Dutch"
+        },
+        {
+          "id": "en",
+          "name": "English"
+        },
+        {
+          "id": "eo",
+          "name": "Esperanto"
+        },
+        {
+          "id": "et",
+          "name": "Estonian"
+        },
+        {
+          "id": "fil",
+          "name": "Filipino"
+        },
+        {
+          "id": "fi",
+          "name": "Finnish"
+        },
+        {
+          "id": "fr",
+          "name": "French"
+        },
+        {
+          "id": "ka",
+          "name": "Georgian"
+        },
+        {
+          "id": "de",
+          "name": "German"
+        },
+        {
+          "id": "el",
+          "name": "Greek"
+        },
+        {
+          "id": "he",
+          "name": "Hebrew"
+        },
+        {
+          "id": "hi",
+          "name": "Hindi"
+        },
+        {
+          "id": "hu",
+          "name": "Hungarian"
+        },
+        {
+          "id": "ga",
+          "name": "Irish"
+        },
+        {
+          "id": "id",
+          "name": "Indonesian"
+        },
+        {
+          "id": "it",
+          "name": "Italian"
+        },
+        {
+          "id": "ja",
+          "name": "Japanese"
+        },
+        {
+          "id": "jv",
+          "name": "Javanese"
+        },
+        {
+          "id": "kk",
+          "name": "Kazakh"
+        },
+        {
+          "id": "ko",
+          "name": "Korean"
+        },
+        {
+          "id": "la",
+          "name": "Latin"
+        },
+        {
+          "id": "lt",
+          "name": "Lithuanian"
+        },
+        {
+          "id": "ms",
+          "name": "Malay"
+        },
+        {
+          "id": "mn",
+          "name": "Mongolian"
+        },
+        {
+          "id": "ne",
+          "name": "Nepali"
+        },
+        {
+          "id": "no",
+          "name": "Norwegian"
+        },
+        {
+          "id": "fa",
+          "name": "Persian"
+        },
+        {
+          "id": "pl",
+          "name": "Polish"
+        },
+        {
+          "id": "pt-br",
+          "name": "Portuguese (Brazil)"
+        },
+        {
+          "id": "pt",
+          "name": "Portuguese"
+        },
+        {
+          "id": "ro",
+          "name": "Romanian"
+        },
+        {
+          "id": "ru",
+          "name": "Russian"
+        },
+        {
+          "id": "sr",
+          "name": "Serbian"
+        },
+        {
+          "id": "sk",
+          "name": "Slovak"
+        },
+        {
+          "id": "es-419",
+          "name": "Spanish (Latin America)"
+        },
+        {
+          "id": "es",
+          "name": "Spanish"
+        },
+        {
+          "id": "sv",
+          "name": "Swedish"
+        },
+        {
+          "id": "ta",
+          "name": "Tamil"
+        },
+        {
+          "id": "te",
+          "name": "Telugu"
+        },
+        {
+          "id": "th",
+          "name": "Thai"
+        },
+        {
+          "id": "tr",
+          "name": "Turkish"
+        },
+        {
+          "id": "uk",
+          "name": "Ukrainian"
+        },
+        {
+          "id": "ur",
+          "name": "Urdu"
+        },
+        {
+          "id": "uz",
+          "name": "Uzbek"
+        },
+        {
+          "id": "vi",
+          "name": "Vietnamese"
+        }
+      ]
+    }
+  ],
+  "continuity": {
+    "pageKey": "mangadex://{ref}/{n}.{ext}"
+  },
+  "na": {
+    "S3.10": {
+      "reason": "The site serves no thumbnails of a chapter's pages: a chapter's pages are the original files and a reduced set of the same pages (data-saver), nothing smaller.",
+      "evidence": "https://api.mangadex.org/docs/04-chapter/retrieving-chapter/"
+    },
+    "S3.11": {
+      "reason": "The site offers no chapter or title as one file: pages are fetched one by one from a MangaDex@Home node.",
+      "evidence": "https://api.mangadex.org/docs/04-chapter/retrieving-chapter/"
+    },
+    "S5.1": {
+      "reason": "No site page: every request is to the public JSON API, which needs no signer, token or check.",
+      "evidence": "https://api.mangadex.org/docs/"
+    },
+    "S5.3": {
+      "reason": "No site page: every request is to the public JSON API, which needs no signer, token or check.",
+      "evidence": "https://api.mangadex.org/docs/"
+    },
+    "S5.4": {
+      "reason": "No site page: every request is to the public JSON API, which needs no signer, token or check.",
+      "evidence": "https://api.mangadex.org/docs/"
+    },
+    "S6.2": {
+      "reason": "Pages are served as plain pictures, not scrambled.",
+      "evidence": "https://api.mangadex.org/docs/04-chapter/retrieving-chapter/"
+    },
+    "S7.2": {
+      "reason": "No sign-in: every title and chapter is read signed out; an account adds follows and lists, which the app doesn't use.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/main/src/all/mangadex/src/eu/kanade/tachiyomi/extension/all/mangadex/MangaDex.kt (reads everything signed out), and every case here was recorded signed out"
+    },
+    "S7.4": {
+      "reason": "No sign-in: nothing the source reads needs one.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/main/src/all/mangadex/src/eu/kanade/tachiyomi/extension/all/mangadex/MangaDex.kt (reads everything signed out), and every case here was recorded signed out"
+    },
+    "S9.3": {
+      "reason": "Today's galleries keep one form of ref only: the title's or the chapter's UUID in lower case. No older form is found.",
+      "evidence": "plans/source-spec-research/continuity/mangadex.md (Lasting ref: \"No older forms found\")"
+    }
+  },
+  "calls": [
+    "list",
+    "search",
+    "item",
+    "chapters",
+    "pages",
+    "page",
+    "derive",
+    "reads"
+  ],
+  "needs": [],
+  "sourceHash": "ba484ca8781d0d050ebd1c9cb5c1f2574cf66b0428f6c15228e40bb107e3ee87",
+  "version": "1.10"
+}
