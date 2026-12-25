@@ -197,6 +197,13 @@
       "cy",
       "yi",
       "zu"
+    ],
+    "sorts": [
+      "latest",
+      {
+        "id": "oldest",
+        "name": "Oldest"
+      }
     ]
   },
   "filters": [
@@ -252,12 +259,356 @@
       "columns": 5
     },
     {
+      "id": "language",
+      "name": "Languages",
+      "kind": "many",
+      "on": [
+        "search"
+      ],
+      "options": [
+        {
+          "id": "en",
+          "name": "English"
+        },
+        {
+          "id": "ja",
+          "name": "Japanese"
+        },
+        {
+          "id": "zh",
+          "name": "Chinese"
+        },
+        {
+          "id": "ko",
+          "name": "Korean"
+        },
+        {
+          "id": "es",
+          "name": "Spanish"
+        },
+        {
+          "id": "ru",
+          "name": "Russian"
+        },
+        {
+          "id": "fr",
+          "name": "French"
+        },
+        {
+          "id": "pt",
+          "name": "Portuguese"
+        },
+        {
+          "id": "vi",
+          "name": "Vietnamese"
+        },
+        {
+          "id": "th",
+          "name": "Thai"
+        },
+        {
+          "id": "de",
+          "name": "German"
+        },
+        {
+          "id": "it",
+          "name": "Italian"
+        },
+        {
+          "id": "pl",
+          "name": "Polish"
+        },
+        {
+          "id": "id",
+          "name": "Indonesian"
+        },
+        {
+          "id": "hu",
+          "name": "Hungarian"
+        },
+        {
+          "id": "nl",
+          "name": "Dutch"
+        },
+        {
+          "id": "tr",
+          "name": "Turkish"
+        },
+        {
+          "id": "uk",
+          "name": "Ukrainian"
+        },
+        {
+          "id": "ar",
+          "name": "Arabic"
+        },
+        {
+          "id": "cs",
+          "name": "Czech"
+        },
+        {
+          "id": "af",
+          "name": "Afrikaans"
+        },
+        {
+          "id": "sq",
+          "name": "Albanian"
+        },
+        {
+          "id": "arc",
+          "name": "Aramaic"
+        },
+        {
+          "id": "hy",
+          "name": "Armenian"
+        },
+        {
+          "id": "bn",
+          "name": "Bengali"
+        },
+        {
+          "id": "bs",
+          "name": "Bosnian"
+        },
+        {
+          "id": "bg",
+          "name": "Bulgarian"
+        },
+        {
+          "id": "my",
+          "name": "Burmese"
+        },
+        {
+          "id": "ca",
+          "name": "Catalan"
+        },
+        {
+          "id": "ceb",
+          "name": "Cebuano"
+        },
+        {
+          "id": "cr",
+          "name": "Cree"
+        },
+        {
+          "id": "hr",
+          "name": "Croatian"
+        },
+        {
+          "id": "da",
+          "name": "Danish"
+        },
+        {
+          "id": "eo",
+          "name": "Esperanto"
+        },
+        {
+          "id": "et",
+          "name": "Estonian"
+        },
+        {
+          "id": "fi",
+          "name": "Finnish"
+        },
+        {
+          "id": "ka",
+          "name": "Georgian"
+        },
+        {
+          "id": "el",
+          "name": "Greek"
+        },
+        {
+          "id": "gu",
+          "name": "Gujarati"
+        },
+        {
+          "id": "he",
+          "name": "Hebrew"
+        },
+        {
+          "id": "hi",
+          "name": "Hindi"
+        },
+        {
+          "id": "hmn",
+          "name": "Hmong"
+        },
+        {
+          "id": "is",
+          "name": "Icelandic"
+        },
+        {
+          "id": "ga",
+          "name": "Irish"
+        },
+        {
+          "id": "jv",
+          "name": "Javanese"
+        },
+        {
+          "id": "kn",
+          "name": "Kannada"
+        },
+        {
+          "id": "kk",
+          "name": "Kazakh"
+        },
+        {
+          "id": "km",
+          "name": "Khmer"
+        },
+        {
+          "id": "ku",
+          "name": "Kurdish"
+        },
+        {
+          "id": "lad",
+          "name": "Ladino"
+        },
+        {
+          "id": "lo",
+          "name": "Lao"
+        },
+        {
+          "id": "la",
+          "name": "Latin"
+        },
+        {
+          "id": "lv",
+          "name": "Latvian"
+        },
+        {
+          "id": "mr",
+          "name": "Marathi"
+        },
+        {
+          "id": "mn",
+          "name": "Mongolian"
+        },
+        {
+          "id": "ne",
+          "name": "Nepali"
+        },
+        {
+          "id": "no",
+          "name": "Norwegian"
+        },
+        {
+          "id": "om",
+          "name": "Oromo"
+        },
+        {
+          "id": "pap",
+          "name": "Papiamento"
+        },
+        {
+          "id": "ps",
+          "name": "Pashto"
+        },
+        {
+          "id": "fa",
+          "name": "Persian"
+        },
+        {
+          "id": "pa",
+          "name": "Punjabi"
+        },
+        {
+          "id": "ro",
+          "name": "Romanian"
+        },
+        {
+          "id": "sg",
+          "name": "Sango"
+        },
+        {
+          "id": "sa",
+          "name": "Sanskrit"
+        },
+        {
+          "id": "sr",
+          "name": "Serbian"
+        },
+        {
+          "id": "sn",
+          "name": "Shona"
+        },
+        {
+          "id": "sk",
+          "name": "Slovak"
+        },
+        {
+          "id": "sl",
+          "name": "Slovenian"
+        },
+        {
+          "id": "so",
+          "name": "Somali"
+        },
+        {
+          "id": "sw",
+          "name": "Swahili"
+        },
+        {
+          "id": "sv",
+          "name": "Swedish"
+        },
+        {
+          "id": "fil",
+          "name": "Tagalog"
+        },
+        {
+          "id": "ta",
+          "name": "Tamil"
+        },
+        {
+          "id": "te",
+          "name": "Telugu"
+        },
+        {
+          "id": "bo",
+          "name": "Tibetan"
+        },
+        {
+          "id": "ti",
+          "name": "Tigrinya"
+        },
+        {
+          "id": "ur",
+          "name": "Urdu"
+        },
+        {
+          "id": "cy",
+          "name": "Welsh"
+        },
+        {
+          "id": "yi",
+          "name": "Yiddish"
+        },
+        {
+          "id": "zu",
+          "name": "Zulu"
+        }
+      ],
+      "look": "search"
+    },
+    {
       "id": "exclude",
       "name": "Leave out tags",
       "kind": "words",
       "on": [
         "search"
       ]
+    },
+    {
+      "id": "posted",
+      "name": "Posted",
+      "kind": "range",
+      "on": [
+        "search"
+      ],
+      "of": "date"
     },
     {
       "id": "pages",
@@ -303,14 +654,6 @@
       "id": "uploader",
       "name": "Uploader",
       "kind": "text",
-      "on": [
-        "search"
-      ]
-    },
-    {
-      "id": "before",
-      "name": "Posted on or before",
-      "kind": "date",
       "on": [
         "search"
       ]
@@ -363,15 +706,16 @@
       "category"
     ],
     [
+      "language",
       "exclude"
     ],
     [
-      "pages",
-      "stars"
+      "posted",
+      "pages"
     ],
     [
-      "uploader",
-      "before"
+      "stars",
+      "uploader"
     ],
     [
       "only",

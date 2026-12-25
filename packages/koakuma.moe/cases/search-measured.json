@@ -7,7 +7,7 @@
       "filters": {
         "pages": {
           "from": 50,
-          "to": 100
+          "to": 65
         },
         "stars": "four",
         "favourites": 5
@@ -21,8 +21,8 @@
     "check"
   ],
   "asks": [
-    "get-koakuma-moe-browse-dc7d1562",
-    "get-koakuma-moe-browse-a3840e19"
+    "get-koakuma-moe-browse-6a4f93f3",
+    "get-koakuma-moe-browse-37fa4e0a"
   ],
   "gives": "search-measured.answer.json"
 }

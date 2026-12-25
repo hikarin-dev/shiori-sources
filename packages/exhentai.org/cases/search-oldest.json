@@ -1,0 +1,20 @@
+{
+  "call": "search",
+  "args": [
+    "artbook",
+    null,
+    {
+      "sort": "oldest"
+    }
+  ],
+  "proves": [
+    "S3.3",
+    "S3.4"
+  ],
+  "asks": [
+    "get-exhentai-org-a215479c",
+    "post-exhentai-org-api-php-2c56dba8"
+  ],
+  "signedIn": true,
+  "gives": "search-oldest.answer.json"
+}

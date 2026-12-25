@@ -1,0 +1,31 @@
+{
+  "call": "search",
+  "args": [
+    "artbook",
+    null,
+    {
+      "filters": {
+        "category": [
+          "misc"
+        ],
+        "language": [
+          "en",
+          "ko"
+        ],
+        "posted": {
+          "from": "2025-01-01"
+        }
+      }
+    }
+  ],
+  "proves": [
+    "S3.4",
+    "S3.5"
+  ],
+  "asks": [
+    "get-exhentai-org-7e7424e8",
+    "post-exhentai-org-api-php-dafc86e6"
+  ],
+  "signedIn": true,
+  "gives": "search-languages.answer.json"
+}

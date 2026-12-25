@@ -1,0 +1,26 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "filters": {
+        "language": [
+          "fr",
+          "pt-br"
+        ],
+        "type": [
+          "manga"
+        ]
+      },
+      "sort": "popular"
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "page-site-get-28e6098a"
+  ],
+  "gives": "search-spoken.answer.json"
+}

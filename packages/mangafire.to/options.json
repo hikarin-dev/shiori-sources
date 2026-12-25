@@ -29,7 +29,7 @@
     "Demographics (include)": "tags",
     "Demographics (exclude)": "tags",
     "Status": "status",
-    "Languages": "languages",
+    "Languages": "language",
     "Languages of the person": "setting:languages",
     "Author, Artist": "people",
     "Release year (from)": "year",
@@ -165,6 +165,10 @@
     },
     "status": {
       "count": 5,
+      "at": "https://mangafire.to/browse"
+    },
+    "language": {
+      "count": 7,
       "at": "https://mangafire.to/browse"
     }
   }

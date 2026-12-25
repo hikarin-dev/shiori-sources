@@ -1,10 +1,10 @@
 {
   "call": "item",
   "args": [
-    "v572"
+    "1n27m"
   ],
   "asks": [
-    "page-site-get-13742f66"
+    "page-site-get-f7885ebc"
   ],
   "gives": "item-any.answer.json"
 }

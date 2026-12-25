@@ -1,0 +1,254 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/titles/1n27m",
+      "params": {}
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": {
+          "alt_titles": [
+            "Ansatsusha de Aru no Status ga Yūsha Yori mo Akiraka ni Tsuyoi Nodaga",
+            "Assasin de Aru no Status ga Yūsha Yori mo Akiraka ni Tsuyoi Nodaga",
+            "Je suis un assassin (et je surpasse le héros)",
+            "Ассасин, с которым не мог потягаться герой",
+            "暗殺者である俺のステータスが勇者よりも明らかに強いのだが",
+            "Assassin de aru ore no Sutetasu ga Yuusha yori mo Akiraka ni Tsuyoi Nodaga",
+            "암살자인 내 스테이터스가 용사보다도 훨씬 강한데요",
+            "암살자인 내 스테이터스가 용사보다 명백히 강합니다만",
+            "Ansatsusha de Aru Ore no Status ga Yuusha yori mo Akiraka ni Tsuyoi no da ga",
+            "Assassin de Aru Ore no Status ga Yūsha Yori mo Akiraka ni Tsuyoi Nodaga",
+            "Il mio status da assassino supera ovviamente quello degli eroi",
+            "Je suis un assassin et je surpasse le héros",
+            "Mes compétences en tant qu'assassin sont bien au-delà de celles du héros",
+            "Meu status como assassino obviamente excede o do herói",
+            "My Status as an Assassin Obviously Exceeds the Brave's",
+            "Sutetsuyo",
+            "Мой статус убийцы очевидно превосходит геройский",
+            "Но я убийца, а не герой!",
+            "ステつよ",
+            "身为暗杀者的我明显比勇者还强",
+            "身為暗殺者的我明顯比勇者還強"
+          ],
+          "anilist_id": "103655",
+          "artists": [
+            {
+              "id": 308426,
+              "name": "Aigamo Hiroyuki"
+            }
+          ],
+          "authors": [
+            {
+              "id": 308425,
+              "name": "Akai Matsuri"
+            }
+          ],
+          "chapter_updated_at": 1785052803,
+          "content_rating": "safe",
+          "demographics": [
+            {
+              "id": 268918,
+              "name": "Shounen"
+            }
+          ],
+          "follows": 10434,
+          "formats": [],
+          "genres": [
+            {
+              "id": 1,
+              "name": "Action"
+            },
+            {
+              "id": 6,
+              "name": "Drama"
+            },
+            {
+              "id": 13,
+              "name": "Isekai"
+            },
+            {
+              "id": 26,
+              "name": "Romance"
+            },
+            {
+              "id": 78,
+              "name": "Adventure"
+            },
+            {
+              "id": 79,
+              "name": "Fantasy"
+            }
+          ],
+          "has_volumes": true,
+          "id": "1n27m",
+          "languages": [
+            "en",
+            "es-la",
+            "fr",
+            "pt-br"
+          ],
+          "latest_chapter": 38,
+          "links": [
+            {
+              "host": "myanimelist.net",
+              "name": "MyAnimeList",
+              "site": "mal",
+              "url": "https://myanimelist.net/manga/115067"
+            },
+            {
+              "host": "anilist.co",
+              "name": "AniList",
+              "site": "al",
+              "url": "https://anilist.co/manga/103655"
+            },
+            {
+              "host": "mangaupdates.com",
+              "name": "MangaUpdates",
+              "site": "mu",
+              "url": "https://mangaupdates.com/series/7zf6sx3"
+            },
+            {
+              "host": "mangadex.org",
+              "name": "MangaDex",
+              "site": "md",
+              "url": "https://mangadex.org/title/0fa5dab2-250a-4f69-bd15-9ceea54176fa"
+            },
+            {
+              "host": "mangabaka.org",
+              "name": "MangaBaka",
+              "site": "mb",
+              "url": "https://mangabaka.org/29748"
+            }
+          ],
+          "mal_id": "115067",
+          "poster": {
+            "large": "https://s.mfcdn.nl/images/poster/4/eb/4eb281b823f413087f4dc700bc863da8.webp",
+            "medium": "https://s.mfcdn.nl/images/poster/4/eb/4eb281b823f413087f4dc700bc863da8@300.webp",
+            "small": "https://s.mfcdn.nl/images/poster/4/eb/4eb281b823f413087f4dc700bc863da8@100.webp"
+          },
+          "rank": 3364,
+          "rated_avg": 8.32,
+          "rating": {
+            "average": 8.3,
+            "count": 25
+          },
+          "slug": "assassin-de-aru-ore-no-sutetasu-ga-yuusha-yori-mo-akiraka-ni-tsuyoi-nodaga",
+          "status": "releasing",
+          "synopsis_html": "From Seven Seas:  <br>\r\nWhen Akira’s class is magically summoned to another world, he and his classmates are awarded fantastical powers but while one of them is lucky enough to become a true Hero, Akira becomes a mere Assassin. However, against all odds, the Assassin just might be the most powerful role of all! Harboring doubts about the intentions of the king, Akira uses his newfound strength as a master of the shadows to uncover the secrets and conspiracies of the crown.<br>\r\n<br>\r\n<a href=\"https://over-lap.co.jp/Form/Product/ProductDetail.aspx?shop=0&amp;pid=ZG0022&amp;vid=&amp;cat=CGS&amp;swrd=\" target=\"_blank\" rel=\"noopener noreferrer\">Web Comic</a>",
+          "tags": [
+            {
+              "id": 4244,
+              "name": "hero"
+            },
+            {
+              "id": 23122,
+              "name": "twins"
+            },
+            {
+              "id": 139693,
+              "name": "elves"
+            },
+            {
+              "id": 317170,
+              "name": "Transported to Another World"
+            },
+            {
+              "id": 331231,
+              "name": "Beautiful Female Lead"
+            },
+            {
+              "id": 331237,
+              "name": "European Ambience"
+            },
+            {
+              "id": 331243,
+              "name": "Male Protagonist"
+            },
+            {
+              "id": 331386,
+              "name": "Based on a Novel"
+            },
+            {
+              "id": 331821,
+              "name": "Protagonist Strong from the Start"
+            },
+            {
+              "id": 332128,
+              "name": "Game Elements"
+            },
+            {
+              "id": 332467,
+              "name": "Strong Male Lead"
+            },
+            {
+              "id": 333027,
+              "name": "Strong Female Lead"
+            },
+            {
+              "id": 333150,
+              "name": "Smart Male Lead"
+            },
+            {
+              "id": 335184,
+              "name": "Capable Female Lead"
+            },
+            {
+              "id": 335383,
+              "name": "Smart Protagonist"
+            },
+            {
+              "id": 336498,
+              "name": "Swordplay"
+            },
+            {
+              "id": 336501,
+              "name": "Anti-Hero"
+            },
+            {
+              "id": 336538,
+              "name": "Assassins"
+            },
+            {
+              "id": 336568,
+              "name": "Conspiracy"
+            },
+            {
+              "id": 336666,
+              "name": "Politicians"
+            },
+            {
+              "id": 337065,
+              "name": "Anti-Social Protagonist"
+            },
+            {
+              "id": 337092,
+              "name": "Observant Protagonist"
+            }
+          ],
+          "themes": [
+            {
+              "id": 268938,
+              "name": "Demons"
+            },
+            {
+              "id": 268946,
+              "name": "Magic"
+            }
+          ],
+          "title": "My Status as an Assassin Obviously Exceeds the Hero's",
+          "type": "manga",
+          "url": "/title/1n27m-assassin-de-aru-ore-no-sutetasu-ga-yuusha-yori-mo-akiraka-ni-tsuyoi-nodaga",
+          "year": 2018
+        }
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-25T18:56:42.230Z"
+}

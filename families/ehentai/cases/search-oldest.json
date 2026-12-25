@@ -1,0 +1,14 @@
+{
+  "call": "search",
+  "args": [
+    "artbook",
+    null,
+    {
+      "sort": "oldest"
+    }
+  ],
+  "proves": [
+    "S3.3",
+    "S3.4"
+  ]
+}

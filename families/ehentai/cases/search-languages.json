@@ -1,0 +1,25 @@
+{
+  "call": "search",
+  "args": [
+    "artbook",
+    null,
+    {
+      "filters": {
+        "category": [
+          "misc"
+        ],
+        "language": [
+          "en",
+          "ko"
+        ],
+        "posted": {
+          "from": "2025-01-01"
+        }
+      }
+    }
+  ],
+  "proves": [
+    "S3.4",
+    "S3.5"
+  ]
+}

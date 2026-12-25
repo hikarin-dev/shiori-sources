@@ -18,6 +18,11 @@ test("a country's code, or a site's own subtag, as the language's", () => {
   for (const [said, code] of cases) assert.equal(languageCode(said), code, said);
 });
 
+test('the names a site with every language has, and no code of three letters that is a word', () => {
+  for (const [said, code] of [['Afrikaans', 'af'], ['Aramaic', 'arc'], ['Swahili', 'sw'], ['Telugu', 'te'], ['Welsh', 'cy'], ['Zulu', 'zu']] as const) assert.equal(languageCode(said), code, said);
+  assert.equal(languageCode('lad'), undefined);
+});
+
 test('English names', () => {
   const cases: [string, string][] = [
     ['English', 'en'], ['japanese', 'ja'], ['KOREAN', 'ko'], ['Chinese', 'zh'],

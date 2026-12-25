@@ -171,6 +171,8 @@ export interface PageCase {
   list?: string;
   /** The part of the page the list is in, as a selector, where the page shows several: the rest is taken away first. */
   within?: string;
+  /** A page that is no list and no reader, kept to show that nothing is seen on it (a title's own page is no list). */
+  nothing?: true;
   /** What its snapshot keeps besides the reader's pictures, as selectors. */
   keep?: string[];
   /** What must be said of it. */

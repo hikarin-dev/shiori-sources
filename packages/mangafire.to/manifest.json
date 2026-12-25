@@ -282,6 +282,42 @@
       "columns": 4
     },
     {
+      "id": "language",
+      "name": "Has chapters in",
+      "kind": "many",
+      "options": [
+        {
+          "id": "en",
+          "name": "English"
+        },
+        {
+          "id": "es",
+          "name": "Spanish"
+        },
+        {
+          "id": "es-419",
+          "name": "Spanish (Latin America)"
+        },
+        {
+          "id": "fr",
+          "name": "French"
+        },
+        {
+          "id": "ja",
+          "name": "Japanese"
+        },
+        {
+          "id": "pt",
+          "name": "Portuguese"
+        },
+        {
+          "id": "pt-br",
+          "name": "Portuguese (Brazil)"
+        }
+      ],
+      "columns": 4
+    },
+    {
       "id": "tags",
       "name": "Tags",
       "kind": "tags",
@@ -687,6 +723,9 @@
     ],
     [
       "type"
+    ],
+    [
+      "language"
     ],
     [
       "tags"

@@ -1,6 +1,6 @@
 # The source spec
 
-**Version 1.0, draft.** Written 2026-12-10 (P1). It stays a draft through the calibration, the
+**Version 1.2, draft.** Written 2026-12-10 (P1). It stays a draft through the calibration, the
 step built to find its faults, and is frozen when the calibration ends. From then on a version
 only adds (Versions, in [host.md](host.md)).
 

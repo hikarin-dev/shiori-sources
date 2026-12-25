@@ -7,11 +7,7 @@
   ],
   "orders": {
     "Newest first": "latest",
-    "Popular": "popular",
-    "Toplist, yesterday": "popular-day",
-    "Toplist, past month": "popular-month",
-    "Toplist, past year": "popular-year",
-    "Toplist, all time": "popular-all"
+    "From the last page back (\"Last\")": "oldest"
   },
   "filters": {
     "Categories": "category",
@@ -26,20 +22,19 @@
     "Disable custom filters for: Language": "lift",
     "Disable custom filters for: Uploader": "lift",
     "Disable custom filters for: Tags": "lift",
-    "Jump/Seek": "before",
+    "Jump/Seek": "posted",
     "Search words with a tag's namespace": "tags",
     "artist:": "people",
-    "language:": "languages",
+    "language:": "language",
     "-tag": "exclude",
     "uploader:": "uploader"
   },
   "lists": {
-    "latest": "the site's search has one order, the newest first",
-    "popular": "the site's search has one order, the newest first",
-    "popular-day": "the site's search has one order, the newest first",
-    "popular-month": "the site's search has one order, the newest first",
-    "popular-year": "the site's search has one order, the newest first",
-    "popular-all": "the site's search has one order, the newest first"
+    "popular": "the site's search goes by the day alone, the newest or the oldest first",
+    "popular-day": "the site's search goes by the day alone, the newest or the oldest first",
+    "popular-month": "the site's search goes by the day alone, the newest or the oldest first",
+    "popular-year": "the site's search goes by the day alone, the newest or the oldest first",
+    "popular-all": "the site's search goes by the day alone, the newest or the oldest first"
   },
   "versions": {
     "left": "a gallery's page links only its own older and newer uploads (`parent_gid`, `current_gid`: the same gallery, revised), never another translation of it"
@@ -100,7 +95,7 @@
   "words": {
     "-word": "exclude",
     "artist:": "people",
-    "language:": "languages",
+    "language:": "language",
     "female:, male:, mixed:, parody:, character:, group:, cosplayer:, location:, other:, tag:": "tags",
     "uploader:": "uploader",
     "\"a phrase\", _, *, %, $, ~word": "typed",
@@ -130,6 +125,14 @@
     "category": {
       "count": 10,
       "at": "https://e-hentai.org/"
+    },
+    "language": {
+      "count": 83,
+      "at": "https://ehwiki.org/wiki/Category:Language_Tag",
+      "left": {
+        "creole": "it names a kind of language, and no one of them",
+        "ndebele": "it names two languages, the northern and the southern"
+      }
     }
   }
 }

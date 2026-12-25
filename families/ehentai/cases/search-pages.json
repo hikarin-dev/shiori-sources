@@ -1,0 +1,21 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "filters": {
+        "category": [
+          "doujinshi"
+        ],
+        "pages": {
+          "from": 20,
+          "to": 30
+        }
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ]
+}

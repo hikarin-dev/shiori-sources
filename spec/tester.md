@@ -71,6 +71,7 @@ interface Recording {
     `csrf_token`, `xsrf`, `xsrf_token`, `secret`, `session_id`, `sid`, `token` and their like), 8
     characters or more, stands in the same way (`apikey-1a2b3c4d`). A `token` of hexadecimal digits
     alone stands in as as many digits of its hash: it may be an item's own, whose form a source checks.
+    A page asked signed out keeps its own: the key a site gives every visitor is nobody's.
   - **A pass in a redirect's path.** Where a signed-in request is redirected, a segment of the
     path its `location` leads to that is 24 characters or more of letters, digits and
     `-_.~=%+`, with a letter and a digit (a download's signed pass), stands in as `pass-1a2b3c4d` wherever
@@ -161,7 +162,7 @@ interface Case {
   - A case that asked the site for nothing new is answered as on the day of its recordings ("15 minutes ago", a lock that has
     ended since), as every replay is.
   - Where the site turns the source away (a check, a throttle, a ban, a quota, no answer), or a case that runs
-    signed in is asked to sign in, nothing is written: the case stays as it was, and the tool says why.
+    signed in is asked to sign in, nothing is written: the case stays as it was, the tool says why, and that answer isn't kept: the next record asks the site again.
   - A call that fails writes the code it failed with as `throws`, but never the source's own
     fault: a `changed` with no site's answer behind it (its code threw, or its answer didn't fit
     the model) leaves the case as it was, and the recorder says so. Where a site's answer truly
@@ -242,7 +243,7 @@ of the points beside it.
 | `options.json` says how the site gives a title's other versions. By `item`: a case answers one, and each says its language. By `chapters`: a chapter says its language. None: no item answers one | S2.12 |
 | A list's parts move on: no item twice, and the last `next` is `null`. `options.json` (`listings`) names every list the site shows, each a list or an order of the source or left out for one of the reasons there are ([package.md](package.md)). Each list the search has no order for, and each its front page shows ("Front page: …"), has a page case that shows it (`list`), and `live` found most of its first ten titles on the site's page, in that order | S3.1 |
 | A window of time (today, this week) is a list or an order, never a filter | S3.4 |
-| What a search or a list answers is what it was asked for: four titles in five of those whose card says the detail fit each filter, tag, person and language of the case. Every filter is chosen by a case that finds something, one title at least saying the detail (on its card, or opened by an `item` case), and one case asks at once for the genre, the type, the language, the status and the year, as many of them as the source has, and finds something | S3.4, S3.5 |
+| What a search or a list answers is what it was asked for: four titles in five of those whose card says the detail fit each filter, tag, person and language of the case. Every filter is chosen by a case that finds something, a range of numbers by one with its ends at most 20 apart as well, one title at least saying the detail (on its card, or opened by an `item` case), a search that takes several languages has the filter `language`, and one case asks at once for the genre, the type, the language, the status and the year, as many of them as the source has, and finds something | S3.4, S3.5 |
 | `options.json` and the manifest name the same orders and filters, each left out has its reason, and each list is an order of the search or says why not; `words` says what the search box understands, each a filter, a part of the search, typed (never a number or a day), or left out for a reason. `choices` counts what the site has of each filter, or group of tags, that is a list of its words, and the options and those left out by name make up the count, and no recorded title has a genre, theme, format, warning or demographic that is neither. `exclude` is typed only where the site has over 200 tags (`tags`) | S3.4 |
 | `options.json` says what the site's API offers: every request by the call that makes it or why it's left out, its documentation or the site's own scripts they were read in (`client`), and whether it answers several items at once, gives a whole work as one file, and what a key adds. A request for several items isn't left unused by `details: each`, nor a file by a source with no `archive` | S3.16 |
 | Thumbnails go on to the last page the item says, shown by a long work | S3.10 |
@@ -311,6 +312,7 @@ Each point of a source is one of:
   - An answer is held to its recording's by shape: the fields it has. In a list, those that at least three of its entries in four
     had: what fewer have, today's part may have on none, and an item's own case holds the source to it. Which languages a text has
     is the item's own, and isn't part of the shape.
+  - A list that differs from the site's page of it is asked once more, right before its page: what is read now moves by the minute.
   - A case can be asked again alone. Its verdict replaces the old one in the record, which stays
     a record of the same code.
   - **Every case that asks the site needs a verdict of its own** (S3.15), kept with when it was

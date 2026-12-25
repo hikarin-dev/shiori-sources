@@ -1,0 +1,19 @@
+{
+  "call": "search",
+  "args": [
+    "artbook",
+    null,
+    {
+      "sort": "oldest"
+    }
+  ],
+  "proves": [
+    "S3.3",
+    "S3.4"
+  ],
+  "asks": [
+    "get-e-hentai-org-59f17802",
+    "post-api-e-hentai-org-api-php-85cf4a47"
+  ],
+  "gives": "search-oldest.answer.json"
+}

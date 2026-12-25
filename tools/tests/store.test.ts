@@ -9,7 +9,7 @@ import { mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'n
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { ROOT } from '../build.ts';
-import { LIVE_REQUESTS, budget, exchangeName, familyCases, madeUp, nameOf, pictureFile, pruneRecordings, readRecordings, recordedPicture, spend, spent, standIn, unusedRecordings, writeExchange, writeRecording } from '../store.ts';
+import { LIVE_REQUESTS, budget, exchangeName, familyCases, forget, madeUp, nameOf, pictureFile, pruneRecordings, readRecordings, recordedPicture, spend, spent, standIn, unusedRecordings, writeExchange, writeRecording } from '../store.ts';
 import { picturesAway, type Asked, type Case, type Exchanged, type Ran, type Recording } from '../replay/shapes.ts';
 
 test('a picture\'s stand-in is a made-up file the library reads as the same type and size, and whole', () => {
@@ -180,7 +180,9 @@ test('recordings and exchanges no case asks are listed with their files, and pru
       { name: nameOf(asked('old.png')), files: [`${nameOf(asked('old.png'))}.recording.json`] },
       { name: stale.name, files: [`${stale.name}.exchange.json`] },
     ].sort((a, b) => (a.files[0]! < b.files[0]! ? -1 : 1)));
-    assert.deepEqual(pruneRecordings({ recordings: dir, cases: cases as Case[] }).sort(), [nameOf(asked('old')), nameOf(asked('old.png')), stale.name].sort());
+    assert.deepEqual(forget({ recordings: dir, cases: cases as Case[] }, nameOf(asked('used'))), [], 'one a case asks stays');
+    assert.deepEqual(forget({ recordings: dir, cases: cases as Case[] }, stale.name), [stale.name], 'the one named alone');
+    assert.deepEqual(pruneRecordings({ recordings: dir, cases: cases as Case[] }).sort(), [nameOf(asked('old')), nameOf(asked('old.png'))].sort());
     assert.deepEqual(readdirSync(dir).sort(), [`${nameOf(asked('used'))}.json`, `${nameOf(asked('used'))}.recording.json`, `${used.name}.exchange.json`, 'spent.json'].sort());
     assert.equal(readdirSync(pictures).length, 1, 'the local store, which other checkouts share, is left as it is');
     assert.deepEqual(unusedRecordings(dir, cases), []);

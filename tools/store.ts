@@ -174,7 +174,12 @@ export function unusedRecordings(dir: string, cases: Pick<Case, 'asks'>[]): { na
  * store, which every checkout on this computer shares.
  */
 export function pruneRecordings(pkg: Pick<Package, 'recordings' | 'cases'>): string[] {
-  const unused = unusedRecordings(pkg.recordings, pkg.cases);
+  return removeUnused(pkg, () => true);
+}
+/** Removes one recording, by its name, where no case asks it: the answer that turned a source away, which would be given again in place of the site's. */
+export const forget = (pkg: Pick<Package, 'recordings' | 'cases'>, name: string): string[] => removeUnused(pkg, (one) => one === name);
+function removeUnused(pkg: Pick<Package, 'recordings' | 'cases'>, which: (name: string) => boolean): string[] {
+  const unused = unusedRecordings(pkg.recordings, pkg.cases).filter(({ name }) => which(name));
   for (const { files } of unused) for (const file of files) rmSync(join(pkg.recordings, file), { force: true });
   return unused.map((one) => one.name);
 }

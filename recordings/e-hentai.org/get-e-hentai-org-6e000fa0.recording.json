@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://e-hentai.org/?f_search=artbook&prev=1&seek=2020-02-03",
+    "headers": {
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://e-hentai.org/?f_search=artbook&prev=1&seek=2020-02-03",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "57557"
+    },
+    "body": "get-e-hentai-org-6e000fa0.html"
+  },
+  "at": "2026-12-25T18:45:57.467Z"
+}

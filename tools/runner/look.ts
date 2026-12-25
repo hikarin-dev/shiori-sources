@@ -37,12 +37,12 @@ export async function look(job: Job, session: Session, Window: typeof BrowserWin
       // (Put in again where the page has gone on to another document.)
       seen = await run<PageSeen | null>(`globalThis.shioriLook ? shioriLook.seen() : (() => { ${script}\n; return shioriLook.seen(); })()`).catch(() => null);
       const now = JSON.stringify(seen);
-      if (now === last && (seen?.pages.length || seen?.listed?.length)) break;
+      if (now === last && (seen?.pages.length || seen?.listed?.length || (c.nothing && seen))) break;
       last = now;
     }
     if (kept) await run(`localStorage.clear(); Object.assign(localStorage, ${kept});`).catch(() => {});
-    const found = !!(seen?.pages.length || seen?.listed?.length);
     const [title, address] = await run<[string, string]>('[document.title, location.href]');
+    const found = !!(seen?.pages.length || seen?.listed?.length || (c.nothing && seen && !address.startsWith('chrome-error:')));
     looked.push({ name: c.name, title, address, ...(found ? { seen: seen!, html: await run<string>(`shioriLook.cut(${JSON.stringify(c.keep ?? [])})`), ...(picture ? { picture: await shot().catch(() => '') } : {}) } : { met: `${missing ? `with no control in sight that says "${missing}": ` : ''}${met()} ${await run<string>(MET).catch(String)}` }) });
   };
   session.webRequest.onBeforeRequest((details, answer) => answer({ cancel: ['media', 'font'].includes(details.resourceType) }));

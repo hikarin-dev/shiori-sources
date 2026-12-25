@@ -347,8 +347,9 @@ export default defineSource((h) => {
     const sort = how?.sort && ORDERS[how.sort] ? how.sort : kind ?? (words ? 'relevance' : 'latest');
     const order = ORDERS[sort === 'relevance' && !words ? 'latest' : sort]!;
     params.order = { [order[0]]: order[1] };
-    // Titles with chapters in the language asked, else in the person's.
-    const chosen = (how?.language ? [how.language] : await languages()).map(siteCode);
+    // Titles with chapters in any of the languages asked, else in the person's.
+    const asked = [...new Set([...(how?.language ? [how.language] : []), ...listIn(how, 'language')].map(siteCode))];
+    const chosen = asked.length ? asked : (await languages()).map(siteCode);
     if (chosen.length) params.languages = chosen;
     return titles(params, next);
   };

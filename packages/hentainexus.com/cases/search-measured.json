@@ -6,6 +6,7 @@
     {
       "filters": {
         "pages": {
+          "from": 20,
           "to": 30
         },
         "favourites": 50
@@ -16,7 +17,7 @@
     "S3.4"
   ],
   "asks": [
-    "get-hentainexus-com-23b4fbe6"
+    "get-hentainexus-com-ab4caefd"
   ],
   "gives": "search-measured.answer.json"
 }

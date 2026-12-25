@@ -17,6 +17,7 @@ import { LIVE_REQUESTS, budget, packageDir, pruneRecordings, readAnswer, readExc
 import { lookScript, readPageCases, readSnapshots, writePageCase, writeSnapshot, WHOLE } from './pages.ts';
 import { askFor, lookAt, notSignedIn, otherKept, pass, signIn, signOut } from './runner/start.ts';
 import { withBrowser } from './replay/run.ts';
+import { byHand } from './offered.ts';
 import { givesHere } from './runner/browser.ts';
 import { PICTURE_AWAY, hostWait, neededElsewhere, picturesAway, waitsForHost, waitsForOwner, type Case, type Input, type Ran } from './replay/shapes.ts';
 
@@ -94,7 +95,9 @@ async function asRecorded(id: string, names: string[], began: number): Promise<v
 }
 
 async function recorded(id: string, names: string[]): Promise<number> {
-  const pkg = readPackage(id), began = Date.now();
+  const was = readPackage(id), began = Date.now();
+  // (A family's case changed since the site recorded it is asked as it is now.)
+  const pkg = { ...was, cases: was.cases.map((c) => { const of = was.familyCases?.find((one) => one.name === c.name); return of ? { ...c, call: of.call, args: of.args } : c; }) };
   const out = await record(pkg, names);
   await asRecorded(id, out.ran.filter((ran) => !ran.error).map((ran) => ran.name), began);
   for (const ran of out.ran) {
@@ -166,6 +169,7 @@ async function check(id: string): Promise<number> {
   for (const { name, found } of x.people) console.log(`people    ${name}: ${Object.entries(found).map(([what, n]) => `${what} ×${n}`).join(', ')}`);
   if (x.people.length) console.log(`${x.people.length} recording(s) say something of people other than the owner: read each before committing, clear by hand what no case reads, then npm run sources -- reviewed ${id}.`);
   for (const f of x.evidence.lint.filter((l) => l.review)) console.log(`carries   ${f.point}  ${f.file}${f.line ? `:${f.line}` : ''}  ${f.says}`);
+  for (const line of byHand(x.pkg.manifest, x.pkg.cases.flatMap((c) => c.throws ?? []))) console.log(`by hand   ${line}.`);
   for (const line of x.evidence.out.said) console.log(`the page said: ${line}`);
   mkdirSync(join(ROOT, '.work', id), { recursive: true });
   writeFileSync(join(ROOT, '.work', id, 'report.json'), `${JSON.stringify(reportOf(x, '0'), null, 2)}\n`);
@@ -242,6 +246,7 @@ async function looked(id: string, name?: string, address?: string): Promise<numb
   if (!cases.length) throw new Error(name ? `no page case named ${name}: give its address too` : 'the package has no case of a page yet (cases/pages/)');
   let missed = 0;
   for (const got of await lookAt(pkg, cases, script)) {
+    if (got.address.startsWith('chrome-error:')) { missed++; console.log(`DIDN'T LOAD  ${got.name}: the site wasn't reached, which says nothing of capture.ts. Look again`); continue; }
     if (!got.html || !got.seen) { missed++; console.log(`NOTHING SEEN  ${got.name}: the page at ${got.address} is titled "${got.title}", and capture.ts saw no reader and no list in it. It answered ${got.met}`); continue; }
     writeSnapshot(pkg, got.name, got.html);
     const c = cases.find((one) => one.name === got.name)!;

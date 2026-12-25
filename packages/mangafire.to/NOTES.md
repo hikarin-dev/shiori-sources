@@ -102,7 +102,7 @@ source gives the same refs, character for character.
   chapter says its volume (`volume`).
 - **Languages.** The site serves a title's chapters one language a request. The source reads the person's
   languages from its setting (`languages`; none chosen, every one); with none of them the title has, every language it
-  has. A title says which it has (`languages`). Lists and search ask for titles with chapters in those languages (`languages[]`); a search by a language
+  has. A title says which it has (`languages`). Lists and search ask for titles with chapters in those languages (`languages[]`), or in those of the filter `language` where the person chose some; a search by a language
   asks that one alone.
 - **Pictures are on several hosts:** covers on `s.mfcdn.nl`, pages on numbered domains (`l1n.mfcdn2.xyz` here,
   `mfcdn1.xyz` too before), so the pages' host is `*.mfcdn#.xyz`.

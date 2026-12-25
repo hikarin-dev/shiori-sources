@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://exhentai.org/?f_cats=1021&f_spf=10&f_spt=30&advsearch=1",
+    "headers": {
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://exhentai.org/?f_cats=1021&f_spf=10&f_spt=30&advsearch=1",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "39727"
+    },
+    "body": "get-exhentai-org-29ab4831.html"
+  },
+  "at": "2026-12-25T18:46:49.404Z",
+  "signedIn": true
+}

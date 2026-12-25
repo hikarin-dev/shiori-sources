@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-25T16:20:50.656Z",
+  "at": "2026-12-25T19:00:14.868Z",
   "sourceHash": "2b16732eb05b584597bccd9200b4e0a14791d56999972579b8d098198ea27f91",
-  "requests": 57,
+  "requests": 60,
   "hosts": [
     "koakuma.moe",
     "s1.ibarakasen.org"
@@ -50,7 +50,8 @@
     "whole-popular-halfyear": "same",
     "whole-popular-month": "same",
     "whole-popular-year": "same",
-    "whole-popular": "same"
+    "whole-popular": "same",
+    "item-measured": "same"
   },
   "asked": {
     "details-part": "2026-12-25T16:20:50.656Z",
@@ -79,7 +80,7 @@
     "reads-reader": "2026-12-25T16:20:50.656Z",
     "search-artist": "2026-12-25T16:20:50.656Z",
     "search-favourites": "2026-12-25T16:20:50.656Z",
-    "search-measured": "2026-12-25T16:20:50.656Z",
+    "search-measured": "2026-12-25T19:00:14.868Z",
     "search-none": "2026-12-25T16:20:50.656Z",
     "search-oldest": "2026-12-25T16:20:50.656Z",
     "search-pages": "2026-12-25T16:20:50.656Z",
@@ -96,7 +97,8 @@
     "whole-popular-halfyear": "2026-12-25T16:20:50.656Z",
     "whole-popular-month": "2026-12-25T16:20:50.656Z",
     "whole-popular-year": "2026-12-25T16:20:50.656Z",
-    "whole-popular": "2026-12-25T16:20:50.656Z"
+    "whole-popular": "2026-12-25T16:20:50.656Z",
+    "item-measured": "2026-12-25T19:00:14.868Z"
   },
   "icon": "same",
   "lists": {

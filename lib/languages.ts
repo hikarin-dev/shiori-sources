@@ -79,6 +79,33 @@ const NAMES: Record<string, string> = {
   'galician': 'gl', 'galego': 'gl',
   'latin': 'la', 'latina': 'la',
   'esperanto': 'eo',
+  'afrikaans': 'af',
+  'aramaic': 'arc',
+  'armenian': 'hy',
+  'bosnian': 'bs',
+  'cree': 'cr',
+  'gujarati': 'gu',
+  'hmong': 'hmn',
+  'irish': 'ga',
+  'kannada': 'kn',
+  'kurdish': 'ku',
+  'ladino': 'lad',
+  'marathi': 'mr',
+  'oromo': 'om',
+  'papiamento': 'pap',
+  'pashto': 'ps',
+  'punjabi': 'pa',
+  'sango': 'sg',
+  'sanskrit': 'sa',
+  'shona': 'sn',
+  'somali': 'so',
+  'swahili': 'sw',
+  'telugu': 'te',
+  'tibetan': 'bo',
+  'tigrinya': 'ti',
+  'welsh': 'cy',
+  'yiddish': 'yi',
+  'zulu': 'zu',
 };
 
 // Codes sites write that aren't a language's code: a country's, standing for its language.
@@ -111,9 +138,8 @@ export function languageCode(name: unknown): string | undefined {
   return BY_NAME.get(key(s)) ?? code(s);
 }
 
-// The three-letter codes taken as written: those of the names above. Any other three letters are more often
-// a word than a code ("raw").
-const LONG_CODES = new Set(Object.values(NAMES).map((c) => c.split('-')[0]!).filter((c) => c.length === 3));
+// The three-letter codes taken as written. Any other three letters are more often a word than a code ("raw", "lad").
+const LONG_CODES = new Set(['ceb', 'fil', 'yue']);
 
 // A code as written: two letters (or a country's), then a script or a region. Its first part must be a
 // language the frame's Intl knows, so a two-letter word that isn't one stays `undefined`.

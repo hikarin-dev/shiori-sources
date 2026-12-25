@@ -10,6 +10,7 @@
           "268959"
         ],
         "year_from": 2015,
+        "min_chap": 25,
         "year_to": 2018,
         "max_chap": 40,
         "genres_mode": "or",
@@ -46,25 +47,6 @@
             "year": 2018
           },
           {
-            "chapter_updated_at": 1677309564,
-            "content_rating": "safe",
-            "id": "v572",
-            "latest_chapter": 16.5,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/7/89/78952224e741cf8ad5063f2b6f744461.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/7/89/78952224e741cf8ad5063f2b6f744461@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/7/89/78952224e741cf8ad5063f2b6f744461@100.webp"
-            },
-            "rank": 2508,
-            "rated_avg": 9.69,
-            "slug": "three-days-of-happiness",
-            "status": "finished",
-            "title": "Three Days of Happiness",
-            "type": "manga",
-            "url": "/title/v572-three-days-of-happiness",
-            "year": 2016
-          },
-          {
             "chapter_updated_at": 1783305118,
             "content_rating": "suggestive",
             "id": "jv2o4",
@@ -94,50 +76,12 @@
               "small": "https://s.mfcdn.nl/images/poster/7/87/787372a43f44ed715bbecad48b9add3b@100.webp"
             },
             "rank": 7270,
-            "rated_avg": 8.53,
+            "rated_avg": 8.5,
             "slug": "sono-mono-nochi-ni-nariie-shinichirou",
             "status": "releasing",
             "title": "The One. Later On...",
             "type": "manga",
             "url": "/title/ojl55-sono-mono-nochi-ni-nariie-shinichirou",
-            "year": 2018
-          },
-          {
-            "chapter_updated_at": 1711739208,
-            "content_rating": "safe",
-            "id": "3rn99",
-            "latest_chapter": 4,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/a/2e/a2e865c2b5d90d44f012099eb63c7848.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/a/2e/a2e865c2b5d90d44f012099eb63c7848@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/a/2e/a2e865c2b5d90d44f012099eb63c7848@100.webp"
-            },
-            "rank": 8739,
-            "rated_avg": 8.57,
-            "slug": "jujutsu-kaisen-00",
-            "status": "finished",
-            "title": "Jujutsu Kaisen 0",
-            "type": "manga",
-            "url": "/title/3rn99-jujutsu-kaisen-00",
-            "year": 2017
-          },
-          {
-            "chapter_updated_at": 1723765331,
-            "content_rating": "erotica",
-            "id": "qk9pv",
-            "latest_chapter": 19,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/d/73/d7361d679d819ba30117b01bfe7a7a4b.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/d/73/d7361d679d819ba30117b01bfe7a7a4b@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/d/73/d7361d679d819ba30117b01bfe7a7a4b@100.webp"
-            },
-            "rank": 8007,
-            "rated_avg": 9,
-            "slug": "vr-eroge-yattetara-isekai-ni-tensei-shita-node-bishoujo-maou-o-doreika-suru-cross-out-saber",
-            "status": "releasing",
-            "title": "When I Was Playing Eroge With VR, I Was Reincarnated in a Different World, I Will Enslave All the Beautiful Demon Girls ~Crossout Saber~",
-            "type": "manga",
-            "url": "/title/qk9pv-vr-eroge-yattetara-isekai-ni-tensei-shita-node-bishoujo-maou-o-doreika-suru-cross-out-saber",
             "year": 2018
           },
           {
@@ -158,25 +102,6 @@
             "type": "manga",
             "url": "/title/8jvv-an-observation-log-of-my-fiancee-who-calls-herself-a-villainess",
             "year": 2018
-          },
-          {
-            "chapter_updated_at": 1757488085,
-            "content_rating": "safe",
-            "id": "52kx0",
-            "latest_chapter": 22.5,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/6/df/6df45ecf57c22173552b6238e14334a5.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/6/df/6df45ecf57c22173552b6238e14334a5@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/6/df/6df45ecf57c22173552b6238e14334a5@100.webp"
-            },
-            "rank": 6799,
-            "rated_avg": 9.87,
-            "slug": "umarekawatte-mo-mata-watashi-to-kekkon-shite-kuremasu-ka",
-            "status": "finished",
-            "title": "Will you marry me again if you are reborn?",
-            "type": "manga",
-            "url": "/title/52kx0-umarekawatte-mo-mata-watashi-to-kekkon-shite-kuremasu-ka",
-            "year": 2017
           },
           {
             "chapter_updated_at": 1711162726,
@@ -236,25 +161,6 @@
             "year": 2018
           },
           {
-            "chapter_updated_at": 1711410698,
-            "content_rating": "safe",
-            "id": "9okwx",
-            "latest_chapter": 19,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/e/23/e237c6929fc04e6c415640ab479aa185.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/e/23/e237c6929fc04e6c415640ab479aa185@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/e/23/e237c6929fc04e6c415640ab479aa185@100.webp"
-            },
-            "rank": 7602,
-            "rated_avg": 8.42,
-            "slug": "mata-kataomou",
-            "status": "finished",
-            "title": "Mata, Kataomou.",
-            "type": "manga",
-            "url": "/title/9okwx-mata-kataomou",
-            "year": 2016
-          },
-          {
             "chapter_updated_at": 1757207994,
             "content_rating": "suggestive",
             "id": "m244v",
@@ -293,25 +199,6 @@
             "year": 2017
           },
           {
-            "chapter_updated_at": 1677309493,
-            "content_rating": "safe",
-            "id": "rj3y",
-            "latest_chapter": 10,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/d/00/d0046b9a89b09b05c9dfc0524b66114f.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/d/00/d0046b9a89b09b05c9dfc0524b66114f@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/d/00/d0046b9a89b09b05c9dfc0524b66114f@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 9.88,
-            "slug": "i-want-to-eat-your-pancreass",
-            "status": "finished",
-            "title": "I Want to Eat Your Pancreas",
-            "type": "manga",
-            "url": "/title/rj3y-i-want-to-eat-your-pancreass",
-            "year": 2016
-          },
-          {
             "chapter_updated_at": 1783305085,
             "content_rating": "safe",
             "id": "7jj26",
@@ -328,25 +215,6 @@
             "title": "Witch of Mine",
             "type": "manhwa",
             "url": "/title/7jj26-this-witch-of-minee",
-            "year": 2015
-          },
-          {
-            "chapter_updated_at": 1711806301,
-            "content_rating": "suggestive",
-            "id": "prn2x",
-            "latest_chapter": 21,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/f/5a/f5ad35329ea06f9e6b7583f06f00213a.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/f/5a/f5ad35329ea06f9e6b7583f06f00213a@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/f/5a/f5ad35329ea06f9e6b7583f06f00213a@100.webp"
-            },
-            "rank": 9455,
-            "rated_avg": 9.69,
-            "slug": "seishun-buta-yarou-wa-bunny-girl-senpai-no-yume-o-minai",
-            "status": "finished",
-            "title": "Rascal Does Not Dream of Bunny Girl Senpai",
-            "type": "manga",
-            "url": "/title/prn2x-seishun-buta-yarou-wa-bunny-girl-senpai-no-yume-o-minai",
             "year": 2015
           },
           {
@@ -388,44 +256,6 @@
             "year": 2015
           },
           {
-            "chapter_updated_at": 1783305141,
-            "content_rating": "safe",
-            "id": "zl83p",
-            "latest_chapter": 16,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/5/57/5577468e451fd1a457ec881a785ee601.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/5/57/5577468e451fd1a457ec881a785ee601@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/5/57/5577468e451fd1a457ec881a785ee601@100.webp"
-            },
-            "rank": 9733,
-            "rated_avg": 8.52,
-            "slug": "im-a-villainous-daughter-so-im-going-to-keep-the-last-boss",
-            "status": "finished",
-            "title": "I'm the Villainess, So I'm Taming the Final Boss",
-            "type": "manga",
-            "url": "/title/zl83p-im-a-villainous-daughter-so-im-going-to-keep-the-last-boss",
-            "year": 2018
-          },
-          {
-            "chapter_updated_at": 1783850402,
-            "content_rating": "safe",
-            "id": "qk7v",
-            "latest_chapter": 6.1,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/c/fd/cfdd43b2e105aa0fb2189bc31cd2d3db.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/c/fd/cfdd43b2e105aa0fb2189bc31cd2d3db@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/c/fd/cfdd43b2e105aa0fb2189bc31cd2d3db@100.webp"
-            },
-            "rank": 9514,
-            "rated_avg": 9.63,
-            "slug": "boy-meets-mariaa",
-            "status": "finished",
-            "title": "Boy meets Maria",
-            "type": "manga",
-            "url": "/title/qk7v-boy-meets-mariaa",
-            "year": 2017
-          },
-          {
             "chapter_updated_at": 1788904824,
             "content_rating": "safe",
             "id": "6lrxz",
@@ -442,25 +272,6 @@
             "title": "The Strange Adventure of a Broke Mercenary",
             "type": "manga",
             "url": "/title/6lrxz-the-strange-adventure-of-a-broke-mercenary",
-            "year": 2018
-          },
-          {
-            "chapter_updated_at": 1711204611,
-            "content_rating": "safe",
-            "id": "n3mmk",
-            "latest_chapter": 11,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/7/8f/78ffbf772a8baf33c0a01336629fc0bb.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/7/8f/78ffbf772a8baf33c0a01336629fc0bb@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/7/8f/78ffbf772a8baf33c0a01336629fc0bb@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": 7,
-            "slug": "nidome-no-yuusha-wa-fukushuu-no-michi-wo-warai-ayumu",
-            "status": "discontinued",
-            "title": "The Hero Laughs While Walking the Path of Vengeance a Second Time",
-            "type": "manga",
-            "url": "/title/n3mmk-nidome-no-yuusha-wa-fukushuu-no-michi-wo-warai-ayumu",
             "year": 2018
           },
           {
@@ -521,25 +332,6 @@
             "year": 2016
           },
           {
-            "chapter_updated_at": 1711623152,
-            "content_rating": "safe",
-            "id": "jj438",
-            "latest_chapter": 14,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/a/68/a68d58be7cacfdaa2b0f4a8c11a1767b.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/a/68/a68d58be7cacfdaa2b0f4a8c11a1767b@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/a/68/a68d58be7cacfdaa2b0f4a8c11a1767b@100.webp"
-            },
-            "rank": 6249,
-            "rated_avg": 8.96,
-            "slug": "koi-suru-kiseichuu",
-            "status": "finished",
-            "title": "Parasite in Love",
-            "type": "manga",
-            "url": "/title/jj438-koi-suru-kiseichuu",
-            "year": 2018
-          },
-          {
             "chapter_updated_at": 1711727587,
             "content_rating": "safe",
             "id": "ll0vn",
@@ -595,6 +387,215 @@
             "type": "manga",
             "url": "/title/8089n-class-ga-isekai-shoukan-sareta-naka-ore-dake-nokotta-n-desu-ga",
             "year": 2017
+          },
+          {
+            "chapter_updated_at": 1679692293,
+            "content_rating": "suggestive",
+            "id": "02m6r",
+            "latest_chapter": 25,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/05/0057b536a55a6355b62d901d0bdbcc8a.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/05/0057b536a55a6355b62d901d0bdbcc8a@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/05/0057b536a55a6355b62d901d0bdbcc8a@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9,
+            "slug": "isekai-no-meikyuu-toshi-de-chiyu-mahoutsukai-yattemasuu",
+            "status": "finished",
+            "title": "The Healing Wizard in Another World",
+            "type": "manga",
+            "url": "/title/02m6r-isekai-no-meikyuu-toshi-de-chiyu-mahoutsukai-yattemasuu",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1757559422,
+            "content_rating": "suggestive",
+            "id": "8j9v",
+            "latest_chapter": 34,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/8f/f8f863ec994adeede787b8cee6742040.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/8f/f8f863ec994adeede787b8cee6742040@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/8f/f8f863ec994adeede787b8cee6742040@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 8,
+            "slug": "jishou-heibon-mazoku-no-eiyuu-life-b-kyuu-mazoku-na-no-ni-cheat-dungeon-o-tsukutteshimatta-kekkaa",
+            "status": "releasing",
+            "title": "The Hero Life of a (Self-Proclaimed) \"Mediocre\" Demon!",
+            "type": "manga",
+            "url": "/title/8j9v-jishou-heibon-mazoku-no-eiyuu-life-b-kyuu-mazoku-na-no-ni-cheat-dungeon-o-tsukutteshimatta-kekkaa",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1784804609,
+            "content_rating": "erotica",
+            "id": "wo6jo",
+            "latest_chapter": 28,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/d9/8d999d429323c5dc6676f368b537d42b.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/d9/8d999d429323c5dc6676f368b537d42b@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/d9/8d999d429323c5dc6676f368b537d42b@100.webp"
+            },
+            "rank": 8630,
+            "rated_avg": 7.6,
+            "slug": "yuki-nee-chan-no-kan-nou-gokko",
+            "status": "finished",
+            "title": "Older Sister Yuki is a Sensual Girl",
+            "type": "manga",
+            "url": "/title/wo6jo-yuki-nee-chan-no-kan-nou-gokko",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1783305173,
+            "content_rating": "erotica",
+            "id": "4q7yx",
+            "latest_chapter": 26.1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/2d/c2d98fb6e8dd61b093da55224537e98b.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/2d/c2d98fb6e8dd61b093da55224537e98b@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/2d/c2d98fb6e8dd61b093da55224537e98b@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 7.14,
+            "slug": "midara-na-kimi-ni-kamaretai",
+            "status": "finished",
+            "title": "Bite Into Me",
+            "type": "manga",
+            "url": "/title/4q7yx-midara-na-kimi-ni-kamaretai",
+            "year": 2017
+          },
+          {
+            "chapter_updated_at": 1762578620,
+            "content_rating": "safe",
+            "id": "6lqk7",
+            "latest_chapter": 27.1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/76/a76477b259327a03c6a928ff01ae398a.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/76/a76477b259327a03c6a928ff01ae398a@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/76/a76477b259327a03c6a928ff01ae398a@100.webp"
+            },
+            "rank": 6832,
+            "rated_avg": 7.8,
+            "slug": "when-a-stupid-fps-player-falls-to-another-world",
+            "status": "releasing",
+            "title": "When a Clueless First-Person Shooter Player Falls into Another World",
+            "type": "manga",
+            "url": "/title/6lqk7-when-a-stupid-fps-player-falls-to-another-world",
+            "year": 2016
+          },
+          {
+            "chapter_updated_at": 1759939253,
+            "content_rating": "safe",
+            "id": "3rz99",
+            "latest_chapter": 33.7,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/37/d37848a9a81b7b4093fbe212289f4167.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/37/d37848a9a81b7b4093fbe212289f4167@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/37/d37848a9a81b7b4093fbe212289f4167@100.webp"
+            },
+            "rank": 7483,
+            "rated_avg": 8,
+            "slug": "if-its-for-my-daughter-id-even-defeat-a-demon-lord",
+            "status": "finished",
+            "title": "If It's for My Daughter, I'd Even Defeat a Demon Lord",
+            "type": "manga",
+            "url": "/title/3rz99-if-its-for-my-daughter-id-even-defeat-a-demon-lord",
+            "year": 2016
+          },
+          {
+            "chapter_updated_at": 1765159125,
+            "content_rating": "suggestive",
+            "id": "w1k5o",
+            "latest_chapter": 31.2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/d0/ad05314bb71e038be44fc585957d5fb0.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/d0/ad05314bb71e038be44fc585957d5fb0@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/d0/ad05314bb71e038be44fc585957d5fb0@100.webp"
+            },
+            "rank": 8003,
+            "rated_avg": 7.45,
+            "slug": "sono-mono-nochi-ni-futsuu-no-otoko-saikyou-no-michi-o-ikuu",
+            "status": "discontinued",
+            "title": "Sono Mono. Nochi ni...: Futsuu no Otoko, Saikyou no Michi wo Yuku.",
+            "type": "manga",
+            "url": "/title/w1k5o-sono-mono-nochi-ni-futsuu-no-otoko-saikyou-no-michi-o-ikuu",
+            "year": 2017
+          },
+          {
+            "chapter_updated_at": 1711248428,
+            "content_rating": "safe",
+            "id": "kkw39",
+            "latest_chapter": 38.2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/89/c892914e3328a3d2d71f31ec077fa3f8.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/89/c892914e3328a3d2d71f31ec077fa3f8@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/89/c892914e3328a3d2d71f31ec077fa3f8@100.webp"
+            },
+            "rank": 8057,
+            "rated_avg": 9.5,
+            "slug": "taisho-otome-otogibanashi",
+            "status": "finished",
+            "title": "Taisho Girl Fairy Tale",
+            "type": "manga",
+            "url": "/title/kkw39-taisho-otome-otogibanashi",
+            "year": 2015
+          },
+          {
+            "chapter_updated_at": 1796176875,
+            "content_rating": "erotica",
+            "id": "qk9rv",
+            "latest_chapter": 27,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/3b/63b7c633366442e8103aef493d2ab7d2.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/3b/63b7c633366442e8103aef493d2ab7d2@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/3b/63b7c633366442e8103aef493d2ab7d2@100.webp"
+            },
+            "rank": 8874,
+            "rated_avg": 6.67,
+            "slug": "bijo-to-kenja-to-majin-no-ken",
+            "status": "releasing",
+            "title": "Beauty, Sage and the Devil's Sword",
+            "type": "manga",
+            "url": "/title/qk9rv-bijo-to-kenja-to-majin-no-ken",
+            "year": 2017
+          },
+          {
+            "chapter_updated_at": 1723480922,
+            "content_rating": "erotica",
+            "id": "92ll8",
+            "latest_chapter": 25,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/3/40/3404c92dc3b13cd943d4258cb3d8330c.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/3/40/3404c92dc3b13cd943d4258cb3d8330c@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/3/40/3404c92dc3b13cd943d4258cb3d8330c@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 6.33,
+            "slug": "taberu-dake-de-level-up-damegami-to-issho-ni-isekai-musou",
+            "status": "finished",
+            "title": "Level Up Just by Eating!: Unrivaled in Another World with a Useless Goddess",
+            "type": "manga",
+            "url": "/title/92ll8-taberu-dake-de-level-up-damegami-to-issho-ni-isekai-musou",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1711191977,
+            "content_rating": "safe",
+            "id": "w1zy6",
+            "latest_chapter": 33,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/7c/07cf07dfe33f323b8253b5ed572fd7f1.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/7c/07cf07dfe33f323b8253b5ed572fd7f1@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/7c/07cf07dfe33f323b8253b5ed572fd7f1@100.webp"
+            },
+            "rank": 7506,
+            "rated_avg": 9.08,
+            "slug": "miageru-to-kimi-waa",
+            "status": "finished",
+            "title": "Looking Up You",
+            "type": "manga",
+            "url": "/title/w1zy6-miageru-to-kimi-waa",
+            "year": 2018
           }
         ],
         "meta": {
@@ -607,5 +608,5 @@
       "type": "application/octet-stream"
     }
   },
-  "at": "2026-12-25T16:05:17.260Z"
+  "at": "2026-12-25T18:46:04.688Z"
 }

@@ -67,6 +67,7 @@ words on it, its label or its title, in turn: a menu, then the way of reading in
 
 A case with `list`, a list of the manifest by its id, is the site's own page of that list: `live` opens it and holds what the
 source answers against what `capture.ts` lists there, in the same run (S3.1). Each list the search has no order for has one.
+A case with `"nothing": true` is a page that is no list and no reader (a title's own page), kept to show that nothing is seen on it.
 Where the page shows several lists, `within` is a selector of the part this one is in: the rest is taken away before
 anything is pressed, so each list is held against its own and its own menus are the ones pressed. A list no page of the site shows (a sister site's toplists, one its page asks for
 and never draws) has none, and `options.json` (`unshown`) says so.

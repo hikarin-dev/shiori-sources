@@ -4,7 +4,7 @@
 // and a page's picture is the address its viewer page shows. A site's own values (`site`): `home`, its front page;
 // `api`, its API's address. Neither site says whose account is signed in on a page a source can read (NOTES.md).
 import {
-  absolute, all, attr, category, compact, count, defineSource, fail, first, lines, listIn, namespaced, parse, people,
+  absolute, all, attr, category, compact, count, daysIn, defineSource, fail, first, lines, listIn, namespaced, parse, people,
   plain, rangeIn, text, type Derived, type How, type Item, type Json, type Page, type Part, type PictureAnswer,
   type Read, type Tag,
 } from '../../lib/index.ts';
@@ -174,6 +174,16 @@ function viewerOf(html: string | undefined): { src: string; reload?: string; ori
   return { src, ...(reload ? { reload } : {}), ...(original ? { original } : {}) };
 }
 
+/**
+ * The pages a search asks the site for. It finds nothing where the most is under 10, the least over 1000, or the two are
+ * close ("Your page range filter is too narrow"): it's asked for more, and what doesn't fit is left out by its count.
+ */
+function pagesAsked({ from, to }: { from?: number; to?: number }): { from?: number; to?: number } {
+  const most = to === undefined ? undefined : Math.max(to, 10);
+  const least = Math.min(from ?? 0, 1000, ...(most === undefined ? [] : [most - 20, Math.floor(most * 0.8)]));
+  return { ...(least > 0 ? { from: least } : {}), ...(most === undefined ? {} : { to: most }) };
+}
+
 export default defineSource((h, site) => {
   const home = typeof site?.home === 'string' ? site.home : fail('changed', 'the site\'s home isn\'t given');
   const api = typeof site?.api === 'string' ? site.api : fail('changed', 'the site\'s API isn\'t given');
@@ -214,15 +224,17 @@ export default defineSource((h, site) => {
       const m = GALLERY.exec(attr(a, 'href') ?? '');
       if (m && !seen.has(m[1]!)) { seen.add(m[1]!); galleries.push([m[1]!, m[2]!]); }
     }
-    const after = URL.parse(attr(first(doc, '#unext'), 'href') ?? '', home)?.searchParams.get('next');
+    // (Read from its last page back, `prev`, its "Prev" leads on.)
+    const way = new URL(url).searchParams.has('prev') ? 'prev' : 'next';
+    const after = URL.parse(attr(first(doc, `#u${way}`), 'href') ?? '', home)?.searchParams.get(way);
     return { galleries, next: after && /^[\d-]+$/.test(after) && galleries.length ? after : null };
   };
   const results = async (url: string): Promise<Part<Item>> => {
     const { galleries, next } = await linked(url);
     return { items: (await entries(galleries)).map(card), next };
   };
-  const paged = (url: URL, next: Json): string => {
-    if (typeof next === 'string' && /^[\d-]+$/.test(next)) url.searchParams.set('next', next);
+  const paged = (url: URL, next: Json, way: 'next' | 'prev' = 'next'): string => {
+    if (typeof next === 'string' && /^[\d-]+$/.test(next)) url.searchParams.set(way, next);
     return url.href;
   };
 
@@ -232,7 +244,9 @@ export default defineSource((h, site) => {
     const terms = [text(query) ?? ''];
     for (const t of how?.tags ?? []) { const space = SEARCHED[t.kind]; const name = text(t.name); if (space && name) terms.push(quoted(space, name.toLowerCase())); }
     for (const p of how?.people ?? []) { const name = text(p.name); if (p.role === 'art' && name) terms.push(quoted('artist', name.toLowerCase())); }
-    if (how?.language && LANGUAGES[how.language]) terms.push(quoted('language', LANGUAGES[how.language]!));
+    // (Several languages are each an alternative, `~`: a gallery in any of them.)
+    const spoken = [...new Set([...(how?.language ? [how.language] : []), ...listIn(how, 'language')])].flatMap((code) => LANGUAGES[code] ?? []);
+    for (const name of spoken) terms.push(`${spoken.length > 1 ? '~' : ''}${quoted('language', name)}`);
     const uploader = text(how?.filters?.uploader);
     if (uploader) terms.push(`uploader:"${uploader.replace(/"/g, '')}"`);
     // Tags left out: in the namespace given (`female:glasses`), else in any.
@@ -297,18 +311,26 @@ export default defineSource((h, site) => {
       if (kept.length) url.searchParams.set('f_cats', String(ALL_BITS - kept.reduce((sum, c) => sum + BITS[c]!, 0)));
       const stars = STARS[String(how?.filters?.stars ?? '')];
       if (stars) { url.searchParams.set('f_srdd', String(stars)); url.searchParams.set('f_sr', 'on'); }
-      const pages = rangeIn(how, 'pages');
-      if (pages.from) url.searchParams.set('f_spf', String(pages.from));
-      if (pages.to) url.searchParams.set('f_spt', String(pages.to));
+      const pages = rangeIn(how, 'pages'), asked = pagesAsked(pages);
+      if (asked.from) url.searchParams.set('f_spf', String(asked.from));
+      if (asked.to) url.searchParams.set('f_spt', String(asked.to));
       const only = listIn(how, 'only'), lifted = listIn(how, 'lift');
       if (only.includes('expunged')) url.searchParams.set('f_sh', 'on');
       if (only.includes('torrent')) url.searchParams.set('f_sto', 'on');
       for (const [id, name] of Object.entries(LIFTED)) if (lifted.includes(id)) url.searchParams.set(name, 'on');
       if ([...url.searchParams.keys()].some((name) => /^f_s[hptf]/.test(name))) url.searchParams.set('advsearch', '1');
-      // From a day back: the site's own "Seek", which counts that day in.
-      const before = how?.filters?.before;
-      if (typeof before === 'string' && !next) { url.searchParams.set('next', '1'); url.searchParams.set('seek', before); }
-      return results(paged(url, next));
+      // The newest first, or from the site's last page back (its "Last", `prev=1`). It starts at a day by the site's own "Seek",
+      // which counts that day in, and ends at the first gallery past the other end of the days asked.
+      const oldest = how?.sort === 'oldest', way = oldest ? 'prev' : 'next', days = daysIn(how, 'posted');
+      const start = oldest ? days.from : days.to;
+      if (!next && (oldest || start)) url.searchParams.set(way, '1');
+      if (!next && start) url.searchParams.set('seek', start);
+      const part = await results(paged(url, next, way));
+      const since = days.from ? Date.parse(days.from) / 1000 : 0, until = days.to ? Date.parse(days.to) / 1000 + 86_400 : Infinity;
+      const items = part.items.filter(({ posted, counts }) => (posted === undefined || (posted >= since && posted < until))
+        && (counts?.pages === undefined || (counts.pages >= (pages.from ?? 0) && counts.pages <= (pages.to ?? Infinity))));
+      const past = part.items.some(({ posted }) => posted !== undefined && (oldest ? posted >= until : posted < since));
+      return { items: oldest ? items.reverse() : items, next: past ? null : part.next };
     },
 
     item: async (ref, had) => {

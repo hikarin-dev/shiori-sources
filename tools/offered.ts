@@ -15,7 +15,7 @@ export const FILTERS: Record<string, Filter['kind'][]> = {
   rating: ['one', 'many'], type: ['one', 'many'], category: ['one', 'many'], collection: ['one', 'many'],
   language: ['one', 'many'], original: ['one', 'many'],
   tags: ['tags'], demographic: ['one', 'many'], exclude: ['words'],
-  status: ['one', 'many'], year: ['range', 'number'], posted: ['range'], before: ['date'], after: ['date'],
+  status: ['one', 'many'], year: ['range', 'number'], posted: ['range'],
   chapters: ['range', 'number'], pages: ['range', 'number'],
   stars: ['one'], favourites: ['number', 'range'], hot: ['toggle'],
   uploader: ['text'],
@@ -27,6 +27,7 @@ const placeOf = (id: string) => { const at = ORDER.indexOf(id); return at < 0 ? 
 /** What a filter of another name than the table's is there. */
 const NAMED: Record<string, string> = {
   genre: 'a group of the filter `tags`', theme: 'a group of the filter `tags`', format: 'a group of the filter `tags`', warning: 'a group of the filter `tags`',
+  before: 'an end of the range `posted`', after: 'an end of the range `posted`',
   any: 'the way `match: ["all", "any"]` of the filter `tags`', 'not-all': 'the way `matchOut: ["any", "all"]` of the filter `tags`',
 };
 /** S3.4: a filter named or made as no other source's is: the same question has the same id and the same kind everywhere. */
@@ -57,15 +58,28 @@ export function layoutFault({ filters = [], layout }: Pick<Manifest, 'filters' |
   }
   return null;
 }
+/** S3.4: a search that takes a language as a tag's page does, and gives the person no filter to choose one by. */
+export const languagesFault = ({ filters = [], search }: Pick<Manifest, 'filters' | 'search'>): string | null =>
+  ((search?.languages?.length ?? 0) > 1 && !filters.some((f) => f.id === 'language') ? `the search takes ${search!.languages!.length} languages (\`search.languages\`), and no filter \`language\` lets the person choose one (package.md, Filters)` : null);
+/** What a person may choose that no answer shows the truth of, and the refusals no case has met: listed by `check` for the author to hold by hand, and to say. */
+const UNSEEN = ['collection', 'stars', 'hot', 'only', 'hide', 'lift'];
+export function byHand(m: Pick<Manifest, 'filters' | 'signs'>, met: string[]): string[] {
+  const filters = (m.filters ?? []).map((f) => f.id).filter((id) => UNSEEN.includes(id)), signs = [...new Set((m.signs ?? []).map((s) => s.is))].filter((is) => !met.includes(is));
+  return [...(filters.length ? [`S3.4  the filters ${filters.join(', ')}: no title says whether it fits. Hold each against the site's own page of the same search`] : []),
+    ...(signs.length ? [`S4.7  the signs ${signs.join(', ')}: no case has met them, so they stand on their references alone. Say so in the report`] : [])];
+}
 /** The lists of options a source's filters have: a filter's own, and each group of its tags by the kind of tag it is. */
 export const lists = (m: Pick<Manifest, 'filters'>): { id: string; kind: string; options: (string | { id: string; name?: string; names?: Record<string, string> })[] }[] =>
   (m.filters ?? []).flatMap((f) => (f.groups ? f.groups.map((g) => ({ id: g.id, kind: 'tags', options: g.options })) : f.options ? [{ id: f.id, kind: f.kind, options: f.options }] : []));
+/** Two ends of a range this far apart or less are a narrow one. */
+const NARROW = 20;
 /**
  * S3.4: the parts a filter's value has, each asked of the site in a way of its own, so each shown by a case: a range's ends,
  * a tags filter's groups, those left out, and each way of combining but its usual one. A filter of one part: its id.
+ * A range of numbers has one more, `narrow`: both ends, close together, as a person asks and a site may refuse.
  */
 export function partsOf(f: Filter): string[] {
-  if (f.kind === 'range') return [`${f.id}.from`, `${f.id}.to`];
+  if (f.kind === 'range') return [`${f.id}.from`, `${f.id}.to`, ...(f.of === 'number' ? [`${f.id}.narrow`] : [])];
   if (f.kind !== 'tags') return [f.id];
   const groups = (f.groups ?? []).map((g) => g.id);
   return [...groups.map((g) => `${f.id}.${g}`), ...(f.exclude ? groups.map((g) => `${f.id}.not.${g}`) : []), ...(f.match ?? []).slice(1).map((way) => `${f.id}.match.${way}`), ...(f.matchOut ?? []).slice(1).map((way) => `${f.id}.matchOut.${way}`)];
@@ -74,7 +88,10 @@ export function partsOf(f: Filter): string[] {
 export function chosenParts(f: Filter, value: unknown): string[] {
   if (value === undefined || value === null) return [];
   const of = value as { from?: unknown; to?: unknown; in?: string[]; out?: string[]; match?: string; matchOut?: string };
-  if (f.kind === 'range') return (['from', 'to'] as const).filter((end) => of[end] !== undefined).map((end) => `${f.id}.${end}`);
+  if (f.kind === 'range') {
+    const close = f.of === 'number' && of.from !== undefined && of.to !== undefined && Number(of.to) - Number(of.from) <= NARROW;
+    return [...(['from', 'to'] as const).filter((end) => of[end] !== undefined).map((end) => `${f.id}.${end}`), ...(close ? [`${f.id}.narrow`] : [])];
+  }
   if (f.kind !== 'tags') return [f.id];
   const groups = (ids: string[] = []) => (f.groups ?? []).filter((g) => g.options.some((o) => ids.includes(typeof o === 'string' ? o : o.id))).map((g) => g.id);
   return [...groups(of.in).map((g) => `${f.id}.${g}`), ...groups(of.out).map((g) => `${f.id}.not.${g}`), ...(of.match ? [`${f.id}.match.${of.match}`] : []), ...(of.matchOut ? [`${f.id}.matchOut.${of.matchOut}`] : [])];

@@ -5,7 +5,6 @@
     null,
     {
       "filters": {
-        "before": "2024-06-01",
         "only": [
           "torrent"
         ],
@@ -13,7 +12,10 @@
           "language",
           "uploader",
           "tags"
-        ]
+        ],
+        "posted": {
+          "to": "2024-06-01"
+        }
       }
     }
   ],

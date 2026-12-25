@@ -112,3 +112,12 @@ them (facts only, as the playbook allows).
   answers "Invalid token", so the page is asked first each time, as for its own picture. It is a signed-in account's and
   counts against its limits, so ExHentai alone offers it (`site.originals`, the setting `quality`), the page's own picture
   the default. A page with no such link shows the file as uploaded already.
+
+## What a search refuses, and its last page (asked of E-Hentai, 2026-12-26)
+
+- **Pages.** A range whose ends are close finds nothing: "Your page range filter is too narrow. No hits found" (20 to 30).
+  So does a most under 10 and a least over 1000. The source asks for 20 pages less than the most, or 80% of it where that
+  is less, and leaves out what the gallery's own count says doesn't fit.
+- **`prev=1`** is the site's "Last": its last page of results, the newest of them first. `#uprev` leads on, so read from
+  there back, each page turned round, the search is the oldest first (from 2007). `seek` with it starts at a day, from its start.
+- **Several languages** are each an alternative (`~language:"english$"`).

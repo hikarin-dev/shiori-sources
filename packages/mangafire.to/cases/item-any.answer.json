@@ -1,143 +1,99 @@
 {
-  "ref": "v572",
-  "title": "Three Days of Happiness",
+  "ref": "1n27m",
+  "title": "My Status as an Assassin Obviously Exceeds the Hero's",
   "altTitles": [
     {
-      "text": "Jumyou o Kaitotte Moratta. Ichinen ni Tsuki, Ichimanen de."
+      "text": "Ansatsusha de Aru no Status ga Yūsha Yori mo Akiraka ni Tsuyoi Nodaga"
     },
     {
-      "text": "寿命を買い取ってもらった。一年につき、一万円で。"
+      "text": "Assasin de Aru no Status ga Yūsha Yori mo Akiraka ni Tsuyoi Nodaga"
     },
     {
-      "text": "3일간의 행복"
+      "text": "Je suis un assassin (et je surpasse le héros)"
     },
     {
-      "text": "Aku Menjual Masa Hidupku Seharga 10.000 Yen Per Tahun."
+      "text": "Ассасин, с которым не мог потягаться герой"
     },
     {
-      "text": "Eu vendi minha vida por dez mil ienes por ano."
+      "text": "暗殺者である俺のステータスが勇者よりも明らかに強いのだが"
     },
     {
-      "text": "Hayatımı yılda 10.000 Yen'e sattım."
+      "text": "Assassin de aru ore no Sutetasu ga Yuusha yori mo Akiraka ni Tsuyoi Nodaga"
     },
     {
-      "text": "I Sold My Life for Ten Thousand Yen per Year."
+      "text": "암살자인 내 스테이터스가 용사보다도 훨씬 강한데요"
     },
     {
-      "text": "I Sold Off My Lifespan. For Ten Thousand Yens Per Year."
+      "text": "암살자인 내 스테이터스가 용사보다 명백히 강합니다만"
     },
     {
-      "text": "senege mek telung dino"
+      "text": "Ansatsusha de Aru Ore no Status ga Yuusha yori mo Akiraka ni Tsuyoi no da ga"
     },
     {
-      "text": "Üç Günlük Mutluluk"
+      "text": "Assassin de Aru Ore no Status ga Yūsha Yori mo Akiraka ni Tsuyoi Nodaga"
     },
     {
-      "text": "Tres Dias de Felicidad"
+      "text": "Il mio status da assassino supera ovviamente quello degli eroi"
     },
     {
-      "text": "Sprzedałem swoje życie za 10000 jenów rocznie"
+      "text": "Je suis un assassin et je surpasse le héros"
     },
     {
-      "text": "Три Дні Щастя"
+      "text": "Mes compétences en tant qu'assassin sont bien au-delà de celles du héros"
     },
     {
-      "text": "Я продав своє життя по 10000 єн за рік"
+      "text": "Meu status como assassino obviamente excede o do herói"
     },
     {
-      "text": "Я распродал свою жизнь по 10000 иен за год"
+      "text": "My Status as an Assassin Obviously Exceeds the Brave's"
     },
     {
-      "text": "我用一年一万日元卖掉寿命"
+      "text": "Sutetsuyo"
     },
     {
-      "text": "我用一年一萬日元賣掉壽命"
+      "text": "Мой статус убийцы очевидно превосходит геройский"
     },
     {
-      "text": "수명을 팔았다. 1년당, 1만엔에"
+      "text": "Но я убийца, а не герой!"
     },
     {
-      "text": "Le prix du reste de ma vie"
+      "text": "ステつよ"
     },
     {
-      "text": "Өмірімнің жылдарын 10000 йеннен саттым"
+      "text": "身为暗杀者的我明显比勇者还强"
     },
     {
-      "text": "Ba Ngày Hạnh Phúc"
-    },
-    {
-      "text": "Үш күндік бақыт"
-    },
-    {
-      "text": "Tôi Bán Tuổi Thọ Với Giá 10 Nghìn Yên Mỗi Năm"
-    },
-    {
-      "text": "수명을 팔았다. 1년에 1만 엔으로"
-    },
-    {
-      "text": "El precio de mi vida"
-    },
-    {
-      "text": "Hayatımı Yıllık 10 Bin Yen'e Sattım"
-    },
-    {
-      "text": "Ich habe mein Leben für 10.000 Yen pro Jahr verkauft"
-    },
-    {
-      "text": "Il prezzo di una vita"
-    },
-    {
-      "text": "Il prezzo di una vita - I sold my life for ten thousand yen per year."
-    },
-    {
-      "text": "I Sold My Life For Ten Thousand Yen Per Year"
-    },
-    {
-      "text": "I Sold Off My Lifespan, For 10,000 Yen A Year."
-    },
-    {
-      "text": "Jumyou wo Kaitotte Moratta. Ichinen ni Tsuki, Ichimanen de."
-    },
-    {
-      "text": "Jumyō wo Kaitotte Moratta. Ichinen ni Tsuki, Ichiman'en de."
-    },
-    {
-      "text": "Sprzedałem swoje życie za 10 000 jenów rocznie"
-    },
-    {
-      "text": "Я распродал свою жизнь по десять тысяч иен за год"
-    },
-    {
-      "text": "Я распродал свою жизнь по десять тысяч йен за год"
-    },
-    {
-      "text": "من طول عمرم رو در ازای ۱۰ هزار ین برای هر سال فروختم."
-    },
-    {
-      "text": "以一年一萬圓的價格，賣掉我剩餘的壽命。"
+      "text": "身為暗殺者的我明顯比勇者還強"
     }
   ],
-  "description": "A twenty-year-old with little hope for the future discovers a shop that buys lifespan, time, and health. This is a story dealing with the ensuing consequences.",
-  "cover": "https://s.mfcdn.nl/images/poster/7/89/78952224e741cf8ad5063f2b6f744461.webp",
+  "description": "From Seven Seas:\nWhen Akira’s class is magically summoned to another world, he and his classmates are awarded fantastical powers but while one of them is lucky enough to become a true Hero, Akira becomes a mere Assassin. However, against all odds, the Assassin just might be the most powerful role of all! Harboring doubts about the intentions of the king, Akira uses his newfound strength as a master of the shadows to uncover the secrets and conspiracies of the crown.\n\nWeb Comic",
+  "cover": "https://s.mfcdn.nl/images/poster/4/eb/4eb281b823f413087f4dc700bc863da8.webp",
   "people": [
     {
-      "name": "Taguchi Shouichi",
+      "name": "Akai Matsuri",
       "roles": [
-        "story",
-        "art"
+        "story"
       ]
     },
     {
-      "name": "Miaki Sugaru",
+      "name": "Aigamo Hiroyuki",
       "roles": [
-        "story"
+        "art"
       ]
     }
   ],
   "tags": [
     {
       "kind": "genre",
+      "name": "action"
+    },
+    {
+      "kind": "genre",
       "name": "drama"
+    },
+    {
+      "kind": "genre",
+      "name": "isekai"
     },
     {
       "kind": "genre",
@@ -145,19 +101,19 @@
     },
     {
       "kind": "genre",
-      "name": "psychological"
+      "name": "adventure"
     },
     {
       "kind": "genre",
-      "name": "slice of life"
-    },
-    {
-      "kind": "genre",
-      "name": "philosophical"
+      "name": "fantasy"
     },
     {
       "kind": "theme",
-      "name": "supernatural"
+      "name": "demons"
+    },
+    {
+      "kind": "theme",
+      "name": "magic"
     },
     {
       "kind": "demographic",
@@ -165,31 +121,27 @@
     },
     {
       "kind": "tag",
-      "name": "time capsule"
+      "name": "hero"
     },
     {
       "kind": "tag",
-      "name": "despair"
+      "name": "twins"
     },
     {
       "kind": "tag",
-      "name": "art"
+      "name": "elves"
     },
     {
       "kind": "tag",
-      "name": "smoking"
+      "name": "transported to another world"
     },
     {
       "kind": "tag",
-      "name": "drawing"
+      "name": "beautiful female lead"
     },
     {
       "kind": "tag",
-      "name": "college"
-    },
-    {
-      "kind": "tag",
-      "name": "childhood promise"
+      "name": "european ambience"
     },
     {
       "kind": "tag",
@@ -197,246 +149,149 @@
     },
     {
       "kind": "tag",
-      "name": "character growth"
-    },
-    {
-      "kind": "tag",
       "name": "based on a novel"
     },
     {
       "kind": "tag",
-      "name": "seeing things other humans can't"
+      "name": "protagonist strong from the start"
     },
     {
       "kind": "tag",
-      "name": "cohabitation"
+      "name": "game elements"
     },
     {
       "kind": "tag",
-      "name": "depression"
+      "name": "strong male lead"
     },
     {
       "kind": "tag",
-      "name": "female lead falls in love first"
+      "name": "strong female lead"
     },
     {
       "kind": "tag",
-      "name": "poor protagonist"
+      "name": "smart male lead"
     },
     {
       "kind": "tag",
-      "name": "part-time job"
+      "name": "capable female lead"
     },
     {
       "kind": "tag",
-      "name": "friends grow distant"
+      "name": "smart protagonist"
     },
     {
       "kind": "tag",
-      "name": "poor male lead"
+      "name": "swordplay"
     },
     {
       "kind": "tag",
-      "name": "urban fantasy"
+      "name": "anti-hero"
     },
     {
       "kind": "tag",
-      "name": "primarily adult cast"
+      "name": "assassins"
     },
     {
       "kind": "tag",
-      "name": "flashbacks"
+      "name": "conspiracy"
     },
     {
       "kind": "tag",
-      "name": "personality change"
+      "name": "politicians"
     },
     {
       "kind": "tag",
-      "name": "kuudere"
+      "name": "anti-social protagonist"
     },
     {
       "kind": "tag",
-      "name": "childhood friends"
-    },
-    {
-      "kind": "tag",
-      "name": "coming of age"
-    },
-    {
-      "kind": "tag",
-      "name": "philosophy"
-    },
-    {
-      "kind": "tag",
-      "name": "loner protagonist"
-    },
-    {
-      "kind": "tag",
-      "name": "limited lifespan"
-    },
-    {
-      "kind": "tag",
-      "name": "mysterious character"
-    },
-    {
-      "kind": "tag",
-      "name": "deliberate loner"
-    },
-    {
-      "kind": "tag",
-      "name": "photography"
-    },
-    {
-      "kind": "tag",
-      "name": "mysterious store/products/services"
-    },
-    {
-      "kind": "tag",
-      "name": "moped"
-    },
-    {
-      "kind": "tag",
-      "name": "artist"
-    },
-    {
-      "kind": "tag",
-      "name": "dying protagonist"
-    },
-    {
-      "kind": "tag",
-      "name": "travelling female and male pair"
-    },
-    {
-      "kind": "tag",
-      "name": "mysterious female lead"
-    },
-    {
-      "kind": "tag",
-      "name": "invisibility"
-    },
-    {
-      "kind": "tag",
-      "name": "gloomy protagonist"
-    },
-    {
-      "kind": "tag",
-      "name": "calm female lead"
-    },
-    {
-      "kind": "tag",
-      "name": "lonely protagonist"
-    },
-    {
-      "kind": "tag",
-      "name": "uncommon services/store"
+      "name": "observant protagonist"
     }
   ],
   "category": "manga",
   "rating": "safe",
-  "status": "completed",
+  "status": "ongoing",
   "years": {
-    "start": 2016
+    "start": 2018
   },
-  "updated": 1677309564,
+  "updated": 1785052803,
   "languages": [
     "en",
-    "es",
     "es-419",
+    "fr",
     "pt-BR"
   ],
   "links": [
     {
       "site": "MyAnimeList",
-      "id": "100448",
-      "url": "https://myanimelist.net/manga/100448"
+      "id": "115067",
+      "url": "https://myanimelist.net/manga/115067"
     },
     {
       "site": "AniList",
-      "id": "97553",
-      "url": "https://anilist.co/manga/97553"
+      "id": "103655",
+      "url": "https://anilist.co/manga/103655"
     },
     {
       "site": "MangaUpdates",
-      "url": "https://mangaupdates.com/series/dzugf4q"
+      "url": "https://mangaupdates.com/series/7zf6sx3"
     },
     {
       "site": "MangaDex",
-      "url": "https://mangadex.org/title/9e03b2ca-5191-44a6-88b6-c0cd49d06b51"
+      "url": "https://mangadex.org/title/0fa5dab2-250a-4f69-bd15-9ceea54176fa"
     },
     {
       "site": "MangaBaka",
-      "url": "https://mangabaka.org/26296"
+      "url": "https://mangabaka.org/29748"
     }
   ],
   "stats": {
-    "score": 9.7,
-    "votes": 398,
-    "favourites": 10192,
-    "rank": 2508
+    "score": 8.3,
+    "votes": 25,
+    "favourites": 10434,
+    "rank": 3364
   },
   "extra": {
     "kind": "title",
-    "titleHid": "v572",
+    "titleHid": "1n27m",
     "title": {
       "alt_titles": [
-        "Jumyou o Kaitotte Moratta. Ichinen ni Tsuki, Ichimanen de.",
-        "寿命を買い取ってもらった。一年につき、一万円で。",
-        "3일간의 행복",
-        "Aku Menjual Masa Hidupku Seharga 10.000 Yen Per Tahun.",
-        "Eu vendi minha vida por dez mil ienes por ano.",
-        "Hayatımı yılda 10.000 Yen'e sattım.",
-        "I Sold My Life for Ten Thousand Yen per Year.",
-        "I Sold Off My Lifespan. For Ten Thousand Yens Per Year.",
-        "senege mek telung dino",
-        "Üç Günlük Mutluluk",
-        "Tres Dias de Felicidad",
-        "Sprzedałem swoje życie za 10000 jenów rocznie",
-        "Три Дні Щастя",
-        "Я продав своє життя по 10000 єн за рік",
-        "Я распродал свою жизнь по 10000 иен за год",
-        "我用一年一万日元卖掉寿命",
-        "我用一年一萬日元賣掉壽命",
-        "수명을 팔았다. 1년당, 1만엔에",
-        "Le prix du reste de ma vie",
-        "Өмірімнің жылдарын 10000 йеннен саттым",
-        "Ba Ngày Hạnh Phúc",
-        "Үш күндік бақыт",
-        "Tôi Bán Tuổi Thọ Với Giá 10 Nghìn Yên Mỗi Năm",
-        "수명을 팔았다. 1년에 1만 엔으로",
-        "El precio de mi vida",
-        "Hayatımı Yıllık 10 Bin Yen'e Sattım",
-        "Ich habe mein Leben für 10.000 Yen pro Jahr verkauft",
-        "Il prezzo di una vita",
-        "Il prezzo di una vita - I sold my life for ten thousand yen per year.",
-        "I Sold My Life For Ten Thousand Yen Per Year",
-        "I Sold Off My Lifespan, For 10,000 Yen A Year.",
-        "Jumyou wo Kaitotte Moratta. Ichinen ni Tsuki, Ichimanen de.",
-        "Jumyō wo Kaitotte Moratta. Ichinen ni Tsuki, Ichiman'en de.",
-        "Sprzedałem swoje życie za 10 000 jenów rocznie",
-        "Я распродал свою жизнь по десять тысяч иен за год",
-        "Я распродал свою жизнь по десять тысяч йен за год",
-        "من طول عمرم رو در ازای ۱۰ هزار ین برای هر سال فروختم.",
-        "以一年一萬圓的價格，賣掉我剩餘的壽命。"
+        "Ansatsusha de Aru no Status ga Yūsha Yori mo Akiraka ni Tsuyoi Nodaga",
+        "Assasin de Aru no Status ga Yūsha Yori mo Akiraka ni Tsuyoi Nodaga",
+        "Je suis un assassin (et je surpasse le héros)",
+        "Ассасин, с которым не мог потягаться герой",
+        "暗殺者である俺のステータスが勇者よりも明らかに強いのだが",
+        "Assassin de aru ore no Sutetasu ga Yuusha yori mo Akiraka ni Tsuyoi Nodaga",
+        "암살자인 내 스테이터스가 용사보다도 훨씬 강한데요",
+        "암살자인 내 스테이터스가 용사보다 명백히 강합니다만",
+        "Ansatsusha de Aru Ore no Status ga Yuusha yori mo Akiraka ni Tsuyoi no da ga",
+        "Assassin de Aru Ore no Status ga Yūsha Yori mo Akiraka ni Tsuyoi Nodaga",
+        "Il mio status da assassino supera ovviamente quello degli eroi",
+        "Je suis un assassin et je surpasse le héros",
+        "Mes compétences en tant qu'assassin sont bien au-delà de celles du héros",
+        "Meu status como assassino obviamente excede o do herói",
+        "My Status as an Assassin Obviously Exceeds the Brave's",
+        "Sutetsuyo",
+        "Мой статус убийцы очевидно превосходит геройский",
+        "Но я убийца, а не герой!",
+        "ステつよ",
+        "身为暗杀者的我明显比勇者还强",
+        "身為暗殺者的我明顯比勇者還強"
       ],
-      "anilist_id": "97553",
+      "anilist_id": "103655",
       "artists": [
         {
-          "id": 272324,
-          "name": "Taguchi Shouichi"
+          "id": 308426,
+          "name": "Aigamo Hiroyuki"
         }
       ],
       "authors": [
         {
-          "id": 197590,
-          "name": "Taguchi Shouichi"
-        },
-        {
-          "id": 305278,
-          "name": "Miaki Sugaru"
+          "id": 308425,
+          "name": "Akai Matsuri"
         }
       ],
-      "chapter_updated_at": 1677309564,
+      "chapter_updated_at": 1785052803,
       "content_rating": "safe",
       "demographics": [
         {
@@ -444,266 +299,194 @@
           "name": "Shounen"
         }
       ],
-      "follows": 10192,
+      "follows": 10434,
       "formats": [],
       "genres": [
         {
+          "id": 1,
+          "name": "Action"
+        },
+        {
           "id": 6,
           "name": "Drama"
+        },
+        {
+          "id": 13,
+          "name": "Isekai"
         },
         {
           "id": 26,
           "name": "Romance"
         },
         {
-          "id": 536,
-          "name": "Psychological"
+          "id": 78,
+          "name": "Adventure"
         },
         {
-          "id": 538,
-          "name": "Slice of Life"
-        },
-        {
-          "id": 268925,
-          "name": "Philosophical"
+          "id": 79,
+          "name": "Fantasy"
         }
       ],
       "has_volumes": true,
-      "id": "v572",
+      "id": "1n27m",
       "languages": [
         "en",
-        "es",
         "es-la",
+        "fr",
         "pt-br"
       ],
-      "latest_chapter": 16.5,
+      "latest_chapter": 38,
       "links": [
         {
           "host": "myanimelist.net",
           "name": "MyAnimeList",
           "site": "mal",
-          "url": "https://myanimelist.net/manga/100448"
+          "url": "https://myanimelist.net/manga/115067"
         },
         {
           "host": "anilist.co",
           "name": "AniList",
           "site": "al",
-          "url": "https://anilist.co/manga/97553"
+          "url": "https://anilist.co/manga/103655"
         },
         {
           "host": "mangaupdates.com",
           "name": "MangaUpdates",
           "site": "mu",
-          "url": "https://mangaupdates.com/series/dzugf4q"
+          "url": "https://mangaupdates.com/series/7zf6sx3"
         },
         {
           "host": "mangadex.org",
           "name": "MangaDex",
           "site": "md",
-          "url": "https://mangadex.org/title/9e03b2ca-5191-44a6-88b6-c0cd49d06b51"
+          "url": "https://mangadex.org/title/0fa5dab2-250a-4f69-bd15-9ceea54176fa"
         },
         {
           "host": "mangabaka.org",
           "name": "MangaBaka",
           "site": "mb",
-          "url": "https://mangabaka.org/26296"
+          "url": "https://mangabaka.org/29748"
         }
       ],
-      "mal_id": "100448",
+      "mal_id": "115067",
       "poster": {
-        "large": "https://s.mfcdn.nl/images/poster/7/89/78952224e741cf8ad5063f2b6f744461.webp",
-        "medium": "https://s.mfcdn.nl/images/poster/7/89/78952224e741cf8ad5063f2b6f744461@300.webp",
-        "small": "https://s.mfcdn.nl/images/poster/7/89/78952224e741cf8ad5063f2b6f744461@100.webp"
+        "large": "https://s.mfcdn.nl/images/poster/4/eb/4eb281b823f413087f4dc700bc863da8.webp",
+        "medium": "https://s.mfcdn.nl/images/poster/4/eb/4eb281b823f413087f4dc700bc863da8@300.webp",
+        "small": "https://s.mfcdn.nl/images/poster/4/eb/4eb281b823f413087f4dc700bc863da8@100.webp"
       },
-      "rank": 2508,
-      "rated_avg": 9.69,
+      "rank": 3364,
+      "rated_avg": 8.32,
       "rating": {
-        "average": 9.7,
-        "count": 398
+        "average": 8.3,
+        "count": 25
       },
-      "slug": "three-days-of-happiness",
-      "status": "finished",
-      "synopsis_html": "A twenty-year-old with little hope for the future discovers a shop that buys lifespan, time, and health. This is a story dealing with the ensuing consequences.",
+      "slug": "assassin-de-aru-ore-no-sutetasu-ga-yuusha-yori-mo-akiraka-ni-tsuyoi-nodaga",
+      "status": "releasing",
+      "synopsis_html": "From Seven Seas:  <br>\r\nWhen Akira’s class is magically summoned to another world, he and his classmates are awarded fantastical powers but while one of them is lucky enough to become a true Hero, Akira becomes a mere Assassin. However, against all odds, the Assassin just might be the most powerful role of all! Harboring doubts about the intentions of the king, Akira uses his newfound strength as a master of the shadows to uncover the secrets and conspiracies of the crown.<br>\r\n<br>\r\n<a href=\"https://over-lap.co.jp/Form/Product/ProductDetail.aspx?shop=0&amp;pid=ZG0022&amp;vid=&amp;cat=CGS&amp;swrd=\" target=\"_blank\" rel=\"noopener noreferrer\">Web Comic</a>",
       "tags": [
         {
-          "id": 4724,
-          "name": "time capsule"
+          "id": 4244,
+          "name": "hero"
         },
         {
-          "id": 8502,
-          "name": "despair"
+          "id": 23122,
+          "name": "twins"
         },
         {
-          "id": 18241,
-          "name": "art"
+          "id": 139693,
+          "name": "elves"
         },
         {
-          "id": 59948,
-          "name": "smoking"
+          "id": 317170,
+          "name": "Transported to Another World"
         },
         {
-          "id": 70771,
-          "name": "drawing"
+          "id": 331231,
+          "name": "Beautiful Female Lead"
         },
         {
-          "id": 191350,
-          "name": "college"
-        },
-        {
-          "id": 331234,
-          "name": "Childhood Promise"
+          "id": 331237,
+          "name": "European Ambience"
         },
         {
           "id": 331243,
           "name": "Male Protagonist"
         },
         {
-          "id": 331275,
-          "name": "Character Growth"
-        },
-        {
           "id": 331386,
           "name": "Based on a Novel"
         },
         {
-          "id": 332260,
-          "name": "Seeing Things Other Humans Can't"
+          "id": 331821,
+          "name": "Protagonist Strong from the Start"
         },
         {
-          "id": 332336,
-          "name": "Cohabitation"
+          "id": 332128,
+          "name": "Game Elements"
         },
         {
-          "id": 332553,
-          "name": "Depression"
+          "id": 332467,
+          "name": "Strong Male Lead"
         },
         {
-          "id": 332651,
-          "name": "Female Lead Falls in Love First"
+          "id": 333027,
+          "name": "Strong Female Lead"
         },
         {
-          "id": 334170,
-          "name": "Poor Protagonist"
+          "id": 333150,
+          "name": "Smart Male Lead"
         },
         {
-          "id": 334557,
-          "name": "Part-Time Job"
+          "id": 335184,
+          "name": "Capable Female Lead"
         },
         {
-          "id": 335020,
-          "name": "Friends Grow Distant"
+          "id": 335383,
+          "name": "Smart Protagonist"
         },
         {
-          "id": 335267,
-          "name": "Poor Male Lead"
+          "id": 336498,
+          "name": "Swordplay"
         },
         {
-          "id": 335334,
-          "name": "Urban Fantasy"
+          "id": 336501,
+          "name": "Anti-Hero"
         },
         {
-          "id": 336506,
-          "name": "Primarily Adult Cast"
+          "id": 336538,
+          "name": "Assassins"
         },
         {
-          "id": 336529,
-          "name": "Flashbacks"
+          "id": 336568,
+          "name": "Conspiracy"
         },
         {
-          "id": 336582,
-          "name": "Personality Change"
+          "id": 336666,
+          "name": "Politicians"
         },
         {
-          "id": 336604,
-          "name": "Kuudere"
+          "id": 337065,
+          "name": "Anti-Social Protagonist"
         },
         {
-          "id": 336640,
-          "name": "Childhood Friends"
-        },
-        {
-          "id": 336671,
-          "name": "Coming of Age"
-        },
-        {
-          "id": 336675,
-          "name": "Philosophy"
-        },
-        {
-          "id": 336776,
-          "name": "Loner Protagonist"
-        },
-        {
-          "id": 337160,
-          "name": "Limited Lifespan"
-        },
-        {
-          "id": 337168,
-          "name": "Mysterious Character"
-        },
-        {
-          "id": 337210,
-          "name": "Deliberate Loner"
-        },
-        {
-          "id": 337260,
-          "name": "Photography"
-        },
-        {
-          "id": 337283,
-          "name": "Mysterious Store/Products/Services"
-        },
-        {
-          "id": 337374,
-          "name": "Moped"
-        },
-        {
-          "id": 337482,
-          "name": "Artist"
-        },
-        {
-          "id": 337769,
-          "name": "Dying Protagonist"
-        },
-        {
-          "id": 337814,
-          "name": "Travelling Female and Male Pair"
-        },
-        {
-          "id": 337837,
-          "name": "Mysterious Female Lead"
-        },
-        {
-          "id": 337949,
-          "name": "Invisibility"
-        },
-        {
-          "id": 337969,
-          "name": "Gloomy Protagonist"
-        },
-        {
-          "id": 338173,
-          "name": "Calm Female Lead"
-        },
-        {
-          "id": 338174,
-          "name": "Lonely Protagonist"
-        },
-        {
-          "id": 338175,
-          "name": "Uncommon Services/Store"
+          "id": 337092,
+          "name": "Observant Protagonist"
         }
       ],
       "themes": [
         {
-          "id": 268961,
-          "name": "Supernatural"
+          "id": 268938,
+          "name": "Demons"
+        },
+        {
+          "id": 268946,
+          "name": "Magic"
         }
       ],
-      "title": "Three Days of Happiness",
+      "title": "My Status as an Assassin Obviously Exceeds the Hero's",
       "type": "manga",
-      "url": "/title/v572-three-days-of-happiness",
-      "year": 2016
+      "url": "/title/1n27m-assassin-de-aru-ore-no-sutetasu-ga-yuusha-yori-mo-akiraka-ni-tsuyoi-nodaga",
+      "year": 2018
     }
   }
 }

@@ -258,7 +258,7 @@ interface Filter extends Partial<Named> {
   // from spec 1.2
   look?: 'segments' | 'search';    // 'one' as a row of buttons; 'one' or 'many' as a box to search
   columns?: number;                // of options to tick, the most on a line: 1 to 6
-  of?: 'number' | 'year' | 'date'; // what a range is of; a number is one of the first two
+  of?: 'number' | 'year' | 'date'; // what a range is of, always said there; a number is one of the first two
   min?: number; max?: number;      // the least and the most the site takes, of a number or a range of them
   groups?: (Named & { id: string; options: Option[] })[];   // a tags filter's options, by the kind of tag; no id twice in all of them
   exclude?: true;                  // a tags filter's: a tag can be left out too
@@ -352,7 +352,7 @@ how it asks: what a person decides first comes first, then what narrows less or 
 | 1. What it is | `rating`, `type`, `category`, `collection` | the content rating (or adult content, yes or no); manga, manhwa…; doujinshi, artist CG…; a part of the site (a `hint` says what each holds) |
 | 2. Its language | `language`, `original` | what it can be read in; what it was made in |
 | 3. What it's about | `tags`, `demographic`, `exclude` | its tags to tick, its groups the kinds the site has: genre, theme, format (long strip, anthology, oneshot…), warning (gore, violence); who it was drawn for, where the site asks that apart; tags left out, typed, where the site has over 200 |
-| 4. When | `status`, `year`, `posted`, `before`, `after` | ongoing, completed…; the years it's from, or the one; when it was posted, a range of days, or where the site takes one side alone, `before` or `after` |
+| 4. When | `status`, `year`, `posted` | ongoing, completed…; the years it's from, or the one; when it was posted, a range of days |
 | 5. How long | `chapters`, `pages` | a range; a number where the site takes the least alone |
 | 6. How it's liked | `stars`, `favourites`, `hot` | the least score; at least so many favourites; what is read most now |
 | 7. Who posted it | `uploader` | by name |
@@ -372,7 +372,13 @@ how it asks: what a person decides first comes first, then what narrows less or 
   its genres and "any" of its themes and joins the two by "and" has no `any` of the filter. `check` holds the answers to it.
 - **Names by the dozen are found by typing:** more than 20 options in a `one` or a `many` (languages) take `look: "search"`. Tags need no such look: their box has one.
 - **Two ends of one measure are one `range`,** never a filter each, and never typed as words. A site's own steps ("50+ pages") are
-  a range too, where its request takes any number.
+  a range too, where its request takes any number. A site that takes one end alone still gives both: a list with the newest first starts at
+  the later day and stops (`next: null`) at the first title before the earlier one.
+- **A range answers any two ends a person gives.** Many sites refuse some (two close together, a most under 10) and say nothing was
+  found. Try them: ends at most 20 apart, the least and the most there can be. Where one is refused, ask the site for wider and leave out
+  what doesn't fit by the number its card says. `check` wants a case with both ends close together that finds something (`pages.narrow`).
+- **A search that takes languages has the filter `language`** (`check` refuses one without). A person reaches `search.languages` only by pressing
+  a language on a title. Where both name one, a title in any of them is answered.
 - **A name says the thing alone** ("Pages", "Posted", "Leave out tags"): never how to type it, nor "at least", which the control says.
 
 **The window is laid out by the source** (`layout`), so a site's filters look as its people know them: a list of rows, each a

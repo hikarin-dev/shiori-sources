@@ -1,0 +1,24 @@
+{
+  "call": "search",
+  "args": [
+    "artbook",
+    null,
+    {
+      "sort": "oldest",
+      "filters": {
+        "posted": {
+          "from": "2020-02-03",
+          "to": "2020-02-12"
+        }
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-e-hentai-org-6e000fa0",
+    "post-api-e-hentai-org-api-php-9519dac9"
+  ],
+  "gives": "search-oldest-days.answer.json"
+}

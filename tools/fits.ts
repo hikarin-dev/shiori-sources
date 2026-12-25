@@ -67,13 +67,10 @@ function asked(how: How, manifest: Manifest): { id: string; what: string; holds:
   if (ranks.length) add('rating', (item) => known(item.rating, (is) => ranks.includes(is)));
   const statuses = words('status').map((names) => names.map(status).find(Boolean));
   if (statuses.length && statuses.every(Boolean)) add('status', (item) => known(item.status, (is) => statuses.includes(is)));
-  // A number alone: that year, else at least so many. A day alone: up to it, or from it.
+  // A number alone: that year, else at least so many.
   const year = Number(given('year')[0]);
   if (year) add('year', (item) => known(item.years?.start, (is) => is === year));
   for (const id of ['chapters', 'pages', 'favourites']) { const least = Number(given(id)[0]); if (least) add(id, (item) => known(MEASURES[id]!(item), (is) => is >= least)); }
-  const before = Date.parse(given('before')[0] ?? '') / 1000 + 2 * 86_400, after = Date.parse(given('after')[0] ?? '') / 1000 - 86_400;
-  if (before) add('before', (item) => known(item.posted, (is) => is <= before));
-  if (after) add('after', (item) => known(item.posted, (is) => is >= after));
   if (given('uploader').length) add('uploader', (item) => known(item.uploader, (is) => given('uploader').some((name) => plain(name) === plain(is))));
   const spoken = [...words('language').map((names) => names.map(languageCode).find(Boolean)), ...(how.language ? [languageCode(how.language)] : [])];
   if (spoken.length && spoken.every(Boolean)) all.push({ id: 'language', what: `language ${spoken.join(', ')}`, holds: (item) => (item.languages ? spoken.some((one) => item.languages!.some((is) => is.toLowerCase() === one!.toLowerCase())) : known(item.language, (is) => spoken.includes(is))) });

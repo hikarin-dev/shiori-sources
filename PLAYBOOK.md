@@ -115,6 +115,8 @@ In this order, stopping when the facts are enough:
    examples in `test/results/`), and Kotatsu's parsers (`KotatsuApp/kotatsu-parsers`);
 3. the site's own published API documentation.
 
+A reference that is gone from its address has often moved to another forge (Codeberg, GitLab, a fork): look there once by its name, and name in `NOTES.md` the one you read.
+
 **The API is looked for every time, and its documentation read whole,** whatever 1 and 2 gave: they often use
 an old or small part of it. Look for a link on the site (its footer, its help or settings pages, its forum or news),
 and in the references for the usual places (`/api`, `/api/docs`, `openapi.yaml`, `openapi.json`, `swagger`, `/wp-json`, a
@@ -212,6 +214,11 @@ it. For a site people already have galleries from, it's the key those galleries 
   `inline` where the list's answer has them, else `detailsOf`: `apart` where a few requests serve a whole part's
   cards, `each` only where the site has no request for several items and every card costs one (`"spec": "1.1"`). The page a card is read from is often the one its
   item and thumbnails are read from too: `keptPage` asks it once.
+- **A link to the last page is an order.** A results page with "Last" (or a cursor that starts at the end) read from there back is the order `oldest`,
+  though the site has no menu for it. Try it once, with its next part.
+- **Try each range at its limits**: two ends close together, the least, the most. "Nothing found", or a line about the range, is a refusal: ask for wider and leave out by
+  the card's own number ([spec/package.md](spec/package.md), Filters).
+- **Look for a search's limits** (how many words, how many characters) on its help page, and try one over once: what is refused is said in `NOTES.md`.
 - A window of time over a popular list (today, this week, this year) is a list of its own, never a filter (S3.4).
 - One search asks for a genre, a type, a language, a status and a year at once, as many as the source has, with what one recorded title has of each (S3.4): read
   that every title it answers has them all.
@@ -307,6 +314,8 @@ source from being ready, and `check` names it under "needs live" with the comman
   `reviewed <id>`. What a case does read stays, and is said in `NOTES.md`.
 - Commit the package, its recordings and `NOTES.md` together, with a plain sentence saying what
   the source does. No attribution lines. The pictures stay out: they're on this computer only.
+- `check` ends with what no answer can show (`by hand`): filters no title says it fits, refusals no case has met. Hold each such filter against the site's own page of the same
+  search, and say in the report which refusals stand on a reference alone.
 - Report: each point that is `n/a` and why, anything that waits for the owner (a required point
   marked `n/a`, a declaration no case proves, code the lint flagged for a look), the live
   requests used, and anything the spec couldn't say.

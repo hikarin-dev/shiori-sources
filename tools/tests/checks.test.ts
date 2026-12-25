@@ -7,7 +7,7 @@ import { bootScript, sourceScript } from '../build.ts';
 import { owedLive, signedOutCases, verdicts, waiting, type Evidence, type LiveRecord } from '../checks.ts';
 import { joined, misfit, sameOfAll, untold } from '../fits.ts';
 import type { Chapter, Item, Json, Manifest } from '../host.ts';
-import { choicesFault, FILTERS, fieldsFault, frontUnproven, listingsFault, owedFields, pageFault, readerFault, tagsFault, kindsFault, layoutFault, partsOf, chosenParts, uncounted, unproven, wordsFault } from '../offered.ts';
+import { byHand, choicesFault, FILTERS, languagesFault, fieldsFault, frontUnproven, listingsFault, owedFields, pageFault, readerFault, tagsFault, kindsFault, layoutFault, partsOf, chosenParts, uncounted, unproven, wordsFault } from '../offered.ts';
 import { reportOf } from '../release.ts';
 import { nameOf, siteValues } from '../store.ts';
 import { withBrowser } from '../replay/run.ts';
@@ -500,7 +500,7 @@ test('S3.4 a filter is shown by a search that finds something, and those a card 
     const c: Case = { name: 'asked', call: 'search', args: ['', null, { filters } as Json], asks: [], gives: 'x', proves: ['S3.4'] }, run = e.out.ran[0]!;
     const value = { items, next: null } as unknown as Json;
     const v = verdicts({ ...e, answers: new Map([...e.answers, ['asked', value]]), pkg: { ...e.pkg, cases: [...e.pkg.cases, c] }, out: { ...e.out, ran: [...e.out.ran, { ...run, name: 'asked', value, asked: [], exchanged: [], again: { ...run.again, value } }] },
-      offered: { ...e.offered!, orders: { Popular: 'popular' }, filters: { Status: 'status', Year: 'year' }, choices: { status: { count: 1, at: 'https://example.org/search' } }, words: { left: 'plain words' } } })['S3.4']!;
+      offered: { ...e.offered!, orders: { Popular: 'popular' }, filters: { Status: 'status', Year: 'year', ...(m.filters!.length > 2 ? { Pages: 'pages' } : {}) }, choices: { status: { count: 1, at: 'https://example.org/search' } }, words: { left: 'plain words' } } })['S3.4']!;
     return `${v.is}: ${v.why}`;
   };
   const title = { ref: 'a1', title: 'First', status: 'ongoing', years: { start: 2020 } };
@@ -508,6 +508,9 @@ test('S3.4 a filter is shown by a search that finds something, and those a card 
   assert.match(says([title], { status: 'ongoing' }), /^untested: no case asks for status, year at once/);
   assert.match(says([title], { status: 'ongoing', year: 2021 }), /^fail: asked: it asks for year 2021/);
   assert.match(says([title], { status: 'ongoing', year: 2020 }), /^pass/);
+  m.filters = [...m.filters!, { id: 'pages', name: 'Pages', kind: 'range', of: 'number' }]; m.layout = [['status', 'year'], ['pages']];
+  assert.match(says([], { pages: { from: 20, to: 30 } }), /^fail: asked asks for a narrow range of "pages" and finds nothing/);
+  assert.doesNotMatch(says([], { pages: { from: 20 } }), /narrow range/);
 });
 
 test('S3.4 the order of the filters is the one the spec\'s table has', () => {
@@ -521,10 +524,31 @@ test('S3.4 the same question has the same id and the same kind in every source',
   assert.match(of(['expunged', 'toggle'], ['torrent', 'toggle'])!, /"expunged", "torrent" are each a `toggle`: boxes to tick are options of one filter/);
   assert.equal(of(['hot', 'toggle'], ['pages', 'range'], ['colour', 'one']), null, 'one box stands alone; a filter the table has no name for is of any kind');
   assert.match(of(['pages', 'text'])!, /"pages" is of the kind "text", and is "range" or "number" in every source/);
+  assert.match(of(['before', 'date'])!, /"before" is an end of the range `posted`/);
   assert.match(of(['pages-most', 'number'])!, /"pages-most" is an end of the range `pages`/);
   assert.match(of(['not-genre', 'many'])!, /"not-genre" is `exclude: true` of the filter `tags`/);
   assert.match(of(['genre', 'many'])!, /"genre" is a group of the filter `tags`/);
   assert.match(of(['any', 'toggle'])!, /`match: \["all", "any"\]`/);
+});
+
+test('S3.4 a search that takes several languages lets the person choose one', () => {
+  const search = { languages: ['en', 'ja'] };
+  assert.match(languagesFault({ search } as never)!, /takes 2 languages .* no filter `language`/);
+  assert.equal(languagesFault({ search, filters: [{ id: 'language', name: 'Language', kind: 'many' }] } as never), null);
+  assert.equal(languagesFault({ search: { languages: ['en'] } } as never), null, 'with one there is nothing to choose');
+});
+
+test('S3.4 a range of numbers is shown with its ends close together', () => {
+  const pages = { id: 'pages', name: 'Pages', kind: 'range', of: 'number' } as never;
+  assert.deepEqual(chosenParts(pages, { from: 20, to: 30 }), ['pages.from', 'pages.to', 'pages.narrow']);
+  assert.deepEqual(chosenParts(pages, { from: 20, to: 100 }), ['pages.from', 'pages.to']);
+  assert.deepEqual(partsOf({ id: 'posted', name: 'Posted', kind: 'range', of: 'date' } as never), ['posted.from', 'posted.to']);
+});
+
+test('what no answer can show is listed for the author: such filters, and the signs no case has met', () => {
+  const m = { filters: [{ id: 'pages' }, { id: 'lift' }], signs: [{ is: 'banned' }, { is: 'not-found' }] } as never;
+  assert.deepEqual(byHand(m, ['not-found']).map((line) => line.split(':')[0]), ['S3.4  the filters lift', 'S4.7  the signs banned']);
+  assert.deepEqual(byHand({ filters: [], signs: [] } as never, []), []);
 });
 
 test('S3.4 how the window is laid out is said, and nothing in it is too long to use', () => {
@@ -544,7 +568,7 @@ test('S3.4 how the window is laid out is said, and nothing in it is too long to 
 test('S3.4 each part of a filter\'s value is shown by a case: a range\'s ends, each group of tags, had and left out, each other way they combine', () => {
   const pages = { id: 'pages', kind: 'range', of: 'number' } as never;
   const tags = { id: 'tags', kind: 'tags', exclude: true, match: ['all', 'any'], matchOut: ['any'], groups: [{ id: 'genre', name: 'G', options: ['a'] }, { id: 'theme', name: 'T', options: ['b'] }] } as never;
-  assert.deepEqual([partsOf(pages), partsOf(tags)], [['pages.from', 'pages.to'], ['tags.genre', 'tags.theme', 'tags.not.genre', 'tags.not.theme', 'tags.match.any']]);
+  assert.deepEqual([partsOf(pages), partsOf(tags)], [['pages.from', 'pages.to', 'pages.narrow'], ['tags.genre', 'tags.theme', 'tags.not.genre', 'tags.not.theme', 'tags.match.any']]);
   assert.deepEqual([chosenParts(pages, { to: 3 }), chosenParts(tags, { in: ['b'], out: ['a'], match: 'any' }), chosenParts(tags, undefined)], [['pages.to'], ['tags.theme', 'tags.not.genre', 'tags.match.any'], []]);
 });
 
@@ -590,12 +614,11 @@ test('S3.1 a list of the front page is held against the front page itself', () =
 });
 
 test('S3.4 a filter of numbers or days is held against the titles that say them', () => {
-  const m = { ...manifest, filters: [{ id: 'posted', kind: 'range', of: 'date' }, { id: 'before', kind: 'date' }, { id: 'pages', kind: 'range', of: 'number' }, { id: 'favourites', kind: 'number' }] } as unknown as Manifest;
+  const m = { ...manifest, filters: [{ id: 'posted', kind: 'range', of: 'date' }, { id: 'pages', kind: 'range', of: 'number' }, { id: 'favourites', kind: 'number' }] } as unknown as Manifest;
   const items = [{ ref: 'a', title: 'A', posted: Date.parse('2025-01-12') / 1000, counts: { pages: 30 }, stats: { favourites: 60 } }] as unknown as Item[];
   const says = (filters: object) => misfit(items, { filters } as never, m);
-  assert.equal(says({ posted: { from: '2025-01-10', to: '2025-01-12' }, before: '2025-01-12', pages: { to: 30 }, favourites: 50 }), null);
+  assert.equal(says({ posted: { from: '2025-01-10', to: '2025-01-12' }, pages: { to: 30 }, favourites: 50 }), null);
   assert.match(says({ posted: { from: '2025-01-20' } })!, /it asks for posted from 2025-01-20/);
-  assert.match(says({ before: '2025-01-05' })!, /it asks for before 2025-01-05/);
   assert.match(says({ favourites: 100 })!, /favourites 100/);
   assert.deepEqual([...untold([{ ref: 'a', title: 'A' }], { filters: { posted: { from: '2025-01-10' } } } as never, m)], [['posted.from', 'posted from 2025-01-10']], 'a card that says nothing of it shows nothing');
 });

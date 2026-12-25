@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://exhentai.org/?f_search=artbook&prev=1",
+    "headers": {
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://exhentai.org/?f_search=artbook&prev=1",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "34205"
+    },
+    "body": "get-exhentai-org-a215479c.html"
+  },
+  "at": "2026-12-25T18:46:45.378Z",
+  "signedIn": true
+}

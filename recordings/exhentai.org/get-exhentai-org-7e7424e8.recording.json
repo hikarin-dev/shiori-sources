@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://exhentai.org/?f_search=artbook+%7Elanguage%3A%22english%24%22+%7Elanguage%3A%22korean%24%22&f_cats=1022",
+    "headers": {
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://exhentai.org/?f_search=artbook+%7Elanguage%3A%22english%24%22+%7Elanguage%3A%22korean%24%22&f_cats=1022",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "32952"
+    },
+    "body": "get-exhentai-org-7e7424e8.html"
+  },
+  "at": "2026-12-25T18:49:51.409Z",
+  "signedIn": true
+}

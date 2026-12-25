@@ -227,10 +227,20 @@ export async function live(pkg: Package, names: string[] = [], o: Start = {}): P
     const seen = await lookAt(pkg, pages, (await lookScript(pkg))!, o);
     out.live += seen.length;
     for (const c of pages) {
-      const ran = out.ran.find((one) => one.name === caseOf(c.list!)!.name), listed = seen.find((one) => one.name === c.name)?.seen?.listed;
-      if (!ran?.value) continue;   // (its own case says why)
-      const refs = (ran.value as unknown as { items: { ref: string }[] }).items.map((item) => item.ref);
-      shown[c.name] = listed ? pageFault(refs, listed.map((one) => one.ref)) ?? 'same' : 'capture.ts lists nothing on the site\'s page of it';
+      const against = (ran: Result['ran'], pages: typeof seen): string | undefined => {
+        const value = ran.find((one) => one.name === caseOf(c.list!)!.name)?.value, listed = pages.find((one) => one.name === c.name)?.seen?.listed;
+        if (!value) return undefined;   // (its own case says why)
+        const refs = (value as unknown as { items: { ref: string }[] }).items.map((item) => item.ref);
+        return listed ? pageFault(refs, listed.map((one) => one.ref)) ?? 'same' : 'capture.ts lists nothing on the site\'s page of it';
+      };
+      let said = against(out.ran, seen);
+      // (A list of what is read now moves by the minute, and a whole run asks for the two far apart: both once more, one after the other.)
+      if (said && said !== 'same') {
+        const again = await develop(pkg, 'live', [caseOf(c.list!)!], o), page = await lookAt(pkg, [c], (await lookScript(pkg))!, o);
+        out.live += again.live + page.length;
+        said = against(again.ran, page) ?? said;
+      }
+      if (said) shown[c.name] = said;
     }
   }
   const verdict = Object.values(cases).every((one) => one === 'same') ? 'pass' as const : 'fail' as const;

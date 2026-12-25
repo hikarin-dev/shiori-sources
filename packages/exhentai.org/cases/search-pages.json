@@ -1,0 +1,27 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "filters": {
+        "category": [
+          "doujinshi"
+        ],
+        "pages": {
+          "from": 20,
+          "to": 30
+        }
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-exhentai-org-29ab4831",
+    "post-exhentai-org-api-php-f0f7f3f9"
+  ],
+  "signedIn": true,
+  "gives": "search-pages.answer.json"
+}

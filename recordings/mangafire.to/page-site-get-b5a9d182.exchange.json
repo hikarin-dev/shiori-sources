@@ -18,6 +18,9 @@
         "order": {
           "chapter_updated_at": "desc"
         },
+        "languages": [
+          "en"
+        ],
         "page": 1,
         "limit": 30
       }
@@ -29,6 +32,25 @@
       "data": {
         "data": [
           {
+            "chapter_updated_at": 1798221601,
+            "content_rating": "suggestive",
+            "id": "r4rpo",
+            "latest_chapter": 19,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/6e/86eab5d19ab22496d149f2b46be6b9e4.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/6e/86eab5d19ab22496d149f2b46be6b9e4@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/6e/86eab5d19ab22496d149f2b46be6b9e4@100.webp"
+            },
+            "rank": 2006,
+            "rated_avg": 8.89,
+            "slug": "omae-o-tsuihou-suru-tsuihou-sareta-no-wa-ore-de-wa-naku-mukuchi-na-mahou-shoujo-deshita",
+            "status": "finished",
+            "title": "We're Expelling you. The One Getting Expelled Wasn't Me but the Silent Magic Girl",
+            "type": "manga",
+            "url": "/title/r4rpo-omae-o-tsuihou-suru-tsuihou-sareta-no-wa-ore-de-wa-naku-mukuchi-na-mahou-shoujo-deshita",
+            "year": 2023
+          },
+          {
             "chapter_updated_at": 1798195506,
             "content_rating": "safe",
             "id": "wx3o",
@@ -39,7 +61,7 @@
               "small": "https://s.mfcdn.nl/images/poster/0/51/0511f36e6f312be62f967bff6d1505af@100.webp"
             },
             "rank": 4959,
-            "rated_avg": 5.9,
+            "rated_avg": 5.91,
             "slug": "i-somehow-got-strong-by-raising-skills-related-to-farming",
             "status": "finished",
             "title": "I Somehow Got Strong by Raising Skills Related to Farming",
@@ -122,25 +144,6 @@
             "type": "manga",
             "url": "/title/oj82y-ex-armm",
             "year": 2015
-          },
-          {
-            "chapter_updated_at": 1798128617,
-            "content_rating": "safe",
-            "id": "8l1ko",
-            "latest_chapter": 111,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/b/e6/be6184d2b463f68b50e8e4a1e0948900.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/b/e6/be6184d2b463f68b50e8e4a1e0948900@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/b/e6/be6184d2b463f68b50e8e4a1e0948900@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": null,
-            "slug": "shinsouban-worst",
-            "status": "finished",
-            "title": "Shinsouban WORST",
-            "type": "manga",
-            "url": "/title/8l1ko-shinsouban-worst",
-            "year": 2019
           },
           {
             "chapter_updated_at": 1798113005,
@@ -274,44 +277,6 @@
             "type": "manga",
             "url": "/title/6v5mp-shina-ultimatee",
             "year": 2020
-          },
-          {
-            "chapter_updated_at": 1797616801,
-            "content_rating": "suggestive",
-            "id": "r4rpo",
-            "latest_chapter": 18,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/8/6e/86eab5d19ab22496d149f2b46be6b9e4.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/8/6e/86eab5d19ab22496d149f2b46be6b9e4@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/8/6e/86eab5d19ab22496d149f2b46be6b9e4@100.webp"
-            },
-            "rank": 2006,
-            "rated_avg": 8.89,
-            "slug": "omae-o-tsuihou-suru-tsuihou-sareta-no-wa-ore-de-wa-naku-mukuchi-na-mahou-shoujo-deshita",
-            "status": "finished",
-            "title": "We're Expelling you. The One Getting Expelled Wasn't Me but the Silent Magic Girl",
-            "type": "manga",
-            "url": "/title/r4rpo-omae-o-tsuihou-suru-tsuihou-sareta-no-wa-ore-de-wa-naku-mukuchi-na-mahou-shoujo-deshita",
-            "year": 2023
-          },
-          {
-            "chapter_updated_at": 1797604210,
-            "content_rating": "safe",
-            "id": "0xmmk",
-            "latest_chapter": 12,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/5/f2/5f22432a481ff750ffa6f78d696f1bc9.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/5/f2/5f22432a481ff750ffa6f78d696f1bc9@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/5/f2/5f22432a481ff750ffa6f78d696f1bc9@100.webp"
-            },
-            "rank": 0,
-            "rated_avg": null,
-            "slug": "demon-vice",
-            "status": "finished",
-            "title": "Demon Vice",
-            "type": "manga",
-            "url": "/title/0xmmk-demon-vice",
-            "year": 2017
           },
           {
             "chapter_updated_at": 1797597310,
@@ -597,6 +562,44 @@
             "type": "manga",
             "url": "/title/603v7-ore-wa-boukensha-guild-no-akutoku-guild-master-jinzai-o-tekizaitekisho-ni-tsuihou-shitara-nazeka-mechakucha-kansha-saremashita",
             "year": 2024
+          },
+          {
+            "chapter_updated_at": 1797109202,
+            "content_rating": "safe",
+            "id": "km674",
+            "latest_chapter": 16,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/18/518a244171c82e38fffd225c4c5ac4ab.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/18/518a244171c82e38fffd225c4c5ac4ab@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/18/518a244171c82e38fffd225c4c5ac4ab@100.webp"
+            },
+            "rank": 6950,
+            "rated_avg": 7,
+            "slug": "misuterareta-saijaku-tamer-fuuin-sareteita-bishoujo-dragon-to-keiyaku-shite-saikyou-ni-itaru",
+            "status": "finished",
+            "title": "The Abandoned Tamer Signs a Deal With a Devilishly Beautiful Dragon",
+            "type": "manga",
+            "url": "/title/km674-misuterareta-saijaku-tamer-fuuin-sareteita-bishoujo-dragon-to-keiyaku-shite-saikyou-ni-itaru",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797109201,
+            "content_rating": "suggestive",
+            "id": "k33yv",
+            "latest_chapter": 48,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/d0/6d0be5c8fa3d02cb8e57693ad9bd9905.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/d0/6d0be5c8fa3d02cb8e57693ad9bd9905@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/d0/6d0be5c8fa3d02cb8e57693ad9bd9905@100.webp"
+            },
+            "rank": 4003,
+            "rated_avg": 5.67,
+            "slug": "teihen-senshi-cheat-madoushi-ni-tenshoku-suru",
+            "status": "finished",
+            "title": "That Second-Rate Warrior Is Now an Overpowered Mage!",
+            "type": "manga",
+            "url": "/title/k33yv-teihen-senshi-cheat-madoushi-ni-tenshoku-suru",
+            "year": 2019
           }
         ],
         "meta": {
@@ -609,5 +612,5 @@
       "type": "application/octet-stream"
     }
   },
-  "at": "2026-12-25T16:05:19.809Z"
+  "at": "2026-12-25T19:01:41.408Z"
 }

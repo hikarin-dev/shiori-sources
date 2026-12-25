@@ -1,0 +1,19 @@
+{
+  "call": "search",
+  "args": [
+    "artbook",
+    null,
+    {
+      "sort": "oldest",
+      "filters": {
+        "posted": {
+          "from": "2020-02-03",
+          "to": "2020-02-12"
+        }
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ]
+}

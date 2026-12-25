@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "ref": "r4rpo",
+      "title": "We're Expelling you. The One Getting Expelled Wasn't Me but the Silent Magic Girl",
+      "cover": "https://s.mfcdn.nl/images/poster/8/6e/86eab5d19ab22496d149f2b46be6b9e4@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2023
+      },
+      "counts": {
+        "chapters": 19
+      },
+      "stats": {
+        "score": 8.89,
+        "rank": 2006
+      }
+    },
+    {
       "ref": "wx3o",
       "title": "I Somehow Got Strong by Raising Skills Related to Farming",
       "cover": "https://s.mfcdn.nl/images/poster/0/51/0511f36e6f312be62f967bff6d1505af@300.webp",
@@ -14,7 +32,7 @@
         "chapters": 52
       },
       "stats": {
-        "score": 5.9,
+        "score": 5.91,
         "rank": 4959
       }
     },
@@ -86,23 +104,6 @@
       },
       "stats": {
         "score": 7,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "8l1ko",
-      "title": "Shinsouban WORST",
-      "cover": "https://s.mfcdn.nl/images/poster/b/e6/be6184d2b463f68b50e8e4a1e0948900@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2019
-      },
-      "counts": {
-        "chapters": 111
-      },
-      "stats": {
         "rank": 0
       }
     },
@@ -228,41 +229,6 @@
       },
       "stats": {
         "score": 1,
-        "rank": 0
-      }
-    },
-    {
-      "ref": "r4rpo",
-      "title": "We're Expelling you. The One Getting Expelled Wasn't Me but the Silent Magic Girl",
-      "cover": "https://s.mfcdn.nl/images/poster/8/6e/86eab5d19ab22496d149f2b46be6b9e4@300.webp",
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "completed",
-      "years": {
-        "start": 2023
-      },
-      "counts": {
-        "chapters": 18
-      },
-      "stats": {
-        "score": 8.89,
-        "rank": 2006
-      }
-    },
-    {
-      "ref": "0xmmk",
-      "title": "Demon Vice",
-      "cover": "https://s.mfcdn.nl/images/poster/5/f2/5f22432a481ff750ffa6f78d696f1bc9@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2017
-      },
-      "counts": {
-        "chapters": 12
-      },
-      "stats": {
         "rank": 0
       }
     },
@@ -526,6 +492,42 @@
       "stats": {
         "score": 8.55,
         "rank": 2176
+      }
+    },
+    {
+      "ref": "km674",
+      "title": "The Abandoned Tamer Signs a Deal With a Devilishly Beautiful Dragon",
+      "cover": "https://s.mfcdn.nl/images/poster/5/18/518a244171c82e38fffd225c4c5ac4ab@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2025
+      },
+      "counts": {
+        "chapters": 16
+      },
+      "stats": {
+        "score": 7,
+        "rank": 6950
+      }
+    },
+    {
+      "ref": "k33yv",
+      "title": "That Second-Rate Warrior Is Now an Overpowered Mage!",
+      "cover": "https://s.mfcdn.nl/images/poster/6/d0/6d0be5c8fa3d02cb8e57693ad9bd9905@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "counts": {
+        "chapters": 48
+      },
+      "stats": {
+        "score": 5.67,
+        "rank": 4003
       }
     }
   ],
