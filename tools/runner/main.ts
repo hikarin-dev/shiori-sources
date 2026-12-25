@@ -109,15 +109,35 @@ app.whenReady().then(async () => {
     finish({}, 0);
     return;
   }
+  const list = await installed();   // (which puts the cookies pasted for its sign-in on the session)
+  const noted = sessionNames(job.profile, job.id);
+  const kept = await pasted.get(job.id);
+  // The pasted cookies, set on the session as the package was read, are taken off it for a case or a page that runs
+  // signed out (and whatever the site set under their names with them), and put back, as the app sets them, for one
+  // that runs signed in.
+  const pastes = pastedSignIn(job.manifest);
+  const pastedFor = async (signedIn: boolean) => {
+    if (!pastes || !kept) return;
+    for (const domain of pastes.cookies) {
+      for (const name of pastes.asks) {
+        for (const cookie of await sources.cookies.get({ url: `https://${domain}/`, name })) await sources.cookies.remove(`https://${(cookie.domain ?? domain).replace(/^\./, '')}${cookie.path ?? '/'}`, name);
+        if (signedIn) await sources.cookies.set({ url: `https://${domain}/`, domain, path: '/', name, value: kept[name]!, secure: true, httpOnly: true });
+      }
+    }
+  };
+  // And the session a sign-in in a window set: taken off for a case that runs signed out, put back for one that runs
+  // signed in and when the run ends.
+  const windowed = await withholder({ session: sources, profile: job.profile, id: job.id, named: noted, crypt: safeStorage });
+  const signed = async (c: { signedIn?: true }) => { await pastedFor(!!c.signedIn); await windowed.forCase(!!c.signedIn); };
   if (job.mode === 'look') {
-    // (The cookies pasted for its sign-in are put on the session as the package is read.)
-    await installed();
-    const looked = await look(job, sources, prepared.BrowserWindow ?? BrowserWindow, checked);
+    // (A site that shows nothing without a sign-in is read signed in, whatever the page's case says.)
+    const everything = !!job.manifest.auth?.unlocks.includes('all');
+    const looked = await look(job, sources, prepared.BrowserWindow ?? BrowserWindow, checked, (c) => signed(everything ? { signedIn: true } : c)).finally(windowed.end);
     await checked?.close();
     finish(looked, 0);
     return;
   }
-  const listed = (await installed()).find((p) => p.id === job.id);
+  const listed = list.find((p) => p.id === job.id);
   if (!listed?.script) { finish({ failed: `the package can't run in the host: ${listed?.unavailable.map((r) => r.says).join('; ') ?? 'it isn\'t listed'}` }, 1); return; }
 
   // On the sources' session it is counted the moment it leaves; once the budget is spent, nothing more leaves.
@@ -135,29 +155,11 @@ app.whenReady().then(async () => {
   const own = new Map<string, Handler>();
   // The values of the cookies the source's sign-in kept (pasted, or set in its window), read here alone, for the
   // recorder to stand in for wherever the run meets them.
-  const noted = sessionNames(job.profile, job.id);
-  const kept = await pasted.get(job.id);
   const values = [...Object.values(kept ?? {}),
     ...(noted.length ? (await sources.cookies.get({})).filter((c) => noted.some((n) => n.domain === c.domain && n.name === c.name)).map((c) => c.value) : [])];
   const recording = recorder({ mode: job.mode, dir: job.recordings, pictures: job.pictures, manifest: job.manifest, real: (channel) => own.get(channel)!, session: values });
   // The case running: the key goes only to one that runs signed in.
   let current: Case | null = null;
-  // So do the pasted cookies: set on the session as the package was read, they're taken off it for a case that runs
-  // signed out (and whatever the site set under their names with them), and put back, as the app sets them, for one
-  // that runs signed in.
-  const pastes = pastedSignIn(job.manifest);
-  const pastedFor = async (c: Case) => {
-    if (!pastes || !kept) return;
-    for (const domain of pastes.cookies) {
-      for (const name of pastes.asks) {
-        for (const cookie of await sources.cookies.get({ url: `https://${domain}/`, name })) await sources.cookies.remove(`https://${(cookie.domain ?? domain).replace(/^\./, '')}${cookie.path ?? '/'}`, name);
-        if (c.signedIn) await sources.cookies.set({ url: `https://${domain}/`, domain, path: '/', name, value: kept[name]!, secure: true, httpOnly: true });
-      }
-    }
-  };
-  // And the session a sign-in in a window set: taken off for a case that runs signed out, put back for one that runs
-  // signed in and when the run ends.
-  const windowed = await withholder({ session: sources, profile: job.profile, id: job.id, named: noted, crypt: safeStorage });
   let pages = null as ReturnType<typeof sitePages> | null;
   sourceLibrary({
     ipc: { handle: (channel: string, handler: Handler) => {
@@ -214,8 +216,7 @@ app.whenReady().then(async () => {
     await contents.executeJavaScript('shioriDevelop.ready()');
     for (const c of job.cases) {
       current = c;
-      await pastedFor(c);
-      await windowed.forCase(!!c.signedIn);
+      await signed(c);
       // (A signed-in case that says whose account it is teaches the recorder what is the owner's: record.ts runs it first.)
       recording.begin(!!c.signedIn, job.mode === 'record' && !!c.signedIn && c.call === 'account');
       const out = await contents.executeJavaScript(`shioriDevelop.run(${JSON.stringify(job.id)}, ${JSON.stringify({ call: c.call, args: c.args })})`) as Pick<Ran, 'value' | 'error'>;

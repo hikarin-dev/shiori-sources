@@ -1,0 +1,17 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    615,
+    {
+      "sort": "oldest"
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-hentainexus-com-page-615-e7408808"
+  ],
+  "gives": "search-oldest-2.answer.json"
+}

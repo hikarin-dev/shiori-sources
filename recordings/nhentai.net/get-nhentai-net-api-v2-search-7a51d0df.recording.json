@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://nhentai.net/api/v2/search?query=language%3Aenglish&sort=date&page=1",
+    "headers": {
+      "user-agent": "<client>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://nhentai.net/api/v2/search?query=language%3Aenglish&sort=date&page=1",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "12017"
+    },
+    "body": "get-nhentai-net-api-v2-search-7a51d0df.json"
+  },
+  "at": "2026-12-25T22:13:24.202Z"
+}

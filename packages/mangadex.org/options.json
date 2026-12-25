@@ -184,5 +184,8 @@
       "count": 4,
       "at": "https://mangadex.org/titles"
     }
+  },
+  "single": {
+    "year": "`year=2020&year=2021` gives the titles of 2021 alone (asked 2026-12-26)"
   }
 }

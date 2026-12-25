@@ -7,7 +7,7 @@ import { bootScript, sourceScript } from '../build.ts';
 import { owedLive, signedOutCases, verdicts, waiting, type Evidence, type LiveRecord } from '../checks.ts';
 import { joined, misfit, sameOfAll, untold } from '../fits.ts';
 import type { Chapter, Item, Json, Manifest } from '../host.ts';
-import { byHand, choicesFault, FILTERS, languagesFault, fieldsFault, frontUnproven, listingsFault, owedFields, pageFault, readerFault, singleFault, tagsFault, kindsFault, layoutFault, partsOf, chosenParts, uncounted, unproven, wordsFault } from '../offered.ts';
+import { byHand, choicesFault, FILTERS, kindUnsaid, ordersFault, languagesFault, fieldsFault, frontUnproven, listingsFault, owedFields, pageFault, readerFault, singleFault, tagsFault, kindsFault, layoutFault, partsOf, chosenParts, uncounted, unproven, wordsFault } from '../offered.ts';
 import { reportOf } from '../release.ts';
 import { nameOf, siteValues } from '../store.ts';
 import { withBrowser } from '../replay/run.ts';
@@ -504,7 +504,7 @@ test('S3.4 a filter is shown by a search that finds something, and those a card 
     const c: Case = { name: 'asked', call: 'search', args: ['', null, { filters } as Json], asks: [], gives: 'x', proves: ['S3.4'] }, run = e.out.ran[0]!;
     const value = { items, next: null } as unknown as Json;
     const v = verdicts({ ...e, answers: new Map([...e.answers, ['asked', value]]), pkg: { ...e.pkg, cases: [...e.pkg.cases, c] }, out: { ...e.out, ran: [...e.out.ran, { ...run, name: 'asked', value, asked: [], exchanged: [], again: { ...run.again, value } }] },
-      offered: { ...e.offered!, orders: { Popular: 'popular' }, filters: { Status: 'status', Year: 'year', ...(m.filters!.length > 2 ? { Pages: 'pages' } : {}) }, choices: { status: { count: 1, at: 'https://example.org/search' } }, single: { status: 'one a request' }, words: { left: 'plain words' } } })['S3.4']!;
+      offered: { ...e.offered!, orders: { Popular: 'popular' }, filters: { Status: 'status', Year: 'year', ...(m.filters!.length > 2 ? { Pages: 'pages' } : {}) }, choices: { status: { count: 1, at: 'https://example.org/search' } }, single: { status: 'one a request', year: 'one alone' }, words: { left: 'plain words' } } })['S3.4']!;
     return `${v.is}: ${v.why}`;
   };
   const title = { ref: 'a1', title: 'First', status: 'ongoing', years: { start: 2020 } };
@@ -816,4 +816,28 @@ test('S3.4: several chosen of what a title is one of bring a title of each, and 
   assert.match(singleFault({ single: { status: ' ' } }, m)!, /"status" takes one choice alone/);
   assert.equal(singleFault({ single: { status: 'two are refused' } }, m), null);
   assert.match(singleFault({ single: { status: 'x', type: 'y' } }, m)!, /names "type"/);
+  const one = { filters: [{ id: 'favourites', name: 'Favourites', kind: 'number' }] } as never;
+  assert.match(singleFault(undefined, one)!, /"favourites" takes one number alone: a `range`/);
+  assert.equal(singleFault({ single: { favourites: 'the second end is refused' } }, one), null);
+});
+
+test('S3.4 the newest first is owed turned round, and one thing has one id', () => {
+  const m = (lists: unknown[], sorts: unknown[]) => ({ lists, search: { sorts } }) as never;
+  assert.match(ordersFault({}, m(['latest'], ['latest']))!, /no `oldest`/);
+  assert.equal(ordersFault({}, m(['latest'], ['latest', { id: 'oldest', name: 'Oldest' }])), null);
+  assert.equal(ordersFault({}, m(['latest'], ['latest', { id: 'latest-last', name: 'Latest, turned round' }])), null);
+  assert.equal(ordersFault({ orders: { Oldest: { left: 'page 21 and after are refused' } } }, m(['latest'], ['latest'])), null);
+  assert.match(ordersFault({ orders: { Oldest: { left: ' ' } } }, m(['latest'], ['latest']))!, /no `oldest`/);
+  assert.equal(ordersFault({}, m(['rated'], [{ id: 'rated', name: 'Top rated' }])), null, 'a search that has no newest first owes none');
+  const liked = { id: 'favourites', name: 'Most favourited' };
+  assert.equal(ordersFault({}, m([liked], [liked])), null);
+  assert.match(ordersFault({}, m([liked], [{ id: 'popular', name: 'Most favourited' }]))!, /"favourites" \(Most favourited\) and the order "popular"/);
+  assert.match(ordersFault({}, m([{ id: 'popular', name: 'Popular now' }], [{ id: 'popular', name: 'Most favourited' }]))!, /one id and one name/);
+});
+
+test('S2.13 a kind of work only the tags say is the category', () => {
+  const items = [{ tags: [{ kind: 'tag', name: 'Western' }] }] as never;
+  assert.match(kindUnsaid(items, { gives: ['tags'] })!, /"Western"/);
+  assert.equal(kindUnsaid(items, { gives: ['tags', 'category'] }), null);
+  assert.equal(kindUnsaid([{ tags: [{ kind: 'tag', name: 'cosplaying' }] }] as never, { gives: ['tags'] }), null);
 });

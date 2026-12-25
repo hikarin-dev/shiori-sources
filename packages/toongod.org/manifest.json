@@ -89,6 +89,10 @@
       },
       "new",
       {
+        "id": "oldest",
+        "name": "Oldest"
+      },
+      {
         "id": "rated",
         "name": "Top rated"
       },

@@ -1,0 +1,10 @@
+{
+  "call": "item",
+  "args": [
+    "708981"
+  ],
+  "asks": [
+    "get-nhentai-net-api-v2-galleries-708981-89641ce9"
+  ],
+  "gives": "item-left-out.answer.json"
+}

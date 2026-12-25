@@ -15,9 +15,9 @@ npm run sources -- <command>
 | `check <id>` | The lint, the type check, replay, and every check the tester owns: one verdict per point. Lists the recordings no case asks |
 | `prune <id>` | Removes the recordings and exchanges no case asks |
 | `reviewed <id>` | Marks the recordings `check` lists as saying something of people reviewed, as they are now |
-| `live <id> [case…]` | Asks the real site for every case afresh, in the same runner, and writes `live.json`. With cases named, asks those alone again (`icon`: the manifest's icon) |
+| `live <id> [case…]` | Asks the real site for every case afresh, in the same runner, and writes `live.json`. With cases named, asks those alone (`icon`: the manifest's icon), and says only those |
 | `look <id> [name [address]]` | Opens the site's own pages that `capture.ts`'s cases name (or a new one, at `address`), each counted as a request, and writes the cut-down snapshot and what `capture.ts` says of it ([spec/capture.md](spec/capture.md)) |
-| `read <id> <address> [press…]` | Opens one page of the site whole, for research, counted as a request, presses the controls with those words on them in turn, and writes its markup, its words, the requests its scripts made and a picture of it to `.work/<id>/` (never committed). It needs the manifest's `home` and `hosts` alone, and for a site behind a check (`seen.json`) its `signs` and `pages` too |
+| `read <id> <address> [press…]` | Opens one page of the site whole, for research, counted as a request, presses the controls with those words on them in turn, and writes its markup, its words, the requests its scripts made and a picture of it to `.work/<id>/` (never committed). The page is opened signed out, as a visitor sees it, but for a site that shows nothing without a sign-in. It needs the manifest's `home` and `hosts` alone, and for a site behind a check (`seen.json`) its `signs` and `pages` too |
 | `ask <id> <address>` | Asks one address of the site as the source's own request, for research (an API's list of its tags, a page before its scripts run), recorded and counted as one. `prune` removes it where no case asks the same |
 | `spent <id>` | How many of the build's live requests are used |
 | `sign-in <id>` | The owner's alone: opens the source's sign-in window (for a sign-in by pasting, the window the site's cookies are pasted in; for a key, the window it's entered in) and ends when it is closed. Never run it |
@@ -215,7 +215,9 @@ it. For a site people already have galleries from, it's the key those galleries 
   cards, `each` only where the site has no request for several items and every card costs one (`"spec": "1.1"`). The page a card is read from is often the one its
   item and thumbnails are read from too: `keptPage` asks it once.
 - **A link to the last page is an order.** A results page with "Last" (or a cursor that starts at the end) read from there back is the order `oldest`,
-  though the site has no menu for it. Try it once, with its next part.
+  though the site has no menu for it. Try it once, with its next part (`fromEnd` of the lib reads it so). `check` fails a search with the newest first and no oldest.
+- **Ask for both ends of every number** (`favorites:>=20 favorites:<=25`): a site whose help shows one end alone often takes both. A `number` stands only with what showed
+  it can't (`single` in `options.json`).
 - **Try each range at its limits**: two ends close together, the least, the most. "Nothing found", or a line about the range, is a refusal: ask for wider and leave out by
   the card's own number ([spec/package.md](spec/package.md), Filters).
 - **Look for a search's limits** (how many words, how many characters) on its help page, and try one over once: what is refused is said in `NOTES.md`.
@@ -231,6 +233,9 @@ it. For a site people already have galleries from, it's the key those galleries 
   `languages` (S2.5): none chosen by default, and the item says which it has. Every release is listed, in every language: the
   library shows them as versions, the person's own language first.
 - `pages`, where a call reads through a page of the site ([spec/package.md](spec/package.md), Site pages).
+- **The site's tags may say the kind of work** (doujin, western, light novel) where no row does: they fill `category`.
+- **What an account alone opens** (originals, a whole file, more pages) is asked of the owner at the start: whether they have one. Where they have none, its points stay
+  `untested`, and the report says which. It is never left out as if the site hadn't it.
 - `gives`: the model's fields the source fills. The tester holds you to exactly these.
 
 ### 5. Write, record and replay, as one loop
@@ -239,7 +244,8 @@ For one call at a time ([spec/calls.md](spec/calls.md)):
 
 1. Write the call in `source.ts`, with the helpers only. Answer in the model's shapes
    ([spec/model.md](spec/model.md)): leave out what the site doesn't say, never an empty value.
-2. Write a case for it, `cases/<name>.json`, with its `call` and `args` and an empty `asks`.
+2. Write a case for it, `cases/<name>.json`, with its `call` and `args`, an empty `asks`, and the points it shows (`proves`:
+   [spec/tester.md](spec/tester.md), Cases).
 3. `record <id> <name>`. It writes the case's `asks` and the answer it gave.
 4. **Read the answer file whole.** Is every field right, against what the site shows? Fix the
    call and record again (what's recorded is free) until it is. Leaving the file as it stands is

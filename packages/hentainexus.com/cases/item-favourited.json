@@ -1,10 +1,10 @@
 {
   "call": "item",
   "args": [
-    "22619"
+    "18280"
   ],
   "asks": [
-    "get-hentainexus-com-view-22619-88810b64"
+    "get-hentainexus-com-view-18280-1490cbe9"
   ],
   "gives": "item-favourited.answer.json"
 }

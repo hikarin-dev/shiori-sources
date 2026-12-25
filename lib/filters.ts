@@ -5,6 +5,13 @@ import type { How, Range } from './host.ts';
 const valueOf = (how: How | undefined, id: string): unknown => how?.filters?.[id];
 
 /** The options ticked of a `many`, or the words of a `words`. */
+/** Tags left out (`exclude`), each with the kind the person named before it (`female:glasses`), if any: one alone is left out of every kind. */
+export function leftOut(how: How | undefined): { space?: string; name: string }[] {
+  return listIn(how, 'exclude').flatMap((one) => {
+    const [, space, name] = /^\s*-*(?:([a-z]+):)?\s*(.*?)\s*$/i.exec(one.replace(/"/g, ''))!;
+    return name ? [{ ...(space ? { space: space.toLowerCase() } : {}), name }] : [];
+  });
+}
 export function listIn(how: How | undefined, id: string): string[] {
   const value = valueOf(how, id);
   return Array.isArray(value) ? value.map(String) : [];

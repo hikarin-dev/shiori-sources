@@ -93,6 +93,7 @@ nor left out shows the count was short, and fails.
 
 `single` is each filter of the kind `one` among `rating`, `type`, `category`, `language`, `original`, `demographic` and `status`, by its id, with what
 showed that the site can't be asked for several (S3.4): two asked at once, and the answer. Every other of these is a `many`.
+So is each `number` among `year`, `chapters`, `pages` and `favourites`, with what showed that both ends can't be asked for: every other is a `range`.
 
 `words` is what the site's search box understands beside plain words (S3.4), as a person types it there: a word left
 out, a phrase, a person who uploaded, a field by its name. It's read from the search's own help page. Each is the
@@ -124,7 +125,8 @@ point then reads `n/a`, "no example was found", and never that the site has none
 a work of its own the title's page links, `chapters` where a series' chapters come in several languages or by several
 groups. `{ "left": … }` says what was opened to know it has none.
 
-`quality` is each quality the site gives its pictures in (S6.4), by its name there, with the option of the setting
+`quality` is each quality the site gives its pictures in (S6.4: another size or another compression; one picture in two formats of one size is no choice,
+and the format the library's kept galleries have stays), by its name there, with the option of the setting
 `quality` that is it, or `{ "left": … }`. For a site with one alone, the whole is `{ "left": … }`: what was opened to
 know it (the reader and its settings, a gallery's download page, the API).
 

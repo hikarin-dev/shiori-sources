@@ -99,7 +99,7 @@ list's own answer carries. It needs `ref` and `title`.
 - **A studio, an imprint or a platform is a `publisher` tag,** and never a person.
 - **`category` says what kind of work it is or where it comes from.** There's no "webtoon"
   category: a webtoon is a `manhwa` (or whatever its origin is) with the format tag `long strip`
-  and the direction `vertical`.
+  and the direction `vertical`. A site that says it by its tags alone (`western`, `doujin`, `light novel`) has it from them.
 - **`related`** names other items of the same source:
   - `similar`: the site recommends it beside this one;
   - `translation`: the same work in another version the site keeps apart from this one: another language, or the

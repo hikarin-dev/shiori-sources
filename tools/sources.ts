@@ -197,9 +197,10 @@ function pruned(id: string): number {
 async function ranLive(id: string, names: string[]): Promise<number> {
   const pkg = readPackage(id);
   const { record, said, live: asked, waiting, elsewhere } = await live(pkg, names);
-  for (const [name, verdict] of Object.entries(record.cases)) console.log(`${verdict === 'same' ? 'same' : 'FAIL'}  ${name}${verdict === 'same' ? '' : `  ${verdict}`}`);
+  const now = (name: string) => !names.length || record.asked[name] === record.at;   // (with cases named, what was asked before isn't said again)
+  for (const [name, verdict] of Object.entries(record.cases).filter(([name]) => now(name))) console.log(`${verdict === 'same' ? 'same' : 'FAIL'}  ${name}${verdict === 'same' ? '' : `  ${verdict}`}`);
   if (record.icon) console.log(record.icon === 'same' ? 'same  icon' : `FAIL  icon  ${record.icon}`);
-  for (const [name, verdict] of Object.entries(record.lists ?? {})) console.log(verdict === 'same' ? `same  ${name} (a list against the site's page of it)` : `FAIL  ${name}  ${verdict}`);
+  for (const [name, verdict] of Object.entries(record.lists ?? {}).filter(([name]) => !names.length || names.includes(name))) console.log(verdict === 'same' ? `same  ${name} (a list against the site's page of it)` : `FAIL  ${name}  ${verdict}`);
   waitingFor(pkg, waiting);
   elsewhereFor(pkg, elsewhere);
   for (const line of said) console.log(`      the page said: ${line}`);
@@ -274,6 +275,7 @@ async function readWhole(id: string, address: string, presses: string[]): Promis
   const pkg = readPackage(id);
   const [got] = await lookAt(pkg, [{ name: 'read', address, press: presses }], WHOLE, { picture: true });
   if (!got?.html) { console.log(`NOTHING SEEN  the page at ${address} didn't open. It answered ${got?.met ?? 'nothing'}`); return 1; }
+  if (got.address.startsWith('chrome-error:')) { console.log(`DIDN'T LOAD  ${address}: the site wasn't reached. Read it again`); return 1; }
   const file = join(ROOT, '.work', id, `read-${createHash('sha256').update([address, ...presses].join('\n')).digest('hex').slice(0, 8)}`);
   mkdirSync(join(ROOT, '.work', id), { recursive: true });
   const { html, words, asked } = JSON.parse(got.html) as { html: string; words: string; asked: string[] };

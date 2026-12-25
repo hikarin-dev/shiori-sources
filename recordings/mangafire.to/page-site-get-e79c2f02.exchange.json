@@ -1,0 +1,603 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/titles",
+      "params": {
+        "order": {
+          "created_at": "asc"
+        },
+        "page": 1,
+        "limit": 30
+      }
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": [
+          {
+            "chapter_updated_at": 1797638406,
+            "content_rating": "safe",
+            "id": "dkw",
+            "latest_chapter": 1202,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/69/169ec28da56827dee7912155a336cf21.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/69/169ec28da56827dee7912155a336cf21@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/69/169ec28da56827dee7912155a336cf21@100.webp"
+            },
+            "rank": 2,
+            "rated_avg": 9.69,
+            "slug": "one-piece",
+            "status": "releasing",
+            "title": "One Piece",
+            "type": "manga",
+            "url": "/title/dkw-one-piece",
+            "year": 1997
+          },
+          {
+            "chapter_updated_at": 1670427637,
+            "content_rating": "suggestive",
+            "id": "gl3",
+            "latest_chapter": 60,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/76/b766c9c58fa29e4c7d1697cbe4377f45.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/76/b766c9c58fa29e4c7d1697cbe4377f45@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/76/b766c9c58fa29e4c7d1697cbe4377f45@100.webp"
+            },
+            "rank": 7526,
+            "rated_avg": 7.17,
+            "slug": "gun-x-clover",
+            "status": "finished",
+            "title": "Gun Clover",
+            "type": "manga",
+            "url": "/title/gl3-gun-x-clover",
+            "year": 2012
+          },
+          {
+            "chapter_updated_at": 1769090403,
+            "content_rating": "safe",
+            "id": "emv",
+            "latest_chapter": 396.1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/b9/fb9cc6e9186e1498eb942fade04a7810.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/b9/fb9cc6e9186e1498eb942fade04a7810@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/b9/fb9cc6e9186e1498eb942fade04a7810@100.webp"
+            },
+            "rank": 451,
+            "rated_avg": 9.5,
+            "slug": "toriko",
+            "status": "finished",
+            "title": "TORIKO",
+            "type": "manga",
+            "url": "/title/emv-toriko",
+            "year": 2008
+          },
+          {
+            "chapter_updated_at": 1677298279,
+            "content_rating": "suggestive",
+            "id": "dnk",
+            "latest_chapter": 162.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/48/2489b4695cdd8bb58b0aec359cd9eeac.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/48/2489b4695cdd8bb58b0aec359cd9eeac@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/48/2489b4695cdd8bb58b0aec359cd9eeac@100.webp"
+            },
+            "rank": 2100,
+            "rated_avg": 8.73,
+            "slug": "to-love-ru",
+            "status": "finished",
+            "title": "To Love Ru",
+            "type": "manga",
+            "url": "/title/dnk-to-love-ru",
+            "year": 2006
+          },
+          {
+            "chapter_updated_at": 1677298418,
+            "content_rating": "erotica",
+            "id": "go4",
+            "latest_chapter": 77.4,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/14/514a1ca30113b50f881ecc539feaf974.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/14/514a1ca30113b50f881ecc539feaf974@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/14/514a1ca30113b50f881ecc539feaf974@100.webp"
+            },
+            "rank": 2038,
+            "rated_avg": 9.11,
+            "slug": "to-love-ru-darkness",
+            "status": "finished",
+            "title": "To Love Ru Darkness",
+            "type": "manga",
+            "url": "/title/go4-to-love-ru-darkness",
+            "year": 2010
+          },
+          {
+            "chapter_updated_at": 1670677296,
+            "content_rating": "safe",
+            "id": "ep4",
+            "latest_chapter": 1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/28/12813d188f18bd142fe37ff8fceca02e.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/28/12813d188f18bd142fe37ff8fceca02e@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/28/12813d188f18bd142fe37ff8fceca02e@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9,
+            "slug": "one-piece-special-roronoa-zoro-falls-into-the-seaa",
+            "status": "finished",
+            "title": "One Piece: Boichi Covers Zolo vs. Mihawk",
+            "type": "other",
+            "url": "/title/ep4-one-piece-special-roronoa-zoro-falls-into-the-seaa",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1670677620,
+            "content_rating": "safe",
+            "id": "dqv",
+            "latest_chapter": 1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/0a/b0a3fd67397f61575352d5beeec00f35.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/0a/b0a3fd67397f61575352d5beeec00f35@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/0a/b0a3fd67397f61575352d5beeec00f35@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 7.37,
+            "slug": "one-piece-cover-comic-project",
+            "status": "finished",
+            "title": "One Piece: Naoshi Komi Covers Vivi's Adventure",
+            "type": "manga",
+            "url": "/title/dqv-one-piece-cover-comic-project",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1677377168,
+            "content_rating": "suggestive",
+            "id": "gry",
+            "latest_chapter": 346.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/20/120e98a7642e36496a6fccf3420ae56e.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/20/120e98a7642e36496a6fccf3420ae56e@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/20/120e98a7642e36496a6fccf3420ae56e@100.webp"
+            },
+            "rank": 578,
+            "rated_avg": 8.59,
+            "slug": "the-seven-deadly-sins",
+            "status": "finished",
+            "title": "The Seven Deadly Sins",
+            "type": "manga",
+            "url": "/title/gry-the-seven-deadly-sins",
+            "year": 2012
+          },
+          {
+            "chapter_updated_at": 1787498769,
+            "content_rating": "safe",
+            "id": "ev2",
+            "latest_chapter": 185,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/ca/2ca5ca286c5cd3b264abcd6162bff047.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/ca/2ca5ca286c5cd3b264abcd6162bff047@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/ca/2ca5ca286c5cd3b264abcd6162bff047@100.webp"
+            },
+            "rank": 428,
+            "rated_avg": 9.1,
+            "slug": "the-promised-neverlandd",
+            "status": "finished",
+            "title": "The Promised Neverland",
+            "type": "manga",
+            "url": "/title/ev2-the-promised-neverlandd",
+            "year": 2016
+          },
+          {
+            "chapter_updated_at": 1769126405,
+            "content_rating": "safe",
+            "id": "dwk",
+            "latest_chapter": 128,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/57/057104e3fff5562e2deb315e969168fa.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/57/057104e3fff5562e2deb315e969168fa@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/57/057104e3fff5562e2deb315e969168fa@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "daichohen-doraemonn",
+            "status": "finished",
+            "title": "Doraemon's Long Tales",
+            "type": "manga",
+            "url": "/title/dwk-daichohen-doraemonn",
+            "year": 1983
+          },
+          {
+            "chapter_updated_at": 1796947207,
+            "content_rating": "safe",
+            "id": "gxz",
+            "latest_chapter": 2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/c8/4c8909787d64c86d586360d33640d95d.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/c8/4c8909787d64c86d586360d33640d95d@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/c8/4c8909787d64c86d586360d33640d95d@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9,
+            "slug": "summertime-render-2026-mizen-jikobukken",
+            "status": "finished",
+            "title": "Summertime Rendering 2026: The Room that Dreams of Murder",
+            "type": "manga",
+            "url": "/title/gxz-summertime-render-2026-mizen-jikobukken",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1783304908,
+            "content_rating": "suggestive",
+            "id": "ey0",
+            "latest_chapter": 139.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/cf/4cf3fd55632b96d07003c12194a1dfa1.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/cf/4cf3fd55632b96d07003c12194a1dfa1@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/cf/4cf3fd55632b96d07003c12194a1dfa1@100.webp"
+            },
+            "rank": 3511,
+            "rated_avg": 9.35,
+            "slug": "summertime-render",
+            "status": "finished",
+            "title": "Summertime Rendering",
+            "type": "manga",
+            "url": "/title/ey0-summertime-render",
+            "year": 2017
+          },
+          {
+            "chapter_updated_at": 1670503874,
+            "content_rating": "safe",
+            "id": "dz3",
+            "latest_chapter": 16,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/ef/7efbacbc1c5981cd3af01b5328ffd6cf.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/ef/7efbacbc1c5981cd3af01b5328ffd6cf@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/ef/7efbacbc1c5981cd3af01b5328ffd6cf@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9,
+            "slug": "genshin-impact-comic-anthology",
+            "status": "finished",
+            "title": "Genshin Impact Comic Anthology (DNA Media Comics)",
+            "type": "manga",
+            "url": "/title/dz3-genshin-impact-comic-anthology",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1670495680,
+            "content_rating": "safe",
+            "id": "g07",
+            "latest_chapter": 1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/0a/70a65173122135a488cbcf51c46bf687.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/0a/70a65173122135a488cbcf51c46bf687@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/0a/70a65173122135a488cbcf51c46bf687@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 7.75,
+            "slug": "toriko-2002-pre-serializationn",
+            "status": "finished",
+            "title": "Toriko",
+            "type": "other",
+            "url": "/title/g07-toriko-2002-pre-serializationn",
+            "year": 2002
+          },
+          {
+            "chapter_updated_at": 1670496572,
+            "content_rating": "safe",
+            "id": "e1x",
+            "latest_chapter": 1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/d6/5d69b1eae7445dc57b345acdbe4733c5.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/d6/5d69b1eae7445dc57b345acdbe4733c5@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/d6/5d69b1eae7445dc57b345acdbe4733c5@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9,
+            "slug": "one-piece-x-toriko-taste-of-the-devil-fruit",
+            "status": "finished",
+            "title": "One Piece x Toriko: Taste of the Devil Fruit",
+            "type": "other",
+            "url": "/title/e1x-one-piece-x-toriko-taste-of-the-devil-fruit",
+            "year": 2011
+          },
+          {
+            "chapter_updated_at": 1697818336,
+            "content_rating": "suggestive",
+            "id": "d25",
+            "latest_chapter": 78,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/9d/89d4357407fbfbeefdfc49d81afc1cf2.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/9d/89d4357407fbfbeefdfc49d81afc1cf2@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/9d/89d4357407fbfbeefdfc49d81afc1cf2@100.webp"
+            },
+            "rank": 2157,
+            "rated_avg": 9.26,
+            "slug": "overlordd",
+            "status": "finished",
+            "title": "Overlord",
+            "type": "manga",
+            "url": "/title/d25-overlordd",
+            "year": 2014
+          },
+          {
+            "chapter_updated_at": 1670556091,
+            "content_rating": "suggestive",
+            "id": "g36",
+            "latest_chapter": 70,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/50/0507a03c9814ab783436a3d7e9b7c786.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/50/0507a03c9814ab783436a3d7e9b7c786@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/50/0507a03c9814ab783436a3d7e9b7c786@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 7.67,
+            "slug": "billion-dogss",
+            "status": "finished",
+            "title": "Billion Dogs",
+            "type": "manga",
+            "url": "/title/g36-billion-dogss",
+            "year": 2013
+          },
+          {
+            "chapter_updated_at": 1670673869,
+            "content_rating": "safe",
+            "id": "e4o",
+            "latest_chapter": 185,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/98/d98605c5bd9d7f08503f3da92cd2d3a7.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/98/d98605c5bd9d7f08503f3da92cd2d3a7@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/98/d98605c5bd9d7f08503f3da92cd2d3a7@100.webp"
+            },
+            "rank": 6449,
+            "rated_avg": 9.5,
+            "slug": "black-catt",
+            "status": "finished",
+            "title": "Black Cat",
+            "type": "manga",
+            "url": "/title/e4o-black-catt",
+            "year": 2000
+          },
+          {
+            "chapter_updated_at": 1685592363,
+            "content_rating": "safe",
+            "id": "d5q",
+            "latest_chapter": 559,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/84/684a4d4fbc0150b610fd77b3fc3b254d.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/84/684a4d4fbc0150b610fd77b3fc3b254d@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/84/684a4d4fbc0150b610fd77b3fc3b254d@100.webp"
+            },
+            "rank": 1050,
+            "rated_avg": 9.89,
+            "slug": "inuyasha",
+            "status": "finished",
+            "title": "InuYasha",
+            "type": "manga",
+            "url": "/title/d5q-inuyasha",
+            "year": 1996
+          },
+          {
+            "chapter_updated_at": 1757307910,
+            "content_rating": "safe",
+            "id": "g6p",
+            "latest_chapter": 3002,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/99/0997af753d7116235250f1c81828827b.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/99/0997af753d7116235250f1c81828827b@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/99/0997af753d7116235250f1c81828827b@100.webp"
+            },
+            "rank": 2177,
+            "rated_avg": 7.6,
+            "slug": "shaman-kingg",
+            "status": "finished",
+            "title": "Shaman King",
+            "type": "manga",
+            "url": "/title/g6p-shaman-kingg",
+            "year": 1998
+          },
+          {
+            "chapter_updated_at": 1696979483,
+            "content_rating": "suggestive",
+            "id": "e76",
+            "latest_chapter": 2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/c3/5c311f26529ef507211c6ce96f731064.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/c3/5c311f26529ef507211c6ce96f731064@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/c3/5c311f26529ef507211c6ce96f731064@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "to-love-ru-kentarou-yabuki-20th-anniversary",
+            "status": "finished",
+            "title": "Rito and Sayaka's After School",
+            "type": "other",
+            "url": "/title/e76-to-love-ru-kentarou-yabuki-20th-anniversary",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1670575514,
+            "content_rating": "suggestive",
+            "id": "d8o",
+            "latest_chapter": 1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/e/3f/e3f57b0aab9f9a573a359b20d2828d12.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/e/3f/e3f57b0aab9f9a573a359b20d2828d12@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/e/3f/e3f57b0aab9f9a573a359b20d2828d12@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "to-love-ru-darkness-bangai-henn",
+            "status": "finished",
+            "title": "To LOVE-Ru Darkness: Bangai-hen",
+            "type": "manga",
+            "url": "/title/d8o-to-love-ru-darkness-bangai-henn",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1783304910,
+            "content_rating": "suggestive",
+            "id": "g98",
+            "latest_chapter": 83,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/7b/b7b12c6fb51048c4da554234a68e68e3.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/7b/b7b12c6fb51048c4da554234a68e68e3@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/7b/b7b12c6fb51048c4da554234a68e68e3@100.webp"
+            },
+            "rank": 8996,
+            "rated_avg": 8.5,
+            "slug": "gto-shonan-14days",
+            "status": "finished",
+            "title": "GTO: 14 Days in Shonan",
+            "type": "manga",
+            "url": "/title/g98-gto-shonan-14days",
+            "year": 2009
+          },
+          {
+            "chapter_updated_at": 1783450802,
+            "content_rating": "safe",
+            "id": "jvn",
+            "latest_chapter": 10.4,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/d4/2d4e7a016b6a98d63b786f4d90f51843.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/d4/2d4e7a016b6a98d63b786f4d90f51843@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/d4/2d4e7a016b6a98d63b786f4d90f51843@100.webp"
+            },
+            "rank": 9084,
+            "rated_avg": 8.67,
+            "slug": "goblin-slayer-brand-new-dayy",
+            "status": "finished",
+            "title": "Goblin Slayer: Brand New Day",
+            "type": "manga",
+            "url": "/title/jvn-goblin-slayer-brand-new-dayy",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1796863513,
+            "content_rating": "suggestive",
+            "id": "kww",
+            "latest_chapter": 114,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/d4/4d4f2de35695f293b3b55e43952932d6.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/d4/4d4f2de35695f293b3b55e43952932d6@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/d4/4d4f2de35695f293b3b55e43952932d6@100.webp"
+            },
+            "rank": 295,
+            "rated_avg": 9.42,
+            "slug": "goblin-slayerr",
+            "status": "releasing",
+            "title": "Goblin Slayer",
+            "type": "manga",
+            "url": "/title/kww-goblin-slayerr",
+            "year": 2016
+          },
+          {
+            "chapter_updated_at": 1670682977,
+            "content_rating": "safe",
+            "id": "ll3",
+            "latest_chapter": 16,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/4a/c4af0cb9a557df98dc667e82d6da0878.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/4a/c4af0cb9a557df98dc667e82d6da0878@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/4a/c4af0cb9a557df98dc667e82d6da0878@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 8.67,
+            "slug": "shaman-king-red-crimson",
+            "status": "finished",
+            "title": "Shaman King: Red Crimson",
+            "type": "manga",
+            "url": "/title/ll3-shaman-king-red-crimson",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1757151387,
+            "content_rating": "safe",
+            "id": "m2v",
+            "latest_chapter": 18,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/2e/42e9c4ede949558d0db46fae31ae7e71.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/2e/42e9c4ede949558d0db46fae31ae7e71@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/2e/42e9c4ede949558d0db46fae31ae7e71@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 8.67,
+            "slug": "shaman-king-marcos",
+            "status": "finished",
+            "title": "Shaman King: Marcos",
+            "type": "manga",
+            "url": "/title/m2v-shaman-king-marcos",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1670678872,
+            "content_rating": "safe",
+            "id": "n3k",
+            "latest_chapter": 29,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/9/62/962d10404bc1e3c9436530f2e6c1d240.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/9/62/962d10404bc1e3c9436530f2e6c1d240@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/9/62/962d10404bc1e3c9436530f2e6c1d240@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9.5,
+            "slug": "shaman-king-flowers",
+            "status": "finished",
+            "title": "Shaman King: Flowers",
+            "type": "manga",
+            "url": "/title/n3k-shaman-king-flowers",
+            "year": 2012
+          },
+          {
+            "chapter_updated_at": 1670719339,
+            "content_rating": "safe",
+            "id": "oj4",
+            "latest_chapter": 12,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/d4/ad4ecd2488ed032e6e7fe655370e4f85.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/d4/ad4ecd2488ed032e6e7fe655370e4f85@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/d4/ad4ecd2488ed032e6e7fe655370e4f85@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9,
+            "slug": "shaman-king-zero",
+            "status": "finished",
+            "title": "Shaman King: Zero",
+            "type": "manga",
+            "url": "/title/oj4-shaman-king-zero",
+            "year": 2011
+          },
+          {
+            "chapter_updated_at": 1767930289,
+            "content_rating": "safe",
+            "id": "pr4",
+            "latest_chapter": 68,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/9/a9/9a959da901049f15e6bc3b49b9d851da.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/9/a9/9a959da901049f15e6bc3b49b9d851da@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/9/a9/9a959da901049f15e6bc3b49b9d851da@100.webp"
+            },
+            "rank": 9390,
+            "rated_avg": 10,
+            "slug": "shaman-king-the-super-star",
+            "status": "finished",
+            "title": "Shaman King: The Super Star",
+            "type": "manga",
+            "url": "/title/pr4-shaman-king-the-super-star",
+            "year": 2018
+          }
+        ],
+        "meta": {
+          "has_more": true,
+          "limit": 30,
+          "page": 1
+        }
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-25T22:13:41.061Z"
+}

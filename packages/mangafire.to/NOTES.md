@@ -118,7 +118,7 @@ source gives the same refs, character for character.
   its votes (`rating: { average, count }`), follows and rank. It doesn't give a title's view counts, and its list
   entries give no tags or people.
 - **Lists** are the site's orders: latest (chapter updated), popular (30 days), popular this week, of all time,
-  trending, new (added). 30 titles a part, as the site's own pages ask: a part's details are then 30 requests.
+  trending, new (added; turned round, `order[created_at]=asc`, for the oldest first, 2026-12-26). 30 titles a part, as the site's own pages ask: a part's details are then 30 requests.
 - **Search** finds by words, by genre, format, theme and demographic (by the ids above), by the site's own tags and
   by a person (an author for `story`, an artist for `art`), each name looked up by `/tags?keyword=` (one request,
   kept an hour), and by a language. A name the site doesn't have finds nothing. With no words, relevance is the

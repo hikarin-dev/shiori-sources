@@ -101,7 +101,13 @@ Points:
   the search reads the page. `options.json` lists what the site offers ([package.md](package.md)):
   each order and filter by its name there, with the manifest's id for it or why it's left out.
   - **An order that isn't one is left out** (`Random`: titles by chance, whose parts don't move on). An order the site's own page has both ways is
-    owed both ways. One that is only typed, or reached by a link to the last page, is owed turned round for the newest first alone (`oldest`).
+    owed both ways. One that is only typed, or reached by a link to the last page, is owed turned round for the newest first alone (`oldest`):
+    `fromEnd` reads a paged list from its last page back. The first part costs two requests and may be a short one. Where the last page can't be asked for,
+    `options.json` leaves "Oldest" out with what showed it.
+  - **What is one thing has one id.** A list and an order that give the same have the same id and name; two that differ (popular now, and the most
+    favourited of all time) have two.
+  - **A tag typed to be left out is left out of every kind of tag** the site's search names by a prefix (`-tag: -parody: -group:`), never of people; one typed
+    with its kind (`parody:x`) of that kind alone (`leftOut`).
   - **What the search box understands counts** (`words`): a word left out, an uploader, a field by its name. Most sites
     have a help page for it. What a person would look for a control for is a filter: leaving tags out is a filter of the
     kind `words` (`exclude`). Where the site has 200 tags or fewer they are options to tick, all in the filter `tags`, a group for

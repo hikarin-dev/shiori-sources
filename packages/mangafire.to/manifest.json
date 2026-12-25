@@ -211,6 +211,10 @@
       },
       "new",
       {
+        "id": "oldest",
+        "name": "Oldest"
+      },
+      {
         "id": "rated",
         "name": "Highest rated"
       },

@@ -1,0 +1,22 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "people": [
+        {
+          "name": "Merryweather",
+          "role": "story"
+        }
+      ]
+    }
+  ],
+  "proves": [
+    "S3.5"
+  ],
+  "asks": [
+    "get-hentainexus-com-faa81773"
+  ],
+  "gives": "search-author.answer.json"
+}

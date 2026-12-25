@@ -75,12 +75,17 @@
       "parody"
     ],
     "people": [
-      "art"
+      "art",
+      "story"
     ],
     "sorts": [
       "latest",
       {
-        "id": "popular",
+        "id": "oldest",
+        "name": "Oldest"
+      },
+      {
+        "id": "favourites",
         "name": "Most favourited"
       }
     ]
@@ -110,12 +115,13 @@
     {
       "id": "favourites",
       "name": "Favourites",
-      "kind": "number",
+      "kind": "range",
       "on": [
         "latest",
         "favourites",
         "search"
-      ]
+      ],
+      "of": "number"
     }
   ],
   "layout": [
@@ -151,6 +157,7 @@
     "cover",
     "people",
     "tags",
+    "category",
     "posted",
     "counts.pages",
     "thumbs",

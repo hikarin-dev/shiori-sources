@@ -1,0 +1,541 @@
+{
+  "items": [
+    {
+      "ref": "dkw",
+      "title": "One Piece",
+      "cover": "https://s.mfcdn.nl/images/poster/1/69/169ec28da56827dee7912155a336cf21@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 1997
+      },
+      "counts": {
+        "chapters": 1202
+      },
+      "stats": {
+        "score": 9.69,
+        "rank": 2
+      }
+    },
+    {
+      "ref": "gl3",
+      "title": "Gun Clover",
+      "cover": "https://s.mfcdn.nl/images/poster/b/76/b766c9c58fa29e4c7d1697cbe4377f45@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2012
+      },
+      "counts": {
+        "chapters": 60
+      },
+      "stats": {
+        "score": 7.17,
+        "rank": 7526
+      }
+    },
+    {
+      "ref": "emv",
+      "title": "TORIKO",
+      "cover": "https://s.mfcdn.nl/images/poster/f/b9/fb9cc6e9186e1498eb942fade04a7810@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2008
+      },
+      "counts": {
+        "chapters": 396
+      },
+      "stats": {
+        "score": 9.5,
+        "rank": 451
+      }
+    },
+    {
+      "ref": "dnk",
+      "title": "To Love Ru",
+      "cover": "https://s.mfcdn.nl/images/poster/2/48/2489b4695cdd8bb58b0aec359cd9eeac@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2006
+      },
+      "counts": {
+        "chapters": 162
+      },
+      "stats": {
+        "score": 8.73,
+        "rank": 2100
+      }
+    },
+    {
+      "ref": "go4",
+      "title": "To Love Ru Darkness",
+      "cover": "https://s.mfcdn.nl/images/poster/5/14/514a1ca30113b50f881ecc539feaf974@300.webp",
+      "category": "manga",
+      "rating": "erotica",
+      "status": "completed",
+      "years": {
+        "start": 2010
+      },
+      "counts": {
+        "chapters": 77
+      },
+      "stats": {
+        "score": 9.11,
+        "rank": 2038
+      }
+    },
+    {
+      "ref": "ep4",
+      "title": "One Piece: Boichi Covers Zolo vs. Mihawk",
+      "cover": "https://s.mfcdn.nl/images/poster/1/28/12813d188f18bd142fe37ff8fceca02e@300.webp",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "counts": {
+        "chapters": 1
+      },
+      "stats": {
+        "score": 9,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "dqv",
+      "title": "One Piece: Naoshi Komi Covers Vivi's Adventure",
+      "cover": "https://s.mfcdn.nl/images/poster/b/0a/b0a3fd67397f61575352d5beeec00f35@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "counts": {
+        "chapters": 1
+      },
+      "stats": {
+        "score": 7.37,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "gry",
+      "title": "The Seven Deadly Sins",
+      "cover": "https://s.mfcdn.nl/images/poster/1/20/120e98a7642e36496a6fccf3420ae56e@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2012
+      },
+      "counts": {
+        "chapters": 346
+      },
+      "stats": {
+        "score": 8.59,
+        "rank": 578
+      }
+    },
+    {
+      "ref": "ev2",
+      "title": "The Promised Neverland",
+      "cover": "https://s.mfcdn.nl/images/poster/2/ca/2ca5ca286c5cd3b264abcd6162bff047@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2016
+      },
+      "counts": {
+        "chapters": 185
+      },
+      "stats": {
+        "score": 9.1,
+        "rank": 428
+      }
+    },
+    {
+      "ref": "dwk",
+      "title": "Doraemon's Long Tales",
+      "cover": "https://s.mfcdn.nl/images/poster/0/57/057104e3fff5562e2deb315e969168fa@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 1983
+      },
+      "counts": {
+        "chapters": 128
+      },
+      "stats": {
+        "score": 10,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "gxz",
+      "title": "Summertime Rendering 2026: The Room that Dreams of Murder",
+      "cover": "https://s.mfcdn.nl/images/poster/4/c8/4c8909787d64c86d586360d33640d95d@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2022
+      },
+      "counts": {
+        "chapters": 2
+      },
+      "stats": {
+        "score": 9,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "ey0",
+      "title": "Summertime Rendering",
+      "cover": "https://s.mfcdn.nl/images/poster/4/cf/4cf3fd55632b96d07003c12194a1dfa1@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2017
+      },
+      "counts": {
+        "chapters": 139
+      },
+      "stats": {
+        "score": 9.35,
+        "rank": 3511
+      }
+    },
+    {
+      "ref": "dz3",
+      "title": "Genshin Impact Comic Anthology (DNA Media Comics)",
+      "cover": "https://s.mfcdn.nl/images/poster/7/ef/7efbacbc1c5981cd3af01b5328ffd6cf@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2021
+      },
+      "counts": {
+        "chapters": 16
+      },
+      "stats": {
+        "score": 9,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "g07",
+      "title": "Toriko",
+      "cover": "https://s.mfcdn.nl/images/poster/7/0a/70a65173122135a488cbcf51c46bf687@300.webp",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2002
+      },
+      "counts": {
+        "chapters": 1
+      },
+      "stats": {
+        "score": 7.75,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "e1x",
+      "title": "One Piece x Toriko: Taste of the Devil Fruit",
+      "cover": "https://s.mfcdn.nl/images/poster/5/d6/5d69b1eae7445dc57b345acdbe4733c5@300.webp",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2011
+      },
+      "counts": {
+        "chapters": 1
+      },
+      "stats": {
+        "score": 9,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "d25",
+      "title": "Overlord",
+      "cover": "https://s.mfcdn.nl/images/poster/8/9d/89d4357407fbfbeefdfc49d81afc1cf2@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2014
+      },
+      "counts": {
+        "chapters": 78
+      },
+      "stats": {
+        "score": 9.26,
+        "rank": 2157
+      }
+    },
+    {
+      "ref": "g36",
+      "title": "Billion Dogs",
+      "cover": "https://s.mfcdn.nl/images/poster/0/50/0507a03c9814ab783436a3d7e9b7c786@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2013
+      },
+      "counts": {
+        "chapters": 70
+      },
+      "stats": {
+        "score": 7.67,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "e4o",
+      "title": "Black Cat",
+      "cover": "https://s.mfcdn.nl/images/poster/d/98/d98605c5bd9d7f08503f3da92cd2d3a7@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2000
+      },
+      "counts": {
+        "chapters": 185
+      },
+      "stats": {
+        "score": 9.5,
+        "rank": 6449
+      }
+    },
+    {
+      "ref": "d5q",
+      "title": "InuYasha",
+      "cover": "https://s.mfcdn.nl/images/poster/6/84/684a4d4fbc0150b610fd77b3fc3b254d@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 1996
+      },
+      "counts": {
+        "chapters": 559
+      },
+      "stats": {
+        "score": 9.89,
+        "rank": 1050
+      }
+    },
+    {
+      "ref": "g6p",
+      "title": "Shaman King",
+      "cover": "https://s.mfcdn.nl/images/poster/0/99/0997af753d7116235250f1c81828827b@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 1998
+      },
+      "counts": {
+        "chapters": 3002
+      },
+      "stats": {
+        "score": 7.6,
+        "rank": 2177
+      }
+    },
+    {
+      "ref": "e76",
+      "title": "Rito and Sayaka's After School",
+      "cover": "https://s.mfcdn.nl/images/poster/5/c3/5c311f26529ef507211c6ce96f731064@300.webp",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "counts": {
+        "chapters": 2
+      },
+      "stats": {
+        "score": 10,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "d8o",
+      "title": "To LOVE-Ru Darkness: Bangai-hen",
+      "cover": "https://s.mfcdn.nl/images/poster/e/3f/e3f57b0aab9f9a573a359b20d2828d12@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "counts": {
+        "chapters": 1
+      },
+      "stats": {
+        "score": 10,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "g98",
+      "title": "GTO: 14 Days in Shonan",
+      "cover": "https://s.mfcdn.nl/images/poster/b/7b/b7b12c6fb51048c4da554234a68e68e3@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2009
+      },
+      "counts": {
+        "chapters": 83
+      },
+      "stats": {
+        "score": 8.5,
+        "rank": 8996
+      }
+    },
+    {
+      "ref": "jvn",
+      "title": "Goblin Slayer: Brand New Day",
+      "cover": "https://s.mfcdn.nl/images/poster/2/d4/2d4e7a016b6a98d63b786f4d90f51843@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "counts": {
+        "chapters": 10
+      },
+      "stats": {
+        "score": 8.67,
+        "rank": 9084
+      }
+    },
+    {
+      "ref": "kww",
+      "title": "Goblin Slayer",
+      "cover": "https://s.mfcdn.nl/images/poster/4/d4/4d4f2de35695f293b3b55e43952932d6@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2016
+      },
+      "counts": {
+        "chapters": 114
+      },
+      "stats": {
+        "score": 9.42,
+        "rank": 295
+      }
+    },
+    {
+      "ref": "ll3",
+      "title": "Shaman King: Red Crimson",
+      "cover": "https://s.mfcdn.nl/images/poster/c/4a/c4af0cb9a557df98dc667e82d6da0878@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "counts": {
+        "chapters": 16
+      },
+      "stats": {
+        "score": 8.67,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "m2v",
+      "title": "Shaman King: Marcos",
+      "cover": "https://s.mfcdn.nl/images/poster/4/2e/42e9c4ede949558d0db46fae31ae7e71@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2020
+      },
+      "counts": {
+        "chapters": 18
+      },
+      "stats": {
+        "score": 8.67,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "n3k",
+      "title": "Shaman King: Flowers",
+      "cover": "https://s.mfcdn.nl/images/poster/9/62/962d10404bc1e3c9436530f2e6c1d240@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2012
+      },
+      "counts": {
+        "chapters": 29
+      },
+      "stats": {
+        "score": 9.5,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "oj4",
+      "title": "Shaman King: Zero",
+      "cover": "https://s.mfcdn.nl/images/poster/a/d4/ad4ecd2488ed032e6e7fe655370e4f85@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2011
+      },
+      "counts": {
+        "chapters": 12
+      },
+      "stats": {
+        "score": 9,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "pr4",
+      "title": "Shaman King: The Super Star",
+      "cover": "https://s.mfcdn.nl/images/poster/9/a9/9a959da901049f15e6bc3b49b9d851da@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "counts": {
+        "chapters": 68
+      },
+      "stats": {
+        "score": 10,
+        "rank": 9390
+      }
+    }
+  ],
+  "next": 2
+}

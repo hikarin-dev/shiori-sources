@@ -65,6 +65,11 @@ test('S1.17 the icon is asked for as the app asks: a picture, at that address, w
   assert.match((await iconFault(at, site(302, '', { location: '/other.png' })))!, /answers 302, a redirect/);
   assert.match((await iconFault(at, site(403, 'no')))!, /answers 403$/);
   assert.match((await iconFault(at, site(200, `<svg>${' '.repeat(200_000)}`)))!, /over 128 KB/);
+  let tries = 0;
+  const drops = (times: number) => (async (...args: Parameters<typeof fetch>) => { if (tries++ < times) throw new Error('fetch failed'); return site(200, '<svg xmlns="http://www.w3.org/2000/svg"/>')(...args); }) as typeof fetch;
+  assert.equal(await iconFault(at, drops(1)), null, 'a connection that dropped is tried once more');
+  tries = 0;
+  assert.match((await iconFault(at, drops(2)))!, /didn't come: fetch failed/);
 });
 
 test('S10.2 a family\'s case runs signed in on a site that shows nothing signed out, but one that proves the site says so', () => {

@@ -65,6 +65,9 @@ words on it, its label or its title, in turn: a menu, then the way of reading in
 (`gives`). A control with no words on it is named by its element's id (`#menu`). At least one is a page of the reader for each way it shows pages, and one a list. A list's case is written by hand first, with its
 `keep`: a snapshot holds at most 12 of what each selector keeps, so fewer cards than the site's page is no fault.
 
+A page is opened signed out, as a visitor sees it, but for a case with `"signedIn": true` (what an account alone is shown) and every page of a site
+that shows nothing without a sign-in (`auth.unlocks` has `all`).
+
 A case with `list`, a list of the manifest by its id, is the site's own page of that list: `live` opens it and holds what the
 source answers against what `capture.ts` lists there, in the same run (S3.1). Each list the search has no order for has one.
 A case with `"nothing": true` is a page that is no list and no reader (a title's own page), kept to show that nothing is seen on it.

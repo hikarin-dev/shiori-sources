@@ -1,0 +1,13 @@
+{
+  "call": "item",
+  "args": [
+    "5802"
+  ],
+  "proves": [
+    "S2.13"
+  ],
+  "asks": [
+    "get-hentainexus-com-view-5802-9869db44"
+  ],
+  "gives": "item-cg-set.answer.json"
+}

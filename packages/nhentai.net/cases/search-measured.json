@@ -9,7 +9,10 @@
           "from": 20,
           "to": 30
         },
-        "favourites": 1000
+        "favourites": {
+          "from": 1000,
+          "to": 1010
+        }
       }
     }
   ],
@@ -17,7 +20,7 @@
     "S3.4"
   ],
   "asks": [
-    "get-nhentai-net-api-v2-search-5f4cdb5e"
+    "get-nhentai-net-api-v2-search-bef7f362"
   ],
   "gives": "search-measured.answer.json"
 }

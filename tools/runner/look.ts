@@ -3,11 +3,11 @@
 // something else in their place.) The script that reads it runs in a world of its own, as a host puts it there, once the page has loaded, and is
 // asked until it says the same twice, or LONGEST has passed. What a case presses first (`press`) is pressed as a person
 // would, and what the site then keeps of it in the page's storage and its cookies is put back after, so the next page opens as before. Each page counts as one request of the build's budget, whatever it
-// loads. (Where the browser host asks the site, `browser`, it opens the page and counts it.)
+// loads. It is opened signed out, but for a case that says `signedIn` and a site that shows nothing without a sign-in. (Where the browser host asks the site, `browser`, it opens the page and counts it.)
 import type { BrowserWindow, Session } from 'electron';
 import { budget, spend, spent } from '../store.ts';
 import type { BrowserHost } from './browser.ts';
-import type { PageSeen } from '../replay/shapes.ts';
+import type { PageCase, PageSeen } from '../replay/shapes.ts';
 import type { Job, Result } from './shapes.ts';
 
 const LONGEST = 25_000, AGAIN = 700, BETWEEN = 2000, FETCHES = 3000;   // (FETCHES: what the page is given to fetch what the last press asked for)
@@ -25,7 +25,7 @@ async function cookiesOf(session: Session, url: string): Promise<() => Promise<v
   };
 }
 
-export async function look(job: Job, session: Session, Window: typeof BrowserWindow, browser: BrowserHost | null = null): Promise<Partial<Result>> {
+export async function look(job: Job, session: Session, Window: typeof BrowserWindow, browser: BrowserHost | null = null, sign: (c: PageCase) => Promise<void> = async () => {}): Promise<Partial<Result>> {
   const { pages, script, picture } = job.looks!;
   const looked: NonNullable<Result['looked']> = [];
   const wait = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -63,6 +63,7 @@ export async function look(job: Job, session: Session, Window: typeof BrowserWin
   for (const [i, c] of pages.entries()) {
     if (spent(job.recordings) >= budget(job.recordings)) return { looked, failed: `the budget of ${budget(job.recordings)} live requests is spent: only the owner raises it` };
     if (i) await wait(BETWEEN);
+    await sign(c);
     if (browser) { await browser.look(c.address, (run, shot) => read(c, run, () => '', shot)); continue; }
     spend(job.recordings);
     const win = new Window({ show: false, width: 1280, height: 1600, webPreferences: { session, sandbox: true, contextIsolation: true, backgroundThrottling: false } });

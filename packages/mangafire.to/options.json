@@ -15,7 +15,8 @@
     "Most viewed (30 days)": "popular",
     "Most viewed (all time)": "popular-all",
     "Most followed": "followed",
-    "Rank": "rank"
+    "Rank": "rank",
+    "Recently added, turned round (`order[created_at]=asc`)": "oldest"
   },
   "filters": {
     "Content rating": "rating",

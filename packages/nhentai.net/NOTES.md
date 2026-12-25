@@ -112,7 +112,8 @@ owner's), the tags' names 15, the profile 45.
   and any list with a filter chosen are the search in that order. Filters are terms of the same search: a language
   (`language:english`), a category (`category:manga`: the site has three, `/tags/category` says, and the names of the
   others its galleries once had find nothing, 2026-12-25), the least and the most pages (`pages:>=50`), the
-  least favourites, when it was posted, and tags left out (`-tag:"…"`, comma-separated). The search counts a date back from now (`uploaded:<=240h`)
+  least and the most favourites (`favorites:>=1000 favorites:<=1010`, both taken, 2026-12-26), when it was posted, and tags left out (comma-separated: under `-tag:`,
+  `-parody:`, `-character:` and `-group:`, or the one typed before it). Oldest first is the search by date from its last page back (`num_pages`; page 26,754 answers, 2026-12-26). The search counts a date back from now (`uploaded:<=240h`)
   and reads any number over 5000 as 5000 (`favorites:>=20000` finds what `>=5000` does; an age of more hours is asked in days), 2026-12-25. A gallery the person's blacklist hides (`blacklisted`, with a key) is
   left out of a part.
 - **Category and rating.** The category is the site's category tag (`artistcg` is `artist cg`, `asianporn`

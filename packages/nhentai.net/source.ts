@@ -2,7 +2,7 @@
 // gallery's whole data (pages included), the servers pictures are on (`/config`), and, with a person's API key,
 // a gallery as one file.
 import {
-  CATEGORIES, category, compact, daysIn, defineSource, fail, languageCode, listIn, mergePeople, people, rangeIn,
+  CATEGORIES, category, compact, daysIn, defineSource, fail, fromEnd, languageCode, leftOut, mergePeople, people, rangeIn,
   seconds, tag, text, type Derived, type How, type Item, type Json, type Page, type Part, type PictureAnswer, type Read,
   type Tag,
 } from '../../lib/index.ts';
@@ -33,7 +33,7 @@ const LOOKUPS_A_PART = 3;
 const NAMES_KEPT = 1000;
 // The orders a list or a search is asked in, by the manifest's lists and sorts: the site's `sort` values.
 const SORTS: Record<string, string> = {
-  latest: 'date', popular: 'popular-today', 'popular-week': 'popular-week', 'popular-month': 'popular-month', 'popular-all': 'popular',
+  latest: 'date', oldest: 'date', popular: 'popular-today', 'popular-week': 'popular-week', 'popular-month': 'popular-month', 'popular-all': 'popular',
 };
 // The site's language tags by their ids, as a list's items name them (`tag_ids`): its own, seen in its galleries.
 const TRANSLATED = 17249;
@@ -233,26 +233,28 @@ export default defineSource((h) => {
     }
     const word = how?.language ? LANGUAGE_WORDS[how.language] : undefined;
     if (word) terms.push(`language:${word}`);
-    const { language, category: kind, favourites: liked } = how?.filters ?? {}, pages = rangeIn(how, 'pages'), posted = daysIn(how, 'posted');
+    const { language, category: kind } = how?.filters ?? {}, pages = rangeIn(how, 'pages'), liked = rangeIn(how, 'favourites'), posted = daysIn(how, 'posted');
     if (typeof language === 'string' && LANGUAGES.includes(language)) terms.push(`language:${language}`);
     if (typeof kind === 'string' && CATEGORY_WORDS.includes(kind)) terms.push(`category:${kind}`);
     if (pages.from) terms.push(`pages:>=${pages.from}`);
     if (pages.to) terms.push(`pages:<=${pages.to}`);
-    if (liked) terms.push(`favorites:>=${liked}`);
+    if (liked.from) terms.push(`favorites:>=${liked.from}`);
+    if (liked.to) terms.push(`favorites:<=${liked.to}`);
     // (It counts a gallery's age back from now. The clock is taken to the hour, so the same search asks the same address for a while.)
     const now = Math.floor(Date.now() / HOUR) * HOUR, from = now - Date.parse(posted.from ?? ''), until = now - Date.parse(posted.to ?? '') - DAY;
     if (from > 0) terms.push(aged('<=', from));
     if (until > 0) terms.push(aged('>=', until));
-    for (const left of listIn(how, 'exclude').map((t) => t.replace(/"/g, '')).filter(Boolean)) terms.push(`-tag:"${left}"`);
+    for (const { space, name } of leftOut(how)) for (const ns of space ? [space] : Object.values(NAMESPACES)) terms.push(`-${ns}:"${name}"`);
     return terms;
   };
   // The site's search: its words as typed (the site's own syntax) and the terms chosen, in an order.
   const search = async (words: string, next: Json, how: How | undefined, sort: string): Promise<Part<Item>> => {
     // The site's search needs words; with none, every gallery (`pages:>0`, its documented syntax).
     const query = [text(words), ...termsOf(how)].filter(Boolean).join(' ') || 'pages:>0';
+    const read = async (page: number) => (await h.fetch(`${API}/search?${new URLSearchParams({ query, sort, page: String(page) })}`, { as: 'json' })).json;
+    if (how?.sort === 'oldest') return fromEnd(next, async (page) => { const got = await read(page); return { items: part(got, page).items, pages: isObj(got) ? num(got.num_pages) : undefined }; });
     const page = pageOf(next);
-    const url = `${API}/search?${new URLSearchParams({ query, sort, page: String(page) })}`;
-    return part((await h.fetch(url, { as: 'json' })).json, page);
+    return part(await read(page), page);
   };
 
   // The names of tags by their ids: those kept, and the rest asked for (`/tags/ids`), at most a part's worth.

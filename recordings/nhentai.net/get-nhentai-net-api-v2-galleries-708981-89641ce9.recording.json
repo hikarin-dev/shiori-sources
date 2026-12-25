@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://nhentai.net/api/v2/galleries/708981?include=related",
+    "headers": {
+      "user-agent": "<client>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://nhentai.net/api/v2/galleries/708981?include=related",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "39959"
+    },
+    "body": "get-nhentai-net-api-v2-galleries-708981-89641ce9.json"
+  },
+  "at": "2026-12-25T22:29:13.443Z"
+}

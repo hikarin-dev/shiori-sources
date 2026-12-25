@@ -145,6 +145,10 @@
     ],
     "sorts": [
       "latest",
+      {
+        "id": "oldest",
+        "name": "Oldest"
+      },
       "popular",
       {
         "id": "popular-week",
@@ -278,7 +282,7 @@
     {
       "id": "favourites",
       "name": "Favourites (5000 at most)",
-      "kind": "number",
+      "kind": "range",
       "on": [
         "latest",
         "popular",
@@ -287,7 +291,8 @@
         "popular-all",
         "search"
       ],
-      "max": 5000
+      "max": 5000,
+      "of": "number"
     }
   ],
   "layout": [

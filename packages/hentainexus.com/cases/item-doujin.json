@@ -1,0 +1,13 @@
+{
+  "call": "item",
+  "args": [
+    "10063"
+  ],
+  "proves": [
+    "S2.13"
+  ],
+  "asks": [
+    "get-hentainexus-com-view-10063-99936e7b"
+  ],
+  "gives": "item-doujin.answer.json"
+}

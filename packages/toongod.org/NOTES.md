@@ -27,6 +27,8 @@ Read from this source's recordings (`recordings/toongod.org`).
   (2026-12-10). So the source declares a page that earns a pass, and `needs` `check`.
   - It passes only where the page's own requests leave as the page sent them: with their `Referer` and `Origin` changed
     it never cleared (2026-12-24).
+- **Oldest first** is no order of the site's: its `new-manga` order is read from its last page (which the first links) back, each turned round. Two years at once
+  (`release[]=2022&release[]=2023`) are ignored, so the year is one (2026-12-26).
 - **Every list is the search page with no words.** It holds the same series in the same order as the site's own list pages
   (`/webtoon/?m_orderby=latest`, asked once to compare: 118 parts of 18 in both), and gives each one's other names, people,
   genres, status and year besides, but not its type (Manga, Manhwa, Manhua: the series' own page alone says it) nor how many

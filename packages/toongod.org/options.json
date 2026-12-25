@@ -9,7 +9,8 @@
     "Rating": "rated",
     "Trending": "trending",
     "Most Views": "popular",
-    "New": "new"
+    "New": "new",
+    "New, read from its last page": "oldest"
   },
   "filters": {
     "Genres": "tags",
@@ -111,7 +112,8 @@
     }
   },
   "single": {
-    "rating": "the site's own control is one of three (all, none, only), and the other two are what \"any\" asks"
+    "rating": "the site's own control is one of three (all, none, only), and the other two are what \"any\" asks",
+    "year": "`release[]=2022&release[]=2023` gives every title of the site, as if no year were asked (asked 2026-12-26)"
   },
   "words": {
     "-word": "typed",

@@ -1,1085 +1,1031 @@
 {
   "items": [
     {
-      "ref": "708768",
-      "title": "(C108) [Roubai-tei (atahuta)] Maou ga Arawareta! (AZKi) [English] [Digital]",
+      "ref": "706823",
+      "title": "[MANZAISUGAR]满载SUGAR 原创漫画；画师：#满载SUGAR #manzaisugar",
+      "cover": {
+        "path": "galleries/4412326/thumb.webp"
+      },
+      "language": "zh",
+      "counts": {
+        "pages": 24
+      },
+      "stats": {
+        "favourites": 1004
+      },
+      "extra": {
+        "tag_ids": [
+          779,
+          2937,
+          3551,
+          7155,
+          10314,
+          10476,
+          13720,
+          13989,
+          14138,
+          19561,
+          19899,
+          20905,
+          24201,
+          27553,
+          29963,
+          30555,
+          31044,
+          32538,
+          33172,
+          35762,
+          35972,
+          89056,
+          90671,
+          122908,
+          129668,
+          148726,
+          149345,
+          152978
+        ]
+      }
+    },
+    {
+      "ref": "704815",
+      "title": "(C108) [Gunyuu Kakkyo (Gunpuu)] Okurimono no Tsukaikata (Blue Archive)",
       "altTitles": [
         {
           "lang": "ja",
-          "text": "(C108) [狼狽亭 (atahuta)] 魔王があらわれた! (AZKi) [英訳] [DL版]"
+          "text": "(C108) [グンユウカッキョ (グンプウ)] 贈り物の使い方 (ブルーアーカイブ)"
         }
       ],
       "cover": {
-        "path": "galleries/4429248/thumb.jpg.webp"
+        "path": "galleries/4395273/thumb.webp"
+      },
+      "language": "ja",
+      "counts": {
+        "pages": 30
+      },
+      "stats": {
+        "favourites": 1006
+      },
+      "extra": {
+        "tag_ids": [
+          2937,
+          6346,
+          8368,
+          9162,
+          33172,
+          35762,
+          35763,
+          81774,
+          128408,
+          129668,
+          143975,
+          146011,
+          158225,
+          158263
+        ]
+      }
+    },
+    {
+      "ref": "702848",
+      "title": "[thomson] seito kaichou kanzaki rin wa seiyoku o jichou dekinai | 学生会长神崎凛无法忍耐性欲 (COMIC Anthurium 2026-12) [Chinese] [Digital]",
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "[thomson] 生徒会長神崎凛は性欲を自重できない (COMIC アンスリウム 2026年12月号) [中国翻訳] [DL版]"
+        }
+      ],
+      "cover": {
+        "path": "galleries/4376085/thumb.webp"
+      },
+      "language": "zh",
+      "counts": {
+        "pages": 30
+      },
+      "stats": {
+        "favourites": 1006
+      },
+      "extra": {
+        "tag_ids": [
+          2937,
+          7752,
+          8368,
+          10314,
+          13720,
+          17249,
+          24201,
+          29963,
+          33173,
+          35762,
+          35763,
+          156901
+        ]
+      }
+    },
+    {
+      "ref": "702816",
+      "title": "[Central Field (Paio)] Nishizumi-ryuu Settaidou | 西住流 待客之道 (Girls und Panzer) [Chinese] [Digital]",
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "[セントラルフィールド (ぱいお)] 西住流 接待道 (ガールズ＆パンツァー) [中国翻訳] [DL版]"
+        }
+      ],
+      "cover": {
+        "path": "galleries/4375824/thumb.webp"
+      },
+      "language": "zh",
+      "counts": {
+        "pages": 22
+      },
+      "stats": {
+        "favourites": 1005
+      },
+      "extra": {
+        "tag_ids": [
+          391,
+          1643,
+          2937,
+          8010,
+          13720,
+          14283,
+          17249,
+          29859,
+          29963,
+          33171,
+          33172,
+          35762,
+          130025,
+          137706,
+          137707,
+          138277
+        ]
+      }
+    },
+    {
+      "ref": "700641",
+      "title": "[Yuruyakatou] Josoukko Ninja ga Bunshin ni Kakomareta!",
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "[ゆるやか島] 女装っ子忍者が分身に囲まれた！"
+        }
+      ],
+      "cover": {
+        "path": "galleries/4361598/thumb.webp"
+      },
+      "language": "ja",
+      "counts": {
+        "pages": 25
+      },
+      "stats": {
+        "favourites": 1007
+      },
+      "extra": {
+        "tag_ids": [
+          5172,
+          6346,
+          8010,
+          14283,
+          15782,
+          21712,
+          23895,
+          24201,
+          29023,
+          31337,
+          33172,
+          90671,
+          110376,
+          113307,
+          130025
+        ]
+      }
+    },
+    {
+      "ref": "697344",
+      "title": "[Omoshiro Burger (Tokuda Shinnosuke)] poteMoMMy [Chinese] [Digital]",
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "[おもしろバーガー (徳田しんのすけ)] ポテマミー [中国翻訳] [DL版]"
+        }
+      ],
+      "cover": {
+        "path": "galleries/4329874/thumb.webp"
+      },
+      "language": "zh",
+      "counts": {
+        "pages": 29
+      },
+      "stats": {
+        "favourites": 1007
+      },
+      "extra": {
+        "tag_ids": [
+          2937,
+          10434,
+          16828,
+          17249,
+          19018,
+          21572,
+          24102,
+          25050,
+          26952,
+          27904,
+          29224,
+          29963,
+          30555,
+          32341,
+          33172,
+          81707,
+          90671,
+          144644,
+          145155,
+          149292
+        ]
+      }
+    },
+    {
+      "ref": "697176",
+      "title": "(C94) [4or5 Works (Chicago)] Nama de Mana! (Gegege no Kitarou) [English]",
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "(C94) [よんかごわーくす (シカプ)] なまでまな! (ゲゲゲの鬼太郎) [英訳]"
+        }
+      ],
+      "cover": {
+        "path": "galleries/4328411/thumb.webp"
       },
       "language": "en",
       "counts": {
         "pages": 26
       },
       "stats": {
-        "favourites": 1851
+        "favourites": 1009
       },
       "extra": {
         "tag_ids": [
-          2153,
-          2937,
+          683,
+          6704,
           12227,
-          14072,
-          15408,
-          16228,
+          13092,
+          13720,
           17249,
-          19475,
-          22370,
-          24201,
-          25614,
-          27112,
-          29859,
+          30555,
+          32341,
           33172,
-          35762,
-          35763,
-          81707,
-          85295,
-          88846,
-          104227,
-          104893,
-          105833,
-          106119,
-          127065,
-          131758,
-          144784
+          37103,
+          37104,
+          70096,
+          85288,
+          90080,
+          138277
         ]
       }
     },
     {
-      "ref": "708750",
-      "title": "(C107) [PoyoPoyoSky (Saeki Sora)] Where the Blossom Melts, the Dragon Slumbers | Hana wa Yu ni Toke, Ryuu wa Nemuru (Blue Archive) [English] [Literally Starving]",
+      "ref": "696846",
+      "title": "[Arujima] Shojo Kekkai no Kowashikata \"Zenpen\" [English] [Digital]",
       "altTitles": [
         {
           "lang": "ja",
-          "text": "(C107) [ぽよぽよスカイ (佐伯ソラ)] 華は湯に溶け、竜は眠る (ブルーアーカイブ) [英訳]"
+          "text": "[アルジマ] 処女結界の壊し方【前編】[英訳] [DL版]"
         }
       ],
       "cover": {
-        "path": "galleries/4428886/thumb.webp"
+        "path": "galleries/4326081/thumb.webp"
       },
       "language": "en",
       "counts": {
-        "pages": 24
+        "pages": 29
       },
       "stats": {
-        "favourites": 1797
+        "favourites": 1008
       },
       "extra": {
         "tag_ids": [
+          2937,
+          6900,
+          7550,
+          8050,
           12227,
+          14283,
+          15658,
+          17249,
+          20905,
+          21572,
+          27473,
+          27553,
+          31775,
+          33172,
+          90671,
+          130025,
+          151739
+        ]
+      }
+    },
+    {
+      "ref": "692495",
+      "title": "[Otokonoko de Asobou (Yuuki Konefu)] Kyou wa Teisoutai Hazusanai kara ne?",
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "[男の子で遊ぼう (遊亀こねふ)] 今日は貞操帯外さないからね?"
+        }
+      ],
+      "cover": {
+        "path": "galleries/4284595/thumb.webp"
+      },
+      "language": "ja",
+      "counts": {
+        "pages": 25
+      },
+      "stats": {
+        "favourites": 1000
+      },
+      "extra": {
+        "tag_ids": [
+          1643,
+          3455,
+          6346,
+          13640,
+          14971,
+          15782,
+          21712,
+          23895,
+          29023,
+          33172,
+          90671,
+          106119,
+          120989,
+          154024
+        ]
+      }
+    },
+    {
+      "ref": "691284",
+      "title": "[Kinomoto Anzu] Momoka no Omocha (Chiisai Hadaka ga Iin desho?) [Chinese] [欶澜汉化组] [Digital]",
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "[きのもと杏] ももかのおもちゃ (ちいさいハダカがいいんでしょ?) [中国翻訳] [DL版]"
+        }
+      ],
+      "cover": {
+        "path": "galleries/4273722/thumb.webp"
+      },
+      "language": "zh",
+      "counts": {
+        "pages": 30
+      },
+      "stats": {
+        "favourites": 1001
+      },
+      "extra": {
+        "tag_ids": [
+          7155,
+          8378,
+          9162,
+          10476,
+          13136,
+          15408,
+          17249,
+          17752,
+          19440,
+          20282,
+          28550,
+          29182,
+          29963,
+          32282,
+          33173,
+          35762,
+          35763,
+          73369,
+          85295,
+          140924,
+          147576
+        ]
+      }
+    },
+    {
+      "ref": "690096",
+      "title": "[Massan] 無表情クールJK水瀬さんに部室を使わせたら、代わりに何でもヤらせてくれた話【R版】(1) [Chinese] [山嵐个人汉化] [Digital]",
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "[Massan] 無表情クールJK水瀬さんに部室を使わせたら、代わりに何でもヤらせてくれた話【R版】(1) [中国翻訳] [DL版]"
+        }
+      ],
+      "cover": {
+        "path": "galleries/4263543/thumb.jpg.webp"
+      },
+      "language": "zh",
+      "counts": {
+        "pages": 27
+      },
+      "stats": {
+        "favourites": 1006
+      },
+      "extra": {
+        "tag_ids": [
+          2937,
+          10314,
           13720,
           17249,
-          19440,
+          21572,
+          24380,
+          29963,
+          33173,
+          35762,
+          81707,
+          134070
+        ]
+      }
+    },
+    {
+      "ref": "688482",
+      "title": "[Round table (Shiiki)] Kishiou no Himitsu Kouryuu III (Fate/Grand Order) [Digital]",
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "[Round table (シキ)] 騎士王の秘密交流III (Fate/Grand Order) [DL版]"
+        }
+      ],
+      "cover": {
+        "path": "galleries/4246563/thumb.webp"
+      },
+      "language": "ja",
+      "counts": {
+        "pages": 20
+      },
+      "stats": {
+        "favourites": 1004
+      },
+      "extra": {
+        "tag_ids": [
+          2937,
+          6346,
+          6817,
+          15348,
+          27697,
+          33172,
+          35605,
+          35763,
+          51810,
+          78285,
+          78288,
+          105833,
+          149197,
+          154548
+        ]
+      }
+    },
+    {
+      "ref": "684750",
+      "title": "[Ryuukakusan Nodoame (Gokubuto Mayuge)] To My Kokoro (Blue Archive) [Digital]",
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "[りゅうかくさんのどあめ (極太眉毛)] To My ココロ (ブルーアーカイブ) [DL版]"
+        }
+      ],
+      "cover": {
+        "path": "galleries/4215552/thumb.webp"
+      },
+      "language": "ja",
+      "counts": {
+        "pages": 21
+      },
+      "stats": {
+        "favourites": 1003
+      },
+      "extra": {
+        "tag_ids": [
+          2937,
+          6346,
+          17136,
+          25614,
           33172,
           35762,
           35763,
-          74474,
-          74475,
+          52255,
+          81707,
           106733,
           128408,
           143975,
           148500,
-          152150,
-          156157
+          168200
         ]
       }
     },
     {
-      "ref": "708716",
-      "title": "[Ginjou Maggots (Kurotama)] Choroi Kunoichi ni Shiborareru Hanashi 2 (Naruto) [Digital]",
+      "ref": "684225",
+      "title": "[Circle Tokomaya (Tokomaya Keita)] Name Emo 2 - Nonki ni Hirune Juu no JC Pri Chan Idol wa Chitsunai Dashi Shihoudai no Hokahoka Seishouri Onahole~ | 無套萌妙2 ~把沉迷午睡的無防備運動系美妙頻道J〇偶像當成性處理用人形飛〇杯肆意中出個爽~ (Kiratto Pri Chan) [Chinese] [種付大叔個人漢化] [Digital]",
       "altTitles": [
         {
           "lang": "ja",
-          "text": "[吟醸マゴッツ (くろたま)] チョロいくノ一に絞られる話 2 (NARUTO - ナルト-) [DL版]"
+          "text": "[サークルとこまや (とこまやけいた)] 生えも2 ~のんきに昼寝中のJ〇プ〇チャンアイドルは膣内出しし放題のほかほか性処理オ〇ホ~ (キラッとプリ☆チャン) [中国翻訳] [DL版]"
         }
       ],
       "cover": {
-        "path": "galleries/4428663/thumb.webp"
+        "path": "galleries/4211479/thumb.webp"
       },
-      "language": "ja",
+      "language": "zh",
+      "counts": {
+        "pages": 23
+      },
+      "stats": {
+        "favourites": 1010
+      },
+      "extra": {
+        "tag_ids": [
+          7684,
+          13720,
+          16533,
+          17249,
+          19440,
+          21572,
+          29963,
+          33172,
+          35762,
+          35763,
+          85295,
+          96797,
+          96798,
+          97246,
+          97247,
+          138277
+        ]
+      }
+    },
+    {
+      "ref": "684203",
+      "title": "[WastePaperMarket (Cuzukago)] Yobai Mama | 夜襲的媽媽 [Chinese]",
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "[WastePaperMarket (くずかご)] ヨバイママ [中国翻訳]"
+        }
+      ],
+      "cover": {
+        "path": "galleries/4211327/thumb.webp"
+      },
+      "language": "zh",
       "counts": {
         "pages": 28
       },
       "stats": {
-        "favourites": 1445
+        "favourites": 1002
       },
       "extra": {
         "tag_ids": [
           1207,
           2937,
-          6346,
-          7127,
-          7142,
-          9083,
-          13159,
-          13720,
-          13989,
-          14072,
-          14499,
-          15225,
-          20035,
-          21572,
-          23632,
-          26952,
+          6343,
+          15853,
+          17249,
+          20397,
+          22942,
           27473,
-          27956,
-          29859,
-          30555,
-          32996,
+          29963,
+          32341,
           33172,
           35762,
           35763,
-          73750,
-          140924
+          65028,
+          90671,
+          144644
         ]
       }
     },
     {
-      "ref": "708711",
-      "title": "[Horumon Curry (Tobimura)] Watashitachi no Tea Party ga Sukebe na Hazu Arimasen!! 2 | There’s No Way Our Tea Party President Is A Pervert!! 2 (Blue Archive) [English] [DeppoTL] [Digital]",
+      "ref": "684064",
+      "title": "[Execio] Saimin Shihai Whistle ~ Hitozuma Hen | 催眠支配哨子～人妻篇 [Chinese] [小羌寶個人漢化]",
       "altTitles": [
         {
           "lang": "ja",
-          "text": "[ほるもんカレー (鳶村)] 私たちの生徒会長がスケベなはずありません!! 2 (ブルーアーカイブ) [英訳] [DL版]"
+          "text": "[エクセシオ] 催眠支配ホイッスル～人妻編 [中国翻訳]"
         }
       ],
       "cover": {
-        "path": "galleries/4428491/thumb.webp"
+        "path": "galleries/4209612/thumb.webp"
       },
-      "language": "en",
+      "language": "zh",
       "counts": {
         "pages": 28
       },
       "stats": {
-        "favourites": 2228
+        "favourites": 1006
       },
       "extra": {
         "tag_ids": [
-          2153,
+          1207,
+          2937,
+          7142,
+          7995,
+          8010,
+          8378,
+          9083,
+          13989,
+          14072,
+          14971,
+          15094,
+          15785,
+          17249,
+          20120,
+          20617,
+          20905,
+          23632,
+          24102,
+          25614,
+          26953,
+          29963,
+          33172,
+          35763,
+          90671,
+          95404
+        ]
+      }
+    },
+    {
+      "ref": "683211",
+      "title": "[Yuzuponz (Ricker Kai)] Chou Tokkun 18-gou (Dragon Ball Z) [Digital]",
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "[ゆずぽん酢 (リッカー改)] 超特訓18号 (ドラゴンボールZ) [DL版]"
+        }
+      ],
+      "cover": {
+        "path": "galleries/4199733/thumb.webp"
+      },
+      "language": "ja",
+      "counts": {
+        "pages": 20
+      },
+      "stats": {
+        "favourites": 1009
+      },
+      "extra": {
+        "tag_ids": [
+          1824,
+          2937,
+          2956,
+          5310,
+          6346,
+          7256,
+          8010,
+          8485,
+          8653,
+          9083,
+          9828,
+          13720,
+          13989,
+          19479,
+          20905,
+          22862,
+          23216,
+          23556,
+          27473,
+          29859,
+          30473,
+          30555,
+          30895,
+          33172,
+          72095,
+          73750,
+          107705
+        ]
+      }
+    },
+    {
+      "ref": "681519",
+      "title": "[IRON GRIMOIRE (SAKULA)] Prisma☆Summer (Fate/Grand Order) [Chinese] [黑锅汉化组] [Digital]",
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "[IRON GRIMOIRE (SAKULA)] プリズマ☆サマー (Fate/Grand Order) [中国翻訳] [DL版]"
+        }
+      ],
+      "cover": {
+        "path": "galleries/4184924/thumb.webp"
+      },
+      "language": "zh",
+      "counts": {
+        "pages": 27
+      },
+      "stats": {
+        "favourites": 1007
+      },
+      "extra": {
+        "tag_ids": [
           3735,
+          4924,
+          8010,
+          13720,
+          13989,
+          15348,
+          15408,
+          15651,
+          15785,
+          17249,
+          17502,
+          19018,
+          19175,
+          19440,
+          20035,
+          29859,
+          29963,
+          33172,
+          35605,
+          35763,
+          49848,
+          51810,
+          81774,
+          85295,
+          88103,
+          107011,
+          132818,
+          132855,
+          140924,
+          158734
+        ]
+      }
+    },
+    {
+      "ref": "681108",
+      "title": "(C96) [NERCO (Koikawa Minoru)] Hon to Shokushu to Daitoshokan (Touhou Project) [English] [Kuraudo]",
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "(C96) [NERCO (恋河ミノル)] 本と触手と大図書館 (東方Project) [英訳]"
+        }
+      ],
+      "cover": {
+        "path": "galleries/4181450/thumb.webp"
+      },
+      "language": "en",
+      "counts": {
+        "pages": 23
+      },
+      "stats": {
+        "favourites": 1009
+      },
+      "extra": {
+        "tag_ids": [
+          1044,
+          2937,
+          10496,
           12227,
           17249,
+          18024,
+          24102,
+          24121,
+          24201,
+          31775,
+          33172,
+          35762,
+          122908
+        ]
+      }
+    },
+    {
+      "ref": "680627",
+      "title": "(C108) [Toughness Daikon (Okuma)] Maid Alter to Natsuyasumi (Fate/Grand Order) [Chinese] [B_Meow个人汉化]",
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "(C108) [タフネス大根 (奥馬)] メイドオルタと夏休み (Fate/Grand Order) [中国翻訳]"
+        }
+      ],
+      "cover": {
+        "path": "galleries/4177410/thumb.webp"
+      },
+      "language": "zh",
+      "counts": {
+        "pages": 29
+      },
+      "stats": {
+        "favourites": 1009
+      },
+      "extra": {
+        "tag_ids": [
+          190,
+          3735,
+          9803,
+          13720,
+          13989,
+          14283,
+          17249,
+          19175,
+          20035,
+          20905,
+          24201,
+          25601,
+          29859,
+          29963,
+          33172,
+          35605,
+          35762,
+          35763,
+          51810,
+          154184
+        ]
+      }
+    },
+    {
+      "ref": "679722",
+      "title": "(C108) [Moe Hime Rengou (xin, obiwan)] Carnival 44 Konyoku Jigoku 4 ~Nozokimi Kairai no Kanraku Saiban~ (Genshin Impact) [Chinese] [黎欧出资汉化]",
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "(C108) [萌姫連合 (Xin、obiwan)] カーニバル44-混浴地獄4 ～覗き見傀儡の陥落裁判～ (原神) [中国翻訳]"
+        }
+      ],
+      "cover": {
+        "path": "galleries/4170916/thumb.webp"
+      },
+      "language": "zh",
+      "counts": {
+        "pages": 22
+      },
+      "stats": {
+        "favourites": 1001
+      },
+      "extra": {
+        "tag_ids": [
+          2937,
+          15808,
+          17249,
+          17252,
+          17869,
+          20905,
+          24201,
+          29963,
+          33172,
+          123503,
+          159573,
+          161056
+        ]
+      }
+    },
+    {
+      "ref": "678296",
+      "title": "[Dragonstorm (Otogi Tetsurou)] Nandakanda Yasashii Kuro Gal Yankee Ryuuko-Chan [Chinese] [廉价汉化组] [Digital]",
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "[ドラゴンストーム (おとぎてつろう)] なんだかんだ優しい黒ギャルヤンキーリューコちゃん [中国翻訳] [DL版]"
+        }
+      ],
+      "cover": {
+        "path": "galleries/4158857/thumb.webp"
+      },
+      "language": "zh",
+      "counts": {
+        "pages": 28
+      },
+      "stats": {
+        "favourites": 1005
+      },
+      "extra": {
+        "tag_ids": [
+          1643,
+          2937,
+          7142,
+          8438,
+          9083,
+          13720,
+          13989,
+          14072,
+          15225,
+          17249,
+          19018,
+          20035,
+          20525,
+          23632,
+          25614,
+          29859,
+          29963,
+          30555,
+          31880,
           33172,
           35762,
           35763,
-          75011,
-          75012,
-          85288,
-          122908,
+          90671,
+          102000
+        ]
+      }
+    },
+    {
+      "ref": "676880",
+      "title": "[Toragoyashiki (Rityou)] Oshiete Sense (Blue Archive) [Digital]",
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "[虎小屋敷 (リチョウ)] おしえてせんせ♡ (ブルーアーカイブ) [DL版]"
+        }
+      ],
+      "cover": {
+        "path": "galleries/4146567/thumb.webp"
+      },
+      "language": "ja",
+      "counts": {
+        "pages": 28
+      },
+      "stats": {
+        "favourites": 1005
+      },
+      "extra": {
+        "tag_ids": [
+          2937,
+          6346,
+          25614,
+          25663,
+          33172,
+          35762,
+          35763,
+          50847,
+          53762,
+          81774,
           128408,
-          142706,
-          143975,
+          141244,
           148500
         ]
       }
     },
     {
-      "ref": "708625",
-      "title": "[Roubai-tei (atahuta)] Hatsujouki ni Tsuki, Gochuui Kudasai. (Shirakami Fubuki) [Digital]",
+      "ref": "676667",
+      "title": "[Kechinbo Gougasha]【Denreze Netora Re Houkoku】Denzi Kun Ga Idai Te Kure Nai Kara Uwaki Sekkusu Si Tyai Masi Ta",
       "altTitles": [
         {
           "lang": "ja",
-          "text": "[狼狽亭 (atahuta)] 発情期につき、ご注意ください。 (白上フブキ) [DL版]"
+          "text": "[けちんぼ恒河沙]【デンレゼ寝取られ報告】デンジ君が抱いてくれないから浮気セックスしちゃいました"
         }
       ],
       "cover": {
-        "path": "galleries/4427823/thumb.webp"
+        "path": "galleries/4144831/thumb.webp"
       },
       "language": "ja",
-      "counts": {
-        "pages": 22
-      },
-      "stats": {
-        "favourites": 1286
-      },
-      "extra": {
-        "tag_ids": [
-          2937,
-          6346,
-          13989,
-          19475,
-          22370,
-          24201,
-          31285,
-          33172,
-          35762,
-          35763,
-          81774,
-          104227,
-          104893,
-          124349,
-          127065,
-          141098
-        ]
-      }
-    },
-    {
-      "ref": "708621",
-      "title": "[Cute (Kamiya Tomoe)] Starting Over in Life Wasn't as Easy as I Thought [English] [MTL]",
-      "altTitles": [
-        {
-          "lang": "ja",
-          "text": "[Cute (神谷ともえ)] 人生やり直せると思ったらそんなに甘くなかった小編"
-        }
-      ],
-      "cover": {
-        "path": "galleries/4427808/thumb.webp"
-      },
-      "language": "en",
-      "counts": {
-        "pages": 26
-      },
-      "stats": {
-        "favourites": 1235
-      },
-      "extra": {
-        "tag_ids": [
-          12227,
-          13720,
-          17249,
-          20525,
-          24201,
-          26763,
-          27252,
-          33172,
-          35762,
-          35763,
-          138200,
-          138277
-        ]
-      }
-    },
-    {
-      "ref": "708574",
-      "title": "[Nagoyaka Jirou]_Ensho yo, Arigatou",
-      "cover": {
-        "path": "galleries/4427311/thumb.webp"
-      },
-      "language": "en",
       "counts": {
         "pages": 25
       },
       "stats": {
-        "favourites": 2440
+        "favourites": 1009
       },
       "extra": {
         "tag_ids": [
-          2937,
-          12227,
-          17249,
-          19175,
-          33172,
-          138277,
-          157360
-        ]
-      }
-    },
-    {
-      "ref": "708491",
-      "title": "(C108) [Mothman (henreader)] Sugu ni Nurechau Mayuri-chan wa Junior Idol ni Muiteinai! | Mayuri-chan Gets Wet So Easily, She’s Not Fit To Be a Junior Idol! [English]",
-      "altTitles": [
-        {
-          "lang": "ja",
-          "text": "(C108) [もすまん (へんりいだ)] すぐにぬれちゃうまゆりちゃんはジュニアアイドルに向いてない! [英訳]"
-        }
-      ],
-      "cover": {
-        "path": "galleries/4426631/thumb.webp"
-      },
-      "language": "en",
-      "counts": {
-        "pages": 21
-      },
-      "stats": {
-        "favourites": 4199
-      },
-      "extra": {
-        "tag_ids": [
-          3523,
-          3735,
-          7256,
-          12227,
-          12695,
-          17249,
-          19175,
-          19440,
-          26130,
-          27063,
-          27413,
-          33172,
-          35762,
-          90671
-        ]
-      }
-    },
-    {
-      "ref": "708443",
-      "title": "(C108) [Mothman (henreader)] Sugu ni Nurechau Mayuri-chan wa Junior Idol ni Muiteinai!",
-      "altTitles": [
-        {
-          "lang": "ja",
-          "text": "(C108) [もすまん (へんりいだ)] すぐにぬれちゃうまゆりちゃんはジュニアアイドルに向いてない!"
-        }
-      ],
-      "cover": {
-        "path": "galleries/4426110/thumb.webp"
-      },
-      "language": "ja",
-      "counts": {
-        "pages": 24
-      },
-      "stats": {
-        "favourites": 1104
-      },
-      "extra": {
-        "tag_ids": [
-          3523,
-          3735,
           6346,
-          7256,
-          12695,
-          19175,
-          19440,
-          26130,
-          27063,
-          27413,
-          33172,
-          35762,
-          90671
-        ]
-      }
-    },
-    {
-      "ref": "708409",
-      "title": "I Thought It was just going to be a date at home",
-      "cover": {
-        "path": "galleries/4425841/thumb.webp"
-      },
-      "language": "en",
-      "counts": {
-        "pages": 26
-      },
-      "stats": {
-        "favourites": 1904
-      },
-      "extra": {
-        "tag_ids": [
-          1590,
-          2937,
           8653,
-          12227,
-          19018,
-          23632,
-          29224,
-          30555,
-          32341,
-          33172,
-          35762,
-          78262,
-          89056,
-          140890,
-          140924,
-          146945
-        ]
-      }
-    },
-    {
-      "ref": "708325",
-      "title": "(C108) [Twilight Road (Tomo)] Sono Juusha wa Koi o Suru. | My Attendant Darling! (Blue Archive) [English] [Team Rabu2]",
-      "altTitles": [
-        {
-          "lang": "ja",
-          "text": "(C108) [Twilight Road (ともー)] その従者は恋をする。 (ブルーアーカイブ) [英訳]"
-        }
-      ],
-      "cover": {
-        "path": "galleries/4425461/thumb.webp"
-      },
-      "language": "en",
-      "counts": {
-        "pages": 23
-      },
-      "stats": {
-        "favourites": 1933
-      },
-      "extra": {
-        "tag_ids": [
-          3735,
-          12227,
-          13720,
-          17249,
-          19175,
-          19440,
-          24201,
-          25744,
-          28811,
-          33172,
-          35762,
-          35763,
-          49710,
-          122908,
-          128408,
-          143975,
-          148500,
-          161865
-        ]
-      }
-    },
-    {
-      "ref": "708324",
-      "title": "[Mimimi Misaki] Tsurupeta na Hina-chan to Tsugou Yoku Ecchi suru Hanashi [English] [TSHH]",
-      "altTitles": [
-        {
-          "lang": "ja",
-          "text": "[みみみ岬] つるぺたなヒナちゃんと都合良くエッチする話 [英訳]"
-        }
-      ],
-      "cover": {
-        "path": "galleries/4425454/thumb.webp"
-      },
-      "language": "en",
-      "counts": {
-        "pages": 21
-      },
-      "stats": {
-        "favourites": 4006
-      },
-      "extra": {
-        "tag_ids": [
-          12227,
-          13720,
-          17249,
-          19440,
-          29859,
-          33172,
-          35762,
-          35763,
-          85295,
-          90671,
-          161638
-        ]
-      }
-    },
-    {
-      "ref": "708321",
-      "title": "[Rev3 (Monchan rev3)] Tsuyameku Hana-Bana Kadenokouji Yukari Hen | Beautiful, Alluring Flowers: Chapter Kadenokouji Yukari (Blue Archive) [English] [mysterymeat3] [Digital]",
-      "altTitles": [
-        {
-          "lang": "ja",
-          "text": "[Rev3 (もんちゃんrev3)] 艶めく華花 勘解由小路ユカリ編 (ブルーアーカイブ) [英訳] [DL版]"
-        }
-      ],
-      "cover": {
-        "path": "galleries/4425430/thumb.webp"
-      },
-      "language": "en",
-      "counts": {
-        "pages": 23
-      },
-      "stats": {
-        "favourites": 1241
-      },
-      "extra": {
-        "tag_ids": [
-          2937,
-          12227,
-          17249,
-          33172,
-          35762,
-          35763,
-          74058,
-          74059,
-          92409,
-          122908,
-          128408,
-          143975,
-          148500,
-          150771
-        ]
-      }
-    },
-    {
-      "ref": "708304",
-      "title": "[Boole] Glamor Furyou Joshi ni Ijimerareta ga Doukyo Suru Koto ni Shita 3 [English AI Assisted Translation]",
-      "cover": {
-        "path": "galleries/4425343/thumb.webp"
-      },
-      "language": "en",
-      "counts": {
-        "pages": 28
-      },
-      "stats": {
-        "favourites": 2390
-      },
-      "extra": {
-        "tag_ids": [
-          1033,
-          1590,
-          1643,
-          2937,
-          6817,
-          8693,
-          9083,
           9260,
-          12227,
           13720,
-          13989,
-          14072,
-          15408,
-          17249,
-          20035,
-          25050,
-          30555,
-          33172,
-          35762,
-          35763,
-          90671,
-          138277,
-          141792
-        ]
-      }
-    },
-    {
-      "ref": "708259",
-      "title": "[Osakana Milk Tea (Takahashi Sakana)] Ani wa Kyou Kara Futanari Imouto no Nama Onaho desu [English] [Digital]",
-      "altTitles": [
-        {
-          "lang": "ja",
-          "text": "[おさかなミルクティー (高橋さか奈)] 兄は今日からふたなり妹の生オナホです♡ [英訳] [DL版]"
-        }
-      ],
-      "cover": {
-        "path": "galleries/4425047/thumb.webp"
-      },
-      "language": "en",
-      "counts": {
-        "pages": 24
-      },
-      "stats": {
-        "favourites": 1104
-      },
-      "extra": {
-        "tag_ids": [
-          779,
-          10476,
-          12227,
-          14283,
-          15408,
-          17249,
           19440,
-          22942,
-          28031,
-          30555,
-          32282,
-          33172,
-          35763,
-          35968,
-          90671,
-          130025,
-          140924,
-          148726,
-          160141,
-          160142
-        ]
-      }
-    },
-    {
-      "ref": "708258",
-      "title": "[Ashi no Ura (Mototada)] The Skilled Coach’s Big-Cock Sex Lessons – Miyashita Sana chapter [English] [Gagak_Ireng] [Digital]",
-      "altTitles": [
-        {
-          "lang": "ja",
-          "text": "[足の裏(もとただ)] 敏腕コーチのデカマラ性指導 宮下紗奈編 [英訳] [DL版]"
-        }
-      ],
-      "cover": {
-        "path": "galleries/4425045/thumb.jpg.webp"
-      },
-      "language": "en",
-      "counts": {
-        "pages": 29
-      },
-      "stats": {
-        "favourites": 2311
-      },
-      "extra": {
-        "tag_ids": [
-          2937,
-          8378,
-          8653,
-          10314,
-          12227,
-          13515,
-          13720,
-          13989,
-          17249,
-          17531,
-          21572,
-          24201,
-          25614,
-          27384,
-          27473,
-          27553,
-          28800,
-          29013,
-          29182,
-          29224,
-          30555,
-          31880,
-          33172,
-          35763,
-          73750,
-          90671,
-          132870
-        ]
-      }
-    },
-    {
-      "ref": "708239",
-      "title": "[kusuribako] Saimin Appli Katte Mita | I Bought a Hypnosis App [English]",
-      "altTitles": [
-        {
-          "lang": "ja",
-          "text": "[くすりばこ] 催眠アプリ買ってみた [英訳]"
-        }
-      ],
-      "cover": {
-        "path": "galleries/4424798/thumb.webp"
-      },
-      "language": "en",
-      "counts": {
-        "pages": 20
-      },
-      "stats": {
-        "favourites": 3103
-      },
-      "extra": {
-        "tag_ids": [
-          6817,
-          12227,
-          13720,
-          17249,
-          19440,
-          20617,
-          27473,
           29859,
-          31687,
-          31880,
-          33172,
-          35762,
-          35763,
-          73750,
-          85288,
-          88804,
-          90671,
-          138277
-        ]
-      }
-    },
-    {
-      "ref": "708222",
-      "title": "[Locomocodon (Locos)] Joushikikaihen appli de tokubetsushidou! (Gakuen IDOLM@STER) [Digital][English][MTL][GoonGoonEdit]",
-      "cover": {
-        "path": "galleries/4424515/thumb.webp"
-      },
-      "language": "en",
-      "counts": {
-        "pages": 25
-      },
-      "stats": {
-        "favourites": 1904
-      },
-      "extra": {
-        "tag_ids": [
-          1033,
-          1643,
-          2937,
-          10314,
-          10794,
-          12227,
-          13720,
-          13989,
-          17249,
-          20035,
-          20617,
-          20925,
-          25766,
-          27063,
-          27553,
-          29013,
-          29224,
-          29859,
-          30555,
-          33172,
-          35762,
-          35763,
-          73750,
-          81129,
-          81130,
-          138277,
-          153734
-        ]
-      }
-    },
-    {
-      "ref": "708217",
-      "title": "[Yesman] Akogare no Seitokaichou wa Yankee no Chin-kobi Kanojo [English] [MTL] [Digital]",
-      "cover": {
-        "path": "galleries/4424405/thumb.webp"
-      },
-      "language": "en",
-      "counts": {
-        "pages": 29
-      },
-      "stats": {
-        "favourites": 3893
-      },
-      "extra": {
-        "tag_ids": [
-          1643,
-          2937,
-          7752,
-          8368,
-          8653,
-          9083,
-          10314,
-          12227,
-          13720,
-          13989,
-          14573,
-          15225,
-          17249,
-          19018,
-          19899,
-          20035,
-          20362,
-          20525,
-          23632,
-          24380,
-          25766,
-          28521,
-          30555,
-          33173,
-          35762,
-          35763,
-          129668,
-          138277,
-          141098,
-          154710
-        ]
-      }
-    },
-    {
-      "ref": "708214",
-      "title": "(C105) [ESSENTIA (Fujima Takuya)] Make Heroine demo Niowasetai! | Even a Losing Heroine Wants to Drop Hints! (Make Heroine ga Oosugiru!) [English]",
-      "altTitles": [
-        {
-          "lang": "ja",
-          "text": "(C105) [ESSENTIA (藤真拓哉)] 負けヒロインでも匂わせたい! (負けヒロインが多すぎる!) [英訳]"
-        }
-      ],
-      "cover": {
-        "path": "galleries/4424364/thumb.webp"
-      },
-      "language": "en",
-      "counts": {
-        "pages": 24
-      },
-      "stats": {
-        "favourites": 1538
-      },
-      "extra": {
-        "tag_ids": [
-          3613,
-          3735,
-          10314,
-          11432,
-          12227,
-          17249,
-          20905,
-          27378,
-          33172,
-          138277,
-          153778,
-          153779,
-          154121
-        ]
-      }
-    },
-    {
-      "ref": "708191",
-      "title": "(C94) [TRY&Hougen Futari Shakai (TRY Hougen)] Onanie dake nara Daijoubu? | It's Okay If It's Only Masturbation, Right? (Fate/Grand Order) [English] [Prismatic Studios] [Decensored]",
-      "altTitles": [
-        {
-          "lang": "ja",
-          "text": "(C94) [TRY&方言二人社会 (TRY方言)] オナニーだけなら大丈夫? (Fate/Grand Order) [英訳] [無修正]"
-        }
-      ],
-      "cover": {
-        "path": "galleries/4424278/thumb.webp"
-      },
-      "language": "en",
-      "counts": {
-        "pages": 30
-      },
-      "stats": {
-        "favourites": 3222
-      },
-      "extra": {
-        "tag_ids": [
-          683,
-          1643,
-          2937,
-          8693,
-          9162,
-          12227,
-          13720,
-          13989,
-          14072,
-          16828,
-          17249,
-          24201,
-          25614,
-          25822,
-          26130,
-          26953,
-          27060,
-          29859,
-          30555,
-          33172,
-          35605,
-          35762,
-          35763,
-          37331,
-          51810,
-          53612,
-          78989,
-          132818
-        ]
-      }
-    },
-    {
-      "ref": "708189",
-      "title": "(C106) [PLANT (Tsurui)] Uchi no Kodou (THE iDOLM@STER：Shiny Colors) [English]",
-      "altTitles": [
-        {
-          "lang": "ja",
-          "text": "(C106) [PLANT (鶴井)] ウチの鼓動 (アイドルマスターシャイニーカラーズ) [英訳]"
-        }
-      ],
-      "cover": {
-        "path": "galleries/4424230/thumb.jpg.webp"
-      },
-      "language": "en",
-      "counts": {
-        "pages": 30
-      },
-      "stats": {
-        "favourites": 2488
-      },
-      "extra": {
-        "tag_ids": [
-          1590,
-          1643,
-          2937,
-          3283,
-          7155,
-          9083,
-          10314,
-          10794,
-          12227,
-          13720,
-          13989,
-          14072,
-          15225,
-          16643,
-          16828,
-          17249,
-          19018,
-          20035,
-          20925,
-          25050,
-          25766,
-          26880,
-          30555,
-          31173,
-          33172,
-          35762,
-          35763,
-          105901,
-          129321,
-          138277,
-          141098,
-          145155
-        ]
-      }
-    },
-    {
-      "ref": "708188",
-      "title": "[Habakari Douro (Takaoka En)] Sei Yoru ni Kakotsukete Mesu Oni Bunny ga Shiboritotte kuru Ken ni Tsuite. | That Time When a Demon Bunny-Girl Used Christmas Eve as a Pretense to Milk Me Dry [English] [kinotranslations]",
-      "altTitles": [
-        {
-          "lang": "ja",
-          "text": "[はばかりどころ (高岡縁)] 性夜にかこつけてメスおにバニーが搾り取ってくる件について。 [英訳]"
-        }
-      ],
-      "cover": {
-        "path": "galleries/4424224/thumb.webp"
-      },
-      "language": "en",
-      "counts": {
-        "pages": 26
-      },
-      "stats": {
-        "favourites": 1136
-      },
-      "extra": {
-        "tag_ids": [
-          7372,
-          8368,
-          12227,
-          13720,
-          14280,
-          14283,
-          14573,
-          14971,
-          15782,
-          17249,
-          18328,
-          19592,
-          20035,
-          20074,
-          20905,
-          21712,
-          23895,
-          29023,
-          29859,
+          31044,
           32996,
           33172,
-          81707,
-          90671,
-          105833,
-          122908,
-          130025,
-          143842,
-          159212,
-          170868
+          123787,
+          124853,
+          124856,
+          166921
         ]
       }
     },
     {
-      "ref": "708161",
-      "title": "[Koubai Nadeshiko (Akausu Ko)] Play Girl ~Idol Shibou no Inaka Musume wa Hakai Sareru~ [English] [Digital]",
+      "ref": "674351",
+      "title": "[Mendako Suizokukan (Oruka)] Mine Danchou to Icha Love Shitai!! (Blue Archive) [Digital]",
       "altTitles": [
         {
           "lang": "ja",
-          "text": "[紅梅なでしこ (赤薄紅)] ぷれいがーる～アイドル志望の田舎娘は破壊される～ [英訳] [DL版]"
+          "text": "[めんだこ水族館 (織夏)] ミネ団長とイチャラブしたい!! (ブルーアーカイブ) [DL版]"
         }
       ],
       "cover": {
-        "path": "galleries/4423932/thumb.webp"
+        "path": "galleries/4127962/thumb.webp"
       },
-      "language": "en",
+      "language": "ja",
       "counts": {
-        "pages": 27
+        "pages": 23
       },
       "stats": {
-        "favourites": 3107
+        "favourites": 1009
       },
       "extra": {
         "tag_ids": [
-          1590,
-          7155,
-          7256,
-          8010,
-          12227,
-          13720,
-          13989,
-          14283,
-          15658,
-          17249,
-          19440,
-          20035,
-          20525,
-          22945,
-          26953,
-          27384,
-          27553,
-          29859,
-          32341,
+          2153,
+          2937,
+          6346,
+          6525,
+          14971,
           33172,
           35762,
-          85295,
-          90671,
-          130025,
-          134212,
-          134213,
-          141098,
-          147760,
-          152252
-        ]
-      }
-    },
-    {
-      "ref": "708108",
-      "title": "Sexual Training - I'll Make My Cheeky Niece Understand",
-      "altTitles": [
-        {
-          "lang": "ja",
-          "text": "Seijo Choukyou - Namaiki Na Mei O Wakarasete"
-        }
-      ],
-      "cover": {
-        "path": "galleries/4423653/thumb.webp"
-      },
-      "language": "en",
-      "counts": {
-        "pages": 22
-      },
-      "stats": {
-        "favourites": 4742
-      },
-      "extra": {
-        "tag_ids": [
-          1643,
-          2937,
-          3735,
-          7155,
-          8739,
-          9661,
-          12227,
-          13720,
-          13989,
-          14072,
-          14971,
-          15045,
-          17249,
-          19018,
-          19175,
-          20035,
-          20905,
-          22950,
-          25822,
-          27384,
-          27553,
-          28589,
-          29182,
-          30555,
-          31044,
-          31880,
-          32484,
-          33172,
-          72774,
-          73750,
-          85295,
-          90671,
+          35763,
           122908,
-          138277
+          128408,
+          143975,
+          148500,
+          152494,
+          159760,
+          159761
         ]
       }
     }

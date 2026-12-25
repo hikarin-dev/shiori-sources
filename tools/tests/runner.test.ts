@@ -14,12 +14,13 @@ import type { Manifest } from '../host.ts';
 import { ownFault, record } from '../record.ts';
 import { ACCOUNT, SESSION } from '../runner/personal.ts';
 import { inputOf, live } from '../release.ts';
-import { DATA, develop, holding, keyKept, pass, signIn, signOut, signedInNow, writeWorking } from '../runner/start.ts';
+import { DATA, develop, holding, keyKept, lookAt, pass, signIn, signOut, signedInNow, writeWorking } from '../runner/start.ts';
 import { keepSession, sessionKept, sessionNames } from '../runner/session.ts';
 import { browserHere, browserHost } from '../runner/browser.ts';
 import { recorder } from '../runner/recorder.ts';
 import { LIVE_REQUESTS, LOCAL, keptHeaders, madeUp, nameOf, readAnswer, readCases, spent, writeRecording, type Package } from '../store.ts';
 import { withBrowser } from '../replay/run.ts';
+import { WHOLE } from '../pages.ts';
 import { readInstalled } from '../../../desktop/source-library/packages.ts';
 import { browserArgs } from './fixtures/stand-in.ts';
 import { MADE_UP_COOKIES, MADE_UP_KEY, PAGED_DIR, PNG, STAND_IN, pagedManifest, standInSite } from './fixtures/paged.ts';
@@ -497,6 +498,11 @@ test('the owner\'s pasted cookies: kept encrypted, set on the runner\'s session 
     assert.deepEqual(site.seen.slice(live0).filter((s) => s.path === '/whoami').map((s) => !!s.cookie?.includes(`member=${member}`)).sort(), [false, true]);
     assert.ok(!readFileSync(join(pkg.dir, 'live.json'), 'latin1').includes(pass));
     assert.deepEqual(holdingThem(), [], 'nor after its runs');
+
+    // A page opened to be read is what a visitor sees, but for a case that says it is an account's.
+    const looks = site.seen.length, address = `${pkg.manifest.home.replace(/\/$/, '')}/whoami`;
+    await lookAt(pkg, [{ name: 'visitor', address }, { name: 'member', address, signedIn: true }], WHOLE, o);
+    assert.deepEqual(site.seen.slice(looks).filter((s) => s.path === '/whoami').map((s) => !!s.cookie?.includes(`member=${member}`)), [false, true]);
     const replayed = await withBrowser(async (run) => run(await inputOf(pkg)));
     for (const one of replayed.ran) {
       const c = pkg.cases.find((x) => x.name === one.name)!;

@@ -3,7 +3,7 @@
 // chapter list, and a chapter's page with its pictures' addresses. The site shows Cloudflare's check first, which a real
 // page of a browser passes by itself (the manifest's `site` page).
 import {
-  absolute, all, attr, chapterNumber, compact, count, defineSource, fail, filled, first, keptPage, listIn, mergePeople,
+  absolute, all, attr, chapterNumber, compact, count, defineSource, fail, filled, first, fromEnd, keptPage, listIn, mergePeople,
   parse, people, plain, seconds, status as statusOf, tag, tagsIn, text, type Category, type Chapter, type Derived,
   type How, type Item, type Json, type Part,
 } from '../../lib/index.ts';
@@ -11,7 +11,7 @@ import {
 const HOME = 'https://www.toongod.org';
 const SLUG = /^[a-z0-9][a-z0-9-]*$/;
 // Its orders (`m_orderby`), by the ids of the lists and of the search's.
-const ORDERS: Record<string, string> = { latest: 'latest', popular: 'views', trending: 'trending', new: 'new-manga', rated: 'rating', title: 'alphabet' };
+const ORDERS: Record<string, string> = { latest: 'latest', popular: 'views', trending: 'trending', new: 'new-manga', oldest: 'new-manga', rated: 'rating', title: 'alphabet' };
 // Its `status[]`, by the filter's options.
 const STATUSES: Record<string, string> = { ongoing: 'on-going', completed: 'end', hiatus: 'on-hold', cancelled: 'canceled', upcoming: 'upcoming' };
 // The genres its search filters by: their slugs, which are their names in lower case, `-` for a space.
@@ -186,7 +186,12 @@ export default defineSource((h) => {
 
   /** One part of the site's search page: the words, the filters, tags and people chosen, and an order. */
   const browse = async (query: string, how: How | undefined, order: string | undefined, next: Json): Promise<Part<Item>> => {
-    const n = typeof next === 'number' ? next : 1, { filters = {}, tags = [], people: asked = [] } = how ?? {}, chosen = tagsIn(how);
+    if (how?.sort === 'oldest') return fromEnd(next, (n) => browsed(query, how, order, n));
+    const { items, next: more } = await browsed(query, how, order, typeof next === 'number' ? next : 1);
+    return { items, next: more };
+  };
+  const browsed = async (query: string, how: How | undefined, order: string | undefined, n: number): Promise<Part<Item> & { pages?: number }> => {
+    const { filters = {}, tags = [], people: asked = [] } = how ?? {}, chosen = tagsIn(how);
     const genres = new Set([...chosen.in, ...tags.map((t) => slugged(t.name))]);
     // A tag the site doesn't filter by finds nothing.
     if ([...genres].some((g) => !GENRES.has(g))) return { items: [], next: null };
@@ -213,7 +218,9 @@ export default defineSource((h) => {
       ...(year ? [(item: Item) => item.years?.start === year] : []),
     ];
     const items = cards.map(cardOf).filter((c): c is Item => c !== undefined && (holds.length < 2 || holds.every((fits) => fits(c))));
-    return { items, next: cards.length && first(doc, 'a.nextpostslink') ? n + 1 : null };
+    // (It links its last page while there are some more than this one.)
+    const last = Math.max(n, ...all(doc, '.wp-pagenavi a').map((a) => Number(/\/page\/(\d+)\//.exec(attr(a, 'href') ?? '')?.[1] ?? 0)));
+    return { items, next: cards.length && first(doc, 'a.nextpostslink') ? n + 1 : null, pages: last };
   };
 
   /** A series' page, at the slug the site has it at now, kept a while: its card, the series opened and a chapter's ask it once. */

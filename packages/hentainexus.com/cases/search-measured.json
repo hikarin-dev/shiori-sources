@@ -9,7 +9,10 @@
           "from": 20,
           "to": 30
         },
-        "favourites": 50
+        "favourites": {
+          "from": 20,
+          "to": 25
+        }
       }
     }
   ],
@@ -17,7 +20,7 @@
     "S3.4"
   ],
   "asks": [
-    "get-hentainexus-com-ab4caefd"
+    "get-hentainexus-com-70ee9499"
   ],
   "gives": "search-measured.answer.json"
 }

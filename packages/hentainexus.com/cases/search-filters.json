@@ -10,16 +10,17 @@
         },
         "exclude": [
           "vanilla",
-          "big dick"
+          "big dick",
+          "publisher:FAKKU"
         ]
       }
     }
   ],
-  "asks": [
-    "get-hentainexus-com-25844bd3"
-  ],
   "proves": [
     "S3.4"
+  ],
+  "asks": [
+    "get-hentainexus-com-f6b90ab6"
   ],
   "gives": "search-filters.answer.json"
 }

@@ -5,7 +5,8 @@
   ],
   "orders": {
     "Newest": "latest",
-    "sort:popular": "popular"
+    "Newest, read from the link to its last page": "oldest",
+    "sort:popular": "favourites"
   },
   "filters": {
     "tag:, magazine:, publisher:, event:, circle:, parody:": "tags",
@@ -16,7 +17,7 @@
     "favorites:": "favourites"
   },
   "lists": {
-    "favourites": "the list of the most favourited is a page of its own, and the search has no such order"
+    "popular": "the site's page of what is popular now, one page: the search has no such order"
   },
   "versions": {
     "left": "a gallery's page links no other version of it, and every gallery is in English"
@@ -85,7 +86,7 @@
     "A page of the gallery": "reader"
   },
   "fields": {
-    "altTitles, category, original, updated, direction, links, related, uploader": "a gallery's page has no row for any (its rows are read whole: see NOTES.md)",
+    "altTitles, original, updated, direction, links, related, uploader": "a gallery's page has no row for any (its rows are read whole: see NOTES.md)",
     "stats.score, stats.votes, stats.views": "it counts favourites alone",
     "pageHints": "neither its thumbnails nor its reader's list says a page's size"
   },

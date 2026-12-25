@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://hentainexus.com/page/615",
+    "headers": {
+      "referer": "https://hentainexus.com/",
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://hentainexus.com/page/615",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "40111"
+    },
+    "body": "get-hentainexus-com-page-615-e7408808.html"
+  },
+  "at": "2026-12-25T22:14:09.828Z"
+}

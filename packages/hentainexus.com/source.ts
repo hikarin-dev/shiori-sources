@@ -2,8 +2,8 @@
 // and its search (`/?q=`), the popular page, a gallery's page (`/view/{id}`) and its reader (`/read/{id}`), whose
 // page list the reader's script carries encoded (decoded here: see `readerList`).
 import {
-  absolute, all, attr, compact, defineSource, fail, filled, first, keptPage, listIn, parse, plain, rangeIn, seconds,
-  tag, text, type Derived, type How, type Item, type Json, type Page, type Part, type Read, type Tag, type TagKind,
+  absolute, all, attr, compact, defineSource, fail, filled, first, fromEnd, keptPage, leftOut, parse, plain, rangeIn, seconds,
+  tag, text, type Category, type Derived, type How, type Item, type Json, type Page, type Part, type Read, type Tag, type TagKind,
 } from '../../lib/index.ts';
 
 const HOME = 'https://hentainexus.com';
@@ -21,6 +21,8 @@ const TAG_ROWS: Record<string, TagKind> = {
   Circle: 'group', Event: 'event', Magazine: 'magazine', Publisher: 'publisher', Parody: 'parody', Book: 'other',
   Tags: 'tag',
 };
+// Its tags that say what kind of work it is, as the model's categories.
+const KINDS: [string, Category][] = [['doujin', 'doujinshi'], ['western', 'western'], ['cg set', 'artist cg'], ['light novel', 'novel']];
 // The search's prefix for each kind of tag it finds by (the site's own links on a gallery's page say each).
 const PREFIXES: Partial<Record<TagKind, string>> = {
   tag: 'tag', group: 'circle', event: 'event', magazine: 'magazine', publisher: 'publisher', parody: 'parody',
@@ -78,7 +80,7 @@ function readerList(encoded: string): unknown {
 // ── Pages of the site ──
 
 /** A list's or a search's page: its cards, and the next page while the site links one. */
-function partOf(html: string, page: number): Part<Item> {
+function partOf(html: string, page: number): Part<Item> & { pages: number } {
   const doc = parse(html);
   const items = all(doc, '.container .columns .column').flatMap((el): Item[] => {
     const ref = /^\/view\/(\d+)$/.exec(attr(first(el, 'a'), 'href') ?? '')?.[1];
@@ -86,7 +88,9 @@ function partOf(html: string, page: number): Part<Item> {
     if (!ref || !title) return [];
     return [compact<Item>({ ref, title, cover: absolute(attr(first(el, '.card-image img'), 'src'), HOME) })];
   });
-  return { items, next: first(doc, 'a.pagination-next[href]') ? page + 1 : null };
+  // (The last of the pages it links; on the last page itself none is later.)
+  const pages = Math.max(page, ...all(doc, 'a[href*="/page/"]').map((a) => Number(/\/page\/(\d+)/.exec(attr(a, 'href') ?? '')?.[1] ?? 0)));
+  return { items, next: first(doc, 'a.pagination-next[href]') ? page + 1 : null, pages };
 }
 
 /** The values the site's link in a row names: each link's own words, without its count. */
@@ -139,7 +143,7 @@ function derivedOf(k: Obj): Derived {
     ref: str(k.id), title: str(k.title), description: str(k.description), cover: str(k.thumbnail),
     // (Its tag for a work with nothing explicit; everything else it has is, as the manifest's default says.)
     rating: row('Tags').includes('non-h') ? 'suggestive' : undefined,
-    people, tags, posted: seconds(str(k.published)),
+    people, tags, category: KINDS.find(([word]) => row('Tags').includes(word))?.[1], posted: seconds(str(k.published)),
     counts: pages ? { pages } : undefined,
     thumbs: num(k.thumbs) ? true : undefined,
     stats: favorites ? { favourites: favorites } : undefined,
@@ -159,14 +163,13 @@ function termsOf(how?: How): string[] {
     const prefix = p.role === 'art' ? 'artist' : p.role === 'story' ? 'author' : undefined;
     if (prefix && name) terms.push(`${prefix}:${quoted(name)}`);
   }
-  const pages = rangeIn(how, 'pages'), liked = how?.filters?.favourites;
+  const pages = rangeIn(how, 'pages'), liked = rangeIn(how, 'favourites');
   if (pages.from) terms.push(`pages:>=${pages.from}`);
   if (pages.to) terms.push(`pages:<=${pages.to}`);
-  if (liked) terms.push(`favorites:>=${liked}`);
-  for (const left of listIn(how, 'exclude').map((t) => t.replace(/"/g, '')).filter(Boolean)) {
-    terms.push(`-tag:${quoted(left)}`);
-  }
-  if (how?.sort === 'popular') terms.push('sort:popular');
+  if (liked.from) terms.push(`favorites:>=${liked.from}`);
+  if (liked.to) terms.push(`favorites:<=${liked.to}`);
+  for (const { space, name } of leftOut(how)) for (const prefix of space ? [space] : Object.values(PREFIXES)) terms.push(`-${prefix}:${quoted(name)}`);
+  if (how?.sort === 'favourites') terms.push('sort:popular');
   return terms;
 }
 
@@ -175,11 +178,14 @@ const refOf = (ref: string) => (/^\d+$/.test(ref) ? ref : fail('not-found', 'a g
 
 export default defineSource((h) => {
   /** One page of the front page's list, or of a search with `query`. */
-  const listed = async (query: string, next: Json): Promise<Part<Item>> => {
-    const page = pageOf(next);
-    const path = page > 1 ? `/page/${page}` : '/';
-    const answer = await h.fetch(`${HOME}${path}${query ? `?${new URLSearchParams({ q: query })}` : ''}`);
-    return partOf(answer.text ?? '', page);
+  const listed = async (query: string, next: Json, oldest = false): Promise<Part<Item>> => {
+    const read = async (page: number) => {
+      const answer = await h.fetch(`${HOME}${page > 1 ? `/page/${page}` : '/'}${query ? `?${new URLSearchParams({ q: query })}` : ''}`);
+      return partOf(answer.text ?? '', page);
+    };
+    if (oldest) return fromEnd(next, read);
+    const { items, next: more } = await read(pageOf(next));
+    return { items, next: more };
   };
 
   /** A gallery's page, read, and kept a while: its card, the gallery opened and its thumbnails ask it once. A gallery the
@@ -193,16 +199,16 @@ export default defineSource((h) => {
         const answer = await h.fetch(`${HOME}/explore/hot`);
         return { items: partOf(answer.text ?? '', 1).items, next: null };
       }
-      const terms = termsOf(kind === 'favourites' ? { ...how, sort: 'popular' } : how);
+      const terms = termsOf({ ...how, sort: kind });
       return listed(terms.join(' '), next);
     },
 
-    search: async (query, next, how) => listed([text(query), ...termsOf(how)].filter(Boolean).join(' '), next),
+    search: async (query, next, how) => listed([text(query), ...termsOf(how)].filter(Boolean).join(' '), next, how?.sort === 'oldest'),
 
     // A list gives a gallery's title and cover alone: the rest is on each card's own page.
     detailsOf: (cards) => filled(cards, async ({ ref }) => {
-      const { people, tags, counts, posted, rating } = derivedOf((await gallery(ref)).kept);
-      return compact({ people, tags, counts, posted, rating });
+      const { people, tags, counts, posted, rating, category } = derivedOf((await gallery(ref)).kept);
+      return compact({ people, tags, counts, posted, rating, category });
     }),
 
     item: async (ref) => {

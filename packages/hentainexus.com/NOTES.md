@@ -97,13 +97,15 @@ original (`.jpg` or `.png`), as today.
 - **Lists.** `latest` is the front page (the order the site adds galleries in, which isn't the galleries'
   numbers: an older gallery listed again comes first). `popular` is the "Popular" page (`/explore/hot`): one page
   of 30, no next. "Most favourited" is the search ordered `sort:popular`, with no words. The filters
-  are terms of the same search (`pages:>=50`, `pages:<=30`, `favorites:>=50`, `-tag:"…"`), so the latest list with a filter is that
-  search.
+  are terms of the same search (`pages:>=50`, `pages:<=30`, `favorites:>=20 favorites:<=25`: it takes both ends, asked 2026-12-26), so the latest list
+  with a filter is that search. A tag left out is left out under every prefix of tags (`-tag:`, `-parody:`, `-circle:`…), one typed with its prefix under that alone.
+- **Oldest first** is no order of the site's: its pages link the last one, and are read from there back, each turned round (2026-12-26).
 - **People.** `Artist` is a person in the role `art`, `Author` (as the references name it) in the role `story`;
   both are searched by their prefixes (`artist:`, `author:`).
 - **Tags.** `Circle` is a group, `Event`, `Magazine`, `Publisher` and `Parody` are tags of those kinds, `Book` one
   of the kind `other`, `Tags` plain tags; a count after each name is dropped. `Original Work` is the site's word
-  for a parody of nothing, kept as it is.
+  for a parody of nothing, kept as it is. No row says what kind of work it is, and four of its plain tags do: `doujin`, `western`, `cg set`
+  and `light novel` fill `category` (2026-12-26).
 - **The description** is as the site writes it, words run together included (`Editionis`).
 - **Accounts.** The site has accounts (`/login`, `/register` in its menu). Signed out only the WebP
   (`image_fallback`) is given (recorded). Favourites and the search's `favorited:` are an account's too, and

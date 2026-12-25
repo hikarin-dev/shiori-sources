@@ -17,7 +17,7 @@ export const FILTERS: Record<string, Filter['kind'][]> = {
   tags: ['tags'], demographic: ['one', 'many'], exclude: ['words'],
   status: ['one', 'many'], year: ['range', 'number'], posted: ['range'],
   chapters: ['range', 'number'], pages: ['range', 'number'],
-  stars: ['one'], favourites: ['number', 'range'], hot: ['toggle'],
+  stars: ['one'], favourites: ['range', 'number'], hot: ['toggle'],
   uploader: ['text'],
   only: ['many', 'toggle'], hide: ['many', 'toggle'],
   lift: ['many', 'toggle'],
@@ -271,13 +271,34 @@ export function tagsFault(offered: OfferedMore | undefined, m: Manifest): string
   return count! <= TICKED ? `the site has ${count} tags, few enough to tick: the filter \`tags\`, its groups by the site's own (\`genre\`, \`theme\`, \`format\`…), with \`exclude: true\` where one can be left out` : null;
 }
 
-/** S3.4: a filter a person can choose one of alone, where nothing says the site can't be asked for several. */
+/** S3.4: a filter a person can choose one of alone, or give one end of, where nothing says the site can't be asked for more. */
 export function singleFault(offered: OfferedMore | undefined, { filters = [] }: Pick<Manifest, 'filters'>): string | null {
-  const ones = filters.filter((f) => f.kind === 'one' && EITHER.includes(f.id)).map((f) => f.id), said = new Map(entries(offered?.single));
+  const ones = filters.filter((f) => (f.kind === 'one' && EITHER.includes(f.id)) || (f.kind === 'number' && FILTERS[f.id]?.includes('range'))).map((f) => f.id), said = new Map(entries(offered?.single));
   const strange = [...said.keys()].find((id) => !ones.includes(id));
-  if (strange !== undefined) return `options.json: \`single\` names "${strange}", which is no filter of the kind \`one\` that a title has one of`;
+  if (strange !== undefined) return `options.json: \`single\` names "${strange}", which is no filter of the kind \`one\` that a title has one of, nor a \`number\` that could be a \`range\``;
   const bare = ones.find((id) => { const reason = said.get(id); return typeof reason !== 'string' || !reason.trim(); });
+  if (bare && filters.some((f) => f.id === bare && f.kind === 'number')) return `the filter "${bare}" takes one number alone: a \`range\`, from and to, wherever the site can be asked for both ends (\`${bare}:>=20 ${bare}:<=25\`), or options.json (\`single\`) says what showed it can't`;
   return bare ? `the filter "${bare}" takes one choice alone: \`many\`, any of those chosen, wherever the site can be asked for several (two in one request, or two of its lists put together), or options.json (\`single\`) says what showed it can't` : null;
+}
+
+/** The orders that give the newest first, and those that give the same turned round. */
+const NEWEST = ['latest', 'new'], OLDEST = ['oldest', 'latest-last', 'new-last'];
+/** S3.4: a search with the newest first and no oldest; and a list and an order that are one thing by two ids, or two things by one. */
+export function ordersFault(offered: { orders?: Record<string, unknown> } | undefined, m: Pick<Manifest, 'lists' | 'search'>): string | null {
+  const sorts = m.search?.sorts ?? [], ids = sorts.map(idOf), nameOf = (one: string | { name?: string }) => (typeof one === 'string' ? undefined : one.name);
+  if (ids.some((id) => NEWEST.includes(id)) && !ids.some((id) => OLDEST.includes(id)) && !entries(offered?.orders).some(([name, as]) => /^oldest/i.test(name) && why(as))) return 'the search has the newest first and no `oldest`: the site\'s own order, or its results read from their last page back (`fromEnd`), or options.json (`orders`) leaves "Oldest" out with what showed that its last page can\'t be asked for';
+  for (const list of m.lists) for (const sort of sorts) {
+    const [a, b] = [nameOf(list), nameOf(sort)];
+    if (idOf(list) === idOf(sort) ? a && b && a !== b : a && a === b) return `the list "${idOf(list)}"${a ? ` (${a})` : ''} and the order "${idOf(sort)}"${b ? ` (${b})` : ''}: what is one thing has one id and one name, and two things have two`;
+  }
+  return null;
+}
+/** S2.13: a kind of work that only the site's tags say. `items`: the titles its cases recorded. */
+const KINDS = ['manga', 'doujinshi', 'doujin', 'manhwa', 'manhua', 'novel', 'light novel', 'artist cg', 'game cg', 'western'];
+export function kindUnsaid(items: Item[], m: Pick<Manifest, 'gives'>): string | null {
+  if (m.gives.includes('category')) return null;
+  const tag = items.flatMap((item) => item.tags ?? []).find((t) => KINDS.includes(t.name.toLowerCase()));
+  return tag ? `a title has the tag "${tag.name}", which says what kind of work it is, and the source gives no \`category\`: fill it from the site's tags that are such words` : null;
 }
 
 /** S3.4: something the search box understands that the source neither offers nor explains. */

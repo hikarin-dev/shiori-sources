@@ -11,6 +11,7 @@ export * from './dates.ts';
 export * from './filters.ts';
 export * from './languages.ts';
 export * from './numbers.ts';
+export * from './parts.ts';
 export * from './people.ts';
 export * from './tags.ts';
 export * from './words.ts';

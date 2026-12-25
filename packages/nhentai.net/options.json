@@ -8,7 +8,8 @@
     "Popular today": "popular",
     "Popular week": "popular-week",
     "Popular month": "popular-month",
-    "Popular all time": "popular-all"
+    "Popular all time": "popular-all",
+    "Recent, read from its last page": "oldest"
   },
   "filters": {
     "tag:, parody:, character:, group:": "tags",

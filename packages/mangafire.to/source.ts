@@ -25,7 +25,7 @@ const LINKS: Record<string, string> = { mal: 'MyAnimeList', al: 'AniList', mu: '
 const ORDERS: Record<string, [string, 'asc' | 'desc']> = {
   relevance: ['relevance', 'desc'], latest: ['chapter_updated_at', 'desc'], popular: ['views_30d', 'desc'],
   'popular-week': ['views_7d', 'desc'], 'popular-all': ['views_total', 'desc'], trending: ['trending', 'desc'],
-  new: ['created_at', 'desc'], rated: ['score', 'desc'], rank: ['rank', 'asc'], followed: ['follows_total', 'desc'], title: ['title', 'asc'],
+  new: ['created_at', 'desc'], oldest: ['created_at', 'asc'], rated: ['score', 'desc'], rank: ['rank', 'asc'], followed: ['follows_total', 'desc'], title: ['title', 'asc'],
   year: ['year', 'desc'],
 };
 const LISTS = new Set(['latest', 'popular', 'popular-week', 'popular-all', 'trending', 'new', 'rated', 'rank', 'followed']);

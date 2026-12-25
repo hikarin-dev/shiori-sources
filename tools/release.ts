@@ -170,15 +170,15 @@ function usual(value: unknown): unknown {
 
 /**
  * What is wrong with the icon at `address`, or null: asked as the app asks for it (src/sources/repositories.ts), by its
- * address alone, with no cookies, and led nowhere else.
+ * address alone, with no cookies, and led nowhere else. One that didn't come is asked for once more.
  */
-export async function iconFault(address: string, ask: typeof fetch = fetch): Promise<string | null> {
+export async function iconFault(address: string, ask: typeof fetch = fetch, tries = 2): Promise<string | null> {
   try {
     const res = await ask(address, { credentials: 'omit', redirect: 'manual', signal: AbortSignal.timeout(30_000) });
     if (res.status !== 200) return `its icon answers ${res.status}${res.headers.get('location') ? `, a redirect, which the app doesn't follow for an icon` : ''}`;
     const bytes = new Uint8Array(await res.arrayBuffer());
     return bytes.length > ICON_MOST ? `its icon is over ${ICON_MOST / 1024} KB` : iconType(bytes) ? null : 'what its icon\'s address answers is no picture the app shows';
-  } catch (thrown) { return `its icon didn't come: ${(thrown as Error).message}`; }
+  } catch (thrown) { return tries > 1 ? iconFault(address, ask, tries - 1) : `its icon didn't come: ${(thrown as Error).message}`; }
 }
 
 /**
@@ -186,12 +186,14 @@ export async function iconFault(address: string, ask: typeof fetch = fetch): Pro
  * site pages and its session the host's own. Each call must still answer what its recordings showed, by shape (the
  * site's content moves on; its fields mustn't go missing). With cases named, those alone are asked again and their
  * verdicts replace the old ones, in a record of this same code. Each verdict is kept with when it was given (`asked`),
- * so a case recorded again after it is known to need asking again. The icon is asked too, by the name `icon`,
- * and each page case that shows a list (`list`) is opened, with that list asked in the same run, and the two compared (S3.1).
+ * so a case recorded again after it is known to need asking again, and one never asked is owed. The icon is asked too, by
+ * the name `icon`, and each page case that shows a list (`list`) is opened, with that list asked in the same run, and the
+ * two compared (S3.1).
  */
 export async function live(pkg: Package, names: string[] = [], o: Start = {}): Promise<{ record: LiveRecord & { cases: Record<string, string>; asked: Record<string, string> }; live: number; said: string[]; waiting: string[]; elsewhere: string[] }> {
-  const before = names.length ? (existsSync(liveFile(pkg)) ? json(liveFile(pkg)) as LiveRecord & { cases: Record<string, string> } : undefined) : undefined;
-  if (names.length && before?.sourceHash !== sourceHash(pkg)) throw new Error('there is no record of a whole run against this code to put a case\'s verdict into: run every case');
+  // (A record of other code says nothing of this: then those named begin one, and `check` says which cases are still owed.)
+  const was = names.length && existsSync(liveFile(pkg)) ? json(liveFile(pkg)) as LiveRecord & { cases: Record<string, string> } : undefined;
+  const before = was?.sourceHash === sourceHash(pkg) ? was : undefined;
   const named = names.filter((name) => name !== 'icon');
   const lists = readPageCases(pkg).filter((c) => c.list);
   const unknown = named.filter((name) => ![...pkg.cases, ...lists].some((c) => c.name === name));

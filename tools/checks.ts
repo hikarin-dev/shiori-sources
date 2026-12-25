@@ -13,7 +13,7 @@ import {
 } from './host.ts';
 import { DECLARABLE } from '../lib/words.ts';
 import { siteReplaces } from './lint.ts';
-import { choicesFault, chosenParts, fieldsFault, frontUnproven, kindsFault, languagesFault, layoutFault, listingsFault, partsOf, readerFault, realOf, singleFault, tagsFault, uncounted, unproven, why, wordsFault, type OfferedMore } from './offered.ts';
+import { choicesFault, chosenParts, fieldsFault, frontUnproven, kindsFault, kindUnsaid, languagesFault, layoutFault, listingsFault, ordersFault, partsOf, readerFault, realOf, singleFault, tagsFault, uncounted, unproven, why, wordsFault, type OfferedMore } from './offered.ts';
 import { joined, misfit, sameOfAll, untold } from './fits.ts';
 import { needsSignIn, type Package } from './store.ts';
 import type { Asked, Case, Loaded, Output, PageCase, PageSeen, PictureSeen, Ran } from './replay/shapes.ts';
@@ -166,7 +166,7 @@ function optionsFault(offered: Offered | undefined, manifest: Manifest): string 
     const unsaid = (kind === 'orders' ? sorts : filters).find((id) => !Object.values(said).includes(id));
     if (unsaid) return `options.json: the manifest's "${unsaid}" is none of the site's ${kind} it names`;
   }
-  const made = kindsFault(manifest.filters ?? []) ?? tagsFault(offered, manifest) ?? singleFault(offered, manifest) ?? layoutFault(manifest);
+  const made = kindsFault(manifest.filters ?? []) ?? tagsFault(offered, manifest) ?? singleFault(offered, manifest) ?? ordersFault(offered, manifest) ?? layoutFault(manifest);
   if (made) return made;
   const apart = manifest.search && lists.find((id) => !sorts.includes(id) && !(typeof offered.lists?.[id] === 'string' && offered.lists[id].trim()));
   return apart ? `the list "${apart}" isn't an order of the search: make it one, or say in options.json (\`lists\`) why the site's search can't be in that order` : null;
@@ -406,7 +406,7 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
     },
     'S2.13': () => {
       if (manifest.adult && !manifest.gives.includes('rating') && !manifest.defaults?.rating) return failed('the site is for adults (`adult`), and nothing says its titles\' rating: `rating` where a title\'s page says it, or `defaults.rating` for the whole site (model.md, Categories and ratings)');
-      const fault = fieldsFault(e.offered, manifest) ?? sameOfAll(of('item').map(({ r }) => r.value as unknown as Item));
+      const fault = fieldsFault(e.offered, manifest) ?? kindUnsaid(of('item').map(({ r }) => r.value as unknown as Item), manifest) ?? sameOfAll(of('item').map(({ r }) => r.value as unknown as Item));
       return fault ? failed(fault) : pass;
     },
     'S2.12': () => {

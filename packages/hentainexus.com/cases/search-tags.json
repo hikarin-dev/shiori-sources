@@ -14,15 +14,15 @@
           "name": "Irodori Comics"
         }
       ],
-      "sort": "popular"
+      "sort": "favourites"
     }
-  ],
-  "asks": [
-    "get-hentainexus-com-6fe6cd2f"
   ],
   "proves": [
     "S3.4",
     "S3.5"
+  ],
+  "asks": [
+    "get-hentainexus-com-6fe6cd2f"
   ],
   "gives": "search-tags.answer.json"
 }

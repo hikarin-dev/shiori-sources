@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://nhentai.net/api/v2/search?query=category%3Amanga+pages%3A%3E%3D50+-tag%3A%22netorare%22+-parody%3A%22netorare%22+-character%3A%22netorare%22+-group%3A%22netorare%22+-tag%3A%22ugly+bastard%22+-parody%3A%22ugly+bastard%22+-character%3A%22ugly+bastard%22+-group%3A%22ugly+bastard%22&sort=date&page=1",
+    "headers": {
+      "user-agent": "<client>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://nhentai.net/api/v2/search?query=category%3Amanga+pages%3A%3E%3D50+-tag%3A%22netorare%22+-parody%3A%22netorare%22+-character%3A%22netorare%22+-group%3A%22netorare%22+-tag%3A%22ugly+bastard%22+-parody%3A%22ugly+bastard%22+-character%3A%22ugly+bastard%22+-group%3A%22ugly+bastard%22&sort=date&page=1",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "11625"
+    },
+    "body": "get-nhentai-net-api-v2-search-b23107be.json"
+  },
+  "at": "2026-12-25T22:15:03.524Z"
+}

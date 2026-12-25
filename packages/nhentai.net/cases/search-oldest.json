@@ -1,0 +1,21 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "sort": "oldest",
+      "filters": {
+        "language": "english"
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-nhentai-net-api-v2-search-7a51d0df",
+    "get-nhentai-net-api-v2-search-71a8c858"
+  ],
+  "gives": "search-oldest.answer.json"
+}
