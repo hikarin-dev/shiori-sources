@@ -1,7 +1,7 @@
 {
   "format": 1,
   "spec": "1",
-  "made": "2026-12-25T19:03:18.903Z",
+  "made": "2026-12-25T21:26:52.944Z",
   "packages": [
     {
       "id": "e-hentai.org",
@@ -244,7 +244,7 @@
     },
     {
       "id": "hitomi.la",
-      "version": "1.9",
+      "version": "1.10",
       "spec": "1.2",
       "name": "Hitomi",
       "icon": "https://ltn.gold-usergeneratedcontent.net/favicon-192x192.png",
@@ -294,19 +294,20 @@
         "my",
         "ko",
         "zh",
-        "ja"
+        "ja",
+        "sa"
       ],
       "hosts": [
         "hitomi.la",
         "*.gold-usergeneratedcontent.net"
       ],
       "needs": [],
-      "path": "packages/hitomi.la/1.9/",
+      "path": "packages/hitomi.la/1.10/",
       "files": {
-        "manifest.json": "511b0435358a8dfaa8eb7708282ce739802cc7301422b62517213f0e30320168",
-        "source.js": "29dde883bd5df2ab2122ecffa769ad09d759e90092c63a8fa8c76941b0d89982",
-        "capture.js": "0d5e4962930300c3f5ad3d268fc5bfc1b0efb85f1dba1a425666f5cf6dd9068e",
-        "report.json": "2378077b10c716f09ce16f95e6c33668872da0a445e3837e2516708d07e9e983"
+        "manifest.json": "41798f62492692311645134a94e56d4d09c9078f318294a4414f4b849c71e89d",
+        "source.js": "777447c6e5dd94c26bfb003308a8f41f82fae88a54b540db6394c44cfdd92a7e",
+        "capture.js": "4a0b76b247ee1f92d82bcbdaaceda22640845f4e8fa91d20c7f7768f49671742",
+        "report.json": "c1654f0b4a0200526c220ff6c4b0264e5cd8a2dd9a1c90150ff4176c1c030b98"
       }
     },
     {
