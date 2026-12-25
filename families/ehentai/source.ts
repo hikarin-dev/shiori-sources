@@ -50,7 +50,7 @@ const SEARCHED: Partial<Record<Tag['kind'], string>> = {
 };
 const CODES = new Map(Object.entries(LANGUAGES).map(([code, name]) => [name, code]));
 // What lifts the filters a person set for themselves on the site, by the search's parameter.
-const LIFTED: Record<string, string> = { 'any-language': 'f_sfl', 'any-uploader': 'f_sfu', 'any-tag': 'f_sft' };
+const LIFTED: Record<string, string> = { language: 'f_sfl', uploader: 'f_sfu', tags: 'f_sft' };
 // What a gallery's page says in place of the gallery when it's flagged offensive: a warning a person passes on the site.
 const WARNING = 'Never Warn Me Again';
 
@@ -227,6 +227,12 @@ export default defineSource((h, site) => {
     return url.href;
   };
 
+  // What is chosen of a filter with options to tick.
+  const many = (how: How | undefined, id: string): string[] => {
+    const chosen = how?.filters?.[id];
+    return Array.isArray(chosen) ? chosen.filter((c): c is string => typeof c === 'string') : [];
+  };
+
   // The search's words: the query, then each tag, person and language in the site's syntax (`female:"name$"`).
   const words = (query: string, how?: How): string => {
     const quoted = (space: string, name: string) => `${space}:"${name.replace(/"/g, '')}$"`;
@@ -295,8 +301,7 @@ export default defineSource((h, site) => {
       const url = new URL(`${home}/`);
       const f = words(query, how);
       if (f) url.searchParams.set('f_search', f);
-      const chosen = how?.filters?.category;
-      const kept = Array.isArray(chosen) ? chosen.filter((c): c is string => typeof c === 'string' && c in BITS) : [];
+      const kept = many(how, 'category').filter((c) => c in BITS);
       if (kept.length) url.searchParams.set('f_cats', String(ALL_BITS - kept.reduce((sum, c) => sum + BITS[c]!, 0)));
       const stars = STARS[String(how?.filters?.stars ?? '')];
       if (stars) { url.searchParams.set('f_srdd', String(stars)); url.searchParams.set('f_sr', 'on'); }
@@ -304,9 +309,10 @@ export default defineSource((h, site) => {
       if (fewest) url.searchParams.set('f_spf', String(fewest));
       const most = /^\s*(\d{1,4})\s*$/.exec(String(how?.filters?.['pages-most'] ?? ''))?.[1];
       if (most) url.searchParams.set('f_spt', most);
-      if (how?.filters?.expunged === true) url.searchParams.set('f_sh', 'on');
-      if (how?.filters?.torrent === true) url.searchParams.set('f_sto', 'on');
-      for (const [id, name] of Object.entries(LIFTED)) if (how?.filters?.[id] === true) url.searchParams.set(name, 'on');
+      const only = many(how, 'only'), lifted = many(how, 'lift');
+      if (only.includes('expunged')) url.searchParams.set('f_sh', 'on');
+      if (only.includes('torrent')) url.searchParams.set('f_sto', 'on');
+      for (const [id, name] of Object.entries(LIFTED)) if (lifted.includes(id)) url.searchParams.set(name, 'on');
       if ([...url.searchParams.keys()].some((name) => /^f_s[hptf]/.test(name))) url.searchParams.set('advsearch', '1');
       // From a day back: the site's own "Seek", which counts that day in.
       const before = /^\s*(\d{4}(?:-\d\d){0,2})\s*$/.exec(String(how?.filters?.before ?? ''))?.[1];

@@ -130,6 +130,6 @@
     "S5.3": { "reason": "No site page: the site publishes an API, read as JSON.", "evidence": "https://github.com/YuzuharaYuka/koishi-plugin-nhentai-downloader/blob/52f07fd598376ca0fd3b2b04b84dd6de252207e2/docs/nhentai-api-v2.md (every endpoint is plain JSON over HTTP; pictures are fetched by their path as they are)" },
     "S5.4": { "reason": "No site page: the site publishes an API, read as JSON.", "evidence": "https://github.com/YuzuharaYuka/koishi-plugin-nhentai-downloader/blob/52f07fd598376ca0fd3b2b04b84dd6de252207e2/docs/nhentai-api-v2.md (every endpoint is plain JSON over HTTP; pictures are fetched by their path as they are)" },
     "S6.2": { "reason": "Pages are served as plain pictures, not scrambled.", "evidence": "https://github.com/YuzuharaYuka/koishi-plugin-nhentai-downloader/blob/52f07fd598376ca0fd3b2b04b84dd6de252207e2/docs/nhentai-api-v2.md (every endpoint is plain JSON over HTTP; pictures are fetched by their path as they are)" },
-    "S9.3": { "reason": "Today's galleries keep one form of ref only: the gallery's number as a string. No older form is found.", "evidence": ".work/compatibility.md (Lasting ref: \"No older forms found\")" }
+    "S9.3": { "reason": "Today's galleries keep one form of ref only: the gallery's number as a string. No older form is found.", "evidence": "kept/nhentai.net/ (a record of each shape galleries of it keep: every one has that one form of ref)" }
   }
 }

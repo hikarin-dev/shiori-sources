@@ -211,11 +211,11 @@
     },
     "S9.3": {
       "reason": "Today's galleries keep one form of ref only: the gallery's number as a string. No older form is found.",
-      "evidence": ".work/compatibility.md (Lasting ref: \"No older forms found\")"
+      "evidence": "kept/hentainexus.com/ (a record of each shape galleries of it keep: every one has that one form of ref)"
     },
     "S9.5": {
       "reason": "Today's galleries keep nothing a later call needs beyond the ref: the page list is read again from the reader by the gallery's number.",
-      "evidence": ".work/compatibility.md (Kept for later calls: \"Nothing beyond the id\")"
+      "evidence": "kept/hentainexus.com/ (a record of each shape galleries of it keep: none has more a later call needs)"
     }
   }
 }

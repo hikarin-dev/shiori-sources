@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-25T07:07:11.515Z",
+  "at": "2026-12-25T09:53:36.790Z",
   "sourceHash": "1b45581c5991dea9cf3c0fcc2af32fddd1100ffa7129b83ec2d999efef962f3c",
-  "requests": 46,
+  "requests": 47,
   "hosts": [
     "api.mangadex.org",
     "cmdxd98sb0x3yprd.mangadex.network",
@@ -97,6 +97,7 @@
     "search-year-last": "2026-12-25T07:07:11.515Z",
     "search-year": "2026-12-25T07:07:11.515Z"
   },
+  "icon": "same",
   "points": {
     "S3.15": "pass",
     "S1.10": "pass",

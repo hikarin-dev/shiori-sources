@@ -1,0 +1,43 @@
+{
+  "address": "https://koakuma.moe/g/75394/read/3",
+  "press": [
+    "Reader settings",
+    "Long strip"
+  ],
+  "gives": {
+    "open": {
+      "ref": "75394"
+    },
+    "pages": [
+      {
+        "n": 1,
+        "file": "https://s1.ibarakasen.org/data/optimized/f0/b5/f0b5b19417aa1d7f9248b4f2cced3342f3eaafb51dbb1f814263bbe9a4537263-3c002b39f60944b0.webp"
+      },
+      {
+        "n": 2,
+        "file": "https://s1.ibarakasen.org/data/optimized/ac/99/ac9945ebb13775db930804b764466a6a83eb2bce873add40420410aaac89b09a-592cf31826550495.webp"
+      },
+      {
+        "n": 3,
+        "file": "https://s1.ibarakasen.org/data/optimized/15/4d/154dec2f8d0e434dae20376ea779163e604e777eb5280dfbf26aad5ff921ccd1-e386ec3167eab0a6.webp"
+      },
+      {
+        "n": 4,
+        "file": "https://s1.ibarakasen.org/data/optimized/4b/61/4b613de5c64dc1fe50e0ee570d95c87f9534a1dccaf1d34efd8bbc10957c448f-365333cc5fd8dbe0.webp"
+      },
+      {
+        "n": 5,
+        "file": "https://s1.ibarakasen.org/data/optimized/9b/d4/9bd4247e6b2277df4c42db3e9b3777edc4e0a78129ec8bea133c081f782cee36-8116ec3766cd3c6a.webp"
+      },
+      {
+        "n": 6,
+        "file": "https://s1.ibarakasen.org/data/optimized/7d/4e/7d4e759dd1adaac88498a6f3e6639debf6ac4d23e5ca2c1149c1f418ce061682-6fcd94e1d58c0773.webp"
+      },
+      {
+        "n": 7,
+        "file": "https://s1.ibarakasen.org/data/optimized/14/51/1451ba2fcb2f04fe7efbd9232ab89c084befe520def4b747b64da0cf1efe51bc-d70c085e6d360203.webp"
+      }
+    ],
+    "listed": null
+  }
+}

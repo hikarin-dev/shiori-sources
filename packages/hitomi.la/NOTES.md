@@ -53,7 +53,7 @@ the site's own menu of languages come from there; they're the site's, as its own
 
 ## Continuity
 
-Today's refs, page keys and kept shapes are those of the compatibility sheet (`.work/compatibility.md`): the key
+Today's refs, page keys and kept shapes are those `kept/hitomi.la/` and `today.json` show: the key
 `hitomi.la`, the gallery's number as the ref, pages stored as `hitomi://{ref}/{n}.{ext}`, and `sourceMetadata` holding
 the gallery's own values (`parodies` for the site's `parodys`, `files` with `hash` and `name`). An item keeps the same
 shape (`extra`), so `derive` reads both, and `pages` reads the pages from what was kept without a request.

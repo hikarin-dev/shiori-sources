@@ -101,9 +101,9 @@
   },
   "reader": {
     "Single Page": "reader",
-    "The other page layouts of its menu": {
-      "left": "the reader's own menu turns them on, at the same address, so no case can open them: every picture is read by the number in its own name, whichever way it is laid out"
-    }
+    "Double Page": "reader-double",
+    "Long Strip": "reader-long-strip",
+    "Wide Strip": "reader-wide-strip"
   },
   "fields": {
     "updated": "the API's `updatedAt` is when its entry was last edited, and its newest chapter is an id with no date",

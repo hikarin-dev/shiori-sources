@@ -12,8 +12,10 @@
       ],
       "filters": {
         "pages": "min-100",
-        "expunged": true,
-        "exclude": "female:ahegao, full color"
+        "exclude": "female:ahegao, full color",
+        "only": [
+          "expunged"
+        ]
       }
     }
   ],

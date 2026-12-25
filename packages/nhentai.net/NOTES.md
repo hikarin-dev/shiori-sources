@@ -69,7 +69,7 @@ were read from a public transcription and from clients that use it, as the playb
 
 ## Continuity
 
-Today's refs, page keys and kept shapes are those of the compatibility sheet (`.work/compatibility.md`): the key
+Today's refs, page keys and kept shapes are those `kept/nhentai.net/` and `today.json` show: the key
 `nhentai.net`, the gallery's number as the ref, `sourceMetadata` holding the API's own objects (`id`, `media_id`,
 `title`, `tags`, `num_pages`, `num_favorites`, `upload_date`, `pages` with `path`). An item keeps the same shape
 (`extra`), so `derive` reads both, and `pages` reads the pages from what was kept with no request.

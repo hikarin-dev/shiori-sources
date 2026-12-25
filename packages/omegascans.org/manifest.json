@@ -244,7 +244,7 @@
     },
     "S9.3": {
       "reason": "Today's galleries keep one form of ref only: a series by its slug, a chapter as `{series}~{chapter}`. No older form exists.",
-      "evidence": "The continuity sheet for the site (.work/compatibility.md): \"No older forms found\"; today.json gives the one form of a stored chapter's ref"
+      "evidence": "kept/omegascans.org/ (a record of each shape galleries of it keep), and today.json, which gives the one form of a stored chapter's ref"
     }
   }
 }

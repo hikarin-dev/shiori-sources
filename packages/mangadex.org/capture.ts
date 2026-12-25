@@ -5,7 +5,8 @@ import { defineCapture, type Listed } from '../../lib/index.ts';
 const FILE = /^[a-z]*(\d+)-[0-9a-f]{16,}\.[a-z]+$/i;
 
 export default defineCapture((at) => ({
-  pictures: '.md--page img',
+  // (The pages' own box is `.md--page`, but in a wide strip.)
+  pictures: '.md--reader-pages img',
   // (Not its file: a person may have the site show its smaller copies, under the same names.)
   page: (img) => Number(FILE.exec(img.alt)?.[1]) || null,
   listed: () => {

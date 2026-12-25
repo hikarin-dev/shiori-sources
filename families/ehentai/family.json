@@ -343,43 +343,43 @@
       ]
     },
     {
-      "id": "expunged",
-      "name": "Show expunged galleries",
-      "kind": "toggle",
+      "id": "only",
+      "name": "Show only",
+      "kind": "many",
       "on": [
         "search"
+      ],
+      "options": [
+        {
+          "id": "expunged",
+          "name": "Expunged"
+        },
+        {
+          "id": "torrent",
+          "name": "With a torrent"
+        }
       ]
     },
     {
-      "id": "torrent",
-      "name": "Only with a torrent",
-      "kind": "toggle",
+      "id": "lift",
+      "name": "Disable custom filters for",
+      "kind": "many",
       "on": [
         "search"
-      ]
-    },
-    {
-      "id": "any-language",
-      "name": "Lift my own language filter on the site",
-      "kind": "toggle",
-      "on": [
-        "search"
-      ]
-    },
-    {
-      "id": "any-uploader",
-      "name": "Lift my own uploader filter on the site",
-      "kind": "toggle",
-      "on": [
-        "search"
-      ]
-    },
-    {
-      "id": "any-tag",
-      "name": "Lift my own tag filter on the site",
-      "kind": "toggle",
-      "on": [
-        "search"
+      ],
+      "options": [
+        {
+          "id": "language",
+          "name": "Language"
+        },
+        {
+          "id": "uploader",
+          "name": "Uploader"
+        },
+        {
+          "id": "tags",
+          "name": "Tags"
+        }
       ]
     }
   ],
@@ -459,7 +459,7 @@
     },
     "S9.3": {
       "reason": "Today's galleries keep one form of ref only: the gallery's id (gid) as a string. No older form is found.",
-      "evidence": ".work/compatibility.md (Lasting ref: \"No older forms found\")"
+      "evidence": "kept/e-hentai.org/ and kept/exhentai.org/ (a record of each shape galleries of them keep: every one has that one form of ref)"
     }
   }
 }

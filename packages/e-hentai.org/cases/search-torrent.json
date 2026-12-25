@@ -5,8 +5,10 @@
     null,
     {
       "filters": {
-        "torrent": true,
-        "pages-most": "60"
+        "pages-most": "60",
+        "only": [
+          "torrent"
+        ]
       }
     }
   ],

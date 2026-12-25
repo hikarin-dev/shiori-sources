@@ -60,8 +60,7 @@ The family's, listed in full in `families/ehentai/NOTES.md`:
 - **Its API** is `https://exhentai.org/api.php` (JHenTai's `EXApi`), sent the session like every request to the site.
 - **Its pictures**: thumbnails on `s.exhentai.org` (sent the session) or the visitors' servers (`*.hath.network`, on
   any port); covers the API names; pages on the visitors' servers; a used-up allowance is `exhentai.org/img/509.gif`.
-- **Continuity**: the key `exhentai.org`, the gallery's id as the ref, pages kept as `exhentai://{ref}/{n}.{ext}` (the
-  compatibility sheet, `.work/compatibility.md`). The same gallery on E-Hentai is another gallery in the library, by
+- **Continuity**: the key `exhentai.org`, the gallery's id as the ref, pages kept as `exhentai://{ref}/{n}.{ext}` (as `kept/exhentai.org/` and `today.json` show). The same gallery on E-Hentai is another gallery in the library, by
   design.
 
 - **Signed out, recorded** (case `signed-out`): `exhentai.org/` sends the visitor to

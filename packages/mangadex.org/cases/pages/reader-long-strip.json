@@ -1,0 +1,45 @@
+{
+  "address": "https://mangadex.org/chapter/33de3015-67a5-43dc-86db-1b9790c5d560",
+  "press": [
+    "Menu",
+    "Single Page",
+    "Double Page"
+  ],
+  "gives": {
+    "open": {
+      "ref": "33de3015-67a5-43dc-86db-1b9790c5d560",
+      "chapter": "33de3015-67a5-43dc-86db-1b9790c5d560",
+      "kept": {
+        "kind": "chapter",
+        "chapterId": "33de3015-67a5-43dc-86db-1b9790c5d560"
+      }
+    },
+    "pages": [
+      {
+        "n": 1
+      },
+      {
+        "n": 2
+      },
+      {
+        "n": 3
+      },
+      {
+        "n": 4
+      },
+      {
+        "n": 5
+      },
+      {
+        "n": 6
+      },
+      {
+        "n": 7
+      },
+      {
+        "n": 8
+      }
+    ],
+    "listed": null
+  }
+}

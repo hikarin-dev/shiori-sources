@@ -113,8 +113,7 @@
   },
   "reader": {
     "Paged": "reader",
-    "Long strip, Horizontal strip": {
-      "left": "the reader's own menu turns them on, at the same address, so no case can open them: every picture is read by the number in its own name, whichever way it is laid out"
-    }
+    "Long strip": "reader-long-strip",
+    "Horizontal strip": "reader-horizontal-strip"
   }
 }

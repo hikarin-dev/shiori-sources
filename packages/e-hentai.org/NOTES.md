@@ -21,5 +21,4 @@ The family's, listed in full in `families/ehentai/NOTES.md`:
 - **Its API** is `https://api.e-hentai.org/api.php` (the wiki's), sent no session.
 - **Its pictures**: covers and thumbnails on `ehgt.org`, pages on the visitors' servers of the network the site runs
   (`*.hath.network`, on any port).
-- **Continuity**: the key `e-hentai.org`, the gallery's id as the ref, pages kept as `ehentai://{ref}/{n}.{ext}` (the
-  compatibility sheet, `.work/compatibility.md`).
+- **Continuity**: the key `e-hentai.org`, the gallery's id as the ref, pages kept as `ehentai://{ref}/{n}.{ext}` (as `kept/e-hentai.org/` and `today.json` show).
