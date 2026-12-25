@@ -1,7 +1,7 @@
 {
   "format": 1,
   "spec": "1",
-  "made": "2026-12-25T02:19:00.390Z",
+  "made": "2026-12-25T03:11:14.432Z",
   "packages": [
     {
       "id": "e-hentai.org",
@@ -437,7 +437,7 @@
     },
     {
       "id": "mangafire.to",
-      "version": "1.6",
+      "version": "1.7",
       "spec": "1.1",
       "name": "MangaFire",
       "icon": "https://mangafire.to/images/icons/favicon.svg",
@@ -460,18 +460,18 @@
       "needs": [
         "page"
       ],
-      "path": "packages/mangafire.to/1.6/",
+      "path": "packages/mangafire.to/1.7/",
       "files": {
-        "manifest.json": "be0ab4aa0d1b5ca8b2ae9714e29c8168b7cfd5913d39b1b5f2bfeb8cb1e12782",
+        "manifest.json": "44ffddd11fe76c47bf585aec0f42f31502188be52f506e377a9837586f698a8c",
         "source.js": "ff0c239c950bb2627bdffb72fc1a5342616954fe50cc2d19cf762685404a78b2",
         "page.js": "abcaadbb109b4300196a1977372a4383013b34db0abcac672dee3e338fe9e2e5",
         "capture.js": "7931e1c54b1b5bd1888efcc26fb99e4042dadc6f25c40abb861019a3ace1150e",
-        "report.json": "526a15dbccd6d7eca94d5a7c14d667776be119899bb3accd40bf47ee9a256a6b"
+        "report.json": "fd2089ad9bf5513e5ee513b1207d65711ef6202da6f517e79b81be5fe0f222a6"
       }
     },
     {
       "id": "nhentai.net",
-      "version": "1.2",
+      "version": "1.3",
       "spec": "1.0",
       "name": "nhentai",
       "icon": "https://nhentai.net/favicon.png",
@@ -488,12 +488,12 @@
         "t*.nhentai.net"
       ],
       "needs": [],
-      "path": "packages/nhentai.net/1.2/",
+      "path": "packages/nhentai.net/1.3/",
       "files": {
-        "manifest.json": "d2ceca45fdd0680225e9fc590c0f7350c813d2c9a0d4f9064c5d478d290fa89a",
-        "source.js": "6ba93482eb640b20c93096d8da83c0360ee6011d685159c8c28bdf5c2414d010",
-        "capture.js": "779c6413917a1612722a0624e44488a08691210d6518015cd1f5f5aabc7519a9",
-        "report.json": "d995590eccc84ac100b9cede92e0e5646f8c8b8e4f6008ce86cb8dcdf2a544cc"
+        "manifest.json": "87a57b552fa44858d445fd7699bd94f929d29133fd34c08a2cb9e82835ca54f8",
+        "source.js": "2349ff6200ac3954dad5d0754b69130b9b4b216438eec4d332277779295cfa67",
+        "capture.js": "9cffdc144cb80003509783f22c2d79b5cdb210a9c157b2dd91fcb05a5adc49e4",
+        "report.json": "29effcc513f6855aa1083b54c54256818c9d09d432d83a7aa0b299372d9fc5c1"
       }
     },
     {
