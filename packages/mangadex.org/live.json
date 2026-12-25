@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-25T16:22:56.012Z",
+  "at": "2026-12-25T21:25:47.939Z",
   "sourceHash": "6679ee8167e26178fd701ccc4f50a6f9d8bea8f469193209d3b2331a10b45ac9",
-  "requests": 72,
+  "requests": 76,
   "hosts": [
     "api.mangadex.org",
     "cmdxd98sb0x3yprd.mangadex.network",
@@ -60,7 +60,8 @@
     "search-year-last": "same",
     "search-year": "same",
     "seasonal-1": "same",
-    "self-published-1": "same"
+    "self-published-1": "same",
+    "search-several": "same"
   },
   "asked": {
     "chapters-chosen-language": "2026-12-25T16:22:56.012Z",
@@ -104,7 +105,7 @@
     "search-not-theme": "2026-12-25T16:22:56.012Z",
     "search-only": "2026-12-25T16:22:56.012Z",
     "search-person": "2026-12-25T16:22:56.012Z",
-    "search-popular-last": "2026-12-25T16:22:56.012Z",
+    "search-popular-last": "2026-12-25T21:22:05.054Z",
     "search-rated-last": "2026-12-25T16:22:56.012Z",
     "search-rated": "2026-12-25T16:22:56.012Z",
     "search-relevance": "2026-12-25T16:22:56.012Z",
@@ -115,7 +116,8 @@
     "search-year-last": "2026-12-25T16:22:56.012Z",
     "search-year": "2026-12-25T16:22:56.012Z",
     "seasonal-1": "2026-12-25T16:22:56.012Z",
-    "self-published-1": "2026-12-25T16:22:56.012Z"
+    "self-published-1": "2026-12-25T16:22:56.012Z",
+    "search-several": "2026-12-25T21:25:47.939Z"
   },
   "icon": "same",
   "lists": {

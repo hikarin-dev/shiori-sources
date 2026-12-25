@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://ltn.gold-usergeneratedcontent.net/type/artistcg-all.nozomi",
+    "headers": {
+      "referer": "https://hitomi.la/"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://ltn.gold-usergeneratedcontent.net/type/artistcg-all.nozomi",
+    "headers": {
+      "content-type": "application/x-nozomi",
+      "content-length": "1010312"
+    },
+    "body": "get-ltn-gold-usergeneratedcontent-net-type-artistcg-all-nozomi-5d7dc7a5.bin"
+  },
+  "at": "2026-12-25T21:25:32.263Z"
+}

@@ -5,6 +5,10 @@
     "value": {
       "path": "/titles",
       "params": {
+        "types": [
+          "manga",
+          "manhwa"
+        ],
         "content_ratings": [
           "safe"
         ],
@@ -32,7 +36,7 @@
               "small": "https://s.mfcdn.nl/images/poster/6/e6/6e6cd1659213affb55e4993269fc39ac@100.webp"
             },
             "rank": 1,
-            "rated_avg": 9.16,
+            "rated_avg": 9.17,
             "slug": "overgeared",
             "status": "releasing",
             "title": "Overgeared",
@@ -58,25 +62,6 @@
             "type": "manga",
             "url": "/title/dkw-one-piece",
             "year": 1997
-          },
-          {
-            "chapter_updated_at": 1797634800,
-            "content_rating": "safe",
-            "id": "ro8ro",
-            "latest_chapter": 176,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18@100.webp"
-            },
-            "rank": 3,
-            "rated_avg": 7.67,
-            "slug": "all-class-awakening-god-slayer",
-            "status": "releasing",
-            "title": "All-Class Awakening: God Slayer",
-            "type": "manhua",
-            "url": "/title/ro8ro-all-class-awakening-god-slayer",
-            "year": 2025
           },
           {
             "chapter_updated_at": 1797854400,
@@ -108,7 +93,7 @@
               "small": "https://s.mfcdn.nl/images/poster/3/09/30956a4b558b74c98ec542b62afb41e6@100.webp"
             },
             "rank": 5,
-            "rated_avg": 9.86,
+            "rated_avg": 9.87,
             "slug": "yeokdaegeup-yeongji-seolgyesa",
             "status": "finished",
             "title": "The Greatest Estate Developer",
@@ -134,25 +119,6 @@
             "type": "manhwa",
             "url": "/title/5k9q-omniscient-readers-viewpoint",
             "year": 2020
-          },
-          {
-            "chapter_updated_at": 1797728400,
-            "content_rating": "safe",
-            "id": "ykp3x",
-            "latest_chapter": 951,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/7/21/7212a44497158284fb31c77cc1330191.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/7/21/7212a44497158284fb31c77cc1330191@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/7/21/7212a44497158284fb31c77cc1330191@100.webp"
-            },
-            "rank": 9,
-            "rated_avg": 9.6,
-            "slug": "the-devil-butler",
-            "status": "releasing",
-            "title": "The Devil Butler",
-            "type": "manhua",
-            "url": "/title/ykp3x-the-devil-butler",
-            "year": 2019
           },
           {
             "chapter_updated_at": 1784804550,
@@ -221,7 +187,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/3/e5/3e56049fe0b9c9cddaf354a3a01a4eed@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/3/e5/3e56049fe0b9c9cddaf354a3a01a4eed@100.webp"
             },
-            "rank": 17,
+            "rank": 15,
             "rated_avg": 9.74,
             "slug": "shangri-la-frontier-from-trash-game-hunter-to-god-tier-game-master",
             "status": "releasing",
@@ -240,7 +206,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/7/94/79480450ebb3e55ede1cd2c3c4c4783b@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/7/94/79480450ebb3e55ede1cd2c3c4c4783b@100.webp"
             },
-            "rank": 18,
+            "rank": 16,
             "rated_avg": 9.45,
             "slug": "the-beginning-after-the-endd",
             "status": "on_hiatus",
@@ -248,63 +214,6 @@
             "type": "manhwa",
             "url": "/title/6v55p-the-beginning-after-the-endd",
             "year": 2018
-          },
-          {
-            "chapter_updated_at": 1798002001,
-            "content_rating": "safe",
-            "id": "kxozr",
-            "latest_chapter": 165,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/f/0a/f0ac4b1091307c5a1f12dddf0fffb31a.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/f/0a/f0ac4b1091307c5a1f12dddf0fffb31a@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/f/0a/f0ac4b1091307c5a1f12dddf0fffb31a@100.webp"
-            },
-            "rank": 20,
-            "rated_avg": 7.79,
-            "slug": "god-level-assassin-im-the-shadow",
-            "status": "releasing",
-            "title": "God-Tier Assassin: I Am the Shadow",
-            "type": "manhua",
-            "url": "/title/kxozr-god-level-assassin-im-the-shadow",
-            "year": 2025
-          },
-          {
-            "chapter_updated_at": 1797454801,
-            "content_rating": "safe",
-            "id": "m2y8v",
-            "latest_chapter": 343,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/2/8d/28d5396bf83d0850e9c7ec19ca424446.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/2/8d/28d5396bf83d0850e9c7ec19ca424446@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/2/8d/28d5396bf83d0850e9c7ec19ca424446@100.webp"
-            },
-            "rank": 21,
-            "rated_avg": 8.93,
-            "slug": "nano-machinee",
-            "status": "releasing",
-            "title": "Nano Machine",
-            "type": "manhwa",
-            "url": "/title/m2y8v-nano-machinee",
-            "year": 2020
-          },
-          {
-            "chapter_updated_at": 1797603306,
-            "content_rating": "safe",
-            "id": "42kvx",
-            "latest_chapter": 210,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/9/9c/99c878b9b14ad5611805529c9a9cf3ec.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/9/9c/99c878b9b14ad5611805529c9a9cf3ec@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/9/9c/99c878b9b14ad5611805529c9a9cf3ec@100.webp"
-            },
-            "rank": 22,
-            "rated_avg": 9.51,
-            "slug": "my-new-girlfriend-is-not-human",
-            "status": "releasing",
-            "title": "My New Girlfriend Is Not Human?",
-            "type": "other",
-            "url": "/title/42kvx-my-new-girlfriend-is-not-human",
-            "year": 2024
           },
           {
             "chapter_updated_at": 1797660000,
@@ -316,8 +225,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/4/b9/4b913c760078246f88cc4a1de3a3da01@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/4/b9/4b913c760078246f88cc4a1de3a3da01@100.webp"
             },
-            "rank": 24,
-            "rated_avg": 9.64,
+            "rank": 23,
+            "rated_avg": 9.63,
             "slug": "kagurabachii",
             "status": "releasing",
             "title": "Kagurabachi",
@@ -326,23 +235,23 @@
             "year": 2023
           },
           {
-            "chapter_updated_at": 1797811201,
+            "chapter_updated_at": 1797454801,
             "content_rating": "safe",
-            "id": "qk47j",
-            "latest_chapter": 594,
+            "id": "m2y8v",
+            "latest_chapter": 343,
             "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/2/60/260ca97e603ebb041b573d09e2243f74.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/2/60/260ca97e603ebb041b573d09e2243f74@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/2/60/260ca97e603ebb041b573d09e2243f74@100.webp"
+              "large": "https://s.mfcdn.nl/images/poster/2/8d/28d5396bf83d0850e9c7ec19ca424446.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/8d/28d5396bf83d0850e9c7ec19ca424446@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/8d/28d5396bf83d0850e9c7ec19ca424446@100.webp"
             },
-            "rank": 23,
-            "rated_avg": 9.45,
-            "slug": "rebirth-of-the-ultimate-master",
+            "rank": 24,
+            "rated_avg": 8.93,
+            "slug": "nano-machinee",
             "status": "releasing",
-            "title": "Rebirth of the Ultimate Master",
-            "type": "manhua",
-            "url": "/title/qk47j-rebirth-of-the-ultimate-master",
-            "year": 2021
+            "title": "Nano Machine",
+            "type": "manhwa",
+            "url": "/title/m2y8v-nano-machinee",
+            "year": 2020
           },
           {
             "chapter_updated_at": 1797436801,
@@ -373,33 +282,14 @@
               "medium": "https://s.mfcdn.nl/images/poster/8/dc/8dc9a841ccd6e84b0c79182a9741532c@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/8/dc/8dc9a841ccd6e84b0c79182a9741532c@100.webp"
             },
-            "rank": 26,
-            "rated_avg": 9.07,
+            "rank": 27,
+            "rated_avg": 9.05,
             "slug": "the-bastard-of-swordborne",
             "status": "on_hiatus",
             "title": "The Bastard of Swordborne",
             "type": "manhwa",
             "url": "/title/90vp0-the-bastard-of-swordborne",
             "year": 2024
-          },
-          {
-            "chapter_updated_at": 1798012801,
-            "content_rating": "safe",
-            "id": "418lo",
-            "latest_chapter": 251,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/a/1c/a1cabad5610b82b7b954556915b31072.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/a/1c/a1cabad5610b82b7b954556915b31072@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/a/1c/a1cabad5610b82b7b954556915b31072@100.webp"
-            },
-            "rank": 27,
-            "rated_avg": 6.62,
-            "slug": "infinite-evolution-starting-from-zero",
-            "status": "releasing",
-            "title": "Infinite Evolution Starting from Zero",
-            "type": "manhua",
-            "url": "/title/418lo-infinite-evolution-starting-from-zero",
-            "year": 2025
           },
           {
             "chapter_updated_at": 1710504697,
@@ -421,22 +311,22 @@
             "year": 1999
           },
           {
-            "chapter_updated_at": 1797724866,
+            "chapter_updated_at": 1797984135,
             "content_rating": "safe",
-            "id": "w1nz4",
-            "latest_chapter": 105,
+            "id": "kkym4",
+            "latest_chapter": 199,
             "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/0/e2/0e27de0825dc052a50f87ed2104ad7c1.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/0/e2/0e27de0825dc052a50f87ed2104ad7c1@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/0/e2/0e27de0825dc052a50f87ed2104ad7c1@100.webp"
+              "large": "https://s.mfcdn.nl/images/poster/4/94/494d641681e42e5d86625f2c91cc74c3.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/94/494d641681e42e5d86625f2c91cc74c3@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/94/494d641681e42e5d86625f2c91cc74c3@100.webp"
             },
-            "rank": 29,
-            "rated_avg": 9.43,
-            "slug": "my-blasted-reincarnated-life",
-            "status": "finished",
-            "title": "My Blasted Reincarnated Life",
+            "rank": 30,
+            "rated_avg": 8.95,
+            "slug": "the-infinite-mage",
+            "status": "releasing",
+            "title": "The Infinite Mage",
             "type": "manhwa",
-            "url": "/title/w1nz4-my-blasted-reincarnated-life",
+            "url": "/title/kkym4-the-infinite-mage",
             "year": 2022
           },
           {
@@ -459,22 +349,22 @@
             "year": 2023
           },
           {
-            "chapter_updated_at": 1797984135,
+            "chapter_updated_at": 1797724866,
             "content_rating": "safe",
-            "id": "kkym4",
-            "latest_chapter": 199,
+            "id": "w1nz4",
+            "latest_chapter": 105,
             "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/4/94/494d641681e42e5d86625f2c91cc74c3.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/4/94/494d641681e42e5d86625f2c91cc74c3@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/4/94/494d641681e42e5d86625f2c91cc74c3@100.webp"
+              "large": "https://s.mfcdn.nl/images/poster/0/e2/0e27de0825dc052a50f87ed2104ad7c1.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/e2/0e27de0825dc052a50f87ed2104ad7c1@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/e2/0e27de0825dc052a50f87ed2104ad7c1@100.webp"
             },
             "rank": 32,
-            "rated_avg": 8.97,
-            "slug": "the-infinite-mage",
-            "status": "releasing",
-            "title": "The Infinite Mage",
+            "rated_avg": 9.43,
+            "slug": "my-blasted-reincarnated-life",
+            "status": "finished",
+            "title": "My Blasted Reincarnated Life",
             "type": "manhwa",
-            "url": "/title/kkym4-the-infinite-mage",
+            "url": "/title/w1nz4-my-blasted-reincarnated-life",
             "year": 2022
           },
           {
@@ -487,14 +377,33 @@
               "medium": "https://s.mfcdn.nl/images/poster/0/61/061aa5ac7055ef667c666aaba85a674c@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/0/61/061aa5ac7055ef667c666aaba85a674c@100.webp"
             },
-            "rank": 37,
-            "rated_avg": 9.17,
+            "rank": 33,
+            "rated_avg": 9.16,
             "slug": "solo-leveling",
             "status": "finished",
             "title": "Solo Leveling",
             "type": "manhwa",
             "url": "/title/52x0-solo-leveling",
             "year": 2018
+          },
+          {
+            "chapter_updated_at": 1797951601,
+            "content_rating": "safe",
+            "id": "0m1q9",
+            "latest_chapter": 102,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/61/c610c0f501894cf5e1e07f043ecc8dd1.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/61/c610c0f501894cf5e1e07f043ecc8dd1@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/61/c610c0f501894cf5e1e07f043ecc8dd1@100.webp"
+            },
+            "rank": 35,
+            "rated_avg": 8.6,
+            "slug": "the-apocalypse-level-death-knight-returns",
+            "status": "releasing",
+            "title": "The Apocalypse-Level Death Knight Returns",
+            "type": "manhwa",
+            "url": "/title/0m1q9-the-apocalypse-level-death-knight-returns",
+            "year": 2025
           },
           {
             "chapter_updated_at": 1763234827,
@@ -516,45 +425,7 @@
             "year": 2001
           },
           {
-            "chapter_updated_at": 1796598001,
-            "content_rating": "safe",
-            "id": "yq6vj",
-            "latest_chapter": 253,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/7/bf/7bf7b4c2cd1aba66351ba56fc129c8b6.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/7/bf/7bf7b4c2cd1aba66351ba56fc129c8b6@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/7/bf/7bf7b4c2cd1aba66351ba56fc129c8b6@100.webp"
-            },
-            "rank": 34,
-            "rated_avg": 8.67,
-            "slug": "the-remarried-empress",
-            "status": "releasing",
-            "title": "The Remarried Empress",
-            "type": "manhwa",
-            "url": "/title/yq6vj-the-remarried-empress",
-            "year": 2019
-          },
-          {
-            "chapter_updated_at": 1797951601,
-            "content_rating": "safe",
-            "id": "0m1q9",
-            "latest_chapter": 102,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/c/61/c610c0f501894cf5e1e07f043ecc8dd1.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/c/61/c610c0f501894cf5e1e07f043ecc8dd1@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/c/61/c610c0f501894cf5e1e07f043ecc8dd1@100.webp"
-            },
-            "rank": 39,
-            "rated_avg": 8.6,
-            "slug": "the-apocalypse-level-death-knight-returns",
-            "status": "releasing",
-            "title": "The Apocalypse-Level Death Knight Returns",
-            "type": "manhwa",
-            "url": "/title/0m1q9-the-apocalypse-level-death-knight-returns",
-            "year": 2025
-          },
-          {
-            "chapter_updated_at": 1798120800,
+            "chapter_updated_at": 1798156841,
             "content_rating": "safe",
             "id": "krq9",
             "latest_chapter": 164,
@@ -590,6 +461,139 @@
             "type": "manga",
             "url": "/title/mvzz-hajime-no-ippo-fighting-spirit",
             "year": 1989
+          },
+          {
+            "chapter_updated_at": 1796598001,
+            "content_rating": "safe",
+            "id": "yq6vj",
+            "latest_chapter": 253,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/bf/7bf7b4c2cd1aba66351ba56fc129c8b6.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/bf/7bf7b4c2cd1aba66351ba56fc129c8b6@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/bf/7bf7b4c2cd1aba66351ba56fc129c8b6@100.webp"
+            },
+            "rank": 39,
+            "rated_avg": 8.66,
+            "slug": "the-remarried-empress",
+            "status": "releasing",
+            "title": "The Remarried Empress",
+            "type": "manhwa",
+            "url": "/title/yq6vj-the-remarried-empress",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1798070596,
+            "content_rating": "safe",
+            "id": "j20vy",
+            "latest_chapter": 73,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/20/7200ef274913c2dfc54ba0c24c45f243.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/20/7200ef274913c2dfc54ba0c24c45f243@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/20/7200ef274913c2dfc54ba0c24c45f243@100.webp"
+            },
+            "rank": 42,
+            "rated_avg": 8.94,
+            "slug": "how-to-survive-as-a-wandering-knight",
+            "status": "finished",
+            "title": "The Wandering Knight's Survival Manual",
+            "type": "manhwa",
+            "url": "/title/j20vy-how-to-survive-as-a-wandering-knight",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1783304977,
+            "content_rating": "safe",
+            "id": "511q",
+            "latest_chapter": 143.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/cf/2cfc2025023a21bc218e2b583c7ca840.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/cf/2cfc2025023a21bc218e2b583c7ca840@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/cf/2cfc2025023a21bc218e2b583c7ca840@100.webp"
+            },
+            "rank": 43,
+            "rated_avg": 9.67,
+            "slug": "tokyo-ghoul",
+            "status": "finished",
+            "title": "Tokyo Ghoul",
+            "type": "manga",
+            "url": "/title/511q-tokyo-ghoul",
+            "year": 2011
+          },
+          {
+            "chapter_updated_at": 1795363203,
+            "content_rating": "safe",
+            "id": "jpvky",
+            "latest_chapter": 190.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/ca/8cae0322de04ce8c4beec2df258ecdeb.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/ca/8cae0322de04ce8c4beec2df258ecdeb@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/ca/8cae0322de04ce8c4beec2df258ecdeb@100.webp"
+            },
+            "rank": 44,
+            "rated_avg": 9.26,
+            "slug": "revenge-of-the-baskerville-bloodhound",
+            "status": "on_hiatus",
+            "title": "Revenge of the Baskerville Bloodhound",
+            "type": "manhwa",
+            "url": "/title/jpvky-revenge-of-the-baskerville-bloodhound",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1797697814,
+            "content_rating": "safe",
+            "id": "yjvwx",
+            "latest_chapter": 42.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2@100.webp"
+            },
+            "rank": 45,
+            "rated_avg": 9.39,
+            "slug": "osoraku-kanojo-wa-ore-no-aniki-o-neratteru",
+            "status": "releasing",
+            "title": "She's Likely Aiming for My Older Brother",
+            "type": "manga",
+            "url": "/title/yjvwx-osoraku-kanojo-wa-ore-no-aniki-o-neratteru",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797087601,
+            "content_rating": "safe",
+            "id": "29yqq",
+            "latest_chapter": 225,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/98/f98926211c8f0700b7efa2e3f31b7904.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/98/f98926211c8f0700b7efa2e3f31b7904@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/98/f98926211c8f0700b7efa2e3f31b7904@100.webp"
+            },
+            "rank": 46,
+            "rated_avg": 9.44,
+            "slug": "the-swordmasters-sonn",
+            "status": "releasing",
+            "title": "The Swordmaster's Son",
+            "type": "manhwa",
+            "url": "/title/29yqq-the-swordmasters-sonn",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1794738097,
+            "content_rating": "safe",
+            "id": "2onw2",
+            "latest_chapter": 187,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/9b/a9b11226e6775b0e2a428fa25baf718e.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/9b/a9b11226e6775b0e2a428fa25baf718e@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/9b/a9b11226e6775b0e2a428fa25baf718e@100.webp"
+            },
+            "rank": 49,
+            "rated_avg": 9.43,
+            "slug": "the-guy-she-was-interested-in-wasnt-a-guy-at-alll",
+            "status": "releasing",
+            "title": "The Guy She Was Interested in Wasn't a Guy at All",
+            "type": "manga",
+            "url": "/title/2onw2-the-guy-she-was-interested-in-wasnt-a-guy-at-alll",
+            "year": 2022
           }
         ],
         "meta": {
@@ -602,5 +606,5 @@
       "type": "application/octet-stream"
     }
   },
-  "at": "2026-12-24T15:06:23.059Z"
+  "at": "2026-12-25T21:17:13.951Z"
 }

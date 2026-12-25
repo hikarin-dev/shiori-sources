@@ -1,0 +1,35 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "people": [
+        {
+          "name": "shamashiel",
+          "role": "art"
+        }
+      ],
+      "filters": {
+        "category": [
+          "imageset",
+          "doujinshi",
+          "artistcg"
+        ]
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-ltn-gold-usergeneratedcontent-net-artist-shamashiel-all-nozo-842eb118",
+    "get-ltn-gold-usergeneratedcontent-net-type-imageset-all-nozomi-8c32693b",
+    "get-ltn-gold-usergeneratedcontent-net-type-doujinshi-all-nozomi-79c3b8fa",
+    "get-ltn-gold-usergeneratedcontent-net-type-artistcg-all-nozomi-5d7dc7a5",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4071542-js-0fe6aa5f",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3439814-js-3bc28ea0",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3079330-js-9ee3275c"
+  ],
+  "gives": "search-several.answer.json"
+}

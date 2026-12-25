@@ -10,7 +10,7 @@ npm run sources -- <command>
 | Command | What it does |
 |---|---|
 | `new <id> --kind <works\|series\|both> [--family <name>]` | Writes a new package to start from |
-| `record <id> [case…]` | Runs cases against the site, in Shiori Desktop's runner, or in a browser's (Edge or Chrome, on a profile of its own) where the manifest needs what Shiori Desktop can't give. What's recorded already is free. The rest is asked once, recorded and counted |
+| `record <id> [case…]` | Runs cases against the site, in Shiori Desktop's runner, or in a browser's (Edge or Chrome, on a profile of its own) where the manifest needs what Shiori Desktop can't give. What's recorded already is free. The rest is asked once, recorded and counted. With no case named it runs them all, some minutes for a big source: name those you changed |
 | `replay <id>` | Runs every case from the recordings, offline, and says what fails |
 | `check <id>` | The lint, the type check, replay, and every check the tester owns: one verdict per point. Lists the recordings no case asks |
 | `prune <id>` | Removes the recordings and exchanges no case asks |
@@ -222,6 +222,8 @@ it. For a site people already have galleries from, it's the key those galleries 
 - A window of time over a popular list (today, this week, this year) is a list of its own, never a filter (S3.4).
 - One search asks for a genre, a type, a language, a status and a year at once, as many as the source has, with what one recorded title has of each (S3.4): read
   that every title it answers has them all.
+- **Ask for two at once** of what a title is one of (two types, two languages, two statuses): the site's own page may take one where its request takes several, and a site
+  that takes both may answer the last alone. Read that a title of each comes back (S3.4). Two that a site can't be asked for are `single` in `options.json`, with what it answered.
 - Each filter is asked for once beside the same search without it. One that gives the same titles is asked again where it should
   matter (two tags for "any of them", an older part for one that hides duplicates), and is left out in `options.json` if
   it never does; an option a recorded answer shows finds nothing is left out too (S3.4). Options aren't asked one by one to look for such.
@@ -306,6 +308,7 @@ source from being ready, and `check` names it under "needs live" with the comman
 
 ### 8. Hand over
 
+- Prune last: it removes what `ask` and `read` brought too, which `NOTES.md` and `options.json` were written from.
 - Before committing, `prune <id>` when `check` lists recordings no case asks (`unused`): a case
   recorded again or renamed leaves its old ones behind, and they'd be committed for nothing.
 - Read each recording `check` lists under `people` (other readers, buyers, commenters, uploaders,

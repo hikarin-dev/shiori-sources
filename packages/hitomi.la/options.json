@@ -11,7 +11,8 @@
     "Popular: Year": "popular-year",
     "Random": {
       "left": "it has no parts that move on: each asking is another order"
-    }
+    },
+    "orderbydirection:asc (typed)": "oldest"
   },
   "filters": {
     "language:": "language",
@@ -91,7 +92,10 @@
     "type:": "category",
     "language:": "languages",
     "a or b, two_words": "typed",
-    "orderby:, orderbykey:, orderbydirection:": {
+    "orderbydirection:asc": {
+      "left": "an order of the search: `oldest`"
+    },
+    "orderby:, orderbykey:": {
       "left": "the order is the search's own here, and its page's control says each"
     }
   },
@@ -102,11 +106,18 @@
   "choices": {
     "category": {
       "count": 6,
-      "at": "https://hitomi.la/search.html"
+      "at": "https://tagindex.hitomi.la/type.json",
+      "left": {
+        "anime": "videos, with no pages to read: left out of every list too"
+      }
     },
     "language": {
-      "count": 44,
-      "at": "https://hitomi.la/"
+      "count": 48,
+      "at": "https://tagindex.hitomi.la/language.json",
+      "left": {
+        "croatian": "one title is counted in it, and the site has no list of the language (404)",
+        "slovenian": "one title is counted in it, and the site has no list of the language (404)"
+      }
     }
   }
 }

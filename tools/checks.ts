@@ -13,7 +13,7 @@ import {
 } from './host.ts';
 import { DECLARABLE } from '../lib/words.ts';
 import { siteReplaces } from './lint.ts';
-import { choicesFault, chosenParts, fieldsFault, frontUnproven, kindsFault, languagesFault, layoutFault, listingsFault, partsOf, readerFault, tagsFault, uncounted, unproven, why, wordsFault, type OfferedMore } from './offered.ts';
+import { choicesFault, chosenParts, fieldsFault, frontUnproven, kindsFault, languagesFault, layoutFault, listingsFault, partsOf, readerFault, realOf, singleFault, tagsFault, uncounted, unproven, why, wordsFault, type OfferedMore } from './offered.ts';
 import { joined, misfit, sameOfAll, untold } from './fits.ts';
 import { needsSignIn, type Package } from './store.ts';
 import type { Asked, Case, Loaded, Output, PageCase, PageSeen, PictureSeen, Ran } from './replay/shapes.ts';
@@ -166,7 +166,7 @@ function optionsFault(offered: Offered | undefined, manifest: Manifest): string 
     const unsaid = (kind === 'orders' ? sorts : filters).find((id) => !Object.values(said).includes(id));
     if (unsaid) return `options.json: the manifest's "${unsaid}" is none of the site's ${kind} it names`;
   }
-  const made = kindsFault(manifest.filters ?? []) ?? tagsFault(offered, manifest) ?? layoutFault(manifest);
+  const made = kindsFault(manifest.filters ?? []) ?? tagsFault(offered, manifest) ?? singleFault(offered, manifest) ?? layoutFault(manifest);
   if (made) return made;
   const apart = manifest.search && lists.find((id) => !sorts.includes(id) && !(typeof offered.lists?.[id] === 'string' && offered.lists[id].trim()));
   return apart ? `the list "${apart}" isn't an order of the search: make it one, or say in options.json (\`lists\`) why the site's search can't be in that order` : null;
@@ -388,6 +388,8 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       const asks = of('list', 'search').map(({ c, r }) => ({ c, how: (c.args[2] ?? {}) as How, items: (r.value as unknown as { items: Item[] }).items.map((item) => ({ ...told.get(item.ref), ...item })) }));
       for (const { c, how, items: got } of asks) { const wrong = misfit(got, how, manifest); if (wrong) return failed(`${c.name}: ${wrong}`); }
       const chose = (how: How, id: string) => how.filters?.[id] !== undefined;
+      const strange = (manifest.filters ?? []).flatMap((f) => (f.options ? asks.flatMap(({ c, how }) => realOf(how.filters?.[f.id]).filter((id) => !f.options!.some((o) => (typeof o === 'string' ? o : o.id) === id)).map((id) => ({ c, f, id }))) : []))[0];
+      if (strange) return failed(`${strange.c.name} chooses "${strange.id}" of the filter "${strange.f.id}", which has no such option: no person can choose it`);
       const shut = (manifest.filters ?? []).flatMap((f) => asks.filter(({ how, items: got }) => !got.length && chosenParts(f, how.filters?.[f.id]).includes(`${f.id}.narrow`)).map(({ c }) => ({ c, f })))[0];
       if (shut) return failed(`${shut.c.name} asks for a narrow range of "${shut.f.id}" and finds nothing: a site may refuse one so close. Ask it for wider and leave out what doesn't fit, or choose ends that some titles stand between`);
       const bare = (manifest.filters ?? []).find(({ id }) => asks.some(({ how }) => chose(how, id)) && !asks.some(({ how, items: got }) => chose(how, id) && got.length));
@@ -396,7 +398,8 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       const partsIn = (how: How) => (manifest.filters ?? []).flatMap((f) => chosenParts(f, how.filters?.[f.id]));
       const shows = new Set(asks.flatMap(({ how, items: got }) => { const mute = untold(got, how, manifest); return got.length ? partsIn(how).filter((part) => !mute.has(part)) : []; }));
       const unseen = asks.flatMap(({ c, how, items: got }) => (got.length ? [...untold(got, how, manifest)].filter(([part]) => partsIn(how).includes(part) && !shows.has(part)).map(([, what]) => ({ c, what, ref: got[0]!.ref })) : []))[0];
-      if (unseen) return none(`${unseen.c.name} asks for ${unseen.what}, and no title it answers says whether it is: open one of them in an \`item\` case ("${unseen.ref}"), so it can be held against the filter`);
+      if (unseen) return none(/ alone of them$/.test(unseen.what) ? `${unseen.c.name} asks for ${unseen.what}: choose two the site has a title of each on the part it answers, or open one of each in an \`item\` case where no card says it`
+        : `${unseen.c.name} asks for ${unseen.what}, and no title it answers says whether it is: open one of them in an \`item\` case ("${unseen.ref}"), so it can be held against the filter`);
       const at = joined(manifest);
       return !at.length || asks.some(({ how, items: got }) => got.length && at.every((id) => chose(how, id) || partsIn(how).includes(id))) ? pass
         : none(`no case asks for ${at.join(', ')} at once and finds something (a site may join them by "or"): choose what one recorded title has of each`);
@@ -457,7 +460,14 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
         if (manifest.details === 'apart' && most < longest) return failed(`a part has up to ${longest} cards, and no case asks \`detailsOf\` of more than ${most}: a case asks it of a whole part's`);
         if (!dear && manifest.details === 'each') return failed('`detailsOf` takes fewer requests than it has cards, so `details` is `apart`');
       }
-      return pass;
+      // The library judges a title by its tags before it is opened: a card that says some says every one.
+      const named = (item: Item) => (item.tags ?? []).map((t) => `${t.kind}:${t.name}`);
+      const whole = new Map(of('item').map(({ r }) => [(r.value as { ref: string }).ref, r.value as unknown as Item]));
+      const both = of('list', 'search', 'detailsOf').flatMap(({ c, r }) => (c.call === 'detailsOf' ? r.value as unknown as Item[] : (r.value as unknown as { items: Item[] }).items).filter((card) => card.tags?.length && whole.has(card.ref)).map((card) => ({ c, card })));
+      return !both.length ? pass : each(both, '', ({ c, card }) => {
+        const less = named(whole.get(card.ref)!).filter((one) => !named(card).includes(one));
+        return less.length ? `${c.name}: the card of "${card.ref}" lacks ${less.length} of its tags (${less.slice(0, 3).join(', ')}): a list that names only some leaves them out, and \`detailsOf\` gives them all` : null;
+      });
     },
     'S3.8': () => each(rosters.filter(({ chapters: list }) => list.length >= 3), 'no case answers a list of three chapters or more', ({ chapters: list, asked, name }) => (asked >= list.length ? `${name} took ${asked} requests for ${list.length} chapters` : null)),
     'S3.9': () => {
@@ -738,7 +748,7 @@ export function waiting(e: Evidence, all: Record<string, Verdict>): string[] {
     ...(manifest.search && !proved.some((c) => c.call === 'search') ? [['search', 'search is declared and no case asks it'] as [string, string]] : []),
     ...(manifest.filters ?? []).flatMap((f) => {
       const shown = new Set(proved.filter((c) => c.call === 'list' || c.call === 'search').flatMap((c) => chosenParts(f, (args(c, 2) as How | undefined)?.filters?.[f.id])));
-      return partsOf(f).filter((part) => !shown.has(part)).map((part): [string, string] => [`filter:${part}`, `the filter "${part}" is declared and no case chooses it${part.endsWith('.narrow') ? ' (both ends, at most 20 apart)' : ''}`]);
+      return partsOf(f).filter((part) => !shown.has(part)).map((part): [string, string] => [`filter:${part}`, `the filter "${part}" is declared and no case chooses it${part.endsWith('.narrow') ? ' (both ends, at most 20 apart)' : part.endsWith('.several') ? ' (two of its options at once, a title of each coming back)' : ''}`]);
     }),
     ...(manifest.search?.people ?? []).filter((role) => !proved.some((c) => c.call === 'search' && (args(c, 2) as How | undefined)?.people?.some((p) => p.role === role)))
       .map((role): [string, string] => [`person:${role}`, `a search by a person in the role "${role}" is declared and no case asks it`]),

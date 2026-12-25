@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://ltn.gold-usergeneratedcontent.net/artist/shamashiel-all.nozomi",
+    "headers": {
+      "referer": "https://hitomi.la/"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://ltn.gold-usergeneratedcontent.net/artist/shamashiel-all.nozomi",
+    "headers": {
+      "content-type": "application/x-nozomi",
+      "content-length": "12"
+    },
+    "body": "get-ltn-gold-usergeneratedcontent-net-artist-shamashiel-all-nozo-842eb118.bin"
+  },
+  "at": "2026-12-25T21:25:30.604Z"
+}

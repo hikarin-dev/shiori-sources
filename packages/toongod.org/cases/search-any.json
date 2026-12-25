@@ -11,7 +11,11 @@
             "bl"
           ],
           "match": "any"
-        }
+        },
+        "status": [
+          "ongoing",
+          "completed"
+        ]
       },
       "sort": "rated"
     }
@@ -23,7 +27,7 @@
     "check"
   ],
   "asks": [
-    "get-www-toongod-org-835c0ab2"
+    "get-www-toongod-org-ba95b814"
   ],
   "gives": "search-any.answer.json"
 }

@@ -3,7 +3,7 @@
 // it, or join several by "or", and answer all the same.
 import type { How, Item, Manifest } from './host.ts';
 import { languageCode, status } from '../lib/index.ts';
-import { TAGGED, lists } from './offered.ts';
+import { TAGGED, chosenParts, lists, realOf } from './offered.ts';
 
 /** This part of the titles has to fit: a site's own index runs a little behind its titles' pages. */
 const FITS = .8;
@@ -24,7 +24,7 @@ const known = <T>(value: T | undefined, holds: (value: T) => boolean): boolean |
 function asked(how: How, manifest: Manifest): { id: string; what: string; holds: Holds }[] {
   const filters = how.filters ?? {}, all: { id: string; what: string; holds: Holds }[] = [], options = lists(manifest);
   // ("None" and "all" are of the site's own choosing, and no word of a title.)
-  const real = (chosen: unknown) => [chosen ?? []].flat().map(String).filter((one) => one && one !== 'none' && one !== 'all' && one !== 'any');
+  const real = realOf;
   const given = (id: string) => real(typeof filters[id] === 'object' && !Array.isArray(filters[id]) ? undefined : filters[id]);
   // What is chosen, each by its id and by its name on the control.
   const wordsOf = (list: string, chosen: string[]) => chosen.map((one) => {
@@ -67,6 +67,8 @@ function asked(how: How, manifest: Manifest): { id: string; what: string; holds:
   if (ranks.length) add('rating', (item) => known(item.rating, (is) => ranks.includes(is)));
   const statuses = words('status').map((names) => names.map(status).find(Boolean));
   if (statuses.length && statuses.every(Boolean)) add('status', (item) => known(item.status, (is) => statuses.includes(is)));
+  const made = words('original').map((names) => names.map(languageCode).find(Boolean));
+  if (made.length && made.every(Boolean)) add('original', (item) => known(item.original, (is) => made.includes(is)));
   // A number alone: that year, else at least so many.
   const year = Number(given('year')[0]);
   if (year) add('year', (item) => known(item.years?.start, (is) => is === year));
@@ -108,8 +110,24 @@ function unjoined(items: Item[], how: How, manifest: Manifest): Map<string, stri
   return out;
 }
 
+/**
+ * The filters asked for several choices at once of which `items` don't show each, by a title that is that one and none of the others:
+ * a site may answer the first or the last alone, or (a title in several languages) those that have them all.
+ */
+function unsplit(items: Item[], how: How, manifest: Manifest): Map<string, string> {
+  const out = new Map<string, string>();
+  for (const f of manifest.filters ?? []) {
+    const chosen = how.filters?.[f.id], several = `${f.id}.several`;
+    if (!chosenParts(f, chosen).includes(several)) continue;
+    const each = realOf(chosen).map((one) => ({ one, holds: asked({ filters: { [f.id]: [one] } }, manifest)[0]?.holds }));
+    const lost = each.filter(({ one, holds }) => holds && !items.some((item) => holds(item) && !each.some((other) => other.one !== one && other.holds?.(item)))).map(({ one }) => one);
+    if (lost.length) out.set(several, `any of ${realOf(chosen).join(', ')}, and no title is said to be ${lost.join(', nor one ')} alone of them`);
+  }
+  return out;
+}
+
 /** What is asked of `items` that none of them says, so nothing shows whether it holds: each by its id, with its words. */
-export const untold = (items: Item[], how: How, manifest: Manifest): Map<string, string> => new Map([...unjoined(items, how, manifest), ...asked(how, manifest).filter(({ holds }) => items.every((item) => holds(item) === null)).map(({ id, what }): [string, string] => [id, what])]);
+export const untold = (items: Item[], how: How, manifest: Manifest): Map<string, string> => new Map([...unjoined(items, how, manifest), ...unsplit(items, how, manifest), ...asked(how, manifest).filter(({ holds }) => items.every((item) => holds(item) === null)).map(({ id, what }): [string, string] => [id, what])]);
 
 /** What `items`, the answer to a search or a list asked `how`, doesn't fit of it; null where all it can tell holds. */
 export function misfit(items: Item[], how: How, manifest: Manifest): string | null {

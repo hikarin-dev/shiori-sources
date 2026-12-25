@@ -100,6 +100,9 @@
       "because": "other"
     }
   },
+  "single": {
+    "status": "its API takes one: two (`status=Completed,Dropped`) are refused as no status it has (asked 2026-12-26)"
+  },
   "words": {
     "left": "its box finds by title, other name, studio and author (it says so), and sends the words as typed (`query_string`): no operator in its client or in any reference"
   },

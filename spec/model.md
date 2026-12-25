@@ -118,6 +118,7 @@ list's own answer carries. It needs `ref` and `title`.
   title by the ref alone.
 - **`stats`** change all the time, so they're for a card in Browse only. `score` is as the site gives it, on the site's own scale. Nothing stores them as
   fields. A source that wants them later keeps them in `extra`.
+- **`years`** is when a title came out. A work's is `start` alone, where the site says it beside the day it was posted.
 - **`extra`** is the source's own bag: what it needs to read its answer again. The raw answer
   where that's small, else the values it took, in the site's own terms. At most 128 KB as JSON:
   past that it keeps what a later call needs most (what finds the pages again first), and leaves
@@ -232,7 +233,8 @@ alone, never the gallery's other fields (its address, its title, its ref).
 
 - **S2.10** `extra` holds what `derive` needs to answer the item again, within its size.
 - **S2.11** `derive(extra)` of an item answers that same item, field for field, and makes no
-  request (its own `extra` included, bar its `stats`, and its `chapters`, which are each a gallery of their own). Of any kept record it answers what the record holds, or `null`, and never fails.
+  request (its own `extra` included, bar its `stats`, and its `chapters`, which are each a gallery of their own). Of any kept record it answers what the record holds, or `null`, and never fails: a record of an older shape
+  gives its `extra` back as it stands.
 
 ## A list of words can grow
 

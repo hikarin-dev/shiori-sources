@@ -7,7 +7,8 @@
       "sort": "popular-last",
       "filters": {
         "original": [
-          "zh"
+          "ko",
+          "zh-hans"
         ]
       }
     }
@@ -16,7 +17,7 @@
     "S3.4"
   ],
   "asks": [
-    "get-api-mangadex-org-manga-157956da"
+    "get-api-mangadex-org-manga-2b5678c3"
   ],
   "gives": "search-popular-last.answer.json"
 }

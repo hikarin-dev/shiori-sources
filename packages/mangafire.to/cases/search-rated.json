@@ -1,6 +1,6 @@
 {
   "asks": [
-    "page-site-get-b53d9049"
+    "page-site-get-bea057a2"
   ],
   "call": "search",
   "args": [
@@ -10,6 +10,10 @@
       "filters": {
         "rating": [
           "safe"
+        ],
+        "type": [
+          "manga",
+          "manhwa"
         ]
       },
       "sort": "popular"

@@ -1,16 +1,17 @@
 {
   "call": "search",
   "args": [
-    "artbook",
+    "",
     null,
     {
       "filters": {
         "category": [
-          "misc"
+          "doujinshi",
+          "manga"
         ],
         "language": [
-          "en",
-          "ko"
+          "ko",
+          "es"
         ],
         "posted": {
           "from": "2025-01-01"
@@ -23,8 +24,8 @@
     "S3.5"
   ],
   "asks": [
-    "get-exhentai-org-7e7424e8",
-    "post-exhentai-org-api-php-dafc86e6"
+    "get-exhentai-org-e8cd23c6",
+    "post-exhentai-org-api-php-fbaaceaa"
   ],
   "signedIn": true,
   "gives": "search-languages.answer.json"

@@ -1,0 +1,24 @@
+{
+  "call": "search",
+  "args": [
+    "bunny",
+    null,
+    {
+      "sort": "latest",
+      "filters": {
+        "language": [
+          "en",
+          "ja"
+        ]
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-koakuma-moe-browse-1a36e4bb",
+    "get-koakuma-moe-browse-0345e776"
+  ],
+  "gives": "search-several.answer.json"
+}

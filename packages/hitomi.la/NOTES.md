@@ -84,6 +84,13 @@ where the library's default (one a second) took 26 seconds. Pictures keep the li
   language. The numbers are kept five minutes in `h.cache` so the next parts cost only their cards. Plain words need
   SHA-256 (`crypto.subtle`) to find the word's key: the index's public format, not a signer. The index's version and
   its two top levels of nodes are kept five minutes too, since every word's lookup reads them.
+- **Several languages or kinds of work at once** are their lists put together (since 1.10), each kind's in each language
+  (`type/manga-swedish`), so only small files are read for small languages. Two lists have no order between them but the
+  newest first, by number; in another order the whole list of that order is read and kept to those languages. A result of
+  over 8,000 galleries, too long to keep, hands its next 600 on in `next`, so a part costs only its cards.
+- **Oldest first** is the list by date added read from its end (`bytes=-100`, then the numbers before). The site does the same for a
+  typed `orderbydirection:asc`. Its other orders turned round are typed alone, and left out (S3.4).
+- **Anime are videos,** with no pages: left out of every list, of the kinds of work, and not found by their number.
 - **A gallery's file is kept** five minutes (what an item keeps of it, where that fits `h.cache`), so the item a
   card opens, its pages and its thumbnails ask nothing more.
 - **Pictures' servers change.** gg.js (read as text, never run) says which server holds a picture and the path's
@@ -101,7 +108,8 @@ where the library's default (one a second) took 26 seconds. Pictures keep the li
   alternative title in Japanese.
 - **Translations** of the same work (`languages`) are related items (`translation`); the site's own suggestions
   (`related`) are `similar`. A gallery also posted on nhentai names it (`nhentaigalleryid`), given as a link.
-- **Languages** are the site's own menu, by their names in its file names (`english`, `japanese`, …).
+- **Languages** are by their names in the site's file names (`english`, `japanese`, …): the 48 its index of tags counts
+  (`tagindex.hitomi.la/language.json`), but for Croatian and Slovenian, which have no list. "Textless narrative" is one of them, and no language of a title.
 
 ## Kept from the earlier support
 
@@ -127,7 +135,7 @@ What it did that this source doesn't, and why:
   pages rewrite those addresses to `{a|b}tn` by gg.js (Kotatsu's `rewrite_tn_paths`), which is what was recorded and
   checked live here; gg.js is kept a minute, so the covers of a part cost it once at most.
 - It took the site's whole search syntax: `a or b` (this source does too, since 2026-12-25), and `orderby:`, `orderbykey:`, `orderbydirection:` typed in
-  the box (ascending, random). Here the order is the search's sort, and `-term`, `ns:tag` and `a or b` are the syntax taken;
+  the box (ascending, random). Here the order is the search's sort (ascending is `oldest`), and `-term`, `ns:tag` and `a or b` are the syntax taken;
   Keiyoushi takes the same. A typed `orderby:…` is read as a tag the site hasn't, so it finds nothing.
 - It read a search's whole files from the site's compressed copies (`n/…`); this source reads the lists themselves,
   as Keiyoushi and Kotatsu do (and as recorded).
@@ -135,4 +143,3 @@ What it did that this source doesn't, and why:
   all.
 - A part where some cards failed answered with the rest. Here a card the site says is gone (404) is left out, and
   any other failure fails the part with its code, so the library can hold or retry it (L7).
-- Its "textless narrative" language is left out of the menu: a filter's option id is a single word.

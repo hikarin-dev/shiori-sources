@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://ltn.gold-usergeneratedcontent.net/type/doujinshi-all.nozomi",
+    "headers": {
+      "referer": "https://hitomi.la/"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://ltn.gold-usergeneratedcontent.net/type/doujinshi-all.nozomi",
+    "headers": {
+      "content-type": "application/x-nozomi",
+      "content-length": "2850780"
+    },
+    "body": "get-ltn-gold-usergeneratedcontent-net-type-doujinshi-all-nozomi-79c3b8fa.bin"
+  },
+  "at": "2026-12-25T21:25:32.440Z"
+}

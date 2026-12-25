@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://e-hentai.org/?f_search=%7Elanguage%3A%22korean%24%22+%7Elanguage%3A%22spanish%24%22&f_cats=1017",
+    "headers": {
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://e-hentai.org/?f_search=%7Elanguage%3A%22korean%24%22+%7Elanguage%3A%22spanish%24%22&f_cats=1017",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "69921"
+    },
+    "body": "get-e-hentai-org-6a8271df.html"
+  },
+  "at": "2026-12-25T21:20:32.974Z"
+}

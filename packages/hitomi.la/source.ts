@@ -2,7 +2,7 @@
 // numbers), each gallery's file (`galleries/{id}.js`, read as data), the word index for search, and the small file of
 // current values (`gg.js`, read as text) that says which server holds a picture.
 import {
-  category, compact, defineSource, fail, languageCode, listIn, people, seconds, tag, text, type Derived, type How, type Item,
+  category, compact, defineSource, fail, languageCode, listIn, people, seconds, tag, text, type Calls, type Derived, type How, type Item,
   type Json, type Page, type Part, type PictureAnswer, type Read, type Tag,
 } from '../../lib/index.ts';
 
@@ -12,12 +12,13 @@ const PART = 25;                 // cards a part, as the site's own list pages s
 const RULES_SECONDS = 60;        // gg.js is asked again after a minute, as the references do
 const KEPT_SECONDS = 300;        // a search's gallery numbers, the word index's version and upper nodes, and a
                                  // gallery's file, kept five minutes, as long as the library keeps a list's part
-const MOST_SEARCH_KEPT = 8000;   // a search's numbers are kept where they're few enough to
+const MOST_SEARCH_KEPT = 8000;   // a search's numbers are kept where they're few enough to,
+const CARRIED = 600;             // and of a longer one the next this many go in `next` (8,000 characters at most)
 const MOST_GALLERY_KEPT = 60_000;// …and a gallery's file where it fits `h.cache` (64 KB a value)
 const NODE_BYTES = 464;          // one node of the word index, as the references read it
 const MOST_KEPT = 120_000;       // `extra` stays within its 128 KB
 const KINDS = ['doujinshi', 'manga', 'artist cg', 'game cg', 'image set', 'anime'];
-const TYPES = ['doujinshi', 'manga', 'artistcg', 'gamecg', 'imageset', 'anime'];   // the same, as the site's lists name them
+const TYPES = ['doujinshi', 'manga', 'artistcg', 'gamecg', 'imageset'];   // the same, as the site's lists name them (but for its anime: videos, with no pages)
 const HASH = /^[0-9a-f]{64}$/;
 // A tag's kind as the site's namespace for its list (`{area}/{tag}-{language}.nozomi`).
 const AREAS: Partial<Record<Tag['kind'], [area: string, prefix: string]>> = {
@@ -30,13 +31,15 @@ const LANGUAGES = [
   'esperanto', 'french', 'hindi', 'icelandic', 'italian', 'khmer', 'latin', 'hungarian', 'dutch', 'norwegian',
   'polish', 'portuguese', 'romanian', 'albanian', 'slovak', 'serbian', 'finnish', 'swedish', 'tagalog',
   'vietnamese', 'turkish', 'greek', 'bulgarian', 'mongolian', 'russian', 'ukrainian', 'hebrew', 'arabic',
-  'persian', 'thai', 'burmese', 'korean', 'chinese', 'japanese',
+  'persian', 'thai', 'burmese', 'korean', 'chinese', 'japanese', 'sanskrit',
 ];
+const TEXTLESS = 'textless narrative';   // among its languages, and none
 /** The site's orders, by the ids of the lists and sorts: how its files are named (`{by}/{key}`). */
 type Order = readonly [by: 'date' | 'popular', key: string];
 const ADDED: Order = ['date', 'added'];
 const ORDERS: Record<string, Order> = {
   latest: ADDED, published: ['date', 'published'],
+  oldest: ADDED,                 // the same list, from its end
   popular: ['popular', 'today'], 'popular-week': ['popular', 'week'], 'popular-month': ['popular', 'month'], 'popular-year': ['popular', 'year'],
 };
 
@@ -85,6 +88,8 @@ function keptOf(g: Obj): Obj {
   return kept;
 }
 
+/** An anime: a video, with no page to read. */
+const video = (g: Obj): boolean => g.type === 'anime';
 const named = (list: unknown, key: string): unknown[] => objects(list).map((one) => one[key]);
 
 /** What a kept gallery says, with no request. A field it lacks is left out, its number and its title among them. */
@@ -243,7 +248,7 @@ export default defineSource((h) => {
     return g;
   };
   const cards = async (ids: number[]): Promise<Item[]> => {
-    const got = await Promise.all(ids.map((id) => gallery(String(id)).then((g) => cardOf(keptOf(g)), (thrown: { code?: string }) => {
+    const got = await Promise.all(ids.map((id) => gallery(String(id)).then((g) => (video(g) ? undefined : cardOf(keptOf(g))), (thrown: { code?: string }) => {
       // A gallery taken down since the list was made is left out.
       if (thrown?.code === 'not-found') return undefined;
       throw thrown;
@@ -273,7 +278,8 @@ export default defineSource((h) => {
 
   // One part of a `.nozomi` list, from a number of galleries in. A list the site hasn't (a language with no
   // gallery in it, a tag no gallery has) is an empty one.
-  const listPart = async (url: string | null, next: Json): Promise<Part<Item>> => {
+  const listPart = async (url: string | null, next: Json, oldest = false): Promise<Part<Item>> => {
+    if (url && oldest) return endPart(url, next);
     const offset = typeof next === 'number' && next > 0 ? next : 0;
     if (!url) return { items: [], next: null };
     const got = await bytes(url, offset * 4, (offset + PART) * 4 - 1, [404, 416]);
@@ -285,6 +291,16 @@ export default defineSource((h) => {
     const after = offset + ids.length;
     return { items: await cards(ids), next: (total !== undefined ? after < total : ids.length === PART) ? after : null };
   };
+  // The same from the list's end, the oldest first: `next` is how many galleries are left.
+  const endPart = async (url: string, next: Json): Promise<Part<Item>> => {
+    const from = typeof next === 'number' && next > 0 ? next : null;
+    const got = await h.fetch(url, { as: 'bytes', headers: { range: from === null ? `bytes=-${PART * 4}` : `bytes=${Math.max(0, from - PART) * 4}-${from * 4 - 1}` }, see: [404, 416] });
+    if (got.status === 404 || got.status === 416) return { items: [], next: null };
+    const all = idsOf(got.bytes), whole = got.status === 200;
+    const end = from ?? (whole ? all.length : (got.total ?? 0) / 4);
+    const ids = whole ? all.slice(Math.max(0, end - PART), end) : all, left = end - ids.length;
+    return { items: await cards(ids.reverse()), next: left > 0 ? left : null };
+  };
   // A list's file read whole, for a search; one the site hasn't is no gallery.
   const whole = async (url: string | null): Promise<number[]> => {
     if (!url) return [];
@@ -292,13 +308,20 @@ export default defineSource((h) => {
     return got.status === 404 ? [] : idsOf(got.bytes);
   };
 
-  const chosen = (how: How | undefined, id: string, may: (value: string) => boolean): string | undefined => {
-    const value = how?.filters?.[id];
-    return typeof value === 'string' && may(value) ? value : undefined;
+  // The languages and the kinds of work chosen, as the site's lists name them.
+  const languagesOf = (how?: How): string[] => {
+    const pressed = how?.language ? LANGUAGES.find((name) => languageCode(name) === how.language) : undefined;
+    return [...new Set([...listIn(how, 'language').map((id) => (id === 'textless-narrative' ? TEXTLESS : id)).filter((name) => name === TEXTLESS || LANGUAGES.includes(name)), ...(pressed ? [pressed] : [])])];
   };
-  const languageOf = (how?: How) => (how?.language && LANGUAGES.find((name) => languageCode(name) === how.language))
-    || (chosen(how, 'language', (v) => /^[a-z]+$/.test(v)) ?? 'all');
-  const typeOf = (how?: How) => chosen(how, 'category', (v) => TYPES.includes(v));
+  const typesOf = (how?: How) => listIn(how, 'category').filter((type) => TYPES.includes(type));
+
+  // A part of a search's galleries: `ids` is all of them, or (`rest`) those carried from `at` on.
+  const partOf = async (ids: number[], at: number, rest: boolean): Promise<Part<Item>> => {
+    const here = rest ? ids : ids.slice(at), after = at + Math.min(PART, here.length), left = here.slice(PART);
+    // (The carried ones run out before the search does: then its lists are read again.)
+    const next = rest || ids.length > MOST_SEARCH_KEPT ? { at: after, ids: left.slice(0, CARRIED) } : after;
+    return { items: await cards(here.slice(0, PART)), next: left.length || (rest && here.length === PART) ? next : null };
+  };
 
   // The word index's version, and its nodes near the root, which every word's lookup reads.
   const indexVersion = async (): Promise<string> => {
@@ -339,29 +362,36 @@ export default defineSource((h) => {
     // The first number is how many follow.
     return ids.slice(1, 1 + ids[0]!);
   };
-  // The galleries one term finds: a namespaced term by its list, a word by the index.
-  const byTerm = async (term: string, language: string, order: Order = ADDED): Promise<number[]> => {
-    if (!either(term)) return term.includes(':') ? whole(termList(term, language, order)) : byWord(term);
-    const ids = new Set<number>();
-    for (const one of term.split('|')) for (const id of await byTerm(one, language)) ids.add(id);
-    // (Two lists side by side have no order between them: the highest number is the newest.)
-    return [...ids].sort((a, b) => b - a);
+  // The galleries of any of several lists. (Two side by side have no order between them: the highest number is the newest.)
+  const anyOf = async (lists: Promise<number[]>[]): Promise<number[]> => {
+    const all = await Promise.all(lists);
+    return all.length === 1 ? all[0]! : [...new Set(all.flat())].sort((a, b) => b - a);
+  };
+  // The galleries one term finds: a namespaced term by its list in each language, a word by the index.
+  const byTerm = (term: string, languages: string[], order: Order = ADDED): Promise<number[]> =>
+    anyOf(term.split('|').flatMap((one) => (one.includes(':') ? languages.map((language) => whole(termList(one, language, order))) : [byWord(one)])));
+  // Every gallery in the languages, in an order. (One of several languages in another order than the newest first is read of
+  // the order's whole list.)
+  const inOrder = async (languages: string[], order: Order): Promise<number[]> => {
+    const theirs = (by: Order) => anyOf(languages.map((language) => whole(nozomi(null, 'index', language, by))));
+    if (order === ADDED || languages.length === 1) return theirs(order);
+    const has = new Set(await theirs(ADDED));
+    return (await whole(nozomi(null, 'index', 'all', order))).filter((id) => has.has(id));
   };
 
-  return {
+  const source: Calls = {
+    // (A list in one language and of one kind is a file of the site's. Several are put together, as a search is.)
     list: async (kind, next, how) => {
-      const order = ORDERS[kind];
-      if (!order) return fail('changed', `there is no list "${kind}"`);
-      const language = languageOf(how), type = typeOf(how);
-      return listPart(type ? nozomi('type', type, language, order) : nozomi(null, 'index', language, order), next);
+      if (!ORDERS[kind]) return fail('changed', `there is no list "${kind}"`);
+      return source.search!('', next, { ...how, sort: kind });
     },
 
     // The site's own search, as its pages run it: each term's galleries (a word by the word index, a namespaced
     // term or a chosen tag by its list), the first in the order chosen and every other narrowing it, terms with
     // `-` taken away.
     search: async (query, next, how) => {
-      const language = languageOf(how);
-      const order = ORDERS[how?.sort ?? ''] ?? ADDED;
+      const spoken = languagesOf(how), languages = spoken.length ? spoken : ['all'], types = typesOf(how);
+      const order = ORDERS[how?.sort ?? ''] ?? ADDED, oldest = how?.sort === 'oldest';
       // ("a or b" is one term, kept as `a|b`: the galleries of either.)
       const terms = query.toLowerCase().trim().replace(/\s+or\s+/g, '|').split(/\s+/).filter(Boolean).map((t) => t.replace(/_/g, ' '));
       for (const t of how?.tags ?? []) {
@@ -370,51 +400,54 @@ export default defineSource((h) => {
         if (area && name) terms.push(`${area === 'tag' && prefix ? prefix : `${area}:`}${name}`);
       }
       for (const p of how?.people ?? []) { const name = text(p.name)?.toLowerCase(); if (p.role === 'art' && name) terms.push(`artist:${name}`); }
-      const type = typeOf(how);
-      if (type) terms.push(`type:${type}`);
-      // Tags left out: a namespace where one is given, else a plain tag.
+      if (types.length) terms.push(types.map((type) => `type:${type}`).join('|'));
+      // Tags left out: a namespace where one is given, else a tag of any.
       for (const t of listIn(how, 'exclude').map((one) => one.toLowerCase().trim().replace(/^-+/, '').replace(/_/g, ' ')).filter(Boolean)) {
-        terms.push(`-${t.includes(':') ? t : `tag:${t}`}`);
+        terms.push(`-${t.includes(':') ? t : `tag:${t}|female:${t}|male:${t}`}`);
       }
       // Namespaced terms first: the first is the start, and its list comes in the order chosen.
       const listed = (t: string) => t.includes(':') && !either(t);
       const positive = terms.filter((t) => !t.startsWith('-')).sort((a, b) => Number(listed(b)) - Number(listed(a)));
       const negative = terms.filter((t) => t.startsWith('-')).map((t) => t.slice(1)).filter(Boolean);
       // One list and nothing else (a list filtered, a tag's page): a part at a time, as the site's own pages read it.
-      if (!negative.length && (!positive.length || (positive.length === 1 && listed(positive[0]!)))) {
-        return listPart(positive.length ? termList(positive[0]!, language, order) : nozomi(null, 'index', language, order), next);
+      if (!negative.length && languages.length === 1 && (!positive.length || (positive.length === 1 && listed(positive[0]!)))) {
+        return listPart(positive.length ? termList(positive[0]!, languages[0]!, order) : nozomi(null, 'index', languages[0]!, order), next, oldest);
       }
 
-      const key = `search:${JSON.stringify([positive, negative, language, order])}`;
+      // (What a long search carries to its next parts, so they ask for no list again.)
+      const carried = isObj(next) ? { at: Number(next.at), ids: asList(next.ids).map(Number) } : null;
+      if (carried?.ids.length) return partOf(carried.ids, carried.at, true);
+      const key = `search:${JSON.stringify([positive, negative, languages, order, oldest])}`;
       const had = await h.cache.get(key);
       let ids: number[];
       if (Array.isArray(had)) ids = had as number[];
       else {
-        // A word's galleries have no order and no language: then the start is the order's own list in the language.
-        const [first, ...rest] = positive;
-        const fromOrder = !first || (!listed(first) && (order !== ADDED || language !== 'all'));
-        ids = fromOrder ? await whole(nozomi(null, 'index', language, order)) : await byTerm(first, language, order);
-        for (const term of fromOrder ? positive : rest) {
+        // The first term is the start where its galleries come in the order and the languages: a word's have neither, and
+        // several lists have no order but the newest first. Else the order's own list is.
+        const [first] = positive, lists = first?.split('|').every((one) => one.includes(':'));
+        const starts = first && (order === ADDED ? lists || languages[0] === 'all' : listed(first) && languages.length === 1);
+        ids = starts ? await byTerm(first, languages, order) : await inOrder(languages, order);
+        for (const term of starts ? positive.slice(1) : positive) {
           if (!ids.length) break;
-          const has = new Set(await byTerm(term, language));
+          const has = new Set(await byTerm(term, languages));
           ids = ids.filter((id) => has.has(id));
         }
         for (const term of negative) {
           if (!ids.length) break;
-          const has = new Set(await byTerm(term, language));
+          const has = new Set(await byTerm(term, languages));
           ids = ids.filter((id) => !has.has(id));
         }
       }
+      if (oldest && !Array.isArray(had)) ids.reverse();
       // Kept (again, so paging through it keeps it among the newest) for its next parts.
       if (ids.length <= MOST_SEARCH_KEPT) await h.cache.set(key, ids, KEPT_SECONDS);
-      const offset = typeof next === 'number' && next > 0 ? next : 0;
-      const after = Math.min(offset + PART, ids.length);
-      return { items: await cards(ids.slice(offset, after)), next: after < ids.length ? after : null };
+      return partOf(ids, carried?.at ?? (typeof next === 'number' && next > 0 ? next : 0), false);
     },
 
     item: async (ref) => {
       if (!/^\d+$/.test(ref)) return fail('not-found', 'a gallery\'s ref is its number');
       const kept = keptOf(await gallery(ref));
+      if (video(kept)) return fail('not-found', 'an anime is a video, with no pages to read');
       return { ...itemOf(kept), extra: kept as Json };
     },
 
@@ -455,8 +488,9 @@ export default defineSource((h) => {
       if (!url || !/^(?:www\.)?hitomi\.la$/i.test(url.hostname)) return null;
       let path = url.pathname;
       try { path = decodeURIComponent(path); } catch { /* left as written */ }
-      const m = /^\/(?:reader|galleries)\/(\d+)\.html$/.exec(path) ?? /^\/(?:doujinshi|manga|cg|gamecg|imageset|anime)\/[^/]*-(\d+)\.html$/.exec(path);
+      const m = /^\/(?:reader|galleries)\/(\d+)\.html$/.exec(path) ?? /^\/(?:doujinshi|manga|cg|gamecg|imageset)\/[^/]*-(\d+)\.html$/.exec(path);
       return m ? { ref: m[1]! } : null;
     },
   };
+  return source;
 });

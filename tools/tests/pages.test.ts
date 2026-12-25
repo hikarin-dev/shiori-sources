@@ -113,6 +113,8 @@ test('read presses the controls named, in turn, before it keeps the page: what e
     await page.setContent('<div onclick="this.append(\' open\')"><span>Menu</span></div>');
     assert.equal(await page.evaluate(pressed('Menu')), true, 'one the site made no control of');
     assert.equal(await page.evaluate('document.body.innerText'), 'Menu open');
+    await page.setContent('<div id="way" style="display:none">Way</div>');
+    assert.equal(await page.evaluate(pressed('#way')), false, 'one by its id is waited for until it is in sight too');
     await page.setContent('<div role="option" onmousedown="this.append(\' chosen\')">Week</div>');
     assert.equal(await page.evaluate(pressed('Week')), true);
     assert.equal(await page.evaluate('document.body.innerText'), 'Week chosen', 'one that hears the button go down');

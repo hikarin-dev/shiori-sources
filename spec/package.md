@@ -91,6 +91,9 @@ make up the count, or `check` fails. The longest list the site gives anywhere is
 the forty its own scripts ask for (`/tags`, and `/tags?all=true`). A recorded title with a genre, theme, format, warning or demographic that is neither an option
 nor left out shows the count was short, and fails.
 
+`single` is each filter of the kind `one` among `rating`, `type`, `category`, `language`, `original`, `demographic` and `status`, by its id, with what
+showed that the site can't be asked for several (S3.4): two asked at once, and the answer. Every other of these is a `many`.
+
 `words` is what the site's search box understands beside plain words (S3.4), as a person types it there: a word left
 out, a phrase, a person who uploaded, a field by its name. It's read from the search's own help page. Each is the
 manifest's filter for it, or `tags`, `people` or `languages`; `typed` where it reaches the site as the person types it and
@@ -308,7 +311,8 @@ interface Words {
 - **S1.6** `id` is the package's folder name, fits `^[a-z0-9][a-z0-9.-]{1,62}$`, and never
   changes once released.
 - **S1.7** `defaults` holds only values of the model, and an item's own value replaces a default.
-  A default is a declaration about the whole site, never a guess about one item.
+  A default is a declaration about the whole site, never a guess about one item. A site for adults that rates no title has the
+  `rating` it is as a whole (`pornographic`), though a few of its titles are milder.
 - **S1.8** `gives` is exactly the set of model fields the source's cases fill. A field declared
   and never filled fails, and so does a field filled and not declared.
 - **S1.9** Every point marked "not applicable" is in `na` with a reason and its evidence: the
@@ -338,7 +342,7 @@ that hides the rest there: only where the site's search truly can't take it.
 | `number` | a number: at least so many, or with `of: "year"` that year | a number between `min` and `max` | none |
 | `date` | a day, its name saying which side of it | `'2025-01-31'` | none |
 | `range` | two of them: at least and at most, or from and to | `{ from?, to? }`, both counted in, numbers or days | none |
-| `words` | words typed one by one, the library's tags suggested | the words, a list | none |
+| `words` | words typed one by one, the library's tags suggested | the words, a list. In `exclude` one may name its kind (`female:glasses`); alone (`glasses`) it leaves out that tag of every kind, never a word of a title | none |
 | `tags` | every tag in `groups`, each to have or (`exclude`) to leave out, found by typing too | `{ in?, out?, match?, matchOut? }`: options' ids, and how several join where the person chose another way than the first | none |
 
 What is at its default isn't handed over at all, so a source reads what is there and needs no word for "any" but in a `one`.
@@ -377,7 +381,8 @@ how it asks: what a person decides first comes first, then what narrows less or 
 - **A range answers any two ends a person gives.** Many sites refuse some (two close together, a most under 10) and say nothing was
   found. Try them: ends at most 20 apart, the least and the most there can be. Where one is refused, ask the site for wider and leave out
   what doesn't fit by the number its card says. `check` wants a case with both ends close together that finds something (`pages.narrow`).
-- **A search that takes languages has the filter `language`** (`check` refuses one without). A person reaches `search.languages` only by pressing
+- **A search that takes languages has the filter `language`** (`check` refuses one without). Its options' ids are the site's own words or the model's codes, as
+  the source likes: `search.languages` has the codes. A person reaches `search.languages` only by pressing
   a language on a title. Where both name one, a title in any of them is answered.
 - **A name says the thing alone** ("Pages", "Posted", "Leave out tags"): never how to type it, nor "at least", which the control says.
 

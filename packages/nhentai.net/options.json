@@ -83,6 +83,10 @@
       "because": "other"
     }
   },
+  "single": {
+    "category": "the search joins its terms by \"and\": `language:english language:ukrainian` finds the one gallery with both, `category:manga category:doujinshi` none (asked 2026-12-26)",
+    "language": "the search joins its terms by \"and\": `language:english language:ukrainian` finds the one gallery with both, `category:manga category:doujinshi` none (asked 2026-12-26)"
+  },
   "words": {
     "-term": "exclude",
     "tag:, parody:, character:, group:": "tags",

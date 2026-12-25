@@ -1,16 +1,17 @@
 {
   "call": "search",
   "args": [
-    "artbook",
+    "",
     null,
     {
       "filters": {
         "category": [
-          "misc"
+          "doujinshi",
+          "manga"
         ],
         "language": [
-          "en",
-          "ko"
+          "ko",
+          "es"
         ],
         "posted": {
           "from": "2025-01-01"
@@ -23,8 +24,8 @@
     "S3.5"
   ],
   "asks": [
-    "get-e-hentai-org-8f73b15b",
-    "post-api-e-hentai-org-api-php-2367a9ac"
+    "get-e-hentai-org-6a8271df",
+    "post-api-e-hentai-org-api-php-2e546b1e"
   ],
   "gives": "search-languages.answer.json"
 }

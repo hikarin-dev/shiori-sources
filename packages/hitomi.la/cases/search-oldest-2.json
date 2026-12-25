@@ -1,0 +1,33 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    5,
+    {
+      "tags": [
+        {
+          "kind": "group",
+          "name": "tatsuwa no sato"
+        }
+      ],
+      "sort": "oldest",
+      "filters": {
+        "language": [
+          "korean"
+        ]
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-ltn-gold-usergeneratedcontent-net-group-tatsuwa-20no-20sato--4d4144fa",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3638808-js-b5b4c3d4",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3638811-js-c3720d59",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-3892838-js-edc55d51",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4198366-js-e21825fc",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4218086-js-b368ad83"
+  ],
+  "gives": "search-oldest-2.answer.json"
+}

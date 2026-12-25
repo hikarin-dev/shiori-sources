@@ -28,7 +28,7 @@ replay and against the site, so a case's requests never depend on the cases run 
 
 ## The calls
 
-`next` is `null` for the first part and then the source's own cursor, any JSON. `kept` is the
+`next` is `null` for the first part and then the source's own cursor, any JSON of at most 8,000 characters. `kept` is the
 `extra` of the card or of the stored gallery the ref came from ([model.md](model.md)). Every call
 is asynchronous bar the four at the end.
 
@@ -100,6 +100,8 @@ Points:
   order and filter the site gives such a search. Where its API takes fewer than its own search page,
   the search reads the page. `options.json` lists what the site offers ([package.md](package.md)):
   each order and filter by its name there, with the manifest's id for it or why it's left out.
+  - **An order that isn't one is left out** (`Random`: titles by chance, whose parts don't move on). An order the site's own page has both ways is
+    owed both ways. One that is only typed, or reached by a link to the last page, is owed turned round for the newest first alone (`oldest`).
   - **What the search box understands counts** (`words`): a word left out, an uploader, a field by its name. Most sites
     have a help page for it. What a person would look for a control for is a filter: leaving tags out is a filter of the
     kind `words` (`exclude`). Where the site has 200 tags or fewer they are options to tick, all in the filter `tags`, a group for
@@ -113,7 +115,9 @@ Points:
   - **Several chosen under one name ask for all of them** (the genres), wherever the site can, whichever way the site's own page starts, so ticking two
     narrows the list in every source. The filter `tags` says the ways the site has (`match`, `matchOut`), all of them first where it can. Each way, each group, and
     each group left out is shown by a case. What's one of a title alone (its type, its status, its rating)
-    is always any of those chosen.
+    is always any of those chosen, and a person can choose several: the filter is a `many`, never a `one`, wherever the site can be asked for them, two in one
+    request or two of its lists put together. Where it can't, `options.json` (`single`) says what showed it: two asked at once, and what came back.
+    A case chooses two, and what comes back has a title of each that isn't the other: a site may take both and answer the last alone.
   - **What comes back is what was asked for.** Each filter is shown by a search that finds something: an empty answer shows nothing of it. A site may take a
     filter and ignore it, or join several by "or" (the genre, the year, a person), and answer all the same. So one case asks for a genre, a type, a language, a status and a
     year at once, as many of them as the source has, with what one title already recorded has of each. `check` holds every title a search answers against
@@ -146,6 +150,8 @@ manifest says how they're come by:
 | `apart` | They cost a few requests for the part's cards together (names the list gives by id, looked up at once). The library shows the cards first, then asks `detailsOf` with the part's cards and fills them in, behind everything else on the source ([traffic.md](traffic.md)) |
 | `each` | They cost a request a card or more: each card's own page. The library asks `detailsOf` with one card at a time, and each card shows its own as soon as they come. A host reads this word from spec 1.1 on, so the manifest's `spec` is `1.1` |
 
+A list that answers ids alone has no title to show until each is asked: the list asks them itself, in the same call, and its details are `inline`.
+
 - **S3.6** Details on cards, where the list's answer carries them (`inline`) or the site serves
   them at requests of their own (`apart`, or `each` where that is a request a card: a grid whose
   details come all at once after half a minute shows nothing meanwhile). Of what an item says, its tags, its people and its count
@@ -153,6 +159,8 @@ manifest says how they're come by:
   alone and at a request a card. A list
   that names only a series' newest chapter gives that chapter's number, whole, as
   `counts.chapters`. It is never `n/a` while an item says any of these.
+  - **A card that says tags says every tag its item has.** The library decides by them what it shows, before a title is opened. A list
+    that names only some of a title's leaves them out, and `detailsOf` gives them all.
 
 ### Items
 

@@ -1,0 +1,3292 @@
+{
+  "items": [
+    {
+      "ref": "72440e14-7bb4-4f0f-bf08-da0fbb596fb4",
+      "title": {
+        "en": "Tsukihime - Princess Fight (Doujinshi)"
+      },
+      "description": {
+        "en": "Arcueid and Ciel are fighting over who gets to spend Christmas Eve with Shiki."
+      },
+      "cover": "https://uploads.mangadex.org/covers/72440e14-7bb4-4f0f-bf08-da0fbb596fb4/9a92988b-21bf-4121-bfdf-1052288b7cc2.png",
+      "people": [
+        {
+          "name": "Aya",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2003
+      },
+      "original": "ja",
+      "languages": [
+        "it"
+      ],
+      "related": [
+        {
+          "ref": "477800d5-bae8-4adb-b422-23e6cfa7ec87",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "64a93898-3c15-4285-b304-3f23a6d825c6",
+      "title": {
+        "ja-Latn": "Sousou no Frieren: Betsutan",
+        "ja": "葬送のフリーレン 別譚",
+        "en": "Frieren: Beyond Journey's End—Prelude: The Manga",
+        "ru": "Фрирен, провожающая в последний путь: Ответвление"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Frieren Who Sees Off The Dead: Another Story"
+        },
+        {
+          "lang": "ru",
+          "text": "Провожающая в последний путь Фрирен: Ответвление"
+        },
+        {
+          "lang": "ru",
+          "text": "Провожающая в последний путь Фрирен: Спин-офф"
+        }
+      ],
+      "description": {
+        "en": "A manga adaptation of *Frieren: Beyond Journey's End -Prelude- Volume 1* (written by Hachimoku Mei)! First, the story of Fern and Heiter, which takes place between Chapters 1 and 2 of *Frieren: Beyond Journey's End*. Weaving together *Frieren: Beyond Journey's End* from different perspectives, enjoy another fantasy!",
+        "ja": "『小説 葬送のフリーレン ～前奏～』(著・八目迷)の物語が、山田鐘人先生の監修、アベツカサ先生の作画により、漫画『葬送のフリーレン 別譚』となって『週刊少年サンデー』で短期集中連載されることが決定いたしました！12月2日発売の新年1号よりスタート。まずは、『葬送のフリーレン』1話と2話の間に在った、フェルンとハイター、二人の物語となります。\n『葬送のフリーレン』を別視点から紡ぐ、正統別譚 アナザーファンタジーをお楽しみに！",
+        "ru": "Краткосрочная манга-адаптация историй из ранобэ «Провожающая в последний путь Фрирен: Прелюдия» (автор — Мэй Хатимоку), нарисованная Цукасой Абэ под руководством Канэхито Ямады. Первая история посвящена Ферн и Хайтеру — событиям, произошедшим между 1-й и 2-й главами оригинальной манги."
+      },
+      "cover": "https://uploads.mangadex.org/covers/64a93898-3c15-4285-b304-3f23a6d825c6/92590173-341d-407c-93c6-b87a273aa065.jpg",
+      "people": [
+        {
+          "name": "Hachimoku Mei",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Yamada Kanehito",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Abe Tsukasa",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "ru",
+        "es-419",
+        "en",
+        "tr",
+        "fr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "220518",
+          "url": "https://anilist.co/manga/220518"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "1o4tgtp",
+          "url": "https://www.mangaupdates.com/series/1o4tgtp"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "198445",
+          "url": "https://myanimelist.net/manga/198445"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.sunday-webry.com/episode/12207421984629629947"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.viz.com/vizmanga/chapters/frieren-the-journeys-end-prelude"
+        }
+      ],
+      "related": [
+        {
+          "ref": "9906dfa8-52c9-40ac-8eef-1099a85c8611",
+          "relation": "other"
+        },
+        {
+          "ref": "b0b721ff-c388-4486-aa0f-c2b0bb321512",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "09d97e3e-7bcf-4123-a9e1-9b6fb9ccfd90",
+      "title": {
+        "ja-Latn": "Anoko no Reizouko",
+        "ja": "あのこの冷蔵庫",
+        "en": "That Girls Refrigerator"
+      },
+      "description": {
+        "en": "[Weekly Young Jump Issue 50 Special One-Shot Publication]\n\nTo eat, to mourn, to clean up.\n\nA 25-page, gourmet human-drama one-shot",
+        "ja": "【週刊ヤングジャンプ No.50掲載特別読切】食べる、弔う、片づける。グルメ系ヒューマンドラマ読切25P"
+      },
+      "cover": "https://uploads.mangadex.org/covers/09d97e3e-7bcf-4123-a9e1-9b6fb9ccfd90/e7a750ad-4ddd-45f3-b08c-b5a829661633.jpg",
+      "people": [
+        {
+          "name": "Fujiwara Haru",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "girls' love"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "cooking"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "fr",
+        "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "219810",
+          "url": "https://anilist.co/manga/219810"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "g6w3k8e",
+          "url": "https://www.mangaupdates.com/series/g6w3k8e"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "198684",
+          "url": "https://myanimelist.net/manga/198684"
+        },
+        {
+          "site": "Original",
+          "url": "https://ynjn.jp/title/41277"
+        }
+      ]
+    },
+    {
+      "ref": "93d4f5c2-253d-49ee-9a8c-8684163757b2",
+      "title": {
+        "ja-Latn": "Mahoutsukai no Yoru",
+        "ja": "魔法使いの夜",
+        "en": "Witch on the Holy Night",
+        "ru": "Ночь Волшебства",
+        "uk": "Відьма святої ночі"
+      },
+      "description": {
+        "en": "In the manor upon the hill lived two witches. The late 1980s marks the twilight of an era of glamor and vigor. A boy arrives in the city and encounters two witches living in the modern age. Soujyuro Sizuki makes a normal life for himself, while Aoko Aozaki ventures forth with pride, and Alice Kuonji lies in slumberous seclusion. The paths of these three could have remained separate, had it not been for an azure miracle that sparked a particular winter's night. The echoes of the mystical and the youthful resonate in this tale of beginnings.",
+        "uk": "У маєтку на пагорбі жили дві відьми. 1980-х — сутінки епохи блиску та розквіту. До міста прибуває юнак, якому судилося зустріти двох відьом, що живуть у сучасному світі. Соджюро веде звичайне життя, Аодзакі Аоко гордо крокує вперед, а Куонджі Аліса перебуває в дрімотному усамітненні. шляхи могли б так ніколи й не перетнутися, якби не блакитне диво, що спалахнуло однієї зимової ночі. містики та юності переплітаються в цій історії про початок усього."
+      },
+      "cover": "https://uploads.mangadex.org/covers/93d4f5c2-253d-49ee-9a8c-8684163757b2/51b989e0-c8e9-4323-9c6e-0b10bf20d031.jpg",
+      "people": [
+        {
+          "name": "Koyama Hirokazu",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "TYPE-MOON",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Nasu Kinoko",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Maki Keigo",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "uk",
+        "es",
+        "pt-BR",
+        "fr",
+        "ru"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "219511",
+          "url": "https://anilist.co/manga/219511"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "witch-on-the-holy-night",
+          "url": "https://www.anime-planet.com/manga/witch-on-the-holy-night"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "gopfzis",
+          "url": "https://www.mangaupdates.com/series/gopfzis"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "197959",
+          "url": "https://myanimelist.net/manga/197959"
+        },
+        {
+          "site": "Original",
+          "url": "https://pocket.shonenmagazine.com/title/03401/episode/446786"
+        },
+        {
+          "site": "Official English",
+          "url": "https://kmanga.kodansha.com/title/10756/episode/369439"
+        }
+      ]
+    },
+    {
+      "ref": "4fc4b554-0229-433a-b48a-5942d1509aa1",
+      "title": {
+        "ja-Latn": "Odoriko",
+        "ja": "踊り子",
+        "en": "Dancer",
+        "fr": "Le Danseur"
+      },
+      "description": {
+        "en": "In the forested highlands of a certain country, \"it\" was discovered. Whether it was a living organism or a man-made object was unclear. And then..."
+      },
+      "cover": "https://uploads.mangadex.org/covers/4fc4b554-0229-433a-b48a-5942d1509aa1/db8f64bb-47c8-4592-ae28-c709fc76d417.jpg",
+      "people": [
+        {
+          "name": "Hishida Sumi",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "horror"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "fr",
+        "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "218766",
+          "url": "https://anilist.co/manga/218766"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "197335",
+          "url": "https://myanimelist.net/manga/197335"
+        },
+        {
+          "site": "Original",
+          "url": "https://shonenjumpplus.com/episode/9253191257382361377"
+        },
+        {
+          "site": "Official English",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100850"
+        }
+      ]
+    },
+    {
+      "ref": "8b429d8e-0b9c-404c-b65b-82e4eab9321f",
+      "title": {
+        "ja-Latn": "Nakama ni Uragirare Shokei Sareta Necromancer, Undead-ka Shiteita Eiyuu 10000-nin o Sosei shi Saikyou no Oukoku o Tsukuri Fukushuu o Kaishi Suru: An'ei no Gyokuza ni Eirei o Tsudou",
+        "ja": "仲間に裏切られ処刑された死霊術師〈ネクロマンサー〉、アンデッド化していた英雄１００００人を蘇生し最強の王国を作り復讐を開始する ～暗翳の玉座に英霊は集う～",
+        "en": "A Necromancer Betrayed by His Comrades and Executed Revives 10,000 Heroes Who Had Become Undead, Builds the Most Powerful Kingdom, and Begins His Quest for Revenge.: Heroic Spirits Gather at the Throne of Darkness"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Nakama ni Uragirare Shokei Sareta Necromancer, Undead-ka Shiteita Eiyuu 10000-nin wo Sosei shi Saikyou no Oukoku wo Tsukuri Fukushuu wo Kaishi Suru: An'ei no Gyokuza ni Eirei wo Tsudou"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Nakama ni Uragirare Shokei Sareta Shiryoujutsushi, Undead-ka Shiteita Eiyuu 10000-nin o Sosei shi Saikyou no Oukoku o Tsukuri Fukushuu o Kaishi Suru: An'ei no Gyokuza ni Eirei o Tsudou"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Nakama ni Uragirare Shokei Sareta Shiryoujutsushi, Undead-ka Shiteita Eiyuu 10000-nin wo Sosei shi Saikyou no Oukoku wo Tsukuri Fukushuu wo Kaishi Suru: An'ei no Gyokuza ni Eirei wo Tsudou"
+        },
+        {
+          "lang": "ja",
+          "text": "仲間に裏切られ処刑された死霊術師、アンデッド化していた英雄１００００人を蘇生し最強の王国を作り復讐を開始する ～暗翳の玉座に英霊は集う～"
+        }
+      ],
+      "description": {
+        "en": "Crow, a necromancer, was betrayed by his comrades and cast into the Abyss.\nYet he revived by devouring the miasma, fully resurrected the 10,000 heroic spirits who had once been destroyed, and founded the mightiest of kingdoms.\nThus, with an army of ancient warriors at his command, Crow carries out a gruesome and relentless revenge against his former comrades who betrayed him and the god who was the root of all evil…!\n\nAlternative Official Raw\n- Magazine Pocket\n- Comic Days"
+      },
+      "cover": "https://uploads.mangadex.org/covers/8b429d8e-0b9c-404c-b65b-82e4eab9321f/7096c309-e0c1-42af-9130-e0c46115b1a0.jpg",
+      "people": [
+        {
+          "name": "Kumano Genkotsu",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Akabane Akira",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "id",
+        "en",
+        "es-419",
+        "fr",
+        "pt-BR"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "218735",
+          "url": "https://anilist.co/manga/218735"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "2qrk76v",
+          "url": "https://www.mangaupdates.com/series/2qrk76v"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "197155",
+          "url": "https://myanimelist.net/manga/197155"
+        },
+        {
+          "site": "Original",
+          "url": "https://manga.nicovideo.jp/comic/84195"
+        }
+      ]
+    },
+    {
+      "ref": "18789757-affb-496e-928d-5cdf1c74875f",
+      "title": {
+        "ja-Latn": "Iron Man -I Am Iron Man- | The Manga",
+        "ja": "アイアンマン -アイ・アム・アイアンマン- ｜The Manga",
+        "en": "Iron Man -I Am Iron Man- | The Manga"
+      },
+      "description": {
+        "en": "Tony Stark, the president of a military weapons company and a scientist, participates in a weapons experiment with his company in Afghanistan, where he is attacked by a terrorist organization.",
+        "ja": "軍事兵器会社の社長であり自身も科学者であるトニー・スターク。アフガニスタンで自社兵器のでも実験に参加した彼は、テロ組織に襲われてしまいーー。"
+      },
+      "cover": "https://uploads.mangadex.org/covers/18789757-affb-496e-928d-5cdf1c74875f/7a90366e-b495-4995-b038-7f133e6dbb8b.jpg",
+      "people": [
+        {
+          "name": "TERU",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "superhero"
+        },
+        {
+          "kind": "theme",
+          "name": "military"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "es-419",
+        "fr"
+      ],
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/detail/KC_021312_S?episodeType=first"
+        }
+      ],
+      "related": [
+        {
+          "ref": "10cfc348-70b4-40b2-bb24-bd4eb78ae008",
+          "relation": "other"
+        },
+        {
+          "ref": "1a82146a-f703-42e0-b8ea-6af5e5961c32",
+          "relation": "other"
+        },
+        {
+          "ref": "3a9f7cee-aa75-41d7-b529-8c9b729f8b79",
+          "relation": "other"
+        },
+        {
+          "ref": "68ea63eb-89f8-456e-94b2-c55cc0d0c7ff",
+          "relation": "other"
+        },
+        {
+          "ref": "7fbad7c3-51d6-4b98-b802-7b68f4eb2c7a",
+          "relation": "other"
+        },
+        {
+          "ref": "8bd45984-d757-4763-b45f-6d8c1cf46668",
+          "relation": "other"
+        },
+        {
+          "ref": "bcf85eac-ed44-42bc-a975-3bda6d1c6279",
+          "relation": "other"
+        },
+        {
+          "ref": "cd49e9fe-c32a-4dc3-923f-f78b05b18d2f",
+          "relation": "other"
+        },
+        {
+          "ref": "cd4abe42-ebff-42b6-a684-3295b1b39202",
+          "relation": "other"
+        },
+        {
+          "ref": "d248e920-2c27-4163-9630-5358befa3cc2",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "75d828f0-e88c-40fb-ab71-4accce9069e0",
+      "title": {
+        "ja-Latn": "Guilty Library",
+        "ja": "ぎるてぃらいぶらり",
+        "en": "Guilty Library",
+        "ru": "Грешная библиотека"
+      },
+      "description": {
+        "en": "\"How do you finish L.S.?\"\n\nHaru and Asahi are library assistants. Like always, the two chat in secret so that others can't hear them.\n\nThanks to the great response to the one-shot, it's now being serialized! A whispered, crude comedy♪",
+        "ja": "「百合セってどうやったら終わりになるんすか？」春と朝日は図書委員。今日も皆に聞こえないように、ヒミツのおしゃべりをしているようです。読み切りが大反響につき連載化！小声系インモラルコメディ♪",
+        "pt-BR": "“Como alguém deveria acabar um S.L?!”\n\nHaru e Asahi são membros do comitê da biblioteca. Hoje, como sempre, parecem estar tendo uma conversinha secreta, sussurando, para que ninguém mais consiga ouvi-las.\n\nDevido à enorme repercussão do capítulo one-shot, a obra virou uma série!\n\n♪ Uma comédia imoral de conversas sussurradas! ♪"
+      },
+      "cover": "https://uploads.mangadex.org/covers/75d828f0-e88c-40fb-ab71-4accce9069e0/23372707-52df-4d33-aff2-38dd83fdc7d2.jpg",
+      "people": [
+        {
+          "name": "Kousuke Heigawa (閉伊川広輔)",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "girls' love"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "ru",
+        "fr",
+        "vi",
+        "pt-BR"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "217955",
+          "url": "https://anilist.co/manga/217955"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "fure73x",
+          "url": "https://www.mangaupdates.com/series/fure73x"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "192618",
+          "url": "https://myanimelist.net/manga/192618"
+        },
+        {
+          "site": "Original",
+          "url": "https://pocket.shonenmagazine.com/title/03349/episode/444683"
+        }
+      ],
+      "related": [
+        {
+          "ref": "1561bf63-1b52-4245-9532-17aa6379623a",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "0b70b1bc-984a-4ccd-8023-d8dc06f06ed4",
+      "title": {
+        "ja-Latn": "Digimon Eggs",
+        "ja": "デジモンエッグズ",
+        "en": "DIGIMON EGGS"
+      },
+      "description": {
+        "en": "When Elementary schooler Izumo finds a strange egg that popped out of an old PC, everything changes...!",
+        "pt-BR": "Quando Izumo, um estudante do ensino fundamental, encontra um estranho ovo que surgiu de um computador antigo, tudo muda...!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/0b70b1bc-984a-4ccd-8023-d8dc06f06ed4/d5bbbbf3-0c61-4d93-b01b-5addf756b3b9.jpg",
+      "people": [
+        {
+          "name": "Hongo Akiyoshi",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Ayumu Minato",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "video games"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "es-419",
+        "ru",
+        "fr",
+        "ar",
+        "de"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "217554",
+          "url": "https://anilist.co/manga/217554"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "afarkav",
+          "url": "https://www.mangaupdates.com/series/afarkav"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "196864",
+          "url": "https://myanimelist.net/manga/196864"
+        },
+        {
+          "site": "Official English",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100838"
+        }
+      ]
+    },
+    {
+      "ref": "53e2c00f-eaad-494d-99c9-f9d3ad111c09",
+      "title": {
+        "ja-Latn": "Soujiya-san",
+        "ja": "掃除屋さん",
+        "en": "The cleaner duo"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Cleaning service!"
+        },
+        {
+          "lang": "en",
+          "text": "Cleaner people"
+        }
+      ],
+      "description": {
+        "en": "Oneshot about two cleaners nicknamed “The Vacuum Cleaner Guy” and “ The Deck Brush Guy” on duty with cleaning up messes!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/53e2c00f-eaad-494d-99c9-f9d3ad111c09/df826bd3-5a70-4a41-9a57-62079d8939a7.jpg",
+      "people": [
+        {
+          "name": "Sakiyama",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "original": "ja",
+      "languages": [
+        "fr",
+        "en"
+      ],
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://twicomi.com/manga/sakiyama8ma/980101217463418880"
+        }
+      ]
+    },
+    {
+      "ref": "211d46f6-7fce-4ce7-ac3f-3a4a239e7269",
+      "title": {
+        "ja-Latn": "Ura no Report",
+        "ja": "ウラのレポート",
+        "en": "The Ura Files",
+        "ru": "Отчёты Уры",
+        "pt-BR": "Os Arquivos da Ura"
+      },
+      "description": {
+        "en": "Average high school student Momotaro Kibitsu is actually a secret agent entrusted to protect the nation! His mission is to surveil Ura, a beautiful classmate who happens to be the descendent of oni! He's trying not to let her charm him, but the more he gets to know her... From the creators of Super Psychic Policeman Chojo and Teenage Renaissance! David comes the ultimate rom-com school adventure!",
+        "pt-BR": "O estudante comum do ensino médio Momotaro Kibitsu é, na verdade, um agente secreto encarregado de proteger a nação! Sua missão é vigiar Ura, uma colega linda que por acaso é descendente de oni! Ele tenta não deixar que ela o encante, mas quanto mais a conhece... Dos criadores de Super Psychic Policeman Chojo e Teenage Renaissance! David chega à aventura escolar definitiva de comédia romântica!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/211d46f6-7fce-4ce7-ac3f-3a4a239e7269/348d2897-b581-49df-9d2e-c70b1e8fabcf.jpg",
+      "people": [
+        {
+          "name": "Numa Shun",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Kuroki Yuushin",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "es-419",
+        "pt-BR",
+        "en",
+        "it",
+        "fr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "216119",
+          "url": "https://anilist.co/manga/216119"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "the-ura-files",
+          "url": "https://www.anime-planet.com/manga/the-ura-files"
+        },
+        {
+          "site": "Kitsu",
+          "id": "ura-no-report",
+          "url": "https://kitsu.app/manga/ura-no-report"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "e1zwwio",
+          "url": "https://www.mangaupdates.com/series/e1zwwio"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "196075",
+          "url": "https://myanimelist.net/manga/196075"
+        },
+        {
+          "site": "Original",
+          "url": "https://shonenjumpplus.com/episode/9253191256395389292"
+        },
+        {
+          "site": "Official English",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100816"
+        }
+      ],
+      "related": [
+        {
+          "ref": "6cfbce2c-5769-41fc-857d-75db2c171bd8",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "a742b777-8f13-47ea-89d8-01e47615107d",
+      "title": {
+        "ja-Latn": "Ranran Engi",
+        "ja": "蘭々演義",
+        "en": "The Romance Of Ranran",
+        "fa": "افسانهی رانران",
+        "pt-BR": "A Lenda de Ranran"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "The Legend of Ranran"
+        }
+      ],
+      "description": {
+        "en": "Eat, sleep, slash 'em apart! A Chinese battle fantasy starring the strongest heroine!",
+        "ja": "食って、寝て、ぶった斬る 最強ヒロインが魅せる中華バトルファンタジー！",
+        "pt-BR": "Comer, dormir e cortar os inimigos ao meio! Uma fantasia de batalhas em estilo chinês protagonizada por uma heroína poderosíssima!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/a742b777-8f13-47ea-89d8-01e47615107d/aa2d03d6-9318-4532-9bfb-033c00652415.jpg",
+      "people": [
+        {
+          "name": "Tsujimoto Ryou",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "theme",
+          "name": "cooking"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2025
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "fa",
+        "es-419",
+        "ru",
+        "pt-BR",
+        "id",
+        "vi",
+        "fr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "215079",
+          "url": "https://anilist.co/manga/215079"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "192979",
+          "url": "https://myanimelist.net/manga/192979"
+        },
+        {
+          "site": "Original",
+          "url": "https://ganma.jp/web/magazine/yomikiri_matsuri_2025_autumn_007"
+        }
+      ]
+    },
+    {
+      "ref": "dbcc54b8-0a76-4508-a3a8-eca0a8f5492d",
+      "title": {
+        "ja-Latn": "Shukuteki no Ie no Toushu o Tsuma ni Moraimashita: Tsuma wa Karen de Hakanakute Yasashikute Kashikokute Kawaikute Saikou desu",
+        "ja": "宿敵の家の当主を妻に貰いました ～妻は可憐で儚くて優しくて賢くて可愛くて最高です～",
+        "en": "I Married the Head of My Archenemy's Household: My Wife Is Cute, Fragile, Kind, Smart, Adorable, and Simply the Best"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Shukuteki no Ie no Toushu wo Tsuma ni Moraimashita: Tsuma wa Karen de Hakanakute Yasashikute Kashikokute Kawaikute Saikou desu"
+        },
+        {
+          "lang": "en",
+          "text": "My Perfect Wife Is the Head of My Rival House"
+        }
+      ],
+      "description": {
+        "en": "The Fors family is a prestigious lineage of swordsmen and a prominent noble house ruling the southern domain of the kingdom. Born as their third son, Nova endured a harsh childhood, branded a failure due to his utter inability to wield the exclusive power inherent to their bloodline. Even after reaching adulthood and being granted a small territory, he is burdened with virtually zero duties and zero expectations from his family and the people around him.\n\nHowever, an unexpected marriage proposal finds its way to Nova. The other party belongs to a great noble house that rules the northern domain—the Archgate family, which is currently at the height of its prosperity despite a long-standing feud with the Fors family. Furthermore, his prospective bride is, astonishingly, the head of the Archgate family herself, Chia...\n\n\"I have been in love with you... ever since that time.\"\n\nThus, the third son of the Fors family, a man who possesses nothing, finds himself welcoming a wife of excellent character and stunning beauty—or rather, a wife who is simply perfect in every regard. She is a woman destined to change Nova's fate, determined to give him everything.\n\n\"People say all sorts of terrible things about the head of the Archgate family—that she is terrifying, cold-blooded, and ruthless. But Chia is cute, kind, smart, and absolutely perfect.\"\n\nThis marks the beginning of the married life between the easygoing Nova, and Chia, who reveals her true self to no one but him.\n\nOriginal Web Novel",
+        "ja": "剣の名家にして、国の南側を支配する大貴族フォルス家。その三男として生まれたノヴァは一族のみが扱える力が全く使えない出来損ないというレッテルを貼られ、辛い子供時代を過ごした。大人になったノヴァは小さな領地を与えられるものの、仕事も家族からの期待も、周りからの期待も０に等しい。\nしかし、そんなノヴァに舞い込んだ一件の縁談話。相手は国の北側を支配する大貴族。フォルス家とは長年の確執があり、今は栄華を極めているアークゲート家だった。しかも縁談の相手は、まさかのアークゲート家当主・シアで・・・。\n「あのときからずっと……お慕いしています」\nかくして、何も持たないフォルス家の三男坊は性格良し、容姿良し、というか全てが良しの妻を迎え入れることになる。ノヴァの運命を変える、全てを与えてこようとする妻を。\n「人はアークゲート家の当主を恐ろしいとか、血も涙もないとか、冷酷とか散々に言うけど、シアは可愛いし、優しいし、賢いし、完璧だよ」\nあまり深く考えないノヴァと、彼にしか自分の素を見せないシア、二人の結婚生活が始まる。最強の妻が頼もしい逆玉成り上がりファンタジー、開幕！"
+      },
+      "cover": "https://uploads.mangadex.org/covers/dbcc54b8-0a76-4508-a3a8-eca0a8f5492d/bc04e547-9926-4c38-b17f-cd40fb8a3d8b.jpg",
+      "people": [
+        {
+          "name": "Sasha (紗沙)",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Mushiro Yasushi",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "es-419",
+        "en",
+        "vi",
+        "fr",
+        "pt-BR"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "219647",
+          "url": "https://anilist.co/manga/219647"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "shukuteki-no-ie-no-toushu-wo-tsuma-ni-moraimashita-tsuma-wa-karen-de-hakanakute-yasashikute-kashikokute-kawaikute-saikou-desu",
+          "url": "https://www.anime-planet.com/manga/shukuteki-no-ie-no-toushu-wo-tsuma-ni-moraimashita-tsuma-wa-karen-de-hakanakute-yasashikute-kashikokute-kawaikute-saikou-desu"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "4btq1pi",
+          "url": "https://www.mangaupdates.com/series/4btq1pi"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "shukuteki-no-ie-no-toushu-o-tsuma-ni-moraimashita-tsuma-wa-karen-de-hakanakute-yasashikute-kashikokute-kawaikute-saikou-desu",
+          "url": "https://www.novelupdates.com/series/shukuteki-no-ie-no-toushu-o-tsuma-ni-moraimashita-tsuma-wa-karen-de-hakanakute-yasashikute-kashikokute-kawaikute-saikou-desu"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "195399",
+          "url": "https://myanimelist.net/manga/195399"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-ryu.jp/series/553a7ac67f191"
+        }
+      ]
+    },
+    {
+      "ref": "71f3e1de-4a47-48f5-89b6-75c54e3047da",
+      "title": {
+        "ja-Latn": "Warawanaide yo Shijima-san",
+        "ja": "笑わないでよ しじまさん",
+        "en": "Quit Laughing, Shijima",
+        "pt-BR": "Para de rir, Shijima",
+        "fr": "Ne ris pas, Shijima",
+        "fa": "نخند دیگه، شیجیما-سان",
+        "ru": "Не смейся, Сидзима",
+        "it": "Non ridere, Shijima"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Don't Laugh, Shijima-san"
+        }
+      ],
+      "description": {
+        "en": "Shijima is always happy and laughing. But what is her dark secret…?\n\nBoy-meets-girl horror!\n\nPublished in *Weekly Shounen Jump 2026 No. 37·38*.",
+        "fr": "Shijima est toujours joyeuse et souriante. Mais quel est son sombre secret...? Un one-shot horrifique de type boy meets girl !",
+        "ja": "“普通の高校生…?”\n\nボーイミーツガールホラー。",
+        "pt-BR": "\"Um estudante do ensino médio comum...?\"\n\nUm horror de encontro entre um garoto e uma garota."
+      },
+      "cover": "https://uploads.mangadex.org/covers/71f3e1de-4a47-48f5-89b6-75c54e3047da/ba518a60-6c70-41c4-909c-a9e5076011f1.jpg",
+      "people": [
+        {
+          "name": "Horikoshi Kouhei",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "ghosts"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "horror"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "pt-BR",
+        "kk",
+        "ar",
+        "id",
+        "it",
+        "en",
+        "fa",
+        "fr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "214548",
+          "url": "https://anilist.co/manga/214548"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "quit-laughing-shijima",
+          "url": "https://www.anime-planet.com/manga/quit-laughing-shijima"
+        },
+        {
+          "site": "BookWalker",
+          "id": "decfad73fb-14b7-44e7-aba9-30938361e27b",
+          "url": "https://bookwalker.jp/decfad73fb-14b7-44e7-aba9-30938361e27b"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "gsz36f1",
+          "url": "https://www.mangaupdates.com/series/gsz36f1"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0HBRHMHVW"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-3235023"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/755074/A006984534/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "195595",
+          "url": "https://myanimelist.net/manga/195595"
+        },
+        {
+          "site": "Original",
+          "url": "https://shonenjumpplus.com/magazine/9253191255209039994"
+        },
+        {
+          "site": "Official English",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100813"
+        }
+      ]
+    },
+    {
+      "ref": "32639dcd-dc28-4eb1-a216-deed6fa61311",
+      "title": {
+        "ja-Latn": "\"[Jashin no Chi] ga Nagareteiru\" to Iware, Shinsei Kyoukai wo Tsuihou Sareta Shinpu desu. ~Rifujin na Riyuu de Kyoukai wo Oidasaretara, Shinkou Taishou no Megami-sama mo Issho ni Tsuitekichaimashita~",
+        "ja": "「《邪神の血》が流れている」と言われ、神聖教会を追放された神父です。～理不尽な理由で教会を追い出されたら、信仰対象の女神様も一緒についてきちゃいました～",
+        "fr": "Je suis le prêtre banni de la Sainte Église car \"le sang d'un dieu maléfique coule dans mes veines\". ~Chassé pour une raison injuste, la Déesse que je vénère a décidé de m'accompagner !"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "\"[Jashin no Chi] ga Nagareteiru\" to Iware, Shinsei Kyoukai o Tsuihou Sareta Shinpu desu. ~Rifujin na Riyuu de Kyoukai o Oidasaretara, Shinkou Taishou no Megami-sama mo Issho ni Tsuitekichaimashita~"
+        }
+      ],
+      "description": {
+        "fr": "Un prêtre décontracté, banni de l’Église, part sauver le monde en compagnie d’une déesse qui s’est jointe à lui !! Cross, un prêtre consciencieux et honnête au service de la Sainte Église, est banni après que son origine – une ville de démons liée à un dieu maléfique – a été découverte. Cependant, Éléonore, la déesse vénérée par l’Église, est plus furieuse que quiconque face à ce traitement et décide de quitter l’Église pour suivre Cross ! Peut-être en raison de sa foi profonde et de son puissant pouvoir magique, Cross est le seul à pouvoir voir la déesse et à dialoguer avec elle. La déesse, qui s’est prise d’affection pour lui, l’encourage à devenir aventurier. Cross utilise alors une magie « hors du commun » et se met à sauver les gens d’une crise après l’autre ! Un voyage fantastique sans pareil mettant en scène un prêtre naïf et une déesse ultra positive !!",
+        "ja": "信仰心が篤く人望もある神父・クロスは、ある日突然、出自を理由に神聖教会から追放されてしまう！そんな時、彼を励ます声がした。その主は信仰する女神・エレオノール様！追放処分に激怒した女神様は、教会を捨て、クロスと行動を共にする！強力な治癒魔法と攻撃魔法を使えるクロスは女神様の勧めで冒険者になって大活躍！"
+      },
+      "cover": "https://uploads.mangadex.org/covers/32639dcd-dc28-4eb1-a216-deed6fa61311/0aaded74-8b41-41cd-9ff5-7706369955a9.jpg",
+      "people": [
+        {
+          "name": "KK",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Himuro Shizuku",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "original": "ja",
+      "languages": [
+        "fr"
+      ],
+      "links": [
+        {
+          "site": "BookWalker",
+          "id": "series/611182",
+          "url": "https://bookwalker.jp/series/611182"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "im-a-priest-banished-from-the-holy-church-for-having-the-blood-of-an-evil-god-when-i-was-kicked-out-for-unreasonable-reasons-the-goddess-i-worshipped-came-with-me",
+          "url": "https://www.novelupdates.com/series/im-a-priest-banished-from-the-holy-church-for-having-the-blood-of-an-evil-god-when-i-was-kicked-out-for-unreasonable-reasons-the-goddess-i-worshipped-came-with-me"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0H2175QL7"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/992168/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "194752",
+          "url": "https://myanimelist.net/manga/194752"
+        },
+        {
+          "site": "Original",
+          "url": "https://manga.nicovideo.jp/comic/77222"
+        }
+      ]
+    },
+    {
+      "ref": "f89b2d11-e530-400d-a1bb-2601541b040d",
+      "title": {
+        "ja-Latn": "Howling Blaze - Souen no Kenshi to Fushi no Majo",
+        "ja": "ハウリング・ブレイズ 葬焔の剣士と不死の魔女",
+        "en": "Howling Blaze: The Funeral Flame Blade & the Immortal Witch",
+        "pt-BR": "Howling Blaze: A Espadachim das Labaredas Fúnebres e a Bruxa Imortal"
+      },
+      "description": {
+        "en": "Thirty-two years ago, the world was forever changed by the demons that poured out of the otherworldly realm known as the Elysion. Kaoru Tsukimiya, a \"witch hunter\" who hunts demons, travels to the cursed island of Hourontou in search of revenge, where she encounters her natural enemy, Fiona, the \"immortal witch\"...?\n\n*Source: Kadocomi, translated*\n\nOriginal Character Design: Tōsaka Asagi\nAlt. Official Raw: NicoNico",
+        "ja": "三十二年前、異界〈黒樂園〉から溢れた妖魔によって、世界は一変した。妖魔を狩る〈魔女狩り〉月宮薫は、復讐のため訪れた〈禍龍島〉で、天敵である〈不死の魔女〉フィオナと出会い――？",
+        "pt-BR": "Há trinta e dois anos, o mundo mudou drasticamente quando demônios transbordaram do submundo conhecido como <Elysion>.\nKaoru Tsukimiya, uma <Caçadora de Bruxas> implacável, viaja até Houron em busca de vingança. Porém, ela acaba se deparando com sua inimiga natural: Fiona...?!\n\nCaçadora de Bruxas × Bruxa Imortal\nCom a pior química possível e sendo totalmente incompatíveis, essa dupla inusitada terá de enfrentar diversos casos sobrenaturais!\nMuita ação, magia e combates de espada aguardam as parceiras mais divergentes de todas!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/f89b2d11-e530-400d-a1bb-2601541b040d/aa2238d0-2c06-4a84-afbf-0634230de4f4.jpg",
+      "people": [
+        {
+          "name": "Shimizu Yuu",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "koko",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "girls' love"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "fr",
+        "pt-BR",
+        "es-419",
+        "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "215203",
+          "url": "https://anilist.co/manga/215203"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "howling-blaze-souen-no-kenshi-to-fushi-no-majo",
+          "url": "https://www.anime-planet.com/manga/howling-blaze-souen-no-kenshi-to-fushi-no-majo"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/636765",
+          "url": "https://bookwalker.jp/series/636765"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "8t0hfc9",
+          "url": "https://www.mangaupdates.com/series/8t0hfc9"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "the-funeral-flame-blade-and-the-immortal-witch",
+          "url": "https://www.novelupdates.com/series/the-funeral-flame-blade-and-the-immortal-witch"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0HRHZTZWH/"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/1025614/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "194552",
+          "url": "https://myanimelist.net/manga/194552"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/detail/KC_019658_S?episodeType=first"
+        }
+      ]
+    },
+    {
+      "ref": "8e95570e-93a7-494d-8e83-bd755e3b631d",
+      "title": {
+        "ja-Latn": "Kaisou Toshi Danpenshuu",
+        "en": "Fragments of the Layered City",
+        "pt-BR": "Fragmentos da Cidade em Camadas",
+        "ru": "Хроники многоуровневого города",
+        "ja": "階層都市断片集",
+        "es": "Fragmentos de la Ciudad Estratificada"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Collected Fragments of a Layered City"
+        },
+        {
+          "lang": "ru",
+          "text": "Истории многоуровневого города"
+        }
+      ],
+      "description": {
+        "en": "A vast, towering layered city, built by humanity after gaining access to advanced technology. As people gaze upon the city while its construction advances, or go about their lives as residents within it, humans and the things created by humans each continue to layer their own ways of living.\n\nThis is a record of \"life\", capturing various eras of a world moving toward its end.",
+        "ru": "Огромный уходящий высоко в небо город, воздвигнутый человечеством, овладевшим передовыми технологиями... Обитатели города — люди и их творения — изо дня в день занимаются своими делами, наблюдая за продолжающимся строительством. Хроника «жизни» запечатлела самые разные эпохи этого мира, движущегося к своему концу.",
+        "pt-BR": "Uma vasta e imponente cidade em camadas, construída pela humanidade após obter acesso à tecnologia avançada. Enquanto as pessoas contemplam a cidade durante sua construção, ou seguem suas vidas como residentes, os humanos e as coisas criadas por eles continuam a construir suas próprias formas de vida.\n\nEste é um registro da \"vida\", capturando várias eras de um mundo caminhando para o seu fim."
+      },
+      "cover": "https://uploads.mangadex.org/covers/8e95570e-93a7-494d-8e83-bd755e3b631d/cffb96dc-36e9-48b3-9570-9f99b7d6f2fc.png",
+      "people": [
+        {
+          "name": "Tsukumizu",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        },
+        {
+          "kind": "theme",
+          "name": "post-apocalyptic"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "pt-BR",
+        "es-419",
+        "pl",
+        "ru",
+        "fr",
+        "ar",
+        "fa",
+        "vi",
+        "tr",
+        "it",
+        "id"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "213726",
+          "url": "https://anilist.co/manga/213726"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "kaisou-toshi-danpenshuu",
+          "url": "https://www.anime-planet.com/manga/kaisou-toshi-danpenshuu"
+        },
+        {
+          "site": "Kitsu",
+          "id": "kaisou-toshi-danpenshuu",
+          "url": "https://kitsu.app/manga/kaisou-toshi-danpenshuu"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "bbjeejc",
+          "url": "https://www.mangaupdates.com/series/bbjeejc"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "194095",
+          "url": "https://myanimelist.net/manga/194095"
+        },
+        {
+          "site": "Original",
+          "url": "https://kuragebunch.com/episode/12207421983890387909"
+        }
+      ],
+      "related": [
+        {
+          "ref": "5b93fa0f-0640-49b8-974e-954b9959929b",
+          "relation": "sequel"
+        }
+      ]
+    },
+    {
+      "ref": "4911120a-723f-4c36-af98-00dc2b7b2f76",
+      "title": {
+        "ja-Latn": "Tensei Teido de Mune no Ana wa Umaranai",
+        "ja": "転生程度で胸の穴は埋まらない",
+        "en": "The Hole in My Heart Cannot Be Filled with Reincarnation",
+        "ru": "Даже перерождение не заполнит дыру в моём сердце"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "The Hole in My Heart Cannot Be Filled Merely by Reincarnating"
+        },
+        {
+          "lang": "en",
+          "text": "Reincarnation Isn’t Enough to Fill the Hole in My Heart"
+        }
+      ],
+      "description": {
+        "en": "In this other world, a person's deepest longing becomes their unique magic.\n\nAdepts - transcendent beings who wield unique magic and guard humanity from the Evil Gods, are granted every conceivable right.\n\nKonoe's past life was nothing but loneliness. So this time, he wished with everything he had, “I want to be someone's most important person.” And to make that wish come true, he went through years of brutal training, finally earning the title of Adept, all to attain the right to use forbidden love potions.\n\nThe one who came seeking his help was a golden-haired girl afflicted with a terminal plague.\n\nCharacter Designer: Isshiki",
+        "ja": "人の渇望〈ねがい〉が固有の魔法になる異世界。\n固有魔法を扱い邪神から人類を守護する超越者〈アデプト〉たちには、あらゆる権利が与えられる。\n孤独に苦しんだ前世の経験から、「誰かの一番になりたい」そう強く願ったコノエは、禁止薬物である惚れ薬を使うために、永い修行の末遂にその資格を得た。\n\nそんな彼に助けを求めてきたのは、死病に侵された金色の少女で――。"
+      },
+      "cover": "https://uploads.mangadex.org/covers/4911120a-723f-4c36-af98-00dc2b7b2f76/6f2b8615-e93d-4352-866b-04ed7dd831c1.jpg",
+      "people": [
+        {
+          "name": "Nitēron",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Otama Ryouichi",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "theme",
+          "name": "harem"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "monster girls"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "pt-BR",
+        "en",
+        "es-419",
+        "fr",
+        "ru"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "213894",
+          "url": "https://anilist.co/manga/213894"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "qhs7bi9",
+          "url": "https://www.mangaupdates.com/series/qhs7bi9"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "something-as-simple-as-reincarnation-cant-fill-the-hole-in-my-heart",
+          "url": "https://www.novelupdates.com/series/something-as-simple-as-reincarnation-cant-fill-the-hole-in-my-heart"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "194420",
+          "url": "https://myanimelist.net/manga/194420"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/detail/KC_017970_S?episodeType=first"
+        }
+      ]
+    },
+    {
+      "ref": "423aefd6-f63d-4d3b-9a70-ba8ec9ad2c37",
+      "title": {
+        "ja-Latn": "FAIRY TAIL Re:Fantasia",
+        "ru": "Хвост Фей: Ре:Фантазия"
+      },
+      "description": {
+        "en": "To celebrate the series 20th anniversary, FAIRY TAIL returns with 9 new weekly chapters!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/423aefd6-f63d-4d3b-9a70-ba8ec9ad2c37/6e1cc754-ea81-4949-8272-07ecb0d3ddf1.jpg",
+      "people": [
+        {
+          "name": "Mashima Hiro",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "es-419",
+        "fr",
+        "pt-BR",
+        "ar",
+        "vi"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "214550",
+          "url": "https://anilist.co/manga/214550"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "fairy-tail-refantasia",
+          "url": "https://www.anime-planet.com/manga/fairy-tail-refantasia"
+        },
+        {
+          "site": "BookWalker",
+          "id": "de6c84cd9c-4d7b-46a2-bc41-b229f8be1202",
+          "url": "https://bookwalker.jp/de6c84cd9c-4d7b-46a2-bc41-b229f8be1202"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/-/en/FAIRY-TAIL-RE-FANTASIA-講談社コミックス/dp/4065453267"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "195384",
+          "url": "https://myanimelist.net/manga/195384"
+        },
+        {
+          "site": "Original",
+          "url": "https://pocket.shonenmagazine.com/title/00045/episode/441933"
+        },
+        {
+          "site": "Official English",
+          "url": "https://kmanga.kodansha.com/title/10107/episode/367207"
+        }
+      ],
+      "related": [
+        {
+          "ref": "227e3f72-863f-46f9-bafe-c43104ca29ee",
+          "relation": "other"
+        },
+        {
+          "ref": "bbaa17c4-0f36-4bbb-9861-34fc8fdf20fc",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "dda5a9a7-1c63-4abc-ac12-15f56db09e18",
+      "title": {
+        "ja-Latn": "Astraea Record: Dungeon ni Deai o Motomeru no wa Machigatte Iru Darou ka Eiyuutan",
+        "en": "Astrea Record: Is It Wrong to Try to Pick Up Girls in a Dungeon? Tales of Heroes, Is It Wrong to Try to Pick Up Girls in a Dungeon? Heroic Tale",
+        "ja": "アストレア・レコード ダンジョンに出会いを求めるのは間違っているだろうか英雄譚"
+      },
+      "description": {
+        "id": "Spin-off super populer dari 'DanMachi' akhirnya resmi diadaptasi menjadi komik!!\nKisah tentang para pengikut keadilan yang berjuang melewati era \"terburuk\"――.\nTujuh tahun sebelum kisah utama \"Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka Eiyuutan\" tempat Bell Cranel berjuang..., Kota Labirin Orario berada dalam era keputusasaan di mana hukum dan ketertiban telah hancur total akibat ulah \"Evilus\", faksi kegelapan yang memuja kehancuran.\nDi bawah bimbingan Astraea, sang Dewi Keadilan, Ryuu Lion yang tengah mencari arti 'keadilan' berjuang melewati masa-masa kegelapan tersebut bersama sang kapten, Alise, dan teman-temannya...!",
+        "ja": "『ダンまち』の大人気スピンオフ作が堂々コミカライズ！！\n“最悪”の時代を駆け抜けた正義の眷族達の物語――。\n『ダンジョンに出会いを求めるのは間違っているだろうか』本編で少年ベルが活躍する時代から遡ること七年…。迷宮都市オラリオは、破壊を愛する「闇派閥イヴィルス」により、法も秩序も崩壊した絶望の時代にあった。\n正義を司る女神アストレアのもと、『正義』を探すリュー・リオンは団長アリーゼや仲間達と共に暗黒の時代を駆け抜ける…！"
+      },
+      "cover": "https://uploads.mangadex.org/covers/dda5a9a7-1c63-4abc-ac12-15f56db09e18/7cab5bb7-6c82-40db-b2c4-0050bcb8a8fe.jpg",
+      "people": [
+        {
+          "name": "Fujino omori",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Karu Komeshiro",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "martial arts"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "es-419",
+        "fr",
+        "id"
+      ],
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://magazine.jp.square-enix.com/biggangan/introduction/danmachi_astrea/"
+        }
+      ]
+    },
+    {
+      "ref": "c943fa5f-1609-4295-8a71-f519aaf91adc",
+      "title": {
+        "ja-Latn": "Sekitou Elegy: Tokyo Monogatari",
+        "ja": "赤灯えれじい 東京物語"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Sekitou Erejii: Toukyou Monogatari"
+        }
+      ],
+      "description": {
+        "en": "This volumes contains extra stories published after the serialization of the main story ended, The four-part \"Tokyo Story\", is a direct sequel to the main story. There are also two short stories depicting past episodes of Satoshi and Chico, serialized in Young Magazine for a short period after receiving many requests from readers.\nThis volumes also includes a newly drawn epilogue of the main story and the 48th Chiba Tetsuya Grand Prize winner oneshot \"Akato Elegy\"."
+      },
+      "cover": "https://uploads.mangadex.org/covers/c943fa5f-1609-4295-8a71-f519aaf91adc/2846ecef-b947-4a30-8238-d6af078fb9a0.jpg",
+      "people": [
+        {
+          "name": "Kira Takashi",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2008
+      },
+      "original": "ja",
+      "languages": [
+        "it"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "170719",
+          "url": "https://anilist.co/manga/170719"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "sekitou-elegy-tokyo-monogatari",
+          "url": "https://www.anime-planet.com/manga/sekitou-elegy-tokyo-monogatari"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "ybtwqph",
+          "url": "https://www.mangaupdates.com/series/ybtwqph"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B01JOCI5V0"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/373620"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "120044",
+          "url": "https://myanimelist.net/manga/120044"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.kodansha.co.jp/comic/products/0000011135"
+        }
+      ],
+      "related": [
+        {
+          "ref": "43759ffa-da52-4f99-b166-7a859fc8874f",
+          "relation": "sequel"
+        },
+        {
+          "ref": "a532d6f6-75a6-40f2-9b8d-82fb9d13c1ab",
+          "relation": "prequel"
+        }
+      ]
+    },
+    {
+      "ref": "b2218abf-a0c1-4660-a0e4-477867655cd8",
+      "title": {
+        "ja-Latn": "Lunolita",
+        "ja": "ルノリータ",
+        "en": "Lunolita"
+      },
+      "description": {
+        "en": "University student Shiho stumbles into a lolita café, \"Melty Lily.\" There, she befriends Kohaku, one of the boys working there, and is dazzled by the oodles of cute outfits. But something from Shiho's past is holding her back... Can she find love beyond the fairytale?",
+        "ja": "大学生のしほが迷い込んだ、ロリィタのコンセプトカフェ「ヒストワール」。可愛い服を着こなす男の子、琥珀と仲良くなったしほだが、とある過去が彼女を縛りつけていた。おとぎ話のその先には何が…？"
+      },
+      "cover": "https://uploads.mangadex.org/covers/b2218abf-a0c1-4660-a0e4-477867655cd8/3e9cb864-db53-4934-ab2a-a8c769618e4e.jpg",
+      "people": [
+        {
+          "name": "Wata Kinoshi",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "theme",
+          "name": "crossdressing"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "zh-Hant",
+        "fr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "212757",
+          "url": "https://anilist.co/manga/212757"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "lunolita",
+          "url": "https://www.anime-planet.com/manga/lunolita"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/622341",
+          "url": "https://bookwalker.jp/series/622341"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "rhu5tly",
+          "url": "https://www.mangaupdates.com/series/rhu5tly"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0HJ3RBNL1"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/1012643/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "193754",
+          "url": "https://myanimelist.net/manga/193754"
+        },
+        {
+          "site": "Original",
+          "url": "https://shonenjumpplus.com/episode/9253191254047172892"
+        },
+        {
+          "site": "Official English",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100757"
+        }
+      ]
+    },
+    {
+      "ref": "45e75d8f-4b93-4211-a648-6696cd39d578",
+      "title": {
+        "ja-Latn": "Ore no osananajimi ga dekkkkaku narisugita",
+        "ja": "俺の幼馴染がデッッッッかくなりすぎた",
+        "en": "My Childhood Friend has Grown Too Much",
+        "fr": "Mon amie d'enfance a pris beaucoup trop de volume",
+        "pt-BR": "Minha amiga de infância ficou graaaaaaaaande demais",
+        "vi": "Bạn thuở nhỏ của tôi lớn nhanh quá"
+      },
+      "description": {
+        "en": "The problem of my childhood friend I reunited with after so long is... her chest is waaaaay too big!? \"It's been so long~! Not since elementary school! You’ve gotten super big!\" When I reunited in high school with Ririsa Mino, the childhood friend I used to play with just like one of the boys... I found out her chest had grown to an absolutely outrageous size!? \"Honestly, I'm having a really hard time! Gropers, guys hitting on me, talent scouts! So... you have to be my bodyguard!\" With that proposition, my heart-pounding days of protecting Ririsa began! \"Nnnnnnngh, hnnggghhhh!\" Working out together. \"...You won't freak out if you see me in a swimsuit?\" Going to the pool. Plus, all sorts of incidents keep happening because of her oversized chest!?",
+        "fr": "Alors qu'il retrouve Ririsa Mino, son amie d'enfance avec qui il jouait comme un garçon manqué autrefois, Touji Teshirogi découvre qu’au lycée... sa poitrine a pris des proportions absolument phénoménales !\nAvec une poitrine aussi imposante, les incidents ne sont jamais loin ! Découvrez une comédie romantique survoltée aux côtés d'une amie d'enfance au bonnet (très) généreux !",
+        "ja": "久しぶりに再会した幼馴染の悩みは……胸がデッッッッかすぎること！？\n\n「久しぶり～！小学校ぶりじゃん！ずいぶんおっきくなったね！」\n\nかつては男友達のように一緒に遊んでいた幼馴染・美濃りりさと久しぶりに高校で再会したら……胸がとんでもない大きさに成長していて！？\n\n「正直めっちゃ困ってるの！痴漢とかナンパとかスカウトとか！だからさ……私のボディーガードになってよ！」\n\nそんな打診から、りりさを守るドキドキな日々がはじまった――！\n\n「んんんん～～～っ、ふんぎぃぃぃ～～～～！」一緒に筋トレしたり。\n「……私の水着見ても、ヒかない？」プールへ行ったり。\n\n大きすぎる胸のせいでハプニングも発生！？",
+        "pt-BR": "Após reencontrar sua amiga de infância, Ririsa Mino, com quem costumava brincar quando criança, Touji Teshirogi descobre que no ensino médio... os seios dela cresceram a proporções absurdamente absurdas! Com um busto tão grande, os empecilhos nunca estiveram tão perto! Descubra uma comédia romântica eletrizante ao lado de uma amiga de infância com um busto (MUITO) generoso!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/45e75d8f-4b93-4211-a648-6696cd39d578/17ec3dd5-91fd-43bc-aa6b-cceffed8edaa.jpg",
+      "people": [
+        {
+          "name": "Origuchi Yoshino",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Yoshika",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "fr",
+        "en",
+        "id",
+        "es-419",
+        "vi",
+        "pt-BR"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "198158",
+          "url": "https://anilist.co/manga/198158"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "ore-no-osananjimi-ga-dekkkkkaku-narisugita",
+          "url": "https://www.anime-planet.com/manga/ore-no-osananjimi-ga-dekkkkkaku-narisugita"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/636772",
+          "url": "https://bookwalker.jp/series/636772"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "bo8oct7",
+          "url": "https://www.mangaupdates.com/series/bo8oct7"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0HSPBSZWC"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/1025263/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "192992",
+          "url": "https://myanimelist.net/manga/192992"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/detail/KC_008707_S"
+        }
+      ]
+    },
+    {
+      "ref": "89d951cf-f381-4b8a-bda1-45611e6bd598",
+      "title": {
+        "ja-Latn": "Tokidoki Bosotto Rossiya-go de Dereru Yuusha no Alya-san",
+        "en": "The Hero Alya Who Sometimes Hides Her Feeling in Russian",
+        "ja": "時々ボソッとロシア語でデレる勇者のアーリャさん",
+        "vi": "Nàng Dũng Giả Alya Thỉnh Thoảng Lại \"Thả Thính\" Bằng Tiếng Nga"
+      },
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "Tokidoki Bosotto Russia-go de Dereru Yuusha no Alya-san"
+        }
+      ],
+      "description": {
+        "en": "Transported to another world, Alya and her friends become heroes. Facing a queen driven mad after her fiancé’s abduction, they must defeat the Demon King in a world where magic only works in Russian. A journey as chaotic as it is heartfelt begins.\n\nThis short manga was published as an advertisement for the spin-off novel of the same name."
+      },
+      "cover": "https://uploads.mangadex.org/covers/89d951cf-f381-4b8a-bda1-45611e6bd598/934b2d9d-17d7-4dda-95b7-b3ff54e7137d.jpg",
+      "people": [
+        {
+          "name": "Sansan Sun",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Tenamachi Saho",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "ru",
+        "id",
+        "fr",
+        "pl",
+        "vi",
+        "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "213091",
+          "url": "https://anilist.co/manga/213091"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "6ytaio7",
+          "url": "https://www.mangaupdates.com/series/6ytaio7"
+        }
+      ],
+      "related": [
+        {
+          "ref": "6bf844c8-2ce4-401a-a761-3151042efe30",
+          "relation": "other"
+        },
+        {
+          "ref": "ccd322e2-47cb-4376-b91a-3f68b81b35ae",
+          "relation": "other"
+        },
+        {
+          "ref": "ea405424-0b30-4f05-a5bc-6107241ffb05",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "07c370b3-4f14-4834-a5c2-0d7b42028fc3",
+      "title": {
+        "ja-Latn": "Hirahirahira",
+        "ja": "葩々々 ひらひらひら",
+        "en": "Yohira's Travelogue"
+      },
+      "description": {
+        "en": "In a certain era, in a certain place. Yohira continues her journey through various places. This is a beautiful and fleeting story, set in a constantly changing world.",
+        "ja": "とある時代、とある場所。各地を巡り記録する旅を続けるマジリビト「ヨヒラ」。これは、変わり続ける世界に遺された美しく儚い記録たち——。"
+      },
+      "cover": "https://uploads.mangadex.org/covers/07c370b3-4f14-4834-a5c2-0d7b42028fc3/407b6cff-4d66-44f1-8747-42e9e251067a.jpg",
+      "people": [
+        {
+          "name": "Suzuki Yuu",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "fr",
+        "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "211280",
+          "url": "https://anilist.co/manga/211280"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/616599",
+          "url": "https://bookwalker.jp/series/616599"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "2hzvezw",
+          "url": "https://www.mangaupdates.com/series/2hzvezw"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0HK2L5YFX"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/1014031/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "192804",
+          "url": "https://myanimelist.net/manga/192804"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-growl.com/series/a1d3cdba69528"
+        }
+      ]
+    },
+    {
+      "ref": "59ef045c-0712-4f15-bb54-52bffd87481b",
+      "title": {
+        "ja-Latn": "hitoner",
+        "ja": "ヒトナー",
+        "en": "Hitoner",
+        "ar": "محب الهيتو",
+        "fr": "Hitoner",
+        "ru": "Хитонер"
+      },
+      "altTitles": [
+        {
+          "lang": "ru",
+          "text": "Хитолюб"
+        }
+      ],
+      "description": {
+        "en": "A single human Earthling arrives on an isolated planet inhabited by beastkin known as \"Kemo,\" who are shaken to their cores at the sight of their first \"Hito.\" Thus does their society begin to transform, spurred on by this interspecies exchange...",
+        "es": "Un terrícola aterriza en un planeta remoto habitado por hombres bestia. Su presencia causa una gran conmoción, ya que nunca habían tenido contacto con un \"humano\". Sigue de cerca la transformación de su sociedad tras el encuentro con una especie desconocida.",
+        "fr": "Sur une planète lointaine coupée du reste de l’univers vivent les « Kemos », des êtres à l’apparence animale qui n’ont encore jamais rencontré d’autre espèce que la leur. Mais lorsque survient l’arrivée inattendue d’un Terrien, la découverte de ce premier « Hito » bouleverse leur civilisation tout entière. Cette rencontre entre deux espèces que tout oppose marque le début d’une nouvelle ère dans laquelle leur monde s’apprête à connaître de profonds changements civilisationnels au contact de l'Hito lui-même... Sera-t-il source d'évolution ou de dévastation... ?",
+        "ja": "獣民（じゅうみん）が住む星で架空の存在とされる「ヒト」。頭部以外にほとんど体毛を持たない姿で奇妙がられているが一部のケモたちの中にはヒトを愛好する「ヒトナー」がいた。そんな架空の存在だったヒトが突然空から降りてきたことで獣民たちに動揺が走る。初めて見るヒトの謎の生態、そして男がやってきた目的とは一体…！？",
+        "th": "มีมนุษย์โลกมาเที่ยวหนึ่งดาวที่สุดท้ายที่เอเอสัตว์ร้ายอาศัยอยู่ สัตว์ร้ายเขย่าร่างกายของ \"มนุษย์\" ที่เพิ่งเห็นเป็นครั้งแรก สังเกตสัตวร้ายที่เปลี่ยนแปลงระหว่างการแลกเปลี่ยนข้ามพันธุ์.",
+        "vi": "Một con người duy nhất từ Trái Đất đã đặt chân đến một hành tinh biệt lập, nơi sinh sống của chủng tộc thú nhân được gọi là \"Kemo\". Sự xuất hiện của \"Hito\" đầu tiên đã khiến cả xã hội của họ chấn động đến tận tâm can. Từ đó, xã hội của họ bắt đầu thay đổi, được thúc đẩy bởi cuộc giao thoa giữa hai chủng tộc khác biệt này…",
+        "pt-BR": "\"Em um planeta remoto habitado por homens-fera conhecidos como \"\"Kemo\"\", um único humano vindo da Terra faz uma visita inesperada. Ao se depararem pela primeira vez com um \"\"Hito\"\", os habitantes têm suas convicções abaladas. Assim começa uma história de convivência entre espécies diferentes que transformará para sempre a sociedade dos Kemo.\""
+      },
+      "cover": "https://uploads.mangadex.org/covers/59ef045c-0712-4f15-bb54-52bffd87481b/2e146855-10b9-4d02-aba7-381257b7b365.jpg",
+      "people": [
+        {
+          "name": "Yagi Tomohiro",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        },
+        {
+          "kind": "theme",
+          "name": "animals"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "aliens"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "pt-BR",
+        "fr",
+        "en",
+        "es-419",
+        "th",
+        "ar",
+        "es"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "174857",
+          "url": "https://anilist.co/manga/174857"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "hitoner",
+          "url": "https://www.anime-planet.com/manga/hitoner"
+        },
+        {
+          "site": "Kitsu",
+          "id": "hitoner-2026",
+          "url": "https://kitsu.app/manga/hitoner-2026"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "4szh0ca",
+          "url": "https://www.mangaupdates.com/series/4szh0ca"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0HCJSGW1P"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-3237605"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/1006423/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "167301",
+          "url": "https://myanimelist.net/manga/167301"
+        },
+        {
+          "site": "Original",
+          "url": "https://shonenjumpplus.com/episode/17107419589536396171"
+        },
+        {
+          "site": "Official English",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100742"
+        }
+      ],
+      "related": [
+        {
+          "ref": "23810d18-c7a4-41a3-ae47-fb1415d8e7d2",
+          "relation": "other"
+        },
+        {
+          "ref": "52fd5981-9010-402b-8745-b4b13cd7c6f1",
+          "relation": "other"
+        },
+        {
+          "ref": "c4269649-f782-4bd8-acbd-e4a1b54c64b5",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "ffeef500-d3e0-4c8d-b0f4-ce178afe7b87",
+      "title": {
+        "ja-Latn": "Mada Kimi wo Miageteru",
+        "ja": "まだ君を見上げてる",
+        "en": "I'm Still Looking Up At You",
+        "pt-BR": "Ainda estou olhando para você",
+        "vi": "Tớ Vẫn Đang Dõi Theo Cậu"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Mada Kimi o Miageteru"
+        },
+        {
+          "lang": "vi",
+          "text": "Tớ Vẫn Luôn Ngước Nhìn Cậu"
+        }
+      ],
+      "description": {
+        "en": "Having given up on his dreams and returned to his hometown, Keita reunites with his high school classmate, Tsubaki. Back then, Tsubaki would always whimsically mess with Keita while he quietly drew illustrations in the corner of the classroom... Between Keita, who failed to become a manga artist, and Tsubaki, who is burdened by her own circumstance—it's a serious attempt for this adult gal and geek to start their lives over for real!\n\nAdditional Links:\n- Official X",
+        "ja": "夢をあきらめ地元へ出戻った啓太は、高校時代のクラスメイト・椿月と再会する。教室のすみっこでひっそりイラストを描いていた啓太を、いつも椿月は気まぐれにかまってきて…。漫画家になれなかった啓太と、とある事情を抱えた椿月。大人になったギャルとオタクくんの、ガチで人生やり直し！",
+        "pt-BR": "Depois de desistir dos seus sonhos e voltar para sua cidade natal, Keita reencontra sua colega de turma do ensino médio, Tsubaki. Naquela época, Tsubaki sempre brincava de forma caprichosa com Keita enquanto ele desenhava ilustrações discretamente num canto da sala de aula... Entre Keita, que não conseguiu se tornar um mangaká, e Tsubaki, que carrega o fardo de suas próprias circunstâncias particulares — é uma tentativa séria dessa gyaru e desse otaku adultos de recomeçarem suas vidas de verdade!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/ffeef500-d3e0-4c8d-b0f4-ce178afe7b87/6e7cba23-c024-411f-b9e8-a0f6f4235229.jpg",
+      "people": [
+        {
+          "name": "Akagi Asahito",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "gyaru"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "es-419",
+        "vi",
+        "pt-BR",
+        "fr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "210954",
+          "url": "https://anilist.co/manga/210954"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "mada-kimi-wo-miageteru",
+          "url": "https://www.anime-planet.com/manga/mada-kimi-wo-miageteru"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/620893",
+          "url": "https://bookwalker.jp/series/620893"
+        },
+        {
+          "site": "Kitsu",
+          "id": "mada-kimi-wo-miageteru",
+          "url": "https://kitsu.app/manga/mada-kimi-wo-miageteru"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "j1yh3he",
+          "url": "https://www.mangaupdates.com/series/j1yh3he"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0HGQJYM14"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-3237472"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/1001778/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "192544",
+          "url": "https://myanimelist.net/manga/192544"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-days.com/episode/12207421983488249751"
+        }
+      ]
+    },
+    {
+      "ref": "410d499a-f438-4a56-9ad4-eb90a4de5b39",
+      "title": {
+        "ja-Latn": "Isekai Tensei Dungeon Master: Onsen Dungeon o Tsukuru",
+        "ja": "異世界転生ダンジョンマスター 温泉ダンジョンを作る",
+        "en": "Dungeon Master: Creating a Hot Spring Dungeon",
+        "vi": "Chuyển Sinh Rồi Sao? Mở Ngay Hầm Ngục Suối Nước Nóng!"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Isekai Tensei Dungeon Master: Onsen Dungeon wo Tsukuru"
+        },
+        {
+          "lang": "en",
+          "text": "Reincarnated, I’ll Make the Hot Spring Dungeon!"
+        }
+      ],
+      "description": {
+        "en": "*You have been reincarnated as our Dungeon Master. Lure in as many adventurers as you can with their own greed. Through exploration and combat, create a dungeon that drains them of their blood, mana, and life itself.*\n\nAfter passing away from a terminal illness on Earth, the protagonist awakens before a young demon—the Dungeon Core—who tasks him with this mission. However, instead of creating a lethal labyrinth filled with deadly monsters and traps, he decides to use his knowledge of Japanese culture to build something entirely different: a Hot Spring Dungeon.\n\nFeaturing baths designed for skincare and waters with rejuvenating properties, his dungeon quickly becomes the talk of the town. Instead of bloodthirsty warriors, the place begins to swarm with female knights, noble ladies, and even queens seeking beauty treatments. What started as a simple management plan evolves into a phenomenon that reshapes the economy, diplomacy, and culture of the entire fantasy world.\n\nCharacter Designer: Jun",
+        "ja": "「よし……温泉ダンジョンを作るぞ」\n\n現世で命を落とし、転生後突然ダンジョン経営を任せられた俺。俺を転生させた悪魔っ娘――ペタちゃんに命じられたのは、ダンジョンにたくさんの人を呼び込み、大きくすること。それに必要なのは宝物？強いモンスター？いいや違う、温泉だ！転生先で「温泉」経営始めます。",
+        "vi": "“Ngài đã được chuyển sinh thành Chúa Tể Hầm Ngục của chúng ta. Thưa Chúa Tể, hãy dùng lòng tham của ngài để dụ dỗ thật nhiều mạo hiểm giả tiến vào, rồi xây dựng một hầm ngục nơi ngài có thể cướp đoạt lấy máu, ma lực và sinh mạng của chúng thông qua việc bọn chúng thám hiểm và chiến đấu….”\nMột ngày nọ, tôi là một người đàn ông đang hấp hối trong bệnh viện ở thế giới hiện đại. Khi đang đếm từng thời khắc rời khỏi thế gian, tôi đã nghe thấy một giọng nói kỳ lạ vang lên trong tai.\nNó bảo tôi hãy trở thành Chúa Tể Hầm Ngục và điều hành cái hầm ngục đó.\nĐối diện với thứ “ảo ma” kỳ quặc mà lại chi tiết đến lạ thường ấy, tôi vừa mường tượng kế hoạch quản lý hầm ngục, vừa lìa đời vì bệnh tật sau đó.\nVà giờ đây—\nĐúng như lời giọng nói kia từng nói, tôi thật sự đã chuyển sinh thành Chúa Tể Hầm Ngục. Tôi đứng trước Lõi Trung Tâm, cái thứ mà đã phát ra giọng nói lúc tôi đã hôn mê đó, và tuyên bố:\n“Được… Thế thì bắt đầu xây một hầm ngục suối nước nóng thôi nào!”\nVà cứ thế, công cuộc quản lý hầm ngục của tôi chính thức bắt đầu.",
+        "pt-BR": "Você reencarnou como nosso Mestre de Masmorras. Atraia o máximo de aventureiros que puder, explorando sua ganância. Através da exploração e do combate, crie uma masmorra que os sugue de sangue, mana e da própria vida.\n\nApós falecer de uma doença terminal na Terra, o protagonista desperta diante de um jovem demônio — o Núcleo da Masmorra — que lhe incumbe essa missão. Contudo, em vez de criar um labirinto letal repleto de monstros e armadilhas mortais, ele decide usar seu conhecimento da cultura japonesa para construir algo completamente diferente: uma Masmorra de Águas Termais (Onsen).\n\nCom banhos projetados para o cuidado da pele e águas com propriedades rejuvenescedoras, sua \"masmorra\" rapidamente se torna o assunto da cidade. Em vez de guerreiros sedentos de sangue, o local começa a fervilhar de cavaleiras, damas da nobreza e até rainhas em busca de tratamentos de beleza. O que começou como um simples plano de gestão se transforma em um fenômeno que remodela a economia, a diplomacia e a cultura de todo o mundo de fantasia."
+      },
+      "cover": "https://uploads.mangadex.org/covers/410d499a-f438-4a56-9ad4-eb90a4de5b39/18be00af-2a80-45c5-b450-8e3a494c5e4f.jpg",
+      "people": [
+        {
+          "name": "Amahara",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "aldehyde",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "pt-BR",
+        "fr",
+        "es-419"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "212063",
+          "url": "https://anilist.co/manga/212063"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "isekai-tensei-dungeon-master-onsen-dungeon-wo-tsukuru",
+          "url": "https://www.anime-planet.com/manga/isekai-tensei-dungeon-master-onsen-dungeon-wo-tsukuru"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/625711",
+          "url": "https://bookwalker.jp/series/625711"
+        },
+        {
+          "site": "Kitsu",
+          "id": "isekai-tensei-dungeon-master-onsen-dungeon-wo-tsukuru",
+          "url": "https://kitsu.app/manga/isekai-tensei-dungeon-master-onsen-dungeon-wo-tsukuru"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "86voqg2",
+          "url": "https://www.mangaupdates.com/series/86voqg2"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "reincarnated-as-a-dungeon-master-in-another-world-creating-a-hot-spring-dungeon",
+          "url": "https://www.novelupdates.com/series/reincarnated-as-a-dungeon-master-in-another-world-creating-a-hot-spring-dungeon"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0HKTZH9MZ"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/1013924/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "192463",
+          "url": "https://myanimelist.net/manga/192463"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/detail/KC_008592_S"
+        }
+      ]
+    },
+    {
+      "ref": "609ee56d-bc97-4878-829b-c3c38fe07a28",
+      "title": {
+        "ja-Latn": "Utsusemi no Katakage",
+        "ja": "うつせみの片影",
+        "en": "Half-Shadow of an Empty Shell"
+      },
+      "description": {
+        "en": "Shiori is a high school girl who's lost her best friend. On a hot summer day like any other, she heads to the station on her way to school, and it's there she finds a girl crying alone. Curious, she decides to speak to her... A miraculous story set on a summer day."
+      },
+      "cover": "https://uploads.mangadex.org/covers/609ee56d-bc97-4878-829b-c3c38fe07a28/f50addcc-a113-4c67-b074-cb3970003331.jpg",
+      "people": [
+        {
+          "name": "Hoshino Kanata",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "theme",
+          "name": "ghosts"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "vi",
+        "es-419",
+        "fr"
+      ],
+      "links": [
+        {
+          "site": "MangaUpdates",
+          "id": "k3vrjd4",
+          "url": "https://www.mangaupdates.com/series/k3vrjd4"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "192401",
+          "url": "https://myanimelist.net/manga/192401"
+        },
+        {
+          "site": "Original",
+          "url": "https://shonenjumpplus.com/episode/17107419589191805737"
+        },
+        {
+          "site": "Official English",
+          "url": "https://mangaplus.shueisha.co.jp/titles/100733"
+        }
+      ]
+    },
+    {
+      "ref": "54b05600-a1c1-4001-91bc-84fefb7f8210",
+      "title": {
+        "ja-Latn": "Hare no Mahou",
+        "en": "Clear Sky Magic",
+        "ja": "ハレの魔法"
+      },
+      "description": {
+        "en": "Honorable mention for the 4 page category of the Shonen Sunday October 2025 Newcomer Award"
+      },
+      "cover": "https://uploads.mangadex.org/covers/54b05600-a1c1-4001-91bc-84fefb7f8210/ddd4d566-8bb1-4e3e-9318-ac38cd171483.png",
+      "people": [
+        {
+          "name": "Hatagami Youya",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2025
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "vi",
+        "fr",
+        "es"
+      ],
+      "links": [
+        {
+          "site": "Original",
+          "url": "https://www.sunday-webry.com/episode/2551460909859069705"
+        }
+      ]
+    },
+    {
+      "ref": "95d28a64-7e13-4ed4-b686-a013abd879ed",
+      "title": {
+        "ja-Latn": "Fujisan Daifunka ~Senryokugai Nintei Sareta Ossan Kaishain Mochizane ga Tenpenchii de Nariagari!?~",
+        "ja": "富士山大噴火～戦力外認定されたおっさん会社員モチザネが天変地異で成り上がり！？～",
+        "en": "Mount Fuji's Great Eruption"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Mount Fuji Eruption: Mochizane, an Old Office Worker Who was Removed from the Team, Rises to Power in a Natural Disaster!?"
+        }
+      ],
+      "description": {
+        "en": "\"The world might as well just turn upside down,\" thinks Motizane, a salaryman who despite his earnest dedication to his job, spends his days being belittled by juniors from other departments and struggling to keep up with an endless mountain of work.\n\nIn the midst of these exhausting days, Motizane makes a mistake at work and is forced to head to Gotenba City at the foot of Mount Fuji with his boss. Just as he reaches his breaking point and decides to quit his company, something unthinkable happens...!",
+        "ja": "「世の中、ひっくり返っちゃえばいいのに」\n\nサラリーマンのモチザネはただただ真面目に仕事に取り組むも、別部署の後輩から侮られ終わらない仕事をこなすだけで精一杯の日々。そんなモチザネがミスをしてしまい、上司と富士山の麓にある古殿場市に向かう。既にいっぱいいっぱいの彼は会社を辞めることを決意するが…！？\n\n『闇金ウシジマくん外伝 肉蝮伝説』『アジール Asyl ～復讐の裏社会半グレ狩り～』と人の暴力を描いてきた速戸ゆうがより強く容赦ない大きな“力”を描く！"
+      },
+      "cover": "https://uploads.mangadex.org/covers/95d28a64-7e13-4ed4-b686-a013abd879ed/dfc8feb7-03cf-445d-be15-245fa26b33dc.jpg",
+      "people": [
+        {
+          "name": "Hayato Yuu",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "survival"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "it",
+        "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "210609",
+          "url": "https://anilist.co/manga/210609"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "fujisan-daifunka-senryokugai-nitei-sareta-ossan-kaishain-mochizane-ga-tenpen-chii-de-nariagari",
+          "url": "https://www.anime-planet.com/manga/fujisan-daifunka-senryokugai-nitei-sareta-ossan-kaishain-mochizane-ga-tenpen-chii-de-nariagari"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/602600",
+          "url": "https://bookwalker.jp/series/602600"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "csfpmdt",
+          "url": "https://www.mangaupdates.com/series/csfpmdt"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0H6Y33VB2"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/991158/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "191953",
+          "url": "https://myanimelist.net/manga/191953"
+        },
+        {
+          "site": "Original",
+          "url": "https://bigcomics.jp/series/47894fec1d1ca/"
+        }
+      ]
+    },
+    {
+      "ref": "87cef5f8-cb3a-4797-8560-a9faddd05f37",
+      "title": {
+        "ja-Latn": "Tsukimino Karma wa Akumade Boku no Pet nanoni",
+        "ja": "月見野カルマはあくまで僕のペットなのに",
+        "en": "Tsukimino Karma is Just My Pet...",
+        "id": "Tsukimino Karma hanyalah hewan peliharaanku, bagaimanapun juga.",
+        "vi": "Ma Thuật Phản Tác Dụng, Thế Là Nữ Quỷ Thành Thú Cưng Của Tôi"
+      },
+      "description": {
+        "en": "Fudou Ryou is a loner because his face looks far too intimidating. One day, he is about to be hit by a truck when Tsukimino-san saves him. Wanting to thank her, Ryou-kun chases after Tsukimino-san, but ends up stumbling into the middle of a confession scene, where he is asked, \"Would you love me even if I were a demon?\" Tsukimino-san casts a spell of forgetfulness, but for some reason Ryou-kun seems to have a constitution that repels magic, and the spell bounces right off him.\n\nPanicking, she then casts a subjugation spell to make him her \"pet,\" but that too is repelled. Just as Tsukimino-san seems about to be won over by Ryou-kun's gift and words, the earlier pet-conversion spell comes falling down from above... And so, unbelievably, Tsukimino Karma-san ends up becoming the pet of the human Ryou-kun.",
+        "id": "Fudou Ryou adalah seorang penyendiri karena wajahnya terlihat terlalu menakutkan. Suatu hari, ia hampir tertabrak truk ketika Tsukimino-san menyelamatkannya. Ingin berterima kasih padanya, Ryou-kun mengejar Tsukimino-san, tetapi malah tersandung ke tengah adegan pengakuan cinta, di mana ia ditanya, \"Apakah kau akan mencintaiku bahkan jika aku adalah iblis?\" Tsukimino-san mengucapkan mantra pelupakan, tetapi entah mengapa Ryou-kun tampaknya memiliki konstitusi yang menolak sihir, dan mantra itu terpantul darinya. Panik, ia kemudian mengucapkan mantra penaklukkan untuk menjadikannya \"peliharaan,\" tetapi itu pun ditolak. Tepat ketika Tsukimino-san tampaknya akan dibujuk oleh hadiah dan kata-kata Ryou-kun, mantra pengubahan menjadi hewan peliharaan sebelumnya jatuh dari atas… Dan begitulah, secara tak terduga, Tsukimino Karma-san akhirnya menjadi hewan peliharaan manusia Ryou-kun.",
+        "ja": "顔が怖すぎて”ぼっち”の不動リョウくん。トラックに轢かれそうなところを月見野さんに助けられ、お礼のために月見野さんを追うと、告白シーンに紛れ込んでしまい、「悪魔でも愛してくれるか」と問われる。月見野さんは忘却の魔術を飛ばすが、リョウくんはなぜか魔術を跳ね飛ばしてしまう体質のようだ。テンパって「ペットになる」隷属魔術を飛ばすも、やはり弾かれてしまう。リョウくんの差し入れと言葉に月見野さんが絆されそうになっているところに、先ほどのペット化魔術が頭上から…\n\n月見野カルマさんはあろうことか人間のリョウくんのペットになってしまったのです。",
+        "vi": "Vì gương mặt quá đáng sợ nên Fudou Ryou luôn bị cô lập.\nMột ngày nọ, khi suýt bị xe tải tông trúng, cậu được Tsukimino-san cứu giúp. Muốn nói lời cảm ơn, Ryou đuổi theo cô, nhưng lại vô tình chen vào giữa tình huống được tỏ tình. Hỏi cậu rằng:\n“Nếu tôi là ác quỷ… cậu vẫn có thể yêu tôi chứ?”\nTsukimino lập tức dùng ma thuật xóa ký ức, nhưng không hiểu sao cơ thể Ryou lại có khả năng kháng phép, khiến phép thuật bật ngược lại.\nTrong lúc hoảng loạn, cô tiếp tục dùng ma thuật nô dịch để biến cậu thành “thú cưng”… nhưng lần này cũng thất bại.\nNgay khi Tsukimino dần bị lay động bởi lời nói và sự chân thành của Ryou, thì phép biến thành thú cưng lúc nãy bất ngờ rơi xuống từ trên trời…\nVà thế là, một chuyện không thể tin nổi đã xảy ra, Tsukimino Karma lại trở thành “thú cưng” của Ryou - một con người!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/87cef5f8-cb3a-4797-8560-a9faddd05f37/bcdb0995-1d6f-4585-81f0-9ed8370e17db.jpg",
+      "people": [
+        {
+          "name": "Hoppege",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "vi",
+        "fr",
+        "id",
+        "pt-BR"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "211074",
+          "url": "https://anilist.co/manga/211074"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "tsukimino-karma-wa-akumade-boku-no-pet-nanoni",
+          "url": "https://www.anime-planet.com/manga/tsukimino-karma-wa-akumade-boku-no-pet-nanoni"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/617497",
+          "url": "https://bookwalker.jp/series/617497"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "m1pdutf",
+          "url": "https://www.mangaupdates.com/series/m1pdutf"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0HD66F86D"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/1001508/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "192244",
+          "url": "https://myanimelist.net/manga/192244"
+        },
+        {
+          "site": "Original",
+          "url": "https://takecomic.jp/episodes/c059719f522d1"
+        }
+      ]
+    }
+  ],
+  "next": 32
+}

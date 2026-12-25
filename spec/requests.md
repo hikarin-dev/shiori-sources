@@ -18,7 +18,8 @@ when it's sent ([traffic.md](traffic.md)) and holds it to the rules below whatev
 | Headers a source sets | `accept`, `x-requested-with`, `range`. The body's `content-type` follows from `json` or `form` |
 | Headers the manifest declares | `referer` and `origin`, by host |
 | Headers no one sets | `cookie` and `authorization`: the gate attaches the session and the key itself |
-| Reading part of a file | `range`, by bytes. The answer says the whole file's length |
+| Reading part of a file | `range`, by bytes: from one to another (`bytes=0-99`), or the last of them (`bytes=-100`). The answer says the whole file's length |
+| How much may come back | Text, JSON or bytes: 16 MB. A picture: 64 MB. A file (`archive`): 300 MB. More fails as `changed` |
 | What comes back | Text, JSON or bytes, the status, the final address, and these headers: `content-type`, `content-length`, `content-range`, `last-modified`, `retry-after`, plus any the host's rule names in `sees` |
 
 ### What a host's rule declares
@@ -54,7 +55,8 @@ Points:
 
 - **S4.1** Every request goes through `h.fetch`, `h.picture`, `h.page` or `h.tell`. There's no
   other way out, and the source doesn't look for one.
-- **S4.2** A source sets only `accept`, `x-requested-with` and `range`.
+- **S4.2** A source sets only `accept`, `x-requested-with` and `range`, written out where the request is made, so the lint reads them:
+  `h.fetch(url, { headers: { range: `bytes=${from}-${to}` } })`, never a helper's answer or a variable.
 - **S4.3** What the manifest declares for a host is what its recorded requests carried, no more
   and no less. A `referer` or `origin` is declared only where a reference sends it or the site's
   published documentation asks for it, never found out by trying the site.

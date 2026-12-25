@@ -5,8 +5,12 @@
     null,
     {
       "filters": {
-        "language": "english",
-        "category": "doujinshi"
+        "language": [
+          "english"
+        ],
+        "category": [
+          "doujinshi"
+        ]
       }
     }
   ],

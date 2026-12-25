@@ -110,6 +110,9 @@
       "because": "chance"
     }
   },
+  "single": {
+    "rating": "the site's own control is one of three (all, none, only), and the other two are what \"any\" asks"
+  },
   "words": {
     "-word": "typed",
     "\"a phrase\"": "typed"

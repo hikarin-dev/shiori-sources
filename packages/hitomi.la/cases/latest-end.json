@@ -5,7 +5,9 @@
     578809,
     {
       "filters": {
-        "language": "japanese"
+        "language": [
+          "japanese"
+        ]
       }
     }
   ],

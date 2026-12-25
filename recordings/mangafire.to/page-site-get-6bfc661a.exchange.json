@@ -1,0 +1,436 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/titles",
+      "params": {
+        "types": [
+          "manga"
+        ],
+        "statuses": [
+          "releasing",
+          "finished"
+        ],
+        "content_ratings": [
+          "safe",
+          "suggestive"
+        ],
+        "genres_in": [
+          "6",
+          "26",
+          "336538"
+        ],
+        "year_from": 2018,
+        "year_to": 2023,
+        "genres_mode": "and",
+        "order": {
+          "views_30d": "desc"
+        },
+        "languages": [
+          "fr",
+          "ja"
+        ],
+        "page": 1,
+        "limit": 30
+      }
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": [
+          {
+            "chapter_updated_at": 1796177715,
+            "content_rating": "suggestive",
+            "id": "29rn4",
+            "latest_chapter": 79.6,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@100.webp"
+            },
+            "rank": 37,
+            "rated_avg": 9.3,
+            "slug": "firefly-wedding",
+            "status": "finished",
+            "title": "Firefly Wedding",
+            "type": "manga",
+            "url": "/title/29rn4-firefly-wedding",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1797782401,
+            "content_rating": "safe",
+            "id": "yqxmj",
+            "latest_chapter": 146,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/49/a490117343169dcb819b930dcea06747.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/49/a490117343169dcb819b930dcea06747@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/49/a490117343169dcb819b930dcea06747@100.webp"
+            },
+            "rank": 110,
+            "rated_avg": 9.56,
+            "slug": "spyfamilyy",
+            "status": "releasing",
+            "title": "SPY×FAMILY",
+            "type": "manga",
+            "url": "/title/yqxmj-spyfamilyy",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1742549140,
+            "content_rating": "safe",
+            "id": "295y5",
+            "latest_chapter": 259,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/6a/c6ae06390047de19168bcec21dfcbe54.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/6a/c6ae06390047de19168bcec21dfcbe54@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/6a/c6ae06390047de19168bcec21dfcbe54@100.webp"
+            },
+            "rank": 328,
+            "rated_avg": 9.37,
+            "slug": "yozakura-san-chi-no-daisakusen",
+            "status": "finished",
+            "title": "Mission: Yozakura Family",
+            "type": "manga",
+            "url": "/title/295y5-yozakura-san-chi-no-daisakusen",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1797357601,
+            "content_rating": "safe",
+            "id": "v99k7",
+            "latest_chapter": 190,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/16/61680a0a9ac22bfd97576acac40b7630.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/16/61680a0a9ac22bfd97576acac40b7630@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/16/61680a0a9ac22bfd97576acac40b7630@100.webp"
+            },
+            "rank": 469,
+            "rated_avg": 8.96,
+            "slug": "marriagetoxin",
+            "status": "releasing",
+            "title": "Marriage Toxin",
+            "type": "manga",
+            "url": "/title/v99k7-marriagetoxin",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1759459142,
+            "content_rating": "safe",
+            "id": "jmp3",
+            "latest_chapter": 190.6,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/05/0050ebff85af270b9ddb281deaa324f0.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/05/0050ebff85af270b9ddb281deaa324f0@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/05/0050ebff85af270b9ddb281deaa324f0@100.webp"
+            },
+            "rank": 479,
+            "rated_avg": 9.49,
+            "slug": "kindergarten-wars",
+            "status": "releasing",
+            "title": "Kindergarten WARS",
+            "type": "manga",
+            "url": "/title/jmp3-kindergarten-wars",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1797314406,
+            "content_rating": "safe",
+            "id": "wo91k",
+            "latest_chapter": 43,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/a4/7a4fdc1fea285a045c964d5cd7c609f2.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/a4/7a4fdc1fea285a045c964d5cd7c609f2@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/a4/7a4fdc1fea285a045c964d5cd7c609f2@100.webp"
+            },
+            "rank": 1276,
+            "rated_avg": 7.82,
+            "slug": "kizoku-tensei-megumareta-umare-kara-saikyou-no-chikara-o-eru",
+            "status": "releasing",
+            "title": "Noble Reincarnation: Born Blessed, So I'll Obtain Ultimate Power",
+            "type": "manga",
+            "url": "/title/wo91k-kizoku-tensei-megumareta-umare-kara-saikyou-no-chikara-o-eru",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1797872400,
+            "content_rating": "safe",
+            "id": "80pzv",
+            "latest_chapter": 46.2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/aa/0aad20574ce199b9059a316ee611b152.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/aa/0aad20574ce199b9059a316ee611b152@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/aa/0aad20574ce199b9059a316ee611b152@100.webp"
+            },
+            "rank": 1452,
+            "rated_avg": 8.25,
+            "slug": "sekai-saikou-no-ansatsusha-isekai-kizoku-ni-tensei-suru",
+            "status": "releasing",
+            "title": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
+            "type": "manga",
+            "url": "/title/80pzv-sekai-saikou-no-ansatsusha-isekai-kizoku-ni-tensei-suru",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1796749202,
+            "content_rating": "suggestive",
+            "id": "295zq",
+            "latest_chapter": 50,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/9/5f/95fe1acf402201d9fb4794d656e4eb2d.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/9/5f/95fe1acf402201d9fb4794d656e4eb2d@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/9/5f/95fe1acf402201d9fb4794d656e4eb2d@100.webp"
+            },
+            "rank": 2051,
+            "rated_avg": 8.95,
+            "slug": "hazure-skill-kage-ga-usui-o-motsu-guild-shokuin-ga-jitsu-wa-densetsu-no-ansatsusha",
+            "status": "releasing",
+            "title": "Hazure Skill: The Guild Member with a Worthless Skill Is Actually a Legendary Assassin",
+            "type": "manga",
+            "url": "/title/295zq-hazure-skill-kage-ga-usui-o-motsu-guild-shokuin-ga-jitsu-wa-densetsu-no-ansatsusha",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1713719546,
+            "content_rating": "suggestive",
+            "id": "oj09y",
+            "latest_chapter": 86,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/72/572a4114f6fb13560aed68ad3c50da78.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/72/572a4114f6fb13560aed68ad3c50da78@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/72/572a4114f6fb13560aed68ad3c50da78@100.webp"
+            },
+            "rank": 2717,
+            "rated_avg": 9.22,
+            "slug": "the-fable-the-second-contact",
+            "status": "finished",
+            "title": "The Fable: The second contact",
+            "type": "manga",
+            "url": "/title/oj09y-the-fable-the-second-contact",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1785052803,
+            "content_rating": "safe",
+            "id": "1n27m",
+            "latest_chapter": 38,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/eb/4eb281b823f413087f4dc700bc863da8.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/eb/4eb281b823f413087f4dc700bc863da8@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/eb/4eb281b823f413087f4dc700bc863da8@100.webp"
+            },
+            "rank": 3364,
+            "rated_avg": 8.32,
+            "slug": "assassin-de-aru-ore-no-sutetasu-ga-yuusha-yori-mo-akiraka-ni-tsuyoi-nodaga",
+            "status": "releasing",
+            "title": "My Status as an Assassin Obviously Exceeds the Hero's",
+            "type": "manga",
+            "url": "/title/1n27m-assassin-de-aru-ore-no-sutetasu-ga-yuusha-yori-mo-akiraka-ni-tsuyoi-nodaga",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1790874377,
+            "content_rating": "suggestive",
+            "id": "4q727",
+            "latest_chapter": 87,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/4a/44a6ba4af82837ecb4da2dafcdedf625.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/4a/44a6ba4af82837ecb4da2dafcdedf625@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/4a/44a6ba4af82837ecb4da2dafcdedf625@100.webp"
+            },
+            "rank": 3996,
+            "rated_avg": 9.7,
+            "slug": "you-are-ms-servant",
+            "status": "releasing",
+            "title": "You Are Ms. Servant.",
+            "type": "manga",
+            "url": "/title/4q727-you-are-ms-servant",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1794470402,
+            "content_rating": "safe",
+            "id": "jv592",
+            "latest_chapter": 94,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/62/d62fbc5eafa83e7db5de1434d45c328e.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/62/d62fbc5eafa83e7db5de1434d45c328e@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/62/d62fbc5eafa83e7db5de1434d45c328e@100.webp"
+            },
+            "rank": 4773,
+            "rated_avg": 9.31,
+            "slug": "tensei-akujo-no-kuro-rekishi",
+            "status": "releasing",
+            "title": "The Dark History of the Reincarnated Villainess",
+            "type": "manga",
+            "url": "/title/jv592-tensei-akujo-no-kuro-rekishi",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1796123714,
+            "content_rating": "safe",
+            "id": "2r40",
+            "latest_chapter": 76,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/97/097ff11ed0c2aaacb56dc62422612367.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/97/097ff11ed0c2aaacb56dc62422612367@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/97/097ff11ed0c2aaacb56dc62422612367@100.webp"
+            },
+            "rank": 5132,
+            "rated_avg": 8.57,
+            "slug": "the-kings-beast",
+            "status": "finished",
+            "title": "The King's Beast",
+            "type": "manga",
+            "url": "/title/2r40-the-kings-beast",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1787543111,
+            "content_rating": "safe",
+            "id": "305r",
+            "latest_chapter": 67,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/65/c65cedcfe58b1aa518c4533fdf208aab.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/65/c65cedcfe58b1aa518c4533fdf208aab@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/65/c65cedcfe58b1aa518c4533fdf208aab@100.webp"
+            },
+            "rank": 6567,
+            "rated_avg": 8.86,
+            "slug": "haikei-koroshiya-san-to-kekkon-shimashita",
+            "status": "releasing",
+            "title": "My Lovey-Dovey Wife is a Stone Cold Killer",
+            "type": "manga",
+            "url": "/title/305r-haikei-koroshiya-san-to-kekkon-shimashita",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1766804778,
+            "content_rating": "suggestive",
+            "id": "2o370",
+            "latest_chapter": 64,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/ce/fceef12f10f90e004753cea323a2ffd9.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/ce/fceef12f10f90e004753cea323a2ffd9@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/ce/fceef12f10f90e004753cea323a2ffd9@100.webp"
+            },
+            "rank": 8860,
+            "rated_avg": 9.67,
+            "slug": "gekkakoku-kiiden",
+            "status": "releasing",
+            "title": "The Eccentric Doctor of the Moon Flower Kingdom",
+            "type": "manga",
+            "url": "/title/2o370-gekkakoku-kiiden",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1783305270,
+            "content_rating": "suggestive",
+            "id": "yq7z0",
+            "latest_chapter": 22,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/e0/6e0ce0d23c7fd016fc0bba6c5e209094.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/e0/6e0ce0d23c7fd016fc0bba6c5e209094@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/e0/6e0ce0d23c7fd016fc0bba6c5e209094@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 8.33,
+            "slug": "tatsuki-fujimoto-short-story-collectionn",
+            "status": "finished",
+            "title": "Tatsuki Fujimoto Before Chainsaw Man: 17-21",
+            "type": "manga",
+            "url": "/title/yq7z0-tatsuki-fujimoto-short-story-collectionn",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1769126409,
+            "content_rating": "suggestive",
+            "id": "29w24",
+            "latest_chapter": 6,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/7f/17fa6559bc94c3a5d8b56d9be7ef4214.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/7f/17fa6559bc94c3a5d8b56d9be7ef4214@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/7f/17fa6559bc94c3a5d8b56d9be7ef4214@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9.5,
+            "slug": "kimi-no-yoru-ni-fureruu",
+            "status": "finished",
+            "title": "Touch Within the Abyss",
+            "type": "manga",
+            "url": "/title/29w24-kimi-no-yoru-ni-fureruu",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1757102343,
+            "content_rating": "safe",
+            "id": "1n66x",
+            "latest_chapter": 26,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/9/d8/9d89666cd45718967bf6001e3da03336.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/9/d8/9d89666cd45718967bf6001e3da03336@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/9/d8/9d89666cd45718967bf6001e3da03336@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "konyakusha-ga-akuyaku-de-komattemasu",
+            "status": "releasing",
+            "title": "I Am Troubled That My Fiance Is a Villain",
+            "type": "manga",
+            "url": "/title/1n66x-konyakusha-ga-akuyaku-de-komattemasu",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1757241992,
+            "content_rating": "safe",
+            "id": "k37lw",
+            "latest_chapter": 27,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/f9/6f9a08974ac5e88ef8e1a28c59c3433b.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/f9/6f9a08974ac5e88ef8e1a28c59c3433b@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/f9/6f9a08974ac5e88ef8e1a28c59c3433b@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 6.5,
+            "slug": "ansatsu-koukyuu-ansatsu-nyokan-karin-wa-yuttari-ikitai",
+            "status": "releasing",
+            "title": "Palace of Assassins: Assassin Hua Ling Wants to Live a Simple Life",
+            "type": "manga",
+            "url": "/title/k37lw-ansatsu-koukyuu-ansatsu-nyokan-karin-wa-yuttari-ikitai",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1711370702,
+            "content_rating": "safe",
+            "id": "1nnnx",
+            "latest_chapter": 2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/40/0404ee35020e792a331c6ca925c73be3.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/40/0404ee35020e792a331c6ca925c73be3@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/40/0404ee35020e792a331c6ca925c73be3@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "tokyo-lackss",
+            "status": "finished",
+            "title": "Tokyo LACKs",
+            "type": "manga",
+            "url": "/title/1nnnx-tokyo-lackss",
+            "year": 2020
+          }
+        ],
+        "meta": {
+          "has_more": false,
+          "limit": 30,
+          "page": 1
+        }
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-25T21:21:29.687Z"
+}

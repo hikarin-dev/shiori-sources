@@ -73,13 +73,19 @@ export const lists = (m: Pick<Manifest, 'filters'>): { id: string; kind: string;
   (m.filters ?? []).flatMap((f) => (f.groups ? f.groups.map((g) => ({ id: g.id, kind: 'tags', options: g.options })) : f.options ? [{ id: f.id, kind: f.kind, options: f.options }] : []));
 /** Two ends of a range this far apart or less are a narrow one. */
 const NARROW = 20;
+/** S3.4: what is one of a title alone, so several chosen under it ask for any of them, and a title's card says which it is. */
+const EITHER = ['rating', 'type', 'category', 'language', 'original', 'demographic', 'status'];
+/** What a filter chooses, but for the site's own words for "any" and "none". */
+export const realOf = (chosen: unknown): string[] => [chosen ?? []].flat().map(String).filter((one) => one && one !== 'none' && one !== 'all' && one !== 'any');
 /**
  * S3.4: the parts a filter's value has, each asked of the site in a way of its own, so each shown by a case: a range's ends,
  * a tags filter's groups, those left out, and each way of combining but its usual one. A filter of one part: its id.
- * A range of numbers has one more, `narrow`: both ends, close together, as a person asks and a site may refuse.
+ * A range of numbers has one more, `narrow`: both ends, close together, as a person asks and a site may refuse. What is
+ * one of a title alone has `several`: two chosen, of which a site may answer the last alone.
  */
 export function partsOf(f: Filter): string[] {
   if (f.kind === 'range') return [`${f.id}.from`, `${f.id}.to`, ...(f.of === 'number' ? [`${f.id}.narrow`] : [])];
+  if (f.kind === 'many' && EITHER.includes(f.id)) return [f.id, `${f.id}.several`];
   if (f.kind !== 'tags') return [f.id];
   const groups = (f.groups ?? []).map((g) => g.id);
   return [...groups.map((g) => `${f.id}.${g}`), ...(f.exclude ? groups.map((g) => `${f.id}.not.${g}`) : []), ...(f.match ?? []).slice(1).map((way) => `${f.id}.match.${way}`), ...(f.matchOut ?? []).slice(1).map((way) => `${f.id}.matchOut.${way}`)];
@@ -92,6 +98,7 @@ export function chosenParts(f: Filter, value: unknown): string[] {
     const close = f.of === 'number' && of.from !== undefined && of.to !== undefined && Number(of.to) - Number(of.from) <= NARROW;
     return [...(['from', 'to'] as const).filter((end) => of[end] !== undefined).map((end) => `${f.id}.${end}`), ...(close ? [`${f.id}.narrow`] : [])];
   }
+  if (f.kind === 'many' && EITHER.includes(f.id)) return [f.id, ...(realOf(value).length > 1 ? [`${f.id}.several`] : [])];
   if (f.kind !== 'tags') return [f.id];
   const groups = (ids: string[] = []) => (f.groups ?? []).filter((g) => g.options.some((o) => ids.includes(typeof o === 'string' ? o : o.id))).map((g) => g.id);
   return [...groups(of.in).map((g) => `${f.id}.${g}`), ...groups(of.out).map((g) => `${f.id}.not.${g}`), ...(of.match ? [`${f.id}.match.${of.match}`] : []), ...(of.matchOut ? [`${f.id}.matchOut.${of.matchOut}`] : [])];
@@ -120,6 +127,8 @@ export interface OfferedMore {
    * shows them all (`at`), with those the source leaves out by name (S3.4).
    */
   choices?: Record<string, { count: number; at: string; left?: Record<string, string> }>;
+  /** A filter that takes one choice of what a title is one of (its type, its language): what showed that the site can't be asked for several (S3.4). */
+  single?: Record<string, string>;
   /** What the site's search box understands beside plain words, as it is typed there: what of the source says it, or `typed`. */
   words?: Left | Record<string, string | Left>;
   /** Languages the site names on a title with no chapter in them to be had: what showed that, and the titles (their refs) it was seen on (S2.5). */
@@ -260,6 +269,15 @@ export function tagsFault(offered: OfferedMore | undefined, m: Manifest): string
   const { count, at } = offered?.tags ?? {};
   if (!Number.isInteger(count) || !URL.canParse(at ?? '')) return 'its filter `exclude` is typed, and options.json has no `tags`: how many tags the site has (`count`), and the address that lists them (`at`)';
   return count! <= TICKED ? `the site has ${count} tags, few enough to tick: the filter \`tags\`, its groups by the site's own (\`genre\`, \`theme\`, \`format\`…), with \`exclude: true\` where one can be left out` : null;
+}
+
+/** S3.4: a filter a person can choose one of alone, where nothing says the site can't be asked for several. */
+export function singleFault(offered: OfferedMore | undefined, { filters = [] }: Pick<Manifest, 'filters'>): string | null {
+  const ones = filters.filter((f) => f.kind === 'one' && EITHER.includes(f.id)).map((f) => f.id), said = new Map(entries(offered?.single));
+  const strange = [...said.keys()].find((id) => !ones.includes(id));
+  if (strange !== undefined) return `options.json: \`single\` names "${strange}", which is no filter of the kind \`one\` that a title has one of`;
+  const bare = ones.find((id) => { const reason = said.get(id); return typeof reason !== 'string' || !reason.trim(); });
+  return bare ? `the filter "${bare}" takes one choice alone: \`many\`, any of those chosen, wherever the site can be asked for several (two in one request, or two of its lists put together), or options.json (\`single\`) says what showed it can't` : null;
 }
 
 /** S3.4: something the search box understands that the source neither offers nor explains. */

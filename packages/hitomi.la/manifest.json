@@ -50,7 +50,8 @@
     "my",
     "ko",
     "zh",
-    "ja"
+    "ja",
+    "sa"
   ],
   "hosts": [
     "hitomi.la",
@@ -146,10 +147,15 @@
       "my",
       "ko",
       "zh",
-      "ja"
+      "ja",
+      "sa"
     ],
     "sorts": [
       "latest",
+      {
+        "id": "oldest",
+        "name": "Oldest"
+      },
       {
         "id": "published",
         "name": "Recently published"
@@ -176,7 +182,7 @@
     {
       "id": "category",
       "name": "Category",
-      "kind": "one",
+      "kind": "many",
       "on": [
         "latest",
         "published",
@@ -187,10 +193,6 @@
         "search"
       ],
       "options": [
-        {
-          "id": "all",
-          "name": "All"
-        },
         {
           "id": "doujinshi",
           "name": "Doujinshi"
@@ -210,18 +212,14 @@
         {
           "id": "imageset",
           "name": "Image set"
-        },
-        {
-          "id": "anime",
-          "name": "Anime"
         }
       ],
-      "look": "segments"
+      "columns": 5
     },
     {
       "id": "language",
       "name": "Language",
-      "kind": "one",
+      "kind": "many",
       "on": [
         "latest",
         "published",
@@ -232,10 +230,6 @@
         "search"
       ],
       "options": [
-        {
-          "id": "all",
-          "name": "All"
-        },
         {
           "id": "japanese",
           "name": "Japanese"
@@ -411,6 +405,14 @@
         {
           "id": "ukrainian",
           "name": "Ukrainian"
+        },
+        {
+          "id": "sanskrit",
+          "name": "Sanskrit"
+        },
+        {
+          "id": "textless-narrative",
+          "name": "Textless narrative"
         }
       ],
       "look": "search"

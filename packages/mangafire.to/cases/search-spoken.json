@@ -4,23 +4,48 @@
     "",
     null,
     {
+      "sort": "popular",
       "filters": {
         "language": [
           "fr",
-          "pt-br"
+          "ja"
         ],
         "type": [
           "manga"
-        ]
+        ],
+        "status": [
+          "releasing",
+          "finished"
+        ],
+        "rating": [
+          "safe",
+          "suggestive"
+        ],
+        "year": {
+          "from": 2018,
+          "to": 2023
+        },
+        "tags": {
+          "in": [
+            "drama",
+            "romance"
+          ]
+        }
       },
-      "sort": "popular"
+      "tags": [
+        {
+          "kind": "tag",
+          "name": "assassins"
+        }
+      ]
     }
   ],
   "proves": [
     "S3.4"
   ],
   "asks": [
-    "page-site-get-28e6098a"
+    "page-site-get-80edb2e2",
+    "page-site-get-6bfc661a"
   ],
   "gives": "search-spoken.answer.json"
 }

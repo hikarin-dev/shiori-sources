@@ -1,240 +1,6 @@
 {
   "items": [
     {
-      "ref": "dkw",
-      "title": "One Piece",
-      "cover": "https://s.mfcdn.nl/images/poster/1/69/169ec28da56827dee7912155a336cf21@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 1997
-      },
-      "counts": {
-        "chapters": 1202
-      },
-      "stats": {
-        "score": 9.69,
-        "rank": 2
-      }
-    },
-    {
-      "ref": "kw9j9",
-      "title": "Blue Lock",
-      "cover": "https://s.mfcdn.nl/images/poster/d/13/d1390b24bbcc0e54df50872e02283abf@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2018
-      },
-      "counts": {
-        "chapters": 372
-      },
-      "stats": {
-        "score": 9.56,
-        "rank": 4
-      }
-    },
-    {
-      "ref": "pp4",
-      "title": "Black Clover",
-      "cover": "https://s.mfcdn.nl/images/poster/2/30/230716eed657067515647d3dc1795a8f@300.webp",
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "completed",
-      "years": {
-        "start": 2015
-      },
-      "counts": {
-        "chapters": 392
-      },
-      "stats": {
-        "score": 9.42,
-        "rank": 7
-      }
-    },
-    {
-      "ref": "j704",
-      "title": "Aoashi",
-      "cover": "https://s.mfcdn.nl/images/poster/0/a8/0a84e8097e069ce4fe01fff2ba7fc660@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2015
-      },
-      "counts": {
-        "chapters": 410
-      },
-      "stats": {
-        "score": 9.69,
-        "rank": 10
-      }
-    },
-    {
-      "ref": "w1qk",
-      "title": "Kingdom",
-      "cover": "https://s.mfcdn.nl/images/poster/f/50/f508413ae0499fd73f3bf4115b189394@300.webp",
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "ongoing",
-      "years": {
-        "start": 2006
-      },
-      "counts": {
-        "chapters": 898
-      },
-      "stats": {
-        "score": 9.79,
-        "rank": 12
-      }
-    },
-    {
-      "ref": "rl2vm",
-      "title": "Jujutsu Kaisen",
-      "cover": "https://s.mfcdn.nl/images/poster/e/6b/e6bd60a246010340e233f5e2fbd454ef@300.webp",
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "completed",
-      "years": {
-        "start": 2018
-      },
-      "counts": {
-        "chapters": 271
-      },
-      "stats": {
-        "score": 8.99,
-        "rank": 18
-      }
-    },
-    {
-      "ref": "92lx",
-      "title": "Shangri-La Frontier: From Trash-Game Hunter to God-Tier Game Master!",
-      "cover": "https://s.mfcdn.nl/images/poster/3/e5/3e56049fe0b9c9cddaf354a3a01a4eed@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2020
-      },
-      "counts": {
-        "chapters": 291
-      },
-      "stats": {
-        "score": 9.74,
-        "rank": 15
-      }
-    },
-    {
-      "ref": "3r666",
-      "title": "Even the Student Council Has Its Holes!",
-      "cover": "https://s.mfcdn.nl/images/poster/e/6f/e6f0a60349ca534b616b41d8e3c46eae@300.webp",
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "ongoing",
-      "years": {
-        "start": 2022
-      },
-      "counts": {
-        "chapters": 195
-      },
-      "stats": {
-        "score": 9.48,
-        "rank": 17
-      }
-    },
-    {
-      "ref": "v92q7",
-      "title": "Kagurabachi",
-      "cover": "https://s.mfcdn.nl/images/poster/4/b9/4b913c760078246f88cc4a1de3a3da01@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2023
-      },
-      "counts": {
-        "chapters": 143
-      },
-      "stats": {
-        "score": 9.63,
-        "rank": 23
-      }
-    },
-    {
-      "ref": "zlw6m",
-      "title": "The Fragrant Flower Blooms with Dignity",
-      "cover": "https://s.mfcdn.nl/images/poster/e/40/e401cf69704c7dcd0efa731d2651e140@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2021
-      },
-      "counts": {
-        "chapters": 209
-      },
-      "stats": {
-        "score": 9.69,
-        "rank": 25
-      }
-    },
-    {
-      "ref": "l33",
-      "title": "Naruto",
-      "cover": "https://s.mfcdn.nl/images/poster/b/4a/b4a08fca65ac3bcbd0fb8e69350b3d16@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 1999
-      },
-      "counts": {
-        "chapters": 700
-      },
-      "stats": {
-        "score": 9.5,
-        "rank": 28
-      }
-    },
-    {
-      "ref": "pj5p9",
-      "title": "Chained Soldier",
-      "cover": "https://s.mfcdn.nl/images/poster/2/d4/2d41ef78fb3212709ad86e769aea2449@300.webp",
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "ongoing",
-      "years": {
-        "start": 2019
-      },
-      "counts": {
-        "chapters": 189
-      },
-      "stats": {
-        "score": 9.38,
-        "rank": 29
-      }
-    },
-    {
-      "ref": "jjrxn",
-      "title": "Bleach",
-      "cover": "https://s.mfcdn.nl/images/poster/2/e2/2e236f209e649f1c914f36b348d01f3d@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2001
-      },
-      "counts": {
-        "chapters": 698
-      },
-      "stats": {
-        "score": 9.5,
-        "rank": 36
-      }
-    },
-    {
       "ref": "29rn4",
       "title": "Firefly Wedding",
       "cover": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@300.webp",
@@ -248,104 +14,68 @@
         "chapters": 79
       },
       "stats": {
-        "score": 9.29,
+        "score": 9.3,
         "rank": 37
       }
     },
     {
-      "ref": "mvzz",
-      "title": "Hajime no Ippo: Fighting Spirit!",
-      "cover": "https://s.mfcdn.nl/images/poster/0/3c/03cd156f8d250caff83ff90a9eb66e9f@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "hiatus",
-      "years": {
-        "start": 1989
-      },
-      "counts": {
-        "chapters": 1515
-      },
-      "stats": {
-        "score": 9.65,
-        "rank": 40
-      }
-    },
-    {
-      "ref": "511q",
-      "title": "Tokyo Ghoul",
-      "cover": "https://s.mfcdn.nl/images/poster/2/cf/2cfc2025023a21bc218e2b583c7ca840@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2011
-      },
-      "counts": {
-        "chapters": 143
-      },
-      "stats": {
-        "score": 9.67,
-        "rank": 43
-      }
-    },
-    {
-      "ref": "yjvwx",
-      "title": "She's Likely Aiming for My Older Brother",
-      "cover": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2@300.webp",
+      "ref": "yqxmj",
+      "title": "SPY×FAMILY",
+      "cover": "https://s.mfcdn.nl/images/poster/a/49/a490117343169dcb819b930dcea06747@300.webp",
       "category": "manga",
       "rating": "safe",
       "status": "ongoing",
       "years": {
-        "start": 2025
+        "start": 2019
       },
       "counts": {
-        "chapters": 42
+        "chapters": 146
       },
       "stats": {
-        "score": 9.39,
-        "rank": 45
+        "score": 9.56,
+        "rank": 110
       }
     },
     {
-      "ref": "0w5k",
-      "title": "Chainsaw Man",
-      "cover": "https://s.mfcdn.nl/images/poster/0/c1/0c12dc60b14b2f22976d923f38dd61ff@300.webp",
+      "ref": "295y5",
+      "title": "Mission: Yozakura Family",
+      "cover": "https://s.mfcdn.nl/images/poster/c/6a/c6ae06390047de19168bcec21dfcbe54@300.webp",
       "category": "manga",
-      "rating": "suggestive",
+      "rating": "safe",
       "status": "completed",
       "years": {
-        "start": 2018
+        "start": 2019
       },
       "counts": {
-        "chapters": 232
+        "chapters": 259
+      },
+      "stats": {
+        "score": 9.37,
+        "rank": 328
+      }
+    },
+    {
+      "ref": "v99k7",
+      "title": "Marriage Toxin",
+      "cover": "https://s.mfcdn.nl/images/poster/6/16/61680a0a9ac22bfd97576acac40b7630@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2022
+      },
+      "counts": {
+        "chapters": 190
       },
       "stats": {
         "score": 8.96,
-        "rank": 48
+        "rank": 469
       }
     },
     {
-      "ref": "m2vv",
-      "title": "Berserk",
-      "cover": "https://s.mfcdn.nl/images/poster/8/c3/8c3bee3254b8e430e4047440b3eca4fd@300.webp",
-      "category": "manga",
-      "rating": "erotica",
-      "status": "ongoing",
-      "years": {
-        "start": 1989
-      },
-      "counts": {
-        "chapters": 386
-      },
-      "stats": {
-        "score": 9.84,
-        "rank": 47
-      }
-    },
-    {
-      "ref": "2onw2",
-      "title": "The Guy She Was Interested in Wasn't a Guy at All",
-      "cover": "https://s.mfcdn.nl/images/poster/a/9b/a9b11226e6775b0e2a428fa25baf718e@300.webp",
+      "ref": "jmp3",
+      "title": "Kindergarten WARS",
+      "cover": "https://s.mfcdn.nl/images/poster/0/05/0050ebff85af270b9ddb281deaa324f0@300.webp",
       "category": "manga",
       "rating": "safe",
       "status": "ongoing",
@@ -353,143 +83,269 @@
         "start": 2022
       },
       "counts": {
-        "chapters": 187
+        "chapters": 190
       },
       "stats": {
-        "score": 9.43,
-        "rank": 49
+        "score": 9.49,
+        "rank": 479
       }
     },
     {
-      "ref": "k71v",
-      "title": "Welcome to Demon School! Iruma-kun",
-      "cover": "https://s.mfcdn.nl/images/poster/f/97/f97dd340f4871683f19c4b79fa77a81e@300.webp",
+      "ref": "wo91k",
+      "title": "Noble Reincarnation: Born Blessed, So I'll Obtain Ultimate Power",
+      "cover": "https://s.mfcdn.nl/images/poster/7/a4/7a4fdc1fea285a045c964d5cd7c609f2@300.webp",
       "category": "manga",
       "rating": "safe",
       "status": "ongoing",
       "years": {
-        "start": 2017
+        "start": 2019
       },
       "counts": {
-        "chapters": 471
+        "chapters": 43
       },
       "stats": {
-        "score": 9.69,
-        "rank": 54
+        "score": 7.82,
+        "rank": 1276
       }
     },
     {
-      "ref": "4q91m",
-      "title": "The Exiled Heavy Knight Knows How to Game the System",
-      "cover": "https://s.mfcdn.nl/images/poster/2/03/203a95c6bb8d01d8abb6a6a002cdd5bf@300.webp",
+      "ref": "80pzv",
+      "title": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat",
+      "cover": "https://s.mfcdn.nl/images/poster/0/aa/0aad20574ce199b9059a316ee611b152@300.webp",
       "category": "manga",
       "rating": "safe",
       "status": "ongoing",
       "years": {
-        "start": 2022
+        "start": 2019
       },
       "counts": {
-        "chapters": 189
+        "chapters": 46
       },
       "stats": {
-        "score": 9.27,
-        "rank": 58
+        "score": 8.25,
+        "rank": 1452
       }
     },
     {
-      "ref": "299y0",
-      "title": "My Girlfriend's Friend",
-      "cover": "https://s.mfcdn.nl/images/poster/5/19/519f7ae4dc569b65913bfb83a4928c9c@300.webp",
-      "category": "manga",
-      "rating": "erotica",
-      "status": "ongoing",
-      "years": {
-        "start": 2021
-      },
-      "counts": {
-        "chapters": 144
-      },
-      "stats": {
-        "score": 7.25,
-        "rank": 61
-      }
-    },
-    {
-      "ref": "vqq1v",
-      "title": "Living Together with the Queen from My High School Days Who was Arrogant, Surprisingly Isn't That Uncomfortable",
-      "cover": "https://s.mfcdn.nl/images/poster/a/6d/a6d95df6e64260d0a04ab8907362ad12@300.webp",
+      "ref": "295zq",
+      "title": "Hazure Skill: The Guild Member with a Worthless Skill Is Actually a Legendary Assassin",
+      "cover": "https://s.mfcdn.nl/images/poster/9/5f/95fe1acf402201d9fb4794d656e4eb2d@300.webp",
       "category": "manga",
       "rating": "suggestive",
       "status": "ongoing",
       "years": {
-        "start": 2025
+        "start": 2019
       },
       "counts": {
         "chapters": 50
       },
       "stats": {
-        "score": 8.9,
-        "rank": 59
+        "score": 8.95,
+        "rank": 2051
       }
     },
     {
-      "ref": "oo4",
-      "title": "One-Punch Man",
-      "cover": "https://s.mfcdn.nl/images/poster/2/ef/2efca565727c9fb5af526351cc1082c7@300.webp",
+      "ref": "oj09y",
+      "title": "The Fable: The second contact",
+      "cover": "https://s.mfcdn.nl/images/poster/5/72/572a4114f6fb13560aed68ad3c50da78@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2021
+      },
+      "counts": {
+        "chapters": 86
+      },
+      "stats": {
+        "score": 9.22,
+        "rank": 2717
+      }
+    },
+    {
+      "ref": "1n27m",
+      "title": "My Status as an Assassin Obviously Exceeds the Hero's",
+      "cover": "https://s.mfcdn.nl/images/poster/4/eb/4eb281b823f413087f4dc700bc863da8@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2018
+      },
+      "counts": {
+        "chapters": 38
+      },
+      "stats": {
+        "score": 8.32,
+        "rank": 3364
+      }
+    },
+    {
+      "ref": "4q727",
+      "title": "You Are Ms. Servant.",
+      "cover": "https://s.mfcdn.nl/images/poster/4/4a/44a6ba4af82837ecb4da2dafcdedf625@300.webp",
       "category": "manga",
       "rating": "suggestive",
       "status": "ongoing",
       "years": {
-        "start": 2012
+        "start": 2020
       },
       "counts": {
-        "chapters": 264
+        "chapters": 87
       },
       "stats": {
-        "score": 9.3,
-        "rank": 63
+        "score": 9.7,
+        "rank": 3996
       }
     },
     {
-      "ref": "3r5x9",
-      "title": "Dandadan",
-      "cover": "https://s.mfcdn.nl/images/poster/1/86/186049ac54f97a8aaf0eb16857e998ae@300.webp",
+      "ref": "jv592",
+      "title": "The Dark History of the Reincarnated Villainess",
+      "cover": "https://s.mfcdn.nl/images/poster/d/62/d62fbc5eafa83e7db5de1434d45c328e@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2018
+      },
+      "counts": {
+        "chapters": 94
+      },
+      "stats": {
+        "score": 9.31,
+        "rank": 4773
+      }
+    },
+    {
+      "ref": "2r40",
+      "title": "The King's Beast",
+      "cover": "https://s.mfcdn.nl/images/poster/0/97/097ff11ed0c2aaacb56dc62422612367@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "counts": {
+        "chapters": 76
+      },
+      "stats": {
+        "score": 8.57,
+        "rank": 5132
+      }
+    },
+    {
+      "ref": "305r",
+      "title": "My Lovey-Dovey Wife is a Stone Cold Killer",
+      "cover": "https://s.mfcdn.nl/images/poster/c/65/c65cedcfe58b1aa518c4533fdf208aab@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2019
+      },
+      "counts": {
+        "chapters": 67
+      },
+      "stats": {
+        "score": 8.86,
+        "rank": 6567
+      }
+    },
+    {
+      "ref": "2o370",
+      "title": "The Eccentric Doctor of the Moon Flower Kingdom",
+      "cover": "https://s.mfcdn.nl/images/poster/f/ce/fceef12f10f90e004753cea323a2ffd9@300.webp",
       "category": "manga",
       "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2018
+      },
+      "counts": {
+        "chapters": 64
+      },
+      "stats": {
+        "score": 9.67,
+        "rank": 8860
+      }
+    },
+    {
+      "ref": "yq7z0",
+      "title": "Tatsuki Fujimoto Before Chainsaw Man: 17-21",
+      "cover": "https://s.mfcdn.nl/images/poster/6/e0/6e0ce0d23c7fd016fc0bba6c5e209094@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2021
+      },
+      "counts": {
+        "chapters": 22
+      },
+      "stats": {
+        "score": 8.33,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "29w24",
+      "title": "Touch Within the Abyss",
+      "cover": "https://s.mfcdn.nl/images/poster/1/7f/17fa6559bc94c3a5d8b56d9be7ef4214@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2021
+      },
+      "counts": {
+        "chapters": 6
+      },
+      "stats": {
+        "score": 9.5,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "1n66x",
+      "title": "I Am Troubled That My Fiance Is a Villain",
+      "cover": "https://s.mfcdn.nl/images/poster/9/d8/9d89666cd45718967bf6001e3da03336@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2018
+      },
+      "counts": {
+        "chapters": 26
+      },
+      "stats": {
+        "score": 10,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "k37lw",
+      "title": "Palace of Assassins: Assassin Hua Ling Wants to Live a Simple Life",
+      "cover": "https://s.mfcdn.nl/images/poster/6/f9/6f9a08974ac5e88ef8e1a28c59c3433b@300.webp",
+      "category": "manga",
+      "rating": "safe",
       "status": "ongoing",
       "years": {
         "start": 2021
       },
       "counts": {
-        "chapters": 256
+        "chapters": 27
       },
       "stats": {
-        "score": 9.39,
-        "rank": 64
+        "score": 6.5,
+        "rank": 0
       }
     },
     {
-      "ref": "pmlx",
-      "title": "Tokyo Revengers",
-      "cover": "https://s.mfcdn.nl/images/poster/e/cf/ecf423ead32047c0765cb0e47edcab31@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2017
-      },
-      "counts": {
-        "chapters": 279
-      },
-      "stats": {
-        "score": 9.02,
-        "rank": 67
-      }
-    },
-    {
-      "ref": "8037o",
-      "title": "Sakamoto Days",
-      "cover": "https://s.mfcdn.nl/images/poster/c/cc/ccc25672e3d464cc9c583b8f55aa3eda@300.webp",
+      "ref": "1nnnx",
+      "title": "Tokyo LACKs",
+      "cover": "https://s.mfcdn.nl/images/poster/0/40/0404ee35020e792a331c6ca925c73be3@300.webp",
       "category": "manga",
       "rating": "safe",
       "status": "completed",
@@ -497,49 +353,12 @@
         "start": 2020
       },
       "counts": {
-        "chapters": 284
+        "chapters": 2
       },
       "stats": {
-        "score": 9.06,
-        "rank": 70
-      }
-    },
-    {
-      "ref": "mqm7p",
-      "title": "Blue Box",
-      "cover": "https://s.mfcdn.nl/images/poster/6/f7/6f7e48759a748c8451a05555bf709491@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2021
-      },
-      "counts": {
-        "chapters": 250
-      },
-      "stats": {
-        "score": 9.63,
-        "rank": 71
-      }
-    },
-    {
-      "ref": "1n2xq",
-      "title": "GACHIAKUTA",
-      "cover": "https://s.mfcdn.nl/images/poster/3/2e/32e6b76b3886e20a7b6af09c88f1c75d@300.webp",
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "ongoing",
-      "years": {
-        "start": 2022
-      },
-      "counts": {
-        "chapters": 177
-      },
-      "stats": {
-        "score": 9.6,
-        "rank": 76
+        "rank": 0
       }
     }
   ],
-  "next": 2
+  "next": null
 }

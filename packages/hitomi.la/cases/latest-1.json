@@ -5,7 +5,9 @@
     null,
     {
       "filters": {
-        "language": "japanese"
+        "language": [
+          "japanese"
+        ]
       }
     }
   ],

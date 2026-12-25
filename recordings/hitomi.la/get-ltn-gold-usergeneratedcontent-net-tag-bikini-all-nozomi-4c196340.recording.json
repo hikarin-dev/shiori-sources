@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://ltn.gold-usergeneratedcontent.net/tag/bikini-all.nozomi",
+    "headers": {
+      "referer": "https://hitomi.la/"
+    }
+  },
+  "answer": {
+    "status": 404,
+    "url": "https://ltn.gold-usergeneratedcontent.net/tag/bikini-all.nozomi",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "556"
+    },
+    "body": "get-ltn-gold-usergeneratedcontent-net-tag-bikini-all-nozomi-4c196340.html"
+  },
+  "at": "2026-12-25T21:16:24.891Z"
+}

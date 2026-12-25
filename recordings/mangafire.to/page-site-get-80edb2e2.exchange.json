@@ -1,0 +1,30 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/tags",
+      "params": {
+        "type": "tag",
+        "keyword": "assassins"
+      }
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": [
+          {
+            "id": 336538,
+            "name": "Assassins",
+            "type": "tag"
+          }
+        ]
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-25T21:21:29.239Z"
+}
