@@ -1,11 +1,11 @@
 {
   "format": 1,
   "spec": "1",
-  "made": "2026-12-25T03:11:14.432Z",
+  "made": "2026-12-25T06:47:48.373Z",
   "packages": [
     {
       "id": "e-hentai.org",
-      "version": "1.5",
+      "version": "1.6",
       "spec": "1.0",
       "name": "E-Hentai",
       "icon": "https://e-hentai.org/favicon.ico",
@@ -101,17 +101,17 @@
         "*.hath.network:*"
       ],
       "needs": [],
-      "path": "packages/e-hentai.org/1.5/",
+      "path": "packages/e-hentai.org/1.6/",
       "files": {
-        "manifest.json": "0171499889e27fa930d8237aa871f2ae241d4dcf0c8b16de4e82d6dd174e7620",
+        "manifest.json": "da546d075719d9ff013e8f197f1a1c6f4357dca6512f5b798b106ed67fac7fe7",
         "source.js": "13ab7d7cd65498af28125b3eadc3940498b273a19ee5d40df775a11f1bdfa6e2",
         "capture.js": "fb61149051762827ec74c47ac36a5d9b46bfcc9869b1f9d1dafcdae861726f79",
-        "report.json": "7d886fc8122993b6e44d62cd2e420c4c79d91cc9b348c26dc46364ef7c8700b3"
+        "report.json": "43dafa7f874b373e8d1e6893a210a0c17fcb73ba32e9bbf0486d2398fe0b3443"
       }
     },
     {
       "id": "exhentai.org",
-      "version": "1.5",
+      "version": "1.6",
       "spec": "1.0",
       "name": "ExHentai",
       "icon": "https://exhentai.org/favicon.ico",
@@ -209,12 +209,12 @@
         "*.hath.network:*"
       ],
       "needs": [],
-      "path": "packages/exhentai.org/1.5/",
+      "path": "packages/exhentai.org/1.6/",
       "files": {
-        "manifest.json": "2581566468a4bf2af111a9153c51a6e1979d99b634f5cbb81a7c5301424fe8ba",
+        "manifest.json": "5438e1d9515b082ad5d894fe447c9d290cfe9b4749b4ab08455be443b0947604",
         "source.js": "d35751129057e46120ec271abf5014f949c1ebb151f0123d4a949633fdc944e4",
         "capture.js": "320929b36d2dd21b7ce8b15fe47106e350c97314fb25170bbeb4bed4270c8b45",
-        "report.json": "194d73f44ab815bca94c2beb362014194fd0062c9b3cce1fc4efaa14d5e9903c"
+        "report.json": "812997c4035cfa59877cd43d459922112086f5c04c4465f9a86a1793c978ebcd"
       }
     },
     {
@@ -350,7 +350,7 @@
     },
     {
       "id": "mangadex.org",
-      "version": "1.6",
+      "version": "1.7",
       "spec": "1.0",
       "name": "MangaDex",
       "icon": "https://mangadex.org/edge/challenge-assets/favicon.svg",
@@ -427,17 +427,17 @@
         "*.mangadex.network:*"
       ],
       "needs": [],
-      "path": "packages/mangadex.org/1.6/",
+      "path": "packages/mangadex.org/1.7/",
       "files": {
-        "manifest.json": "d43f2c222f99fc1986681f3725c1aa8b826fb177f03dc651b0186c3da2c1bc2f",
+        "manifest.json": "55a934ece061a47c7f501ff0187eec7e302e9dff4ae7c2879fd679973bcd6847",
         "source.js": "648ba9631a3c6ec1fe900c3b8a01a7e280f1d80e78a3497471e45707dd3abfbe",
         "capture.js": "0b7849972260813a6d4fdce4c45a5ffb4a40caffa861a75029c483b609ffc11c",
-        "report.json": "1eddf28348d9d40b4467c29f6f4f4020149af1acee6c385651e3296e2873895b"
+        "report.json": "9eb1a2a40400a92f1beda5d27cadd38651da8a8c3f29515908d1018633a725e2"
       }
     },
     {
       "id": "mangafire.to",
-      "version": "1.7",
+      "version": "1.8",
       "spec": "1.1",
       "name": "MangaFire",
       "icon": "https://mangafire.to/images/icons/favicon.svg",
@@ -460,13 +460,13 @@
       "needs": [
         "page"
       ],
-      "path": "packages/mangafire.to/1.7/",
+      "path": "packages/mangafire.to/1.8/",
       "files": {
-        "manifest.json": "44ffddd11fe76c47bf585aec0f42f31502188be52f506e377a9837586f698a8c",
-        "source.js": "ff0c239c950bb2627bdffb72fc1a5342616954fe50cc2d19cf762685404a78b2",
+        "manifest.json": "842d802b02e3f8204b115fdce09d0aface89ec7abfbb38bf0c4ee6aff71abc7f",
+        "source.js": "e1816a24b7e9d11fcb2e3049f18488496ce08e8a68caad812bfa91b099ae8349",
         "page.js": "abcaadbb109b4300196a1977372a4383013b34db0abcac672dee3e338fe9e2e5",
-        "capture.js": "7931e1c54b1b5bd1888efcc26fb99e4042dadc6f25c40abb861019a3ace1150e",
-        "report.json": "fd2089ad9bf5513e5ee513b1207d65711ef6202da6f517e79b81be5fe0f222a6"
+        "capture.js": "d923109ddba36d201ee37fb0c061e0eb250fefb601ef490dfed661e63f9f8ba3",
+        "report.json": "1af641daa97d0090773cedd22f30ca1e62c96535eb6bfce06989a7d7fb1645a8"
       }
     },
     {
@@ -498,7 +498,7 @@
     },
     {
       "id": "omegascans.org",
-      "version": "1.5",
+      "version": "1.6",
       "spec": "1.1",
       "name": "Omega Scans",
       "icon": "https://omegascans.org/favicon.ico",
@@ -513,17 +513,17 @@
         "media.omegascans.org"
       ],
       "needs": [],
-      "path": "packages/omegascans.org/1.5/",
+      "path": "packages/omegascans.org/1.6/",
       "files": {
-        "manifest.json": "0d524331ec3334db1d139c42db38c05ee5bb31c3cb6adf38342d544d63cecf0a",
+        "manifest.json": "4ece74244ed4ab80d96e4e3875805fc9b359501e707dcbb81071c337036243d2",
         "source.js": "9fc8840fe2af093d09a96551775368c231cfd5807c5eeff98ff8437373ace552",
         "capture.js": "b894a64cd8f5ee172cc38f4ce149727159264938d989bac52a735cf4e5262ad6",
-        "report.json": "e541c4d0a4922fbeb8f98338216cfbe6289e4bfc6006c04579f5084a3d6ecf15"
+        "report.json": "4275f357fe1a75a9fd8b56d80a21cd3def2afa6f7a182edb7c7ef61ead5f67c0"
       }
     },
     {
       "id": "toongod.org",
-      "version": "1.3",
+      "version": "1.4",
       "spec": "1.1",
       "name": "ToonGod",
       "icon": "https://www.toongod.org/favicon.ico",
@@ -540,12 +540,12 @@
         "page",
         "check"
       ],
-      "path": "packages/toongod.org/1.3/",
+      "path": "packages/toongod.org/1.4/",
       "files": {
-        "manifest.json": "c71c8c9cae65c4a12bfa853d37dfad0a0ce21ae03204edf95f4dc11a0b0cb163",
+        "manifest.json": "f122deaaf1b768142121399b453cbd0e447b4421c6da4a83d2eb0e636e67f208",
         "source.js": "1ed007a590eb34e994183fa84e13cb5bf84d24a367e385735e6f6b1f70d576a9",
         "capture.js": "00b83b12d532968bfb4209ec1cdfd6d1e6d3fec8a45012af60aae81925904aac",
-        "report.json": "ff33d97ae0377e4cb60ff0e6a5d4f986ba2fc9b6e54371008598d1665fe45f25"
+        "report.json": "a91e7eb713e66e5db9eed2e585e4130276f469af99db98de662a9d7b780934d6"
       }
     }
   ]
