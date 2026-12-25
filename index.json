@@ -1,7 +1,7 @@
 {
   "format": 1,
   "spec": "1",
-  "made": "2026-12-25T06:47:48.373Z",
+  "made": "2026-12-25T06:56:51.016Z",
   "packages": [
     {
       "id": "e-hentai.org",
@@ -437,7 +437,7 @@
     },
     {
       "id": "mangafire.to",
-      "version": "1.8",
+      "version": "1.9",
       "spec": "1.1",
       "name": "MangaFire",
       "icon": "https://mangafire.to/images/icons/favicon.svg",
@@ -460,13 +460,13 @@
       "needs": [
         "page"
       ],
-      "path": "packages/mangafire.to/1.8/",
+      "path": "packages/mangafire.to/1.9/",
       "files": {
-        "manifest.json": "842d802b02e3f8204b115fdce09d0aface89ec7abfbb38bf0c4ee6aff71abc7f",
+        "manifest.json": "3da6e44abeef1f143ac77f4bb1009873ade69bc55980f015c4905c82cad909a6",
         "source.js": "e1816a24b7e9d11fcb2e3049f18488496ce08e8a68caad812bfa91b099ae8349",
         "page.js": "abcaadbb109b4300196a1977372a4383013b34db0abcac672dee3e338fe9e2e5",
         "capture.js": "d923109ddba36d201ee37fb0c061e0eb250fefb601ef490dfed661e63f9f8ba3",
-        "report.json": "1af641daa97d0090773cedd22f30ca1e62c96535eb6bfce06989a7d7fb1645a8"
+        "report.json": "7ed5be2dfbbdc8e378df498ba7bb38d16dab09758273f7e9a15505aaaec473e4"
       }
     },
     {

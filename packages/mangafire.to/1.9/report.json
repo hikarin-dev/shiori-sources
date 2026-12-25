@@ -1,0 +1,303 @@
+{
+  "spec": "1.1",
+  "id": "mangafire.to",
+  "version": "1.9",
+  "made": "2026-12-25T06:56:51.013Z",
+  "mode": "replay",
+  "points": {
+    "S1.1": {
+      "is": "pass"
+    },
+    "S1.2": {
+      "is": "pass"
+    },
+    "S1.3": {
+      "is": "pass"
+    },
+    "S1.4": {
+      "is": "pass"
+    },
+    "S1.5": {
+      "is": "pass"
+    },
+    "S1.6": {
+      "is": "pass"
+    },
+    "S1.7": {
+      "is": "pass"
+    },
+    "S1.8": {
+      "is": "pass"
+    },
+    "S1.9": {
+      "is": "pass"
+    },
+    "S1.10": {
+      "is": "pass"
+    },
+    "S1.11": {
+      "is": "pass"
+    },
+    "S1.12": {
+      "is": "pass"
+    },
+    "S1.13": {
+      "is": "pass"
+    },
+    "S1.14": {
+      "is": "pass"
+    },
+    "S1.15": {
+      "is": "pass"
+    },
+    "S1.16": {
+      "is": "pass"
+    },
+    "S1.17": {
+      "is": "pass"
+    },
+    "S2.1": {
+      "is": "pass"
+    },
+    "S2.2": {
+      "is": "pass"
+    },
+    "S2.3": {
+      "is": "pass"
+    },
+    "S2.4": {
+      "is": "pass"
+    },
+    "S2.5": {
+      "is": "pass"
+    },
+    "S2.6": {
+      "is": "pass"
+    },
+    "S2.7": {
+      "is": "pass"
+    },
+    "S2.8": {
+      "is": "n/a",
+      "why": "The site locks no chapter: every chapter it lists is read free, signed out. Its chapter list carries no price, lock or access field.",
+      "evidence": "/api/v2/titles/29rn4/chapters, the site page's exchanges as recorded (recordings/mangafire.to: /titles/29rn4/chapters, /chapters/y4n4ykv, /volumes/yr8zm through the site's own client): each chapter is id, number, name, volume, language, type, created_at, updated_at"
+    },
+    "S2.9": {
+      "is": "n/a",
+      "why": "The site lists no chapter before it is out: a chapter appears with the time it was added (created_at), and there is no field for a later release.",
+      "evidence": "/api/v2/titles/29rn4/chapters, the site page's exchanges as recorded (recordings/mangafire.to: /titles/29rn4/chapters, /chapters/y4n4ykv, /volumes/yr8zm through the site's own client)"
+    },
+    "S2.10": {
+      "is": "pass"
+    },
+    "S2.11": {
+      "is": "pass"
+    },
+    "S2.12": {
+      "is": "pass"
+    },
+    "S2.13": {
+      "is": "pass"
+    },
+    "S3.1": {
+      "is": "pass"
+    },
+    "S3.2": {
+      "is": "pass"
+    },
+    "S3.3": {
+      "is": "pass"
+    },
+    "S3.4": {
+      "is": "pass"
+    },
+    "S3.5": {
+      "is": "pass"
+    },
+    "S3.6": {
+      "is": "pass"
+    },
+    "S3.7": {
+      "is": "pass"
+    },
+    "S3.8": {
+      "is": "pass"
+    },
+    "S3.9": {
+      "is": "pass"
+    },
+    "S3.10": {
+      "is": "n/a",
+      "why": "The site serves no thumbnails of a chapter's pages: a chapter's answer is its pages' full pictures with their sizes.",
+      "evidence": "/api/v2/chapters/y4n4ykv, the site page's exchanges as recorded (recordings/mangafire.to: /titles/29rn4/chapters, /chapters/y4n4ykv, /volumes/yr8zm through the site's own client): pages are url, width, height"
+    },
+    "S3.11": {
+      "is": "n/a",
+      "why": "The site offers no chapter or volume as one file: pages are fetched one by one.",
+      "evidence": "/api/v2/chapters/y4n4ykv and /api/v2/volumes/yr8zm, the site page's exchanges as recorded (recordings/mangafire.to: /titles/29rn4/chapters, /chapters/y4n4ykv, /volumes/yr8zm through the site's own client): a list of page pictures and nothing else to download"
+    },
+    "S3.12": {
+      "is": "pass"
+    },
+    "S3.13": {
+      "is": "pass"
+    },
+    "S3.14": {
+      "is": "pass"
+    },
+    "S3.15": {
+      "is": "pass"
+    },
+    "S3.16": {
+      "is": "pass"
+    },
+    "S4.1": {
+      "is": "pass"
+    },
+    "S4.2": {
+      "is": "pass"
+    },
+    "S4.3": {
+      "is": "pass"
+    },
+    "S4.4": {
+      "is": "pass"
+    },
+    "S4.5": {
+      "is": "pass"
+    },
+    "S4.6": {
+      "is": "n/a",
+      "why": "The site ships no rules a source must fetch: every address is in the API's own answers, and the requests are signed and the answers decoded by the site's own client in its own page (page.ts), so nothing of its client is carried.",
+      "evidence": "page.ts, and the site page's exchanges as recorded (recordings/mangafire.to: /titles/29rn4/chapters, /chapters/y4n4ykv, /volumes/yr8zm through the site's own client)"
+    },
+    "S4.7": {
+      "is": "pass"
+    },
+    "S5.1": {
+      "is": "pass"
+    },
+    "S5.2": {
+      "is": "pass"
+    },
+    "S5.3": {
+      "is": "pass"
+    },
+    "S5.4": {
+      "is": "pass"
+    },
+    "S6.1": {
+      "is": "pass"
+    },
+    "S6.2": {
+      "is": "n/a",
+      "why": "Pages are served as plain pictures: the site stopped scrambling them when it was rebuilt on its JSON API in July 2026, and its current API (December 2026) serves the same plain page addresses.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/commit/f91a65fb31 (ImageInterceptor.kt removed), and /api/v2/chapters/y4n4ykv as recorded (plain page addresses, the same pictures)"
+    },
+    "S6.3": {
+      "is": "pass"
+    },
+    "S6.4": {
+      "is": "pass"
+    },
+    "S7.1": {
+      "is": "pass"
+    },
+    "S7.2": {
+      "is": "n/a",
+      "why": "No sign-in: Every title, chapter and page is read signed out; an account adds follows and reading lists, which the app does not use.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/main/src/all/mangafire/src/eu/kanade/tachiyomi/extension/all/mangafire/MangaFire.kt (reads everything signed out), and every case here was recorded signed out"
+    },
+    "S7.3": {
+      "is": "pass"
+    },
+    "S7.4": {
+      "is": "n/a",
+      "why": "No sign-in: nothing the source reads needs one.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/main/src/all/mangafire/src/eu/kanade/tachiyomi/extension/all/mangafire/MangaFire.kt (reads everything signed out), and every case here was recorded signed out"
+    },
+    "S7.5": {
+      "is": "pass"
+    },
+    "S8.1": {
+      "is": "pass"
+    },
+    "S8.2": {
+      "is": "pass"
+    },
+    "S8.3": {
+      "is": "pass"
+    },
+    "S8.4": {
+      "is": "pass"
+    },
+    "S9.1": {
+      "is": "pass"
+    },
+    "S9.2": {
+      "is": "pass"
+    },
+    "S9.3": {
+      "is": "pass"
+    },
+    "S9.4": {
+      "is": "pass"
+    },
+    "S9.5": {
+      "is": "pass"
+    },
+    "S9.6": {
+      "is": "pass"
+    },
+    "S10.1": {
+      "is": "n/a",
+      "why": "not a site of a family"
+    },
+    "S10.2": {
+      "is": "n/a",
+      "why": "not a site of a family"
+    },
+    "S10.3": {
+      "is": "n/a",
+      "why": "not a site of a family"
+    },
+    "S11.1": {
+      "is": "pass"
+    },
+    "S11.2": {
+      "is": "pass"
+    }
+  },
+  "gives": [
+    "languages",
+    "altTitles",
+    "description",
+    "cover",
+    "people",
+    "tags",
+    "category",
+    "rating",
+    "status",
+    "years",
+    "links",
+    "counts.chapters",
+    "stats.score",
+    "stats.votes",
+    "stats.favourites",
+    "stats.rank",
+    "chapter.number",
+    "chapter.title",
+    "chapter.posted",
+    "chapter.groups",
+    "chapter.language",
+    "chapter.volume",
+    "chapter.thumbnail",
+    "chapter.kind",
+    "updated",
+    "direction"
+  ],
+  "live": {
+    "at": "2026-12-25T06:56:00.618Z",
+    "current": true
+  }
+}
