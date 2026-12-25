@@ -61,7 +61,7 @@ that is it, or `{ "left": …, "because": … }`, `because` one of these and not
 
 | `because` | The list |
 |---|---|
-| `own` | is an account's own, or members make it |
+| `own` | is an account's own, members make it, or it is made for each visitor of what they read |
 | `other` | holds no title whose pages are pictures: people, names of tags, files, novels |
 | `chance` | is titles by chance |
 | `filter` | is what a filter of the source gives |
@@ -87,7 +87,9 @@ whose `exclude` is typed. With 200 or fewer they're ticked instead (S3.4).
 `original`, `genre`, `theme`, `format`, `warning`, `demographic`, `status`. `count` is counted where the site lists them all (`at`): an address of its API
 that answers its tags, its languages, or the page whose control shows every one. Never from the options written, nor from a reference. `left` is each
 the source leaves out, by its name there, with the reason (a language no title is found in). The filter's options (its own `any` or `all` aside) and those left out
-make up the count, or `check` fails.
+make up the count, or `check` fails. The longest list the site gives anywhere is the one counted: a control may show five of
+the forty its own scripts ask for (`/tags`, and `/tags?all=true`). A recorded title with a genre, theme, format, warning or demographic that is neither an option
+nor left out shows the count was short, and fails.
 
 `words` is what the site's search box understands beside plain words (S3.4), as a person types it there: a word left
 out, a phrase, a person who uploaded, a field by its name. It's read from the search's own help page. Each is the
@@ -126,7 +128,9 @@ know it (the reader and its settings, a gallery's download page, the API).
 `api` is what the site's API can do for a source (S3.16):
 
 - `docs`: its documentation's addresses. Where the site publishes none, `{ "left": … }` says where it was
-  looked for, and what the requests below were read from instead.
+  looked for.
+- `client`, where there is no documentation: the addresses of the site's own scripts the requests below were read in. A site's
+  client names every request it makes, those no page showed among them. `{ "left": … }` says why it has none to read.
 - `requests`: every request that reads something, by its name there, with the source's call that makes it or why
   it's left out. Requests that only write, or are for the site's staff, may be one entry together. A site with no API
   names the pages it reads.

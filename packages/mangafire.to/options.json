@@ -46,6 +46,9 @@
     "docs": {
       "left": "none: the site names no API for others (its footer has App, Request, Contact); the requests were read from its own client's script (2026-12-24)"
     },
+    "client": [
+      "https://s.mfcdn.nl/build/mf24/assets/main-my2cn1l0BGwsDBMl.js"
+    ],
     "requests": {
       "/titles": "list",
       "/titles (keyword)": "search",
@@ -63,6 +66,9 @@
       },
       "/user/*": {
         "left": "an account's own lists"
+      },
+      "/collections, /users/{id}/*": {
+        "left": "lists members make, and members' own pages"
       }
     },
     "several": {

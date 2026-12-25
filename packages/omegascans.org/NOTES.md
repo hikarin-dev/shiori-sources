@@ -67,9 +67,14 @@ Read from this source's recordings (`recordings/omegascans.org`).
   release chapters on a timer (`drip_interval_hours`, one a day for `big-shot`), and the site gives them dated
   when each comes out; no recorded list holds one dated after the time it was asked. The source leaves such a
   chapter out all the same.
-- **Tags.** The site's comics page filters by five tags (Drama, Harem, Romance, Fantasy, MILF), the same
-  five `GET /tags` answers; a series carries others besides (Revenge, Humiliation, Possession), which nothing
-  filters by. A typed tag outside the five finds nothing.
+- **Tags.** The site's comics page shows five tags to filter by, the same five `GET /tags` answers; its own client also asks
+  `/tags?all=true`, which answers all 47 (read in its scripts, `api.client` in `options.json`, 2026-12-25). Two of them, `cam` and
+  `Short Story`, are on novels alone. Several are joined by "and". A typed tag outside them finds nothing.
+- **Its one search box finds an author and a studio by name,** as well as a title. A list's entry names neither, so what is typed
+  beside a person or a studio is held against the titles of what the site answers for the name.
+- **`updated_at` is when a series' record was edited.** A list's entry names the series' newest chapters (`free_chapters`,
+  `paid_chapters`): the last of them is `updated`. The order "Updated at" is the site's own, by `updated_at`.
+- **Chapters come in one request,** `/chapter/all/{slug}`, by the series' slug; `/chapter/query` needs the series' number.
 - **Every order goes both ways** (`order=asc`, `desc`), as the site's comics page has them, each with the status and the tags.
 - **`adult` is ignored.** `adult=false` answered exactly what `adult=true` did, the same series in the same order
   (`/query?…orderBy=total_views…&adult=false`, recorded beside `popular-1`'s). The references' account of it

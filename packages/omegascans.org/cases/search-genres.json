@@ -1,0 +1,23 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "filters": {
+        "genre": [
+          "campus",
+          "drama"
+        ]
+      },
+      "sort": "latest"
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-api-omegascans-org-query-1c246808"
+  ],
+  "gives": "search-genres.answer.json"
+}

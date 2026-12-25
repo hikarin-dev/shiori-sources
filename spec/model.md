@@ -94,6 +94,9 @@ list's own answer carries. It needs `ref` and `title`.
   ([calls.md](calls.md), Lists and search).
 - **`tags` have kinds.** A source that knows a tag's kind says it. The app parses nothing out of
   a name.
+- **`updated` is when something new came out.** Many sites date a series' record too (`updated_at`, made when it was added or
+  last edited): that isn't it. Where the site gives no other date, it is the newest chapter's, if the same answer names one.
+- **A studio, an imprint or a platform is a `publisher` tag,** and never a person.
 - **`category` says what kind of work it is or where it comes from.** There's no "webtoon"
   category: a webtoon is a `manhwa` (or whatever its origin is) with the format tag `long strip`
   and the direction `vertical`.

@@ -1,0 +1,22 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "tags": [
+        {
+          "kind": "publisher",
+          "name": "TopToon"
+        }
+      ]
+    }
+  ],
+  "proves": [
+    "S3.5"
+  ],
+  "asks": [
+    "get-api-omegascans-org-query-6d8e6683"
+  ],
+  "gives": "search-publisher.answer.json"
+}

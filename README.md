@@ -43,8 +43,7 @@ Follow [PLAYBOOK.md](PLAYBOOK.md) from top to bottom; [spec/](spec/README.md) is
 | `kept/<id>/` | One record of each shape people's galleries of a site keep, for `derive`. From the owner, never written by a source's author | P6 |
 | `today.json` | What people's galleries carry today, for the sites they already have galleries from: the key, the site's home, one stored page's key, the form of a stored chapter's ref. Read from today's code. A source's author never edits it | P2 |
 
-The plan this follows is `plans/source-spec.md` in the app's checkout. The phases (P1, P2, …) are
-that plan's.
+The phases (P1, P2, …) are the order these were written in.
 
 ## How it is written
 

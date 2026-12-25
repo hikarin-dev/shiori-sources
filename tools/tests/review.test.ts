@@ -16,6 +16,7 @@ test('what a recording says of people: a field that names or identifies someone 
     'empty, a count, a stand-in for the owner and a picture\'s name are none');
   assert.deepEqual(peopleIn('<a href="/u/1">x</a><script>var data = {"users": [{"username": "x2"}], "uploader": null};</script>'), { users: 1, username: 1 }, 'JSON in a page too');
   assert.deepEqual(peopleIn('{"who_bought":[],"user":{}}'), {}, 'cleared');
+  assert.deepEqual(peopleIn('{"isLoggedIn":false,"user":{"role":"Guest"}}'), {}, 'a visitor is no one');
   const page = '<div class="c1" id="comment_123">nice</div><a href="/user/9/someone">x</a><textarea name="comment"></textarea>';
   assert.deepEqual(peopleIn(page, true), { 'a comment on the page': 1, 'a link to a member': 1 }, 'an empty box to write in is no comment');
   assert.deepEqual(peopleIn(page), {}, 'markup is read in a page alone');

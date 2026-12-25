@@ -33,6 +33,11 @@
     "docs": {
       "left": "the site is WordPress, whose own API (`/wp-json/`) answers visitors 401 `rest_login_required`, \"REST API restricted to authenticated users\" (2026-12-24)"
     },
+    "client": [
+      "https://www.toongod.org/wp-content/plugins/wp-manga/assets/js/script.js",
+      "https://www.toongod.org/wp-content/plugins/wp-manga/assets/js/manga-single.js",
+      "https://www.toongod.org/wp-content/plugins/wp-manga/assets/js/manga-search.js"
+    ],
     "requests": {
       "/?s=&post_type=wp-manga": "list",
       "/page/{n}/?s=&post_type=wp-manga": "search",
@@ -40,6 +45,21 @@
       "/webtoon/{series}/{chapter}/": "pages",
       "/wp-json/*": {
         "left": "closed to visitors"
+      },
+      "POST /webtoon/{series}/ajax/chapters/": {
+        "left": "a series' chapter list, for a page that comes without it: this site's pages hold it"
+      },
+      "POST admin-ajax.php wp_manga_archive_loadmore": {
+        "left": "the next part of a list as its page draws it: `/page/{n}/` says the same, with the page's own words"
+      },
+      "POST admin-ajax.php manga_get_reading_nav": {
+        "left": "the reader's menu of chapters, which the series' page lists"
+      },
+      "POST admin-ajax.php wp-manga-search-manga": {
+        "left": "suggestions of titles as a person types: no call of a source answers them"
+      },
+      "POST admin-ajax.php (history, bookmarks, ratings, views)": {
+        "left": "an account's own, or they write"
       }
     },
     "several": {

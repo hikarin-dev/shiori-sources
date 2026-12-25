@@ -29,6 +29,12 @@
     "docs": {
       "left": "none: the site is files that its own scripts read, as the references do; nothing there or in them names an API"
     },
+    "client": [
+      "https://ltn.gold-usergeneratedcontent.net/search.js",
+      "https://ltn.gold-usergeneratedcontent.net/searchlib.js",
+      "https://ltn.gold-usergeneratedcontent.net/common.js",
+      "https://ltn.gold-usergeneratedcontent.net/language_support.js"
+    ],
     "requests": {
       "{area}/{by}/{tag}-{language}.nozomi": "list",
       "galleriesindex/*": "search",
@@ -39,6 +45,9 @@
       },
       "tagindex/*": {
         "left": "suggestions of tags as a person types: no call of a source answers them"
+      },
+      "languagesindex/*, nozomiurlindex/*": {
+        "left": "which languages a tag has titles in, and a list's file by its number: the page's own menus use them, and a list's address is known without"
       }
     },
     "several": {

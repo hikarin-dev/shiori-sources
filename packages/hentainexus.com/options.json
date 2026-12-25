@@ -28,13 +28,20 @@
     "docs": {
       "left": "none: no link to one on the site's pages, and its one script (`/static/js/main.js`) asks no address (read 2026-12-24); the references read its pages"
     },
+    "client": [
+      "https://hentainexus.com/static/js/main.js",
+      "https://hentainexus.com/static/js/reader.min.js"
+    ],
     "requests": {
       "/ and /page/{n}": "list",
       "/?q= and /page/{n}?q=": "search",
       "/explore/hot": "list",
       "/view/{id}": "item",
       "/read/{id}": "pages",
-      "/zip/{id}": "archive"
+      "/zip/{id}": "archive",
+      "POST /ajax/star/{id}, /ajax/settings/taglist/*": {
+        "left": "a member's own favourites and tag lists, which they write"
+      }
     },
     "several": {
       "left": "the site has no API, and its lists carry no tags: a gallery's own page is the one place they are"

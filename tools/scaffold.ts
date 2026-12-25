@@ -86,6 +86,7 @@ const OPTIONS = {
   quality: { [fill('a quality its pictures come in, by its name on the site')]: fill('the id of the option of the setting `quality` for it, or { "left": "why it is left out" }; where there is one alone, the whole is { "left": "what was opened to know it" }') },
   api: {
     docs: [fill('the address of the API\'s documentation, read whole; where there is none, { "left": "where it was looked for" }')],
+    client: [fill('where there is no documentation: the address of a script of the site\'s own that names its requests, read with `ask`')],
     requests: { [fill('a request, by its name there')]: fill('the source\'s call that makes it, or { "left": "why it is left out" }') },
     several: fill('the request that answers several items at once, or { "left": "why there is none" }'),
     file: fill('the request that gives a whole work as one file, or { "left": "why there is none" }'),

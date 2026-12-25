@@ -118,7 +118,12 @@ In this order, stopping when the facts are enough:
 **The API is looked for every time, and its documentation read whole,** whatever 1 and 2 gave: they often use
 an old or small part of it. Look for a link on the site (its footer, its help or settings pages, its forum or news),
 and in the references for the usual places (`/api`, `/api/docs`, `openapi.yaml`, `openapi.json`, `swagger`, `/wp-json`, a
-GraphQL address). Documentation behind what the site asks a person first is read through `record`. Then answer,
+GraphQL address). Documentation behind what the site asks a person first is read through `record`.
+
+**Where it publishes none, its own scripts are read instead** (`api.client`). They name every request the site's client can make, and
+often one no page or reference shows (every genre, a chapter list in one request). `read` a page of each sort: its markup and its
+`.asked.txt` name the scripts. `ask` for each that is the site's own, and look in it for its addresses (`/api`, `fetch(`, `.get(`, `ajax`).
+Then answer,
 in `options.json`'s `api` (S3.16), with every request it has:
 
 - **Can one request answer several items** (ids by commas, a repeated parameter, a batch address, an `include` on a
@@ -153,7 +158,7 @@ source that leaves out what its site offers passes every other check, so this is
 - **The search page and its help page:** each control, and each word the box understands (leaving a tag out, an uploader,
   a field by its name) (`orders`, `filters`, `words`). The help is often on a wiki: that is a reference, read freely.
 - **How many choices there are** of each kind (genres, languages, categories): counted from the address that lists them all, asked with `ask` or opened with
-  `read` (`choices`). A reference's list is often short: a site adds languages and genres, and no reference follows.
+  `read` (`choices`). The search page's control may show a few of them: look for the longer list in the scripts, and in the tags titles carry. A reference's list is often short: a site adds languages and genres, and no reference follows.
 - **Every number and day the search box understands** is a filter: pages, favourites, the score, posted after and before.
 - **The reader and its settings:** each way it shows pages (`reader`), each with a case of its own for `capture.ts`.
   A way that only the reader's own menu turns on has a case too, which presses it (`press`, spec/capture.md): `read <id> <address> <press…>` shows the words on each control.
@@ -210,7 +215,7 @@ it. For a site people already have galleries from, it's the key those galleries 
   that every title it answers has them all.
 - Each filter is asked for once beside the same search without it. One that gives the same titles is asked again where it should
   matter (two genres for "any of them", an older part for one that hides duplicates), and is left out in `options.json` if
-  it never does; an option that finds nothing anywhere is left out too (S3.4).
+  it never does; an option a recorded answer shows finds nothing is left out too (S3.4). Options aren't asked one by one to look for such.
 - `settings`: what the person may choose. A site that keeps one series in many languages has
   `languages` (S2.5): none chosen by default, and the item says which it has. Every release is listed, in every language: the
   library shows them as versions, the person's own language first.
@@ -284,7 +289,7 @@ Go round steps 5 and 6 until no point is `fail` or `untested`.
 
 ### 7. Live
 
-`live <id>`, once. It asks the site for every case afresh, so mind the budget. Commit the
+Before it, stop for the owner's sign-in if a case needs one, and record those cases: the run then has every case in it. `live <id>`, once. It asks the site for every case afresh, so mind the budget. Commit the
 `live.json` it writes. Where one case fails and is fixed in its case alone, `live <id> <case>`
 asks it again by itself. Every case that asks the site needs a verdict of its own: one recorded
 after the run, or left out of it (a signed-in case while the owner wasn't signed in), keeps the

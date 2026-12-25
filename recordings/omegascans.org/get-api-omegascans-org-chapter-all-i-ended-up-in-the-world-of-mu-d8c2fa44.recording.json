@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://api.omegascans.org/chapter/all/i-ended-up-in-the-world-of-murim",
+    "headers": {
+      "referer": "https://omegascans.org/",
+      "origin": "https://omegascans.org"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://api.omegascans.org/chapter/all/i-ended-up-in-the-world-of-murim",
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "content-length": "24057"
+    },
+    "body": "get-api-omegascans-org-chapter-all-i-ended-up-in-the-world-of-mu-d8c2fa44.json"
+  },
+  "at": "2026-12-25T15:24:21.533Z"
+}

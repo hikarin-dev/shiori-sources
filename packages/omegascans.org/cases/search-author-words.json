@@ -1,0 +1,22 @@
+{
+  "call": "search",
+  "args": [
+    "delinquent",
+    null,
+    {
+      "people": [
+        {
+          "name": "Feelja",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "proves": [
+    "S3.5"
+  ],
+  "asks": [
+    "get-api-omegascans-org-query-fa43d286"
+  ],
+  "gives": "search-author-words.answer.json"
+}

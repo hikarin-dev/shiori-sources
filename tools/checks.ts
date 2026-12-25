@@ -13,7 +13,7 @@ import {
 } from './host.ts';
 import { DECLARABLE } from '../lib/words.ts';
 import { siteReplaces } from './lint.ts';
-import { choicesFault, fieldsFault, frontUnproven, inOrder, listingsFault, readerFault, tagsFault, togglesFault, unproven, why, wordsFault, type OfferedMore } from './offered.ts';
+import { choicesFault, fieldsFault, frontUnproven, inOrder, listingsFault, readerFault, tagsFault, togglesFault, uncounted, unproven, why, wordsFault, type OfferedMore } from './offered.ts';
 import { joined, misfit, sameOfAll, untold } from './fits.ts';
 import { needsSignIn, type Package } from './store.ts';
 import type { Asked, Case, Loaded, Output, PageCase, PageSeen, PictureSeen, Ran } from './replay/shapes.ts';
@@ -118,13 +118,14 @@ export interface Offered extends OfferedMore {
 }
 /**
  * `options.json`'s `api`: what the site's API can do for a source, its documentation read whole (calls.md, S3.16). `docs`:
- * the documentation's addresses, or where it was looked for. `requests`: every request it has that reads something, by its
+ * the documentation's addresses, or where it was looked for; `client`, where there is none: the site's own scripts the requests were read in. `requests`: every request it has that reads something, by its
  * name there, each with the source's call that makes it or why it is left out. Then the three things that are missed:
  * `several`, the request that answers several items at once; `file`, the one that gives a whole work as one file (both by
  * their names in `requests`); `key`, what a key or a sign-in adds. Each says why not where there is none.
  */
 export interface Api {
   docs: string[] | { left: string };
+  client?: string[] | { left: string };
   requests: Record<string, string | { left: string }>;
   several: string | { left: string };
   file: string | { left: string };
@@ -135,6 +136,7 @@ function apiFault(api: Api | undefined, manifest: Manifest, has: (call: string) 
   if (!api) return 'options.json has no `api`: whether the site documents an API, every request of it, and what it has for several items at once, for a whole work as one file, and for a key (calls.md, S3.16)';
   const why = (said: unknown) => typeof said === 'object' && said !== null && !!(said as { left?: string }).left?.trim();
   if (Array.isArray(api.docs) ? !api.docs.length || !api.docs.every((at) => URL.parse(at)?.protocol === 'https:') : !why(api.docs)) return 'options.json: `api.docs` names neither the API\'s documentation nor where it was looked for';
+  if (!Array.isArray(api.docs) && (Array.isArray(api.client) ? !api.client.length || !api.client.every((at) => URL.parse(at)?.protocol === 'https:') : !why(api.client))) return 'options.json: the site documents no API, and `api.client` doesn\'t name the scripts of its own that were read for its requests: a site\'s client names every one it makes, and more than its pages show';
   const requests = Object.entries(api.requests ?? {});
   if (!requests.length) return 'options.json: `api.requests` lists no request';
   const lost = requests.find(([, as]) => (typeof as === 'string' ? !has(as) : !why(as)));
@@ -380,7 +382,7 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       const spans = (f: { options?: (string | { id: string })[] }) => (f.options ?? []).map((o) => (typeof o === 'string' ? o : o.id)).filter((id) => SPANS.test(id));
       const window = manifest.filters?.find((f) => spans(f).length > 1);
       if (window) return failed(`the filter "${window.id}" is a window of time (${spans(window).join(', ')}): each is a list of its own, and an order of the search where that takes it`);
-      const fault = optionsFault(e.offered, manifest) ?? choicesFault(e.offered, manifest) ?? wordsFault(e.offered, manifest);
+      const fault = optionsFault(e.offered, manifest) ?? choicesFault(e.offered, manifest) ?? uncounted(items, e.offered, manifest) ?? wordsFault(e.offered, manifest);
       if (fault) return failed(fault);
       // What each filter answers is what was asked for, and is something: an empty answer shows nothing of a filter.
       // (What a card leaves out, the title opened or its details say.)
@@ -746,6 +748,11 @@ export function waiting(e: Evidence, all: Record<string, Verdict>): string[] {
       .filter((id) => !proved.some((c) => (c.call === 'search' || c.call === 'list') && (args(c, 2) as { sort?: unknown } | undefined)?.sort === id))
       .map((id): [string, string] => [`sort:${id}`, `the order "${id}" is declared and no case asks it`]),
   ];
+  // (What a sign-in opens: `all` is every case, a site's limits are numbers.)
+  const opens: Record<string, string[]> = { adult: ['list', 'search', 'item', 'chapters', 'pages'], bought: ['chapters', 'pages'], original: ['pages', 'page'], archive: ['archive'] };
+  for (const what of manifest.auth?.unlocks ?? []) {
+    if (opens[what] && !proved.some((c) => c.signedIn && opens[what]!.includes(c.call))) unproved.push([`unlocks:${what}`, `the sign-in is said to unlock "${what}", and no case that runs signed in shows it (${opens[what]!.map((call) => `\`${call}\``).join(', ')})`]);
+  }
   return [...required, ...unproved.filter(([key]) => !e.accepted.includes(key)).map(([, why]) => why)];
 }
 

@@ -8,20 +8,28 @@ import {
 
 const API = 'https://api.omegascans.org';
 const LIST_SIZE = 12;        // series a list's part, as the reference asks
-const ROSTER_SIZE = 1000;    // chapters a request, as the reference asks
 const SLUG = /^[a-z0-9][a-z0-9-]*$/;
 // The orders of a list or a search: the site's `orderBy` and its direction.
 const ORDERS: Record<string, [string, 'asc' | 'desc']> = {
-  popular: ['total_views', 'desc'], latest: ['latest', 'desc'], new: ['created_at', 'desc'], title: ['title', 'asc'],
-  'popular-last': ['total_views', 'asc'], 'latest-last': ['latest', 'asc'], 'new-last': ['created_at', 'asc'], 'title-desc': ['title', 'desc'],
+  popular: ['total_views', 'desc'], latest: ['latest', 'desc'], new: ['created_at', 'desc'], title: ['title', 'asc'], updated: ['updated_at', 'desc'],
+  'popular-last': ['total_views', 'asc'], 'latest-last': ['latest', 'asc'], 'new-last': ['created_at', 'asc'], 'title-desc': ['title', 'desc'], 'updated-last': ['updated_at', 'asc'],
 };
 const LISTS = new Set(['latest', 'popular', 'new', 'official']);
 // The front page's trending series, by the lists' ids: the API's `type`.
 const TRENDING: Record<string, string> = { trending: 'daily', 'trending-week': 'weekly' };
 // The `status` filter's options, as the site's own values.
 const STATUSES: Record<string, string> = { ongoing: 'Ongoing', hiatus: 'Hiatus', dropped: 'Dropped', completed: 'Completed' };
-// The tags the site's own comics page filters by (its `/tags`), by the manifest's id for each: the name in lower case.
-const GENRES: Record<string, number> = { drama: 2, harem: 8, romance: 1, fantasy: 3, milf: 16 };
+// Every tag its comics have (`/tags?all=true`: `/tags` and the comics page say five of them), by the manifest's id for each.
+const GENRES: Record<string, number> = {
+  ability: 29, action: 24, adventure: 35, bdsm: 38, breeding: 45, campus: 20, cohabitation: 27, comedy: 19,
+  countryside: 47, crime: 21, cult: 48, drama: 2, ecchi: 37, fantasy: 3, friendsmom: 44, 'group-sex': 51,
+  hardcore: 4, harem: 8, humiliation: 40, hypnosis: 9, isekai: 13, magicalgirl: 41, 'married-woman': 49, milf: 16,
+  military: 25, modernfantasy: 46, netorare: 12, netori: 11, 'novel-adaptation': 10, ntl: 34, ntr: 33, office: 17,
+  possession: 42, revenge: 22, romance: 1, seinen: 32, 'slice-of-life': 36, sm: 5, 'special-ability': 53, sports: 52,
+  stepmom: 43, supernatural: 23, teacher: 39, training: 28, yuri: 14,
+};
+/** A tag's option in the `genre` filter. */
+const optionId = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const WEEKDAYS: Weekday[] = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'];
 // A name written in Korean letters, or in Japanese kana: the work's own title in its first language.
 const HANGUL = /[ᄀ-ᇿ㄰-㆏가-힯]/u;
@@ -136,11 +144,13 @@ function statsOf(s: unknown): Item['stats'] {
   return compact({ score: num(rating) || undefined, votes: num(votes) || undefined, views: num(views) || undefined, favourites: isObj(meta) ? num(meta.who_bookmarked_count) || undefined : undefined });
 }
 
-/** A card, from what a list gives of a series. */
+/** A card, from what a list gives of a series, its newest chapters among it: the last of them is when it was updated
+ *  (the series' own `updated_at` is its record's). */
 function cardOf(s: unknown): Item {
   if (!isObj(s)) return fail('changed', 'a series isn\'t as expected');
   const { extra: _, ...item } = itemOf(seriesOf(s));
-  return compact<Item>({ ...item, stats: statsOf(s) });
+  const released = [...asList(s.free_chapters), ...asList(s.paid_chapters)].map((c) => (isObj(c) ? seconds(str(c.created_at)) : undefined) ?? 0);
+  return compact<Item>({ ...item, updated: Math.max(0, ...released) || undefined, stats: statsOf(s) });
 }
 
 // ── A chapter ──
@@ -202,16 +212,19 @@ export default defineSource((h) => {
       const id = GENRES[String(value)];
       if (id !== undefined) tags.add(id);
     }
+    const typed = text(query) ?? '', names = (how?.people ?? []).map((p) => p.name);
     for (const t of how?.tags ?? []) {
-      const id = GENRES[t.name.toLowerCase()];
-      // A tag the site doesn't filter by finds nothing.
+      if (t.kind === 'publisher') { names.push(t.name); continue; }
+      const id = GENRES[optionId(t.name)];
+      // A tag no comic has finds nothing.
       if (id === undefined) return { items: [], next: null };
       tags.add(id);
     }
     const chosen = how?.filters?.status;
     const [orderBy, order] = ORDERS[how?.sort && ORDERS[how.sort] ? how.sort : official ? 'latest' : kind ?? 'popular']!;
     const q = new URLSearchParams({
-      query_string: text(query) ?? '',
+      // Its one box finds a series by its titles, its author and its studio: a name is asked for, and what is typed beside it held against the titles.
+      query_string: names[0] ?? typed,
       status: typeof chosen === 'string' && STATUSES[chosen] ? STATUSES[chosen] : 'All',
       order,
       orderBy,
@@ -226,7 +239,9 @@ export default defineSource((h) => {
     if (!isObj(body) || !Array.isArray(body.data)) return fail('changed', 'a list has no data');
     const meta = isObj(body.meta) ? body.meta : {};
     const last = num(meta.last_page), current = num(meta.current_page) ?? page;
-    return { items: body.data.map(cardOf), next: last !== undefined && current < last && body.data.length ? current + 1 : null };
+    const cards = body.data.map(cardOf);
+    const holds = (card: Item) => [card.title, ...(card.altTitles ?? []).map((alt) => alt.text)].some((name) => String(name).toLowerCase().includes(typed.toLowerCase()));
+    return { items: names.length && typed ? cards.filter(holds) : cards, next: last !== undefined && current < last && body.data.length ? current + 1 : null };
   };
 
   /** The front page's trending series, a day's or a week's: one part, novels among them, which aren't pictures. */
@@ -260,24 +275,14 @@ export default defineSource((h) => {
 
     item: async (ref, kept) => { const { kept: said, stats } = await series(slugOf(ref, kept)); return compact<Item>({ ...itemOf(said), stats }); },
 
-    chapters: async (ref, next, kept): Promise<Part<Chapter>> => {
+    chapters: async (ref, _next, kept): Promise<Part<Chapter>> => {
       const slug = slugOf(ref, kept);
-      // The API's id of the series, as what was kept holds it (today's galleries too), else asked.
-      const k = isObj(kept) && isObj(kept.series) ? kept.series : {};
-      const id = str(k.key) === slug || !str(k.key) ? num(k.id) : undefined;
-      const seriesId = id ?? (await series(slug)).kept.id;
-      if (seriesId === undefined) return fail('changed', 'a series has no id');
-      const page = typeof next === 'number' ? next : 1;
-      const body = await json(`${API}/chapter/query?${new URLSearchParams({ page: String(page), perPage: String(ROSTER_SIZE), series_id: String(seriesId) })}`);
-      if (!isObj(body) || !Array.isArray(body.data)) return fail('changed', 'a chapter list has no data');
+      if (!SLUG.test(slug)) return fail('not-found', 'not a series\' slug');
+      const listed = await json(`${API}/chapter/all/${slug}`);
+      if (!Array.isArray(listed)) return fail('changed', 'a chapter list isn\'t a list');
       const now = Math.floor(Date.now() / 1000);
-      const meta = isObj(body.meta) ? body.meta : {};
-      const last = num(meta.last_page), current = num(meta.current_page) ?? page;
-      return {
-        // The site lists the newest first: the roster reads from the first.
-        items: body.data.map((c) => chapterOf(slug, c, now)).filter((c): c is Chapter => c !== undefined).reverse(),
-        next: last !== undefined && current < last && body.data.length ? current + 1 : null,
-      };
+      // The site lists the newest first: the roster reads from the first.
+      return { items: listed.map((c) => chapterOf(slug, c, now)).filter((c): c is Chapter => c !== undefined).reverse(), next: null };
     },
 
     pages: async (ref) => {

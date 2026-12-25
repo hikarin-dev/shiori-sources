@@ -388,7 +388,8 @@ interface Auth {
 
 Points:
 
-- **S7.1** `auth.unlocks` names at least one thing, and each is something the source gives.
+- **S7.1** `auth.unlocks` names at least one thing, and each is something the source gives: a case that runs signed in shows each (its
+  adult titles, its bought chapters, its originals, its files), or the owner accepts that none can.
   `limits` comes with the pace or the buckets kept to while signed in, and only it has them.
 - **S7.2** `account()` answers who is signed in, or `null` for no one, in one request. With a key
   it answers whose key it is, where the site can say (an address that answers the key's own

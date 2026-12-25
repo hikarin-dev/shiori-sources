@@ -38,7 +38,8 @@ function holds(text: string, at: number, key: string): boolean {
     return value !== '' && !STAND_IN.test(value);
   }
   if (rest.startsWith('[')) return !/^\[\s*\]/.test(rest);
-  if (rest.startsWith('{')) return !/^\{\s*\}/.test(rest);
+  // (A visitor's own answer may hold a user who is no one: a guest.)
+  if (rest.startsWith('{')) return !/^\{\s*\}|^\{\s*"role"\s*:\s*"guest"/i.test(rest);
   if (/^-?\d/.test(rest)) return !COUNTS.has(key) && !STAND_IN.test(/^\d+/.exec(rest)?.[0] ?? '') && !/^0\b/.test(rest);
   return false;
 }

@@ -10,7 +10,9 @@
     "Created at, descending": "new",
     "Created at, ascending": "new-last",
     "Title, ascending": "title",
-    "Title, descending": "title-desc"
+    "Title, descending": "title-desc",
+    "Updated at, descending": "updated",
+    "Updated at, ascending": "updated-last"
   },
   "filters": {
     "Status": "status",
@@ -25,20 +27,36 @@
   },
   "api": {
     "docs": {
-      "left": "none: the site's pages link to none, and its \"API Keys\" page is its staff's (role Admin); the requests were read from its own scripts and the references (2026-12-24)"
+      "left": "none: the site's pages link to none, and its \"API Keys\" page is its staff's (role Admin)"
     },
+    "client": [
+      "https://omegascans.org/_next/static/chunks/8797-53c7cfb0495692a8.js",
+      "https://omegascans.org/_next/static/chunks/5279-000d8839a9b8c9ff.js"
+    ],
     "requests": {
       "GET /query": "list",
       "GET /query (query_string, tags_ids)": "search",
       "GET /series/{slug}": "detailsOf",
-      "GET /chapter/query": "chapters",
+      "GET /chapter/all/{slug}": "chapters",
+      "GET /chapter/query?series_id=": {
+        "left": "the same chapters as `/chapter/all/{slug}`, by a number that takes a request more to learn"
+      },
       "GET /chapter/{series}/{chapter}": "pages",
-      "GET /tags": {
-        "left": "the tags' names and ids, which the manifest's filters hold already"
+      "GET /tags?all=true": {
+        "left": "its tags' names and ids, which the source and its filter hold already"
       },
       "GET /trending": "list",
       "comments, bookmarks, purchases, announcements": {
         "left": "an account's own, or nothing of a series Shiori shows"
+      },
+      "GET /auth/user, GET /chapter-media/{chapter id}/{page}": {
+        "left": "an account's own chapters, bought with the site's coins: no account that bought one was to be had to prove it with, so they are listed locked"
+      },
+      "GET /recommendations?local_series_ids=": {
+        "left": "made of what each visitor read"
+      },
+      "GET /series/{id}/similar": {
+        "left": "a request for every title opened, for a list the library doesn't show"
       }
     },
     "several": {
@@ -83,13 +101,12 @@
     }
   },
   "words": {
-    "left": "its search matches a title's words alone: its client sends them as typed (`query_string`), and its page has a control for all the rest"
+    "left": "its box finds by title, other name, studio and author (it says so), and sends the words as typed (`query_string`): no operator in its client or in any reference"
   },
   "reader": {
     "Strip": "reader"
   },
   "fields": {
-    "updated": "the API's `updated_at` is when a series' entry was last edited, and its `meta.latest_update` is empty",
     "related": "neither the page nor the API links another series",
     "links": "the API has a place for one (`nu_link`), read where it's filled: no series asked had it",
     "chapter.groups": "the site's own group makes them all, and no chapter names it",
@@ -100,8 +117,12 @@
   },
   "choices": {
     "genre": {
-      "count": 5,
-      "at": "https://api.omegascans.org/tags"
+      "count": 47,
+      "at": "https://api.omegascans.org/tags?all=true",
+      "left": {
+        "cam": "only novels have it (the comics' search answers none)",
+        "Short Story": "only novels have it (the comics' search answers none)"
+      }
     },
     "status": {
       "count": 4,

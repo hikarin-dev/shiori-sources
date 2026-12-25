@@ -8,7 +8,7 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 
 import { join, relative } from 'node:path';
 import { ROOT, bootScript, captureScriptOf, pageScriptOf, sourceScript } from './build.ts';
 import { stable } from './cases.ts';
-import { owedLive, keptRecords, points, seenByOwner, signedOutCases, todays, verdicts, waiting, type Evidence, type LiveRecord, type Linted, type Verdict } from './checks.ts';
+import { owedLive, keptRecords, points, seenByOwner, signedOutCases, signInWait, todays, verdicts, waiting, type Evidence, type LiveRecord, type Linted, type Verdict } from './checks.ts';
 import { SPEC, manifestFaults, needsOf, nextVersion, type CallName, type Index, type IndexEntry, type Json, type Manifest, type Published } from './host.ts';
 import { lintSite, siteReplaces } from './lint.ts';
 import { pageFault } from './offered.ts';
@@ -270,6 +270,7 @@ export function stops(x: Examined): string[] {
     ...owed.filter((p) => x.all[p.id]?.is === 'fail').map((p) => `${p.id} fails (${p.words}): ${x.all[p.id]!.why}`),
     ...owed.filter((p) => x.all[p.id]?.is === 'untested').map((p) => `${p.id} is untested (${p.words}): ${x.all[p.id]!.why}`),
     ...x.waits.map((wait) => `waits for the owner: ${wait}`),
+    ...(x.signedOut.length ? [`${signInWait(x.pkg.manifest)}: ${x.signedOut.join(', ')}`] : []),
     ...(x.elsewhere.length ? [elsewhereSaid(x)] : []),
     ...x.needless,
     ...(x.away.length ? [awaySaid(x)] : []),

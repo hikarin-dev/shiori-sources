@@ -1,0 +1,17 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "sort": "updated-last"
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-api-omegascans-org-query-efa50b4c"
+  ],
+  "gives": "search-updated-last.answer.json"
+}

@@ -2,7 +2,7 @@
 // details its pages tell of a title (S2.13), its lists (S3.1), what its search box understands (S3.4), and the ways its
 // reader shows a chapter (S11.1). A checker can't open the site: it holds the author to an answer for each, so that what
 // is left out is left out in words, never by oversight.
-import type { Manifest } from './host.ts';
+import type { Item, Manifest } from './host.ts';
 
 export type Left = { left: string };
 
@@ -35,7 +35,7 @@ export function togglesFault(filters: NonNullable<Manifest['filters']>): string 
 }
 /** Why a list the site shows is none of the source's (S3.1): these reasons, and no other. One that fits none is owed. */
 export const LISTS_LEFT = {
-  own: 'a list of an account\'s own, or that members make',
+  own: 'a list of an account\'s own, that members make, or that is made for each visitor of what they read',
   other: 'it lists no title whose pages are pictures (people, names of tags, files, novels)',
   chance: 'titles by chance',
   unnamed: 'covers the site picks itself, under no heading and with no page of their own',
@@ -80,6 +80,24 @@ export function choicesFault(offered: OfferedMore | undefined, m: Manifest): str
     const left = entries(said.left), bare = left.find(([, reason]) => typeof reason !== 'string' || !reason.trim());
     if (bare) return `options.json: \`choices\`: "${bare[0]}" of "${f.id}" is left out with no reason`;
     if (said.count !== has + left.length) return `options.json: \`choices\`: the site has ${said.count} of "${f.id}", and the filter has ${has}${left.length ? `, with ${left.length} left out by name` : ''}: each is an option, or in \`left\` with its reason`;
+  }
+  return null;
+}
+/** The filters whose options are tags, by the tag's own kind. */
+export const TAGGED = ['genre', 'theme', 'format', 'warning', 'demographic'];
+const plain = (word: string) => word.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+/**
+ * S3.4: a tag one of the site's own titles has, of the kind a filter lists, that is neither an option nor left out by name: the
+ * site has more of them than were counted (its control may show a few of a list its API gives whole).
+ */
+export function uncounted(items: Pick<Item, 'title' | 'tags'>[], offered: OfferedMore | undefined, m: Manifest): string | null {
+  for (const f of m.filters ?? []) {
+    if (!TAGGED.includes(f.id) || f.kind !== 'many' && f.kind !== 'one') continue;
+    const known = new Set([...(f.options ?? []).flatMap((o) => (typeof o === 'string' ? [o] : [o.id, ...(typeof o.name === 'string' ? [o.name] : Object.values(o.name ?? {}))])), ...Object.keys(offered?.choices?.[f.id]?.left ?? {})].map((word) => plain(String(word))));
+    for (const item of items) {
+      const more = item.tags?.find((tag) => tag.kind === f.id && !known.has(plain(tag.name)));
+      if (more) return `${JSON.stringify(item.title).slice(0, 80)} has the ${f.id} "${more.name}", which the filter "${f.id}" neither offers nor leaves out by name (\`choices\`): the site has more than were counted. Count them where it gives them all (an address of its API, its own scripts), not where its control shows some`;
+    }
   }
   return null;
 }

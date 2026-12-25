@@ -129,7 +129,8 @@ Points:
     a title) is left out in `options.json` as that. One that's of use beside another alone (any of the genres, with
     several chosen) says so in its name.
 - **S3.5** Tags, people and a language in the search, where the site's search finds by them in
-  its own request. A site that finds by a tag's id may first fetch its list of tags, once, and
+  its own request. Where the site has one box of text that finds by a person's name as well as by a title, the request asks for the person, and what
+  was typed beside it is held against the titles of what comes back. A site that finds by a tag's id may first fetch its list of tags, once, and
   keep it (S4.6).
 
 ### Details on cards

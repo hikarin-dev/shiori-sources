@@ -7,7 +7,7 @@ import { bootScript, sourceScript } from '../build.ts';
 import { owedLive, signedOutCases, verdicts, waiting, type Evidence, type LiveRecord } from '../checks.ts';
 import { joined, misfit, sameOfAll, untold } from '../fits.ts';
 import type { Chapter, Item, Json, Manifest } from '../host.ts';
-import { choicesFault, FILTER_ORDER, fieldsFault, frontUnproven, listingsFault, owedFields, pageFault, readerFault, tagsFault, togglesFault, unproven, wordsFault } from '../offered.ts';
+import { choicesFault, FILTER_ORDER, fieldsFault, frontUnproven, listingsFault, owedFields, pageFault, readerFault, tagsFault, togglesFault, uncounted, unproven, wordsFault } from '../offered.ts';
 import { reportOf } from '../release.ts';
 import { nameOf, siteValues } from '../store.ts';
 import { withBrowser } from '../replay/run.ts';
@@ -353,6 +353,8 @@ test('a case that runs signed in and was never recorded waits for the owner: the
   assert.deepEqual(verdicts(e)['S7.2'], { is: 'untested', why: 'waits for the owner\'s key: account runs signed in, and is recorded once they have' });
   e.pkg.manifest = { ...e.pkg.manifest, auth: { kind: 'window', unlocks: ['adult'], page: 'https://example.org/login', cookies: ['example.org'] } };
   assert.match(verdicts(e)['S7.2']!.why!, /^waits for the owner to sign in: account/);
+  const opened = (cs: Case[]) => waiting({ ...e, pkg: { ...e.pkg, cases: cs } }, verdicts({ ...e, pkg: { ...e.pkg, cases: cs } })).filter((line) => /unlock/.test(line));
+  assert.match(opened(e.pkg.cases).join(), /said to unlock "adult", and no case that runs signed in shows it/);
   e.pkg.cases = [...e.pkg.cases.filter((c) => c !== waits), { ...waits, asks: [], throws: 'sign-in' }];
   assert.equal(verdicts(e)['S7.2']!.why, 'no case is offered as its proof (`proves`)', 'once recorded it runs as any case (here it never ran)');
 });
@@ -682,7 +684,11 @@ test('S3.16 what the site\'s API offers is said: every request, several items at
   assert.match(says({}), /^pass/);
   assert.match(says(null), /fail: options\.json has no `api`/);
   assert.match(says({ docs: [] }), /names neither the API's documentation nor where it was looked for/);
-  assert.match(says({ docs: { left: 'none: no link to one, and its scripts ask no address' } }), /^pass/);
+  const undocumented = { docs: { left: 'none: no link to one' } };
+  assert.match(says(undocumented), /`api\.client` doesn't name the scripts/);
+  assert.match(says({ ...undocumented, client: [] }), /`api\.client` doesn't name the scripts/);
+  assert.match(says({ ...undocumented, client: ['https://example.org/static/main.js'] }), /^pass/);
+  assert.match(says({ ...undocumented, client: { left: 'its pages run no script of its own' } }), /^pass/);
   assert.match(says({ requests: {} }), /lists no request/);
   assert.match(says({ requests: { ...api.requests, 'GET /related': { left: ' ' } } }), /"GET \/related" is left out with no reason/);
   assert.match(says({ requests: { ...api.requests, 'GET /me': 'account' } }), /"GET \/me" is `account`, a call the source doesn't have/);
@@ -694,6 +700,15 @@ test('S3.16 what the site\'s API offers is said: every request, several items at
   assert.match(says({}, {}, calls('archive')), /says there is no whole-work file, and the source has `archive`/);
   assert.match(says({ requests: { ...api.requests, 'GET /zip': 'archive' }, file: 'GET /zip' }, {}, calls('archive')), /^pass/);
   assert.match(says({ key: 'twice the requests' }), /declares no `auth`/);
+});
+
+test('S3.4 a recorded title with a genre the filter neither offers nor leaves out shows the site has more than were counted', () => {
+  const m = { ...manifest, filters: [{ id: 'genre', name: 'Genre', kind: 'many', options: [{ id: 'slice-of-life', name: 'Slice of Life' }, 'action'] }] } as Manifest;
+  const items = (...names: string[]) => [{ title: 'First', tags: names.map((name) => ({ kind: 'genre' as const, name })) }];
+  assert.equal(uncounted(items('slice of life', 'Action'), undefined, m), null);
+  assert.match(uncounted(items('action', 'campus'), undefined, m)!, /"First" has the genre "campus", which the filter "genre" neither offers nor leaves out/);
+  assert.equal(uncounted(items('campus'), { choices: { genre: { count: 3, at: 'https://example.org/genres', left: { Campus: 'the site counts none' } } } } as never, m), null);
+  assert.equal(uncounted([{ title: 'First', tags: [{ kind: 'theme', name: 'school' }] }], undefined, m), null, 'a kind no filter lists is not asked after');
 });
 
 test('S3.10 thumbnails go on to the last page the item says, and a short work proves nothing', async () => {

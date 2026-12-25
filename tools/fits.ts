@@ -3,11 +3,11 @@
 // it, or join several by "or", and answer all the same.
 import type { How, Item, Manifest } from './host.ts';
 import { languageCode, status } from '../lib/index.ts';
+import { TAGGED } from './offered.ts';
 
 /** This part of the titles has to fit: a site's own index runs a little behind its titles' pages. */
 const FITS = .8;
 const plain = (word: string) => word.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
-const TAGGED = ['genre', 'theme', 'format', 'warning', 'demographic'];
 
 /** Whether a title is what was asked for, or null where its card doesn't say. */
 type Holds = (item: Item) => boolean | null;
