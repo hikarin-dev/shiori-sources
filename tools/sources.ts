@@ -15,10 +15,10 @@ import { markReviewed } from './review.ts';
 import { scaffold } from './scaffold.ts';
 import { LIVE_REQUESTS, budget, packageDir, pruneRecordings, readAnswer, readExchanges, readPackage, readRecordings, recordingsDir, spent, writeAnswer, type Package } from './store.ts';
 import { lookScript, readPageCases, readSnapshots, writePageCase, writeSnapshot, WHOLE } from './pages.ts';
-import { lookAt, notSignedIn, otherKept, pass, signIn, signOut } from './runner/start.ts';
+import { askFor, lookAt, notSignedIn, otherKept, pass, signIn, signOut } from './runner/start.ts';
 import { withBrowser } from './replay/run.ts';
 import { givesHere } from './runner/browser.ts';
-import { PICTURE_AWAY, hostWait, neededElsewhere, picturesAway, waitsForHost, type Case, type Input, type Ran } from './replay/shapes.ts';
+import { PICTURE_AWAY, hostWait, neededElsewhere, picturesAway, waitsForHost, waitsForOwner, type Case, type Input, type Ran } from './replay/shapes.ts';
 
 const USAGE = `npm run sources -- <command>
 
@@ -57,7 +57,11 @@ const USAGE = `npm run sources -- <command>
   read <id> <address> [press…]
                         open one page of the site whole, for research: what it says and links and how it looks,
                         written to .work/<id>/ (never committed), counted as a request. Each \`press\` is the words on
-                        a control to press first, in turn (a "Show filters"). It needs the manifest's \`home\` and \`hosts\` alone.
+                        a control to press first, in turn (a "Show filters"). It needs the manifest's \`home\` and \`hosts\` alone,
+                        and for a site behind a check its \`signs\` and \`pages\`.
+  ask <id> <address>    ask one address of the site as a source's own request is asked, for research: an API's answer, a page as
+                        the site sends it, before its scripts have changed it. Recorded and counted as one: a case that
+                        asks the same later has it free, and \`prune\` removes it where none does.
   spent <id>            how many live requests the build has used.
   release [id…]         the release job: pack every package that passes, and write the index.`;
 
@@ -111,11 +115,13 @@ async function replay(id: string): Promise<number> {
   const away = picturesAway(pkg.cases, readRecordings(pkg.recordings, pkg.pictures));
   // A case that needs what this host can't give, never recorded, has nothing to replay until that host's runner records it.
   const elsewhere = pkg.cases.filter((c) => waitsForHost(c, givesHere(pkg.manifest))).map((c) => c.name);
-  const out = await withBrowser(async (run) => run(await input(pkg, pkg.cases.filter((c) => !away.includes(c.name) && !pkg.unrecorded?.includes(c.name) && !elsewhere.includes(c.name)))));
+  const owners = pkg.cases.filter(waitsForOwner).map((c) => c.name);
+  const out = await withBrowser(async (run) => run(await input(pkg, pkg.cases.filter((c) => !away.includes(c.name) && !owners.includes(c.name) && !pkg.unrecorded?.includes(c.name) && !elsewhere.includes(c.name)))));
   if (out.failed) throw new Error(out.failed);
   const passed = out.ran.map((ran) => tell(pkg, pkg.cases.find((c) => c.name === ran.name)!, ran));
   for (const name of away) console.log(`untested  ${name}: ${PICTURE_AWAY}. Record it again to have it (npm run sources -- record ${id} ${name})`);
   for (const name of pkg.unrecorded ?? []) console.log(`untested  ${name}: its family's case, not yet recorded for this site (npm run sources -- record ${id} ${name})`);
+  for (const name of owners) console.log(`untested  ${name}: it runs signed in and ${signInWait(pkg.manifest)}`);
   for (const name of elsewhere) console.log(`untested  ${name}: it ${hostWait(neededElsewhere(pkg.cases.find((c) => c.name === name)!, givesHere(pkg.manifest)))}, and is recorded in that host's runner`);
   for (const line of out.said) console.log(`      the page said: ${line}`);
   console.log(`${passed.filter(Boolean).length} of ${passed.length} cases pass.${away.length ? ` ${away.length} untested: ${PICTURE_AWAY}.` : ''}`);
@@ -248,6 +254,16 @@ async function looked(id: string, name?: string, address?: string): Promise<numb
   return missed ? 1 : 0;
 }
 
+// One address of the site as it answers a request, for research: its recording, where it lies.
+async function askedOf(id: string, address: string): Promise<number> {
+  const pkg = readPackage(id), { recording, error } = await askFor(pkg, address);
+  if (!recording) { console.log(`NOTHING CAME  ${error ?? 'the site didn\'t answer'}`); return 1; }
+  const { answer } = readRecordings(pkg.recordings, pkg.pictures).find((r) => r.name === recording)!;
+  console.log(`asked  ${address}: ${answer.status} ${answer.headers['content-type'] ?? ''}${answer.url === address ? '' : ` at ${answer.url}`}\n      ${answer.body ? relative(ROOT, join(pkg.recordings, answer.body)) : 'a picture'}`);
+  console.log(`${spent(pkg.recordings)} of ${budget(pkg.recordings)} live requests used.`);
+  return 0;
+}
+
 // A page of the site as it stands, for research: its markup, its words and how it looks, in `.work/<id>/`.
 async function readWhole(id: string, address: string, presses: string[]): Promise<number> {
   const pkg = readPackage(id);
@@ -289,6 +305,7 @@ try {
   else if (command === 'pass' && id) { const pkg = readPackage(id); await pass(pkg, rest[0] ?? pkg.manifest.home); console.log('The window was closed.'); }
   else if (command === 'look' && id) process.exitCode = await looked(id, rest[0], rest[1]);
   else if (command === 'read' && id && rest[0]) process.exitCode = await readWhole(id, rest[0], rest.slice(1));
+  else if (command === 'ask' && id && rest[0]) process.exitCode = await askedOf(id, rest[0]);
   else if (command === 'spent' && id) console.log(`${spent(recordingsDir(id))} of ${budget(recordingsDir(id))} live requests used.`);
   else console.log(USAGE);
 } catch (thrown) {

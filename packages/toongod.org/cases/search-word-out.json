@@ -1,0 +1,17 @@
+{
+  "call": "search",
+  "args": [
+    "mage -infinite",
+    null
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "needs": [
+    "check"
+  ],
+  "asks": [
+    "get-www-toongod-org-ae61d3bf"
+  ],
+  "gives": "search-word-out.answer.json"
+}

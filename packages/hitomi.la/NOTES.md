@@ -69,6 +69,7 @@ where the library's default (one a second) took 26 seconds. Pictures keep the li
 
 - **Lists are numbers only.** A list (`.nozomi`) is gallery numbers, four bytes each; a part is a ranged read of 25
   of them, and each card costs the gallery's own file. So a part is 26 requests.
+- **A card's class is its kind of work** (`dj`, `cg`, `acg`, `manga`): `capture.ts` reads every card, whichever it has.
 - **Its orders are files of their own:** by date added `index-{language}`, by date published
   `date/published-{language}`, popular `popular/{today|week|month|year}-{language}`; a kind of work or a tag in an
   order `{area}/{by}/{key}/{tag}-{language}` (`type/popular/week/doujinshi-english`). So a list filtered by a kind of

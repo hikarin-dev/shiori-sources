@@ -75,7 +75,7 @@ and never draws) has none, and `options.json` (`unshown`) says so.
 and writes both the case's `gives`, for the author to read and accept, and the snapshot:
 `recordings/<id>/pages/<name>.html`, the site's page cut down to those pictures and cards inside the
 bare elements around them. No other words of the page are kept, no picture, and no script. It counts
-as one live request.
+as one live request, whatever the page loads, in either runner.
 
 `check` reads each snapshot at its own address, in a browser nothing leaves, through the same code a
 host asks with. The answer must be the case's `gives`, and the page as it was before it was asked.

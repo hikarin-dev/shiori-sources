@@ -1,0 +1,188 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/titles/olmvz",
+      "params": {}
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": {
+          "alt_titles": [
+            "2013 Mòrì Shǔguāng",
+            "Bình Minh Cuối Cùng",
+            "Mo Ri Shu Guang",
+            "Рассвет судного дня",
+            "แสงสุดท้ายวันสิ้นโลก",
+            "二零一三（末日曙光）",
+            "末日曙光",
+            "2013: Dawn of the World",
+            "2013",
+            "Dawn of the World",
+            "二零一三",
+            "Mori Shuguang"
+          ],
+          "anilist_id": "137425",
+          "artists": [
+            {
+              "id": 324526,
+              "name": "一麻袋小猫工作室"
+            }
+          ],
+          "authors": [
+            {
+              "id": 178966,
+              "name": "Fei Tian Ye Xiang"
+            }
+          ],
+          "chapter_updated_at": 1783486959,
+          "content_rating": "safe",
+          "demographics": [],
+          "follows": 6,
+          "formats": [
+            {
+              "id": 268976,
+              "name": "Long Strip"
+            },
+            {
+              "id": 268977,
+              "name": "Web Comic"
+            },
+            {
+              "id": 268978,
+              "name": "Full Color"
+            }
+          ],
+          "genres": [
+            {
+              "id": 4,
+              "name": "Boys Love"
+            },
+            {
+              "id": 26,
+              "name": "Romance"
+            },
+            {
+              "id": 530,
+              "name": "Horror"
+            }
+          ],
+          "has_volumes": false,
+          "id": "olmvz",
+          "languages": [
+            "en"
+          ],
+          "latest_chapter": 3.2,
+          "links": [
+            {
+              "host": "anilist.co",
+              "name": "AniList",
+              "site": "al",
+              "url": "https://anilist.co/manga/137425"
+            },
+            {
+              "host": "mangaupdates.com",
+              "name": "MangaUpdates",
+              "site": "mu",
+              "url": "https://mangaupdates.com/series/fpajzjv"
+            },
+            {
+              "host": "mangadex.org",
+              "name": "MangaDex",
+              "site": "md",
+              "url": "https://mangadex.org/title/98f14ebc-132f-41b2-9fce-e30ecfcdcfdf"
+            },
+            {
+              "host": "mangabaka.org",
+              "name": "MangaBaka",
+              "site": "mb",
+              "url": "https://mangabaka.org/30252"
+            }
+          ],
+          "mal_id": null,
+          "poster": {
+            "large": "https://s.mfcdn.nl/images/poster/6/c8/6c8af49896bd34170b956eebdf43f208.webp",
+            "medium": "https://s.mfcdn.nl/images/poster/6/c8/6c8af49896bd34170b956eebdf43f208@300.webp",
+            "small": "https://s.mfcdn.nl/images/poster/6/c8/6c8af49896bd34170b956eebdf43f208@100.webp"
+          },
+          "rank": 0,
+          "rated_avg": null,
+          "rating": {
+            "average": 0,
+            "count": 0
+          },
+          "slug": "2013-dawn-of-the-world",
+          "status": "finished",
+          "synopsis_html": "In the year of 2013, the tide of zombies outbreak exploded in everyone homeland, humanity launches a large-scale battle in the endless nights awaiting for the arrival of the dawn.   <br>\nThe end is approaching, is there going to be a way out for them?  <br>\nTheir faiths were shattered into pieces and buried in ashes in the raging fire.  <br>\nBut within the blazing fire, a newborn hope arise once again.",
+          "tags": [
+            {
+              "id": 31685,
+              "name": "apocalypse"
+            },
+            {
+              "id": 164673,
+              "name": "reunion"
+            },
+            {
+              "id": 331696,
+              "name": "Dark Ambience"
+            },
+            {
+              "id": 336575,
+              "name": "Teamwork"
+            },
+            {
+              "id": 336589,
+              "name": "Gore"
+            },
+            {
+              "id": 336664,
+              "name": "Kill or Be Killed Situation"
+            },
+            {
+              "id": 336750,
+              "name": "Life-Changing Events"
+            },
+            {
+              "id": 336904,
+              "name": "Lifestyle Change"
+            },
+            {
+              "id": 337181,
+              "name": "Corpses"
+            },
+            {
+              "id": 337903,
+              "name": "Ex-Boyfriends"
+            },
+            {
+              "id": 340219,
+              "name": "Danmei"
+            }
+          ],
+          "themes": [
+            {
+              "id": 268962,
+              "name": "Survival"
+            },
+            {
+              "id": 268969,
+              "name": "Zombies"
+            }
+          ],
+          "title": "2013 - Dawn of the World",
+          "type": "manhua",
+          "url": "/title/olmvz-2013-dawn-of-the-world",
+          "year": 2017
+        }
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-25T14:02:09.923Z"
+}

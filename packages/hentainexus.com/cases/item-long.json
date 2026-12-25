@@ -1,0 +1,10 @@
+{
+  "call": "item",
+  "args": [
+    "22156"
+  ],
+  "asks": [
+    "get-hentainexus-com-view-22156-44326bac"
+  ],
+  "gives": "item-long.answer.json"
+}

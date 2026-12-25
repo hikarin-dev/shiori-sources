@@ -18,7 +18,10 @@
     "Year of Released": "year",
     "Adult content": "rating",
     "Status": "status",
-    "A genre's own link": "tags"
+    "A genre's own link": "tags",
+    "Genres: AI Art": {
+      "left": "the site's own count of it is 0 (its list of genres on /webtoons/), so it finds nothing"
+    }
   },
   "versions": {
     "left": "every series is in English: its page has one list of chapters, with no language or group to choose"
@@ -50,6 +53,12 @@
     }
   },
   "listings": {
+    "Front page": {
+      "left": "an article about the site, and no title: its lists are on its Home page (/home/)",
+      "because": "other"
+    },
+    "Home: Latest Webtoon Updates": "latest",
+    "Home: Recently Added": "new",
     "Webtoons: Latest": "latest",
     "Webtoons: Trending": "trending",
     "Webtoons: New": "new",
@@ -67,18 +76,43 @@
     "Bookmark, History": {
       "left": "a member's own lists: no source has a person's own list yet",
       "because": "own"
+    },
+    "Genres": {
+      "left": "the filter Genres, or a search by the tag",
+      "because": "filter"
+    },
+    "Blog": {
+      "left": "articles the site writes",
+      "because": "other"
+    },
+    "A title's page: You may also like": {
+      "left": "four titles beside one title, others each time: its `related` gives them",
+      "because": "chance"
     }
   },
   "words": {
-    "left": "a WordPress search, which takes words alone: its Advanced page has a control for all the rest"
+    "-word": "typed",
+    "\"a phrase\"": "typed"
   },
   "reader": {
     "Strip": "reader"
   },
   "fields": {
     "original": "its page says a type (Manhwa, Manhua, Manga), and no language",
-    "updated": "its page dates its chapters, and says no time of its own",
     "links, schedule": "its page has no row for either (its rows are read whole: see NOTES.md)",
     "chapter.groups, chapter.volume, chapter.pages, chapter.thumbnail": "a chapter's row is its name and its date"
+  },
+  "choices": {
+    "genre": {
+      "count": 38,
+      "at": "https://www.toongod.org/?s=&post_type=wp-manga",
+      "left": {
+        "AI Art": "the site's own count of it is 0 (its list of genres on /webtoons/), so it finds nothing"
+      }
+    },
+    "status": {
+      "count": 5,
+      "at": "https://www.toongod.org/?s=&post_type=wp-manga"
+    }
   }
 }

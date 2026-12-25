@@ -57,8 +57,13 @@
     "official": "a page of its own (its partners' series), which its Comics page has no control for"
   },
   "listings": {
-    "Trending, daily": "trending",
-    "Trending, weekly": "trending-week",
+    "Front page: Trending, weekly": "trending-week",
+    "Front page: Latest": "latest",
+    "Front page: the banners and the row of covers above its lists": {
+      "left": "the site's own picks, with no heading and no page of their own",
+      "because": "unnamed"
+    },
+    "Trending, daily (asked for by the front page, and drawn nowhere)": "trending",
     "Comics: Latest": "latest",
     "Comics: Total views": "popular",
     "Comics: Created at": "new",
@@ -84,7 +89,6 @@
     "Strip": "reader"
   },
   "fields": {
-    "rating": "neither the page nor the API rates a series: the site as a whole is for adults",
     "updated": "the API's `updated_at` is when a series' entry was last edited, and its `meta.latest_update` is empty",
     "related": "neither the page nor the API links another series",
     "links": "the API has a place for one (`nu_link`), read where it's filled: no series asked had it",
@@ -93,5 +97,15 @@
   },
   "unshown": {
     "trending": "the front page asks for it (`/trending?type=daily`) beside the week's, and draws the week's alone (https://omegascans.org/, read whole 2026-12-25)"
+  },
+  "choices": {
+    "genre": {
+      "count": 5,
+      "at": "https://api.omegascans.org/tags"
+    },
+    "status": {
+      "count": 4,
+      "at": "https://omegascans.org/comics"
+    }
   }
 }

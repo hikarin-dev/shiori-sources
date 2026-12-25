@@ -1,0 +1,44 @@
+{
+  "address": "https://mangadex.org/",
+  "list": "new",
+  "keep": [
+    "a[href*='/title/']"
+  ],
+  "within": ".header div:has(> .flex > a[href=\"/titles/recent\"])",
+  "gives": {
+    "open": null,
+    "pages": [],
+    "listed": [
+      {
+        "ref": "72440e14-7bb4-4f0f-bf08-da0fbb596fb4",
+        "title": "Tsukihime - Princess Fight (Doujinshi)",
+        "cover": "https://mangadex.org/covers/72440e14-7bb4-4f0f-bf08-da0fbb596fb4/9a92988b-21bf-4121-bfdf-1052288b7cc2.png.256.jpg"
+      },
+      {
+        "ref": "391dec91-4305-49cd-9e03-a069e0470624",
+        "title": "Tsugai no unaji ni todokanai!!",
+        "cover": "https://mangadex.org/covers/391dec91-4305-49cd-9e03-a069e0470624/0e1e35e4-997f-41e8-becb-487566b87263.png.256.jpg"
+      },
+      {
+        "ref": "ed4061ee-adae-4d9e-8b2b-cf8c4be1071d",
+        "title": "Kao mo Seikaku mo Ii Kimi ga Kono Ore o Suki da nante Namaiki da",
+        "cover": "https://mangadex.org/covers/ed4061ee-adae-4d9e-8b2b-cf8c4be1071d/533c33f3-838a-4a08-b4ba-92be57d36522.jpg.256.jpg"
+      },
+      {
+        "ref": "1cc75d3a-f378-4bb4-8780-083c89adfa6e",
+        "title": "Ura Aru Girl ni Ore dake Shitteru Suki ga Aru",
+        "cover": "https://mangadex.org/covers/1cc75d3a-f378-4bb4-8780-083c89adfa6e/1b2f60c8-cdba-4194-b58c-49b03a0ac790.jpg.256.jpg"
+      },
+      {
+        "ref": "7b40ed58-2036-4eb2-a3e2-1fbbed207438",
+        "title": "Marinka no Aruku Toshokan",
+        "cover": "https://mangadex.org/covers/7b40ed58-2036-4eb2-a3e2-1fbbed207438/05680175-8fa8-418f-987a-5e4111d99001.png.256.jpg"
+      },
+      {
+        "ref": "6351740f-fc69-469a-84d5-27e6425a73cc",
+        "title": "The Childhood Friend is Losing Heroine",
+        "cover": "https://mangadex.org/covers/6351740f-fc69-469a-84d5-27e6425a73cc/8eb38468-6659-4a2b-8300-6a6e55cbe55a.png.256.jpg"
+      }
+    ]
+  }
+}

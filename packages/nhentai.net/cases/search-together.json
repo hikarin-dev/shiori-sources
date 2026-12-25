@@ -1,0 +1,20 @@
+{
+  "call": "search",
+  "args": [
+    "love",
+    null,
+    {
+      "filters": {
+        "category": "doujinshi",
+        "language": "english"
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-nhentai-net-api-v2-search-acbeb09b"
+  ],
+  "gives": "search-together.answer.json"
+}

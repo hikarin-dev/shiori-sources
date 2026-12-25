@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://nhentai.net/api/v2/search?query=uploaded%3A%3E%3D2550d&sort=date&page=1",
+    "headers": {
+      "user-agent": "<client>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://nhentai.net/api/v2/search?query=uploaded%3A%3E%3D2550d&sort=date&page=1",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "13410"
+    },
+    "body": "get-nhentai-net-api-v2-search-1a4f66f7.json"
+  },
+  "at": "2026-12-25T14:01:36.373Z"
+}

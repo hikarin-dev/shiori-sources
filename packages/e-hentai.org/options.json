@@ -78,7 +78,7 @@
     }
   },
   "listings": {
-    "Front Page": "latest",
+    "Front page: Latest": "latest",
     "Popular": "popular",
     "Toplists: Galleries, Yesterday": "popular-day",
     "Toplists: Galleries, Past Month": "popular-month",
@@ -125,5 +125,11 @@
   "tags": {
     "count": 1390,
     "at": "https://ehwiki.org/wiki/Fetish_Listing"
+  },
+  "choices": {
+    "category": {
+      "count": 10,
+      "at": "https://e-hentai.org/"
+    }
   }
 }

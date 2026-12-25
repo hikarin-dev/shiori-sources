@@ -163,9 +163,18 @@
       ]
     }
   },
+  "words": {
+    "rating": [
+      {
+        "id": "pornographic",
+        "name": "Pornographic"
+      }
+    ]
+  },
   "defaults": {
     "language": "en",
-    "title": "en"
+    "title": "en",
+    "rating": "pornographic"
   },
   "gives": [
     "altTitles",

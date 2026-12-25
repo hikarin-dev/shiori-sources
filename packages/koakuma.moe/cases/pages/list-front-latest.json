@@ -1,0 +1,74 @@
+{
+  "address": "https://koakuma.moe/",
+  "list": "latest",
+  "keep": [
+    "article[data-gallery-card]"
+  ],
+  "within": "#latest-row",
+  "gives": {
+    "open": null,
+    "pages": [],
+    "listed": [
+      {
+        "ref": "100166",
+        "title": "[Jopuari] Joining In On The Fun",
+        "cover": "https://s1.ibarakasen.org/data/thumbnails/76/75/7675a81cf1a44d636d22f5df56858dd97d22f5dc88dfe2755992d3adb6574f3a-14292d2534daa9f4.webp"
+      },
+      {
+        "ref": "100219",
+        "title": "Youbo Shimai to Moto Akuma Kizoku na Ore to no Tadareta Nichijou - NTR Harem Life of a Former Devil Aristocrat",
+        "cover": "https://s1.ibarakasen.org/data/thumbnails/2f/fe/2ffeecdeed82bfd85ff3afda819aaf83073606a2fbf1c110ad9930be153c329b-4bdcce7fd18f7911.webp"
+      },
+      {
+        "ref": "100216",
+        "title": "【( あいら)】 【Web再録】ミルクショータイム【デジモン】",
+        "cover": "https://s1.ibarakasen.org/data/thumbnails/df/6d/df6dd4bd919fe304e533e20cdb30b036f21641dcd6e8367f971742f7edf1f5d1-c1f779ce07741776.webp"
+      },
+      {
+        "ref": "100208",
+        "title": "[Tiba-Santi (Misuke)] Dungeon Travelers - Manaka no Himegoto (ToHeart2 Dungeon Travelers) [橘熊漢化]",
+        "cover": "https://s1.ibarakasen.org/data/thumbnails/3a/30/3a3029828188e5c6c3a95cee4b9c8c084d2974206e0e4e65e598136799c84458-eab5f17c27bd7475.webp"
+      },
+      {
+        "ref": "100209",
+        "title": "(Kemoket 6) [Mayoineko (Various)] MARE HOLIC 5 [English] [Kumoku]",
+        "cover": "https://s1.ibarakasen.org/data/thumbnails/83/60/836092802a49b0b5ae304dfa4be6ee072c45c8bac1e53bc98b7ed287ede1f166-f00f0b58ca3242d9.webp"
+      },
+      {
+        "ref": "100204",
+        "title": "帅哥男朋友-第14话 黑川晴篇【兰花汉化】| ikemen karesi siri-zu14 hanasi",
+        "cover": "https://s1.ibarakasen.org/data/thumbnails/91/37/9137bf72e02953a3d648ae3c1ce60dcbc15c8787c48c0f2aec3aec0fe5b10c92-e9e62190f466f1fc.webp"
+      },
+      {
+        "ref": "100200",
+        "title": "(Kemoket 5) [Mayoineko (Various)] MARE HOLIC 4 [English] [Kumoku]",
+        "cover": "https://s1.ibarakasen.org/data/thumbnails/88/8c/888c47fd813e3ea640db820b274c9e278b4a1aa7ee55245ff55b525f8303ab60-a55d2744b9c36197.webp"
+      },
+      {
+        "ref": "100205",
+        "title": "Taimanin's Fall",
+        "cover": "https://s1.ibarakasen.org/data/thumbnails/0d/32/0d325871a61b12ef747b41acc126cc359667b001417ef20ec10bde6b20ab6067-18cd4104bb2a10ce.webp"
+      },
+      {
+        "ref": "100194",
+        "title": "(Kemoket 4) [Mayoineko (Various)] MARE HOLIC 3 [English] [Kumoku]",
+        "cover": "https://s1.ibarakasen.org/data/thumbnails/1e/ee/1eee2b2edaaf8eb44743ee923f7b0a0c62aa87f24053557e844ee8cf03eb4bfe-5ae0a3f302ff8a44.webp"
+      },
+      {
+        "ref": "100199",
+        "title": "(Kemoket 3) [Mayoineko (Various)] MARE HOLIC 2 [English] [Digital] [Kumoku]",
+        "cover": "https://s1.ibarakasen.org/data/thumbnails/99/ae/99ae147b85f6ef3e8bb5310ea27ff6d1872fbf4eaa9fc48251bebc4e3f114a6a-0721f78114a1ad3e.webp"
+      },
+      {
+        "ref": "100198",
+        "title": "[Kuroshiba Suko (Marbin)] Sexual Development Clinic ~ A Numb Gyaru Goes Wild with a Dumbfaced Orgasm from Nipple Teasing【无糖汉化组】",
+        "cover": "https://s1.ibarakasen.org/data/thumbnails/24/af/24af4edbe2148799120d4c094e861baa2c5444f09ad548428cfe163132b252f8-102f4a763acf4399.webp"
+      },
+      {
+        "ref": "100195",
+        "title": "[白魚京] 転がる蛍光灯‐前編‐",
+        "cover": "https://s1.ibarakasen.org/data/thumbnails/d0/09/d009517290f2fb577c3649431c24bf39a497c354e065b88c5567823298ab1d61-cb80819d9c32fab0.webp"
+      }
+    ]
+  }
+}

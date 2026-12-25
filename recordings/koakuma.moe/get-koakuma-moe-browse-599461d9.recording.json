@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://koakuma.moe/browse?q=uploaded:%3E%3D2025-01-10+uploaded:%3C%3D2025-01-15&sort=best",
+    "headers": {
+      "referer": "https://koakuma.moe/",
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://koakuma.moe/browse?q=uploaded:%3E%3D2025-01-10+uploaded:%3C%3D2025-01-15&sort=best",
+    "headers": {
+      "content-type": "text/html; charset=utf-8",
+      "content-length": "262393"
+    },
+    "body": "get-koakuma-moe-browse-599461d9.html"
+  },
+  "at": "2026-12-25T14:01:59.990Z"
+}

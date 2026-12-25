@@ -98,6 +98,8 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: st
   };
   // The body of each answer this side has read, by the runner page's number for its request, until the page reads it.
   const held = new Map<number, Read>();
+  // A request still out, by the same number: how its place among what the case asked is emptied.
+  const out = new Map<number, () => void>();
   let asks: (string | null)[] = [];
   let pages = 0;
   let told: { url: string; body?: string }[] = [];
@@ -136,11 +138,12 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: st
       return { status: kept.answer.status, url: kept.answer.url, headers: kept.answer.headers };
     }
     let head: Head, read: Read;
+    out.set(ask, unplace);
     try {
-      const out = mine ? { ...asked, url: unscrub(asked.url), ...(asked.body !== undefined ? { body: unscrub(asked.body) } : {}), headers: Object.fromEntries(Object.entries(asked.headers).map(([n, v]) => [n, unscrub(v)])) } : asked;
-      head = await o.real('sources:send')(event, id, out, ask) as Head;
+      const sent = mine ? { ...asked, url: unscrub(asked.url), ...(asked.body !== undefined ? { body: unscrub(asked.body) } : {}), headers: Object.fromEntries(Object.entries(asked.headers).map(([n, v]) => [n, unscrub(v)])) } : asked;
+      head = await o.real('sources:send')(event, id, sent, ask) as Head;
       read = await o.real('sources:read')(event, ask, WHOLE) as Read;
-    } catch (thrown) { unplace(); throw thrown; }
+    } catch (thrown) { unplace(); throw thrown; } finally { out.delete(ask); }
     // A pass in the path a signed-in request is redirected to stands in from here, in the request that follows it too.
     if (mine && signedIn && head.status >= 300 && head.status < 400 && head.headers.location) mine.redirected(head.headers.location);
     if (!('bytes' in read)) { unplace(); held.set(ask, read); return head; }
@@ -166,7 +169,8 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: st
     held.delete(ask);
     return 'bytes' in body && body.bytes.byteLength > most ? { over: true } : body;
   };
-  const stop: Handler = async (event, ask: number) => (held.delete(ask) ? undefined : o.real('sources:stop')(event, ask));
+  // (One the gate gave up on, slow to come, was no part of the answer: the try after it is.)
+  const stop: Handler = async (event, ask: number) => { out.get(ask)?.(); return held.delete(ask) ? undefined : o.real('sources:stop')(event, ask); };
 
   const page: Handler = async (event, id, name: string, route: string, value: unknown): Promise<PageAnswer> => {
     const sent: Exchange['exchange'] = { page: String(name), route: String(route), ...(value !== undefined ? { value: value as Exchange['exchange']['value'] } : {}) };

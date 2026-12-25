@@ -1,0 +1,37 @@
+{
+  "call": "search",
+  "args": [
+    "mage",
+    null,
+    {
+      "filters": {
+        "genre": [
+          "action",
+          "fantasy"
+        ],
+        "status": [
+          "ongoing"
+        ],
+        "year": "2022"
+      },
+      "people": [
+        {
+          "name": "Kim Chiwoo",
+          "role": "author"
+        }
+      ],
+      "sort": "rated"
+    }
+  ],
+  "proves": [
+    "S3.4",
+    "S3.5"
+  ],
+  "needs": [
+    "check"
+  ],
+  "asks": [
+    "get-www-toongod-org-2432f86a"
+  ],
+  "gives": "search-together.answer.json"
+}

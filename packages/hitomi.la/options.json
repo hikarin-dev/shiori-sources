@@ -52,7 +52,7 @@
     }
   },
   "listings": {
-    "Recently Added (Date Added)": "latest",
+    "Front page: Recently Added (Date Added)": "latest",
     "Date Published": "published",
     "Popular: Today": "popular",
     "Popular: Week": "popular-week",
@@ -89,5 +89,15 @@
   "tags": {
     "count": 427,
     "at": "https://hitomi.la/alltags-a.html"
+  },
+  "choices": {
+    "category": {
+      "count": 6,
+      "at": "https://hitomi.la/search.html"
+    },
+    "language": {
+      "count": 44,
+      "at": "https://hitomi.la/"
+    }
   }
 }

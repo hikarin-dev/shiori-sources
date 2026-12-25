@@ -1,0 +1,21 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "filters": {
+        "pages": "min-20",
+        "pages-most": "30",
+        "favourites": "1000"
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-nhentai-net-api-v2-search-5f4cdb5e"
+  ],
+  "gives": "search-measured.answer.json"
+}

@@ -1,0 +1,28 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "filters": {
+        "genre": [
+          "action"
+        ],
+        "type": [
+          "manga"
+        ],
+        "status": [
+          "finished"
+        ],
+        "year": "2015"
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "page-site-get-27b5eecc"
+  ],
+  "gives": "search-together.answer.json"
+}

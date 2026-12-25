@@ -1,0 +1,26 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "filters": {
+        "pages": "min-50",
+        "pages-most": "100",
+        "stars": "four",
+        "favourites": "5"
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "needs": [
+    "check"
+  ],
+  "asks": [
+    "get-koakuma-moe-browse-dc7d1562",
+    "get-koakuma-moe-browse-a3840e19"
+  ],
+  "gives": "search-measured.answer.json"
+}

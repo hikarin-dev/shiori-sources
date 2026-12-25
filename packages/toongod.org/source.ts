@@ -14,9 +14,10 @@ const ORDERS: Record<string, string> = { latest: 'latest', popular: 'views', tre
 // Its `status[]`, by the filter's options.
 const STATUSES: Record<string, string> = { ongoing: 'on-going', completed: 'end', hiatus: 'on-hold', cancelled: 'canceled', upcoming: 'upcoming' };
 // The genres its search filters by: their slugs, which are their names in lower case, `-` for a space.
-const GENRES = new Set(['action', 'adventure', 'ai-art', 'bl', 'borderline-h', 'comedy', 'crime', 'drama', 'ecchi', 'explicit-sex', 'fantasy', 'full-color', 'ghosts', 'gl', 'harem',
+const GENRES = new Set(['action', 'adventure', 'bl', 'borderline-h', 'comedy', 'crime', 'drama', 'ecchi', 'explicit-sex', 'fantasy', 'full-color', 'ghosts', 'gl', 'harem',
   'historical', 'horror', 'incest', 'isekai', 'josei', 'magical', 'martial-arts', 'mature', 'mystery', 'psychological', 'romance', 'school-life', 'sci-fi', 'shoujo', 'shounen',
   'slice-of-life', 'smut', 'sport', 'supernatural', 'thriller', 'uncensored', 'vampire', 'yuri']);
+const slugged = (genre: string) => genre.trim().toLowerCase().replace(/\s+/g, '-');
 const CATEGORIES: Record<string, Category> = { manhwa: 'manhwa', manhua: 'manhua', manga: 'manga' };
 
 type Obj = Record<string, unknown>;
@@ -42,7 +43,8 @@ interface Series {
   description?: string;
   year?: number;
   chapters?: number;       // how many chapters its page lists
-  similar?: { key: string; title?: string }[];   // the series its page says are like it
+  updated?: number;        // when its newest chapter came
+  similar?: { key: string; title?: string }[];   // the series its page shows under "You may also like"
 }
 
 /** Its other names, from the one line the site writes them on: split at `/`, `;` and `|`, and at a comma where its title
@@ -71,6 +73,7 @@ function derivedOf(s: Series, key = str(s.key)): Derived {
     direction: category === 'manhwa' || category === 'manhua' ? 'vertical' : undefined,
     status: statusOf(s.status),
     years: s.year ? { start: s.year } : undefined,
+    updated: typeof s.updated === 'number' ? s.updated : undefined,
     counts: s.chapters ? { chapters: s.chapters } : undefined,
     related: (Array.isArray(s.similar) ? s.similar : []).filter((one) => isObj(one) && SLUG.test(String(one.key))).map((one) => compact({ ref: String(one.key), relation: 'similar' as const, title: text(one.title) })),
   });
@@ -116,10 +119,10 @@ function description(doc: Document, key: string): string | undefined {
   return said.map((p) => plain(p)).filter(Boolean).join('\n\n') || undefined;
 }
 
-/** The series its page says are like it: a heading among what the site writes round the summary, and a list under it. */
+/** The series its page shows under "You may also like", which share something with it. (The "Similar" ones beside the summary
+ *  are the site's newest, the same on every series.) */
 function similarOf(doc: Document, key: string): Series['similar'] {
-  const heading = all(doc, '.description-summary h2').find((h) => /^similar /i.test(text(h.textContent) ?? '')), list = heading?.nextElementSibling;
-  return all(list?.tagName === 'OL' || list?.tagName === 'UL' ? list : undefined, 'a').flatMap((a) => {
+  return all(doc, '.related-manga .widget-title a').flatMap((a) => {
     const at = slugsOf(attr(a, 'href'))?.series;
     return at && at !== key ? [compact({ key: at, title: text(a.textContent) })] : [];
   });
@@ -134,29 +137,30 @@ function statsOf(doc: Document): Item['stats'] {
   });
 }
 
+/** A date the site writes, or how long ago for a new one ("15 minutes ago"), counted back from the hour: it stays as it was when it's read again. */
+const dated = (el: Element | null): number | undefined => seconds(attr(first(el, '[title]'), 'title') ?? text(el?.textContent), { now: Math.floor(Date.now() / 3_600_000) * 3600 });
+
 function cardOf(el: Element): Item | undefined {
   const link = first(el, '.post-title a'), ref = slugsOf(attr(link, 'href'))?.series, title = text(link?.textContent);
   if (!ref || !title) return undefined;
   // (How many chapters it has a card doesn't say, only its newest: that one's number, whole.)
   const chapters = Math.floor(chapterNumber(text(first(el, '.latest-chap .chapter a')?.textContent)).number ?? 0) || undefined;
-  return compact<Item>({ ...derivedOf({ ...seriesOf(el, ref, title), cover: pictureOf(first(el, 'img')), chapters }), stats: compact({ score: Number(text(first(el, '.total_votes')?.textContent)) || undefined }) } as Item);
+  return compact<Item>({ ...derivedOf({ ...seriesOf(el, ref, title), cover: pictureOf(first(el, 'img')), chapters, updated: dated(first(el, '.post-on')) }), stats: compact({ score: Number(text(first(el, '.total_votes')?.textContent)) || undefined }) } as Item);
 }
 
 // ── A chapter ──
 
 /** A chapter from its row of the series' page, which is at the slug `at`; its ref is under `key`. */
-function chapterOf(row: Element, at: string, key: string, now: number): Chapter | undefined {
+function chapterOf(row: Element, at: string, key: string): Chapter | undefined {
   const link = first(row, 'a'), slugs = slugsOf(attr(link, 'href'));
   if (slugs?.series !== at || !slugs.chapter) return undefined;
   const name = text(link?.textContent), { number } = chapterNumber(name);
-  const date = first(row, '.chapter-release-date');
   return compact<Chapter>({
     ref: `${key}~${slugs.chapter}`,
     number,
     // What its name says beyond its number ("Chapter 80 - END": "END").
     title: number === undefined ? name : text(name?.replace(/^(?:chapter|ch\.?|episode|ep\.?)\s*[\d.]+\s*(?:[-–—:]\s*)?/i, '')),
-    // A date, or how long ago for a new one.
-    posted: seconds(attr(first(date, '[title]'), 'title') ?? text(date?.textContent), { now }),
+    posted: dated(first(row, '.chapter-release-date')),
   });
 }
 
@@ -183,15 +187,16 @@ export default defineSource((h) => {
   const browse = async (query: string, how: How | undefined, order: string | undefined, next: Json): Promise<Part<Item>> => {
     const n = typeof next === 'number' ? next : 1, { filters = {}, tags = [], people: asked = [] } = how ?? {};
     const chosen = (id: string): string[] => (Array.isArray(filters[id]) ? filters[id] as Json[] : []).map(String);
-    const genres = new Set([...chosen('genre'), ...tags.map((t) => t.name.trim().toLowerCase().replace(/\s+/g, '-'))]);
+    const genres = new Set([...chosen('genre'), ...tags.map((t) => slugged(t.name))]);
     // A tag the site doesn't filter by finds nothing.
     if ([...genres].some((g) => !GENRES.has(g))) return { items: [], next: null };
     const q = new URLSearchParams({ s: text(query) ?? '', post_type: 'wp-manga' });
     for (const g of genres) q.append('genre[]', g);
     // (Every one of them, not any.)
-    if (genres.size > 1 && how?.filters?.any !== true) q.set('op', '1');
+    const any = filters.any === true, year = str(filters.year);
+    if (genres.size > 1 && !any) q.set('op', '1');
     for (const { name, role } of asked) q.set(role === 'art' ? 'artist' : 'author', name);
-    if (str(filters.year)) q.set('release', str(filters.year)!);
+    if (year) q.set('release', year);
     if (filters.rating === 'none') q.set('adult', '0'); else if (filters.rating === 'only') q.set('adult', '1');
     for (const s of chosen('status')) if (STATUSES[s]) q.append('status[]', STATUSES[s]);
     const by = ORDERS[how?.sort ?? order ?? ''];
@@ -200,7 +205,15 @@ export default defineSource((h) => {
     const cards = all(doc, '.c-tabs-item__content');
     // (Its page for nothing found is a page of its own.)
     if (!cards.length && !first(doc, '.search-wrap, .not-found-content, .no-results')) return fail('changed', 'a list isn\'t as expected');
-    return { items: cards.map(cardOf).filter((c): c is Item => c !== undefined), next: cards.length && first(doc, 'a.nextpostslink') ? n + 1 : null };
+    // The site answers what fits the genres, a person or the year where several are asked: what fits each is kept.
+    const has = (item: Item, slug: string) => !!item.tags?.some((t) => slugged(t.name) === slug);
+    const holds: ((item: Item) => boolean)[] = [
+      ...(genres.size ? [(item: Item) => (any ? [...genres].some((g) => has(item, g)) : [...genres].every((g) => has(item, g)))] : []),
+      ...asked.map(({ name }) => (item: Item) => !!item.people?.some((p) => p.name.toLowerCase().includes(name.trim().toLowerCase()))),
+      ...(year ? [(item: Item) => String(item.years?.start) === year] : []),
+    ];
+    const items = cards.map(cardOf).filter((c): c is Item => c !== undefined && (holds.length < 2 || holds.every((fits) => fits(c))));
+    return { items, next: cards.length && first(doc, 'a.nextpostslink') ? n + 1 : null };
   };
 
   /** A series' page, at the slug the site has it at now, kept a while: its card, the series opened and a chapter's ask it once. */
@@ -208,13 +221,11 @@ export default defineSource((h) => {
     const { at, doc } = await page(`${HOME}/webtoon/${await slugNow(asked)}/`), title = text(first(doc, '.post-title h1')?.textContent), slug = at?.series;
     await movedTo(asked, slug);
     if (!title || !slug) return fail('changed', 'a series has no title');
-    // ("15 minutes ago" is counted back from the hour: a new chapter's time stays as it was when it's read again.)
-    const now = Math.floor(Date.now() / 3_600_000) * 3600;
     // The site lists the newest first: the roster reads from the first.
-    const chapters = all(doc, 'li.wp-manga-chapter').map((row) => chapterOf(row, slug, slug, now)).filter((c): c is Chapter => c !== undefined).reverse();
+    const chapters = all(doc, 'li.wp-manga-chapter').map((row) => chapterOf(row, slug, slug)).filter((c): c is Chapter => c !== undefined).reverse();
     const series = compact<Series>({
       ...seriesOf(first(doc, '.profile-manga') ?? doc, slug, title), cover: absolute(attr(first(doc, 'meta[property="og:image"]'), 'content'), HOME),
-      description: description(doc, slug), chapters: chapters.length || undefined, similar: similarOf(doc, slug),
+      description: description(doc, slug), chapters: chapters.length || undefined, updated: chapters.at(-1)?.posted, similar: similarOf(doc, slug),
     });
     return { series, chapters, stats: statsOf(doc) };
   });

@@ -30,7 +30,8 @@ What was learned about the site while writing this source (2026-12-21 to 2026-12
   ratings, followed tags and saved searches. No request gives an address of a page's picture, or a gallery as one file.
 - **A search reads the site's own search page** (`/browse?q=`), not the API: the page takes nine orders and its categories,
   languages, collections and "only show" with any words, where the API takes few of them and no popularity with words (2026-12-24).
-  The lists stay the API's.
+  The lists stay the API's. The search's own help lists its words for numbers and days (`pages:`, `favorites:`, `rating:`, `uploaded:`): each is
+  a filter. `uploaded:<=2025-01-15` and `>=2025-01-15` both take the whole of that day, in UTC (recorded 2026-12-25).
 - **A gallery's page shows its first 24 thumbnails**, and the rest at `?page={n}`, 24 a page: `thumbs` goes on by them.
 - **Popular** is a list for each of the API's windows (`filter[window]`), this week's the site's own first.
 - **A gallery's language** in the API is a flag's code (`jp`), not a language's: its name is read.

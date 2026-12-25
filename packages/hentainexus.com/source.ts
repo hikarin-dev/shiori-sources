@@ -161,8 +161,11 @@ function termsOf(how?: How): string[] {
     const prefix = p.role === 'art' ? 'artist' : p.role === 'story' ? 'author' : undefined;
     if (prefix && name) terms.push(`${prefix}:${quoted(name)}`);
   }
-  const { pages, exclude } = how?.filters ?? {};
+  const { pages, exclude, favourites, ...typed } = how?.filters ?? {};
   if (typeof pages === 'string' && LEAST_PAGES[pages]) terms.push(`pages:>=${LEAST_PAGES[pages]}`);
+  const most = Number.parseInt(String(typed['pages-most']), 10), liked = Number.parseInt(String(favourites), 10);
+  if (most > 0) terms.push(`pages:<=${most}`);
+  if (liked > 0) terms.push(`favorites:>=${liked}`);
   for (const left of (typeof exclude === 'string' ? exclude.split(',') : []).map((t) => t.trim().replace(/"/g, '')).filter(Boolean)) {
     terms.push(`-tag:${quoted(left)}`);
   }

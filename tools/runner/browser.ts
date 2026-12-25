@@ -16,6 +16,7 @@ import { needsOf, signed, type Manifest } from '../host.ts';
 import { GIVES } from '../../../desktop/source-library/packages.ts';
 
 const EXTENSION = join(import.meta.dirname, 'browser');
+const { name: NAME } = JSON.parse(readFileSync(join(EXTENSION, 'manifest.json'), 'utf8')) as { name: string };
 /** How long a site's check has to pass by itself, and how often the site is asked whether it has. */
 const PASSES = 40_000, ASKS = 4000;
 
@@ -138,6 +139,11 @@ async function host({ manifest, allowed, reached, call, gone, close }: { manifes
   const settings = await attach({ targetId } as Target);
   for (const until = Date.now() + 10_000; !await run<boolean>(settings, '!!globalThis.chrome?.developerPrivate'); await wait(50)) if (Date.now() > until) throw new Error('the browser host\'s extensions page didn\'t load');
   await run(settings, 'chrome.developerPrivate.updateProfileConfiguration({ inDeveloperMode: true })');
+  // (And loaded again: the kept profile would go on running the background script it met first, whatever the file says since.)
+  // (Not before it runs: loaded again while it's first being put on, it never answers.)
+  const first = await found('background', own('sources-background.js'));
+  await run(settings, `chrome.developerPrivate.getExtensionsInfo().then((all) => { chrome.developerPrivate.reload(all.find((one) => one.name === ${JSON.stringify(NAME)}).id); })`);
+  for (const until = Date.now() + 10_000; (await targets()).some((t) => t.targetId === first.targetId); await wait(50)) if (Date.now() > until) throw new Error('the browser host\'s extension didn\'t load again');
   await call('Target.closeTarget', { targetId });
   // (By names no extension of the browser's own has.)
   const ready = async (what: string, file: string) => {
@@ -150,7 +156,10 @@ async function host({ manifest, allowed, reached, call, gone, close }: { manifes
   const said = (expression: string) => run<any>(page, `host.${expression}`);
   let left = allowed;
   const count = async () => { for (const url of gone() ? [] : await run<string[]>(background, 'host.left()')) { left--; reached(url); } };
-  const counted = async <T>(work: Promise<T>): Promise<T> => { try { return await work; } finally { await count(); } };
+  // (One the shut network stopped failed for that, whatever it says of the site.)
+  const counted = async <T>(work: Promise<T>): Promise<T> => {
+    try { return await work; } catch (e) { await count(); throw left <= 0 ? new Error('the budget of live requests is spent') : e; } finally { await count(); }
+  };
 
   const set = new Map<string, Promise<unknown>>();
   const send: BrowserHost['send'] = async (a) => {
@@ -197,6 +206,11 @@ async function host({ manifest, allowed, reached, call, gone, close }: { manifes
     async look(url, read) {
       const passes = manifest.pages?.find((p) => p.earns === 'session');
       if (passes && await checked(url)) await made.pass(passes.name);
+      if (left <= 0) throw new Error('the budget of live requests is spent');
+      // The page counts as one request, as a visit to it is, whatever it loads.
+      await run(background, 'host.reading(true)');
+      left--;
+      reached(url);
       // (A page of its own, shown nowhere, and not framed as a check's page is: a site may refuse to be.)
       const { targetId } = await call<{ targetId: string }>('Target.createTarget', { url: 'about:blank', hidden: true });
       try {
@@ -207,9 +221,9 @@ async function host({ manifest, allowed, reached, call, gone, close }: { manifes
         const { frameTree } = await call<{ frameTree: { frame: { id: string } } }>('Page.getFrameTree', {}, session);
         const { executionContextId } = await call<{ executionContextId: number }>('Page.createIsolatedWorld', { frameId: frameTree.frame.id }, session);
         return await read((code) => run(session, code, executionContextId), 
-          // (A page shown nowhere may never paint, and its picture never come: it is read without one then.)
-          () => Promise.race([call<{ data: string }>('Page.captureScreenshot', { format: 'png' }, session).then(({ data }) => data), wait(10_000).then(() => '')]));
-      } finally { await counted(call('Target.closeTarget', { targetId })); }
+          // (A page shown nowhere may never paint, and its picture never come, or fail: it is read without one then.)
+          () => Promise.race([call<{ data: string }>('Page.captureScreenshot', { format: 'png' }, session).then(({ data }) => data, () => ''), wait(10_000).then(() => '')]));
+      } finally { await call('Target.closeTarget', { targetId }); await run(background, 'host.reading(false)'); }
     },
     async show(url) {
       const { targetId } = await call<{ targetId: string }>('Target.createTarget', { url, newWindow: true });

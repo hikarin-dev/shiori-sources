@@ -17,7 +17,8 @@ npm run sources -- <command>
 | `reviewed <id>` | Marks the recordings `check` lists as saying something of people reviewed, as they are now |
 | `live <id> [case…]` | Asks the real site for every case afresh, in the same runner, and writes `live.json`. With cases named, asks those alone again (`icon`: the manifest's icon) |
 | `look <id> [name [address]]` | Opens the site's own pages that `capture.ts`'s cases name (or a new one, at `address`), each counted as a request, and writes the cut-down snapshot and what `capture.ts` says of it ([spec/capture.md](spec/capture.md)) |
-| `read <id> <address> [press…]` | Opens one page of the site whole, for research, counted as a request, presses the controls with those words on them in turn, and writes its markup, its words, the requests its scripts made and a picture of it to `.work/<id>/` (never committed). It needs the manifest's `home` and `hosts` alone |
+| `read <id> <address> [press…]` | Opens one page of the site whole, for research, counted as a request, presses the controls with those words on them in turn, and writes its markup, its words, the requests its scripts made and a picture of it to `.work/<id>/` (never committed). It needs the manifest's `home` and `hosts` alone, and for a site behind a check (`seen.json`) its `signs` and `pages` too |
+| `ask <id> <address>` | Asks one address of the site as the source's own request, for research (an API's list of its tags, a page before its scripts run), recorded and counted as one. `prune` removes it where no case asks the same |
 | `spent <id>` | How many of the build's live requests are used |
 | `sign-in <id>` | The owner's alone: opens the source's sign-in window (for a sign-in by pasting, the window the site's cookies are pasted in; for a key, the window it's entered in) and ends when it is closed. Never run it |
 | `sign-out <id>` | Removes the key the owner entered, or the cookies they pasted |
@@ -36,12 +37,14 @@ waits for that one to end, it doesn't remove the hold.
 
 - **One agent, no helpers.** One source is one agent's work, start to end. Several sources are the
   same steps, one source after another.
-- **The site is asked only through `record`, `live`, `look` and `read`.** No script of your own, no `curl`, no
-  browser, no web tool pointed at the site. Those four keep the source's declared pace and count
+- **The site is asked only through `record`, `live`, `look`, `read` and `ask`.** No script of your own, no `curl`, no
+  browser, no web tool pointed at the site. Those five keep the source's declared pace and count
   every request that reaches the site, a site page's own included, against **60 live requests
   for a build**. Check `spent` before recording, and plan each case so it costs few. When the
   budget is spent, stop and say so: only the owner grants a build more (`granted.json` beside
-  its recordings), and never an agent.
+  its recordings, added to the 60), and never an agent. A page opened with `look` or `read` is one, whatever it loads.
+  - `read` opens a page as a person sees it; `ask` asks one address as the source would, and records the answer (an API's list of tags, a
+    page before its scripts run). Both are for an address the site's documentation, a page of it or a reference names, never a guess.
   - References (step 2) are other people's code and published developer documentation, read with
     the ordinary tools. They aren't the site's pages or its API.
 - **Never try the site to find something out.** A parameter you aren't sure of is read from the
@@ -139,15 +142,19 @@ shows a person who chose nothing: that is the default. Each is an option of the 
 source that leaves out what its site offers passes every other check, so this is where care is owed. Open each with `read`:
 
 - **The front page and every menu:** each list, ranking and shelf, each window of time ("top this week"), on any host of the site (`listings`).
+  The front page's own are named "Front page: …", and each is held against that page by a case.
   Each entry is opened before it is left out: a name says nothing sure (one called "Official" was a list of series, by a request no page before it made).
-  One is left out only for one of the four reasons of [spec/package.md](spec/package.md) (`because`). A list its staff keep by hand is owed: the
+  One is left out only for one of the reasons in [spec/package.md](spec/package.md) (`because`). A list its staff keep by hand is owed: the
   `.asked.txt` that `read` writes names the request the page made for it, and where its id comes from.
 - **What the site keeps apart from the title** (its score, its follows, its views) is often a request of its own in the API, and
   often takes several titles at once: look through the whole of the documentation before `fields` says a detail isn't there.
 - **A title's page, whole, from top to bottom,** for two titles unlike each other, and the API's answer for them: each thing
-  said is a detail of the model or isn't. What the model has a place for is given; `fields` says why for each that isn't.
+  said is a detail of the model or isn't, and what both say word for word is the site's own (S2.13). What the model has a place for is given; `fields` says why for each that isn't.
 - **The search page and its help page:** each control, and each word the box understands (leaving a tag out, an uploader,
   a field by its name) (`orders`, `filters`, `words`). The help is often on a wiki: that is a reference, read freely.
+- **How many choices there are** of each kind (genres, languages, categories): counted from the address that lists them all, asked with `ask` or opened with
+  `read` (`choices`). A reference's list is often short: a site adds languages and genres, and no reference follows.
+- **Every number and day the search box understands** is a filter: pages, favourites, the score, posted after and before.
 - **The reader and its settings:** each way it shows pages (`reader`), each with a case of its own for `capture.ts`.
   A way that only the reader's own menu turns on has a case too, which presses it (`press`, spec/capture.md): `read <id> <address> <press…>` shows the words on each control.
 
@@ -162,7 +169,8 @@ A request named in one place and not in another is looked up, never guessed abse
 - **Where none of the three covers the site,** another public project or a published developer
   write-up about the site may stand in, on the same terms (facts, not code). Name each in
   `NOTES.md` and say in the hand-over that the named references were missing. A reference taken
-  down may be read at its last commit in its repository's history, the commit named.
+  down may be read at its last commit in its repository's history, the commit named. One taken down over a legal notice that names
+  this site is said to the owner before the source is published: whether to go on is theirs to decide.
 - Write what you found in `NOTES.md` as you go, each reference with its address.
 
 ### 3. Scaffold
@@ -198,6 +206,8 @@ it. For a site people already have galleries from, it's the key those galleries 
   cards, `each` only where the site has no request for several items and every card costs one (`"spec": "1.1"`). The page a card is read from is often the one its
   item and thumbnails are read from too: `keptPage` asks it once.
 - A window of time over a popular list (today, this week, this year) is a list of its own, never a filter (S3.4).
+- One search asks for a genre, a type, a language, a status and a year at once, as many as the source has, with what one recorded title has of each (S3.4): read
+  that every title it answers has them all.
 - Each filter is asked for once beside the same search without it. One that gives the same titles is asked again where it should
   matter (two genres for "any of them", an older part for one that hides duplicates), and is left out in `options.json` if
   it never does; an option that finds nothing anywhere is left out too (S3.4).
@@ -239,6 +249,7 @@ The cases a source needs, at the least:
 | a work's or a chapter's pages | one entry per page |
 | one page's picture, and one cover's | pictures as served |
 | each record of `kept/<id>/`, asked of `derive` as it stands | people's own galleries are read |
+| a search that asks for the genre, the type, the language, the status and the year at once, as many as the source has | the site takes them all, and joins them by "and" |
 | a search that leaves a tag out, and by whatever else the box understands and the source offers | `words` |
 | a card's tags, people and counts, from the list itself or `detailsOf` | details on cards |
 | with a `languages` setting: a series' chapters, choosing a language it lacks | it lists those it has |

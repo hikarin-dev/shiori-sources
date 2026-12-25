@@ -175,7 +175,14 @@ function besideOf(doc: Document, ref: string, versions: string[]): Obj[] {
   return out;
 }
 
-/** The search's words: the query, then each tag and person in the site's syntax (`female:"glasses"`), then tags left out. */
+// The least pages and the least rating, by the filters' options.
+const LEAST_PAGES: Record<string, number> = { 'min-20': 20, 'min-50': 50, 'min-100': 100, 'min-200': 200 };
+const LEAST_STARS: Record<string, number> = { two: 2, three: 3, four: 4, five: 5 };
+
+/**
+ * The search's words: the query, each tag and person in the site's syntax (`female:"glasses"`), the tags left out, and the numbers
+ * and days chosen (`pages:>=50`; `uploaded:<=2025-01-15` takes the whole of that day).
+ */
 function wordsOf(query: string, how?: How): string {
   const quoted = (space: string, name: string) => `${space}:"${name.replace(/["$]/g, '')}$"`;
   const terms = [text(query) ?? ''];
@@ -186,6 +193,14 @@ function wordsOf(query: string, how?: How): string {
     const [, space, name] = /^\s*-*(?:([a-z]+):)?(.*?)\s*$/.exec(one)!;
     if (name) terms.push(space ? `-${quoted(space, name)}` : `-"${name.replace(/"/g, '')}"`);
   }
+  const { pages, stars, after, before, favourites, ...typed } = how?.filters ?? {};
+  const day = (value: unknown) => /^\s*(\d{4}-\d{2}-\d{2})\s*$/.exec(String(value))?.[1], most = whole(typed['pages-most']), liked = whole(favourites);
+  if (day(after)) terms.push(`uploaded:>=${day(after)}`);
+  if (day(before)) terms.push(`uploaded:<=${day(before)}`);
+  if (LEAST_PAGES[String(pages)]) terms.push(`pages:>=${LEAST_PAGES[String(pages)]}`);
+  if (most) terms.push(`pages:<=${most}`);
+  if (LEAST_STARS[String(stars)]) terms.push(`rating:>=${LEAST_STARS[String(stars)]}`);
+  if (liked) terms.push(`favorites:>=${liked}`);
   return terms.filter(Boolean).join(' ');
 }
 

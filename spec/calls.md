@@ -87,7 +87,7 @@ Points:
 
 - **S3.1** At least one list, and every list and ranking the site shows a visitor: its front page's parts, its menus', a "top"
   page's, on whichever of its hosts, each window of time a list of its own. `options.json` (`listings`) names each, with
-  the source's list for it or why it's left out, for one of four reasons alone: a list the site's staff keep by hand, or one
+  the source's list for it or why it's left out, for one of a few reasons alone ([package.md](package.md)): a list the site's staff keep by hand, or one
   whose address changes with the season, is owed like any other. A list the search has no order for is held against the
   site's own page of it by `live`. Its parts move on by `next`: no part repeats an item of an earlier
   one, and the last answers `next: null`.
@@ -104,8 +104,20 @@ Points:
     have a help page for it. What a person would look for a control for is a filter: leaving tags out is a filter of the
     kind `text` (`exclude`), its words by commas. Where the site has 200 tags or fewer they are options to tick, each kind the
     site groups them in a filter with its leave-out (`genre`, `not-genre`, `format`, `not-format`, `warning`, `not-warning`).
-  - **How the others combine** (all or any of the genres) is a filter of its own, a `toggle` that says the choice that isn't the
-    site's own (`any`, for one that asks for all; `not-all`, for one that leaves out by any); what is left out by a list of choices is a second filter of the kind `many` (`not-genre`).
+    A number or a day the box understands (`pages:>=20`, `uploaded:<7d`) is a filter too, never left to be typed.
+  - **Every choice the site has is an option** (`choices`): counted where the site lists them all, each there or left out by its name with a reason. A
+    language a title can be in is an option of the filter `language`, where there is one, and of `search.languages`: the first is what a person picks for a search, the second what
+    the library asks for them.
+  - **A number may have a most the site doesn't say.** Some searches read any number above a limit as the limit, and answer as if nothing were wrong. The greatest number a
+    filter can ask is tried in a case, and the source never sends one above the limit (its filter's name says it).
+  - **Several chosen under one name ask for all of them** (the genres), wherever the site can, whichever way the site's own page starts, so ticking two
+    narrows the list in every source. How they combine otherwise is a filter of its own, a `toggle` (`any`: any of them; `not-all`: leave out only what has
+    all of those left out). A site that can only ask for any says so in the filter's name. What's one of a title alone (its type, its status, its rating)
+    is always any of those chosen; what is left out by a list of choices is a second filter of the kind `many` (`not-genre`).
+  - **What comes back is what was asked for.** Each filter is shown by a search that finds something: an empty answer shows nothing of it. A site may take a
+    filter and ignore it, or join several by "or" (the genre, the year, a person), and answer all the same. So one case asks for a genre, a type, a language, a status and a
+    year at once, as many of them as the source has, with what one title already recorded has of each. `check` holds every title a search answers against
+    what was asked, wherever its card says the detail. Where the site joins by "or", the source keeps only the titles that fit all, and asks on by `next`.
   - **They come in the library's order, not the site's** ([package.md](package.md), Filters), so a person finds the same filter
     in the same place whichever source they browse: what they decide first (the content rating, the type) comes first.
   - **A filter the site itself starts with** (a rating it hides until asked) isn't applied: the source starts with every title,
@@ -135,7 +147,8 @@ manifest says how they're come by:
 - **S3.6** Details on cards, where the list's answer carries them (`inline`) or the site serves
   them at requests of their own (`apart`, or `each` where that is a request a card: a grid whose
   details come all at once after half a minute shows nothing meanwhile). Of what an item says, its tags, its people and its count
-  of pages or chapters, its category and its language are on the cards too: where the list lacks one, `detailsOf` gives it. A list
+  of pages or chapters, its category and its language are on the cards too: where the list lacks one, `detailsOf` gives it, be it that one
+  alone and at a request a card. A list
   that names only a series' newest chapter gives that chapter's number, whole, as
   `counts.chapters`. It is never `n/a` while an item says any of these.
 

@@ -1,0 +1,11 @@
+{
+  "call": "list",
+  "args": [
+    "popular-now",
+    null
+  ],
+  "asks": [
+    "get-nhentai-net-api-v2-galleries-popular-ab8a584e"
+  ],
+  "gives": "popular-now.answer.json"
+}

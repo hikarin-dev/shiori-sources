@@ -1,0 +1,44 @@
+{
+  "address": "https://mangadex.org/",
+  "list": "latest",
+  "keep": [
+    "a[href*='/title/']"
+  ],
+  "within": "div:has(> .bg-accent > .grid > .hchaptercard)",
+  "gives": {
+    "open": null,
+    "pages": [],
+    "listed": [
+      {
+        "ref": "defce2ff-db4c-425d-be37-be0a3bcfde23",
+        "title": "Kurasu de 2-banme ni Kawaii Boyish Osananajimi no Kanzen Kouryaku Shintaku Chato",
+        "cover": "https://mangadex.org/covers/defce2ff-db4c-425d-be37-be0a3bcfde23/3e332703-5681-487c-bc7e-f94720a2c7dd.jpg.256.jpg"
+      },
+      {
+        "ref": "e3fa25bc-23eb-46c3-af17-36ec9200456e",
+        "title": "Keiyaku Shimai",
+        "cover": "https://mangadex.org/covers/e3fa25bc-23eb-46c3-af17-36ec9200456e/1ca70ea1-8118-440a-bb59-98e7729bdf0b.jpg.256.jpg"
+      },
+      {
+        "ref": "b41581bd-ea92-44ef-8eb9-cd62df5c35b0",
+        "title": "Kuse Tsuyo Kanojo wa Toko ni Izanau",
+        "cover": "https://mangadex.org/covers/b41581bd-ea92-44ef-8eb9-cd62df5c35b0/0ed07514-7c12-4245-ad68-de6642c585d5.jpg.256.jpg"
+      },
+      {
+        "ref": "ccb654fd-d4de-44d1-a9c1-f58ba34f3510",
+        "title": "Daily Chaldea",
+        "cover": "https://mangadex.org/covers/ccb654fd-d4de-44d1-a9c1-f58ba34f3510/2d382969-ce9d-4027-9b5c-94526c8876c6.jpg.256.jpg"
+      },
+      {
+        "ref": "d2b02bb0-a8ec-405f-9c2d-d63df7cff785",
+        "title": "Bijutsubu Girl",
+        "cover": "https://mangadex.org/covers/d2b02bb0-a8ec-405f-9c2d-d63df7cff785/5698e29b-1b9c-4d49-baca-ce9af3fed7ac.jpg.256.jpg"
+      },
+      {
+        "ref": "38554690-65d0-476f-909a-9b14b3c04e60",
+        "title": "Kinenbi Manga",
+        "cover": "https://mangadex.org/covers/38554690-65d0-476f-909a-9b14b3c04e60/8dc0b048-2af8-4401-afc2-d3be0b4dcb49.jpg.256.jpg"
+      }
+    ]
+  }
+}

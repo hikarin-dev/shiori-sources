@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-25T12:28:09.284Z",
+  "at": "2026-12-25T14:13:51.236Z",
   "sourceHash": "ede42395b64e00131ca56f64bb48c948c74de632d7ad429c9cc06812044b003f",
-  "requests": 102,
+  "requests": 149,
   "hosts": [
     "l1n.mfcdn2.xyz",
     "mangafire.to",
@@ -75,7 +75,9 @@
     "search-tags": "same",
     "search-themes": "same",
     "search": "same",
-    "trending-1": "same"
+    "trending-1": "same",
+    "item-themed": "same",
+    "search-together": "same"
   },
   "asked": {
     "chapters-chosen-language": "2026-12-25T12:28:09.284Z",
@@ -100,7 +102,7 @@
     "item-kept-today": "2026-12-25T12:28:09.284Z",
     "item-strip": "2026-12-25T12:28:09.284Z",
     "item": "2026-12-25T12:28:09.284Z",
-    "latest-1": "2026-12-25T12:28:09.284Z",
+    "latest-1": "2026-12-25T14:13:51.236Z",
     "link-chapter": "2026-12-25T12:28:09.284Z",
     "moved-chapter": "2026-12-25T12:28:09.284Z",
     "moved-own": "2026-12-25T12:28:09.284Z",
@@ -145,7 +147,9 @@
     "search-tags": "2026-12-25T12:28:09.284Z",
     "search-themes": "2026-12-25T12:28:09.284Z",
     "search": "2026-12-25T12:28:09.284Z",
-    "trending-1": "2026-12-25T12:28:09.284Z"
+    "trending-1": "2026-12-25T12:28:09.284Z",
+    "item-themed": "2026-12-25T14:13:51.236Z",
+    "search-together": "2026-12-25T14:13:51.236Z"
   },
   "icon": "same",
   "lists": {

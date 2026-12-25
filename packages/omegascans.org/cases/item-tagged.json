@@ -1,0 +1,10 @@
+{
+  "call": "item",
+  "args": [
+    "a-young-auntie"
+  ],
+  "asks": [
+    "get-api-omegascans-org-series-a-young-auntie-b7451a96"
+  ],
+  "gives": "item-tagged.answer.json"
+}

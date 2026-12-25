@@ -313,12 +313,13 @@ test('a pass is earned in the hidden frame though the site left a service worker
     site.state.checked = site.state.helper = true;
     // The site's page opened as a person opens it, its check passed there: a manifest with no page to earn a pass from.
     const { pages: _pages, ...plain } = checkedManifest();
-    const person = await hostOf(site, base, plain);
+    const reached: string[] = [], person = await hostOf(site, base, plain, reached);
     try {
       // (The check leads on by itself in a moment; the page is then opened again, passed.)
       const opened = () => person.look('https://www.example.org/check', () => new Promise((r) => { setTimeout(r, 1500); }));
       await opened();
       await opened();
+      assert.deepEqual(reached, ['https://www.example.org/check', 'https://www.example.org/check'], 'a page opened to be read counts as one request, whatever it loads');
       assert.ok(site.seen.some((s) => s.path === '/helper.js'), 'the page was passed, and left its service worker');
     } finally { await person.close(); }
     const host = await hostOf(site, base, checkedManifest());
@@ -621,6 +622,25 @@ test('a recording never makes the source\'s own fault a case\'s expected failure
   assert.equal(ownFault({ code: 'changed', message: 'the answer is not JSON', status: 200 }), false, 'a site\'s answer it can\'t read is written');
   assert.equal(ownFault({ code: 'not-found', message: 'the site says it was removed' }), false, 'a code it gave itself, from what the site said, is written');
   assert.equal(ownFault({ code: 'check', message: 'the site answered 403', status: 403 }), false);
+});
+
+test('a request the gate gave up on, slow to come, is no part of what the case asked: the try after it is', async () => {
+  const dir = mkdtempSync(join(tmpdir(), 'sources-recorder-'));
+  try {
+    const ask = { method: 'GET' as const, url: 'https://api.example.org/slow', headers: {} };
+    let release!: () => void;
+    const slow = new Promise<void>((done) => { release = done; });
+    const real = (channel: string) => async () => (channel === 'sources:send' ? (await slow, { status: 200, url: ask.url, headers: { 'content-type': 'application/json' } }) : { bytes: new Uint8Array(Buffer.from('{}')).buffer });
+    const rec = recorder({ mode: 'record', dir, pictures: join(dir, 'pictures'), manifest: pagedManifest(), real });
+    rec.begin();
+    const first = rec.handlers['sources:send']!({} as never, 'paged', ask, 1);
+    await rec.handlers['sources:stop']!({} as never, 1);
+    const second = rec.handlers['sources:send']!({} as never, 'paged', ask, 2);
+    release();
+    await Promise.all([first, second]);
+    await rec.handlers['sources:stop']!({} as never, 2);
+    assert.deepEqual(rec.end().asks, [nameOf(ask)]);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
 });
 
 test('record keeps a case\'s asks in the order the source asked, where a recorded answer comes back before one still out to the site', async () => {

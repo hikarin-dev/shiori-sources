@@ -14,9 +14,9 @@ export const FILTER_ORDER = [
   'rating', 'type', 'category',
   'language', 'original',
   'genre', 'not-genre', 'theme', 'not-theme', 'format', 'not-format', 'warning', 'not-warning', 'any', 'not-all', 'demographic', 'not-demographic', 'exclude',
-  'status', 'year', 'year-to', 'before',
+  'status', 'year', 'year-to', 'after', 'before',
   'chapters', 'chapters-most', 'pages', 'pages-most',
-  'stars', 'hot',
+  'stars', 'favourites', 'hot',
   'collection', 'uploader',
   'only', 'hide',
   'lift',
@@ -38,6 +38,7 @@ export const LISTS_LEFT = {
   own: 'a list of an account\'s own, or that members make',
   other: 'it lists no title whose pages are pictures (people, names of tags, files, novels)',
   chance: 'titles by chance',
+  unnamed: 'covers the site picks itself, under no heading and with no page of their own',
   filter: 'a filter of the source gives the same',
 } as const;
 /** S3.4: this many tags or fewer are options to tick, never typed. */
@@ -51,6 +52,11 @@ export interface OfferedMore {
   unshown?: Record<string, string>;
   /** How many tags the site has, and the address that lists them: for a source whose `exclude` is typed (S3.4). */
   tags?: { count: number; at: string };
+  /**
+   * How many choices the site itself has of each filter that is a list of its words (its genres, its languages): counted where it
+   * shows them all (`at`), with those the source leaves out by name (S3.4).
+   */
+  choices?: Record<string, { count: number; at: string; left?: Record<string, string> }>;
   /** What the site's search box understands beside plain words, as it is typed there: what of the source says it, or `typed`. */
   words?: Left | Record<string, string | Left>;
   /** Languages the site names on a title with no chapter in them to be had: what showed that, and the titles (their refs) it was seen on (S2.5). */
@@ -60,6 +66,25 @@ export interface OfferedMore {
   /** Each way the site's reader shows pages, by its name there: the case of `capture.ts` that shows it. */
   reader?: Record<string, string | Left>;
 }
+
+/** S3.4: the filters whose options are the site's own words. How many it has of them is counted, so that none is missed. */
+const COUNTED = ['type', 'category', 'language', 'original', 'genre', 'theme', 'format', 'warning', 'demographic', 'status'];
+/** An option that is no word of the site's: the control's own "any". */
+const ANY = ['any', 'all'];
+/** S3.4: a filter with fewer of the site's choices than it has, or whose choices nobody counted. */
+export function choicesFault(offered: OfferedMore | undefined, m: Manifest): string | null {
+  for (const f of m.filters ?? []) {
+    if (!COUNTED.includes(f.id) || (f.kind !== 'one' && f.kind !== 'many')) continue;
+    const said = offered?.choices?.[f.id], has = (f.options ?? []).map(idOf).filter((id) => !ANY.includes(id)).length;
+    if (!said || !Number.isInteger(said.count) || !URL.canParse(said.at ?? '')) return `options.json: \`choices\` doesn't say how many the site has of "${f.id}": counted (\`count\`) where it lists them all (\`at\`)`;
+    const left = entries(said.left), bare = left.find(([, reason]) => typeof reason !== 'string' || !reason.trim());
+    if (bare) return `options.json: \`choices\`: "${bare[0]}" of "${f.id}" is left out with no reason`;
+    if (said.count !== has + left.length) return `options.json: \`choices\`: the site has ${said.count} of "${f.id}", and the filter has ${has}${left.length ? `, with ${left.length} left out by name` : ''}: each is an option, or in \`left\` with its reason`;
+  }
+  return null;
+}
+/** A field of a search box that is a number or a day. */
+const MEASURED = /\b(?:pages|favou?rites|follows|rating|stars|score|views|chapters|uploaded|posted|created|updated|date|year)\s*:/i;
 
 const BOTH = ['altTitles', 'description', 'cover', 'people', 'tags', 'category', 'rating', 'original', 'updated', 'direction', 'links', 'related',
   'stats.score', 'stats.votes', 'stats.favourites', 'stats.views'];
@@ -101,8 +126,25 @@ export function listingsFault(offered: OfferedMore | undefined, m: Manifest): st
   if (lost) return `options.json: the site's list "${lost[0]}" ${typeof lost[1] === 'string' ? `is "${lost[1]}", which is no list and no order of the manifest` : 'is left out with no reason'}`;
   const weak = said.find(([, as]) => typeof as !== 'string' && !Object.hasOwn(LISTS_LEFT, String((as as { because?: string }).because)));
   if (weak) return `options.json: the site's list "${weak[0]}" is left out with no \`because\` that holds: ${Object.entries(LISTS_LEFT).map(([id, says]) => `\`${id}\` (${says})`).join(', ')}. One that is none of these is owed`;
+  if (!said.some(([name]) => FRONT.test(name))) return 'options.json: `listings` names nothing of the site\'s front page: each list it shows, as "Front page: Latest", or "Front page" left out with what it holds';
   const unsaid = lists.find((id) => !said.some(([, as]) => as === id));
   return unsaid ? `options.json: the manifest's list "${unsaid}" is none of the site's \`listings\`` : null;
+}
+
+/** A list as `listings` names it that stands on the site's front page. */
+const FRONT = /^front page\b/i;
+/**
+ * S3.1: a front page's list is easily taken for one of the source's by its name alone ("Popular Now" for what's popular today), so
+ * each is held against the page. One that shows a part of a page of its own, in an order of its own, says that page's path
+ * ("Front page: Recommended (/titles/recommended)") and is held against it. `pages`, `live`: as for `unproven`, each page with its address.
+ */
+export function frontUnproven(offered: OfferedMore | undefined, home: string, pages: { name: string; list?: string; address: string }[], live: Record<string, string> | undefined): { fault?: string; none?: string } | null {
+  const front = URL.parse(home), bare = (path: string) => path.replace(/\/$/, '');
+  const faults = entries(offered?.listings).filter(([name, as]) => FRONT.test(name) && typeof as === 'string').map(([name, as]) => {
+    const path = /\((\/[^()]*)\)$/.exec(name)?.[1] ?? front?.pathname ?? '/';
+    return unproven([String(as)], pages.filter((c) => { const at = URL.parse(c.address); return at?.hostname === front?.hostname && !!at && bare(at.pathname + at.search) === bare(path); }), live);
+  }).filter((one) => one !== null);
+  return faults.find((one) => one.fault) ?? faults[0] ?? null;
 }
 
 /** Of a list's first titles, this many are held against the site's page, and this part of them has to agree. */
@@ -148,6 +190,8 @@ export function wordsFault(offered: OfferedMore | undefined, m: Manifest): strin
   if (!said.length || 'left' in (of as object)) return 'options.json has no `words`: what the site\'s search box understands beside plain words (a word left out, a phrase, an uploader, a field by its name), from its help page, or { "left": what was read to know it takes plain words alone }';
   const has = ['typed', ...(m.filters ?? []).map((f) => f.id), ...(['tags', 'people', 'languages'] as const).filter((k) => m.search?.[k]?.length)];
   const lost = said.find(([, as]) => (typeof as === 'string' ? !has.includes(as) : !why(as)));
+  const measured = said.find(([word, as]) => as === 'typed' && MEASURED.test(word));
+  if (measured) return `options.json: \`words\`: "${measured[0]}" has a number or a day a person would choose, and is \`typed\`: each such field is a filter (\`pages\`, \`favourites\`, \`after\`, \`before\`…), or left out with a reason`;
   return lost ? `options.json: \`words\`: "${lost[0]}" ${typeof lost[1] === 'string' ? `is "${lost[1]}", which is no filter of the manifest, nor its \`tags\`, \`people\` or \`languages\`, nor \`typed\`` : 'is left out with no reason'}` : null;
 }
 

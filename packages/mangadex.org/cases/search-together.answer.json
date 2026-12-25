@@ -1,0 +1,4256 @@
+{
+  "items": [
+    {
+      "ref": "6f2d12d1-63a1-48a8-9795-b189eb80cec5",
+      "title": {
+        "en": "Cobra: Over the Rainbow"
+      },
+      "description": {
+        "en": "Deal with the unsolved plot of the resemblance between Dominique and Secret from Space Adventure Cobra."
+      },
+      "cover": "https://uploads.mangadex.org/covers/6f2d12d1-63a1-48a8-9795-b189eb80cec5/70e24e13-6ef0-4a22-9be7-232ee981b16f.png",
+      "people": [
+        {
+          "name": "Terasawa Buichi",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "thriller"
+        },
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "crime"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "military"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "aliens"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "151125",
+          "url": "https://anilist.co/manga/151125"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "hs9nwm8",
+          "url": "https://www.mangaupdates.com/series/hs9nwm8"
+        },
+        {
+          "site": "Original",
+          "url": "https://manga.nicovideo.jp/comic/44748?track=verticalwatch_epinfo1"
+        }
+      ],
+      "related": [
+        {
+          "ref": "5d7ca650-ca88-4588-9898-f5e825cad206",
+          "relation": "prequel"
+        }
+      ]
+    },
+    {
+      "ref": "4809bb6c-1af2-41c5-9291-983027602d7f",
+      "title": {
+        "en": "Shy",
+        "ja": "SHY",
+        "fa": "خجالتی",
+        "ru": "Стесняшка",
+        "es-419": "Tímida",
+        "vi": "SHY",
+        "zh-Hans": "SHY",
+        "fr": "Shy"
+      },
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "シャイ"
+        },
+        {
+          "lang": "fa",
+          "text": "شای"
+        }
+      ],
+      "description": {
+        "en": "In the middle of the 21st century, the world was on the brink of World War III. But superheroes from across the globe appeared and helped bring an era of peace. With the crisis averted, the Heroes returned to their home countries where they now help with domestic matters.\n\nOfficial Twitter\n\nFrom Yen Press:\nEarth was on the brink of a third World War when super-powered individuals came forth from each country around the globe, ending the conflict and ushering in a new era of relative peace. Among those heroes, Japan is represented by a timid young girl known as “Shy.” She may spend more time worrying about her own shortcomings than she does battling villains, but she'll show the world that despite it all she still has the heart of a hero.",
+        "fr": "Au milieu du XXIe siècle, le monde était au bord de la troisième guerre mondiale. Mais des super-héros du monde entier sont apparus et ont contribué à l'avènement d'une ère de paix. La crise ayant été évitée, les Héros sont retournés dans leur pays d'origine où ils apportent désormais leur aide pour les affaires intérieures. C'est l'histoire de la jeune héroïne japonaise nommée « Shy »…\n\nMaison d'édition FR : Kana",
+        "id": "Di pertengahan abad ke-21, dunia berada di ambang Perang Dunia ke III. Tapi pahlawan super dari seluruh dunia muncul dan membantu membawa era perdamaian. Bersamaan menghindari krisis, para Pahlawan kembali ke negara asal mereka di mana mereka sekarang membantu masalah-masalah dalam negerinya. Ini adalah kisah tentang pahlawan muda dari Jepang bernama \"Shy\"…",
+        "ja": "世界各国にヒーローがいる中、日本のヒーローは“恥ずかしがり屋”の少女だった!! 彼女を待ち受けるのは…！？",
+        "pt": "Em meados do século 21, o mundo estava a beira de uma 3ª Guerra Mundial. Mas, ao redor de todo o globo, heróis começaram a aparecer e ajudaram a trazer paz a esta era. Com a crise evitada, os heróis retornaram para seus países de origem, onde eles agora ajudam com assuntos internos. Essa história é sobre a jovem heroína japonesa chamada \"Shy\"…",
+        "ru": "В середине 21-го века мир был на гране третьей мировой войны. Но супер герои, появившиеся по всему миру, помогли принести в мир покой. Разобравшись с этим, герои вернулись в свои страны, где теперь помогают с местными проблемами. Эта же история о японской героини “Стесняшка”…",
+        "th": "ในช่วงกลางศตวรรษที่ 21 โลกได้ตกอยู่ในยุคของสงครามโลกครั้งที่สาม แต่แล้วได้มีฮีโร่ปรากฏตัวขึ้นจากทั่วโลก และช่วยนำพายุคแห่งสันติภาพกลับคืนมา หลังจากวิกฤตได้ผ่านพ้นไป ฮีโร่แต่ละคนได้กลับไปยังประเทศบ้านเกิดของพวกเขา เพื่อช่วยเหลือภัยพิบัติที่เกิดขึ้นในของแต่ละประเทศของตัวเอง …นี่คือเรื่องราวเกี่ยวกับ สาวน้อยฮีโร่ชาวญี่ปุ่น ที่มีนามว่า \"ฌาย\"…",
+        "tr": "21. yüzyılın ortasında, dünya III. Dünya Savaşının eşiğindeydi. Süper kahramanlar dünyanın çeşitli yerlerinde ortaya çıktı ve barış çağını getirmeye yardımcı oldular. Kriz önlendiği için tüm kahramanlar kendi ülkelerine döndü ve iç meselelere yardım etmeye başladılar. Bu \"SHY\" adlı Japon Kadın Kahramanının hikayesi…?\n\nAuthor's Twitter: @bukimi397",
+        "vi": "Vào giữa thế kỷ 21, trong số các anh hùng có mặt khắp nơi trên khắp thế giới xuất hiện một anh hùng siêu xấu hổ đến từ Nhật Bản với biệt danh là \"Shy\".\nCô gánh trên mình trách nhiệm của một anh hùng, mặc dù bản thân rất kém trong việc đối mặt với ánh mắt đến từ mọi người.\nDù gặp biết bao gian khó và khổ đau, nhưng Shy vẫn đứng lên vì những người xung quanh...!\nKhông chỉ dừng ở những cuộc xung đột, SHY còn là câu chuyện về tình người, về sự đồng tâm hiệp lực của các anh hùng để cùng nhau tiến về phía trước!\nCâu chuyện trưởng thành về anh hùng mang tấm lòng nhân ái!",
+        "zh-Hans": "世界各国英雄之中，日本的英雄是一位“怕羞鬼”少女!!在前方等待着她的将会是什么……？!",
+        "es-419": "A mediados del siglo 21, el mundo estaba al borde de la 3ra Guerra Mundial. Sin embargo, alrededor del mundo, héroes comenzaron a aparecer y ayudaron a traer la paz a esta era. Con esa crisis habiendo sido evitada, los héroes regresaron a sus paises de origen donde ahora ayudan con asuntos internos. Esta historia se trata de la joven heroína japonesa llamada \"Shy\"…",
+        "pt-BR": "Em meados do século 21, o mundo estava a beira de uma 3ª Guerra Mundial. Mas, ao redor de todo o globo, heróis começaram a aparecer e ajudaram a trazer paz a esta era. Com a crise evitada, os heróis retornaram para seus países de origem, onde eles agora ajudam com assuntos internos. Essa história é sobre a jovem heroína japonesa chamada “Shy”..."
+      },
+      "cover": "https://uploads.mangadex.org/covers/4809bb6c-1af2-41c5-9291-983027602d7f/15200df6-2032-40da-b5e5-e329b64eea40.jpg",
+      "people": [
+        {
+          "name": "Miki Bukimi",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "ninja"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "superhero"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "vi",
+        "es-419",
+        "en",
+        "ru",
+        "fr",
+        "pt-BR",
+        "id",
+        "th",
+        "tr",
+        "it"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "110909",
+          "url": "https://anilist.co/manga/110909"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "shy",
+          "url": "https://www.anime-planet.com/manga/shy"
+        },
+        {
+          "site": "Kitsu",
+          "id": "55637",
+          "url": "https://kitsu.app/manga/55637"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "5kq6rf7",
+          "url": "https://www.mangaupdates.com/series/5kq6rf7"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/-/en/dp/B084NLJ29B"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-3133742"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/all/569363/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "121197",
+          "url": "https://myanimelist.net/manga/121197"
+        },
+        {
+          "site": "Original",
+          "url": "https://mangacross.jp/comics/shy"
+        },
+        {
+          "site": "Official English",
+          "url": "https://yenpress.com/series/shy"
+        }
+      ]
+    },
+    {
+      "ref": "c79dceb6-9d5b-4d52-9d58-89afde9c264f",
+      "title": {
+        "ja-Latn": "Shounin Yuusha wa Isekai o Gyuujiru!: Saibai Skill de Nandemo Fuyashichaimasu!",
+        "pt-BR": "O Herói Mercador Assume o Controle do Outro Mundo! ~A Habilidade de Cultivo crescerá qualquer coisa!~",
+        "id": "Pahlawan Pedagang Menguasai Dunia Lain! ~ Skill Pengembangan Akan Meningkatkan Apapun! ~",
+        "en": "The Merchant Hero Takes Control of Another World!: The Cultivation Skill Will Increase Anything!",
+        "ja": "商人勇者は異世界を牛耳る！ ～栽培スキルでなんでも増やしちゃいます～",
+        "ko": "상인용사는 이세계를 좌지우지한다! ~재배스킬로 무엇이든 늘려버립니다~",
+        "ru": "Торговец из иного мира ~Я открою свой бизнес в другом мире~"
+      },
+      "description": {
+        "en": "A hero with a production skill?? Akina Shoji, a salary slave, had a dream to open his own business. However, When he almost made his dream come true, He’s been summoned into another world with a “Cultivation” skill…",
+        "ja": "- Light Novel (Japanese):\nBookwalker\neBookJapan\n\n- Webnovel(Japanese)\nncode.syosetu.com",
+        "ru": "Акина Сёдзи, раб наемного труда, мечтал открыть собственный бизнес, но когда он почти осуществил свою мечту, его вызвали в другой мир с навыком «Выращивание» ...",
+        "pt-BR": "Um herói com habilidade de produção??\n\nAkina Shoji, uma escravo assalariado, sonhava em abrir seu próprio negócio. No entanto, quando ele quase realizou seu sonho, ele foi invocado para outro mundo com uma habilidade chamada de \"Cultivo\"..."
+      },
+      "cover": "https://uploads.mangadex.org/covers/c79dceb6-9d5b-4d52-9d58-89afde9c264f/071531d2-4f0f-407d-8684-05c37720968d.jpg",
+      "people": [
+        {
+          "name": "Juuichiya Sui (十一屋翠)",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Sagami Akira",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "survival"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "theme",
+          "name": "harem"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "es-419",
+        "en",
+        "pt-BR",
+        "ru",
+        "fr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "110996",
+          "url": "https://anilist.co/manga/110996"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "shounin-yuusha-wa-isekai-wo-gyuujiru-saibai-skill-de-nandemo-fuyashi-chaimasu",
+          "url": "https://www.anime-planet.com/manga/shounin-yuusha-wa-isekai-wo-gyuujiru-saibai-skill-de-nandemo-fuyashi-chaimasu"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54834",
+          "url": "https://kitsu.app/manga/54834"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "tc2xd9s",
+          "url": "https://www.mangaupdates.com/series/tc2xd9s"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "120132",
+          "url": "https://myanimelist.net/manga/120132"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic.mag-garden.co.jp/shonin/"
+        }
+      ]
+    },
+    {
+      "ref": "5ed2558b-66e8-4413-aff8-0ff317f9f1d0",
+      "title": {
+        "en": "I Am the Sorcerer King",
+        "ko": "나는 마도왕이다",
+        "ja-Latn": "Ore wa Daimadoushi da!",
+        "ru": "Я Король-Волшебник",
+        "ja": "俺は大魔導士だ！",
+        "ko-Latn": "Naneun Madowangida",
+        "fr": "Le Roi des Sorciers"
+      },
+      "description": {
+        "en": "Sunghoon Lee is nothing but a victim of a changing world, a powerless man in a land infested with beasts and magic. Monsters from another world invaded earth, and they brought with them a sickness that pushes Sunghoon’s mother into an endless sleep. To pay off her medical bills, he braved a dangerous job as bait used by powerful superhumans called Awakeners to hunt monsters. But when he found himself at death’s door, the image of his past life flashes through his mind. There, he found his truth: he is the reincarnation of the Sorcerer King!\n\n- Original Webtoon <Webtoon kakao>\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Russian Translation",
+        "fr": "La planète a été envahie par des monstres, que seuls les sorciers peuvent chasser. Notre héros, simple humain, n'a pas vraiment d'autre choix que de jouer le rôle d’appât dans les chasses s’il veut un salaire décent. Mais un jour, blessé par une de ces créatures et sur le point de mourir, il se rappelle sa vie antérieure… en tant que roi des sorciers, rien que ça ! Armé de ses souvenirs et de ses nouveaux pouvoirs, sa vie devrait vite devenir intéressante.\n\n- Original Webtoon <Webtoon kakao>\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Russian Translation",
+        "ja": "10年前、次元が拗れてモンスターが溢れ出た。 同時に生まれたモンスター覚醒者たちは→モンスターを捕まえて大活躍をする。 「吉澤覚」は月に4回、お母さんの病院代を工面するために 覚醒者のハンティングを手伝って、 後処理をする危険千万の「ポーター」として活動をする。 そんな中でモンスターに大きな怪我を負ってから前世の記憶が戻ってくる… ”ん？俺死んだのか？” ”俺は前世に大魔導士のクラトゥラスだったじゃん！！” 前世の記憶を持った「吉澤覚」のパワハラ魔法が始まる！\n\n- Original Webtoon <Webtoon kakao>\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Russian Translation",
+        "ko": "10년 전, 차원이 비틀리며 몬스터가 쏟아져 나왔다.\n동시에 생겨난 초능력 각성자들이 몬스터를 잡으며 대세가 되는데...\n\n성훈은 한 달에 네 번, 어머니의 병원비를 마련하기 위해\n각성자의 사냥을 돕고, 뒤처리하는 위험천만한 '짐꾼'으로 활동한다.\n\n그러던 중 몬스터에게 큰 부상을 입고 전생을 기억하게 되는데...\n\n\"어라, 나 죽었나?\"\n\n\"나 전생에 대마도사 크라투라스였잖아!!!\"\n\n전생의 기억을 가진 성훈의 갑질 마법이 시작된다!!\n\n판타지 화제작 데카스펠 작가님의 <나는 마도왕이다> 본격 웹툰화!\n세계를 휩쓰는 마도왕의 마법을 웹툰으로 만나 보세요!\n\n- Original Webtoon <Webtoon kakao>\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Russian Translation",
+        "ru": "10 лет назад орда монстров из разлома в пространстве и времени начала атаковать человечество. В то же время люди начали пробуждать силу и охотиться на монстров за славой и деньгами. Санхун, нуждающийся в деньгах из-за болезни своей матери, берёт опасную работу, помогая охотиться на этих монстров четыре раза в месяц в качестве приманки. Но однажды, оказавшись тяжело раненным, он вспомнит свою прошлую жизнь.\n«Я что, только что умер? Погоди-ка, я был королём-волшебником Кратра в прошлой жизни?!»\n\n- Original Webtoon <Webtoon kakao>\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Russian Translation",
+        "pt-BR": "10 anos atrás, a horda de monstros da fenda formada da distorção do tempo e espaço iniciaram um ataque contra a humanidade. Ao mesmo tempo que, as pessoas começaram a despertar poderes e iniciaram uma caçada aos monstros em busca de fama e dinheiro. Lee SungHoon, à procura de dinheiro devido à doença de sua mãe, arruma um trabalho altamente perigoso, ajudando na caçada desses monstros bancando a isca para os caçadores, fazendo isso quatro vezes no mês. Mas, um dia, ele é gravemente ferido por um monstro e relembra de sua vida passada como o Rei dos Feiticeiros. \"Hã? Eu acabei de morrer? Espera aí, eu era O Rei dos Feiticeiros Kuratauras na minha vida passada?\" Com as memórias de sua vida anterior, o espetáculo do poder mágico esmagador de SungHoon se inicia.\n\n- Original Webtoon <Webtoon kakao>\n\n- Official Japanese Translation\n\n- Official French Translation\n\n- Official Russian Translation"
+      },
+      "cover": "https://uploads.mangadex.org/covers/5ed2558b-66e8-4413-aff8-0ff317f9f1d0/a7adcfdc-a374-4b96-baf0-fee44ba5121b.jpg",
+      "people": [
+        {
+          "name": "데카스펠",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "MIRO",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "theme",
+          "name": "martial arts"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ko",
+      "languages": [
+        "tr",
+        "uk",
+        "ru",
+        "es-419",
+        "it",
+        "id",
+        "en",
+        "pt-BR",
+        "th",
+        "fr",
+        "pl"
+      ],
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "110042",
+          "url": "https://anilist.co/manga/110042"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "i-am-the-sorcerer-king",
+          "url": "https://www.anime-planet.com/manga/i-am-the-sorcerer-king"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54762",
+          "url": "https://kitsu.app/manga/54762"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "krlvrzv",
+          "url": "https://www.mangaupdates.com/series/krlvrzv"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "148040",
+          "url": "https://myanimelist.net/manga/148040"
+        },
+        {
+          "site": "Original",
+          "url": "https://page.kakao.com/content/52902073"
+        }
+      ]
+    },
+    {
+      "ref": "757ffc27-5baf-40c3-9bad-3a1859837936",
+      "title": {
+        "zh-Latn": "Wǔliùqī: Hēibái Shuānglóng",
+        "en": "Scissor Seven: Black and White Twin Dragons",
+        "zh-Hans": "伍六七：黑白双龙"
+      },
+      "description": {
+        "en": "Mo Lang, a bad boy, and Bai Qi, his genius friend, lived a quiet life in a village in the distant country of Niuzhan. Until one day, a mysterious assassin from the country of Xuanwu appears, who completely subverts their lives, forcing the two youngsters to embark on an adventure that will change the world. The manhua is a prequel to the animated series Scissor Seven, chronicling events from before the original series."
+      },
+      "cover": "https://uploads.mangadex.org/covers/757ffc27-5baf-40c3-9bad-3a1859837936/a9d78870-d9c6-4653-a772-4201b3809fa2.jpg",
+      "people": [
+        {
+          "name": "He Xiaofeng",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Atom Cat",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhua",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "zh-Hans",
+      "languages": [
+        "es-419",
+        "en",
+        "pt-BR"
+      ],
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "168974",
+          "url": "https://anilist.co/manga/168974"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "wu-liu-qi-heibai-shuanglong",
+          "url": "https://www.anime-planet.com/manga/wu-liu-qi-heibai-shuanglong"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "1pvts6s",
+          "url": "https://www.mangaupdates.com/series/1pvts6s"
+        },
+        {
+          "site": "Original",
+          "url": "https://ac.qq.com/Comic/ComicInfo/id/645489"
+        }
+      ],
+      "related": [
+        {
+          "ref": "19e34436-8291-470e-a117-04c40fc4fee5",
+          "relation": "sequel"
+        },
+        {
+          "ref": "6956a173-238c-478b-998e-bb1bd69ca892",
+          "relation": "sequel"
+        },
+        {
+          "ref": "73703e17-79cb-4557-a33b-ec688d47d86d",
+          "relation": "sequel"
+        },
+        {
+          "ref": "8e7a7da7-2744-4876-8adb-9aa3af055a1b",
+          "relation": "sequel"
+        },
+        {
+          "ref": "cdfaf17e-34a4-476d-9150-46102910cc8b",
+          "relation": "sequel"
+        },
+        {
+          "ref": "da5c7cd3-43b4-4302-9615-1bd599944318",
+          "relation": "other"
+        },
+        {
+          "ref": "e9bffb52-52b6-47ea-9fa1-1e444c26201b",
+          "relation": "sequel"
+        }
+      ]
+    },
+    {
+      "ref": "690832ed-f81b-49b1-b461-6e4f6a274f41",
+      "title": {
+        "ja-Latn": "MoMo: the blood taker",
+        "ja": "MoMo -the blood taker-",
+        "ru": "МОМО: Кровопийца",
+        "vi": "Momo : Kẻ Hút Máu",
+        "en": "MoMo: the blood taker"
+      },
+      "description": {
+        "en": "In Tokyo, suspicious cases are occurring where the victims have all of their blood drained from them.\nMikogami Keiji, a detective who also wants revenge for his lover, killed 10 years ago, pursues the culprit, the “Man with two faces”.\nWhat is the identity of the silver-haired girl who observes him…?\n\nAssistant: Hoshikawa Danpa",
+        "ru": "В Токио происходит ряд странных убийств, когда у всех жертв проподает вся кровь.\nМикогами Кейджи, детектив, который хочет отомстить за свою возлюбленную, убитую\n10 лет назад, преследует преступника, именуемого «Человек с двумя лицами».\nКакова же личность седовласой девушки, которая наблюдает за ним?..\n\nLinks:\n- Author's Twitter",
+        "vi": "Ở Tokyo, nhiều vụ án mạng kì lạ với nạn nhân bị rút hết máu liên tục diễn ra. Mikogami Keiji, một thám tử vì muốn trả thù cho ngưòi yêu là nạn nhân trong vụ án 10 năm trước đang trên đường truy tìm hung thủ - Lưỡng Diện Nhân. Còn nhân tướng cô gái tóc bạc quan sát anh ấy là ai?\nMột tác phẩm mới đến từ tác giả của Boku Girl."
+      },
+      "cover": "https://uploads.mangadex.org/covers/690832ed-f81b-49b1-b461-6e4f6a274f41/b2080f7c-342f-429c-876a-da2aa031f4b9.jpg",
+      "people": [
+        {
+          "name": "Sugito Akira",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "thriller"
+        },
+        {
+          "kind": "theme",
+          "name": "loli"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "horror"
+        },
+        {
+          "kind": "theme",
+          "name": "vampires"
+        },
+        {
+          "kind": "theme",
+          "name": "police"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "id",
+        "ru",
+        "fr",
+        "vi",
+        "es-419",
+        "pt-BR"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "107481",
+          "url": "https://anilist.co/manga/107481"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "momo-the-blood-taker",
+          "url": "https://www.anime-planet.com/manga/momo-the-blood-taker"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54679",
+          "url": "https://kitsu.app/manga/54679"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "obyjoyt",
+          "url": "https://www.mangaupdates.com/series/obyjoyt"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "118494",
+          "url": "https://myanimelist.net/manga/118494"
+        },
+        {
+          "site": "Original",
+          "url": "https://tonarinoyj.jp/episode/10834108156643830943"
+        }
+      ]
+    },
+    {
+      "ref": "2750ed89-ea66-4c0c-ab05-7417a9e0de3e",
+      "title": {
+        "ja-Latn": "Hametsu no Oukoku",
+        "ja": "はめつのおうこく",
+        "en": "The Kingdoms of Ruin",
+        "ko": "파멸의 왕국",
+        "pt-BR": "Os Reinos da Ruína",
+        "ru": "Королевство руин",
+        "vi": "Đế chế diệt vong"
+      },
+      "altTitles": [
+        {
+          "lang": "ru",
+          "text": "Разрушенные Королевства"
+        }
+      ],
+      "description": {
+        "en": "Due to the Gear Expansion, witches who had been friends with the people become unnecessary. Humans, who were afraid of unscientific power, begin a witch hunt... And a human boy who has his beloved witch killed becomes the \"Wizard of Vengeance.\"",
+        "ja": "最愛を失ったものは、何よりも無情。 超産業革命で発展した世界。非科学的な力を排除する人間たちに、愛する魔女の師匠を殺された人間の少年は、“復讐の魔法使い”となる。",
+        "pt-BR": "Devido à Expansão da Tecnologia, as bruxas que eram amigas do povo se tornaram desnecessárias. Humanos, que temiam o poder não científico, começam uma caça às bruxas… E um menino humano que teve sua amada bruxa morta, se torna o “Mago da Vingança”."
+      },
+      "cover": "https://uploads.mangadex.org/covers/2750ed89-ea66-4c0c-ab05-7417a9e0de3e/46978fc5-05ff-4675-a644-772a64fae75a.jpg",
+      "people": [
+        {
+          "name": "yoruhashi",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "post-apocalyptic"
+        },
+        {
+          "kind": "tag",
+          "name": "sexual violence"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "theme",
+          "name": "military"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "pt-BR",
+        "es-419",
+        "ru",
+        "id",
+        "it",
+        "es"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "112203",
+          "url": "https://anilist.co/manga/112203"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "the-kingdoms-of-ruin",
+          "url": "https://www.anime-planet.com/manga/the-kingdoms-of-ruin"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/222951",
+          "url": "https://bookwalker.jp/series/222951"
+        },
+        {
+          "site": "Kitsu",
+          "id": "56310",
+          "url": "https://kitsu.app/manga/56310"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "dnm9mw2",
+          "url": "https://www.mangaupdates.com/series/dnm9mw2"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B08FZNDH5F"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2404464"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/561104/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "120485",
+          "url": "https://myanimelist.net/manga/120485"
+        },
+        {
+          "site": "Original",
+          "url": "https://magcomi.com/episode/10834108156766291268"
+        },
+        {
+          "site": "Official English",
+          "url": "https://sevenseasentertainment.com/series/the-kingdoms-of-ruin/"
+        }
+      ],
+      "related": [
+        {
+          "ref": "4b1d628d-ed91-486a-b5fa-0bed5b01030c",
+          "relation": "prequel"
+        }
+      ]
+    },
+    {
+      "ref": "946974e8-42c7-4041-be19-dd69a02946c4",
+      "title": {
+        "ja-Latn": "Gashi Tensei ~Dorei Shounen wa Mamono o Kuratte Kakusei su!~",
+        "ja": "餓死転生 ～奴隷少年は魔物を喰らって覚醒す！",
+        "en": "Starvation Reincarnation: The Slave Boy Awakens by Devouring Monsters!"
+      },
+      "description": {
+        "en": "A certain young man was reincarnated as a young boy Leirus, as he is destined to defeat the demon king as the hero…. or not. Rather, he is put to work as a slave, waiting for death to take him from this world. Leirus who turned 15 was attacked by a chimera while being transported to a mine, and managed to escape through the confusion. However, without food, he was on the verge of starving to death, when he is suddenly brought back to life by a kind hearted girl Corona, the daughter of a dining hall. Leirus who manages to scrape by becomes an adventurer and finally experiences the kindness of people. However, the place he finds doesn't last for long-\nThe chimera's shadow once again looms over him. In order to repay everyone who has helped him, Leirus has to stand up against his old foe!\n\nPart 1 has ended at 3 volumes, part 2 is a continuation with a new artist.\nhttps://to-corona-ex.com/comics/46597799591978",
+        "ja": "とある青年が、少年レウルスとして転生したのは、勇者として魔王を倒す……ではなく、奴隷として働かされ、ただ死を待つだけの絶望的な世界だった。15歳になったレウルスは、鉱山に連行される途中、キマイラによる襲撃に遭い、その混乱に乗じて逃亡に成功する。しかし、極度の空腹から餓死寸前のところを、心優しい食堂の少女コロナによって食事を恵まれ助けられる。何とか、生き伸びたレウルスは冒険者となり、ようやく人々の優しさに触れられ、生きる場所を手に入れていくが、それもつかの間――キマイラの影が再び忍び寄っていた……。\n命を助けてくれた仲間への恩義に報いるため、レウルスはかつての敵に立ち上がる！"
+      },
+      "cover": "https://uploads.mangadex.org/covers/946974e8-42c7-4041-be19-dd69a02946c4/3d810082-fbbd-42a8-a0a9-7d42578ca608.jpg",
+      "people": [
+        {
+          "name": "Kazuya Ikesaki",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Asahi Ryuu",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "survival"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "vampires"
+        },
+        {
+          "kind": "theme",
+          "name": "monster girls"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "es-419"
+      ],
+      "links": [
+        {
+          "site": "MangaUpdates",
+          "id": "qr7b8oy",
+          "url": "https://www.mangaupdates.com/series/qr7b8oy"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "188063",
+          "url": "https://myanimelist.net/manga/188063"
+        },
+        {
+          "site": "Original",
+          "url": "https://to-corona-ex.com/comics/20000000040396"
+        }
+      ],
+      "related": [
+        {
+          "ref": "3ef17ac0-f2f8-45d8-bd09-273b5c44e258",
+          "relation": "sequel"
+        }
+      ]
+    },
+    {
+      "ref": "d5058c5d-f5d3-488d-8cf1-2702b2b807d9",
+      "title": {
+        "en": "Hidan no Aria - G no Ketsuzoku",
+        "ja": "緋弾のアリア Gの血族"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Aria the Scarlet Ammo: Collateral Bros"
+        }
+      ],
+      "description": {
+        "ja": "チーム・バスカービルのアリアたちメンバーは、襲撃を受け壊滅させられてしまう…。その襲撃犯の正体はキンジを「お兄ちゃん」と呼ぶ、ジーフォースを名乗る少女だった！ 「お兄ちゃんに近づく女は——全殺しだよ」"
+      },
+      "cover": "https://uploads.mangadex.org/covers/d5058c5d-f5d3-488d-8cf1-2702b2b807d9/c5d9d25d-d3fb-483d-bb1e-5cd4e2d4b135.jpg",
+      "people": [
+        {
+          "name": "Akamatsu Chuugaku",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Koyoka Yoshino",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "harem"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "demographic",
+          "name": "shoujo"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "pt-BR",
+        "fr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "117737",
+          "url": "https://anilist.co/manga/117737"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "aria-the-scarlet-ammo-g-no-ketsuzoku",
+          "url": "https://www.anime-planet.com/manga/aria-the-scarlet-ammo-g-no-ketsuzoku"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/153772",
+          "url": "https://bookwalker.jp/series/153772"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B08KBSHNS4"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/117379"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "195702",
+          "url": "https://myanimelist.net/manga/195702"
+        }
+      ],
+      "related": [
+        {
+          "ref": "6049eb30-f779-4f13-939c-c8a0206ffff5",
+          "relation": "prequel"
+        }
+      ]
+    },
+    {
+      "ref": "9f2a7896-36b2-4ed9-bb4e-e4b448d91522",
+      "title": {
+        "ja-Latn": "Shindou Yuusha to Maid Onee-san",
+        "ja": "神童勇者とメイドおねえさん",
+        "en": "The Child Prodigy Hero and Older Sister Maids",
+        "tr": "Dahi Kahraman ve Hizmetçileri",
+        "ru": "Герой-вундеркинд и горничная-сестра",
+        "th": "หนุ่มน้อยผู้กล้ากับบรรดาพี่สาวเมด",
+        "zh-Hans": "神童勇者的女仆都是漂亮大姐姐!",
+        "zh-Hant": "神童勇者的女僕都是漂亮大姐姐!"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Genius Hero and Maid Sister"
+        }
+      ],
+      "description": {
+        "en": "After defeating the Demon King and saving the world, Shion was exiled to the border. Here, the strongest Hero enjoyed his slow life with 4 capable onee-san maids.",
+        "ja": "かつて神童と謳われた勇者シオン。世界を救い、けれど世界に忌み嫌われた少年は、辺境で孤独な隠遁生活を強いられる。ところがある頃から４人のメイドおねえさんが一緒に住むようになり、シオンの生活は一変し――。",
+        "tr": "İblis kralı yenip dünyayı kurtardıktan sonra Shion, sınıra sürgün edilmişti. Burada, en güçlü kahraman, 4 yetenekli hizmetçi onee-san ile monoton hayatının keyfini çıkarıyordu."
+      },
+      "cover": "https://uploads.mangadex.org/covers/9f2a7896-36b2-4ed9-bb4e-e4b448d91522/d14f39ab-d835-44ec-b10b-2d70b4fe627d.jpg",
+      "people": [
+        {
+          "name": "Nozomi Kouta",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Uesugi Kyoushirou",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "harem"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "monster girls"
+        },
+        {
+          "kind": "theme",
+          "name": "shota"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "erotica",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "pt-BR",
+        "en",
+        "vi",
+        "id",
+        "es-419"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "116541",
+          "url": "https://anilist.co/manga/116541"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "shindou-yuusha-to-maid-onee-san",
+          "url": "https://www.anime-planet.com/manga/shindou-yuusha-to-maid-onee-san"
+        },
+        {
+          "site": "Kitsu",
+          "id": "56990",
+          "url": "https://kitsu.app/manga/56990"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "zhg00ch",
+          "url": "https://www.mangaupdates.com/series/zhg00ch"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B08W4TB7T6"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/593689"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "123407",
+          "url": "https://myanimelist.net/manga/123407"
+        },
+        {
+          "site": "Original",
+          "url": "https://manga.nicovideo.jp/comic/45276"
+        }
+      ]
+    },
+    {
+      "ref": "0d242cf4-eead-4a74-87c9-5805a42a2303",
+      "title": {
+        "ja-Latn": "Tenohira Sousei-ki",
+        "en": "Genesis in Our Hands",
+        "ja": "てのひら創世記",
+        "ru": "Бытие в наших руках"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Tenohira Souseiki"
+        }
+      ],
+      "description": {
+        "en": "My name is Suzaki Aiichirou, a lone wolf and I live to fight! However, one day an annoying girl came to my house and challenged me to a duel… and since that day on my life has completely changed. This is a story about the birth of a brand-new world.\n\nNotes:\n- The chapter number resets with each volume.",
+        "ru": "Меня зовут Сузаки Айичиро, одинокий волк, и я живу, чтобы сражаться! Однако однажды ко мне домой пришла надоедливая девчонка и вызвала меня на дуэль... и с того дня моя жизнь полностью изменилась. Это история о рождении совершенно нового мира.",
+        "es-419": "Soy Suzaki Aiichirou, un lobo solitario. Mi vida es, todos los dias, peleas y riñas. Sin embargo, un día todo se acabó… \"uwaaa~!!!\" Un bebé misterioso apareció de repente en mi casa. Además, una molestosa espadachín se mudo a mi casa. Y así comienzan mis nuevos días. Un encuentro comenzó, uno que creará un nuevo mundo. Una pequeña historia, tuya y mia, sobre el nacimiento de un nuevo mundo.\n\nLinks:\n- Author's Twitter"
+      },
+      "cover": "https://uploads.mangadex.org/covers/0d242cf4-eead-4a74-87c9-5805a42a2303/9104b413-1c49-41b9-b8ca-4552ab54c080.jpg",
+      "people": [
+        {
+          "name": "Ogawa Maiko (小川麻衣子)",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "martial arts"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "es-419",
+        "en",
+        "ru"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "114094",
+          "url": "https://anilist.co/manga/114094"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "tenohira-sousei-ki",
+          "url": "https://www.anime-planet.com/manga/tenohira-sousei-ki"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "cws8km5",
+          "url": "https://www.mangaupdates.com/series/cws8km5"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "127547",
+          "url": "https://myanimelist.net/manga/127547"
+        }
+      ]
+    },
+    {
+      "ref": "259dfd8a-f06a-4825-8fa6-a2dcd7274230",
+      "title": {
+        "ja-Latn": "Yofukashi no Uta",
+        "ja": "よふかしのうた",
+        "en": "Call of the Night",
+        "ru": "Песня ночных бродяг",
+        "uk": "Поклик Ночі",
+        "hi": "रात को कल",
+        "id": "Senandung Tengah Malam",
+        "zh-Hans": "夜曲",
+        "zh-Hant": "徹夜之歌",
+        "es-419": "Llamado de la noche",
+        "th": "เพลงรักมนุษย์ค้างคาว",
+        "ko": "철야의 노래",
+        "ko-Latn": "Cheol-yaui Nolae",
+        "ar": "نداء الليل",
+        "fa": "ندای شب",
+        "pl": "Zew nocy",
+        "pt": "O Canto da Noite",
+        "es": "El Canto de la Noche",
+        "fr": "Chanson des Marcheurs Nocturnes",
+        "zh-Latn": "Yèqǔ",
+        "vi": "Khúc ca của kẻ dạo đêm",
+        "tr": "Gecenin Çağrısı",
+        "pt-BR": "Canções Da Noite",
+        "ka": "ღამის ძახილი"
+      },
+      "altTitles": [
+        {
+          "lang": "ru",
+          "text": "Песнь ночных сов"
+        },
+        {
+          "lang": "fr",
+          "text": "Appel de La Nuit"
+        },
+        {
+          "lang": "zh-Latn",
+          "text": "Chèyè Zhī Gē"
+        },
+        {
+          "lang": "vi",
+          "text": "Khúc ca của kẻ ngụy thư"
+        },
+        {
+          "lang": "vi",
+          "text": "Tiếng Gọi Của Màn Đêm"
+        },
+        {
+          "lang": "ru",
+          "text": "Зов ночи"
+        }
+      ],
+      "description": {
+        "en": "Unable to sleep or find true satisfaction in his daily life, Kou Yamori begins wandering the night streets. One night he encounters Nazuna,\na strange girl who offers to help soothe his insomnia by sleeping beside him, but it is not merely a one-way exchange…\n\n- Won the 68th Shogakukan Manga Award for Shonen in 2023, which it shared alongside Blue Orchestra",
+        "fr": "Incapable de trouver le sommeil ni d'être pleinement satisfait de son quotidien‚ Yamori Kou commence à errer de nuit dans les rues. Il fait la rencontre d'une étrange fille qui l'aidera à calmer ses insomnies en dormant à ses côtés‚ mais ce ne sera pas un simple échange unilatéral…\n\nMaison d'édition FR : Kurokawa",
+        "ja": "恋と青春は、夜に生まれる＿＿さあ、たのしい夜ふかしの時間だ！不眠が続く中２・夜守コウは、初めて一人外に出た夜、美しい吸血鬼・七草ナズナと出会う。「今日に満足できるまで、夜ふかししてみろよ。少年」彼女との二人きりの夜ふかしがコウの運命を大きく変えていく＿＿「これは、僕が、七草ナズナに恋をするための物語だ」眠れない夜を過ごす全ての人へ贈る＿＿真夜中のボーイ・ミーツ・ガール！連載開始から超絶大反響！！ふたり たのし よふかし ラブストーリー開幕！！",
+        "ru": "Не в состоянии заснуть или найти что-то позитивное в своей жизни, Ямори Кой начинает бродить по ночному городу, где он встречает странную девушку, которая предлагает ему свою помощь в борьбе с бессонницей путем сна рядом с ним.",
+        "uk": "Позбавлений можливості спати, не задоволений своїм повсякденним життям, Ко Яморі перестає ходити до школи та береться поночі блукати вулицями. Там він зустрічає дівчину, на ім’я Надзуна Нанакуса, котра надає життю Ко нову сутність; укусом у шию і наступним перетворенням його на вампіра.",
+        "es-419": "Incapaz de dormir o encontrar satisfacción en su vida diaria, Yamori Kou comienza a explorar la ciudad por la noche, donde conoce a una extraña chica que le ofrece ayudarle con su insomnio durmiendo a su lado."
+      },
+      "cover": "https://uploads.mangadex.org/covers/259dfd8a-f06a-4825-8fa6-a2dcd7274230/dabbfe60-f028-4dc7-9ccb-c38da7393d2f.jpg",
+      "people": [
+        {
+          "name": "Kotoyama",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "vampires"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "es-419",
+        "fr",
+        "pt-BR",
+        "ru",
+        "hu",
+        "tr",
+        "vi",
+        "uk",
+        "it",
+        "id",
+        "pl",
+        "sv",
+        "my",
+        "es"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "111233",
+          "url": "https://anilist.co/manga/111233"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "yofukashi-no-uta",
+          "url": "https://www.anime-planet.com/manga/yofukashi-no-uta"
+        },
+        {
+          "site": "Kitsu",
+          "id": "55099",
+          "url": "https://kitsu.app/manga/55099"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "qgme8cg",
+          "url": "https://www.mangaupdates.com/series/qgme8cg"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B084YYCRCH"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2665938"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/566463/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "121480",
+          "url": "https://myanimelist.net/manga/121480"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.sunday-webry.com/episode/3269754496548997902"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.viz.com/vizmanga/chapters/call-of-the-night"
+        }
+      ],
+      "related": [
+        {
+          "ref": "326be699-c9b8-41a5-b990-369f60256d15",
+          "relation": "sequel"
+        },
+        {
+          "ref": "f48bbb5f-8a23-4dea-8177-eb2dbbcbf4fa",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "7e538d58-7927-41fa-af10-9b13a743977b",
+      "title": {
+        "ja-Latn": "Dai Kyochuu Rettou",
+        "ja": "大巨蟲列島",
+        "en": "Giant Insect Archipelago",
+        "vi": "Siêu Đảo Côn Trùng"
+      },
+      "description": {
+        "en": "Mutsumi and the others, having escaped to Tatsuno-Kamishima, are cornered by the dragonflies dominating the skies! A new chapter begins as new giant insects—beetles, mosquitoes, and more—appear!!",
+        "ja": "辰野神島へと脱出した睦美たちは天空を制圧するトンボに追いつめられる! カブトムシ、蚊など新たな巨蟲が出現する新章開幕!!",
+        "vi": "Mutsumi và những người bạn của cô đã thành công đến được đảo Tatsuno Oshima, nơi mà người dân vẫn đang vui vẻ tổ chức lễ hội... Và rồi đúng như những gì Mutsumi đã đoán trước những con côn trùng khổng lồ đã bắt đầu âm thầm tấn công người dân. Để tránh thảm kịch như các hòn đảo trước thì Mutsumi và các bạn của cô sẽ làm gì đây?"
+      },
+      "cover": "https://uploads.mangadex.org/covers/7e538d58-7927-41fa-af10-9b13a743977b/e745864b-b8d0-4f96-878f-54757d1ee26e.jpg",
+      "people": [
+        {
+          "name": "Fujimi Yasutaka",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Hirose Shuu",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "animals"
+        },
+        {
+          "kind": "theme",
+          "name": "survival"
+        },
+        {
+          "kind": "tag",
+          "name": "sexual violence"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "horror"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "erotica",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "zh-Hant",
+        "vi",
+        "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "110063",
+          "url": "https://anilist.co/manga/110063"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "dai-kyochuu-rettou",
+          "url": "https://www.anime-planet.com/manga/dai-kyochuu-rettou"
+        },
+        {
+          "site": "Kitsu",
+          "id": "55531",
+          "url": "https://kitsu.app/manga/55531"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "56h8kpm",
+          "url": "https://www.mangaupdates.com/series/56h8kpm"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "121730",
+          "url": "https://myanimelist.net/manga/121730"
+        }
+      ],
+      "related": [
+        {
+          "ref": "514693dd-a14d-4ecb-a22c-0132aaa8462d",
+          "relation": "prequel"
+        },
+        {
+          "ref": "99dde7cc-a349-4609-9a42-7a78af61fc62",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "5236d904-dc65-40e1-8fc7-36ca21f0a9dd",
+      "title": {
+        "en": "平成シン怪譚 ウシノクビ",
+        "ja-Latn": "Heisei Shinkaitan Ushi no Kubi"
+      },
+      "description": {
+        "en": "Rumors, mysterious tales, urban legends.\nBorn and nurtured in the fertile ground of human curiosity and fear, they are now under strict control as the Heisei era has become a thing of the past."
+      },
+      "cover": "https://uploads.mangadex.org/covers/5236d904-dc65-40e1-8fc7-36ca21f0a9dd/ffb322f3-a12f-487d-b9af-9eb211f91376.png",
+      "people": [
+        {
+          "name": "tomomi",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "thriller"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "theme",
+          "name": "ghosts"
+        },
+        {
+          "kind": "genre",
+          "name": "horror"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "id"
+      ],
+      "links": [
+        {
+          "site": "MyAnimeList",
+          "id": "180646",
+          "url": "https://myanimelist.net/manga/180646"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/detail/KC_005253_S/episodes/KC_0052530000100011_E?episodeType=first"
+        }
+      ]
+    },
+    {
+      "ref": "84a16155-afda-47d5-9aec-606e46307231",
+      "title": {
+        "ja-Latn": "Zennin Ossan, Umarekawattara SSS Rank Jinsei ga Kakutei Shita",
+        "ja": "善人おっさん、生まれ変わったらSSSランク人生が確定した",
+        "en": "Your SSS-Rank Afterlife is Confirmed, Virtuous Old Man",
+        "ko": "착한 아재, 다시 태어나니 SSS랭크 인생이 확정됐다",
+        "tr": "Erdemli Orta Yaşlı Bir Adam Olarak Yeni Hayatımın SSS Rütbesi Olduğu Onaylandı"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "As a Virtuous Middle-Aged Man, My New Life was Confirmed to Be SSS Rank"
+        }
+      ],
+      "description": {
+        "en": "The virtuous will definitely be rewarded! This world judges the deeds and good karma of your previous life, and grants you a rank when you are reborn. The benevolent man, even surprising the gods through this, decides to be reborn as the son Alexander of a noble family in the same world as his past life, and thus starts his SSS-Rank life! Follow Alec's journey as he lives his life as a SSS Rank!!",
+        "ja": "この世界は因果応報、前世の行いで生まれ変わった時のランクが決まる。神すら驚く善人だった男は、前世の記憶と知恵、そして史上最強レベルの魔力を持って生まれ変わった。可愛い許嫁のアンジェや美少女皇帝のエリザなどに囲まれた、SSSランクの人生がスタートする！",
+        "tr": "Erdemli olanlar kesinlikle ödüllendirilecektir! Bu dünya önceki yaşamınızdaki eylemleri ve iyi karmayı değerlendirir ve yeniden doğduğunuzda size bir rütbe verir. Bu sayede tanrıları bile şaşırtan yardımsever adam, geçmiş yaşamıyla aynı dünyada soylu bir ailenin oğlu Alexander olarak yeniden doğmaya karar verir ve böylece SSS-Rütbesi yaşamına başlar! Hayatını bir SSS Rütbesi olarak yaşayan Alex'in yolculuğunu takip edin!!!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/84a16155-afda-47d5-9aec-606e46307231/beb18a94-766a-4b2d-b1c5-e72d645f5060.jpg",
+      "people": [
+        {
+          "name": "Miki Nazuna",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Yuzuma Shiro",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "theme",
+          "name": "harem"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "fr",
+        "ru",
+        "es-419",
+        "tr",
+        "pt-BR",
+        "vi",
+        "id"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "117733",
+          "url": "https://anilist.co/manga/117733"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "zennin-ossan-umarekawattara-sss-rank-jinsei-ga-kakuteishita",
+          "url": "https://www.anime-planet.com/manga/zennin-ossan-umarekawattara-sss-rank-jinsei-ga-kakuteishita"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/218551",
+          "url": "https://bookwalker.jp/series/218551"
+        },
+        {
+          "site": "Kitsu",
+          "id": "56240",
+          "url": "https://kitsu.app/manga/56240"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "5b4067h",
+          "url": "https://www.mangaupdates.com/series/5b4067h"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B08KWQ3ZY7"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/559148/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "125787",
+          "url": "https://myanimelist.net/manga/125787"
+        },
+        {
+          "site": "Original",
+          "url": "https://ynjn.jp/title/890"
+        }
+      ]
+    },
+    {
+      "ref": "41c60ded-ce8b-45dc-a9b3-fe0e74ac5fe6",
+      "title": {
+        "ja-Latn": "Mushoku Tensei ~Isekai Ittara Honki Dasu~ Anthology",
+        "ja": "無職転生～異世界行ったら本気だす～アンソロジー",
+        "en": "Jobless Reincarnation ~I'll Try Seriously If I Go To Another World~ Anthology",
+        "zh-Hant": "無職轉生～到了異世界就拿出真本事～選集 篇：洛琪希"
+      },
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "無職転生～異世界行ったら本気だす～アンソロジー side:ロキシー"
+        },
+        {
+          "lang": "ja",
+          "text": "無職転生～異世界行ったら本気だす～アンソロジー side:エリス"
+        },
+        {
+          "lang": "ja",
+          "text": "無職転生～異世界行ったら本気だす～アンソロジー side:シルフィ"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Mushoku Tensei ~Isekai Ittara Honki Dasu~ Anthology side: Roxy"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Mushoku Tensei ~Isekai Ittara Honki Dasu~ Anthology side: Eris"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Mushoku Tensei ~Isekai Ittara Honki Dasu~ Anthology side: Sylphy"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Mushoku Tensei ~Isekai Ittara Honki Dasu~ Anthology side: Sylphie"
+        },
+        {
+          "lang": "en",
+          "text": "Jobless Reincarnation: I Will Seriously Try If I Go To Another World - Anthology Side: Roxy"
+        },
+        {
+          "lang": "en",
+          "text": "Jobless Reincarnation: I Will Seriously Try If I Go To Another World - Anthology Side: Eris"
+        },
+        {
+          "lang": "en",
+          "text": "Jobless Reincarnation: I Will Seriously Try If I Go To Another World - Anthology Side: Sylphy"
+        }
+      ],
+      "description": {
+        "en": "Anthology volumes focusing on the characters Roxy, Eris, and Sylphy/Sylphie.\n\nCovers: Fujikawa Yuka\nCharacter Designer: Shirotaka\nVolume 1 - Side Roxy:\nChapters:\n1. *Cake (Hatsukoi) wa Karai ka Amai ka* (ケーキは辛いか甘いか) by Iwami Shouko\n2. *Gojintai ga Mau! Kaifuu no Minato* (御神体が舞う!海風の港) by Fukushima Masayasu\n3. *Mayakashi no Kago* (まやかしの加護) by Aogami Kazuki\n4. *Wagaya no Sensei* (我が家の先生) by Nogiwa Kaede\n5. *Fushi to Chouju to Loli no Joshikai ni te* (不死と長寿とロリの女子会にて) by Shigushiro\n6. *Roxy no Otona no Kaidan* (ロキシーの大人の階段) by Haseyoshi Eria\n7. *Roxy ni Iyasarete Honki Dasu!* (ロキシーに癒されて本気出す!) by Nanamiya Rin\n8. *Aru Hi no Ban ni* (ある日の晩に) by Yanagiya Maro\n9. *Rudy no Risou no Roxy to Roxy no Risou* (ルディの理想のロキシーとロキシーの理想) by Uonuma Yuu\n10. *Shousetsuka ni Narou* (小説家になろう) by Tanimura Marika\nVolume 2 - Side Eris:\nChapters:\n1. *Eris no Tanoshii Kagai Jugyou* (エリスの楽しい課外授業) by Tanimura Marika\n2. *Onnagokoro to Sanbashi Date* (女心と桟橋デート) by Mottsuo\n3. *Eris no Ningyou wo Tsukurou* (エリスの人形を作ろう) by YU_*\n4. *Eris Kyuushutsu Sakusen* (エリス救出作戦) by Itohana\n5. *Neko mo Kuwanai* (猫も食わない) by Shiroi Hakuto\n6. *Eris no Mama Katsu de Go* (エリスのママカツでGo) by GUNP\n7. *Matsuri no Kensou no Naka de Futari* (祭の喧騒の中で二人) by Shigushiro\n8. *Kibarashi no Shuuchuu Jugyouu* (気晴らしの週中授業) by Tanukichi\n9. *Eris wa Sassato Sawararetai* (エリスはさっさとさわられたい) by Ripo Day\n10. *Gattai Waza da! Dadaddaa!* (合体技だ！ダダッダー！) by Koide Taku\n11. *Ojousama no Kyuujitsu* (お嬢様の休日) by Mishima Iso\n12. *Mero Mero? Maid Lesson!* (メロメロ？メイドレッスン！) by Mao\nVolume 3 - Side Sylphy:\nChapters:\n1. *Doro to Chishiki to Tomodachi to* (泥と知識とトモダチと) by Akano Amamichi\n2. *Tadaima Mahou Shoujo Ikusei Chuu* (只今魔法少女育成中) by YU_*\n3. *Fushigi no Mori no Sylphy* (不思議の森のシルフィ) by Tanimura Marika\n4. *Konnani Kawaii Sylphy ga Ijimerarete Iiwake ga Nai* (こんなにかわいいシルフィがいじめられていいわけがない) by Ripo Day\n5. *Natsukashii Yume* (なつかしいゆめ) by Shiriketsu Hipman\n6. *Otona na Onna no XXX❤* (大人なオンナの×××❤) by Mori Airi\n7. *Mushoku Tensei★side: Yuruyuru* (無職転生★side:ゆるゆる) by Futaba Masumi\n8. *Sylphy no Obentou* (シルフィのお弁当) by Mito\n9. *Secret Sign* (シークレットサイン) by Ishimari Yuuya\n10. *Mousou Gakuen Mono* (妄想学園モノ) by Magokoro Kurage\n11. *Ariel-ryuu Otomodachi Kouryuu Jutsu* (アリエル流お友達交流術) by Araragi Ayune"
+      },
+      "cover": "https://uploads.mangadex.org/covers/41c60ded-ce8b-45dc-a9b3-fe0e74ac5fe6/6135ac81-5177-4fee-8d36-3ce3deb0d4a7.jpg",
+      "people": [
+        {
+          "name": "Nogiwa Kaede",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Koide Taku",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Tanimura Marika",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Mao",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Ishimari Yuuya",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Shiriketsu Hipman",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Mishima Iso",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Araragi Ayune",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Mito",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Itohana",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "GUNP",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Ripo Day",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Fukushima Masayasu",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Shigushiro",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Aogami Kazuki",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Tanukichi",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Iwami Shouko",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Nanamiya Rin",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "YU_*",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Akano Amamichi",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Uonuma Yuu",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Mottsuo",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Mori Airi",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Haseyoshi Eria",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Rifujin na Magonote",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Shiroi Hakuto",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Magokoro Kurage",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Yanagiya Maro",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Futaba Masumi",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Fujikawa Yuka",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "format",
+          "name": "anthology"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "es-419",
+        "en",
+        "pt-BR",
+        "fr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "145336",
+          "url": "https://anilist.co/manga/145336"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "mushoku-tensei-isekai-ittara-honki-dasu-anthology",
+          "url": "https://www.anime-planet.com/manga/mushoku-tensei-isekai-ittara-honki-dasu-anthology"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "cbfjgkc",
+          "url": "https://www.mangaupdates.com/series/cbfjgkc"
+        }
+      ],
+      "related": [
+        {
+          "ref": "0cf4aafe-2093-417a-9303-8db8907f5210",
+          "relation": "other"
+        },
+        {
+          "ref": "1589a417-8a2c-43b7-943b-f048d994aa22",
+          "relation": "other"
+        },
+        {
+          "ref": "601f23b5-1078-4bf2-8cb9-17bec9589e67",
+          "relation": "other"
+        },
+        {
+          "ref": "bd6d0982-0091-4945-ad70-c028ed3c0917",
+          "relation": "other"
+        },
+        {
+          "ref": "d44c8d22-934c-4a4a-9346-0afd21264cca",
+          "relation": "other"
+        },
+        {
+          "ref": "dc481ed5-4925-4f3c-bac1-e73f1e7ed338",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "3c0853c3-8392-4436-a0b8-07a388ff1a62",
+      "title": {
+        "ja-Latn": "Real · Remix",
+        "ja": "リアル・リミックス",
+        "en": "Real · Remix"
+      },
+      "description": {
+        "en": "Published in *Jump SQ. RISE 2019 AUTUMN*."
+      },
+      "cover": "https://uploads.mangadex.org/covers/3c0853c3-8392-4436-a0b8-07a388ff1a62/258770cb-9550-43cc-80d5-318fb85c61a7.jpg",
+      "people": [
+        {
+          "name": "Sora Mozuku",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Toumori Higoro",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "aliens"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "135025",
+          "url": "https://anilist.co/manga/135025"
+        },
+        {
+          "site": "BookWalker",
+          "id": "dee33fbae4-7416-4f62-b255-9937828590f1",
+          "url": "https://bookwalker.jp/dee33fbae4-7416-4f62-b255-9937828590f1"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B07YCNWCBG"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2420328"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/452395/A002257177/"
+        },
+        {
+          "site": "Original",
+          "url": "https://shonenjumpplus.com/magazine/3270296674393612826"
+        }
+      ]
+    },
+    {
+      "ref": "efaae0a6-0b38-4b9c-88bf-1059b8be6244",
+      "title": {
+        "en": "WORST 816"
+      },
+      "description": {
+        "en": "Worst 816.\n\nWorst 816 is a \"one shot\" manga that introduces the character Housen in the movie High and Low The Worst, especially Ozawa Hitoshi and Sabakan. Sachio is not featured in the manga at all.\n\nThis manga tells about Ozawa Hitoshi's daily life in Housen and also Sabakan's daily life in Housen. In this manga, a little bit of Sabakan's strength, the silhouette of the 2nd class frontman, and Ozawa Hitoshi's favorite drink are also shown.\n\nThis manga is suitable for those of you who want to see Ozawa Hitoshi or Sabakan in the manga version of Hiroshi Takahashi.\n\nIn Japan itself, this manga is not sold over-the-counter and is only given to audiences who watch High and Low The Worst in theaters."
+      },
+      "cover": "https://uploads.mangadex.org/covers/efaae0a6-0b38-4b9c-88bf-1059b8be6244/2c22c3a4-dbef-4486-a7e4-d466ca5b442e.jpg",
+      "people": [
+        {
+          "name": "Takahashi Hiroshi (高橋ヒロシ)",
+          "roles": [
+            "story",
+            "art"
+          ]
+        },
+        {
+          "name": "Saito Shuhei",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "oneshot"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "theme",
+          "name": "delinquents"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "id",
+        "tr",
+        "pt-BR",
+        "en"
+      ],
+      "links": [
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/-/en/HIGH-LOW-WORST-Admission-Bonus/dp/B07YX444HH"
+        }
+      ],
+      "related": [
+        {
+          "ref": "96d02f4f-ff02-410f-878f-a12f529237b0",
+          "relation": "prequel"
+        },
+        {
+          "ref": "b939206a-34c1-4b9a-b802-0647bfa59f2f",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "a2a738f4-0fe4-4968-95a8-5ebcb7f86f72",
+      "title": {
+        "en": "The Grimoire of Usami - Hifuu Kurabu Ikai Satsuei Kiroku",
+        "ja": "The Grimoire of Usami 秘封倶楽部異界撮影記録",
+        "ru": "Гримуар Усами ~ Запись иномирной фотосессии Клуба тайной печати"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "The Grimoire of Usami - The Secret Sealing Club's Otherworld Photography Record"
+        }
+      ],
+      "description": {
+        "en": "The second in the line of official Touhou Spell Card printworks, featuring a traditional comic story drawn by Aya Azuma and a danmaku fireworks competition that takes a wrong turn right in the middle."
+      },
+      "cover": "https://uploads.mangadex.org/covers/a2a738f4-0fe4-4968-95a8-5ebcb7f86f72/4ca043be-abf9-498b-82ca-4eae2cba1aeb.png",
+      "people": [
+        {
+          "name": "ZUN",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Genji Asai",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Benishake",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Azuma Aya",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "video games"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "pt-BR",
+        "es-419",
+        "en",
+        "vi",
+        "ru"
+      ],
+      "links": [
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B07R13VDKX"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/540683"
+        }
+      ],
+      "related": [
+        {
+          "ref": "18ef1e92-f574-4c8c-99af-555e44ba418e",
+          "relation": "other"
+        },
+        {
+          "ref": "f07b92fc-2d37-49b4-a837-eff9ec834ef5",
+          "relation": "prequel"
+        }
+      ]
+    },
+    {
+      "ref": "46e9a772-184d-498b-8553-6e0801545f12",
+      "title": {
+        "en": "Fate/Grand Order -Epic of Remnant- Pseudo-Singularity II: Subterranean World of Folklore, Agartha - Women of Agartha",
+        "ja": "フェイト／グランドオーダー エピック オブ レムナント 亜種特異点Ⅱ 伝承地底世界 アガルタ アガルタの女",
+        "ja-Latn": "Fate/Grand Order -Epic of Remnant- Ashu Tokuiten II: Denshou Chitei Sekai, Agartha - Agartha no Onna",
+        "ru": "Судьба/Великий приказ: Эпопея Остатка-Псевдосингулярность II: Женщина Агарты"
+      },
+      "description": {
+        "en": "Fate/Grand Order official comicalize start!\n\nIn 2000 AD, the bottom of the mountain range in Central Asia... In a place where no obvious wars or incidents have been confirmed, \"Organization for the Preservation of Human Order, Chaldea\" finds the existence of a Singularity. Ritsuka Fujimaru and his team started the Rayshift immediately...",
+        "ru": "Царица Савская ждала, когда Фудзимару и другие проникнут в Кер-Ис, город безнравственности. Мы должны бороться с таинственными силами и их бесконечно растущими подчиненными. В этих бедах внезапно появилась противоборствующая сила \"Убийца Ночного Замка\"…!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/46e9a772-184d-498b-8553-6e0801545f12/f045e47a-15a8-4d38-b5ab-686e1ccba11c.jpg",
+      "people": [
+        {
+          "name": "TYPE-MOON",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Takenaka Hideo",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        },
+        {
+          "kind": "theme",
+          "name": "time travel"
+        },
+        {
+          "kind": "genre",
+          "name": "historical"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "video games"
+        },
+        {
+          "kind": "theme",
+          "name": "crossdressing"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "es",
+        "en",
+        "vi",
+        "id"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "107554",
+          "url": "https://anilist.co/manga/107554"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "fategrand-order-epic-of-remnant-agartha-no-onna",
+          "url": "https://www.anime-planet.com/manga/fategrand-order-epic-of-remnant-agartha-no-onna"
+        },
+        {
+          "site": "Kitsu",
+          "id": "57332",
+          "url": "https://kitsu.app/manga/57332"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "fuyzz4w",
+          "url": "https://www.mangaupdates.com/series/fuyzz4w"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "117239",
+          "url": "https://myanimelist.net/manga/117239"
+        },
+        {
+          "site": "Original",
+          "url": "https://web-ace.jp/tmca/contents/2000003/"
+        }
+      ],
+      "related": [
+        {
+          "ref": "3ce2d473-dc22-4b93-8ad7-8b65bb466771",
+          "relation": "sequel"
+        },
+        {
+          "ref": "4293e1db-264a-4fd5-93f2-ed2d9694a3c8",
+          "relation": "sequel"
+        },
+        {
+          "ref": "f898761d-a6b0-4ac9-b78b-50021eb93205",
+          "relation": "prequel"
+        }
+      ]
+    },
+    {
+      "ref": "99dde7cc-a349-4609-9a42-7a78af61fc62",
+      "title": {
+        "ja-Latn": "Kyomushi Sanmyaku",
+        "ja": "巨蟲山脈",
+        "en": "Mountain Range of Giant Insects",
+        "vi": "Dãy Núi Côn Trùng"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Kyochuu Sanmyaku"
+        }
+      ],
+      "description": {
+        "en": "A tunnel in a mountain that a college student visited with the intention of trying to deliver a video. The giant bugs that appeared there attacked them! VS. Human cruel survival.",
+        "ja": "東海地方G県にある有名なオカルトスポット“双子山岩トンネル”…行方不明者が絶えないというこの場所に、肝試しと称してVtube配信用の動画撮影にやってきた剛たち。だが、そこで遭遇したのはなんと巨大化した蟲だった! 犠牲者を出しながらも、昆虫学者・榎稲穂の助けを得て蟲を撃退し逃げるが…!?",
+        "vi": "Địa điểm huyền bí nổi tiếng \"Đường Hầm Núi Đá Đôi\" ở quận G thuộc vùng Tokai... Jinguji và những người bạn cậu đến nơi này, nơi liên tục có dòng người mất tích, gọi đây là thử thách lòng can đảm để quay Video phân phối Vtube. Tuy nhiên, những gì cậu ấy gặp phải là những con côn trùng khổng lồ! Mặc dù gây ra thương vong, nhưng cậu ta vẫn xoay sở để chống lại lũ bọ với sự giúp đỡ của nhà côn trùng học Enoki và trốn thoát...!?"
+      },
+      "cover": "https://uploads.mangadex.org/covers/99dde7cc-a349-4609-9a42-7a78af61fc62/86b550c4-4bd3-4792-9b31-4f56dda4950c.jpg",
+      "people": [
+        {
+          "name": "Fujimi Yasutaka",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Sazanami Yousuke",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "animals"
+        },
+        {
+          "kind": "theme",
+          "name": "survival"
+        },
+        {
+          "kind": "tag",
+          "name": "sexual violence"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "horror"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "erotica",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "vi",
+        "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "127764",
+          "url": "https://anilist.co/manga/127764"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "kyochuu-sanmyaku",
+          "url": "https://www.anime-planet.com/manga/kyochuu-sanmyaku"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "nyuwpqm",
+          "url": "https://www.mangaupdates.com/series/nyuwpqm"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "132167",
+          "url": "https://myanimelist.net/manga/132167"
+        }
+      ],
+      "related": [
+        {
+          "ref": "514693dd-a14d-4ecb-a22c-0132aaa8462d",
+          "relation": "other"
+        },
+        {
+          "ref": "7e538d58-7927-41fa-af10-9b13a743977b",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "773e5993-821a-4cea-8b44-f4450112a8f5",
+      "title": {
+        "ja-Latn": "Watashi wa Akuyaku Reijou nanka ja Nai!!: Yami Tsukai dakara tte Kanarazushimo Akuyaku da to Omou na yo",
+        "ja": "私は悪役令嬢なんかじゃないっ!! 闇使いだからって必ずしも悪役だと思うなよ",
+        "en": "I'm not a villainess!! Just Because I Can Control Darkness, Doesn't Mean I'm a villain",
+        "fr": "Je ne suis pas une méchante!! Juste parce que je peux contrôler les ténèbres, ça ne veut pas dire que je suis une mauvaise personne!",
+        "pt-BR": "Eu não sou uma vilã!! Só porque eu posso controlar a escuridão, não significa que eu sou uma pessoa ruim!",
+        "es": "¡¡No soy una villana!! ¡Solo porque pueda controlar la oscuridad, no significa que sea una mala persona!",
+        "zh-Hant": "人家才不是惡役千金呢！",
+        "ko": "나는 악역영애가 아니야!! 어둠마법사라고 해서 반드시 악역이라고 생각하지마"
+      },
+      "description": {
+        "en": "Due to a certain incident, Sakura's life ended abruptly. To think her life amounted to this…\n\nThough depressed for a brief moment, she soon realized she'd reincarnated into the world of a novel she once read! Even so, the person she reincarnated as was none other than the villainess, Claudia.\n\nUnder the divine protection of the Dark Spirit King, she finds herself despised by those around her, and, in the end, she's fated to meet a tragic death?! No way in hell she'll let both her last life *and* this one meet a Bad End! But even when she tries to take action to somehow change her fate…?\n\nThe long awaited manga adaptation of a unique villainess' fantasy tale!",
+        "ja": "とある事件のせいで生涯を終えることになってしまった桜。自分の人生こんなものか……と落ち込んだのもつかの間、気づけば、かつて読んでいた小説の世界に転生していた！ ところが、桜が転生したのは悪役令嬢のクローディア。闇の精霊王の加護を持っている彼女は人々に嫌われ、最期は悲惨な死を遂げる運命で!? 前世でも今世でもバッドエンドだなんてまっぴらごめん！ なんとか未来を変えるべく、行動を開始したけど――？ 異色の悪役令嬢ファンタジー、待望のコミカライズ！",
+        "pt-BR": "Devido a um certo incidente, a vida de Sakura terminou abruptamente. Pensar que sua vida era assim ... Embora deprimida por um breve momento, ela logo percebeu que havia reencarnado no mundo de um romance que uma vez leu! Mesmo assim, a pessoa que ela reencarnou não era outra senão a vilã Claudia. Sob a proteção divina do rei do espírito das trevas, ela se vê desprezada pelos que a rodeiam e, no final, está fadada a encontrar uma morte trágica ?! De jeito nenhum ela vai deixar sua última vida e esta encontrar um final ruim! Mas mesmo quando ela tenta agir para mudar de alguma forma seu destino ......? A tão esperada adaptação de mangá de um conto de fantasia único de vilão!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/773e5993-821a-4cea-8b44-f4450112a8f5/96b5e5e9-54f8-4eea-863c-f3051950a37d.jpg",
+      "people": [
+        {
+          "name": "Otonashi Satsuki",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Fujiwara Rika",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "villainess"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shoujo"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "th",
+        "ru",
+        "id",
+        "pt-BR",
+        "en",
+        "fr",
+        "es-419"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "110731",
+          "url": "https://anilist.co/manga/110731"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "im-not-a-villainess-just-because-i-can-control-darkness-doesnt-mean-im-a-villain",
+          "url": "https://www.anime-planet.com/manga/im-not-a-villainess-just-because-i-can-control-darkness-doesnt-mean-im-a-villain"
+        },
+        {
+          "site": "Kitsu",
+          "id": "watashi-wa-akuyaku-reijou-nanka-ja-nai-yamitsukai-dakara-tte-kanarazushimo",
+          "url": "https://kitsu.app/manga/watashi-wa-akuyaku-reijou-nanka-ja-nai-yamitsukai-dakara-tte-kanarazushimo"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "e2g4aiu",
+          "url": "https://www.mangaupdates.com/series/e2g4aiu"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B08TBW1FGP"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2479236"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/585991/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "120791",
+          "url": "https://myanimelist.net/manga/120791"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.alphapolis.co.jp/manga/official/297000260"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.alpha-manga.com/manga/297000260"
+        }
+      ]
+    },
+    {
+      "ref": "9ed16bc9-f570-4e71-8dda-aebc098b683b",
+      "title": {
+        "ko-Latn": "Bukgeom Jeongi",
+        "ko": "북검전기",
+        "en": "The Legend of the Northern Blade",
+        "de": "Die Legende von die Nordklinge",
+        "fr": "Biographie de l'épée du nord",
+        "uk": "Легенда про північний клинок",
+        "ru": "Легенда о северном клинке",
+        "tr": "Kuzey kılıcı efsanesi",
+        "kk": "Солтүстік жүз аңызы",
+        "ja": "北剣伝記",
+        "zh-Hans": "北剑江湖",
+        "vi": "Bắc kiếm giang hồ",
+        "pl": "Legenda Północnego Ostrza"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Legend of the Northern Blade"
+        },
+        {
+          "lang": "en",
+          "text": "Chronicles of the Northern Sword"
+        }
+      ],
+      "description": {
+        "de": "Jahrzehntelang kämpften die tapferen Krieger der Nördlichen Himmlischen Sekte, um die Welt vor der bösartigen Stillen Nacht zu beschützen. Aber als der Anführer der vierten Generation beschuldigt wird, mit dem Feind gemeinsame Sache zu machen, ist er gezwungen, die Sekte aufzulösen und sich selbst umzubringen, um seinen Sohn Moowon zu beschützen. Ohne verbliebene Familie oder Verbündete lebt Moowon ein trostloses Leben unter ständiger Beobachtung ... bis ein plötzlicher Angriff der Stillen Nacht ihm die Gelegenheit gibt, in die Berge zu fliehen. Dort trainiert der junge Krieger, um die Kampftechniken seiner Vorfahren zu meistern, bevor das mysteriöse Verschwinden einer geliebten Person in zwingt, zurückzukehren. Folge Moowon auf seiner Reise, um den Tod seines Vaters zu rächen und die Bösewichte zu vernichten, die die Welt in Dunkelheit stürzen wollen!",
+        "en": "When the world was plunged into darkness by the ‘Silent Night’, Martial Artists from all over the place gathered to form the ‘Northern Heavenly Sect’. With overwhelming strength from the Northern Heavenly Sect, the Silent Night was pushed away and the people began to enjoy peace once more. However, as time passed the martial artists from the mainlands began to conspire against the ‘Northern Heavenly Sect’, and eventually caused the death of the Fourth Generation Sect Leader, Jin Kwan-Ho, destroying the sect with it. As everyone left the sect, Jin Kwan-Ho’s only son, Jin Mu-Won was left behind. Mu-Won has never learned anything about martial arts, but he eventually finds the Martial Techniques secretly left behind by his father and begins to acquire the martial arts of the Northern Heavenly Sect. Then one day, a mysterious girl appears before Mu-Won…!!\n\nWhen the world was plunged into darkness, martial artists gathered to form the ‘Northern Heavenly Sect’. With the help of the Northern Heavenly Sect, people began to enjoy peace again. However, as time passed, the martial artists began to conspire against the ‘Northern Heavenly Sect’, and eventually caused the DEATH of the Sect Leader, Jin Kwan-Ho, destroying the sect with it. As everyone left the sect, Jin Kwan-Ho’s only son, Jin Mu-Won was left behind. Mu-Won has never learned martial arts, but he finds the Secret Techniques which are left behind by the Former Leaders and His Father and begins to acquire the *Martial Arts of the Northern Heavenly Sect.*",
+        "fr": "Depuis des décénies la secte céleste du nord se bat pour protéger le monde de la démoniaque Nuit Silencieuse. Mais le jour où le chef de la quatrième génération se retrouve accusé par l'alliance céleste d'avoir collaboré avec l'ennemi, il est obligé de dissoudre la secte et de s'ôter la vie pour protéger son fils, Moowon. Laissé seul, sans famille ni alliés, Moowon vit une vie morose, sous haute surveillance... jusqu'au moment où une attaque surprise de la Nuit Silencieuse lui donne une chance de s'échapper dans les montagnes. Là-bas, le jeune guerrier s'entraîne afin de maîtriser les techniques de combat de ses prédecesseurs, jusqu'à ce que la mort d'un être cher le ramène sur ses anciennes terres. Suivez l'histoire de Moowon, dans sa quête d'héroisme et de vengeance, tandis qu'il se bat pour éliminer ceux qui ont trahi son père, et les démons menaçant de plonger le monde dans l'obscurité !",
+        "ja": "かつて世の中を混乱に陥らせた集団「密夜」を倒すために、武術の達人たちを集めて作られた「北天門」！ その強力な守りの中で密夜は影を潜め、「北天門」は「中原」の平和を代表する集団となった。 しかし次第に「北天門」に対して妬みを持つ者が現れ、四代目門主「秦 虎星」は裏切り者達に囲まれた中、自ら命を絶ってしまう… 皆が去った「北天門」に一人残された虎星の息子、「秦 天翔」。武術に関しては何も知らない幼い少年だったが、人知れず父に伝授された古語によって「北天門」の壁に刻まれた武術を身につけ始める！ そんなある日、「秦 天翔」の前に正体不明の一人の娘が現れたのだが..!!",
+        "ko": "무협소설의 최강자 우각의 동명 소설 <북검전기>가 만화로 새롭게 태어나다!\n\n세상을 혼란에 빠뜨린 집단 밀야에 맞서기 위해 중원의 고수들이 모여 만들어낸 북천문!\n북천문의 강력한 투쟁으로 밀야는 서서히 그 모습을 감추었고, 북천문은 중원을 평화를 대표하는 집단으로서 강력한 위용을 과시하게 되었다.\n그러나 평화가 길어지자 중원의 고수들 사이에서는 북천문에 대한 은밀한 시기가 생겨났고, 결국 북천문의 4대 문주인 진관호는 배신자들에게 둘러싸인 채 스스로 목숨을 끊음으로서 파국의 끝을 맞이하게 된다.\n모두가 떠난 북천문에 홀로 남은 진관호의 아들 진무원(13세)은 무공이라고는 손톱만큼도 알지 못 하는 어린 소년. 그러나 남몰래 아버지가 전수한 고어(古語)를 통해 북천문의 벽에 새겨진 무공을 익히기 시작한다.\n그러던 어느날, 진무원의 앞에 정체를 알 수 없는 한 소녀가 나타나게 되는데…!!",
+        "ru": "Когда мир погрузился во тьму, мастера боевых искусств собрались, чтобы сформировать «Северный небесный клан». Благодаря ей люди снова обрели мир и покой. Однако с течением времени мастера боевых искусств начали строить заговор против «северного небесного клана», который в конечном итоге привел к смерти лидера клана, Джин Кван-Хо, и уничтожению клана вместе с ним. Когда все покинули клан, единственный сын Джин Кван-Хо, Джин Му-Вон, остался в нем. Му-Вон никогда не изучал боевые искусства, но он находит Технику, тайно оставленную его отцом, и начинает изучать боевые искусства Северного Небесного Клана.",
+        "uk": "Коли світ поринув у темряву, майстри бойових мистецтв зібралися, щоб сформувати «Північну небесну секту». За допомогою Північної небесної секти люди знову почали насолоджуватися миром. Проте з часом майстри бойових мистецтв змовилися проти «Північної небесної секти», і врешті-решт це привело до смерті лідера секти Джин Кван-Хо та знищенню секти.",
+        "zh-Hans": "男主是北天门唯一的后人，百年前，为抗击密夜，北天门成立，但随着北天门的势力越来越强，引发了武林中人的忌惮，一场阴谋，威震武林的北天门覆灭，门主陈关浩自杀，只留下唯一的后人陈武元，他能否证明父亲清白，重振北天门，成功复仇？",
+        "pt-BR": "Quando o mundo mergulhou na escuridão pela 'Noite Silenciosa', artistas marciais de todo o lugar se reuniram para formar a 'Seita Celestial do Norte'. Com uma força esmagadora da Seita Celestial do Norte, a Noite Silenciosa foi afastada e o povo começou a desfrutar a paz mais uma vez. No entanto, com o passar do tempo, os artistas marciais do continente começaram a conspirar contra a 'Seita Celestial do Norte' e, eventualmente, causaram a morte do líder da seita da quarta geração, Jin Kwan-Ho, destruindo a seita com ela. Quando todos deixaram a seita, o único filho de Jin Kwan-Ho, Jin Mu-Won, foi deixado para trás. Mu-Won nunca aprendeu nada sobre artes marciais, mas ele finalmente encontra as Técnicas Marciais secretamente deixadas para trás por seu pai e começa a adquirir as artes marciais da Seita Celestial do Norte. Então, um dia..."
+      },
+      "cover": "https://uploads.mangadex.org/covers/9ed16bc9-f570-4e71-8dda-aebc098b683b/8a917622-1853-47b7-9114-997da510a8a2.jpg",
+      "people": [
+        {
+          "name": "Ugak (우각)",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Haemin (해민)",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "theme",
+          "name": "martial arts"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ko",
+      "languages": [
+        "pt-BR",
+        "en",
+        "hu",
+        "es-419",
+        "it",
+        "fr",
+        "pl",
+        "id",
+        "uk"
+      ],
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "119521",
+          "url": "https://anilist.co/manga/119521"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "the-legend-of-the-northern-blade",
+          "url": "https://www.anime-planet.com/manga/the-legend-of-the-northern-blade"
+        },
+        {
+          "site": "Kitsu",
+          "id": "56632",
+          "url": "https://kitsu.app/manga/56632"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "mgnqe6t",
+          "url": "https://www.mangaupdates.com/series/mgnqe6t"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "the-legend-of-the-northern-blade",
+          "url": "https://www.novelupdates.com/series/the-legend-of-the-northern-blade"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "134744",
+          "url": "https://myanimelist.net/manga/134744"
+        },
+        {
+          "site": "Original",
+          "url": "https://page.kakao.com/content/54189843"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.tappytoon.com/en/book/legend-of-northern-blade"
+        }
+      ]
+    },
+    {
+      "ref": "db4b3889-fc4e-48b5-b261-e1474852bdbb",
+      "title": {
+        "ja-Latn": "Koukaku Kidoutai: The Human Algorithm",
+        "ja": "攻殻機動隊 ＴＨＥ ＨＵＭＡＮ ＡＬＧＯＲＩＴＨＭ",
+        "en": "The Ghost in the Shell: The Human Algorithm"
+      },
+      "description": {
+        "en": "This brand-new chapter fills in the gaps between The Ghost in the Shell: Human-Error Processor and Man-Machine Interface manga with a tense cyberpunk thriller written by Ghost in the Shell: Stand Alone Complex script writer Junichi Fujisaku. Just in time for the release of the new Ghost in the Shell: SAC_2045 anime on Netflix!",
+        "ja": "東北のトワダで、草薙素子の汚染された義体が見つかったという報告を受けて、捜査に向かったトグサと霊能局からやってきた新メンバーのツナギ。事件と関連のある宗教団体「アテルイ」に潜入するが、サイトーの宿敵ともいえる強敵に出くわす。一方、沖縄でも素子の影があったということで、バトー、アズマ、イシカワが捜査にあたるが、中国マフィアの襲撃を受ける。北と南の事件が線となり、関係者の陰謀が浮かび上がってくる。公安９課は事件が明るみになる前に食い止められるのか!?"
+      },
+      "cover": "https://uploads.mangadex.org/covers/db4b3889-fc4e-48b5-b261-e1474852bdbb/85cf9640-5175-43fa-b63a-53c00a297649.jpg",
+      "people": [
+        {
+          "name": "Fujisaku Junichi",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Shirow Masamune",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Yoshitomo Yuuki",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "thriller"
+        },
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "virtual reality"
+        },
+        {
+          "kind": "theme",
+          "name": "military"
+        },
+        {
+          "kind": "genre",
+          "name": "philosophical"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "police"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "111972",
+          "url": "https://anilist.co/manga/111972"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "the-ghost-in-the-shell-the-human-algorithm",
+          "url": "https://www.anime-planet.com/manga/the-ghost-in-the-shell-the-human-algorithm"
+        },
+        {
+          "site": "Kitsu",
+          "id": "66081",
+          "url": "https://kitsu.app/manga/66081"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "f6yxkia",
+          "url": "https://www.mangaupdates.com/series/f6yxkia"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "121505",
+          "url": "https://myanimelist.net/manga/121505"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-days.com/episode/10834108156659896838"
+        },
+        {
+          "site": "Official English",
+          "url": "https://kmanga.kodansha.com/title/10067"
+        }
+      ],
+      "related": [
+        {
+          "ref": "4f5a0d1d-acdf-4a8b-93e8-c4e1763ce713",
+          "relation": "sequel"
+        },
+        {
+          "ref": "8890b470-44c8-41ce-b514-6182bf363c36",
+          "relation": "other"
+        },
+        {
+          "ref": "addd7445-0d03-447d-9e71-47c9ed375220",
+          "relation": "prequel"
+        },
+        {
+          "ref": "c4994dc6-f2ee-4eb7-a00c-ebca63b35268",
+          "relation": "other"
+        },
+        {
+          "ref": "d8947477-aeeb-453a-9a89-9c554eb2c718",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "b1bfafc2-4429-457d-97bf-e5d40e2194da",
+      "title": {
+        "ja-Latn": "Shikkoku Tsukai no Saikyou Yuusha - Nakama Zen'in ni Uragirareta no de Saikyou no Mamono to Kumimasu",
+        "ja": "漆黒使いの最強勇者 仲間全員に裏切られたので最強の魔物と組みます",
+        "en": "The Strongest Hero: Envoy of Darkness - Betrayed by His Comrades, the Strongest Hero Joins Forces with the Strongest Monster",
+        "zh-Hant": "漆黑使的最強勇者 被所有夥伴拋棄後與最強魔物為伍"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "The Strongest Brave Man of the Black Wizard"
+        }
+      ],
+      "description": {
+        "en": "Shion, the \"Hero of Darkness\", was said to be the strongest hero ever. He believed one thing, and that was his current party members.\n\n\"I'll defeat the Demon Lord with this party!\"\n\nThat is what he swore to do, but a tragedy occurs. He was painfully betrayed by the girls that he trusted. He barely held onto his life, but the incident left a deep scar in his heart. He gave up on living, and while he was wandering around in a forest, looking for a way to die, a single monster appeared in front of him.\n\n\"Will you kill me, please?\"\n\nThe monster asked Shion, who was still strong, despite losing his powers. What Shion, who wanted to die as well, did was...",
+        "ja": "世界には、いつも勇者が十六人いる。その中でも歴代最強の【闇の勇者】シオン。彼には信じるものが一つあり、それは今のパーティメンバーだった。だが、なんと信じていた彼女達から酷い裏切りにあってしまう。辛うじて一命をとりとめるも、心に深刻なダメージを受けるシオン。生きることを諦め、死のうと森を彷徨う彼の前に一体の魔物が現れた。「私を殺してくださいませんか？」",
+        "pt": "Shion, o 'Herói das trevas'. Diziam que ele era o herói mais forte de todos os tempos. Ele só acreditava em uma coisa, é isso era os atuais membros da sua party (party dá pra trocar por grupo se quiser)\n\n\"Eu vou derrotar o Lorde Demônio com essa party!\"\n\nIsso é o que ele jurou fazer, mas uma tragédia acontece. Ele é dolorosamente traído por todas as garotas que ele confiava.\n\nEle mal sobreviveu, porém o incidente deixou uma profunda cicatriz em seu coração. Ele desistiu de viver, e enquanto andava em uma floresta, procurando uma forma de morrer, um único monstro apareceu em sua frente\n\n\"Você pode me matar, por favor?\"\n\nO monstro pediu a Shion, que ainda era forte, apesar de ter perdido seus poderes. O que Shion, que queria morrer também, fez foi-"
+      },
+      "cover": "https://uploads.mangadex.org/covers/b1bfafc2-4429-457d-97bf-e5d40e2194da/fefee582-646a-4b56-a7fb-37a0aade2f06.jpg",
+      "people": [
+        {
+          "name": "Seto Meguru",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Kimura Yuri",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "es-419",
+        "pt-BR",
+        "fr",
+        "id"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "115724",
+          "url": "https://anilist.co/manga/115724"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "the-strongest-hero-envoy-of-darkness-betrayed-by-his-comrades-the-strongest-hero-joins-forces-with-the-strongest-monster",
+          "url": "https://www.anime-planet.com/manga/the-strongest-hero-envoy-of-darkness-betrayed-by-his-comrades-the-strongest-hero-joins-forces-with-the-strongest-monster"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/222780",
+          "url": "https://bookwalker.jp/series/222780"
+        },
+        {
+          "site": "Kitsu",
+          "id": "56378",
+          "url": "https://kitsu.app/manga/56378"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "1n5eoyg",
+          "url": "https://www.mangaupdates.com/series/1n5eoyg"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "the-mightiest-hero-of-black",
+          "url": "https://www.novelupdates.com/series/the-mightiest-hero-of-black"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B081ZG7RTC"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/562522/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "120109",
+          "url": "https://myanimelist.net/manga/120109"
+        },
+        {
+          "site": "Official English",
+          "url": "https://global.manga-up.com/manga/42"
+        }
+      ]
+    },
+    {
+      "ref": "d44a38c8-1ecd-43ee-be48-34ed3e3e098e",
+      "title": {
+        "ja-Latn": "Boukensha o Kubi ni Natta node, Renkinjutsushi to shite Denaoshimasu!: Henkyou Kaitaku? Yoshi, Ore ni Makasetoke!",
+        "ja": "冒険者をクビになったので、錬金術師として出直します！ ～辺境開拓？よし、俺に任せとけ！",
+        "en": "Trying Out Alchemy After Being Fired as an Adventurer!: Frontier Settling? No Problem, Leave It to Me!"
+      },
+      "description": {
+        "en": "Although Craft carries an adventurer's life with a magician's crest, he had overwhelmingly low talent for a magician!! Due to his lack of talent, his parties continued to fire him. On the recommendation of an official he changed the crest. With the new crest, he became the legendary \"Alchemist of Twilight!\" Craft, that has been reborn from the weakest magician to the strongest alchemist, defeats strong monsters with his newfound abilities!",
+        "ja": "魔術師の紋章を持ち冒険者生活を送るクラフトだが、彼には圧倒的に魔術師の才能がなかった!! その才能の無さからパーティーをクビにされ続けるが、ある日出会った紋章官の薦めで紋章を変更。そこで得た新たな紋章で、なんと伝説の『黄昏の錬金術師』に！ 最弱の魔術師から最強の錬金術師に生まれ変わったクラフトは、魔物討伐！ ……ではなく、辺境開拓に全力を尽くす!!"
+      },
+      "cover": "https://uploads.mangadex.org/covers/d44a38c8-1ecd-43ee-be48-34ed3e3e098e/96e8fc97-1a3f-4296-b8bf-839499cc9285.jpg",
+      "people": [
+        {
+          "name": "Sasaki Sazameki",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Konno Kengo",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "es-419",
+        "id"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "128613",
+          "url": "https://anilist.co/manga/128613"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "trying-out-alchemy-after-being-fired-as-an-adventurer-frontier-settling-no-problem-leave-it-to-me",
+          "url": "https://www.anime-planet.com/manga/trying-out-alchemy-after-being-fired-as-an-adventurer-frontier-settling-no-problem-leave-it-to-me"
+        },
+        {
+          "site": "Kitsu",
+          "id": "61285",
+          "url": "https://kitsu.app/manga/61285"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "r10qbs5",
+          "url": "https://www.mangaupdates.com/series/r10qbs5"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "i-got-fired-as-an-adventurer-so-im-starting-anew-as-an-alchemist-frontier-exploration-alright-leave-it-to-me",
+          "url": "https://www.novelupdates.com/series/i-got-fired-as-an-adventurer-so-im-starting-anew-as-an-alchemist-frontier-exploration-alright-leave-it-to-me"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "128355",
+          "url": "https://myanimelist.net/manga/128355"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.ganganonline.com/contents/kubi_renkin/"
+        }
+      ]
+    },
+    {
+      "ref": "104c84c6-9de6-497d-ad52-bd5ff1a0f0fa",
+      "title": {
+        "ja-Latn": "30-sai made Doutei de Itara Mahou Shoujo ni Narimashita",
+        "ja": "30歳まで童貞でいたら魔法少女になりました",
+        "en": "I Was a Virgin Until I Was 30 so I Was Turned Into a Magical Girl"
+      },
+      "description": {
+        "en": "\"When you are a virgin until you are 30, you will become a wizard.\" A famous joke around the Internet… is what I thought, but to think that it actually happened to me!\n\nWait, but this isn't a wizard? Eh? Magical girl? Why?\n\nComedy manga about magical girls who used to be old virgin guys!\n\nAlternative Niconico raws"
+      },
+      "cover": "https://uploads.mangadex.org/covers/104c84c6-9de6-497d-ad52-bd5ff1a0f0fa/0512beaa-e4b9-4259-967d-c6c9ee8955ba.jpg",
+      "people": [
+        {
+          "name": "Akiresu Ken",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "theme",
+          "name": "genderswap"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "magical girls"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "girls' love"
+        },
+        {
+          "kind": "format",
+          "name": "4-koma"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "pt-BR"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "123031",
+          "url": "https://anilist.co/manga/123031"
+        },
+        {
+          "site": "Kitsu",
+          "id": "58908",
+          "url": "https://kitsu.app/manga/58908"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/gp/product/B085RHB4VK"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.pixiv.net/user/46929470/series/107563"
+        }
+      ]
+    },
+    {
+      "ref": "51dfc353-4047-4e56-986c-eee230c15981",
+      "title": {
+        "ja-Latn": "Sono Rettou Kishi, Level 999",
+        "ja": "その劣等騎士、レベル９９９",
+        "en": "That Inferior Knight, Lv. 999"
+      },
+      "description": {
+        "en": "His father is a sage and his mother is a martial artist...\n\nYuan is a boy whose parents are the strongest humans in this world and they raised him making him believe he's \"weak\". However, he can pulverize giant rocks with a flick of his finger and he hunts and eats dragons, believing they're just \"lizards\". His daily life isn't normal at all!!\n\nIf you're raised by the strongest, it's only natural that you're going to be the strongest too. This is the story of a peerless boy who knows nothing of the world but he's about to shake it!!\n\n(Source: Manga UP! Global)\n\nLinks:\n* Web Novel (JP): syosetu",
+        "ja": "賢者の父と武闘家の母…人類最強の二人を両親に持つ少年・ユアン。「お前は弱い」と育てられた彼は強くなるため家出しますが…巨岩をデコピンで粉砕したり、ドラゴンを「トカゲ」と思い込み狩って食べたり…彼の「日常」はとにかくハンパなかった!! 最強に育てられたら当然最強。でも、その自覚ゼロ。"
+      },
+      "cover": "https://uploads.mangadex.org/covers/51dfc353-4047-4e56-986c-eee230c15981/a327403e-81e6-49aa-ab6a-dafcce36c526.jpg",
+      "people": [
+        {
+          "name": "Shiraishi Arata",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Yamazaki Chihiro",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "martial arts"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "es-419",
+        "fr",
+        "pt-BR"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "111198",
+          "url": "https://anilist.co/manga/111198"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "that-inferior-knight-level-999",
+          "url": "https://www.anime-planet.com/manga/that-inferior-knight-level-999"
+        },
+        {
+          "site": "Kitsu",
+          "id": "55172",
+          "url": "https://kitsu.app/manga/55172"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "nuhtd4h",
+          "url": "https://www.mangaupdates.com/series/nuhtd4h"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "121180",
+          "url": "https://myanimelist.net/manga/121180"
+        },
+        {
+          "site": "Original",
+          "url": "https://global.manga-up.com/manga/20"
+        }
+      ]
+    },
+    {
+      "ref": "1b0c80ec-c8db-43c1-840c-6d126c78d09f",
+      "title": {
+        "ja-Latn": "Shijou Saikyou no Mahou Kenshi, F Rank Boukensha ni Tensei Suru ~Kensei to Matei, 2 Tsu no Zense wo motta Otoko no Eiyuutan~",
+        "ja": "史上最強の魔法剣士、Ｆランク冒険者に転生する～剣聖と魔帝、２つの前世を持った男の英雄譚～",
+        "en": "The Strongest Magical Swordsman Ever Reborn as an F-Rank Adventurer",
+        "ko": "사상 최강의 마법검사, F랭크 모험자로 전생한다~검성과 마제, 2개의 전생을 가진 남자들의 영웅담~",
+        "zh-Hans": "最强之人转生成F级冒险者",
+        "zh-Hant": "最強之人轉生成F級冒險者",
+        "vi": "Kiếm Sĩ Phép Thuật Mạnh Nhất Từng Được Tái Sinh Thành Nhà Thám Hiểm Hạng F",
+        "ru": "Сильнейший магический мечник, переродившийся как искатель F-ранга",
+        "th": "นักดาบเวทอันดับหนึ่งแห่งประวัติศาสตร์ กลับชาติมาเกิดเป็นนักผจญภัยแรงค์ F"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Shijou Saikyou no Mahou Kenshi, F Rank Boukensha ni Tensei Suru ~Kensei to Matei, 2 Tsu no Zense o motta Otoko no Eiyuutan~"
+        }
+      ],
+      "description": {
+        "en": "Yuri, the hero who saved the world, was called the Demon Emperor in his first reincarnation and the Sword Saint in his second. However he was considered a monster, and shunned by the people.\n\nYuri finally grows tired of this and resolves to live 100% for himself next time. He reincarnates once again in the world of the future. Immediately after his reincarnation, monsters start attacking him. As he quickly responds, Yuri acquires skills from his previous lives one after another, and annihilates the enemies in no time. Yuri eventually makes it to the guild, and while he possesses the ultimate powers of the Demon Emperor and Sword Saint, he begins his life as an F-rank budding adventurer.",
+        "id": "Aizawa Yuri telah bereinkarnasi sebanyak 2x dan ia telah lelah menjadi penguasa ini dan itu. Dengan skill miliknya memungkinkan ia mendapatkan artefak reinkarnasi, dan ia memulai kesehariannya di dunia barunya!",
+        "ja": "一度目の転生では《魔帝》、二度目の転生では《剣聖》と呼ばれ、世界を救った勇者ユーリ。しかし、いつしか《化物》と人々に疎まれる存在になっていた。ついに嫌気が差したユーリは、次こそ１００％自分のために生きると決意。未来の世界に再び転生する。その転生直後から襲い来るモンスターたち。咄嗟に対応するうちに、ユーリは次々と前世・前前世のスキルを取得し、あっという間に敵を殲滅していく。やがてギルドにたどり着いたユーリは、《魔帝》と《剣聖》の最強の力を秘めながら、Ｆランクの駆け出し冒険者として生活を始めることにするのだった――。"
+      },
+      "cover": "https://uploads.mangadex.org/covers/1b0c80ec-c8db-43c1-840c-6d126c78d09f/cbf6237f-e872-4555-af31-7714963b9c19.jpg",
+      "people": [
+        {
+          "name": "Kankitsu Yusura",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Kameyama Ookou",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "tag",
+          "name": "sexual violence"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "id",
+        "en",
+        "pt-BR",
+        "fr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "113987",
+          "url": "https://anilist.co/manga/113987"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "shijou-saikyou-no-mahou-kenshi-f-rank-boukensha-ni-tensei-suru-kensei-to-matei-2-tsu-no-zense-wo-motta-otoko-no-eiyuutan",
+          "url": "https://www.anime-planet.com/manga/shijou-saikyou-no-mahou-kenshi-f-rank-boukensha-ni-tensei-suru-kensei-to-matei-2-tsu-no-zense-wo-motta-otoko-no-eiyuutan"
+        },
+        {
+          "site": "Kitsu",
+          "id": "55554",
+          "url": "https://kitsu.app/manga/55554"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "7hiinvz",
+          "url": "https://www.mangaupdates.com/series/7hiinvz"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B08C6BN4RC"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/566584"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "125609",
+          "url": "https://myanimelist.net/manga/125609"
+        },
+        {
+          "site": "Original",
+          "url": "https://shonenjumpplus.com/episode/9253191255950041833"
+        }
+      ],
+      "related": [
+        {
+          "ref": "e90e4250-24bf-4bb3-a27b-d703b7eb6551",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "e3d2897c-ca52-4675-ae0b-0af1bfe534dd",
+      "title": {
+        "ja-Latn": "Sabikui Bisco",
+        "en": "Rust-Eater Bisco",
+        "ja": "錆喰いビスコ"
+      },
+      "description": {
+        "en": "“A plague-like wind blows across a devastated Japan, where our hero, Akaboshi Bisco, is enemy number one.”\n\nA plague-like wind blows across the arid, sandy expanse of a post-apocalyptic Japan. As it sweeps over the living and nonliving alike, rust is all that remains. The cause of this catastrophic state? Mushroom spores. At least, that’s what everyone thinks. Enter Akaboshi Bisco. He’s known as the “Man-Eating Mushroom,” and is a wanted archer whose deadly aim instantly sprouts mushrooms wherever they land. However, in truth, he’s a “Mushroom Keeper,” committed to spreading fungi to enrich the land and return it to its former state.\n\n*Source: Comikey Media*\n\nLinks:\n- Alternative Official English - Comikey"
+      },
+      "cover": "https://uploads.mangadex.org/covers/e3d2897c-ca52-4675-ae0b-0af1bfe534dd/332a29a2-1f5e-4ff6-bbd4-2a3636fbc3c7.jpg",
+      "people": [
+        {
+          "name": "Cobkubo Shinji",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Takahashi Yuusuke",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "animals"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "post-apocalyptic"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "ru",
+        "pt-BR",
+        "id"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "111620",
+          "url": "https://anilist.co/manga/111620"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "sabikui-bisco",
+          "url": "https://www.anime-planet.com/manga/sabikui-bisco"
+        },
+        {
+          "site": "Kitsu",
+          "id": "58989",
+          "url": "https://kitsu.app/manga/58989"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "jf20n05",
+          "url": "https://www.mangaupdates.com/series/jf20n05"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "119373",
+          "url": "https://myanimelist.net/manga/119373"
+        },
+        {
+          "site": "Original",
+          "url": "https://comikey.com/comics/sabikui-bisco-manga/11/"
+        }
+      ],
+      "related": [
+        {
+          "ref": "1f5b335b-40d6-4787-b6e3-c9c84f493901",
+          "relation": "sequel"
+        }
+      ]
+    },
+    {
+      "ref": "b208eebd-1e7e-4c45-9ec5-2858a0e420c3",
+      "title": {
+        "ja-Latn": "Ankoku Kishi no Ore Desu ga Saikyou no Paladin wo Mezashimasu",
+        "ja": "暗黒騎士の俺ですが最強の聖騎士をめざします",
+        "en": "The Unholy Paladin"
+      },
+      "altTitles": [
+        {
+          "lang": "ja",
+          "text": "暗黒騎士の俺ですが最強の聖騎士〈パラディン〉をめざします"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Ankoku Kishi no Ore Desu ga Saikyou no Paladin o Mezashimasu"
+        },
+        {
+          "lang": "ja-Latn",
+          "text": "Ankoku Kishi no Ore Desu ga Saikyou no Seikishi wo Mezashimasu"
+        }
+      ],
+      "description": {
+        "en": "Kai, a young Dark Knight who comes from a household of elite Dark-job holders, decided to pursue even greater strength. One day, he saved the Princess who was being attacked by a monster, which ended up being the trigger for him to join an academy specialized in teaching Holy jobs. Together with Millia, his childhood friend as well as a Paladin, his little sister Chloe the Necromancer, and Princess Shel, who later becomes his tutor, their thrilling academy life begins. Despite having a body so incompatible with Holy magic that he almost passes out whenever he uses it, he is resolved to endure all hardships, for he aspires to become the polar opposite of the strongest Dark Knight: the kingdom's strongest Royal Paladin!\n\n(Source: Manga UP! Global)",
+        "ja": "暗黒系ジョブエリート家系出身のカイは、更なる最強を求めていた。そんなある日、モンスターに襲われていた第四王女シエルを助けたことをきっかけに、神聖ジョブを育成する学園への入学を果たす。気絶するほど体質に合わない神聖魔法訓練にも耐え、彼が目指すのは最強の暗黒騎士の向こう側――王国最強の王宮聖騎士（ロイヤルパラディン）！",
+        "pt-BR": "Kai, que vem de uma família que se especializou em ocupações de estilo dark, procurou uma força ainda maior. Um dia, ele salvou a quarta princesa real que estava sob ataque de monstros. Esse foi o motivo para que ele conseguisse ingressar em uma academia especializada em treinar pessoas para ocupações sagradas. Ele suporta um treinamento tão incompatível com seu físico que poderia fazê-lo desmaiar, tudo para se tornar o oposto do mais forte cavaleiro das trevas, o mais forte cavaleiro real sagrado do Reino, o Paladino Real. Um drama de mudança de ocupação de um verdadeiro cavaleiro das trevas começa"
+      },
+      "cover": "https://uploads.mangadex.org/covers/b208eebd-1e7e-4c45-9ec5-2858a0e420c3/fa2c9531-df66-4176-ab52-7b5ef16b9ad3.jpg",
+      "people": [
+        {
+          "name": "Nishijima Fumikaru",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Momoshiki",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "Shiranui An",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "theme",
+          "name": "harem"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "pt-BR",
+        "en"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "123906",
+          "url": "https://anilist.co/manga/123906"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "the-unholy-paladin",
+          "url": "https://www.anime-planet.com/manga/the-unholy-paladin"
+        },
+        {
+          "site": "Kitsu",
+          "id": "58143",
+          "url": "https://kitsu.app/manga/58143"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "n5na7oi",
+          "url": "https://www.mangaupdates.com/series/n5na7oi"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "128953",
+          "url": "https://myanimelist.net/manga/128953"
+        },
+        {
+          "site": "Official English",
+          "url": "https://global.manga-up.com/manga/87"
+        }
+      ]
+    },
+    {
+      "ref": "14677fdb-7b5f-4178-9775-dc3e11752f0f",
+      "title": {
+        "ja-Latn": "Shijou Saikyou no Daimaou, Murabito A ni Tensei Suru",
+        "th": "ชีวิตใหม่ไม่ธรรมดาของราชาปีศาจขี้เหงา",
+        "ja": "史上最強の大魔王、村人Ａに転生する",
+        "en": "The Greatest Demon Lord Is Reborn as a Typical Nobody",
+        "vi": "Đại Ma Vương Mạnh Nhất Lịch Sử Chuyển Sinh Thành Dân Làng A"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "The Greatest Demon Lord in History Is Reincarnated as Villager A"
+        }
+      ],
+      "description": {
+        "en": "“Here I come, a life full of friendship!”\n\nWhat would happen if the mightiest being of all time reincarnates himself as Villager A?\n\nAs the Demon Lord, Varvatos leads a life where nobody dares intrude in his personal space. Desperate to find friends, he takes matters into his own hands and reincarnates 3000 years later as Ard Meteor, your regular nobody born in the boonies.\n\nBut little did he know, magic has vastly degenerated after his passing, and what was considered average magic power during his lifetime is now considered never-before-seen talent!\n\nIn a new life as a new abnormal, will he finally find true friendship?\n\n*Source: Comikey Media*",
+        "ja": "Links:\n- Original Web Novel JP"
+      },
+      "cover": "https://uploads.mangadex.org/covers/14677fdb-7b5f-4178-9775-dc3e11752f0f/fa69ba44-d1d4-42eb-9a61-6b957e3a6800.jpg",
+      "people": [
+        {
+          "name": "Katou Myoujin",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Kobota Misuho",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "theme",
+          "name": "reincarnation"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "tag",
+          "name": "sexual violence"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "theme",
+          "name": "harem"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "tr",
+        "pt-BR",
+        "fr",
+        "id"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "108441",
+          "url": "https://anilist.co/manga/108441"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "the-greatest-demon-lord-is-reborn-as-a-typical-nobody",
+          "url": "https://www.anime-planet.com/manga/the-greatest-demon-lord-is-reborn-as-a-typical-nobody"
+        },
+        {
+          "site": "Kitsu",
+          "id": "57135",
+          "url": "https://kitsu.app/manga/57135"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "td8n4o8",
+          "url": "https://www.mangaupdates.com/series/td8n4o8"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "129245",
+          "url": "https://myanimelist.net/manga/129245"
+        },
+        {
+          "site": "Official English",
+          "url": "https://global.manga-up.com/manga/146"
+        }
+      ]
+    }
+  ],
+  "next": 32
+}

@@ -92,14 +92,14 @@
     }
   },
   "listings": {
-    "Latest Updates": "latest",
-    "Recently Added": "new",
+    "Front page: Latest Updates": "latest",
+    "Front page: Recently Added": "new",
     "Advanced Search: Most Follows": "popular",
     "Advanced Search: Highest Rating": "rated",
-    "Popular New Titles": "popular-new",
-    "Recommended": "recommended",
-    "Self-Published": "self-published",
-    "Seasonal": "seasonal",
+    "Front page: Popular New Titles": "popular-new",
+    "Front page: Recommended (/titles/recommended)": "recommended",
+    "Front page: Self-Published (/titles/selfpublished)": "self-published",
+    "Front page: Seasonal (/titles/seasonal)": "seasonal",
     "Random": {
       "left": "one title by chance, and no list",
       "because": "chance"
@@ -140,5 +140,49 @@
     "recommended": "its staff choose the titles: no order of the search gives them",
     "self-published": "its staff choose the titles: no order of the search gives them",
     "seasonal": "its staff choose the titles: no order of the search gives them"
+  },
+  "choices": {
+    "language": {
+      "count": 65,
+      "at": "https://mangadex.org/settings",
+      "left": {
+        "Chinese (Romanized)": "a way of writing titles in Latin letters: no chapter is in it, and no title was made in it",
+        "Japanese (Romanized)": "a way of writing titles in Latin letters: no chapter is in it, and no title was made in it",
+        "Korean (Romanized)": "a way of writing titles in Latin letters: no chapter is in it, and no title was made in it"
+      }
+    },
+    "original": {
+      "count": 65,
+      "at": "https://mangadex.org/settings",
+      "left": {
+        "Chinese (Romanized)": "a way of writing titles in Latin letters: no chapter is in it, and no title was made in it",
+        "Japanese (Romanized)": "a way of writing titles in Latin letters: no chapter is in it, and no title was made in it",
+        "Korean (Romanized)": "a way of writing titles in Latin letters: no chapter is in it, and no title was made in it"
+      }
+    },
+    "genre": {
+      "count": 25,
+      "at": "https://api.mangadex.org/manga/tag"
+    },
+    "theme": {
+      "count": 38,
+      "at": "https://api.mangadex.org/manga/tag"
+    },
+    "format": {
+      "count": 12,
+      "at": "https://api.mangadex.org/manga/tag"
+    },
+    "warning": {
+      "count": 2,
+      "at": "https://api.mangadex.org/manga/tag"
+    },
+    "demographic": {
+      "count": 5,
+      "at": "https://mangadex.org/titles"
+    },
+    "status": {
+      "count": 4,
+      "at": "https://mangadex.org/titles"
+    }
   }
 }

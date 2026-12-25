@@ -26,6 +26,14 @@
       "on": [
         "www.toongod.org"
       ],
+      "header": "cf-mitigated",
+      "value": "challenge"
+    },
+    {
+      "is": "check",
+      "on": [
+        "www.toongod.org"
+      ],
       "status": 403,
       "text": "Just a moment"
     },
@@ -41,7 +49,7 @@
   "pages": [
     {
       "name": "site",
-      "url": "https://www.toongod.org/webtoon/",
+      "url": "https://www.toongod.org/?s=no-title-has-this-name&post_type=wp-manga",
       "earns": "session",
       "check": true
     }
@@ -136,10 +144,6 @@
         {
           "id": "adventure",
           "name": "Adventure"
-        },
-        {
-          "id": "ai-art",
-          "name": "AI Art"
         },
         {
           "id": "bl",
@@ -383,6 +387,7 @@
     "rating",
     "status",
     "years",
+    "updated",
     "direction",
     "counts.chapters",
     "stats.score",

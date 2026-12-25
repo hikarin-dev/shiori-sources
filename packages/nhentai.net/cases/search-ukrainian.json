@@ -1,0 +1,19 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "filters": {
+        "language": "ukrainian"
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-nhentai-net-api-v2-search-7a62081c"
+  ],
+  "gives": "search-ukrainian.answer.json"
+}

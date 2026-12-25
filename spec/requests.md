@@ -175,8 +175,8 @@ There are three uses, and a page may have more than one:
 
 **Which it is, only a person can see.** On the first check met, `seen.json` says what the owner saw of this site by hand; where it
 says nothing, the owner is asked whether the check clears in Shiori Desktop's window, before anything is built on it. A site
-in `seen.json` is built as it says (S4.7, S7.1). A page that earns the pass is one that itself shows the check, and
-stays at its address.
+in `seen.json` is built as it says (S4.7, S7.1). A page that earns the pass is one that itself shows the check, answers without an error once it's
+passed, stays at its address, and is the lightest there is: a search that finds nothing, a page of words. All it loads is asked of the site.
 
 **A page behind a check** says `check: true`: the site shows a check in it (a challenge before its
 own scripts give what it's asked for), and the page does its work only once that's passed, which

@@ -111,8 +111,9 @@ owner's), the tags' names 15, the profile 45.
 - **Lists and filters.** The newest list is `/galleries`; the popular ones (now, this week, this month, all time)
   and any list with a filter chosen are the search in that order. Filters are terms of the same search: a language
   (`language:english`), a category (`category:manga`: the site has three, `/tags/category` says, and the names of the
-  others its galleries once had find nothing, 2026-12-25), the least pages (`pages:>=50`) and
-  tags left out (`-tag:"…"`, comma-separated). A gallery the person's blacklist hides (`blacklisted`, with a key) is
+  others its galleries once had find nothing, 2026-12-25), the least and the most pages (`pages:>=50`), the
+  least favourites, when it was posted, and tags left out (`-tag:"…"`, comma-separated). The search counts a date back from now (`uploaded:<=240h`)
+  and reads any number over 5000 as 5000 (`favorites:>=20000` finds what `>=5000` does; an age of more hours is asked in days), 2026-12-25. A gallery the person's blacklist hides (`blacklisted`, with a key) is
   left out of a part.
 - **Category and rating.** The category is the site's category tag (`artistcg` is `artist cg`, `asianporn`
   `asian porn`, declared), and `non-h` is `misc`, as today's galleries have it. The site is for adults, so every
@@ -125,12 +126,16 @@ owner's), the tags' names 15, the profile 45.
   path, so the same picture is always asked of the same server. A server that refuses a picture (403, 404) is
   dropped: `/config` is asked once more and the picture tried once more.
 - **`scanlator`** is who translated it, where the site says: a person with the role `translator`.
-- **Popular.** The site's "popular now" is `popular-today`, the source's `popular`; the other orders are a week, a
+- **Popular.** The front page's "Popular Now" is five galleries of its own (`/galleries/popular`), the list `popular-now`: not the first of
+  `popular-today`, which is the source's `popular`. The other orders are a week, a
   month and all time. The popular orders end after 20 pages (500 galleries): the site's `num_pages` says so, and the
   last part answers `next: null`.
 - **Doubled extensions.** A cover's and some thumbnails' paths end `.webp.webp` (`cover.webp.webp`, `2t.webp.webp`);
   the site serves them so, and they're asked as given (recorded: both answer a webp).
-- **A card's language** is read from its `tag_ids`, by the site's three language tags (12227 English, 6346 Japanese,
+- **Languages.** The site has sixteen language tags (`/tags/language`), and its search finds galleries by five: Japanese, Chinese, English,
+  Ukrainian (6) and Arabic (2). A gallery tagged `translated` may keep the original's `japanese` beside its own (all the Ukrainian ones do): the other
+  is its language. One with two languages and no `translated` has the first the site names.
+- **A card's language** is read from its `tag_ids`, by the site's language tags (145695 Ukrainian and 141693 Arabic by `/tags/language`; 12227 English, 6346 Japanese,
   seen in the recorded galleries' tags; 29963 Chinese, as nhviewer-universal's notes name it and the recorded
   `/tags/ids` answer confirms). `translated` (17249) and `rewrite` name no language: they're kept as tags of the kind
   `other`, as today's galleries keep them among their tags.
@@ -150,8 +155,6 @@ owner's), the tags' names 15, the profile 45.
 - With a key: favourites, and `cbz` and `torrent` files (the archive asks a `zip`: the pages and a `meta.json`,
   which the library skips; today's extension asks a `cbz`, the same pages with a `ComicInfo.xml`). None of the rest
   is a thing the model has.
-- The search's date and favourites terms (`uploaded:<7d`, `favorites:>=100`) work when typed, as the site's own
-  syntax; they're not filters of their own.
 
 ## What waits
 

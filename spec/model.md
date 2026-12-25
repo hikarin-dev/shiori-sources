@@ -135,6 +135,9 @@ once a source that offers them is installed: the source declares the word in its
 | rating | `erotica` | Erotica | above `suggestive` |
 | rating | `pornographic` | Pornographic | above `erotica` |
 
+`suggestive` is for a site's word for undress and innuendo (ecchi). `erotica` is only for a site that sets sex that isn't
+shown apart from sex that is, and `pornographic` is the rest: shown sex, and a site's one plain mark for adults ("18+", "Adult").
+
 - **This table is where such a word is spelled.** A source declares a word of this table, by its
   spelling and its name here, so every source says one thing one way. A word no source has
   needed yet is added here first.
@@ -192,7 +195,8 @@ once a source that offers them is installed: the source declares the word in its
     a word are read from there.
   - A work uploaded twice with nothing on the site joining the two is two works. A source never guesses by title.
 
-- **S2.13** Everything the site says of a title that the model has a place for is given. A title's page is opened whole, and
+- **S2.13** Everything the site says of a title that the model has a place for is given, and nothing it says of every title alike: some sites write the
+  same paragraph, or the same "similar" list (their newest), on each. Two unlike titles' pages read side by side show it. A title's page is opened whole, and
   the API's answer read whole, and each detail in them is given: the uploader's words, the votes, the links to other
   sites, what is like it, the other uploads. (One that costs a request of its own for every title opened is given only where the
   library shows it, as it shows a `translation`.) What the source doesn't give is named in `options.json` (`fields`,
@@ -225,7 +229,7 @@ alone, never the gallery's other fields (its address, its title, its ref).
 
 - **S2.10** `extra` holds what `derive` needs to answer the item again, within its size.
 - **S2.11** `derive(extra)` of an item answers that same item, field for field, and makes no
-  request (bar its `stats`, and its `chapters`, which are each a gallery of their own). Of any kept record it answers what the record holds, or `null`, and never fails.
+  request (its own `extra` included, bar its `stats`, and its `chapters`, which are each a gallery of their own). Of any kept record it answers what the record holds, or `null`, and never fails.
 
 ## A list of words can grow
 
@@ -240,7 +244,7 @@ general one (L3.3):
 | lock kind | locked, with no kind |
 | role | a person with no role |
 | category | `misc` |
-| status | left out |
+| status | left out ("Upcoming" is none of the four: the filter still offers it) |
 
 A rating isn't in this table: one the library doesn't know, and the source didn't declare,
 doesn't fit.

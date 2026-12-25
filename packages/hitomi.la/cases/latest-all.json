@@ -1,0 +1,36 @@
+{
+  "call": "list",
+  "args": [
+    "latest",
+    null
+  ],
+  "asks": [
+    "get-ltn-gold-usergeneratedcontent-net-index-all-nozomi-4af5a5a7",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4430788-js-80d3e06b",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4430787-js-d91a31f4",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4430786-js-a286741b",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4430785-js-3762009e",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4430783-js-efcd1249",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4430781-js-2f2b81d8",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4430778-js-61c07094",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4430776-js-2a858e74",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4430767-js-01ff44ee",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4430748-js-f6bfe7b0",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4430747-js-07fdebd4",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4430746-js-ec23cf6c",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4430745-js-dff830f0",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4430744-js-26f13fd8",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4430743-js-de92b0bf",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4430740-js-c3f15075",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4430737-js-dd01c85e",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4430736-js-e675f223",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4430731-js-936d61e6",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4430723-js-93fe8d25",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4430722-js-9e059085",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4430720-js-7ca22b29",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4430719-js-14d55eab",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4430718-js-44bc0dfa",
+    "get-ltn-gold-usergeneratedcontent-net-galleries-4430716-js-8a926615"
+  ],
+  "gives": "latest-all.answer.json"
+}

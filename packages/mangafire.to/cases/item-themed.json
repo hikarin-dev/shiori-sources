@@ -1,0 +1,10 @@
+{
+  "call": "item",
+  "args": [
+    "olmvz"
+  ],
+  "asks": [
+    "page-site-get-362e6633"
+  ],
+  "gives": "item-themed.answer.json"
+}

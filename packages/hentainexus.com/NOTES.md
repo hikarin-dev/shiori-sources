@@ -96,8 +96,8 @@ original (`.jpg` or `.png`), as today.
   gallery opened and its thumbnails are one request.
 - **Lists.** `latest` is the front page (the order the site adds galleries in, which isn't the galleries'
   numbers: an older gallery listed again comes first). `popular` is the "Popular" page (`/explore/hot`): one page
-  of 30, no next. "Most favourited" is the search ordered `sort:popular`, with no words. The pages filter and tags
-  left out are terms of the same search (`pages:>=50`, `-tag:"…"`), so the latest list with a filter is that
+  of 30, no next. "Most favourited" is the search ordered `sort:popular`, with no words. The filters
+  are terms of the same search (`pages:>=50`, `pages:<=30`, `favorites:>=50`, `-tag:"…"`), so the latest list with a filter is that
   search.
 - **People.** `Artist` is a person in the role `art`, `Author` (as the references name it) in the role `story`;
   both are searched by their prefixes (`artist:`, `author:`).
@@ -133,8 +133,7 @@ original (`.jpg` or `.png`), as today.
 
 - `/explore/recommend` ("Recommended for You": an account's), `/explore/categories` (lists of tags, artists, …),
   `/view/random`.
-- The search's `title:`, `description:` and `favorites:` terms work when typed, as the site's own syntax; they
-  aren't filters of their own.
+- The search's `title:` and `description:` terms work when typed, as the site's own syntax; they aren't filters of their own.
 - `image_avif`, an AVIF encode beside the WebP (not given signed out in the recorded reader page): the source takes
   the original where it's given, else the WebP, as today's galleries have them.
 - Its "Recommended for You" is made from a member's own favourites, and its "Categories" are indexes of names (read 2026-12-25).

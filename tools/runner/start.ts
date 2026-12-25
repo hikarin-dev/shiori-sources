@@ -160,6 +160,15 @@ function alive(pid: number): boolean {
   try { process.kill(pid, 0); return true; } catch (thrown) { return (thrown as NodeJS.ErrnoException).code === 'EPERM'; }
 }
 
+/** Asks one address of the site as a source's own request is asked, counted and recorded: the name of its recording. (No script of a page of the source's is run for it.) */
+export async function askFor(pkg: Package, address: string, o: Start = {}): Promise<{ recording?: string; error?: string }> {
+  const { pages, ...manifest } = pkg.manifest, plain = pages?.filter((p) => !p.run);
+  const asking = { ...pkg, dir: join(import.meta.dirname, '../asking'), manifest: { ...manifest, ...(plain?.length ? { pages: plain } : {}) } };
+  delete asking.family;
+  const { ran } = await develop(asking, 'record', [{ name: 'ask', call: 'search', args: [address], asks: [], needs: givesHere(pkg.manifest).includes('check') ? ['check'] : undefined }], o);
+  return { recording: ran[0]?.asks.at(-1), error: ran[0]?.error?.message };
+}
+
 /** Opens each of `pages` on the site, one after another, counted, and gives what `script` (pages.ts lookScript) saw of each. */
 export async function lookAt(pkg: Package, pages: PageCase[], script: string, { picture, ...o }: Start & { picture?: boolean } = {}): Promise<NonNullable<Result['looked']>> {
   const result = await holding(o, () => run(pkg, 'look', [], { timeout: LONGEST, ...o }, undefined, { pages, script, ...(picture ? { picture } : {}) }));

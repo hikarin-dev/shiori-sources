@@ -6,14 +6,15 @@ import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT } from './build.ts';
-import { caseFaults, stable } from './cases.ts';
+import { caseFaults, differs, stable } from './cases.ts';
 import {
   CODES, bucketFits, bucketInterval, declaredHosts, givenBy, givenByChapter, manifestFaults, matchMoved, paceOf, pageKey, refFault, shortIdFault,
   type Chapter, type How, type Item, type Json, type Manifest, type Moved,
 } from './host.ts';
 import { DECLARABLE } from '../lib/words.ts';
 import { siteReplaces } from './lint.ts';
-import { fieldsFault, inOrder, listingsFault, readerFault, tagsFault, togglesFault, unproven, why, wordsFault, type OfferedMore } from './offered.ts';
+import { choicesFault, fieldsFault, frontUnproven, inOrder, listingsFault, readerFault, tagsFault, togglesFault, unproven, why, wordsFault, type OfferedMore } from './offered.ts';
+import { joined, misfit, sameOfAll, untold } from './fits.ts';
 import { needsSignIn, type Package } from './store.ts';
 import type { Asked, Case, Loaded, Output, PageCase, PageSeen, PictureSeen, Ran } from './replay/shapes.ts';
 import { givesHere } from './runner/browser.ts';
@@ -348,13 +349,15 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
         if (r.derived.error) return `${c.name}: derive failed as "${r.derived.error.code}": ${r.derived.error.message}`;
         if (r.derived.value === null) return `${c.name}: derive(extra) answers null, and \`extra\` is the item's own`;
         const { stats: _derived, ...again } = r.derived.value as unknown as Item;
-        return stable(again) === stable(item) ? null : `${c.name}: derive(extra) isn't the item, field for field`;
+        return stable(again) === stable(item) ? null : `${c.name}: derive(extra) isn't the item, field for field: ${differs(again as unknown as Json, item as unknown as Json)}`;
       });
     },
     'S3.1': () => {
       const unlisted = listingsFault(e.offered, manifest);
       if (unlisted) return failed(unlisted);
       const idOf = (one: string | { id: string }) => (typeof one === 'string' ? one : one.id), sorts = (manifest.search?.sorts ?? []).map(idOf);
+      const front = e.pages ? frontUnproven(e.offered, manifest.home, e.pages.map((p) => p.case), e.live?.lists) : null;
+      if (front) return front.fault ? failed(front.fault) : none(`the site's front page: ${front.none!}`);
       const apart = e.pages && manifest.search ? unproven(manifest.lists.map(idOf).filter((id) => !sorts.includes(id) && !e.offered?.unshown?.[id]?.trim()), e.pages.map((p) => p.case), e.live?.lists) : null;
       if (apart) return apart.fault ? failed(apart.fault) : none(apart.none!);
       const parts = of('list', 'search');
@@ -376,9 +379,31 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
     'S3.4': () => {
       const spans = (f: { options?: (string | { id: string })[] }) => (f.options ?? []).map((o) => (typeof o === 'string' ? o : o.id)).filter((id) => SPANS.test(id));
       const window = manifest.filters?.find((f) => spans(f).length > 1);
-      return window ? failed(`the filter "${window.id}" is a window of time (${spans(window).join(', ')}): each is a list of its own, and an order of the search where that takes it`) : ((fault) => (fault ? failed(fault) : pass))(optionsFault(e.offered, manifest) ?? wordsFault(e.offered, manifest));
+      if (window) return failed(`the filter "${window.id}" is a window of time (${spans(window).join(', ')}): each is a list of its own, and an order of the search where that takes it`);
+      const fault = optionsFault(e.offered, manifest) ?? choicesFault(e.offered, manifest) ?? wordsFault(e.offered, manifest);
+      if (fault) return failed(fault);
+      // What each filter answers is what was asked for, and is something: an empty answer shows nothing of a filter.
+      // (What a card leaves out, the title opened or its details say.)
+      const told = new Map<string, Item>();
+      for (const item of of('item', 'detailsOf').flatMap(({ c, r }) => (c.call === 'item' ? [r.value as unknown as Item] : r.value as unknown as Item[]))) told.set(item.ref, { ...told.get(item.ref), ...item });
+      const asks = of('list', 'search').map(({ c, r }) => ({ c, how: (c.args[2] ?? {}) as How, items: (r.value as unknown as { items: Item[] }).items.map((item) => ({ ...told.get(item.ref), ...item })) }));
+      for (const { c, how, items: got } of asks) { const wrong = misfit(got, how, manifest); if (wrong) return failed(`${c.name}: ${wrong}`); }
+      const chose = (how: How, id: string) => how.filters?.[id] !== undefined;
+      const bare = (manifest.filters ?? []).find(({ id }) => asks.some(({ how }) => chose(how, id)) && !asks.some(({ how, items: got }) => chose(how, id) && got.length));
+      if (bare) return none(`every case that chooses the filter "${bare.id}" finds nothing, which shows nothing of it: choose what a recorded title has`);
+      // Each filter whose meaning the model has a word for is seen to hold on one title at least.
+      const shows = new Set(asks.flatMap(({ how, items: got }) => { const mute = untold(got, how, manifest); return got.length ? Object.keys(how.filters ?? {}).filter((id) => !mute.has(id)) : []; }));
+      const unseen = asks.flatMap(({ c, how, items: got }) => (got.length ? [...untold(got, how, manifest)].filter(([id]) => how.filters?.[id] !== undefined && !shows.has(id)).map(([, what]) => ({ c, what, ref: got[0]!.ref })) : []))[0];
+      if (unseen) return none(`${unseen.c.name} asks for ${unseen.what}, and no title it answers says whether it is: open one of them in an \`item\` case ("${unseen.ref}"), so it can be held against the filter`);
+      const at = joined(manifest);
+      return !at.length || asks.some(({ how, items: got }) => got.length && at.every((id) => chose(how, id))) ? pass
+        : none(`no case asks for ${at.join(', ')} at once and finds something (a site may join them by "or"): choose what one recorded title has of each`);
     },
-    'S2.13': () => ((fault) => (fault ? failed(fault) : pass))(fieldsFault(e.offered, manifest)),
+    'S2.13': () => {
+      if (manifest.adult && !manifest.gives.includes('rating') && !manifest.defaults?.rating) return failed('the site is for adults (`adult`), and nothing says its titles\' rating: `rating` where a title\'s page says it, or `defaults.rating` for the whole site (model.md, Categories and ratings)');
+      const fault = fieldsFault(e.offered, manifest) ?? sameOfAll(of('item').map(({ r }) => r.value as unknown as Item));
+      return fault ? failed(fault) : pass;
+    },
     'S2.12': () => {
       const by = e.offered?.versions, told = items.flatMap((i) => (i.related ?? []).filter((r) => r.relation === 'translation'));
       if (by !== 'item' && by !== 'chapters' && !by?.left?.trim()) return failed('options.json has no `versions`: the call that tells a title\'s other versions (`item`, `chapters`), or what was opened to know the site links none');

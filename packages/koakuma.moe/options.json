@@ -24,7 +24,13 @@
     "Search words with a tag's namespace": "tags",
     "artist:": "people",
     "-tag": "exclude",
-    "lang (one)": "languages"
+    "lang (one)": "languages",
+    "favorites:": "favourites",
+    "rating:": "stars",
+    "uploaded:>=": "after",
+    "uploaded:<=": "before",
+    "pages:>=": "pages",
+    "pages:<=": "pages-most"
   },
   "lists": {
     "popular": "the API ranks its windows of popularity itself and takes no words with them, and the search page has no such order",
@@ -80,6 +86,12 @@
     }
   },
   "listings": {
+    "Front page: Popular": "popular",
+    "Front page: Latest uploads": "latest",
+    "Front page: Latest: Koharu, Sukebe, Koakuma": {
+      "left": "the latest uploads of one of its partitions: the filter Partitions",
+      "because": "filter"
+    },
     "Browse": "latest",
     "Popular, day": "popular-day",
     "Popular, week": "popular",
@@ -112,7 +124,12 @@
     "tag:, female:, male:, mixed:, parody:, character:, group:, cosplayer:, magazine:, location:, other:": "tags",
     "\"two words\", name$, name*, weak:": "typed",
     "a OR b, ~a ~b, ( ), -( )": "typed",
-    "title:, pages:, favorites:, rating:, uploaded:, user:, comment:, gid:, source:": "typed"
+    "title:, user:, comment:, gid:, source:": "typed",
+    "pages:": "pages",
+    "favorites:": "favourites",
+    "rating:": "stars",
+    "uploaded:>": "after",
+    "uploaded:<": "before"
   },
   "reader": {
     "Paged": "reader",
@@ -122,5 +139,15 @@
   "tags": {
     "count": 30000,
     "at": "https://koakuma.moe/tags"
+  },
+  "choices": {
+    "category": {
+      "count": 5,
+      "at": "https://koakuma.moe/browse"
+    },
+    "language": {
+      "count": 15,
+      "at": "https://koakuma.moe/browse"
+    }
   }
 }

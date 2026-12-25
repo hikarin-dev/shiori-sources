@@ -235,12 +235,14 @@ of the points beside it.
 | A series' chapters, and its volumes, run from the first to the last in each language | S2.5 |
 | Where the person chooses `languages`: none by default, every series says the ones it has, each language a chapter says is an option, and a series with no chapter in those chosen lists those it has | S2.5 |
 | `options.json` (`fields`) says why each detail of the model the source doesn't give is left out, and none it does give | S2.13 |
+| No two titles have the same description, or the same titles related to them: what a site writes on every page says nothing of one | S2.13 |
 | With no languages chosen, a whole roster has a chapter in every language its series says it has, bar a title `options.json` (`languages`) names | S2.5 |
 | `extra` is within its size, `derive(extra)` of each item answers that item with no request, and no case expects derive to fail | S2.10, S2.11, S3.12 |
 | `options.json` says how the site gives a title's other versions. By `item`: a case answers one, and each says its language. By `chapters`: a chapter says its language. None: no item answers one | S2.12 |
-| A list's parts move on: no item twice, and the last `next` is `null`. `options.json` (`listings`) names every list the site shows, each a list or an order of the source or left out for one of the four reasons ([package.md](package.md)). Each list the search has no order for has a page case that shows it (`list`), and `live` found most of its first ten titles on the site's page, in that order | S3.1 |
+| A list's parts move on: no item twice, and the last `next` is `null`. `options.json` (`listings`) names every list the site shows, each a list or an order of the source or left out for one of the reasons there are ([package.md](package.md)). Each list the search has no order for, and each its front page shows ("Front page: …"), has a page case that shows it (`list`), and `live` found most of its first ten titles on the site's page, in that order | S3.1 |
 | A window of time (today, this week) is a list or an order, never a filter | S3.4 |
-| `options.json` and the manifest name the same orders and filters, each left out has its reason, the manifest's filters come in the library's order ([package.md](package.md), Filters), and each list is an order of the search or says why not; `words` says what the search box understands, each a filter, a part of the search, typed, or left out for a reason. `exclude` is typed only where the site has over 200 tags (`tags`) | S3.4 |
+| What a search or a list answers is what it was asked for: four titles in five of those whose card says the detail fit each filter, tag, person and language of the case. Every filter is chosen by a case that finds something, one title at least saying the detail (on its card, or opened by an `item` case), and one case asks at once for the genre, the type, the language, the status and the year, as many of them as the source has, and finds something | S3.4, S3.5 |
+| `options.json` and the manifest name the same orders and filters, each left out has its reason, the manifest's filters come in the library's order ([package.md](package.md), Filters), and each list is an order of the search or says why not; `words` says what the search box understands, each a filter, a part of the search, typed (never a number or a day), or left out for a reason. `choices` counts what the site has of each filter that is a list of its words, and the options and those left out by name make up the count. `exclude` is typed only where the site has over 200 tags (`tags`) | S3.4 |
 | `options.json` says what the site's API offers: every request by the call that makes it or why it's left out, and whether it answers several items at once, gives a whole work as one file, and what a key adds. A request for several items isn't left unused by `details: each`, nor a file by a source with no `archive` | S3.16 |
 | Thumbnails go on to the last page the item says, shown by a long work | S3.10 |
 | The tags, people, counts, category and language an item says are on a card too, and `details` says `apart` or `each` by what they cost; `apart` is shown with as many cards as the longest part has | S3.6 |
@@ -327,12 +329,13 @@ build of a source**, and it stops when they're spent. Everything already recorde
 - A look at the site while researching goes through the recorder too, and counts.
 - The number is this repository's, and only the owner changes it.
 - **The owner can grant one build more.** The grant is written beside the build's recordings
-  (`granted.json`: how many, the day, what for), on the owner's word and no one else's, and
+  (`granted.json`: how many more than the 60, the day, what for), on the owner's word and no one else's, and
   the tools add it to the number for that build alone.
 - Requests go out at the source's declared pace, never faster.
 - A site's page loads all its own pictures and scripts, dozens at once: a page that earns a pass is best a light one.
 - **Every request on the sources' session counts:** a source's own, a site page's load, and what
-  that page loads in turn. What the owner's own windows load (`sign-in`, `pass`) doesn't: it's
+  that page loads in turn. A page opened to be read (`look`, `read`) counts as one, as a person's visit to it would.
+  Where a check stands before it, the request that meets the check and the page that passes it count too. What the owner's own windows load (`sign-in`, `pass`) doesn't: it's
   their own hand.
 - A build whose budget is spent is refused before the runner is started.
 - **The count is kept beside the build's recordings** (`spent.json`) and committed with them, as

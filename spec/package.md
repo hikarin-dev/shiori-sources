@@ -28,6 +28,7 @@ fewer. Its `api` is written from that documentation, read whole:
   "orders": { "Most viewed": "popular", "Random": { "left": "it has no parts that move on" } },
   "filters": { "Genres": "genre", "Author": "people", "Uploader": { "left": "why" } },
   "lists": { "featured": "why the site's search can't be in this list's order" },
+  "choices": { "genre": { "count": 38, "at": "https://example.org/genres", "left": { "AI Art": "the site's own count of it is 0" } } },
   "listings": { "Front page: Trending": "trending", "Top 100: all time": "top-all", "Random": { "left": "why", "because": "chance" } },
   "tags": { "count": 5400, "at": "https://example.org/tags" },
   "words": { "-word": "exclude", "\"a phrase\"": "typed", "uploader:": "uploader" },
@@ -56,7 +57,7 @@ of the search too. `check` fails what's missing on either side (S3.4).
 
 `listings` is every list and ranking the site shows a visitor (S3.1), by its name there: its front page's parts, its
 menus', a "top" or "popular" page's, each window of time by itself. Each is the manifest's list or the search's order
-that is it, or `{ "left": …, "because": … }`, `because` one of these four and nothing else:
+that is it, or `{ "left": …, "because": … }`, `because` one of these and nothing else:
 
 | `because` | The list |
 |---|---|
@@ -64,11 +65,17 @@ that is it, or `{ "left": …, "because": … }`, `because` one of these four an
 | `other` | holds no title whose pages are pictures: people, names of tags, files, novels |
 | `chance` | is titles by chance |
 | `filter` | is what a filter of the source gives |
+| `unnamed` | is covers the site picks itself (its banners), under no heading and with no page of their own |
 
 One that is none of them is owed, however it is made: a list the staff pick by hand, one that changes with the season, one
 whose request only the site's own scripts name (`read` writes down what they asked for). A list the manifest has is one of
 the `listings`. One the search has no order for has a page case that shows it (`list`, [capture.md](capture.md)): `live` asks
 the source for it and opens the site's page in the same run, and most of its first ten titles have to be there, in that order.
+
+What the front page shows is named so, "Front page: Popular Now", each part of it, or "Front page" alone and left out where it lists no title. Each
+one that is the source's is held against the front page itself: a page case at the site's home address, with `list` and, where the page shows
+several, `within`. A row that shows some of a page of its own, in another order, has that page's path in its name, "Front page: Recommended
+(/titles/recommended)", and is held against that page. A name says nothing sure: "Popular Now" was taken for the search's "popular today", and was another five titles.
 
 `unshown` is each list no page of the source's own site shows, by its id, with where it is shown instead (a sister site's
 toplists, by their address) or what was opened: nothing can be held against it.
@@ -76,10 +83,17 @@ toplists, by their address) or what was opened: nothing can be held against it.
 `tags` is how many tags the site has, or more than how many (`count`), and the address that lists them (`at`): for a source
 whose `exclude` is typed. With 200 or fewer they're ticked instead (S3.4).
 
+`choices` is how many choices the site itself has of each filter whose options are its own words (S3.4): `type`, `category`, `language`,
+`original`, `genre`, `theme`, `format`, `warning`, `demographic`, `status`. `count` is counted where the site lists them all (`at`): an address of its API
+that answers its tags, its languages, or the page whose control shows every one. Never from the options written, nor from a reference. `left` is each
+the source leaves out, by its name there, with the reason (a language no title is found in). The filter's options (its own `any` or `all` aside) and those left out
+make up the count, or `check` fails.
+
 `words` is what the site's search box understands beside plain words (S3.4), as a person types it there: a word left
 out, a phrase, a person who uploaded, a field by its name. It's read from the search's own help page. Each is the
 manifest's filter for it, or `tags`, `people` or `languages`; `typed` where it reaches the site as the person types it and
-no control is worth having; or `{ "left": … }`. Where the box takes plain words alone the whole is `{ "left": … }`.
+no control is worth having; or `{ "left": … }`. A field that is a number or a day (pages, favourites, the score, when it was posted) is
+always worth one, and `typed` fails for it: `pages`, `pages-most`, `favourites`, `stars`, `after`, `before`. Where the box takes plain words alone the whole is `{ "left": … }`.
 
 `reader` is each way the site's own reader shows pages (S11.1): a strip, page by page, a volume. Each has other
 elements, so each names the case of `cases/pages/` that shows it.
@@ -130,7 +144,8 @@ What reaches a host is **the published package**, made by the release job alone
 computes, `source.js` (the source's module bundled with the helpers it uses and its family's
 code, its types taken out), `page.js` (`page.ts`, the same way: one script that leaves its
 functions in a single object, listed in the index with its hash where a site page has `run`),
-`capture.js` (`capture.ts` and the source's own module, the same way, where the package has one),
+`capture.js` (`capture.ts` and the source's own module, the same way, where the package has one; `capture.ts` itself
+imports nothing of `source.ts`: a line both need is written in each),
 and `report.json`.
 
 `source.js` is one plain script, not a module: run in a frame, it leaves the source's `open` at
@@ -150,7 +165,8 @@ address to fetch it from and nothing to import.
   source keeping anything. `capture.ts` reads the page's elements and address, and besides the
   above sends no message and listens to nothing.
 - **S1.4** A source keeps nothing between calls. Each call gives the same answer in a fresh frame
-  as in a used one.
+  as in a used one, a moment later too. A time written as how long ago ("2 days ago") is counted back from the clock
+  brought down to the hour (`now`, of the helper `seconds`), or the same page answers another second each time.
 - **S1.5** `NOTES.md` names each reference the source was researched from, with its address.
 
 ## The manifest
@@ -178,7 +194,7 @@ interface Manifest {
   names?: Record<Lang, string>;
   home: Address;                   // the site's front page
   icon?: Address;                  // the site's own icon, at a lasting address; for a site with none, a small mark drawn
-                                   // for the package, as an SVG `data:` address. Shown beside the source's name
+                                   // for the package, as an SVG in base64 (`data:image/svg+xml;base64,…`). Shown beside the source's name
   kind: 'works' | 'series' | 'both';
   adult: boolean;                  // for Safe Mode
   languages: Lang[];               // the languages it serves works in
@@ -264,7 +280,7 @@ interface Words {
     rank in the order written. So the app can hide it without knowing the word.
 - **`gives` names fields of the model:** an item's by their names (`cover`, `tags`, `people`,
   …), the counts and the stats one by one (`counts.pages`, `stats.score`), and a chapter's as
-  `chapter.number`, `chapter.posted` and so on. `ref`, `title` and `extra` are never listed.
+  `chapter.number`, `chapter.posted` and so on (`chapters` too, where the item carries them). `ref`, `title` and `extra` are never listed.
 
 - **An id of the source's own** (a list's, a filter's, an option's, a setting's, a page's, a
   route's) is one word: lower case letters, digits, `-` and `_`, starting with a letter, at most
@@ -313,9 +329,9 @@ first comes first, then what narrows less or is used less. `check` holds the man
 | 1. What it is | `rating`, `type`, `category` | the content rating (or adult content, yes or no); manga, manhwa…; doujinshi, artist CG… |
 | 2. Its language | `language`, `original` | what it can be read in; what it was made in |
 | 3. What it's about | `genre`, `not-genre`, `theme`, `not-theme`, `format`, `not-format`, `warning`, `not-warning`, `any`, `not-all`, `demographic`, `not-demographic`, `exclude` | each choice with its leave-out right after it; `format`: long strip, anthology, oneshot…; `warning`: what a reader is warned of (gore, violence); `any`: any of those chosen, not all; `not-all`: only titles with all of those left out go, not with any; `exclude`: tags left out, typed, where the site has over 200 |
-| 4. When | `status`, `year`, `year-to`, `before` | ongoing, completed…; the years it's from; posted on or before a day |
+| 4. When | `status`, `year`, `year-to`, `after`, `before` | ongoing, completed…; the years it's from; posted on or after a day, on or before one, as `YYYY-MM-DD` in UTC, the day itself included, where the site takes a date or an age |
 | 5. How long | `chapters`, `chapters-most`, `pages`, `pages-most` | at least, at most |
-| 6. How it's liked | `stars`, `hot` | the least score; what is read most now |
+| 6. How it's liked | `stars`, `favourites`, `hot` | the least score; at least so many favourites; what is read most now |
 | 7. Where it's from | `collection`, `uploader` | a part of the site; who posted it |
 | 8. What else it has or lacks | `only`, `hide` | boxes to tick: show only those that… (expunged, with a torrent), leave out those that… (duplicates); and any filter this table doesn't name |
 | 9. The account's own settings | `lift` | boxes to tick: which of the filters a person set on the site don't count here (its language, uploader, tags) |
@@ -426,7 +442,8 @@ Points:
   or more digits alone, which is the app's own id space. (An existing source's refs stay as they
   are: S9.2.)
 - **S1.14** Every ref has a short id of at most 24 characters from `[A-Za-z0-9_-]`, never an
-  address. Where the site's id is longer, the short id is its first 8 characters.
+  address. Where the site's id is longer, the short id is its first 8 characters. (A name in an address is an id like any
+  other, whole up to 24: code says so, `shortId`, where a template can't.)
 - **S1.15** A source whose items have addresses of their own gives `link` and `reads`.
   `reads(link(ref))` is `ref`, for every ref, and `link` answers an address a person can open.
 

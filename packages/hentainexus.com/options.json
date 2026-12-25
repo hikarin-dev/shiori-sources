@@ -10,8 +10,10 @@
   "filters": {
     "tag:, magazine:, publisher:, event:, circle:, parody:": "tags",
     "artist:": "people",
-    "pages:": "pages",
-    "-word": "exclude"
+    "-word": "exclude",
+    "pages:>=": "pages",
+    "pages:<=": "pages-most",
+    "favorites:": "favourites"
   },
   "lists": {
     "favourites": "the list of the most favourited is a page of its own, and the search has no such order"
@@ -41,7 +43,7 @@
     "key": "a sign-in: the whole gallery as one file, and the pages' originals"
   },
   "listings": {
-    "Front page": "latest",
+    "Front page: Latest": "latest",
     "Popular": "popular",
     "Most favourited (`sort:popular`)": "favourites",
     "Recommended for You": {
@@ -66,10 +68,11 @@
     "tag:, magazine:, publisher:, event:, circle:, parody:": "tags",
     "artist:, author:": "people",
     "pages:": "pages",
-    "\"two words\", title:, description:, favorites:, sort:popular": "typed",
+    "\"two words\", title:, description:, sort:popular": "typed",
     "favorited:": {
       "left": "a member's own favourites"
-    }
+    },
+    "favorites:": "favourites"
   },
   "reader": {
     "A page of the gallery": "reader"

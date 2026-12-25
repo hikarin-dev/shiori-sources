@@ -1,5 +1,6 @@
 {
   "address": "https://hentainexus.com/",
+  "list": "latest",
   "keep": [
     "a[href*='/view/']"
   ],

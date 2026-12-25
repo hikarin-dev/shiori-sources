@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://ltn.gold-usergeneratedcontent.net/tag/female:bikini-all.nozomi",
+    "headers": {
+      "referer": "https://hitomi.la/"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://ltn.gold-usergeneratedcontent.net/tag/female:bikini-all.nozomi",
+    "headers": {
+      "content-type": "application/x-nozomi",
+      "content-length": "224636"
+    },
+    "body": "get-ltn-gold-usergeneratedcontent-net-tag-female-bikini-all-nozo-82657ac2.bin"
+  },
+  "at": "2026-12-25T13:55:27.367Z"
+}

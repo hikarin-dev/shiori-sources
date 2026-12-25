@@ -5,8 +5,9 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { bootScript, sourceScript } from '../build.ts';
 import { owedLive, signedOutCases, verdicts, waiting, type Evidence, type LiveRecord } from '../checks.ts';
-import type { Chapter, Json, Manifest } from '../host.ts';
-import { FILTER_ORDER, fieldsFault, listingsFault, owedFields, pageFault, readerFault, tagsFault, togglesFault, unproven, wordsFault } from '../offered.ts';
+import { joined, misfit, sameOfAll, untold } from '../fits.ts';
+import type { Chapter, Item, Json, Manifest } from '../host.ts';
+import { choicesFault, FILTER_ORDER, fieldsFault, frontUnproven, listingsFault, owedFields, pageFault, readerFault, tagsFault, togglesFault, unproven, wordsFault } from '../offered.ts';
 import { reportOf } from '../release.ts';
 import { nameOf, siteValues } from '../store.ts';
 import { withBrowser } from '../replay/run.ts';
@@ -44,7 +45,7 @@ const answers = new Map<string, Json>([
 
 /** What the made-up site offers, as its source's `options.json` would say it. */
 const offered = {
-  seen: ['https://example.org/search'], orders: {}, filters: {}, listings: { Popular: 'popular' }, reader: { Strip: 'reader' },
+  seen: ['https://example.org/search'], orders: {}, filters: {}, listings: { 'Front page': { left: 'the same titles, with an article', because: 'other' }, Popular: 'popular' }, reader: { Strip: 'reader' },
   fields: { [owedFields('series').filter((name) => !manifest.gives.includes(name)).join(', ')]: 'a title\'s page says none of them' },
 } as unknown as NonNullable<Evidence['offered']>;
 
@@ -431,7 +432,7 @@ test('S3.4 every order and filter the site offers is had or left out with a reas
   const m: Manifest = { ...manifest, lists: ['popular', 'latest'], search: { sorts: ['popular'], tags: ['genre'] }, filters: [{ id: 'status', name: 'Status', kind: 'one', options: ['ongoing'] }] } as unknown as Manifest;
   const e = await evidence([], m);
   const says = (offered: Evidence['offered']) => { const v = verdicts({ ...e, offered })['S3.4']!; return `${v.is}: ${v.why}`; };
-  const seen = ['https://example.org/search'], whole = { seen, orders: { 'Most viewed': 'popular' }, filters: { Status: 'status', Genres: 'tags' }, lists: { latest: 'its search has no such order' }, words: { '-word': { left: 'made up' } } };
+  const seen = ['https://example.org/search'], one = { count: 1, at: seen[0]! }, whole = { seen, choices: { status: one, type: one }, orders: { 'Most viewed': 'popular' }, filters: { Status: 'status', Genres: 'tags' }, lists: { latest: 'its search has no such order' }, words: { '-word': { left: 'made up' } } };
   assert.match(says(undefined), /fail: there is no options\.json/);
   assert.match(says({ ...whole, orders: { ...whole.orders, Oldest: 'oldest' } }), /order "Oldest" is "oldest", which the manifest doesn't have/);
   assert.match(says({ ...whole, orders: { ...whole.orders, Oldest: { left: ' ' } } }), /"Oldest" is left out with no reason/);
@@ -446,6 +447,53 @@ test('S3.4 every order and filter the site offers is had or left out with a reas
   assert.match(having('type', 'status', 'colour'), /^untested/);
   assert.match(having('status', 'type', 'colour'), /aren't in the library's order .*: "status" stands where "type" belongs\. In order: type, status, colour$/);
   assert.match(having('colour', 'type', 'status'), /"colour" stands where "type" belongs/);
+});
+
+test('S3.4, S3.5 what a search answers is what it was asked for, wherever a card says so', () => {
+  const m = { ...manifest, search: { sorts: ['popular'] }, filters: [
+    { id: 'type', name: 'Type', kind: 'many', options: [{ id: 'mh', name: 'Manhwa' }] }, { id: 'genre', name: 'Genres', kind: 'many', options: [{ id: '7', name: 'Slice of Life' }, 'none'] },
+    { id: 'not-genre', name: 'Without genres', kind: 'many', options: ['gore'] }, { id: 'status', name: 'Status', kind: 'one', options: [{ id: 'end', name: 'Completed' }] },
+    { id: 'year', name: 'Year', kind: 'text' }, { id: 'pages', name: 'At least', kind: 'one', options: ['min-50'] }] } as unknown as Manifest;
+  const title = (more: object) => ({ ref: 'a', title: 'A', tags: [{ kind: 'genre', name: 'slice of life' }], category: 'manhwa', status: 'completed', years: { start: 2023 }, ...more }) as unknown as Item;
+  const every = { type: ['mh'], genre: ['7'], 'not-genre': ['gore'], status: 'end', year: '2023', pages: 'min-50' };
+  assert.equal(misfit([title({})], { filters: every }, m), null, 'by an option\'s name as by its id; what a card doesn\'t say is no fault');
+  assert.match(misfit([title({}), title({ years: { start: 2020 } })], { filters: every }, m)!, /asks for year 2023, and 1 of the 2 titles that say aren't so \("A"\): the site ignores it, or joins/);
+  assert.match(misfit([title({ counts: { pages: 12 } })], { filters: every }, m)!, /asks for pages min-50/);
+  assert.match(misfit([title({ tags: [{ kind: 'genre', name: 'gore' }] })], { filters: { 'not-genre': ['gore'] } }, m)!, /not-genre gore/);
+  assert.match(misfit([title({ language: 'en' })], { language: 'fr' }, m)!, /language fr/);
+  const tagged = (kind: string) => [title({ tags: [{ kind, name: 'big hat' }] })];
+  assert.match(misfit(tagged('tag:female'), { filters: { exclude: 'gore, female:big hat' } }, m)!, /exclude gore, female:big hat/);
+  assert.equal(misfit(tagged('tag:male'), { filters: { exclude: 'female:big hat' } }, m), null, 'another namespace is another tag');
+  assert.match(misfit([title({ people: [{ name: 'Kim', roles: ['art'] }] })], { people: [{ name: 'Lee', role: 'art' }] }, m)!, /person Lee/);
+  assert.equal(misfit([title({})], { filters: { genre: ['none'] } }, m), null);
+  assert.equal(misfit(Array.from({ length: 10 }, (_, i) => title(i ? {} : { status: 'ongoing' })), { filters: every }, m), null, 'a site\'s index runs a little behind');
+  assert.deepEqual(joined(m), ['genre', 'type', 'status', 'year']);
+  assert.deepEqual(joined({ ...m, filters: [m.filters![0]!] }), [], 'one alone joins nothing');
+});
+
+test('S2.13 what two unlike titles say word for word is the site\'s own', () => {
+  const title = (ref: string, more: object) => ({ ref, title: `Title ${ref}`, ...more }) as unknown as Item, near = (...refs: string[]) => ({ related: refs.map((ref) => ({ ref, relation: 'similar' })) });
+  assert.match(sameOfAll([title('a', near('x', 'y')), title('b', near('x', 'y'))])!, /"a" and "b" have the same related titles/);
+  assert.match(sameOfAll([title('a', { description: 'Read it here.' }), title('b', { description: 'Read it here.' })])!, /the same description/);
+  assert.equal(sameOfAll([title('a', near('x', 'y')), title('b', near('y', 'z')), title('a', near('x', 'y'))]), null);
+  assert.equal(sameOfAll([title('a', { description: 'One.', ...near('b') }), title('b', { description: 'One.' })]), null, 'a version of the same work');
+});
+
+test('S3.4 a filter is shown by a search that finds something, and those a card shows by one that asks for all of them', async () => {
+  const m = { ...manifest, search: { sorts: ['popular'] }, filters: [{ id: 'status', name: 'Status', kind: 'one', options: ['ongoing'] }, { id: 'year', name: 'Year', kind: 'text' }] } as unknown as Manifest;
+  const e = await evidence([], m);
+  const says = (items: object[], filters: object) => {
+    const c: Case = { name: 'asked', call: 'search', args: ['', null, { filters } as Json], asks: [], gives: 'x', proves: ['S3.4'] }, run = e.out.ran[0]!;
+    const value = { items, next: null } as unknown as Json;
+    const v = verdicts({ ...e, answers: new Map([...e.answers, ['asked', value]]), pkg: { ...e.pkg, cases: [...e.pkg.cases, c] }, out: { ...e.out, ran: [...e.out.ran, { ...run, name: 'asked', value, asked: [], exchanged: [], again: { ...run.again, value } }] },
+      offered: { ...e.offered!, orders: { Popular: 'popular' }, filters: { Status: 'status', Year: 'year' }, choices: { status: { count: 1, at: 'https://example.org/search' } }, words: { left: 'plain words' } } })['S3.4']!;
+    return `${v.is}: ${v.why}`;
+  };
+  const title = { ref: 'a1', title: 'First', status: 'ongoing', years: { start: 2020 } };
+  assert.match(says([], { status: 'ongoing' }), /^untested: every case that chooses the filter "status" finds nothing/);
+  assert.match(says([title], { status: 'ongoing' }), /^untested: no case asks for status, year at once/);
+  assert.match(says([title], { status: 'ongoing', year: '2021' }), /^fail: asked: it asks for year 2021/);
+  assert.match(says([title], { status: 'ongoing', year: '2020' }), /^pass/);
 });
 
 test('S3.4 the order of the filters is the one the spec\'s table has', () => {
@@ -483,6 +531,35 @@ test('S3.1 a list the search has no order for is held against the site\'s own pa
   assert.equal(unproven(['popular-week'], pages, { week: 'same' }), null);
 });
 
+test('S3.4 the choices a site has are counted, each an option or left out by name', () => {
+  const m = { ...manifest, filters: [{ id: 'genre', name: 'Genres', kind: 'many', options: ['drama', 'comedy'] }, { id: 'status', name: 'Status', kind: 'one', options: ['any', 'ongoing'] }, { id: 'pages', name: 'Pages', kind: 'one', options: ['any', 'min-20'] }] } as unknown as Manifest;
+  const at = 'https://example.org/genres', status = { count: 1, at };
+  assert.match(choicesFault({}, m)!, /doesn't say how many the site has of "genre"/);
+  assert.match(choicesFault({ choices: { genre: { count: 3, at }, status } }, m)!, /the site has 3 of "genre", and the filter has 2/);
+  assert.equal(choicesFault({ choices: { genre: { count: 3, at, left: { Unused: 'no title has it' } }, status } }, m), null, 'the control\'s own "any" is no choice of the site\'s, and a number has none');
+  assert.match(choicesFault({ choices: { genre: { count: 3, at, left: { Unused: ' ' } }, status } }, m)!, /"Unused" of "genre" is left out with no reason/);
+});
+
+test('S3.1 a list of the front page is held against the front page itself', () => {
+  const listings = { listings: { 'Front page: Popular Now': 'popular', 'Menu: New': 'new' } }, home = 'https://example.org/';
+  const page = (address: string) => [{ name: 'front', list: 'popular', address }];
+  assert.match(frontUnproven(listings, home, page('https://example.org/search?sort=popular'), { front: 'same' })!.none!, /no page case shows the list "popular"/);
+  assert.equal(frontUnproven(listings, home, page('https://example.org'), { front: 'same' }), null);
+  assert.equal(frontUnproven({ listings: { 'Front page: Popular (/popular)': 'popular' } }, home, page('https://example.org/popular'), { front: 'same' }), null, 'a row that is a part of a page of its own');
+  assert.match(frontUnproven(listings, home, page(home), { front: '9 of its first 10 titles aren\'t on the site\'s page of it' })!.fault!, /^the list "popular": 9 of/);
+});
+
+test('S3.4 a filter of numbers or days is held against the titles that say them', () => {
+  const m = { ...manifest, filters: [] } as unknown as Manifest;
+  const items = [{ ref: 'a', title: 'A', posted: Date.parse('2025-01-12') / 1000, counts: { pages: 30 }, stats: { favourites: 60 } }] as unknown as Item[];
+  const says = (filters: object) => misfit(items, { filters } as never, m);
+  assert.equal(says({ after: '2025-01-10', before: '2025-01-12', 'pages-most': '30', favourites: '50' }), null);
+  assert.match(says({ after: '2025-01-20' })!, /it asks for after 2025-01-20/);
+  assert.match(says({ before: '2025-01-05' })!, /it asks for before 2025-01-05/);
+  assert.match(says({ favourites: '100' })!, /favourites 100/);
+  assert.deepEqual([...untold([{ ref: 'a', title: 'A' }], { filters: { after: '2025-01-10' } } as never, m)], [['after', 'after 2025-01-10']], 'a card that says nothing of it shows nothing');
+});
+
 test('S2.13, S3.1, S3.4, S11.1 what the site offers is had or left out in words: details, lists, the search box, the reader', () => {
   const m = { ...manifest, lists: ['popular'], search: { sorts: ['rated'], tags: ['genre'] }, filters: [{ id: 'exclude', name: 'Exclude tags', kind: 'text' }] } as unknown as Manifest;
   const lost = owedFields('series').filter((name) => !m.gives.includes(name));
@@ -496,17 +573,21 @@ test('S2.13, S3.1, S3.4, S11.1 what the site offers is had or left out in words:
   assert.ok(!owedFields('works').includes('chapter.number') && !owedFields('series').includes('uploader'));
 
   assert.match(listingsFault({}, m)!, /has no `listings`/);
-  assert.equal(listingsFault({ listings: { Popular: 'popular', 'Best of all time': 'rated', Random: { left: 'one title, by chance', because: 'chance' } } }, m), null, 'a list is a list or an order of the search');
-  assert.match(listingsFault({ listings: { Popular: 'popular', 'Best of the week': 'week' } }, m)!, /"Best of the week" is "week", which is no list/);
-  assert.match(listingsFault({ listings: { Popular: 'popular', Random: { left: '', because: 'chance' } } }, m)!, /"Random" is left out with no reason/);
-  assert.match(listingsFault({ listings: { Popular: 'popular', 'Staff picks': { left: 'its staff change it' } as never } }, m)!, /"Staff picks" is left out with no `because` that holds/);
-  assert.match(listingsFault({ listings: { Best: 'rated' } }, m)!, /the manifest's list "popular" is none/);
+  assert.equal(listingsFault({ listings: { 'Front page': { left: 'the same titles, with an article', because: 'other' }, Popular: 'popular', 'Best of all time': 'rated', Random: { left: 'one title, by chance', because: 'chance' } } }, m), null, 'a list is a list or an order of the search');
+  assert.match(listingsFault({ listings: { 'Front page': { left: 'the same titles, with an article', because: 'other' }, Popular: 'popular', 'Best of the week': 'week' } }, m)!, /"Best of the week" is "week", which is no list/);
+  assert.match(listingsFault({ listings: { 'Front page': { left: 'the same titles, with an article', because: 'other' }, Popular: 'popular', Random: { left: '', because: 'chance' } } }, m)!, /"Random" is left out with no reason/);
+  assert.match(listingsFault({ listings: { 'Front page': { left: 'the same titles, with an article', because: 'other' }, Popular: 'popular', 'Staff picks': { left: 'its staff change it' } as never } }, m)!, /"Staff picks" is left out with no `because` that holds/);
+  assert.match(listingsFault({ listings: { 'Front page': { left: 'the same titles, with an article', because: 'other' }, Best: 'rated' } }, m)!, /the manifest's list "popular" is none/);
 
   assert.match(wordsFault({}, m)!, /has no `words`/);
   assert.equal(wordsFault({ words: { left: 'its help page names plain words alone' } }, m), null);
   assert.equal(wordsFault({ words: { '-word': 'exclude', '"a phrase"': 'typed', 'tag:': 'tags' } }, m), null);
   assert.match(wordsFault({ words: { 'uploader:': 'uploader' } }, m)!, /"uploader:" is "uploader", which is no filter/);
   assert.equal(wordsFault({}, { ...m, search: undefined } as unknown as Manifest), null, 'a source with no search');
+
+  assert.match(wordsFault({ words: { 'pages:, title:': 'typed' } }, m)!, /has a number or a day a person would choose/);
+  assert.equal(wordsFault({ words: { 'title:, weak:': 'typed' } }, m), null);
+  assert.match(listingsFault({ listings: { Popular: 'popular' } }, m)!, /names nothing of the site's front page/);
 
   assert.match(readerFault({}, ['reader'])!, /has no `reader`/);
   assert.equal(readerFault({ reader: { Strip: 'reader', Volume: { left: 'the site has it for no title a visitor opens' } } }, ['reader']), null);

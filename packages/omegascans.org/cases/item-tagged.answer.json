@@ -1,0 +1,79 @@
+{
+  "ref": "a-young-auntie",
+  "title": "A Young Auntie",
+  "altTitles": [
+    {
+      "lang": "ko",
+      "text": "어린이모"
+    }
+  ],
+  "description": "Lee Minhyuk used to be a national Taekwondo fighter. However, he retired after suffering an injury. On a particular day, a young girl, named Narae, appears in front of him. Compared to her younger self, she has transformed into a grown woman and happens to dorm with Minhyuk. However, on the first dorm night, he was caught having sex by the auntie, and...",
+  "cover": "https://media.omegascans.org/file/zFSsXt/brtkyoioqq90hv18ll67r1cs.webp",
+  "people": [
+    {
+      "name": "Saekma Shingong",
+      "roles": [
+        "author"
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "kind": "genre",
+      "name": "romance"
+    },
+    {
+      "kind": "genre",
+      "name": "drama"
+    },
+    {
+      "kind": "genre",
+      "name": "harem"
+    },
+    {
+      "kind": "publisher",
+      "name": "toptoon"
+    }
+  ],
+  "category": "manhwa",
+  "status": "completed",
+  "years": {
+    "start": 2024
+  },
+  "original": "ko",
+  "counts": {
+    "chapters": 24
+  },
+  "direction": "vertical",
+  "stats": {
+    "score": 4.3333335,
+    "votes": 6,
+    "favourites": 832,
+    "views": 558896
+  },
+  "extra": {
+    "kind": "title",
+    "titleKey": "a-young-auntie",
+    "series": {
+      "key": "a-young-auntie",
+      "id": 622,
+      "title": "A Young Auntie",
+      "alternative": "어린이모",
+      "author": "Saekma Shingong",
+      "studio": "TopToon",
+      "tags": [
+        "Romance",
+        "Drama",
+        "Harem"
+      ],
+      "thumbnail": "https://media.omegascans.org/file/zFSsXt/brtkyoioqq90hv18ll67r1cs.webp",
+      "status": "Completed",
+      "year": 2024,
+      "description": "Lee Minhyuk used to be a national Taekwondo fighter. However, he retired after suffering an injury. On a particular day, a young girl, named Narae, appears in front of him. Compared to her younger self, she has transformed into a grown woman and happens to dorm with Minhyuk. However, on the first dorm night, he was caught having sex by the auntie, and...",
+      "schedule": [
+        "wed"
+      ],
+      "chapters": 24
+    }
+  }
+}

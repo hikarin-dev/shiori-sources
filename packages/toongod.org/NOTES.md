@@ -34,6 +34,10 @@ Read from this source's recordings (`recordings/toongod.org`).
   count is the number of the newest chapter the card names, whole.
 - **Several genres** are asked together with `op=1`, the site's "having all selected genres": a second genre narrows a list.
   Its own default is any of them, a filter here (`any`).
+- **Genres, a person and a year asked together** give the series that have any of them: the theme joins the three by "or"
+  (its `madara_get_search_args`), and its answers show it. Each row says its own, so those that lack one are left out here: a part may hold few series
+  or none, and still go on. (Found by a second build of this source, 2026-12-25.)
+- **The box understands** a word left out (`-word`) and a phrase in quotes, as WordPress does.
 - **Covers.** A list's picture is a small copy that says its size in its name (`-193x278`); the file without it is the full
   one, the same address the series' own page gives (`og:image`).
 - **The summary** stands among paragraphs the site writes for search engines, after a heading of its own and before a
@@ -45,7 +49,8 @@ Read from this source's recordings (`recordings/toongod.org`).
 - **Its tags** are the 38 genres its search filters by. A typed tag outside them finds nothing.
 - **Its votes, views and bookmarks** are on a series' own page alone ("out of 476", "it has 5.6M views", "5.1K Users bookmarked"), short
   for the large ones. A card says its score.
-- **The series like it** are a heading and a list among what the site writes round the summary.
+- **The series like it** are those under "You may also like", which share something with it and are others each time. The list called
+  "Similar" beside the summary is no such thing: it's the site's four newest, the same on every series.
 
 - **The icon is drawn for the package** (S1.17): the site's own is behind its check, and its `/favicon.ico` only leads there, so the app
   never showed it.

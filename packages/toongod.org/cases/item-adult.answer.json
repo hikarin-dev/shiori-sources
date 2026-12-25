@@ -56,30 +56,31 @@
   "years": {
     "start": 2019
   },
+  "updated": 1797638400,
   "counts": {
     "chapters": 327
   },
   "direction": "vertical",
   "related": [
     {
-      "ref": "a-hard-scrub-until-you-quiver",
+      "ref": "from-weakling-to-nemesis",
       "relation": "similar",
-      "title": "A Hard Scrub Until You Quiver"
+      "title": "From Weakling to Nemesis"
     },
     {
-      "ref": "sticky-rangers",
+      "ref": "regressor-instruction-manual",
       "relation": "similar",
-      "title": "Sticky Rangers"
+      "title": "Regressor Instruction Manual"
     },
     {
-      "ref": "the-delinquent-girls-training-begins",
+      "ref": "women-of-god",
       "relation": "similar",
-      "title": "The Delinquent Girls’ Training Begins!"
+      "title": "Women of God"
     },
     {
-      "ref": "thanks-for-the-wonderful-stay-boss",
+      "ref": "manager",
       "relation": "similar",
-      "title": "Thanks for the Wonderful Stay, Boss"
+      "title": "Manager"
     }
   ],
   "chapters": [
@@ -1753,22 +1754,23 @@
       "cover": "https://www.toongod.org/wp-content/uploads/2020/09/Secret-Class-manhwa-free.jpg",
       "description": "Dae Ho, who became an orphan at the age of 13, was adopted by his father’s friend. However, Dae Ho in adulthood knew nothing about the relationship between men and women. Aunt and sisters decided to give pure Dae Ho a secret class… This story is about a wife of two cheating on her husband with whom she has two daughters and a boy they took in.",
       "chapters": 327,
+      "updated": 1797638400,
       "similar": [
         {
-          "key": "a-hard-scrub-until-you-quiver",
-          "title": "A Hard Scrub Until You Quiver"
+          "key": "from-weakling-to-nemesis",
+          "title": "From Weakling to Nemesis"
         },
         {
-          "key": "sticky-rangers",
-          "title": "Sticky Rangers"
+          "key": "regressor-instruction-manual",
+          "title": "Regressor Instruction Manual"
         },
         {
-          "key": "the-delinquent-girls-training-begins",
-          "title": "The Delinquent Girls’ Training Begins!"
+          "key": "women-of-god",
+          "title": "Women of God"
         },
         {
-          "key": "thanks-for-the-wonderful-stay-boss",
-          "title": "Thanks for the Wonderful Stay, Boss"
+          "key": "manager",
+          "title": "Manager"
         }
       ]
     }

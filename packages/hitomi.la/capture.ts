@@ -13,7 +13,8 @@ export default defineCapture((at) => ({
   listed: () => {
     const list = document.querySelector('.gallery-content');
     if (!list) return null;
-    return [...list.querySelectorAll('.dj')].flatMap((card) => {
+    // (A card's class is its kind of work: `dj`, `cg`, `acg`, `manga`…)
+    return [...list.children].flatMap((card) => {
       const link = card.querySelector<HTMLAnchorElement>('h1 a[href]') ?? card.querySelector<HTMLAnchorElement>('a.lillie[href]');
       const read = link && at.reads(link.href);
       const cover = card.querySelector('img');

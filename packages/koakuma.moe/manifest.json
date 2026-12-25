@@ -346,6 +346,98 @@
       ]
     },
     {
+      "id": "after",
+      "name": "Posted on or after (YYYY-MM-DD)",
+      "kind": "text",
+      "on": [
+        "search"
+      ]
+    },
+    {
+      "id": "before",
+      "name": "Posted on or before (YYYY-MM-DD)",
+      "kind": "text",
+      "on": [
+        "search"
+      ]
+    },
+    {
+      "id": "pages",
+      "name": "Pages",
+      "kind": "one",
+      "on": [
+        "search"
+      ],
+      "options": [
+        {
+          "id": "any",
+          "name": "Any"
+        },
+        {
+          "id": "min-20",
+          "name": "20+"
+        },
+        {
+          "id": "min-50",
+          "name": "50+"
+        },
+        {
+          "id": "min-100",
+          "name": "100+"
+        },
+        {
+          "id": "min-200",
+          "name": "200+"
+        }
+      ]
+    },
+    {
+      "id": "pages-most",
+      "name": "At most pages",
+      "kind": "text",
+      "on": [
+        "search"
+      ]
+    },
+    {
+      "id": "stars",
+      "name": "Minimum rating",
+      "kind": "one",
+      "on": [
+        "search"
+      ],
+      "options": [
+        {
+          "id": "any",
+          "name": "Any"
+        },
+        {
+          "id": "two",
+          "name": "2 stars"
+        },
+        {
+          "id": "three",
+          "name": "3 stars"
+        },
+        {
+          "id": "four",
+          "name": "4 stars"
+        },
+        {
+          "id": "five",
+          "name": "5 stars"
+        }
+      ]
+    },
+    {
+      "id": "favourites",
+      "name": "At least favourites",
+      "kind": "text",
+      "on": [
+        "search"
+      ]
+    },
+    {
       "id": "collection",
       "name": "Partitions",
       "kind": "many",

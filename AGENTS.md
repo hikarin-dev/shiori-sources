@@ -2,7 +2,7 @@
 
 - **Every add, extend or repair of a source follows [PLAYBOOK.md](PLAYBOOK.md),** step by step. One
   agent per source, no helper agents.
-- **A site is asked only through the playbook's `record`, `live`, `look` and `read` commands.** No script, `curl`,
+- **A site is asked only through the playbook's `record`, `live`, `look`, `read` and `ask` commands.** No script, `curl`,
   browser or web tool pointed at a site.
 - **A site is named only in its own package:** `packages/<id>/`, `families/<family>/`,
   `recordings/<id>/`, `kept/<id>/` and `seen.json`. `lib/`, `tools/` and `spec/` name none.

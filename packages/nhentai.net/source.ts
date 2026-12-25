@@ -15,15 +15,18 @@ const KINDS = [...CATEGORIES, 'asian porn'];
 // has is `pornographic`.
 const NON_H = 'non-h';
 // The site's languages, as its search names them, by the filter's options.
-const LANGUAGES = ['english', 'japanese', 'chinese'];
+const LANGUAGES = ['english', 'japanese', 'chinese', 'ukrainian', 'arabic'];
 // The same, by the language's code: a search by a language (`search.languages`).
-const LANGUAGE_WORDS: Record<string, string> = { en: 'english', ja: 'japanese', zh: 'chinese' };
+const LANGUAGE_WORDS: Record<string, string> = { en: 'english', ja: 'japanese', zh: 'chinese', uk: 'ukrainian', ar: 'arabic' };
 // A person's role as the site's namespace in its search: an artist (`search.people`).
 const PEOPLE: Partial<Record<string, string>> = { art: 'artist' };
 // The categories the site has (`/tags/category`), as its search names them (`category:manga`), by the filter's options.
 const CATEGORY_WORDS = ['doujinshi', 'manga', 'misc'];
 // The least pages a gallery has, by the filter's options (`pages:>=20`).
 const LEAST_PAGES: Record<string, number> = { 'min-20': 20, 'min-50': 50, 'min-100': 100, 'min-200': 200 };
+// The greatest number the search takes: it reads any above it as this one (`favorites:>=20000` finds what `>=5000` does).
+const MOST = 5000;
+const HOUR = 3_600_000, DAY = 24 * HOUR;
 // Tag names by their ids (`/tags/ids`): at most 100 ids a request, at most 3 requests for a part's cards, and the
 // last names met kept (within `h.cache`'s 64 KB a value) so the next part asks only for the ones it hasn't met.
 const IDS_A_LOOKUP = 100;
@@ -34,7 +37,8 @@ const SORTS: Record<string, string> = {
   latest: 'date', popular: 'popular-today', 'popular-week': 'popular-week', 'popular-month': 'popular-month', 'popular-all': 'popular',
 };
 // The site's language tags by their ids, as a list's items name them (`tag_ids`): its own, seen in its galleries.
-const LANGUAGE_TAGS: Record<number, string> = { 12227: 'en', 6346: 'ja', 29963: 'zh' };
+const TRANSLATED = 17249;
+const LANGUAGE_TAGS: Record<number, string> = { 12227: 'en', 6346: 'ja', 29963: 'zh', 145695: 'uk', 141693: 'ar' };
 // A tag's kind as the site's namespace in its search.
 const NAMESPACES: Partial<Record<Tag['kind'], string>> = { tag: 'tag', parody: 'parody', character: 'character', group: 'group' };
 // A path the API gives for a picture, relative to a server: `galleries/{media_id}/{name}`.
@@ -46,6 +50,8 @@ interface Servers { images: string[]; thumbs: string[] }
 const isObj = (v: unknown): v is Obj => typeof v === 'object' && v !== null && !Array.isArray(v);
 const objects = (v: unknown): Obj[] => (Array.isArray(v) ? v.filter(isObj) : []);
 const num = (v: unknown): number | undefined => (typeof v === 'number' && Number.isFinite(v) ? v : undefined);
+// Of a gallery's language tags, the one it can be read in: some of those tagged a translation keep the original's tag (Japanese) beside their own.
+const spoken = (codes: (string | undefined)[], translated: boolean) => (translated ? codes.find((l) => l !== undefined && l !== 'ja') : undefined) ?? codes.find((l) => l !== undefined);
 const positive = (v: unknown): number | undefined => { const n = num(v); return n && n > 0 ? n : undefined; };
 const idOf = (v: unknown): string | undefined => (typeof v === 'number' || (typeof v === 'string' && /^\d+$/.test(v)) ? String(v) : undefined);
 const pathOf = (v: unknown): string | undefined => (typeof v === 'string' && PATH.test(v.replace(/^\/+/, '')) ? v.replace(/^\/+/, '') : undefined);
@@ -89,7 +95,7 @@ function describe(tags: Obj[], scanlator?: unknown): Pick<Item, 'people' | 'tags
     ].filter((t) => t !== undefined),
     category: kinds.map((n) => (n === NON_H ? 'misc' : category(n, KINDS))).find((c) => c !== undefined),
     rating: kinds.includes(NON_H) ? 'suggestive' : 'pornographic',
-    language: languages.map((n) => languageCode(n)).find((l) => l !== undefined),
+    language: spoken(languages.map((n) => languageCode(n)), languages.includes('translated')),
   };
 }
 
@@ -152,7 +158,7 @@ function cardOf(g: Obj): Item | undefined {
     title,
     altTitles: ja && ja !== title ? [{ lang: 'ja', text: ja }] : undefined,
     cover: cover ? { path: cover } : undefined,
-    language: ids.map((id) => LANGUAGE_TAGS[id]).find((l) => l !== undefined),
+    language: spoken(ids.map((id) => LANGUAGE_TAGS[id]), ids.includes(TRANSLATED)),
     counts: pages ? { pages } : undefined,
     stats: favourites ? { favourites } : undefined,
     extra: ids.length ? { tag_ids: ids } : undefined,
@@ -210,6 +216,11 @@ export default defineSource((h) => {
     return { items, next: pages !== undefined ? (page < pages ? page + 1 : null) : (items.length ? page + 1 : null) };
   };
   const pageOf = (next: Json) => (typeof next === 'number' && Number.isInteger(next) && next > 1 ? next : 1);
+  // What a person typed: a number, and a day as when it starts (UTC).
+  const counted = (typed: unknown) => positive(Number.parseInt(String(typed), 10));
+  const dayOf = (typed: unknown): number => (typeof typed === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(typed.trim()) ? Date.parse(typed.trim()) : NaN);
+  // An age as the search takes one: in hours while it takes that many, else in days.
+  const aged = (sign: string, ms: number) => (ms / HOUR <= MOST ? `uploaded:${sign}${Math.ceil(ms / HOUR)}h` : `uploaded:${sign}${Math.ceil(ms / DAY)}d`);
   // The tags, people, language and filters chosen, as terms of the site's own search: `tag:"…"`, `artist:"…"`,
   // `language:english`, `category:manga`, `pages:>=20`, and each tag left out as `-tag:"…"`.
   const termsOf = (how?: How): string[] => {
@@ -226,10 +237,17 @@ export default defineSource((h) => {
     }
     const word = how?.language ? LANGUAGE_WORDS[how.language] : undefined;
     if (word) terms.push(`language:${word}`);
-    const { language, category: kind, pages, exclude } = how?.filters ?? {};
+    const { language, category: kind, pages, exclude, favourites, ...typed } = how?.filters ?? {};
     if (typeof language === 'string' && LANGUAGES.includes(language)) terms.push(`language:${language}`);
     if (typeof kind === 'string' && CATEGORY_WORDS.includes(kind)) terms.push(`category:${kind}`);
     if (typeof pages === 'string' && LEAST_PAGES[pages]) terms.push(`pages:>=${LEAST_PAGES[pages]}`);
+    const most = counted(typed['pages-most']), liked = counted(favourites);
+    if (most) terms.push(`pages:<=${Math.min(most, MOST)}`);
+    if (liked) terms.push(`favorites:>=${Math.min(liked, MOST)}`);
+    // (It counts a gallery's age back from now. The clock is taken to the hour, so the same search asks the same address for a while.)
+    const now = Math.floor(Date.now() / HOUR) * HOUR, from = now - dayOf(typed.after), until = now - dayOf(typed.before) - DAY;
+    if (from > 0) terms.push(aged('<=', from));
+    if (until > 0) terms.push(aged('>=', until));
     for (const left of (typeof exclude === 'string' ? exclude.split(',') : []).map((t) => t.trim().replace(/"/g, '')).filter(Boolean)) terms.push(`-tag:"${left}"`);
     return terms;
   };
@@ -265,6 +283,11 @@ export default defineSource((h) => {
 
   return {
     list: async (kind, next, how) => {
+      // What the front page shows as popular now: one part, of the site's own choosing.
+      if (kind === 'popular-now') {
+        const got = (await h.fetch(`${API}/galleries/popular`, { as: 'json' })).json;
+        return part({ result: got, num_pages: 1 }, 1);
+      }
       const sort = SORTS[kind];
       if (!sort) return fail('changed', `there is no list "${kind}"`);
       // The newest galleries are a list of their own; with tags or filters chosen, and in the other orders, the

@@ -1,0 +1,613 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/titles",
+      "params": {
+        "genres_in": [
+          "1"
+        ],
+        "types": [
+          "manga"
+        ],
+        "statuses": [
+          "finished"
+        ],
+        "year_from": 2015,
+        "order": {
+          "chapter_updated_at": "desc"
+        },
+        "page": 1,
+        "limit": 30
+      }
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": [
+          {
+            "chapter_updated_at": 1798195506,
+            "content_rating": "safe",
+            "id": "wx3o",
+            "latest_chapter": 52.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/51/0511f36e6f312be62f967bff6d1505af.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/51/0511f36e6f312be62f967bff6d1505af@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/51/0511f36e6f312be62f967bff6d1505af@100.webp"
+            },
+            "rank": 4959,
+            "rated_avg": 5.89,
+            "slug": "i-somehow-got-strong-by-raising-skills-related-to-farming",
+            "status": "finished",
+            "title": "I Somehow Got Strong by Raising Skills Related to Farming",
+            "type": "manga",
+            "url": "/title/wx3o-i-somehow-got-strong-by-raising-skills-related-to-farming",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1798188618,
+            "content_rating": "safe",
+            "id": "k3054",
+            "latest_chapter": 49,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/77/777a446802361805983482b068727011.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/77/777a446802361805983482b068727011@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/77/777a446802361805983482b068727011@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "evoll",
+            "status": "finished",
+            "title": "EVOL",
+            "type": "manga",
+            "url": "/title/k3054-evoll",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1798182070,
+            "content_rating": "suggestive",
+            "id": "3p2j2",
+            "latest_chapter": 6,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/5b/85bb42290ef747a981990602a84c91f3.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/5b/85bb42290ef747a981990602a84c91f3@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/5b/85bb42290ef747a981990602a84c91f3@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "cobra-over-the-rainbow",
+            "status": "finished",
+            "title": "Cobra The Space Pirate",
+            "type": "manga",
+            "url": "/title/3p2j2-cobra-over-the-rainbow",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1798174801,
+            "content_rating": "erotica",
+            "id": "npl6l",
+            "latest_chapter": 7,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/9/6c/96c619024ab5204eaf215d9b74687df7.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/9/6c/96c619024ab5204eaf215d9b74687df7@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/9/6c/96c619024ab5204eaf215d9b74687df7@100.webp"
+            },
+            "rank": 7187,
+            "rated_avg": 6.75,
+            "slug": "punch-rush-jk-tara-chann",
+            "status": "finished",
+            "title": "Punch Rush JK Tara-chan",
+            "type": "manga",
+            "url": "/title/npl6l-punch-rush-jk-tara-chann",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1798171200,
+            "content_rating": "suggestive",
+            "id": "oj82y",
+            "latest_chapter": 48,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/80/0805e11d0b5f8fb41798e7af46d30861.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/80/0805e11d0b5f8fb41798e7af46d30861@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/80/0805e11d0b5f8fb41798e7af46d30861@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 6,
+            "slug": "ex-armm",
+            "status": "finished",
+            "title": "EX-ARM",
+            "type": "manga",
+            "url": "/title/oj82y-ex-armm",
+            "year": 2015
+          },
+          {
+            "chapter_updated_at": 1798128617,
+            "content_rating": "safe",
+            "id": "8l1ko",
+            "latest_chapter": 111,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/e6/be6184d2b463f68b50e8e4a1e0948900.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/e6/be6184d2b463f68b50e8e4a1e0948900@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/e6/be6184d2b463f68b50e8e4a1e0948900@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "shinsouban-worst",
+            "status": "finished",
+            "title": "Shinsouban WORST",
+            "type": "manga",
+            "url": "/title/8l1ko-shinsouban-worst",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1798113005,
+            "content_rating": "safe",
+            "id": "p8166",
+            "latest_chapter": 2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/20/720bd5d21d3840f0b025405f757195a4.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/20/720bd5d21d3840f0b025405f757195a4@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/20/720bd5d21d3840f0b025405f757195a4@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "kono-mahoushi-kikakugai-ni-tsuki-saikyou-party-kara-tsuihou-sareta-ga-nazeka-eiyuu-to-yobareteimasu-tadashi-honnin-wa-mujikaku",
+            "status": "finished",
+            "title": "Kono Mahoushi, Kikakugai ni Tsuki ~Saikyou Party Kara Tsuihou Sareta ga, Nazeka Eiyuu to Yobareteimasu~ ※Tadashi Honnin wa Mujikaku",
+            "type": "manga",
+            "url": "/title/p8166-kono-mahoushi-kikakugai-ni-tsuki-saikyou-party-kara-tsuihou-sareta-ga-nazeka-eiyuu-to-yobareteimasu-tadashi-honnin-wa-mujikaku",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798095305,
+            "content_rating": "suggestive",
+            "id": "52wrj",
+            "latest_chapter": 49,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/e/0d/e0d04d0a2342be3c61353590fd264a99.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/e/0d/e0d04d0a2342be3c61353590fd264a99@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/e/0d/e0d04d0a2342be3c61353590fd264a99@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "viruka-san-vs",
+            "status": "finished",
+            "title": "Viruka-san VS",
+            "type": "manga",
+            "url": "/title/52wrj-viruka-san-vs",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1798072822,
+            "content_rating": "suggestive",
+            "id": "vq204",
+            "latest_chapter": 12,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/c3/2c35cc64e92b35242cf106643e63e67e.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/c3/2c35cc64e92b35242cf106643e63e67e@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/c3/2c35cc64e92b35242cf106643e63e67e@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "luna-knight",
+            "status": "finished",
+            "title": "Luna Knight",
+            "type": "manga",
+            "url": "/title/vq204-luna-knight",
+            "year": 2024
+          },
+          {
+            "chapter_updated_at": 1798070400,
+            "content_rating": "safe",
+            "id": "vvjqv",
+            "latest_chapter": 122,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/10/4105c1ac9654a6b6a34b659fad675baf.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/10/4105c1ac9654a6b6a34b659fad675baf@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/10/4105c1ac9654a6b6a34b659fad675baf@100.webp"
+            },
+            "rank": 9946,
+            "rated_avg": 8,
+            "slug": "the-blue-wolves-of-mibu",
+            "status": "finished",
+            "title": "The Blue Wolves of Mibu",
+            "type": "manga",
+            "url": "/title/vvjqv-the-blue-wolves-of-mibu",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1797937200,
+            "content_rating": "suggestive",
+            "id": "yvxox",
+            "latest_chapter": 23,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/3/e9/3e91611b94d8dedf44440ea3539af4ef.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/3/e9/3e91611b94d8dedf44440ea3539af4ef@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/3/e9/3e91611b94d8dedf44440ea3539af4ef@100.webp"
+            },
+            "rank": 5125,
+            "rated_avg": 5.25,
+            "slug": "maou-tsukai-no-saikyou-shihai",
+            "status": "finished",
+            "title": "The Demon Lord Tamer's Strongest Domination",
+            "type": "manga",
+            "url": "/title/yvxox-maou-tsukai-no-saikyou-shihai",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1797807600,
+            "content_rating": "suggestive",
+            "id": "pr2mj",
+            "latest_chapter": 13,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/89/8897f2c65d6579c651b9a4571bc4a3a5.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/89/8897f2c65d6579c651b9a4571bc4a3a5@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/89/8897f2c65d6579c651b9a4571bc4a3a5@100.webp"
+            },
+            "rank": 7135,
+            "rated_avg": 8.1,
+            "slug": "oukoku-no-saishuu-heiki-rettousei-to-shite-kishi-gakuin-ee",
+            "status": "finished",
+            "title": "The Ultimate Weapon of the Kingdom, He Went to the Knight Academy as an Inferior Student.",
+            "type": "manga",
+            "url": "/title/pr2mj-oukoku-no-saishuu-heiki-rettousei-to-shite-kishi-gakuin-ee",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1797740711,
+            "content_rating": "safe",
+            "id": "6v5mp",
+            "latest_chapter": 73,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/e/50/e50337cf5384d5c2377b0da356ea21ba.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/e/50/e50337cf5384d5c2377b0da356ea21ba@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/e/50/e50337cf5384d5c2377b0da356ea21ba@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 1,
+            "slug": "shina-ultimatee",
+            "status": "finished",
+            "title": "Extreme Shina",
+            "type": "manga",
+            "url": "/title/6v5mp-shina-ultimatee",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1797616801,
+            "content_rating": "suggestive",
+            "id": "r4rpo",
+            "latest_chapter": 18,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/6e/86eab5d19ab22496d149f2b46be6b9e4.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/6e/86eab5d19ab22496d149f2b46be6b9e4@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/6e/86eab5d19ab22496d149f2b46be6b9e4@100.webp"
+            },
+            "rank": 2006,
+            "rated_avg": 8.89,
+            "slug": "omae-o-tsuihou-suru-tsuihou-sareta-no-wa-ore-de-wa-naku-mukuchi-na-mahou-shoujo-deshita",
+            "status": "finished",
+            "title": "We're Expelling you. The One Getting Expelled Wasn't Me but the Silent Magic Girl",
+            "type": "manga",
+            "url": "/title/r4rpo-omae-o-tsuihou-suru-tsuihou-sareta-no-wa-ore-de-wa-naku-mukuchi-na-mahou-shoujo-deshita",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1797604210,
+            "content_rating": "safe",
+            "id": "0xmmk",
+            "latest_chapter": 12,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/f2/5f22432a481ff750ffa6f78d696f1bc9.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/f2/5f22432a481ff750ffa6f78d696f1bc9@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/f2/5f22432a481ff750ffa6f78d696f1bc9@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "demon-vice",
+            "status": "finished",
+            "title": "Demon Vice",
+            "type": "manga",
+            "url": "/title/0xmmk-demon-vice",
+            "year": 2017
+          },
+          {
+            "chapter_updated_at": 1797597310,
+            "content_rating": "safe",
+            "id": "ln2rz",
+            "latest_chapter": 7,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/b7/5b71cac48422276ee707088cd76b716a.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/b7/5b71cac48422276ee707088cd76b716a@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/b7/5b71cac48422276ee707088cd76b716a@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "koun-ryusui",
+            "status": "finished",
+            "title": "Floating With the Tide: Xu Fu",
+            "type": "manga",
+            "url": "/title/ln2rz-koun-ryusui",
+            "year": 2017
+          },
+          {
+            "chapter_updated_at": 1797543918,
+            "content_rating": "safe",
+            "id": "mvwx8",
+            "latest_chapter": 78,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/f7/5f71016c46bc6d4c07ab29dd4e6745ca.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/f7/5f71016c46bc6d4c07ab29dd4e6745ca@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/f7/5f71016c46bc6d4c07ab29dd4e6745ca@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9.2,
+            "slug": "black-channell",
+            "status": "finished",
+            "title": "KotodaMaster: Okuchi & Mukuchi",
+            "type": "manga",
+            "url": "/title/mvwx8-black-channell",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1797529224,
+            "content_rating": "suggestive",
+            "id": "vv50l",
+            "latest_chapter": 47,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/06/d06a51456b18713af2597848812b11f0.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/06/d06a51456b18713af2597848812b11f0@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/06/d06a51456b18713af2597848812b11f0@100.webp"
+            },
+            "rank": 4096,
+            "rated_avg": 10,
+            "slug": "seisan-shoku-wo-kiwame-sugitara-densetsu-no-buki-ga-ore-no-yome-ni-narimashita",
+            "status": "finished",
+            "title": "I've Mastered the Art of Production Too Much and a Legendary Weapon Has Become My Wife.",
+            "type": "manga",
+            "url": "/title/vv50l-seisan-shoku-wo-kiwame-sugitara-densetsu-no-buki-ga-ore-no-yome-ni-narimashita",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1797480001,
+            "content_rating": "erotica",
+            "id": "rl71m",
+            "latest_chapter": 70,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/9/cf/9cfc4199707b749973af574d878b510f.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/9/cf/9cfc4199707b749973af574d878b510f@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/9/cf/9cfc4199707b749973af574d878b510f@100.webp"
+            },
+            "rank": 2523,
+            "rated_avg": 9.17,
+            "slug": "shingan-no-yuusha",
+            "status": "finished",
+            "title": "The brave with God's eyes",
+            "type": "manga",
+            "url": "/title/rl71m-shingan-no-yuusha",
+            "year": 2017
+          },
+          {
+            "chapter_updated_at": 1797368401,
+            "content_rating": "safe",
+            "id": "np15l",
+            "latest_chapter": 12.2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/45/b45dd455b9604182cf72f40cd360a3c4.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/45/b45dd455b9604182cf72f40cd360a3c4@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/45/b45dd455b9604182cf72f40cd360a3c4@100.webp"
+            },
+            "rank": 4165,
+            "rated_avg": 8.55,
+            "slug": "i-was-reincarnated-as-the-villain-with-evil-eyes-so-i-aim-to-be-a-mob-character",
+            "status": "finished",
+            "title": "I Was Reincarnated as the Villain with Evil Eyes, So I Aim to Be a Mob Character",
+            "type": "manga",
+            "url": "/title/np15l-i-was-reincarnated-as-the-villain-with-evil-eyes-so-i-aim-to-be-a-mob-character",
+            "year": 2024
+          },
+          {
+            "chapter_updated_at": 1797357601,
+            "content_rating": "safe",
+            "id": "291l5",
+            "latest_chapter": 63,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/71/d71f6410775397bbdf9b216da3cad8a9.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/71/d71f6410775397bbdf9b216da3cad8a9@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/71/d71f6410775397bbdf9b216da3cad8a9@100.webp"
+            },
+            "rank": 5381,
+            "rated_avg": 10,
+            "slug": "mechanical-buddy-universee",
+            "status": "finished",
+            "title": "Mechanical Buddy Universe",
+            "type": "manga",
+            "url": "/title/291l5-mechanical-buddy-universee",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1797206553,
+            "content_rating": "suggestive",
+            "id": "qn2nn",
+            "latest_chapter": 0,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/fb/4fb14e7d36115ab70471cb77d51791a2.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/fb/4fb14e7d36115ab70471cb77d51791a2@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/fb/4fb14e7d36115ab70471cb77d51791a2@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "redrumm",
+            "status": "finished",
+            "title": "REDRUM",
+            "type": "manga",
+            "url": "/title/qn2nn-redrumm",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1797206529,
+            "content_rating": "suggestive",
+            "id": "7wvv6",
+            "latest_chapter": 0,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/b5/db5a0c0d6ccbad3b7cf41ceddc031706.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/b5/db5a0c0d6ccbad3b7cf41ceddc031706@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/b5/db5a0c0d6ccbad3b7cf41ceddc031706@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 2,
+            "slug": "hajimete-no-gyakusatsuu",
+            "status": "finished",
+            "title": "First Massacre",
+            "type": "manga",
+            "url": "/title/7wvv6-hajimete-no-gyakusatsuu",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1797195614,
+            "content_rating": "suggestive",
+            "id": "ol584",
+            "latest_chapter": 10,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/2d/c2d3354a656490aa9167f3fcbd97c81e.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/2d/c2d3354a656490aa9167f3fcbd97c81e@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/2d/c2d3354a656490aa9167f3fcbd97c81e@100.webp"
+            },
+            "rank": 7049,
+            "rated_avg": 10,
+            "slug": "senpai-wa-dekapai",
+            "status": "finished",
+            "title": "Senpai Is a Bustective",
+            "type": "manga",
+            "url": "/title/ol584-senpai-wa-dekapai",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1797188401,
+            "content_rating": "suggestive",
+            "id": "1r2w",
+            "latest_chapter": 84,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/62/b62d40f07a8bad147f6349be3dc62b68.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/62/b62d40f07a8bad147f6349be3dc62b68@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/62/b62d40f07a8bad147f6349be3dc62b68@100.webp"
+            },
+            "rank": 400,
+            "rated_avg": 9.18,
+            "slug": "trapped-in-a-dating-sim-the-world-of-otome-games-is-tough-for-mobs",
+            "status": "finished",
+            "title": "Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs",
+            "type": "manga",
+            "url": "/title/1r2w-trapped-in-a-dating-sim-the-world-of-otome-games-is-tough-for-mobs",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1797179710,
+            "content_rating": "safe",
+            "id": "9j9pq",
+            "latest_chapter": 4,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/66/d662de4c799ff9e24101d28148eed626.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/66/d662de4c799ff9e24101d28148eed626@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/66/d662de4c799ff9e24101d28148eed626@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9,
+            "slug": "doga",
+            "status": "finished",
+            "title": "Doga",
+            "type": "manga",
+            "url": "/title/9j9pq-doga",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1797145508,
+            "content_rating": "safe",
+            "id": "20jw4",
+            "latest_chapter": 23.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/2b/82b91932aacd6b105e399b57a2db64af.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/2b/82b91932aacd6b105e399b57a2db64af@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/2b/82b91932aacd6b105e399b57a2db64af@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "mahouka-koukou-no-rettousei-invasion-hen",
+            "status": "finished",
+            "title": "The Irregular at Magic High: Invasion Arc",
+            "type": "manga",
+            "url": "/title/20jw4-mahouka-koukou-no-rettousei-invasion-hen",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797138002,
+            "content_rating": "safe",
+            "id": "k2mpr",
+            "latest_chapter": 9,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/af/caf337b3eceb3b6d99052222a0fa9a4a.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/af/caf337b3eceb3b6d99052222a0fa9a4a@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/af/caf337b3eceb3b6d99052222a0fa9a4a@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "juusanbanme-no-tenseisha-ore-dake-misuteta-megami-wo-buttobasu",
+            "status": "finished",
+            "title": "The 13th Reincarnated Person ~I Will Blow Away the Goddess Who Has Abandoned Me!~",
+            "type": "manga",
+            "url": "/title/k2mpr-juusanbanme-no-tenseisha-ore-dake-misuteta-megami-wo-buttobasu",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1797113414,
+            "content_rating": "safe",
+            "id": "kwq46",
+            "latest_chapter": 4,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/b6/0b6408c610776896fd2caef4e7a4250d.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/b6/0b6408c610776896fd2caef4e7a4250d@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/b6/0b6408c610776896fd2caef4e7a4250d@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 6,
+            "slug": "kouya-ni-kemuru-wa-shi-no-kaorii",
+            "status": "finished",
+            "title": "The Smell of Death Smokes in the Wilderness",
+            "type": "manga",
+            "url": "/title/kwq46-kouya-ni-kemuru-wa-shi-no-kaorii",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1797112802,
+            "content_rating": "suggestive",
+            "id": "603v7",
+            "latest_chapter": 15,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/f9/bf9797a084456ae19bc0037dcbc166c7.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/f9/bf9797a084456ae19bc0037dcbc166c7@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/f9/bf9797a084456ae19bc0037dcbc166c7@100.webp"
+            },
+            "rank": 2176,
+            "rated_avg": 8.55,
+            "slug": "ore-wa-boukensha-guild-no-akutoku-guild-master-jinzai-o-tekizaitekisho-ni-tsuihou-shitara-nazeka-mechakucha-kansha-saremashita",
+            "status": "finished",
+            "title": "The Corrupt Guildmaster Is Beloved by the Banished",
+            "type": "manga",
+            "url": "/title/603v7-ore-wa-boukensha-guild-no-akutoku-guild-master-jinzai-o-tekizaitekisho-ni-tsuihou-shitara-nazeka-mechakucha-kansha-saremashita",
+            "year": 2024
+          }
+        ],
+        "meta": {
+          "has_more": true,
+          "limit": 30,
+          "page": 1
+        }
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-25T13:55:37.358Z"
+}

@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://nhentai.net/api/v2/galleries/popular",
+    "headers": {
+      "user-agent": "<client>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://nhentai.net/api/v2/galleries/popular",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "2953"
+    },
+    "body": "get-nhentai-net-api-v2-galleries-popular-ab8a584e.json"
+  },
+  "at": "2026-12-25T13:56:20.521Z"
+}

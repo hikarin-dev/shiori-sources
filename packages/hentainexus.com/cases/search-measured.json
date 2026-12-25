@@ -1,0 +1,20 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "filters": {
+        "pages-most": "30",
+        "favourites": "50"
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-hentainexus-com-23b4fbe6"
+  ],
+  "gives": "search-measured.answer.json"
+}

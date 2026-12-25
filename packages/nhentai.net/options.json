@@ -16,8 +16,12 @@
     "language:": "language",
     "language: (one)": "languages",
     "category:": "category",
-    "pages:": "pages",
-    "-word": "exclude"
+    "-word": "exclude",
+    "favorites:": "favourites",
+    "uploaded: (at most an age)": "after",
+    "uploaded: (at least an age)": "before",
+    "pages:>=": "pages",
+    "pages:<=": "pages-most"
   },
   "versions": {
     "left": "a gallery's page and the API join it to no other version: each translation is an upload of its own, and `related` is galleries like it"
@@ -38,9 +42,6 @@
       "GET /config": "page",
       "POST /galleries/{id}/download": "archive",
       "GET /user": "account",
-      "GET /galleries/tagged, /galleries/popular": {
-        "left": "the search answers the same, with every order and filter"
-      },
       "GET /galleries/random, /galleries/{id}/related": {
         "left": "no call of a source answers a gallery at random, or galleries like another"
       },
@@ -52,6 +53,10 @@
       },
       "comments, suggestions, taxonomy, accounts, moderation, adverts": {
         "left": "nothing of a gallery Shiori shows"
+      },
+      "GET /galleries/popular": "list",
+      "GET /galleries/tagged": {
+        "left": "the search answers the same, with every order and filter"
       }
     },
     "several": "GET /tags/ids",
@@ -59,8 +64,9 @@
     "key": "the whole gallery as one file, and about twice the requests a minute"
   },
   "listings": {
-    "New Uploads": "latest",
-    "Popular Now": "popular",
+    "Front page: New Uploads": "latest",
+    "Front page: Popular Now": "popular-now",
+    "Search: Popular today": "popular",
     "Search: Popular this week": "popular-week",
     "Search: Popular this month": "popular-month",
     "Search: Popular all time": "popular-all",
@@ -84,7 +90,10 @@
     "language:": "languages",
     "category:": "category",
     "pages:": "pages",
-    "\"a phrase\", uploaded:": "typed"
+    "\"a phrase\"": "typed",
+    "uploaded: (at most an age)": "after",
+    "uploaded: (at least an age)": "before",
+    "favorites:": "favourites"
   },
   "reader": {
     "A page of the gallery": "reader"
@@ -96,5 +105,31 @@
   "tags": {
     "count": 4800,
     "at": "https://nhentai.net/tags"
+  },
+  "choices": {
+    "category": {
+      "count": 3,
+      "at": "https://nhentai.net/api/v2/tags/category"
+    },
+    "language": {
+      "count": 16,
+      "at": "https://nhentai.net/api/v2/tags/language",
+      "left": {
+        "translated": "no language: it marks a translation",
+        "textless": "its search finds no gallery in it (each asked 2026-12-25)",
+        "textless narrative": "its search finds no gallery in it (each asked 2026-12-25)",
+        "hebrew": "its search finds no gallery in it (each asked 2026-12-25)",
+        "sanskrit": "its search finds no gallery in it (each asked 2026-12-25)",
+        "khmer": "its search finds no gallery in it (each asked 2026-12-25)",
+        "romanian": "its search finds no gallery in it (each asked 2026-12-25)",
+        "greek": "its search finds no gallery in it (each asked 2026-12-25)",
+        "turkish": "its search finds no gallery in it (each asked 2026-12-25)",
+        "czech": "its search finds no gallery in it (each asked 2026-12-25)",
+        "japanese | definition revised please read the wiki": "a second entry for Japanese, made by mistake"
+      }
+    }
+  },
+  "lists": {
+    "popular-now": "the front page's own five galleries, one answer with no order a search could ask for"
   }
 }

@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://nhentai.net/api/v2/search?query=love+language%3Aenglish+category%3Adoujinshi&sort=date&page=1",
+    "headers": {
+      "user-agent": "<client>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://nhentai.net/api/v2/search?query=love+language%3Aenglish+category%3Adoujinshi&sort=date&page=1",
+    "headers": {
+      "content-type": "application/json",
+      "content-length": "14603"
+    },
+    "body": "get-nhentai-net-api-v2-search-acbeb09b.json"
+  },
+  "at": "2026-12-25T13:55:30.454Z"
+}

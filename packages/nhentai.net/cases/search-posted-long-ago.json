@@ -1,0 +1,19 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "filters": {
+        "before": "2020-01-01"
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-nhentai-net-api-v2-search-1a4f66f7"
+  ],
+  "gives": "search-posted-long-ago.answer.json"
+}

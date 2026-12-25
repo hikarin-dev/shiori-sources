@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-25T12:31:34.130Z",
+  "at": "2026-12-25T14:13:18.181Z",
   "sourceHash": "ba484ca8781d0d050ebd1c9cb5c1f2574cf66b0428f6c15228e40bb107e3ee87",
-  "requests": 70,
+  "requests": 87,
   "hosts": [
     "api.mangadex.org",
     "cmdxd98sb0x3yprd.mangadex.network",
@@ -59,7 +59,8 @@
     "search-year-last": "same",
     "search-year": "same",
     "seasonal-1": "same",
-    "self-published-1": "same"
+    "self-published-1": "same",
+    "search-together": "same"
   },
   "asked": {
     "chapters-chosen-language": "2026-12-25T12:07:27.277Z",
@@ -76,8 +77,8 @@
     "item-kept-today": "2026-12-25T12:07:27.277Z",
     "item-oneshot": "2026-12-25T12:07:27.277Z",
     "item": "2026-12-25T12:07:27.277Z",
-    "latest-1": "2026-12-25T12:07:27.277Z",
-    "new-1": "2026-12-25T12:07:27.277Z",
+    "latest-1": "2026-12-25T14:13:18.181Z",
+    "new-1": "2026-12-25T14:13:18.181Z",
     "not-found": "2026-12-25T12:07:27.277Z",
     "page-data-saver": "2026-12-25T12:07:27.277Z",
     "page": "2026-12-25T12:07:27.277Z",
@@ -85,11 +86,11 @@
     "pages": "2026-12-25T12:07:27.277Z",
     "popular-1": "2026-12-25T12:31:34.130Z",
     "popular-2": "2026-12-25T12:31:34.130Z",
-    "popular-new-1": "2026-12-25T12:07:27.277Z",
+    "popular-new-1": "2026-12-25T14:13:18.181Z",
     "rated-1": "2026-12-25T12:07:27.277Z",
     "reads-chapter": "2026-12-25T12:07:27.277Z",
     "reads-title": "2026-12-25T12:07:27.277Z",
-    "recommended-1": "2026-12-25T12:07:27.277Z",
+    "recommended-1": "2026-12-25T14:13:18.181Z",
     "search-any-genre": "2026-12-25T12:07:27.277Z",
     "search-artist": "2026-12-25T12:07:27.277Z",
     "search-ends": "2026-12-25T12:07:27.277Z",
@@ -112,15 +113,18 @@
     "search-title": "2026-12-25T12:07:27.277Z",
     "search-year-last": "2026-12-25T12:07:27.277Z",
     "search-year": "2026-12-25T12:07:27.277Z",
-    "seasonal-1": "2026-12-25T12:07:27.277Z",
-    "self-published-1": "2026-12-25T12:07:27.277Z"
+    "seasonal-1": "2026-12-25T14:13:18.181Z",
+    "self-published-1": "2026-12-25T14:13:18.181Z",
+    "search-together": "2026-12-25T14:13:18.181Z"
   },
   "icon": "same",
   "lists": {
     "list-popular-new": "same",
     "list-recommended": "same",
     "list-seasonal": "same",
-    "list-self-published": "same"
+    "list-self-published": "same",
+    "list-front-new": "same",
+    "list-latest": "same"
   },
   "points": {
     "S3.15": "pass",

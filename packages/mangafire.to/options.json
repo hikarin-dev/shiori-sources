@@ -90,19 +90,23 @@
     "followed-year": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order"
   },
   "listings": {
-    "Most Recent Popular, Today": "recent-day",
-    "Most Recent Popular, Last 7 days": "recent-week",
-    "Most Recent Popular, Last 30 days": "recent-month",
-    "Most Recent Popular, Last 3 months": "recent-quarter",
-    "Most Recent Popular, Last 6 months": "recent-halfyear",
-    "Most Recent Popular, Last year": "recent-year",
-    "Most Follows, New Comics, Today": "followed-day",
-    "Most Follows, New Comics, Last 7 days": "followed-week",
-    "Most Follows, New Comics, Last 30 days": "followed-month",
-    "Most Follows, New Comics, Last 3 months": "followed-quarter",
-    "Most Follows, New Comics, Last 6 months": "followed-halfyear",
-    "Most Follows, New Comics, Last year": "followed-year",
-    "Latest Updates": "latest",
+    "Front page: Most Recent Popular, Today": "recent-day",
+    "Front page: Most Recent Popular, Last 7 days": "recent-week",
+    "Front page: Most Recent Popular, Last 30 days": "recent-month",
+    "Front page: Most Recent Popular, Last 3 months": "recent-quarter",
+    "Front page: Most Recent Popular, Last 6 months": "recent-halfyear",
+    "Front page: Most Recent Popular, Last year": "recent-year",
+    "Front page: Most Follows, New Comics, Today": "followed-day",
+    "Front page: Most Follows, New Comics, Last 7 days": "followed-week",
+    "Front page: Most Follows, New Comics, Last 30 days": "followed-month",
+    "Front page: Most Follows, New Comics, Last 3 months": "followed-quarter",
+    "Front page: Most Follows, New Comics, Last 6 months": "followed-halfyear",
+    "Front page: Most Follows, New Comics, Last year": "followed-year",
+    "Front page: Latest Updates": {
+      "left": "its own request asks for the order `hot`: Browse's switch Hot, the filter `hot`, over the latest",
+      "because": "filter"
+    },
+    "Browse: Recently updated": "latest",
     "Browse: Recently added": "new",
     "Browse: Trending": "trending",
     "Browse: Most viewed (7 days)": "popular-week",
@@ -135,5 +139,27 @@
     "stats.views": "its counts by views order its lists, and no answer says one",
     "schedule": "no answer and no page says a weekday",
     "chapter.pages": "a chapter's row says its number, name, volume, language, type and date, and no count of pages"
+  },
+  "choices": {
+    "type": {
+      "count": 4,
+      "at": "https://mangafire.to/browse"
+    },
+    "genre": {
+      "count": 39,
+      "at": "https://mangafire.to/browse"
+    },
+    "theme": {
+      "count": 37,
+      "at": "https://mangafire.to/browse"
+    },
+    "demographic": {
+      "count": 5,
+      "at": "https://mangafire.to/browse"
+    },
+    "status": {
+      "count": 5,
+      "at": "https://mangafire.to/browse"
+    }
   }
 }

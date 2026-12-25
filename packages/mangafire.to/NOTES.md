@@ -137,6 +137,7 @@ source gives the same refs, character for character.
   429 is `throttled`. The source reads the rest itself: a 404 is `not-found`, anything else outside 2xx
   `unavailable`.
 - **Its front page's rankings** ("Most Recent Popular", "Most Follows, New Comics", each by day, week and month) are `/titles/top`, one part
-  each, which takes no words. Its Browse page has a "Hot" switch, which its lists and searches take (`hot`).
+  each, which takes no words. Its Browse page has a "Hot" switch, which its lists and searches take (`hot`). The front page's Latest Updates is
+  the latest with that switch on (its request has `sort=hot`), and not the list `latest`.
 - **Titles like another** cost a request of their own per title, and the library doesn't show them: left out (2026-12-25).
 - **Read top to bottom** where the site's own formats say "Long Strip".

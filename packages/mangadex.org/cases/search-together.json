@@ -1,0 +1,29 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "filters": {
+        "genre": [
+          "action"
+        ],
+        "language": [
+          "en"
+        ],
+        "status": [
+          "completed"
+        ],
+        "year": "2019"
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "asks": [
+    "get-api-mangadex-org-manga-tag-ecc0634c",
+    "get-api-mangadex-org-manga-46bb9b3e"
+  ],
+  "gives": "search-together.answer.json"
+}

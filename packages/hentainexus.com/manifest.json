@@ -127,6 +127,26 @@
           "name": "200+"
         }
       ]
+    },
+    {
+      "id": "pages-most",
+      "name": "At most pages",
+      "kind": "text",
+      "on": [
+        "latest",
+        "favourites",
+        "search"
+      ]
+    },
+    {
+      "id": "favourites",
+      "name": "At least favourites",
+      "kind": "text",
+      "on": [
+        "latest",
+        "favourites",
+        "search"
+      ]
     }
   ],
   "details": "each",

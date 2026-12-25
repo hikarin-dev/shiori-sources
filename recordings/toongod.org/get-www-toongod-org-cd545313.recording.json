@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://www.toongod.org/?s=%22infinite+mage%22&post_type=wp-manga",
+    "headers": {
+      "referer": "https://www.toongod.org/",
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://www.toongod.org/?s=%22infinite+mage%22&post_type=wp-manga",
+    "headers": {
+      "content-type": "text/html; charset=UTF-8",
+      "content-length": "107437"
+    },
+    "body": "get-www-toongod-org-cd545313.html"
+  },
+  "at": "2026-12-25T13:55:05.811Z"
+}

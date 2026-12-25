@@ -1,0 +1,24 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "filters": {
+        "after": "2025-01-10",
+        "before": "2025-01-15"
+      }
+    }
+  ],
+  "proves": [
+    "S3.4"
+  ],
+  "needs": [
+    "check"
+  ],
+  "asks": [
+    "get-koakuma-moe-browse-7f5dcfb8",
+    "get-koakuma-moe-browse-599461d9"
+  ],
+  "gives": "search-posted.answer.json"
+}

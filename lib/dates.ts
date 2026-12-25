@@ -107,7 +107,7 @@ const DAY_FIRST = /^(?<d>\d{1,2})(?:st|nd|rd|th)?[\s-]+(?:of\s+)?(?<m>[a-z]+)\.?
 type Options = { now?: number; order?: 'dmy' | 'mdy' | 'ymd'; zone?: number };
 
 /** Whole seconds since 1970 UTC, from a site's way of writing a time. `now` is seconds, and a relative
- *  wording without it is `undefined`. `order` reads an ambiguous all-numeric date ("10/12/2026"). `zone` is
+ *  wording without it is `undefined`: the clock brought down to the hour, so a page read twice answers the same (S1.4). `order` reads an ambiguous all-numeric date ("10/12/2026"). `zone` is
  *  the site's offset from UTC in minutes, for a wording that names no zone. */
 export function seconds(value: unknown, o: Options = {}): number | undefined {
   if (typeof value === 'number') return stamp(value);

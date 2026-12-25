@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-25T09:57:19.155Z",
+  "at": "2026-12-25T14:21:29.868Z",
   "sourceHash": "756c0153ced1227c7347d4a1608c30d90c1c87111005f9ae88852d7d21ae7540",
-  "requests": 358,
+  "requests": 412,
   "hosts": [
     "atn.gold-usergeneratedcontent.net",
     "ltn.gold-usergeneratedcontent.net",
@@ -38,7 +38,9 @@
     "search": "same",
     "thumb": "same",
     "thumbs-long": "same",
-    "thumbs": "same"
+    "thumbs": "same",
+    "latest-all": "same",
+    "search-exclude-tag": "same"
   },
   "asked": {
     "cover": "2026-12-25T09:57:19.155Z",
@@ -71,9 +73,14 @@
     "search": "2026-12-25T09:57:19.155Z",
     "thumb": "2026-12-25T09:57:19.155Z",
     "thumbs-long": "2026-12-25T09:57:19.155Z",
-    "thumbs": "2026-12-25T09:57:19.155Z"
+    "thumbs": "2026-12-25T09:57:19.155Z",
+    "latest-all": "2026-12-25T14:21:29.868Z",
+    "search-exclude-tag": "2026-12-25T14:21:29.868Z"
   },
   "icon": "same",
+  "lists": {
+    "list": "same"
+  },
   "points": {
     "S3.15": "pass",
     "S1.10": "pass",
