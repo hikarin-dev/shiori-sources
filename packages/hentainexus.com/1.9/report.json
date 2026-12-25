@@ -1,0 +1,293 @@
+{
+  "spec": "1.2",
+  "id": "hentainexus.com",
+  "version": "1.9",
+  "made": "2026-12-25T16:26:59.163Z",
+  "mode": "replay",
+  "points": {
+    "S1.1": {
+      "is": "pass"
+    },
+    "S1.2": {
+      "is": "pass"
+    },
+    "S1.3": {
+      "is": "pass"
+    },
+    "S1.4": {
+      "is": "pass"
+    },
+    "S1.5": {
+      "is": "pass"
+    },
+    "S1.6": {
+      "is": "pass"
+    },
+    "S1.7": {
+      "is": "pass"
+    },
+    "S1.8": {
+      "is": "pass"
+    },
+    "S1.9": {
+      "is": "pass"
+    },
+    "S1.10": {
+      "is": "pass"
+    },
+    "S1.11": {
+      "is": "pass"
+    },
+    "S1.12": {
+      "is": "pass"
+    },
+    "S1.13": {
+      "is": "pass"
+    },
+    "S1.14": {
+      "is": "pass"
+    },
+    "S1.15": {
+      "is": "pass"
+    },
+    "S1.16": {
+      "is": "pass"
+    },
+    "S1.17": {
+      "is": "pass"
+    },
+    "S2.1": {
+      "is": "pass"
+    },
+    "S2.2": {
+      "is": "pass"
+    },
+    "S2.3": {
+      "is": "pass"
+    },
+    "S2.4": {
+      "is": "pass"
+    },
+    "S2.5": {
+      "is": "n/a",
+      "why": "not a source of series"
+    },
+    "S2.6": {
+      "is": "n/a",
+      "why": "not a source of series"
+    },
+    "S2.7": {
+      "is": "n/a",
+      "why": "A source of works: a gallery is one work with its pages, never chapters or volumes.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/0a4572b5c34f355d9c78ceceb8770b84e5cdde49/src/en/hentainexus/src/eu/kanade/tachiyomi/extension/en/hentainexus/HentaiNexus.kt (one chapter a gallery, `/read/{id}`)"
+    },
+    "S2.8": {
+      "is": "n/a",
+      "why": "A source of works: no chapters, so none is locked.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/0a4572b5c34f355d9c78ceceb8770b84e5cdde49/src/en/hentainexus/src/eu/kanade/tachiyomi/extension/en/hentainexus/HentaiNexus.kt (one chapter a gallery, `/read/{id}`)"
+    },
+    "S2.9": {
+      "is": "n/a",
+      "why": "A source of works: no chapters, so none is listed before it's out.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/0a4572b5c34f355d9c78ceceb8770b84e5cdde49/src/en/hentainexus/src/eu/kanade/tachiyomi/extension/en/hentainexus/HentaiNexus.kt (one chapter a gallery, `/read/{id}`)"
+    },
+    "S2.10": {
+      "is": "pass"
+    },
+    "S2.11": {
+      "is": "pass"
+    },
+    "S2.12": {
+      "is": "pass"
+    },
+    "S2.13": {
+      "is": "pass"
+    },
+    "S3.1": {
+      "is": "pass"
+    },
+    "S3.2": {
+      "is": "pass"
+    },
+    "S3.3": {
+      "is": "pass"
+    },
+    "S3.4": {
+      "is": "pass"
+    },
+    "S3.5": {
+      "is": "pass"
+    },
+    "S3.6": {
+      "is": "pass"
+    },
+    "S3.7": {
+      "is": "pass"
+    },
+    "S3.8": {
+      "is": "n/a",
+      "why": "not a source of series"
+    },
+    "S3.9": {
+      "is": "pass"
+    },
+    "S3.10": {
+      "is": "pass"
+    },
+    "S3.11": {
+      "is": "pass"
+    },
+    "S3.12": {
+      "is": "pass"
+    },
+    "S3.13": {
+      "is": "pass"
+    },
+    "S3.14": {
+      "is": "pass"
+    },
+    "S3.15": {
+      "is": "pass"
+    },
+    "S3.16": {
+      "is": "pass"
+    },
+    "S4.1": {
+      "is": "pass"
+    },
+    "S4.2": {
+      "is": "pass"
+    },
+    "S4.3": {
+      "is": "pass"
+    },
+    "S4.4": {
+      "is": "pass"
+    },
+    "S4.5": {
+      "is": "pass"
+    },
+    "S4.6": {
+      "is": "n/a",
+      "why": "The site ships no rules that change: picture addresses come whole in each reader page, and the reader's encoding is carried as S5.2 says.",
+      "evidence": "recordings/hentainexus.com/get-hentainexus-com-read-22557-507ec680.html (initReader with the page list), and packages/hentainexus.com/NOTES.md (The reader's page list)"
+    },
+    "S4.7": {
+      "is": "pass"
+    },
+    "S5.1": {
+      "is": "n/a",
+      "why": "No site page: the lists, a gallery's page and its reader are plain HTML read as text, the reader's page list decoded by the source's own code.",
+      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/9d35f262523b167e5b0543242dabda1c336452fb/src/main/kotlin/org/koitharu/kotatsu/parsers/site/galleryadults/en/HentaiNexus.kt (plain requests only), and every recording in recordings/hentainexus.com"
+    },
+    "S5.2": {
+      "is": "pass"
+    },
+    "S5.3": {
+      "is": "n/a",
+      "why": "No site page: the lists, a gallery's page and its reader are plain HTML read as text, the reader's page list decoded by the source's own code.",
+      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/9d35f262523b167e5b0543242dabda1c336452fb/src/main/kotlin/org/koitharu/kotatsu/parsers/site/galleryadults/en/HentaiNexus.kt (plain requests only), and every recording in recordings/hentainexus.com"
+    },
+    "S5.4": {
+      "is": "n/a",
+      "why": "No site page: the lists, a gallery's page and its reader are plain HTML read as text, the reader's page list decoded by the source's own code.",
+      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/9d35f262523b167e5b0543242dabda1c336452fb/src/main/kotlin/org/koitharu/kotatsu/parsers/site/galleryadults/en/HentaiNexus.kt (plain requests only), and every recording in recordings/hentainexus.com"
+    },
+    "S6.1": {
+      "is": "pass"
+    },
+    "S6.2": {
+      "is": "n/a",
+      "why": "Pages are served as plain pictures, not scrambled: only the page list is encoded.",
+      "evidence": "https://github.com/LetrixZ/hentainexus-downloader-userscript/blob/fe75fa7dff39b00ab019cc68ce559a70444d1f33/src/download.ts (each page fetched and stored as it is)"
+    },
+    "S6.3": {
+      "is": "pass"
+    },
+    "S6.4": {
+      "is": "pass"
+    },
+    "S7.1": {
+      "is": "pass"
+    },
+    "S7.2": {
+      "is": "pass"
+    },
+    "S7.3": {
+      "is": "pass"
+    },
+    "S7.4": {
+      "is": "pass"
+    },
+    "S7.5": {
+      "is": "pass"
+    },
+    "S8.1": {
+      "is": "pass"
+    },
+    "S8.2": {
+      "is": "pass"
+    },
+    "S8.3": {
+      "is": "pass"
+    },
+    "S8.4": {
+      "is": "pass"
+    },
+    "S9.1": {
+      "is": "pass"
+    },
+    "S9.2": {
+      "is": "pass"
+    },
+    "S9.3": {
+      "is": "n/a",
+      "why": "Today's galleries keep one form of ref only: the gallery's number as a string. No older form is found.",
+      "evidence": "kept/hentainexus.com/ (a record of each shape galleries of it keep: every one has that one form of ref)"
+    },
+    "S9.4": {
+      "is": "pass"
+    },
+    "S9.5": {
+      "is": "n/a",
+      "why": "Today's galleries keep nothing a later call needs beyond the ref: the page list is read again from the reader by the gallery's number.",
+      "evidence": "kept/hentainexus.com/ (a record of each shape galleries of it keep: none has more a later call needs)"
+    },
+    "S9.6": {
+      "is": "pass"
+    },
+    "S10.1": {
+      "is": "n/a",
+      "why": "not a site of a family"
+    },
+    "S10.2": {
+      "is": "n/a",
+      "why": "not a site of a family"
+    },
+    "S10.3": {
+      "is": "n/a",
+      "why": "not a site of a family"
+    },
+    "S11.1": {
+      "is": "pass"
+    },
+    "S11.2": {
+      "is": "pass"
+    }
+  },
+  "gives": [
+    "description",
+    "cover",
+    "people",
+    "tags",
+    "posted",
+    "counts.pages",
+    "thumbs",
+    "stats.favourites",
+    "rating"
+  ],
+  "live": {
+    "at": "2026-12-25T16:08:57.044Z",
+    "current": true
+  }
+}
