@@ -39,10 +39,10 @@ waits for that one to end, it doesn't remove the hold.
   same steps, one source after another.
 - **The site is asked only through `record`, `live`, `look`, `read` and `ask`.** No script of your own, no `curl`, no
   browser, no web tool pointed at the site. Those five keep the source's declared pace and count
-  every request that reaches the site, a site page's own included, against **60 live requests
+  every request that reaches the site, a site page's own included, against **500 live requests
   for a build**. Check `spent` before recording, and plan each case so it costs few. When the
   budget is spent, stop and say so: only the owner grants a build more (`granted.json` beside
-  its recordings, added to the 60), and never an agent. A page opened with `look` or `read` is one, whatever it loads.
+  its recordings, added to the 500), and never an agent. A page opened with `look` or `read` is one, whatever it loads.
   - `read` opens a page as a person sees it; `ask` asks one address as the source would, and records the answer (an API's list of tags, a
     page before its scripts run). Both are for an address the site's documentation, a page of it or a reference names, never a guess.
   - References (step 2) are other people's code and published developer documentation, read with

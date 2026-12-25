@@ -74,7 +74,7 @@ a profile of the tool's own (`tools/runner/browser.ts`). Nothing is shown on the
   kind `window`) on that session, Shiori Desktop's window the site's cookies are pasted into (of
   the kind `cookies`), or the window a key is entered in, and ends when the window is closed.
   Pasted cookies and keys are kept encrypted in the data folder. An agent never runs it.
-- **Every request that reaches the site counts**, a site page's own included, against 60 live
+- **Every request that reaches the site counts**, a site page's own included, against 500 live
   requests for a build, or what the owner granted it (`recordings/<id>/granted.json`). A build whose budget is spent is refused before anything starts.
 
 ## What the tools don't do yet

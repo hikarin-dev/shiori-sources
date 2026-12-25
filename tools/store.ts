@@ -37,7 +37,7 @@ export const picturesDir = (id: string) => join(PICTURES, id);
 export const pictureFile = (p: RecordedPicture): string => `${p.sha256}.${EXT[p.type as PictureType] ?? 'bin'}`;
 
 /** Live requests for a build of a source (tester.md, The budget of live requests). The number is this repository's, and only the owner changes it. */
-export const LIVE_REQUESTS = 60;
+export const LIVE_REQUESTS = 500;
 const grantedFile = (dir: string) => join(dir, 'granted.json');
 /**
  * A build's budget: the number, and what the owner has granted this build above it (`granted.json` beside its

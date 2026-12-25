@@ -18,7 +18,7 @@ import { DATA, develop, holding, keyKept, pass, signIn, signOut, signedInNow, wr
 import { keepSession, sessionKept, sessionNames } from '../runner/session.ts';
 import { browserHere, browserHost } from '../runner/browser.ts';
 import { recorder } from '../runner/recorder.ts';
-import { LOCAL, keptHeaders, madeUp, nameOf, readAnswer, readCases, spent, writeRecording, type Package } from '../store.ts';
+import { LIVE_REQUESTS, LOCAL, keptHeaders, madeUp, nameOf, readAnswer, readCases, spent, writeRecording, type Package } from '../store.ts';
 import { withBrowser } from '../replay/run.ts';
 import { readInstalled } from '../../../desktop/source-library/packages.ts';
 import { browserArgs } from './fixtures/stand-in.ts';
@@ -121,9 +121,9 @@ test('a build whose budget is spent is refused before anything starts', SLOW, as
     const data = join(base, 'data');
     const pkg = packageIn(base);
     mkdirSync(pkg.recordings, { recursive: true });
-    writeFileSync(join(pkg.recordings, 'spent.json'), JSON.stringify({ spent: 60 }));
-    await assert.rejects(record(pkg, [], { data, prepare: STAND_IN, timeout: 60_000 }), /budget of 60 live requests is spent/);
-    await assert.rejects(live(pkg, [], { data, prepare: STAND_IN, timeout: 60_000 }), /budget of 60 live requests is spent/);
+    writeFileSync(join(pkg.recordings, 'spent.json'), JSON.stringify({ spent: LIVE_REQUESTS }));
+    await assert.rejects(record(pkg, [], { data, prepare: STAND_IN, timeout: 60_000 }), /budget of 500 live requests is spent/);
+    await assert.rejects(live(pkg, [], { data, prepare: STAND_IN, timeout: 60_000 }), /budget of 500 live requests is spent/);
     assert.equal(existsSync(data), false, 'no working folder, no profile: nothing started');
     assert.deepEqual(site.seen, []);
   });
@@ -292,11 +292,11 @@ test('a site whose check only a browser\'s own page passes is asked through the 
     // though it may be dropped on its way, the run ending there).
     const few = join(base, 'few'), then = site.seen.length;
     mkdirSync(few);
-    writeFileSync(join(few, 'spent.json'), JSON.stringify({ spent: 58 }));
+    writeFileSync(join(few, 'spent.json'), JSON.stringify({ spent: LIVE_REQUESTS - 2 }));
     const short = await develop({ ...pkg, recordings: few }, 'record', pkg.cases.filter((c) => c.name === 'pages-a1'), { ...o, data: join(base, 'other') });
     assert.match(short.ran[0]!.error?.message ?? '', /budget/);
     const last = site.seen.slice(then).map((s) => s.path);
-    assert.deepEqual([last, spent(few)], [['/pages/a1', '/check'].slice(0, Math.max(1, last.length)), 60]);
+    assert.deepEqual([last, spent(few)], [['/pages/a1', '/check'].slice(0, Math.max(1, last.length)), LIVE_REQUESTS]);
   });
 });
 

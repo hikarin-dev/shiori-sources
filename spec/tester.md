@@ -325,13 +325,14 @@ Each point of a source is one of:
 
 ### The budget of live requests
 
-Writing a source is a loop of asking the site. So the recorder counts: **60 live requests for a
+Writing a source is a loop of asking the site. So the recorder counts: **500 live requests for a
 build of a source**, and it stops when they're spent. Everything already recorded is free.
 
 - A look at the site while researching goes through the recorder too, and counts.
-- The number is this repository's, and only the owner changes it.
+- The number is this repository's, and only the owner changes it. It is room for the research and several whole `live` runs
+  (one asks some 30 to 100), and a stop against a build that runs away, not a number to use up.
 - **The owner can grant one build more.** The grant is written beside the build's recordings
-  (`granted.json`: how many more than the 60, the day, what for), on the owner's word and no one else's, and
+  (`granted.json`: how many more than the 500, the day, what for), on the owner's word and no one else's, and
   the tools add it to the number for that build alone.
 - Requests go out at the source's declared pace, never faster.
 - A site's page loads all its own pictures and scripts, dozens at once: a page that earns a pass is best a light one.
