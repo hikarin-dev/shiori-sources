@@ -1,0 +1,236 @@
+{
+  "spec": "1.1",
+  "id": "hentainexus.com",
+  "name": "HentaiNexus",
+  "home": "https://hentainexus.com",
+  "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PGcgZmlsbD0iI2Y5NzMxNiI+PHJlY3QgeD0iMSIgeT0iNiIgd2lkdGg9IjUiIGhlaWdodD0iMjAiIHJ4PSIxLjI1Ii8+PHJlY3QgeD0iMTAiIHk9IjYiIHdpZHRoPSI1IiBoZWlnaHQ9IjIwIiByeD0iMS4yNSIvPjxyZWN0IHg9IjUiIHk9IjEzLjUiIHdpZHRoPSI2IiBoZWlnaHQ9IjUiLz48cmVjdCB4PSIxNyIgeT0iNiIgd2lkdGg9IjUiIGhlaWdodD0iMjAiIHJ4PSIxLjI1Ii8+PHJlY3QgeD0iMjYiIHk9IjYiIHdpZHRoPSI1IiBoZWlnaHQ9IjIwIiByeD0iMS4yNSIvPjxwYXRoIGQ9Ik0xOC40IDZoMy4zYTEuNCAxLjQgMCAwIDEgMS4yNS43OEwzMC42IDIyLjZWMjZoLTMuM2ExLjQgMS40IDAgMCAxLTEuMjUtLjc4TDE4LjQgOS40eiIvPjwvZz48L3N2Zz4=",
+  "kind": "works",
+  "adult": true,
+  "languages": [
+    "en"
+  ],
+  "hosts": [
+    {
+      "host": "hentainexus.com",
+      "referer": "https://hentainexus.com/",
+      "session": true,
+      "sees": [
+        "location"
+      ]
+    },
+    {
+      "host": "images.hentainexus.com",
+      "referer": "https://hentainexus.com/"
+    },
+    {
+      "host": "downloads.hentainexus.com",
+      "referer": "https://hentainexus.com/"
+    }
+  ],
+  "signs": [
+    {
+      "is": "check",
+      "status": 403,
+      "header": "cf-mitigated",
+      "value": "challenge",
+      "page": "https://hentainexus.com/"
+    },
+    {
+      "is": "throttled",
+      "status": 429,
+      "wait": {
+        "header": "retry-after"
+      }
+    },
+    {
+      "is": "sign-in",
+      "on": [
+        "hentainexus.com"
+      ],
+      "redirect": "https://hentainexus.com/login"
+    }
+  ],
+  "pace": {
+    "interval": 1000,
+    "basis": {
+      "from": "reference",
+      "url": "https://github.com/keiyoushi/extensions-source/blob/0a4572b5c34f355d9c78ceceb8770b84e5cdde49/src/en/hentainexus/src/eu/kanade/tachiyomi/extension/en/hentainexus/HentaiNexus.kt#L46"
+    }
+  },
+  "lists": [
+    "latest",
+    "popular",
+    {
+      "id": "favourites",
+      "name": "Most favourited"
+    }
+  ],
+  "search": {
+    "tags": [
+      "tag",
+      "group",
+      "event",
+      "magazine",
+      "publisher",
+      "parody"
+    ],
+    "people": [
+      "art"
+    ],
+    "sorts": [
+      "latest",
+      {
+        "id": "popular",
+        "name": "Most favourited"
+      }
+    ]
+  },
+  "filters": [
+    {
+      "id": "exclude",
+      "name": "Leave out tags (by commas)",
+      "kind": "text",
+      "on": [
+        "latest",
+        "favourites",
+        "search"
+      ]
+    },
+    {
+      "id": "pages",
+      "name": "Pages",
+      "kind": "one",
+      "on": [
+        "latest",
+        "favourites",
+        "search"
+      ],
+      "options": [
+        {
+          "id": "any",
+          "name": "Any"
+        },
+        {
+          "id": "min-20",
+          "name": "20+"
+        },
+        {
+          "id": "min-50",
+          "name": "50+"
+        },
+        {
+          "id": "min-100",
+          "name": "100+"
+        },
+        {
+          "id": "min-200",
+          "name": "200+"
+        }
+      ]
+    }
+  ],
+  "details": "each",
+  "refs": {
+    "item": {
+      "link": "{home}/view/{ref}"
+    }
+  },
+  "defaults": {
+    "language": "en",
+    "rating": "pornographic",
+    "title": "en"
+  },
+  "words": {
+    "rating": [
+      {
+        "id": "pornographic",
+        "name": "Pornographic"
+      }
+    ]
+  },
+  "gives": [
+    "description",
+    "cover",
+    "people",
+    "tags",
+    "posted",
+    "counts.pages",
+    "thumbs",
+    "stats.favourites",
+    "rating"
+  ],
+  "auth": {
+    "kind": "window",
+    "unlocks": [
+      "original",
+      "archive"
+    ],
+    "page": "https://hentainexus.com/login",
+    "cookies": [
+      "hentainexus.com"
+    ],
+    "holds": [
+      "session"
+    ]
+  },
+  "continuity": {
+    "pageKey": "hentainexus://{ref}/{n}.{ext}"
+  },
+  "na": {
+    "S2.7": {
+      "reason": "A source of works: a gallery is one work with its pages, never chapters or volumes.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/0a4572b5c34f355d9c78ceceb8770b84e5cdde49/src/en/hentainexus/src/eu/kanade/tachiyomi/extension/en/hentainexus/HentaiNexus.kt (one chapter a gallery, `/read/{id}`)"
+    },
+    "S2.8": {
+      "reason": "A source of works: no chapters, so none is locked.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/0a4572b5c34f355d9c78ceceb8770b84e5cdde49/src/en/hentainexus/src/eu/kanade/tachiyomi/extension/en/hentainexus/HentaiNexus.kt (one chapter a gallery, `/read/{id}`)"
+    },
+    "S2.9": {
+      "reason": "A source of works: no chapters, so none is listed before it's out.",
+      "evidence": "https://github.com/keiyoushi/extensions-source/blob/0a4572b5c34f355d9c78ceceb8770b84e5cdde49/src/en/hentainexus/src/eu/kanade/tachiyomi/extension/en/hentainexus/HentaiNexus.kt (one chapter a gallery, `/read/{id}`)"
+    },
+    "S4.6": {
+      "reason": "The site ships no rules that change: picture addresses come whole in each reader page, and the reader's encoding is carried as S5.2 says.",
+      "evidence": "recordings/hentainexus.com/get-hentainexus-com-read-22557-507ec680.html (initReader with the page list), and packages/hentainexus.com/NOTES.md (The reader's page list)"
+    },
+    "S5.1": {
+      "reason": "No site page: the lists, a gallery's page and its reader are plain HTML read as text, the reader's page list decoded by the source's own code.",
+      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/9d35f262523b167e5b0543242dabda1c336452fb/src/main/kotlin/org/koitharu/kotatsu/parsers/site/galleryadults/en/HentaiNexus.kt (plain requests only), and every recording in recordings/hentainexus.com"
+    },
+    "S5.3": {
+      "reason": "No site page: the lists, a gallery's page and its reader are plain HTML read as text, the reader's page list decoded by the source's own code.",
+      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/9d35f262523b167e5b0543242dabda1c336452fb/src/main/kotlin/org/koitharu/kotatsu/parsers/site/galleryadults/en/HentaiNexus.kt (plain requests only), and every recording in recordings/hentainexus.com"
+    },
+    "S5.4": {
+      "reason": "No site page: the lists, a gallery's page and its reader are plain HTML read as text, the reader's page list decoded by the source's own code.",
+      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/9d35f262523b167e5b0543242dabda1c336452fb/src/main/kotlin/org/koitharu/kotatsu/parsers/site/galleryadults/en/HentaiNexus.kt (plain requests only), and every recording in recordings/hentainexus.com"
+    },
+    "S6.2": {
+      "reason": "Pages are served as plain pictures, not scrambled: only the page list is encoded.",
+      "evidence": "https://github.com/LetrixZ/hentainexus-downloader-userscript/blob/fe75fa7dff39b00ab019cc68ce559a70444d1f33/src/download.ts (each page fetched and stored as it is)"
+    },
+    "S9.3": {
+      "reason": "Today's galleries keep one form of ref only: the gallery's number as a string. No older form is found.",
+      "evidence": "kept/hentainexus.com/ (a record of each shape galleries of it keep: every one has that one form of ref)"
+    },
+    "S9.5": {
+      "reason": "Today's galleries keep nothing a later call needs beyond the ref: the page list is read again from the reader by the gallery's number.",
+      "evidence": "kept/hentainexus.com/ (a record of each shape galleries of it keep: none has more a later call needs)"
+    }
+  },
+  "calls": [
+    "list",
+    "search",
+    "detailsOf",
+    "item",
+    "pages",
+    "thumbs",
+    "archive",
+    "account",
+    "derive",
+    "reads"
+  ],
+  "needs": [],
+  "sourceHash": "35db63a6c47ca0b5ffbf00f8afffda9fec434058ac2705c4b3f8dab418a904a2",
+  "version": "1.7"
+}

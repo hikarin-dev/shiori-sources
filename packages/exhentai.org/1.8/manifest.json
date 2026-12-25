@@ -1,0 +1,618 @@
+{
+  "spec": "1.0",
+  "kind": "works",
+  "adult": true,
+  "languages": [
+    "ja",
+    "en",
+    "zh",
+    "ko",
+    "es",
+    "ru",
+    "fr",
+    "pt",
+    "vi",
+    "th",
+    "de",
+    "it",
+    "pl",
+    "id",
+    "hu",
+    "nl",
+    "tr",
+    "uk",
+    "ar",
+    "cs",
+    "af",
+    "sq",
+    "arc",
+    "hy",
+    "bn",
+    "bs",
+    "bg",
+    "my",
+    "ca",
+    "ceb",
+    "cr",
+    "hr",
+    "da",
+    "eo",
+    "et",
+    "fi",
+    "ka",
+    "el",
+    "gu",
+    "he",
+    "hi",
+    "hmn",
+    "is",
+    "ga",
+    "jv",
+    "kn",
+    "kk",
+    "km",
+    "ku",
+    "lad",
+    "lo",
+    "la",
+    "lv",
+    "mr",
+    "mn",
+    "ne",
+    "no",
+    "om",
+    "pap",
+    "ps",
+    "fa",
+    "pa",
+    "ro",
+    "sg",
+    "sa",
+    "sr",
+    "sn",
+    "sk",
+    "sl",
+    "so",
+    "sw",
+    "sv",
+    "fil",
+    "ta",
+    "te",
+    "bo",
+    "ti",
+    "ur",
+    "cy",
+    "yi",
+    "zu"
+  ],
+  "shares": "ehentai",
+  "pace": {
+    "interval": 1000,
+    "concurrency": 1,
+    "images": 2,
+    "basis": {
+      "from": "reference",
+      "url": "https://github.com/jiangtian616/JHenTai/blob/f6996bb9ef6f18a695c512b58f9d94c757d5ec52/lib/src/setting/download_setting.dart#L28-L30"
+    }
+  },
+  "lists": [
+    "latest",
+    "popular",
+    {
+      "id": "popular-day",
+      "name": "Popular yesterday"
+    },
+    {
+      "id": "popular-month",
+      "name": "Popular this month"
+    },
+    {
+      "id": "popular-year",
+      "name": "Popular this year"
+    },
+    {
+      "id": "popular-all",
+      "name": "Popular of all time"
+    }
+  ],
+  "search": {
+    "tags": [
+      "tag",
+      "tag:female",
+      "tag:male",
+      "tag:mixed",
+      "parody",
+      "character",
+      "group",
+      "cosplayer",
+      "location",
+      "other"
+    ],
+    "people": [
+      "art"
+    ],
+    "languages": [
+      "ja",
+      "en",
+      "zh",
+      "ko",
+      "es",
+      "ru",
+      "fr",
+      "pt",
+      "vi",
+      "th",
+      "de",
+      "it",
+      "pl",
+      "id",
+      "hu",
+      "nl",
+      "tr",
+      "uk",
+      "ar",
+      "cs",
+      "af",
+      "sq",
+      "arc",
+      "hy",
+      "bn",
+      "bs",
+      "bg",
+      "my",
+      "ca",
+      "ceb",
+      "cr",
+      "hr",
+      "da",
+      "eo",
+      "et",
+      "fi",
+      "ka",
+      "el",
+      "gu",
+      "he",
+      "hi",
+      "hmn",
+      "is",
+      "ga",
+      "jv",
+      "kn",
+      "kk",
+      "km",
+      "ku",
+      "lad",
+      "lo",
+      "la",
+      "lv",
+      "mr",
+      "mn",
+      "ne",
+      "no",
+      "om",
+      "pap",
+      "ps",
+      "fa",
+      "pa",
+      "ro",
+      "sg",
+      "sa",
+      "sr",
+      "sn",
+      "sk",
+      "sl",
+      "so",
+      "sw",
+      "sv",
+      "fil",
+      "ta",
+      "te",
+      "bo",
+      "ti",
+      "ur",
+      "cy",
+      "yi",
+      "zu"
+    ]
+  },
+  "filters": [
+    {
+      "id": "category",
+      "name": "Categories",
+      "kind": "many",
+      "on": [
+        "search"
+      ],
+      "options": [
+        {
+          "id": "doujinshi",
+          "name": "Doujinshi"
+        },
+        {
+          "id": "manga",
+          "name": "Manga"
+        },
+        {
+          "id": "artistcg",
+          "name": "Artist CG"
+        },
+        {
+          "id": "gamecg",
+          "name": "Game CG"
+        },
+        {
+          "id": "western",
+          "name": "Western"
+        },
+        {
+          "id": "nonh",
+          "name": "Non-H"
+        },
+        {
+          "id": "imageset",
+          "name": "Image Set"
+        },
+        {
+          "id": "cosplay",
+          "name": "Cosplay"
+        },
+        {
+          "id": "asianporn",
+          "name": "Asian Porn"
+        },
+        {
+          "id": "misc",
+          "name": "Misc"
+        }
+      ]
+    },
+    {
+      "id": "exclude",
+      "name": "Leave out tags (by commas)",
+      "kind": "text",
+      "on": [
+        "search"
+      ]
+    },
+    {
+      "id": "before",
+      "name": "Posted on or before (YYYY-MM-DD)",
+      "kind": "text",
+      "on": [
+        "search"
+      ]
+    },
+    {
+      "id": "pages",
+      "name": "Pages",
+      "kind": "one",
+      "on": [
+        "search"
+      ],
+      "options": [
+        {
+          "id": "any",
+          "name": "Any"
+        },
+        {
+          "id": "min-20",
+          "name": "20+"
+        },
+        {
+          "id": "min-50",
+          "name": "50+"
+        },
+        {
+          "id": "min-100",
+          "name": "100+"
+        },
+        {
+          "id": "min-200",
+          "name": "200+"
+        }
+      ]
+    },
+    {
+      "id": "pages-most",
+      "name": "At most pages",
+      "kind": "text",
+      "on": [
+        "search"
+      ]
+    },
+    {
+      "id": "stars",
+      "name": "Minimum rating",
+      "kind": "one",
+      "on": [
+        "search"
+      ],
+      "options": [
+        {
+          "id": "any",
+          "name": "Any"
+        },
+        {
+          "id": "two",
+          "name": "2 stars"
+        },
+        {
+          "id": "three",
+          "name": "3 stars"
+        },
+        {
+          "id": "four",
+          "name": "4 stars"
+        },
+        {
+          "id": "five",
+          "name": "5 stars"
+        }
+      ]
+    },
+    {
+      "id": "uploader",
+      "name": "Uploader",
+      "kind": "text",
+      "on": [
+        "search"
+      ]
+    },
+    {
+      "id": "only",
+      "name": "Show only",
+      "kind": "many",
+      "on": [
+        "search"
+      ],
+      "options": [
+        {
+          "id": "expunged",
+          "name": "Expunged"
+        },
+        {
+          "id": "torrent",
+          "name": "With a torrent"
+        }
+      ]
+    },
+    {
+      "id": "lift",
+      "name": "Disable custom filters for",
+      "kind": "many",
+      "on": [
+        "search"
+      ],
+      "options": [
+        {
+          "id": "language",
+          "name": "Language"
+        },
+        {
+          "id": "uploader",
+          "name": "Uploader"
+        },
+        {
+          "id": "tags",
+          "name": "Tags"
+        }
+      ]
+    }
+  ],
+  "details": "inline",
+  "refs": {
+    "item": {}
+  },
+  "words": {
+    "category": [
+      {
+        "id": "asian porn",
+        "name": "Asian Porn"
+      }
+    ],
+    "rating": [
+      {
+        "id": "pornographic",
+        "name": "Pornographic"
+      }
+    ]
+  },
+  "gives": [
+    "altTitles",
+    "description",
+    "cover",
+    "people",
+    "tags",
+    "category",
+    "rating",
+    "posted",
+    "language",
+    "counts.pages",
+    "uploader",
+    "thumbs",
+    "related",
+    "pageHints",
+    "stats.score",
+    "stats.votes",
+    "stats.favourites"
+  ],
+  "na": {
+    "S2.7": {
+      "reason": "A source of works: a gallery is one work with its pages, never chapters or volumes.",
+      "evidence": "https://ehwiki.org/wiki/API (a gallery is one gid with its filecount)"
+    },
+    "S2.8": {
+      "reason": "A source of works: no chapters, so none is locked.",
+      "evidence": "https://ehwiki.org/wiki/API (a gallery is one gid with its filecount)"
+    },
+    "S2.9": {
+      "reason": "A source of works: no chapters, so none is listed before it's out.",
+      "evidence": "https://ehwiki.org/wiki/API (a gallery is one gid with its filecount)"
+    },
+    "S3.11": {
+      "reason": "The site's archive of a gallery (archiver.php) is only for a signed-in account, and each one is paid for in the account's GP, by the gallery's size. A download never spends what the person pays with, so a gallery is read page by page (the owner, 2026-12-12: leave it out for now).",
+      "evidence": "https://github.com/Difegue/LANraragi/blob/e1b35132b1c9032de1d39c49c80fee0363dddbfd/lib/LANraragi/Plugin/Download/EHentai.pm (archiver.php: \"This page requires you to log on\", \"This uses GP to call the archiver\", \"Insufficient funds\")"
+    },
+    "S4.6": {
+      "reason": "The source copies no rules a site ships and changes: every value it uses (a gallery's token, its pages' tokens, a picture's server and its reload key) is read from the answer that gives it, each time.",
+      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/4d1e521aef7e4d9f41c65adda5e274509e93807c/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/ExHentaiParser.kt (no script or rules file is read: lists, gallery pages and viewers only)"
+    },
+    "S5.1": {
+      "reason": "No site page: lists, galleries and page viewers are plain pages read as HTML, and the metadata is the site's JSON API.",
+      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/4d1e521aef7e4d9f41c65adda5e274509e93807c/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/ExHentaiParser.kt (plain requests only)"
+    },
+    "S5.3": {
+      "reason": "No site page: lists, galleries and page viewers are plain pages read as HTML, and the metadata is the site's JSON API.",
+      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/4d1e521aef7e4d9f41c65adda5e274509e93807c/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/ExHentaiParser.kt (plain requests only)"
+    },
+    "S5.4": {
+      "reason": "No site page: lists, galleries and page viewers are plain pages read as HTML, and the metadata is the site's JSON API.",
+      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/4d1e521aef7e4d9f41c65adda5e274509e93807c/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/ExHentaiParser.kt (plain requests only)"
+    },
+    "S6.2": {
+      "reason": "Pages are served as plain pictures, not scrambled.",
+      "evidence": "https://github.com/jiangtian616/JHenTai/blob/f6996bb9ef6f18a695c512b58f9d94c757d5ec52/lib/src/utils/eh_spider_parser.dart (imagePage2GalleryImage: the page's #img address is the picture as it is)"
+    },
+    "S7.2": {
+      "reason": "The site names the signed-in account only on its forums (their front page, or the member's profile there), and forums.e-hentai.org answers Shiori Desktop with Cloudflare's managed check (403, \"Just a moment...\", recorded 2026-12-12 signed in), which a source never passes. No page of exhentai.org names the account (its pages carry the member's number for the site's own scripts, never a name), and no reference reads a name there. So the source can't say whose account it is, and offers no account().",
+      "evidence": "https://github.com/KotatsuApp/kotatsu-parsers/blob/4d1e521aef7e4d9f41c65adda5e274509e93807c/src/main/kotlin/org/koitharu/kotatsu/parsers/site/all/ExHentaiParser.kt#L342-L354 (getUsername: the forums' front page), https://github.com/jiangtian616/JHenTai/blob/f6996bb9ef6f18a695c512b58f9d94c757d5ec52/lib/src/network/eh_request.dart#L320-L328 with https://github.com/jiangtian616/JHenTai/blob/f6996bb9ef6f18a695c512b58f9d94c757d5ec52/lib/src/utils/eh_spider_parser.dart#L505-L516 (the forums' profile, ?showuser=), https://github.com/komikku-app/komikku/blob/d8119342ea88d3f6fc3269d6e90460c4c40f1dfc/app/src/main/java/exh/ui/login/EhLoginActivity.kt#L95-L108 (Cloudflare's block on the forums; Komikku reads no name), and NOTES.md (the forums' answer)"
+    },
+    "S9.3": {
+      "reason": "Today's galleries keep one form of ref only: the gallery's id (gid) as a string. No older form is found.",
+      "evidence": "kept/exhentai.org/ (a record of each shape galleries of it keep: every one has that one form of ref)"
+    }
+  },
+  "id": "exhentai.org",
+  "name": "ExHentai",
+  "home": "https://exhentai.org",
+  "icon": "https://exhentai.org/favicon.ico",
+  "family": "ehentai",
+  "site": {
+    "home": "https://exhentai.org",
+    "api": "https://exhentai.org/api.php",
+    "originals": true,
+    "tops": "https://e-hentai.org"
+  },
+  "hosts": [
+    {
+      "host": "exhentai.org",
+      "session": true
+    },
+    {
+      "host": "s.exhentai.org",
+      "session": true
+    },
+    {
+      "host": "forums.e-hentai.org",
+      "session": true
+    },
+    "e-hentai.org",
+    "ehgt.org",
+    "*.hath.network:*"
+  ],
+  "buckets": [
+    {
+      "match": "exhentai.org/api.php",
+      "method": "POST",
+      "interval": 1250,
+      "basis": {
+        "from": "published",
+        "url": "https://ehwiki.org/wiki/API"
+      }
+    }
+  ],
+  "signs": [
+    {
+      "is": "sign-in",
+      "on": [
+        "forums.e-hentai.org"
+      ],
+      "redirect": "https://exhentai.org/?poni=no"
+    },
+    {
+      "is": "sign-in",
+      "on": [
+        "exhentai.org"
+      ],
+      "empty": true
+    },
+    {
+      "is": "banned",
+      "text": "IP address has been temporarily banned"
+    },
+    {
+      "is": "quota",
+      "text": "You have exceeded your image"
+    },
+    {
+      "is": "throttled",
+      "on": [
+        "exhentai.org"
+      ],
+      "text": "You are opening",
+      "wait": 60
+    },
+    {
+      "is": "check",
+      "on": [
+        "exhentai.org"
+      ],
+      "text": "Never Warn Me Again",
+      "page": "{url}"
+    },
+    {
+      "is": "not-found",
+      "text": "Key missing, or incorrect key provided"
+    }
+  ],
+  "auth": {
+    "kind": "cookies",
+    "unlocks": [
+      "all"
+    ],
+    "page": "https://forums.e-hentai.org/index.php?act=Login&CODE=00",
+    "cookies": [
+      "exhentai.org"
+    ],
+    "asks": [
+      "ipb_member_id",
+      "ipb_pass_hash",
+      "igneous"
+    ]
+  },
+  "settings": [
+    {
+      "id": "quality",
+      "name": "Picture quality",
+      "kind": "one",
+      "options": [
+        {
+          "id": "original",
+          "name": "Original"
+        },
+        {
+          "id": "resampled",
+          "name": "Resampled"
+        }
+      ],
+      "default": "resampled"
+    }
+  ],
+  "continuity": {
+    "pageKey": "exhentai://{ref}/{n}.{ext}"
+  },
+  "calls": [
+    "list",
+    "search",
+    "item",
+    "pages",
+    "page",
+    "thumbs",
+    "derive",
+    "link",
+    "reads"
+  ],
+  "needs": [],
+  "sourceHash": "e8688672ce6e9ee53135aef517ee08008dfab356aebc440cf9c0b43eff3c0021",
+  "version": "1.8"
+}
