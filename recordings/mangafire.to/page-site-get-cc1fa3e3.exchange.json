@@ -6,13 +6,11 @@
       "path": "/titles",
       "params": {
         "genres_in": [
-          "26"
+          "26",
+          "268919"
         ],
         "genres_ex": [
           "268930"
-        ],
-        "demographics": [
-          "268919"
         ],
         "year_from": 2015,
         "min_chap": 20,
@@ -40,7 +38,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/b/21/b2181cd73a3eb6f50a45e87a81947026@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/b/21/b2181cd73a3eb6f50a45e87a81947026@100.webp"
             },
-            "rank": 87,
+            "rank": 88,
             "rated_avg": 9.63,
             "slug": "villains-are-destined-to-die",
             "status": "on_hiatus",
@@ -59,7 +57,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/c/a6/ca621d925392da3ab3f9b46d90ceff11@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/c/a6/ca621d925392da3ab3f9b46d90ceff11@100.webp"
             },
-            "rank": 341,
+            "rank": 338,
             "rated_avg": 8.99,
             "slug": "kusunokis-flunking-her-high-school-glow-up",
             "status": "releasing",
@@ -78,7 +76,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/a/9b/a9b11226e6775b0e2a428fa25baf718e@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/a/9b/a9b11226e6775b0e2a428fa25baf718e@100.webp"
             },
-            "rank": 50,
+            "rank": 49,
             "rated_avg": 9.43,
             "slug": "the-guy-she-was-interested-in-wasnt-a-guy-at-alll",
             "status": "releasing",
@@ -97,7 +95,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/f/38/f38ad61dbea1efa060b62b62f0feba24@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/f/38/f38ad61dbea1efa060b62b62f0feba24@100.webp"
             },
-            "rank": 280,
+            "rank": 275,
             "rated_avg": 9.46,
             "slug": "maybe-meant-to-bee",
             "status": "finished",
@@ -116,7 +114,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/0/da/0daa3a422c91d0ffac157729cd268a02@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/0/da/0daa3a422c91d0ffac157729cd268a02@100.webp"
             },
-            "rank": 218,
+            "rank": 201,
             "rated_avg": 9.69,
             "slug": "how-to-win-my-husband-over",
             "status": "releasing",
@@ -135,8 +133,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/d/f9/df985b38bfd75c0aef58d7f0a4025801@100.webp"
             },
-            "rank": 35,
-            "rated_avg": 9.32,
+            "rank": 37,
+            "rated_avg": 9.3,
             "slug": "firefly-wedding",
             "status": "finished",
             "title": "Firefly Wedding",
@@ -154,7 +152,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/b/4e/b4e162548b7011cb6a4fb0dd18b1b1fd@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/b/4e/b4e162548b7011cb6a4fb0dd18b1b1fd@100.webp"
             },
-            "rank": 74,
+            "rank": 69,
             "rated_avg": 9.59,
             "slug": "jeomuneun-hae-silin-nunn",
             "status": "finished",
@@ -173,8 +171,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/6/3f/63f3377397a15ddd1aff163bed2bdcac@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/6/3f/63f3377397a15ddd1aff163bed2bdcac@100.webp"
             },
-            "rank": 318,
-            "rated_avg": 9.26,
+            "rank": 307,
+            "rated_avg": 9.27,
             "slug": "tears-over-withered-flowerss",
             "status": "releasing",
             "title": "Tears on a Withered Flower",
@@ -192,8 +190,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/1/73/1732e751b221a05ae45adfdb4db6d210@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/1/73/1732e751b221a05ae45adfdb4db6d210@100.webp"
             },
-            "rank": 359,
-            "rated_avg": 9.33,
+            "rank": 360,
+            "rated_avg": 9.32,
             "slug": "the-perks-of-being-a-villainess",
             "status": "releasing",
             "title": "The Perks of Being a Villainess",
@@ -211,7 +209,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/7/70/770d909b85f828f6522cede5b92db713@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/7/70/770d909b85f828f6522cede5b92db713@100.webp"
             },
-            "rank": 942,
+            "rank": 931,
             "rated_avg": 9.72,
             "slug": "veill",
             "status": "releasing",
@@ -230,7 +228,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/a/9c/a9c98abe3bc7379ba289bb77694ce432@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/a/9c/a9c98abe3bc7379ba289bb77694ce432@100.webp"
             },
-            "rank": 671,
+            "rank": 672,
             "rated_avg": 9.46,
             "slug": "sangsurinamu-araee",
             "status": "releasing",
@@ -249,8 +247,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/c/32/c325582d5f6b9acbd58a4579bff46450@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/c/32/c325582d5f6b9acbd58a4579bff46450@100.webp"
             },
-            "rank": 272,
-            "rated_avg": 9.3,
+            "rank": 263,
+            "rated_avg": 9.31,
             "slug": "the-broken-ring-this-marriage-will-fail-anywayy",
             "status": "releasing",
             "title": "The Broken Ring: This Marriage Will Fail Anyway",
@@ -268,7 +266,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/8/5a/85a3755b502a6888370580f0c4d45369@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/8/5a/85a3755b502a6888370580f0c4d45369@100.webp"
             },
-            "rank": 1464,
+            "rank": 1484,
             "rated_avg": 9.23,
             "slug": "kill-the-villainess",
             "status": "finished",
@@ -287,7 +285,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/1/e2/1e239d426f90f2e225b933f5ca4442a5@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/1/e2/1e239d426f90f2e225b933f5ca4442a5@100.webp"
             },
-            "rank": 579,
+            "rank": 566,
             "rated_avg": 9.31,
             "slug": "gyeolhon-jangsaa",
             "status": "finished",
@@ -306,7 +304,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/b/28/b28450fbf861e0c9ade31e1b661dbaa1@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/b/28/b28450fbf861e0c9ade31e1b661dbaa1@100.webp"
             },
-            "rank": 4091,
+            "rank": 4050,
             "rated_avg": 9.11,
             "slug": "villainess-level-99-i-may-be-the-hidden-boss-but-im-not-the-demon-lord",
             "status": "releasing",
@@ -325,7 +323,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/5/b0/5b004158b0cf121e1909e3c5aed8699f@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/5/b0/5b004158b0cf121e1909e3c5aed8699f@100.webp"
             },
-            "rank": 1295,
+            "rank": 1286,
             "rated_avg": 9.3,
             "slug": "koori-zokusei-danshi-to-cool-na-douryou-joshi",
             "status": "releasing",
@@ -344,8 +342,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/2/7e/27ed61bef943bfa9bb2e92c6cf5977cf@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/2/7e/27ed61bef943bfa9bb2e92c6cf5977cf@100.webp"
             },
-            "rank": 639,
-            "rated_avg": 8.97,
+            "rank": 642,
+            "rated_avg": 8.85,
             "slug": "agnyeoneun-du-beon-sandaa",
             "status": "finished",
             "title": "The Villainess Lives Again",
@@ -363,8 +361,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/7/bf/7bf7b4c2cd1aba66351ba56fc129c8b6@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/7/bf/7bf7b4c2cd1aba66351ba56fc129c8b6@100.webp"
             },
-            "rank": 34,
-            "rated_avg": 8.67,
+            "rank": 39,
+            "rated_avg": 8.66,
             "slug": "the-remarried-empress",
             "status": "releasing",
             "title": "The Remarried Empress",
@@ -382,8 +380,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/a/96/a967689cb50f00b68c48a920cdcbd4e2@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/a/96/a967689cb50f00b68c48a920cdcbd4e2@100.webp"
             },
-            "rank": 1217,
-            "rated_avg": 9.51,
+            "rank": 1246,
+            "rated_avg": 9.52,
             "slug": "secret-ladyy",
             "status": "on_hiatus",
             "title": "Secret Lady",
@@ -401,7 +399,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/4/c5/4c53d94a816cff2fd87d81f6f9854d92@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/4/c5/4c53d94a816cff2fd87d81f6f9854d92@100.webp"
             },
-            "rank": 886,
+            "rank": 882,
             "rated_avg": 9.34,
             "slug": "the-dawn-to-come",
             "status": "finished",
@@ -420,7 +418,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/3/40/3406e84a6ae9445beff257bece748dd3@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/3/40/3406e84a6ae9445beff257bece748dd3@100.webp"
             },
-            "rank": 1272,
+            "rank": 1252,
             "rated_avg": 8.63,
             "slug": "not-sew-wicked-stepmomm",
             "status": "releasing",
@@ -439,8 +437,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/b/cb/bcbb51984f7f3893de488ac7a9a198f9@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/b/cb/bcbb51984f7f3893de488ac7a9a198f9@100.webp"
             },
-            "rank": 259,
-            "rated_avg": 9.03,
+            "rank": 230,
+            "rated_avg": 9.06,
             "slug": "not-your-typical-reincarnation-story",
             "status": "finished",
             "title": "Not Your Typical Reincarnation Story",
@@ -458,7 +456,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/f/20/f201738183abeb47ae4d1317689f4a5b@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/f/20/f201738183abeb47ae4d1317689f4a5b@100.webp"
             },
-            "rank": 1339,
+            "rank": 1368,
             "rated_avg": 8.45,
             "slug": "the-villainesss-stationery-shop",
             "status": "finished",
@@ -477,7 +475,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/5/60/5607bffb57cfe00b362a710b3d08e3f4@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/5/60/5607bffb57cfe00b362a710b3d08e3f4@100.webp"
             },
-            "rank": 2680,
+            "rank": 2687,
             "rated_avg": 9.07,
             "slug": "white-bloodd",
             "status": "finished",
@@ -496,7 +494,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/1/0f/10f9dc13f09c486a2a5061488d1775d1@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/1/0f/10f9dc13f09c486a2a5061488d1775d1@100.webp"
             },
-            "rank": 1810,
+            "rank": 2015,
             "rated_avg": 8.04,
             "slug": "your-thronee",
             "status": "on_hiatus",
@@ -515,7 +513,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/7/99/79977db444c34b5bc782e290902e7284@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/7/99/79977db444c34b5bc782e290902e7284@100.webp"
             },
-            "rank": 3393,
+            "rank": 3389,
             "rated_avg": 9.17,
             "slug": "saigo-ni-hitotsu-dake-onegai-shite-mo-yoroshii-deshou-ka",
             "status": "releasing",
@@ -534,7 +532,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/a/09/a0904f193a5c36e031277270a7e6a56d@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/a/09/a0904f193a5c36e031277270a7e6a56d@100.webp"
             },
-            "rank": 1409,
+            "rank": 1405,
             "rated_avg": 9.33,
             "slug": "flower-of-allure",
             "status": "releasing",
@@ -544,17 +542,17 @@
             "year": 2025
           },
           {
-            "chapter_updated_at": 1798120800,
+            "chapter_updated_at": 1798128000,
             "content_rating": "safe",
             "id": "1rkvq",
-            "latest_chapter": 51,
+            "latest_chapter": 51.5,
             "poster": {
               "large": "https://s.mfcdn.nl/images/poster/c/a3/ca3e683c0f2c2f5422d562ac6afcbbfb.webp",
               "medium": "https://s.mfcdn.nl/images/poster/c/a3/ca3e683c0f2c2f5422d562ac6afcbbfb@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/c/a3/ca3e683c0f2c2f5422d562ac6afcbbfb@100.webp"
             },
-            "rank": 735,
-            "rated_avg": 9.61,
+            "rank": 710,
+            "rated_avg": 9.6,
             "slug": "yeojuingongui-oppareul-jikineun-bangbeopp",
             "status": "releasing",
             "title": "Roxana",
@@ -572,7 +570,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/f/db/fdb4e91642fdc6e658fc04d0a50e5fb7@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/f/db/fdb4e91642fdc6e658fc04d0a50e5fb7@100.webp"
             },
-            "rank": 878,
+            "rank": 875,
             "rated_avg": 9.59,
             "slug": "asumi-chan-is-interested-in-lesbian-brothelss",
             "status": "releasing",
@@ -591,8 +589,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/1/76/1768552b2347b2747ca9403e3b87ab59@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/1/76/1768552b2347b2747ca9403e3b87ab59@100.webp"
             },
-            "rank": 2776,
-            "rated_avg": 9.58,
+            "rank": 2816,
+            "rated_avg": 9.59,
             "slug": "the-one-within-the-villainesss",
             "status": "finished",
             "title": "Within The Villainess",
@@ -611,5 +609,5 @@
       "type": "application/octet-stream"
     }
   },
-  "at": "2026-12-24T15:06:19.778Z"
+  "at": "2026-12-25T16:05:18.245Z"
 }

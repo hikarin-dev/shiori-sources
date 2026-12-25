@@ -12,7 +12,9 @@
       ],
       "language": "ja",
       "filters": {
-        "exclude": "male:yaoi",
+        "exclude": [
+          "male:yaoi"
+        ],
         "category": [
           "doujinshi",
           "manga"

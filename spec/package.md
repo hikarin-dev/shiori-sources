@@ -83,7 +83,7 @@ toplists, by their address) or what was opened: nothing can be held against it.
 `tags` is how many tags the site has, or more than how many (`count`), and the address that lists them (`at`): for a source
 whose `exclude` is typed. With 200 or fewer they're ticked instead (S3.4).
 
-`choices` is how many choices the site itself has of each filter whose options are its own words (S3.4): `type`, `category`, `language`,
+`choices` is how many choices the site itself has of each filter, and each group of tags, whose options are its own words (S3.4): `type`, `category`, `language`,
 `original`, `genre`, `theme`, `format`, `warning`, `demographic`, `status`. `count` is counted where the site lists them all (`at`): an address of its API
 that answers its tags, its languages, or the page whose control shows every one. Never from the options written, nor from a reference. `left` is each
 the source leaves out, by its name there, with the reason (a language no title is found in). The filter's options (its own `any` or `all` aside) and those left out
@@ -95,7 +95,7 @@ nor left out shows the count was short, and fails.
 out, a phrase, a person who uploaded, a field by its name. It's read from the search's own help page. Each is the
 manifest's filter for it, or `tags`, `people` or `languages`; `typed` where it reaches the site as the person types it and
 no control is worth having; or `{ "left": … }`. A field that is a number or a day (pages, favourites, the score, when it was posted) is
-always worth one, and `typed` fails for it: `pages`, `pages-most`, `favourites`, `stars`, `after`, `before`. Where the box takes plain words alone the whole is `{ "left": … }`.
+always worth one, and `typed` fails for it: `pages`, `favourites`, `stars`, `posted`. Where the box takes plain words alone the whole is `{ "left": … }`.
 
 `reader` is each way the site's own reader shows pages (S11.1): a strip, page by page, a volume. Each has other
 elements, so each names the case of `cases/pages/` that shows it.
@@ -218,6 +218,7 @@ interface Manifest {
   lists: List[];
   search?: Search;
   filters?: Filter[];
+  layout?: string[][];             // the filters' rows, by their ids: one in a row, or two side by side (spec 1.2)
   details?: 'inline' | 'apart' | 'each';   // how a card's details come (calls.md); 'each' from spec 1.1 on
   refs: { item: RefRule; chapter?: RefRule };
   defaults?: Defaults;
@@ -250,11 +251,21 @@ interface Search {
 
 interface Filter extends Partial<Named> {
   id: string;
-  kind: 'one' | 'many' | 'toggle' | 'text';
+  kind: 'one' | 'many' | 'toggle' | 'text' | 'number' | 'date' | 'range' | 'words' | 'tags';   // the last five from spec 1.2
   on?: string[];                   // 'search' and list ids. None: the search's
-  options?: (string | (Named & { id: string }))[];   // an option's id is one word, as every id
-  default?: Json;
+  options?: Option[];              // for 'one' and 'many'
+  default?: Json;                  // for 'one', 'many', 'toggle' and 'text'
+  // from spec 1.2
+  look?: 'segments' | 'search';    // 'one' as a row of buttons; 'one' or 'many' as a box to search
+  columns?: number;                // of options to tick, the most on a line: 1 to 6
+  of?: 'number' | 'year' | 'date'; // what a range is of; a number is one of the first two
+  min?: number; max?: number;      // the least and the most the site takes, of a number or a range of them
+  groups?: (Named & { id: string; options: Option[] })[];   // a tags filter's options, by the kind of tag; no id twice in all of them
+  exclude?: true;                  // a tags filter's: a tag can be left out too
+  match?: ('all' | 'any')[];       // the ways it joins several tags chosen, its usual one first
+  matchOut?: ('all' | 'any')[];    // the ways it takes several left out: a title with any of them goes, or only one with all
 }
+type Option = string | (Named & { id: string; hint?: string });   // an id is one word, as every id; `hint`: what it is, in a line under its name
 
 interface Defaults {               // true of everything the source has, and only that
   category?: Category;
@@ -320,23 +331,31 @@ that hides the rest there: only where the site's search truly can't take it.
 
 | `kind` | The control | Its value | Its default |
 |---|---|---|---|
-| `one` | one of `options` | an option's id | the first option, unless `default` names one |
-| `many` | any of `options` | the ids chosen, in their order | none |
+| `one` | one of `options`: a drop-down, or its `look` | an option's id | the first option, unless `default` names one |
+| `many` | any of `options`: boxes to tick, or its `look` | the ids chosen, in their order | none |
 | `toggle` | on or off | `true` or `false` | `false` |
 | `text` | words, in the site's own terms | the words, trimmed | `''` |
+| `number` | a number: at least so many, or with `of: "year"` that year | a number between `min` and `max` | none |
+| `date` | a day, its name saying which side of it | `'2025-01-31'` | none |
+| `range` | two of them: at least and at most, or from and to | `{ from?, to? }`, both counted in, numbers or days | none |
+| `words` | words typed one by one, the library's tags suggested | the words, a list | none |
+| `tags` | every tag in `groups`, each to have or (`exclude`) to leave out, found by typing too | `{ in?, out?, match?, matchOut? }`: options' ids, and how several join where the person chose another way than the first | none |
 
-**Every source gives its filters in one order, by the same ids** (S3.4), whatever order the site has: what a person decides
-first comes first, then what narrows less or is used less. `check` holds the manifest to it.
+What is at its default isn't handed over at all, so a source reads what is there and needs no word for "any" but in a `one`.
+Days are in UTC.
+
+**Every source gives its filters in one order, by the same ids and of the same kinds** (S3.4), whatever the site calls them or
+how it asks: what a person decides first comes first, then what narrows less or is used less. `check` holds the manifest to it.
 
 | | In this order | What they are |
 |---|---|---|
-| 1. What it is | `rating`, `type`, `category` | the content rating (or adult content, yes or no); manga, manhwa…; doujinshi, artist CG… |
+| 1. What it is | `rating`, `type`, `category`, `collection` | the content rating (or adult content, yes or no); manga, manhwa…; doujinshi, artist CG…; a part of the site (a `hint` says what each holds) |
 | 2. Its language | `language`, `original` | what it can be read in; what it was made in |
-| 3. What it's about | `genre`, `not-genre`, `theme`, `not-theme`, `format`, `not-format`, `warning`, `not-warning`, `any`, `not-all`, `demographic`, `not-demographic`, `exclude` | each choice with its leave-out right after it; `format`: long strip, anthology, oneshot…; `warning`: what a reader is warned of (gore, violence); `any`: any of those chosen, not all; `not-all`: only titles with all of those left out go, not with any; `exclude`: tags left out, typed, where the site has over 200 |
-| 4. When | `status`, `year`, `year-to`, `after`, `before` | ongoing, completed…; the years it's from; posted on or after a day, on or before one, as `YYYY-MM-DD` in UTC, the day itself included, where the site takes a date or an age |
-| 5. How long | `chapters`, `chapters-most`, `pages`, `pages-most` | at least, at most |
+| 3. What it's about | `tags`, `demographic`, `exclude` | its tags to tick, its groups the kinds the site has: genre, theme, format (long strip, anthology, oneshot…), warning (gore, violence); who it was drawn for, where the site asks that apart; tags left out, typed, where the site has over 200 |
+| 4. When | `status`, `year`, `posted`, `before`, `after` | ongoing, completed…; the years it's from, or the one; when it was posted, a range of days, or where the site takes one side alone, `before` or `after` |
+| 5. How long | `chapters`, `pages` | a range; a number where the site takes the least alone |
 | 6. How it's liked | `stars`, `favourites`, `hot` | the least score; at least so many favourites; what is read most now |
-| 7. Where it's from | `collection`, `uploader` | a part of the site; who posted it |
+| 7. Who posted it | `uploader` | by name |
 | 8. What else it has or lacks | `only`, `hide` | boxes to tick: show only those that… (expunged, with a torrent), leave out those that… (duplicates); and any filter this table doesn't name |
 | 9. The account's own settings | `lift` | boxes to tick: which of the filters a person set on the site don't count here (its language, uploader, tags) |
 
@@ -344,9 +363,27 @@ first comes first, then what narrows less or is used less. `check` holds the man
 
 - **Boxes under one name, or that answer one question, are one filter of the kind `many`:** its name is the question
   ("Show only", "Disable custom filters for"), its options the boxes, each by the site's own word and no longer ("Language", not
-  "Lift my own language filter on the site"). Never a `toggle` for each: `check` refuses more than one beside `any` and `not-all`.
+  "Lift my own language filter on the site"). Never a `toggle` for each: `check` refuses more than one.
 - **A `toggle` is one box that stands alone:** no other answers its question.
-- **A choice that shuts out the others is `one`,** a drop-down on the site or not. What is typed is `text`.
+- **A choice that shuts out the others is `one`,** a drop-down on the site or not. With seven short options or fewer it is a row
+  of buttons (`look: "segments"`); where they don't fit, on a phone, the library makes it a drop-down by itself.
+- **A tag is one box, never two.** One that can be left out has `exclude: true`: a press has it, another leaves it out. How several
+  join is `match` and `matchOut`, only with the ways the site truly has, **across all the groups**: a site that takes "any" of
+  its genres and "any" of its themes and joins the two by "and" has no `any` of the filter. `check` holds the answers to it.
+- **Names by the dozen are found by typing:** more than 20 options in a `one` or a `many` (languages) take `look: "search"`. Tags need no such look: their box has one.
+- **Two ends of one measure are one `range`,** never a filter each, and never typed as words. A site's own steps ("50+ pages") are
+  a range too, where its request takes any number.
+- **A name says the thing alone** ("Pages", "Posted", "Leave out tags"): never how to type it, nor "at least", which the control says.
+
+**The window is laid out by the source** (`layout`), so a site's filters look as its people know them: a list of rows, each a
+filter's id or two of them side by side.
+
+- The rows come in the table's order, by the first filter of each. The second is whichever goes well beside it.
+- Two stand together where both are short: ranges, a number, a day, words, a box to search, a row of up to five buttons, up to four
+  boxes to tick. Tags and a longer list have a row of their own.
+- `columns` is how many boxes stand on a line, for a list the site is known by (ten categories in two lines of five), or one that comes out
+  even: four statuses by four. None: four, five for tags. The library puts fewer on a line where the words don't fit.
+- `layout` and `columns` are all a source says of the look. The type, the colours and the controls are the library's.
 
 A filter takes the id the table has for what it does, though the site calls it something else (its name says the site's word).
 One it has none for takes an id of its own, and stands at the end of the eighth. A filter's options come as a person looks through them: a scale

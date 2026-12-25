@@ -2,8 +2,8 @@
 // numbers), each gallery's file (`galleries/{id}.js`, read as data), the word index for search, and the small file of
 // current values (`gg.js`, read as text) that says which server holds a picture.
 import {
-  category, compact, defineSource, fail, languageCode, people, seconds, tag, text,
-  type Derived, type How, type Item, type Json, type Page, type Part, type PictureAnswer, type Read, type Tag,
+  category, compact, defineSource, fail, languageCode, listIn, people, seconds, tag, text, type Derived, type How, type Item,
+  type Json, type Page, type Part, type PictureAnswer, type Read, type Tag,
 } from '../../lib/index.ts';
 
 const LTN = 'https://ltn.gold-usergeneratedcontent.net';
@@ -372,9 +372,8 @@ export default defineSource((h) => {
       for (const p of how?.people ?? []) { const name = text(p.name)?.toLowerCase(); if (p.role === 'art' && name) terms.push(`artist:${name}`); }
       const type = typeOf(how);
       if (type) terms.push(`type:${type}`);
-      // Tags left out, by commas: a namespace where one is given, else a plain tag.
-      const out = chosen(how, 'exclude', () => true) ?? '';
-      for (const t of out.toLowerCase().split(',').map((one) => one.trim().replace(/^-+/, '').replace(/_/g, ' ')).filter(Boolean)) {
+      // Tags left out: a namespace where one is given, else a plain tag.
+      for (const t of listIn(how, 'exclude').map((one) => one.toLowerCase().trim().replace(/^-+/, '').replace(/_/g, ' ')).filter(Boolean)) {
         terms.push(`-${t.includes(':') ? t : `tag:${t}`}`);
       }
       // Namespaced terms first: the first is the start, and its list comes in the order chosen.

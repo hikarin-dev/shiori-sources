@@ -5,16 +5,18 @@
     null,
     {
       "filters": {
-        "genre": [
-          "action"
-        ],
         "language": [
           "en"
         ],
         "status": [
           "completed"
         ],
-        "year": "2019"
+        "year": 2019,
+        "tags": {
+          "in": [
+            "action"
+          ]
+        }
       }
     }
   ],

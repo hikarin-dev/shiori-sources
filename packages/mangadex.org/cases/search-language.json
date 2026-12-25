@@ -8,13 +8,15 @@
         "language": [
           "fr"
         ],
-        "theme": [
-          "vampires"
-        ],
-        "not-warning": [
-          "gore",
-          "sexual-violence"
-        ]
+        "tags": {
+          "in": [
+            "vampires"
+          ],
+          "out": [
+            "gore",
+            "sexual-violence"
+          ]
+        }
       }
     }
   ],

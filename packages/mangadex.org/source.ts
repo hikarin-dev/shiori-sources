@@ -1,8 +1,9 @@
 // mangadex.org: MangaDex's titles, their chapters in the person's chosen languages and the chapters' pages, through
 // the site's public JSON API; pages come from the MangaDex@Home node the API names for each chapter.
 import {
-  chapterNumber, compact, defineSource, fail, languageCode, lines, mergePeople, people, plain, seconds, status, tag, text,
-  type Chapter, type Derived, type How, type Item, type Json, type Part, type PictureAnswer, type Read,
+  chapterNumber, compact, defineSource, fail, languageCode, lines, listIn, mergePeople, people, plain, seconds, status,
+  tag, tagsIn, text, type Chapter, type Derived, type How, type Item, type Json, type Part, type PictureAnswer,
+  type Read,
 } from '../../lib/index.ts';
 
 const API = 'https://api.mangadex.org';
@@ -38,8 +39,6 @@ const LISTS: Record<string, [string, string]> = {
 const STAFF = 'd2ae45e0-b5e2-4e7f-a688-17925c2d7d6b';
 const PICKED: Record<string, RegExp> = { recommended: /^recommended$/i, 'self-published': /^self-published$/i, seasonal: /^seasonal: (winter|spring|summer|fall) (\d{4})$/i };
 const SEASONS = ['winter', 'spring', 'summer', 'fall'];
-// What the filters of tags are called, each with its leave-out.
-const TAG_FILTERS = ['genre', 'theme', 'format', 'warning'];
 // A title's links, by the API's key for each: the site's name and its page of a title there, where the API gives an id
 // alone (an address is taken as it is).
 const LINKS: Record<string, [site: string, page?: string]> = {
@@ -391,34 +390,32 @@ export default defineSource((h) => {
       const params: Params = [];
       const q = text(query);
       if (q) params.push(['title', q]);
-      for (const value of asList(how?.filters?.status)) params.push(['status[]', String(value)]);
-      for (const value of asList(how?.filters?.rating)) params.push(['contentRating[]', String(value)]);
-      for (const value of asList(how?.filters?.demographic)) params.push(['publicationDemographic[]', String(value)]);
-      for (const value of asList(how?.filters?.original)) params.push(['originalLanguage[]', SITE_CODES[String(value)] ?? String(value)]);
-      const year = /^\s*(\d{4})\s*$/.exec(String(how?.filters?.year ?? ''))?.[1];
-      if (year) params.push(['year', year]);
+      for (const value of listIn(how, 'status')) params.push(['status[]', value]);
+      for (const value of listIn(how, 'rating')) params.push(['contentRating[]', value]);
+      for (const value of listIn(how, 'demographic')) params.push(['publicationDemographic[]', value]);
+      for (const value of listIn(how, 'original')) params.push(['originalLanguage[]', SITE_CODES[value] ?? value]);
+      if (how?.filters?.year) params.push(['year', String(how.filters.year)]);
       // (Its search takes people by id: each name's is asked for once.) A name the site doesn't have finds nothing.
       for (const { name, role } of how?.people ?? []) {
         const id = await personId(name);
         if (!id) return { items: [], next: null };
         params.push([role === 'art' ? 'artists[]' : 'authors[]', id]);
       }
-      const chosen = (id: string) => asList(how?.filters?.[id]).map(String);
+      const tags = tagsIn(how);
       const wanted = how?.tags ?? [];
       const demographics = wanted.filter((t) => t.kind === 'demographic');
-      const tagged = [...TAG_FILTERS.flatMap(chosen), ...wanted.filter((t) => t.kind !== 'demographic').map((t) => slug(t.name))];
-      const out = TAG_FILTERS.flatMap((id) => chosen(`not-${id}`));
+      const tagged = [...tags.in, ...wanted.filter((t) => t.kind !== 'demographic').map((t) => slug(t.name))];
       for (const t of demographics) params.push(['publicationDemographic[]', t.name.toLowerCase()]);
-      if (tagged.length || out.length) {
+      if (tagged.length || tags.out.length) {
         const ids = await tagIds();
         // A tag the site doesn't have finds nothing, and there is nothing of it to leave out.
         if (tagged.some((name) => !ids[name])) return { items: [], next: null };
-        params.push(...tagged.map((name): [string, string] => ['includedTags[]', ids[name]!]), ...out.flatMap((name): Params => (ids[name] ? [['excludedTags[]', ids[name]]] : [])));
-        if (tagged.length && how?.filters?.any === true) params.push(['includedTagsMode', 'OR']);
-        if (out.length && how?.filters?.['not-all'] === true) params.push(['excludedTagsMode', 'AND']);
+        params.push(...tagged.map((name): [string, string] => ['includedTags[]', ids[name]!]), ...tags.out.flatMap((name): Params => (ids[name] ? [['excludedTags[]', ids[name]]] : [])));
+        if (tagged.length && tags.match === 'any') params.push(['includedTagsMode', 'OR']);
+        if (tags.out.length && tags.matchOut === 'all') params.push(['excludedTagsMode', 'AND']);
       }
       if (how?.filters?.only === true) params.push(['hasAvailableChapters', 'true']);
-      const spoken = chosen('language');
+      const spoken = listIn(how, 'language');
       params.push(...(spoken.length ? spoken.map((l): [string, string] => ['availableTranslatedLanguage[]', SITE_CODES[l] ?? l]) : await translated()));
       const order = how?.sort ? ORDERS[how.sort] : undefined;
       if (order) params.push(order);

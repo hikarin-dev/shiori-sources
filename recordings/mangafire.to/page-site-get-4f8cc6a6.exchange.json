@@ -5,7 +5,7 @@
     "value": {
       "path": "/titles",
       "params": {
-        "theme_ids": [
+        "genres_in": [
           "268969"
         ],
         "genres_ex": [
@@ -607,5 +607,5 @@
       "type": "application/octet-stream"
     }
   },
-  "at": "2026-12-25T06:37:43.230Z"
+  "at": "2026-12-25T16:05:19.145Z"
 }

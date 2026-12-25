@@ -173,166 +173,6 @@
       ]
     },
     {
-      "ref": "a9dd451c-3c45-4d66-a818-4e1b78855838",
-      "title": {
-        "ja-Latn": "Uma Musume - Cinderella Gray",
-        "ja": "ウマ娘 シンデレラグレイ",
-        "en": "Uma Musume: Cinderella Gray",
-        "ru": "Девушки-пони: Серая Золушка"
-      },
-      "description": {
-        "en": "Uma Musume: Cinderella Gray is a spin-off title of the Uma Musume project by Cygames. It follows Oguri Cap through her time at Kasamatsu Training Center Academy and on her journey of becoming a legendary horse girl.",
-        "ja": "寂れたカサマツの地に現れた、ひとりの灰被りの少女。後に“怪物”と呼ばれるその少女は、どこを目指して疾るのか――。地方から中央の伝説へ。",
-        "vi": "Uma Musume: Cinderella Gray là một manga spin-off của series Uma Musume. Câu chuyện kể về Oguri Cap và cuộc hành trình trở thành một Mã Nương huyền thoại của cô."
-      },
-      "cover": "https://uploads.mangadex.org/covers/a9dd451c-3c45-4d66-a818-4e1b78855838/fe86e765-9b89-4191-a9f1-62c00b6d8ffb.jpg",
-      "people": [
-        {
-          "name": "Sugiura Masafumi",
-          "roles": [
-            "story"
-          ]
-        },
-        {
-          "name": "Itou Junnousuke",
-          "roles": [
-            "story"
-          ]
-        },
-        {
-          "name": "Kuzumi Taiyou",
-          "roles": [
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "name": "sports"
-        },
-        {
-          "kind": "genre",
-          "name": "drama"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
-        },
-        {
-          "kind": "format",
-          "name": "adaptation"
-        },
-        {
-          "kind": "demographic",
-          "name": "seinen"
-        }
-      ],
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2020
-      },
-      "original": "ja",
-      "languages": [
-        "es-419",
-        "pt-BR",
-        "fr",
-        "en",
-        "fa",
-        "it",
-        "ru",
-        "es",
-        "id",
-        "vi",
-        "pl",
-        "th",
-        "tr"
-      ],
-      "links": [
-        {
-          "site": "AniList",
-          "id": "119247",
-          "url": "https://anilist.co/manga/119247"
-        },
-        {
-          "site": "Anime-Planet",
-          "id": "uma-musume-cinderella-grey",
-          "url": "https://www.anime-planet.com/manga/uma-musume-cinderella-grey"
-        },
-        {
-          "site": "Kitsu",
-          "id": "63156",
-          "url": "https://kitsu.app/manga/63156"
-        },
-        {
-          "site": "MangaUpdates",
-          "id": "yyirxzd",
-          "url": "https://www.mangaupdates.com/series/yyirxzd"
-        },
-        {
-          "site": "Amazon",
-          "url": "https://www.amazon.co.jp/dp/B08Y8DYKS4"
-        },
-        {
-          "site": "CDJapan",
-          "url": "https://www.cdjapan.co.jp/product/NEOBK-2564313"
-        },
-        {
-          "site": "eBookJapan",
-          "url": "https://ebookjapan.yahoo.co.jp/books/621318"
-        },
-        {
-          "site": "MyAnimeList",
-          "id": "133431",
-          "url": "https://myanimelist.net/manga/133431"
-        },
-        {
-          "site": "Original",
-          "url": "https://ynjn.jp/app/title?tid=1180"
-        }
-      ],
-      "related": [
-        {
-          "ref": "19e83dd3-083b-47a2-a308-8eb56c53df1f",
-          "relation": "other"
-        },
-        {
-          "ref": "3e860011-8609-48a0-ace4-2d95451d50e0",
-          "relation": "other"
-        },
-        {
-          "ref": "502bdb47-9669-4d37-b701-6dd4a4f00c8d",
-          "relation": "other"
-        },
-        {
-          "ref": "50d011bb-09a6-46c7-8078-7ba96558a864",
-          "relation": "other"
-        },
-        {
-          "ref": "778b8438-af3a-4534-841c-adf923b55ee1",
-          "relation": "other"
-        },
-        {
-          "ref": "c83006f3-e650-46fd-b6de-a88df6b59fab",
-          "relation": "other"
-        },
-        {
-          "ref": "d142610d-bc2d-4746-8a79-539b13b4b497",
-          "relation": "other"
-        },
-        {
-          "ref": "e4344acc-3425-42ea-8830-6e59db32781b",
-          "relation": "other"
-        },
-        {
-          "ref": "fd149943-ab40-46bc-863e-f9ed9c137189",
-          "relation": "other"
-        }
-      ]
-    },
-    {
       "ref": "3fba42cf-2ad6-4c30-a7ab-46cb8149208a",
       "title": {
         "ja-Latn": "Bungou Stray Dogs",
@@ -557,122 +397,6 @@
         {
           "ref": "e9357f9d-ec92-42cf-8265-94143c740256",
           "relation": "other"
-        }
-      ]
-    },
-    {
-      "ref": "bb8310e4-6050-4a43-984e-f7bbdfce23b1",
-      "title": {
-        "ja-Latn": "Kokou no Hito",
-        "fr": "Ascension",
-        "tr": "Dağcı",
-        "en": "The Climber",
-        "id": "Sang Pendaki",
-        "he": "המטפס",
-        "ar": "المتسلق",
-        "ja": "孤高の人",
-        "kk": "Шыңкез",
-        "uz": "Alpinist",
-        "zh-Hans": "孤高之人"
-      },
-      "description": {
-        "en": "On his first day of transferring to a new high school, a loner named Mori Buntarou, is cajoled by a classmate into climbing the school building. Despite knowing that one misstep could send him spiraling to his death, he moves forward, and upon finally reaching the top, Mori experiences a sense of fulfillment. That feeling, which seems to be telling him, \"You're alive!\" gives birth to an adrenaline for rock-climbing.",
-        "ru": "В старшей школе Северной Ёкосуки новый, необычный ученик – Мори Бунтаро. В первый же день он отдает предпочтение крыше здания, чем ее кабинетам, где со всех сторон сыплются расспросы. Чтобы отвязаться от надоедливых одноклассников, лихо спрыгивающих с карниза вниз по веревке, Мори совершает безумный поступок: без страховки забирается на крышу по трубе, да еще в таком месте, где это достаточно проблематично, даже для тренированного человека! Одноклассник Миямото и Ониси-сенсей в ужасе и восторге, ведь они профессиональные скалолазы, а тут появляется такой способный ученик! Но Мори не разделяет их восторга и не принимает помощи. Нелюдимый и гордый, он всего добивается в одиночку, и трудности скалолазания его не пугают. Он собирается покорять вершину за вершиной, с каждый разом поднимаясь все выше.\n\nNote: Sakamoto Shinichi did both the story and the art from Volume 4 onwards.\n\nOfficially Translated:\n- In French by Delcourt",
-        "uz": "Yangi o'rta maktabga ko'chib o'tganining birinchi kuni Mori Buntaru ismli yolg'iz o'quvchini sinfdoshi ko'ndirib maktab binosiga ko'tariladi. Bir xato qadam uni o'limga olib kelishi mumkinligini bilsa ham, u oldinga siljiydi va nihoyat cho'qqiga chiqqandan so'ng, Mori qoniqish hissini boshdan kechiradi. O‘sha tuyg‘u, go‘yo unga: “Sen tiriksan!” qoyaga chiqish uchun adrenalin tug'diradi."
-      },
-      "cover": "https://uploads.mangadex.org/covers/bb8310e4-6050-4a43-984e-f7bbdfce23b1/54b58da7-7172-4548-a3fb-20b71c1882c0.jpg",
-      "people": [
-        {
-          "name": "Sakamoto Shinichi",
-          "roles": [
-            "story",
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "format",
-          "name": "award winning"
-        },
-        {
-          "kind": "genre",
-          "name": "psychological"
-        },
-        {
-          "kind": "genre",
-          "name": "romance"
-        },
-        {
-          "kind": "genre",
-          "name": "sports"
-        },
-        {
-          "kind": "genre",
-          "name": "philosophical"
-        },
-        {
-          "kind": "genre",
-          "name": "drama"
-        },
-        {
-          "kind": "demographic",
-          "name": "seinen"
-        }
-      ],
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "completed",
-      "years": {
-        "start": 2007
-      },
-      "original": "ja",
-      "languages": [
-        "vi",
-        "tr",
-        "pt-BR",
-        "ru",
-        "uk",
-        "es-419",
-        "en",
-        "pl",
-        "uz",
-        "id",
-        "zh-Hant",
-        "el",
-        "it",
-        "fr",
-        "fa"
-      ],
-      "links": [
-        {
-          "site": "AniList",
-          "id": "37375",
-          "url": "https://anilist.co/manga/37375"
-        },
-        {
-          "site": "Anime-Planet",
-          "id": "kokou-no-hito",
-          "url": "https://www.anime-planet.com/manga/kokou-no-hito"
-        },
-        {
-          "site": "Kitsu",
-          "id": "15190",
-          "url": "https://kitsu.app/manga/15190"
-        },
-        {
-          "site": "MangaUpdates",
-          "id": "dogu4d4",
-          "url": "https://www.mangaupdates.com/series/dogu4d4"
-        },
-        {
-          "site": "MyAnimeList",
-          "id": "7375",
-          "url": "https://myanimelist.net/manga/7375"
-        },
-        {
-          "site": "Official English",
-          "url": "https://www.viz.com/climber"
         }
       ]
     },
@@ -966,123 +690,6 @@
         {
           "ref": "d8dcbff1-a8b6-4fcf-88de-3977aa5cef33",
           "relation": "prequel"
-        }
-      ]
-    },
-    {
-      "ref": "f7888782-0727-49b0-95ec-a3530c70f83b",
-      "title": {
-        "ja-Latn": "Hajime no Ippo",
-        "ja": "はじめの一歩",
-        "ko": "더 파이팅",
-        "zh-Hans": "第一神拳",
-        "fr": "Ippo",
-        "id": "Fight!! Ippo",
-        "ru": "Первый шаг!",
-        "th": "ก้าวแรกสู่สังเวียน",
-        "en": "Hajime no Ippo: Fighting Spirit!"
-      },
-      "description": {
-        "en": "From K Manga:\nWhat does it feel like to be strong? That's the question on the mind of Ippo Makunouchi, a clumsy high-school kid who gets bullied a lot. But when he runs into pro boxer Mamoru Takamura, it isn't long before the dynamite in his fists is unleashed! Dreaming of joining Takamura in the pro ranks, Ippo joins him at the Kamogawa Boxing Gym and there his quest for true strength begins, in and out of the ring!\n\nThe oneshot Hajime no Ippo: Gaiden - The Naniwa Tiger was published as chapter 806.5 in Vol 84.\n\nOfficial Release:\n- Indonesian release by Level Comics as Fight!! Ippo (2006-ongoing)",
-        "ja": "ひたむき少年、一歩（いっぽ）登場！！「強いって、一体どんな気持ちですか？」ドジでいじめられっ子の高校生、幕之内（まくのうち）一歩。ボクサー・鷹村（たかむら）との出会いによって、拳（こぶし）にひそむダイナマイトパンチを呼び起こした！プロボクサーへの夢を抱いた一歩は、鴨川（かもがわ）ジムの入門テストに挑戦して……！？",
-        "pt-BR": "Ippo Makunouchi, um tímido estudante de ensino médio, é um dia salvo se der espancado, por Takamura, um boxeador. Encantado pelas habilidade de Takamura e por vídeos de boxe, Ippo decide enfrentar o mundo profissional do boxe!"
-      },
-      "cover": "https://uploads.mangadex.org/covers/f7888782-0727-49b0-95ec-a3530c70f83b/8ebf0c88-0f84-4fa0-abaf-0e2f8ebdf91e.jpg",
-      "people": [
-        {
-          "name": "Morikawa George",
-          "roles": [
-            "story",
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "format",
-          "name": "award winning"
-        },
-        {
-          "kind": "genre",
-          "name": "action"
-        },
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "genre",
-          "name": "sports"
-        },
-        {
-          "kind": "theme",
-          "name": "martial arts"
-        },
-        {
-          "kind": "genre",
-          "name": "drama"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
-        },
-        {
-          "kind": "demographic",
-          "name": "shounen"
-        }
-      ],
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 1989
-      },
-      "original": "ja",
-      "languages": [
-        "pt-BR",
-        "en",
-        "ar",
-        "fr",
-        "es",
-        "id",
-        "ru",
-        "pl",
-        "es-419",
-        "de"
-      ],
-      "links": [
-        {
-          "site": "AniList",
-          "id": "30007",
-          "url": "https://anilist.co/manga/30007"
-        },
-        {
-          "site": "MangaUpdates",
-          "id": "9ft0dv5",
-          "url": "https://www.mangaupdates.com/series/9ft0dv5"
-        },
-        {
-          "site": "MyAnimeList",
-          "id": "7",
-          "url": "https://myanimelist.net/manga/7"
-        },
-        {
-          "site": "Official English",
-          "url": "https://kmanga.kodansha.com/title/10071"
-        }
-      ],
-      "related": [
-        {
-          "ref": "207cbe9b-29a7-4499-8228-7f335615b496",
-          "relation": "other"
-        },
-        {
-          "ref": "67bfd1a8-1492-4a05-b169-45f6d4de6e7a",
-          "relation": "prequel"
-        },
-        {
-          "ref": "6baeaf3a-4e85-4d35-939f-199a0b33eac0",
-          "relation": "other"
         }
       ]
     },
@@ -2142,604 +1749,6 @@
       ]
     },
     {
-      "ref": "4a433d6b-f51a-4c2f-a183-85419fe98efc",
-      "title": {
-        "ja-Latn": "Medalist",
-        "ja": "メダリスト",
-        "zh-Hans": "舞冰的祈愿",
-        "zh-Hant": "舞冰的祈願",
-        "ru": "Медалистка",
-        "en": "Medalist"
-      },
-      "altTitles": [
-        {
-          "lang": "zh-Hant",
-          "text": "金牌得主"
-        }
-      ],
-      "description": {
-        "en": "There is a dream worth putting two lives on the line for.\n\nTsukasa, a young man with shattered dreams, and Inori, a girl no one believed in. However, in the face of adversity, those two possessed a tenacity towards the rink greater than anyone had ever known. Together, they meet on the ice, and aim for the world with their figure skating!\n\nLinks:\n- Series' Twitter\n- Alternative Official English - K MANGA (U.S. Only), Kodansha",
-        "es": "Tsukasa es un patinador que, tras haber dejado atrás su sueño de convertirse en un atleta de élite por problemas económicos, trabaja realizando espectáculos de patinaje sobre hielo.\n\nPero todo cambia cuando conoce a Inori, una niña que acude a una pista de hielo a escondidas de su madre, aunque esta esté totalmente en contra de ello y todo el mundo piense que es tarde para ella, y que es demasiado inútil.\n\nAsí, gracias a la tenacidad que muestra Inori, Tsukasa decide convertirse en su entrenador y buscará ayudarla en el difícil mundo del patinaje artístico, prometiéndose que la llevará a la cima.",
-        "ja": "人生ふたつぶん懸けて、叶えたい夢がある！\n\n夢破れた青年・司と、見放された少女・いのり。でも二人には、誰より強いリンクへの執念があった。氷の上で出会った二人がタッグを組んで、フィギュアスケートで世界を目指す！",
-        "zh-Hans": "用利刃融化坚冰、开拓人生——！"
-      },
-      "cover": "https://uploads.mangadex.org/covers/4a433d6b-f51a-4c2f-a183-85419fe98efc/7ba56831-f974-43af-bbbf-027201a06fdc.jpg",
-      "people": [
-        {
-          "name": "Tsuruma Ikada",
-          "roles": [
-            "story",
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "format",
-          "name": "award winning"
-        },
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "genre",
-          "name": "sports"
-        },
-        {
-          "kind": "genre",
-          "name": "drama"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
-        },
-        {
-          "kind": "demographic",
-          "name": "seinen"
-        }
-      ],
-      "category": "manga",
-      "rating": "safe",
-      "status": "hiatus",
-      "years": {
-        "start": 2020
-      },
-      "original": "ja",
-      "languages": [
-        "zh-Hans",
-        "es-419",
-        "es",
-        "en",
-        "pt-BR",
-        "vi",
-        "ru",
-        "zh-Hant"
-      ],
-      "links": [
-        {
-          "site": "AniList",
-          "id": "118371",
-          "url": "https://anilist.co/manga/118371"
-        },
-        {
-          "site": "Anime-Planet",
-          "id": "medalist",
-          "url": "https://www.anime-planet.com/manga/medalist"
-        },
-        {
-          "site": "Kitsu",
-          "id": "59944",
-          "url": "https://kitsu.app/manga/59944"
-        },
-        {
-          "site": "MangaUpdates",
-          "id": "ce5x70s",
-          "url": "https://www.mangaupdates.com/series/ce5x70s"
-        },
-        {
-          "site": "Amazon",
-          "url": "https://www.amazon.co.jp/kindle-dbs/product/B0DXMG98L2"
-        },
-        {
-          "site": "CDJapan",
-          "url": "https://www.cdjapan.co.jp/product/NEOBK-3147850"
-        },
-        {
-          "site": "eBookJapan",
-          "url": "https://ebookjapan.yahoo.co.jp/books/604843"
-        },
-        {
-          "site": "MyAnimeList",
-          "id": "129621",
-          "url": "https://myanimelist.net/manga/129621"
-        },
-        {
-          "site": "Original",
-          "url": "https://afternoon.kodansha.co.jp/c/medalist"
-        },
-        {
-          "site": "Official English",
-          "url": "https://kodansha.us/series/medalist"
-        }
-      ]
-    },
-    {
-      "ref": "b73371d4-02dd-4db0-b448-d9afa3d698f1",
-      "title": {
-        "ja-Latn": "Ao Ashi",
-        "ja": "アオアシ",
-        "ko": "아오아시",
-        "zh-Hans": "青之芦苇",
-        "zh-Hant": "青之蘆葦",
-        "fr": "Ao Ashi - Playmaker",
-        "de": "Blaue Beine ~Ao Ashi~",
-        "id": "Ao Ashi",
-        "pt-BR": "Ao Ashi - Craques da Bola",
-        "ru": "Ао Аши",
-        "th": "AOASHI แข้งเด็กหัวใจนักสู้",
-        "tr": "Mavi Bacak",
-        "vi": "Ao Ashi",
-        "en": "Aoashi",
-        "pl": "Ao Ashi"
-      },
-      "description": {
-        "de": "Aoi Ashito ist ein Mittelschüler im dritten Jahr aus Ehime. Hinter seinem rohen Spiel verbirgt sich sein immenses Talent, aber Ashito erleidet wegen seiner allzu geradlinigen Persönlichkeit einen großen Rückschlag. Der Manager der Jugendmannschaft des J1-Clubs Tokyo City Esperion, Fukuda Tetsuya, erscheint vor Ashito. Fukuda sieht Ashitos grenzenloses Potenzial und lädt ihn ein, an den Probespielen seines Teams in Tokio teilzunehmen. Die Geschichte des Jungen, der den Fußball in Japan revolutionieren wird, beginnt sich schnell zu entfalten.",
-        "en": "Aoi Ashito is a third year middle school student from Ehime. Behind his raw game hides his immense talent, but Ashito suffers a huge setback because of his overly straightforward personality. One day the youth team manager of J1 club Tokyo City Esperion, Fukuda Tetsuya, appears in front of him. Fukuda sees his limitless potential and invites him to take part in his team's tryouts in Tokyo.\n\n- Won the 65th Shogakukan Manga Award for General Manga in 2019.",
-        "ja": "愛媛に暮らす中学三年生・青井葦人（あおいアシト）。粗削りながら、強烈なサッカーの才能を秘めているアシトだったが、まっすぐすぎる性格が災いして、大きな挫折を経験することに―――そんなアシトの前に、東京にある強豪Jクラブ「東京シティ・エスペリオン」のユースチーム監督・福田達也（ふくだたつや）が現れる。アシトの無限の可能性を見抜いた福田は、東京で開催される自チームのセレクションを受けるよう勧めて！？",
-        "ru": "Ашито Аой, ученик третьего класса средней школы из префектуры Эхиме, встречает тренера «Молодежной лиги J» Фукуду Тацую. Несмотря на свою грубость, Ашито обладает таким удивительным потенциалом, что тренер Фукуда приглашает его принять участие в отборочных тестах своей команды в Токио. Взгляните на историю мальчика, который совершит революцию в японском футболе.",
-        "tr": "Aoi Ashito Ehime'de ortaokul 3. sınıfa giden bir öğrencidir. Bir gün karşısına J1 Ligi kulübü Tokyo City Esperion'un altyapı takımı menajeri Fukuda Tetsuya çıkar. Fukuda Aoi'nin sonsuz potansiyelini farkeder ve onu Tokyo'daki altyapı seçmelerine davet eder. Böylece Japon futbolunda devrim yapacak çocuğun hikayesi başlar.",
-        "pt-BR": "Ashito Aoi, um estudante do terceiro ano do ensino médio de Ehime, conhece Fukuda Tatsuya, um treinador da \"J Youth League\". Mesmo que ainda tenha uma personalidade forte, Ashito tem um incrível potêncial que o fez ser convidado pelo treinador Fukuda para participar da seleção de sua equipe em Tóquio. A história do garoto que vai revolucionar o futebol no Japão vai começar."
-      },
-      "cover": "https://uploads.mangadex.org/covers/b73371d4-02dd-4db0-b448-d9afa3d698f1/8ecd4b0f-5746-4f75-a836-c132d361d9ee.jpg",
-      "people": [
-        {
-          "name": "Kobayashi Yuugo",
-          "roles": [
-            "story",
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "format",
-          "name": "award winning"
-        },
-        {
-          "kind": "genre",
-          "name": "sports"
-        },
-        {
-          "kind": "genre",
-          "name": "drama"
-        },
-        {
-          "kind": "theme",
-          "name": "school life"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
-        },
-        {
-          "kind": "demographic",
-          "name": "seinen"
-        }
-      ],
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2015
-      },
-      "original": "ja",
-      "languages": [
-        "en",
-        "pt-BR",
-        "vi",
-        "es-419",
-        "id",
-        "fr",
-        "ru",
-        "pl",
-        "ar",
-        "it",
-        "fa",
-        "es"
-      ],
-      "links": [
-        {
-          "site": "AniList",
-          "id": "107279",
-          "url": "https://anilist.co/manga/107279"
-        },
-        {
-          "site": "Anime-Planet",
-          "id": "aoashi",
-          "url": "https://www.anime-planet.com/manga/aoashi"
-        },
-        {
-          "site": "Kitsu",
-          "id": "46620",
-          "url": "https://kitsu.app/manga/46620"
-        },
-        {
-          "site": "MangaUpdates",
-          "id": "tszfquh",
-          "url": "https://www.mangaupdates.com/series/tszfquh"
-        },
-        {
-          "site": "MyAnimeList",
-          "id": "102256",
-          "url": "https://myanimelist.net/manga/102256"
-        },
-        {
-          "site": "Original",
-          "url": "https://bigcomicbros.net/work/6196/"
-        }
-      ],
-      "related": [
-        {
-          "ref": "17e8b5ee-ddc2-4a0f-bc00-3eac6a3c1484",
-          "relation": "other"
-        },
-        {
-          "ref": "31ef5ecf-d06a-4335-8b0d-591d5f481993",
-          "relation": "other"
-        },
-        {
-          "ref": "5eb2c6fa-4dc4-4fba-974f-ae44bd8ce2ff",
-          "relation": "other"
-        },
-        {
-          "ref": "a2412903-e503-47b4-bf24-6adc3f60d857",
-          "relation": "other"
-        }
-      ]
-    },
-    {
-      "ref": "778b8438-af3a-4534-841c-adf923b55ee1",
-      "title": {
-        "ja-Latn": "Uma Musume - Pretty Derby: Star Blossom",
-        "ja": "ウマ娘 プリティーダービー スターブロッサム",
-        "en": "Uma Musume - Pretty Derby: Star Blossom",
-        "ru": "Девушки-пони Славное Дерби: Звёздный цветок",
-        "vi": "Mã Nương - Cuộc đua xinh đẹp: Ngôi sao nở rộ"
-      },
-      "description": {
-        "en": "The popular cross-media content \"Uma Musume Pretty Derby\" features \"Uma Musume\" who have inherited the names and souls of numerous racehorses! A new legend begins with the indomitable horse girl \"Sakura Laurel\" as the main character.\n\n- Alternative Raw",
-        "ja": "「挑戦なくして、得られるものなど何もない」 見習いトレーナー・椿が出会ったのは、ガラスの脚を抱えたデビュー前のウマ娘・サクラローレル。半人前の2人が見た頂点への夢は、無謀なのか――。",
-        "vi": "“Không có có lửa sao có thể thử được vàng”. Trainer tập sự Tsubaki gặp được Mã Nương Sakura Laurel – ngươi vẫn chưa debut, mang đôi chân “thủy tinh” dễ tổn thương. Giấc mơ vươn tới đỉnh cao mà hai con người còn non nớt ấy hướng tới — liệu có phải là sự liều lĩnh?Câu chuyện về một Sakura bất khuất, dù bao lần lụi tàn vẫn nở lại, chính thức bắt đầu!"
-      },
-      "cover": "https://uploads.mangadex.org/covers/778b8438-af3a-4534-841c-adf923b55ee1/e6256aef-9085-44b4-b976-472210d9dcec.jpg",
-      "people": [
-        {
-          "name": "Monjūsaki",
-          "roles": [
-            "story"
-          ]
-        },
-        {
-          "name": "Cygames",
-          "roles": [
-            "story"
-          ]
-        },
-        {
-          "name": "Hotani Shin",
-          "roles": [
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "genre",
-          "name": "action"
-        },
-        {
-          "kind": "genre",
-          "name": "sports"
-        },
-        {
-          "kind": "genre",
-          "name": "drama"
-        },
-        {
-          "kind": "theme",
-          "name": "school life"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
-        },
-        {
-          "kind": "format",
-          "name": "adaptation"
-        },
-        {
-          "kind": "demographic",
-          "name": "shounen"
-        }
-      ],
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2023
-      },
-      "original": "ja",
-      "languages": [
-        "vi",
-        "en",
-        "fr",
-        "ru",
-        "it",
-        "id",
-        "es-419",
-        "pt-BR"
-      ],
-      "links": [
-        {
-          "site": "AniList",
-          "id": "148473",
-          "url": "https://anilist.co/manga/148473"
-        },
-        {
-          "site": "Anime-Planet",
-          "id": "uma-musume-pretty-derby-star-blossom",
-          "url": "https://www.anime-planet.com/manga/uma-musume-pretty-derby-star-blossom"
-        },
-        {
-          "site": "Kitsu",
-          "id": "69666",
-          "url": "https://kitsu.app/manga/69666"
-        },
-        {
-          "site": "MangaUpdates",
-          "id": "oi1epfs",
-          "url": "https://www.mangaupdates.com/series/oi1epfs"
-        },
-        {
-          "site": "Amazon",
-          "url": "https://www.amazon.co.jp/dp/B0CHMVXHKY"
-        },
-        {
-          "site": "CDJapan",
-          "url": "https://www.cdjapan.co.jp/product/NEOBK-2890244"
-        },
-        {
-          "site": "eBookJapan",
-          "url": "https://ebookjapan.yahoo.co.jp/books/786011"
-        },
-        {
-          "site": "MyAnimeList",
-          "id": "157281",
-          "url": "https://myanimelist.net/manga/157281"
-        },
-        {
-          "site": "Original",
-          "url": "https://ynjn.jp/allEpisodeList/9613"
-        }
-      ],
-      "related": [
-        {
-          "ref": "19e83dd3-083b-47a2-a308-8eb56c53df1f",
-          "relation": "other"
-        },
-        {
-          "ref": "50d011bb-09a6-46c7-8078-7ba96558a864",
-          "relation": "other"
-        },
-        {
-          "ref": "899a6cee-3f2a-42d5-85a1-1388afa0e232",
-          "relation": "other"
-        },
-        {
-          "ref": "9a5e32cc-c88c-48ad-8685-5de136ad6202",
-          "relation": "other"
-        },
-        {
-          "ref": "a9dd451c-3c45-4d66-a818-4e1b78855838",
-          "relation": "other"
-        },
-        {
-          "ref": "c83006f3-e650-46fd-b6de-a88df6b59fab",
-          "relation": "other"
-        },
-        {
-          "ref": "d142610d-bc2d-4746-8a79-539b13b4b497",
-          "relation": "other"
-        },
-        {
-          "ref": "db90d832-59a6-4f1a-97cc-84226bdd5d12",
-          "relation": "other"
-        },
-        {
-          "ref": "e4344acc-3425-42ea-8830-6e59db32781b",
-          "relation": "other"
-        },
-        {
-          "ref": "fd149943-ab40-46bc-863e-f9ed9c137189",
-          "relation": "other"
-        }
-      ]
-    },
-    {
-      "ref": "319df2e2-e6a6-4e3a-a31c-68539c140a84",
-      "title": {
-        "en": "Slam Dunk!",
-        "ja": "スラム ダンク",
-        "zh-Hans": "灌篮高手",
-        "ar": "سلام دانك",
-        "th": "สแลมดังก์",
-        "zh-Hant": "男儿当入樽",
-        "ko": "슬램덩크",
-        "kk": "Слам Даңқ",
-        "ja-Latn": "Slam Dunk"
-      },
-      "altTitles": [
-        {
-          "lang": "zh-Hant",
-          "text": "篮球飞人"
-        }
-      ],
-      "description": {
-        "en": "Winning isn't everything in the game of basketball, but who wants to come in second? It takes dedication and discipline to be the best, and the Shohoku High hoops team wants to be just that. They have one last year to make their captain's dream of reaching the finals come true–will they do it? Takehiko Inoue's legendary beloved basketball manga is finally here and the tale of a lifetime is in your hands.\n\nHanamichi Sakuragi's got no game with girls—none at all! It doesn't help that he's known for throwing down at a moment's notice and always coming out on top. A hopeless bruiser, he's been rejected by 50 girls in a row! All that changes when he meets the girl of his dreams, Haruko, and she's actually not afraid of him! When she introduces him to the game of basketball, his life is changed forever…\n\nNote: Includes a one-shot called 10 Days After.\n\nOfficial English\n\n- Won the 40th Shogakukan Manga Award for Shonen In 1995\n- One of top 10 highest selling Manga in history, with over 170 Million copies sold as of 2017\n- In 2010, Inoue received special commendations from the Japan Basketball Association (JBA) for his contributions to the sport",
-        "pt-BR": "Slam Dunk traz a história de Hanamichi Sakuragi, um estudante do colegial delinquente apaixonado pela delicada Haruko Akagi, que o introduz ao mundo do basquete. A partir daí, o desajeitado personagem começa a se envolver no esporte, em fazer parte de uma equipe e a se desenvolver como atleta e pessoa."
-      },
-      "cover": "https://uploads.mangadex.org/covers/319df2e2-e6a6-4e3a-a31c-68539c140a84/a845455f-52d0-4cc4-92a8-bd5bad7d69b9.jpg",
-      "people": [
-        {
-          "name": "Inoue Takehiko",
-          "roles": [
-            "story",
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "format",
-          "name": "award winning"
-        },
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "genre",
-          "name": "sports"
-        },
-        {
-          "kind": "genre",
-          "name": "philosophical"
-        },
-        {
-          "kind": "genre",
-          "name": "drama"
-        },
-        {
-          "kind": "theme",
-          "name": "school life"
-        },
-        {
-          "kind": "theme",
-          "name": "delinquents"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
-        },
-        {
-          "kind": "demographic",
-          "name": "shounen"
-        }
-      ],
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 1990
-      },
-      "original": "ja",
-      "languages": [
-        "en",
-        "es-419",
-        "uk",
-        "pt-BR",
-        "pl",
-        "ar",
-        "it"
-      ],
-      "links": [
-        {
-          "site": "AniList",
-          "id": "30051",
-          "url": "https://anilist.co/manga/30051"
-        },
-        {
-          "site": "Anime-Planet",
-          "id": "slam-dunk",
-          "url": "https://www.anime-planet.com/manga/slam-dunk"
-        },
-        {
-          "site": "Kitsu",
-          "id": "133",
-          "url": "https://kitsu.app/manga/133"
-        },
-        {
-          "site": "MangaUpdates",
-          "id": "pklldyu",
-          "url": "https://www.mangaupdates.com/series/pklldyu"
-        },
-        {
-          "site": "Amazon",
-          "url": "https://www.amazon.co.jp/-/en/dp/B0FB7YXX25/"
-        },
-        {
-          "site": "MyAnimeList",
-          "id": "51",
-          "url": "https://myanimelist.net/manga/51"
-        },
-        {
-          "site": "Official English",
-          "url": "https://www.viz.com/slam-dunk"
-        }
-      ],
-      "related": [
-        {
-          "ref": "2c7ef377-c77b-4824-86f9-ef2f7200c2de",
-          "relation": "other"
-        },
-        {
-          "ref": "31f96ccd-74f6-47a5-ae95-4198d700d68f",
-          "relation": "other"
-        },
-        {
-          "ref": "3805fc64-44f0-46b6-b972-5c14ce7e856c",
-          "relation": "other"
-        },
-        {
-          "ref": "3805fc64-44f0-46b6-b972-5c14ce7e856c",
-          "relation": "other"
-        },
-        {
-          "ref": "75efbb4d-0183-44ff-886a-62f8f2d71c06",
-          "relation": "other"
-        },
-        {
-          "ref": "8337b5c5-6f70-48fd-b1ed-42230c06b158",
-          "relation": "other"
-        },
-        {
-          "ref": "90bf7685-1792-4627-b3a1-65fd9951c835",
-          "relation": "other"
-        },
-        {
-          "ref": "9461677d-77cf-4720-9450-aa7ea915975d",
-          "relation": "other"
-        },
-        {
-          "ref": "95afcb3d-fde2-44c3-95f0-37b982e687c6",
-          "relation": "other"
-        },
-        {
-          "ref": "9ea603c8-f121-4fdf-a4af-ca3c106c0a59",
-          "relation": "other"
-        },
-        {
-          "ref": "d84b20c0-2502-4ed6-8a3a-65448e1acd46",
-          "relation": "other"
-        },
-        {
-          "ref": "e199e661-ce19-4d47-814d-ae4d374ee042",
-          "relation": "other"
-        }
-      ]
-    },
-    {
       "ref": "d8dcbff1-a8b6-4fcf-88de-3977aa5cef33",
       "title": {
         "ja-Latn": "Bungou Stray Dogs: Dazai, Chuuya, Juugosai",
@@ -3311,1518 +2320,6 @@
         },
         {
           "ref": "ab8cbb82-d0ed-45a7-8ffe-4bfa6d43d79c",
-          "relation": "other"
-        }
-      ]
-    },
-    {
-      "ref": "62b74aa6-24df-4b91-b76d-39e7ab3c3ca5",
-      "title": {
-        "ja-Latn": "REAL",
-        "tr": "Gerçek",
-        "ar": "حقيقي",
-        "ja": "リアル",
-        "zh-Hans": "REAL命运强手",
-        "ko": "리얼",
-        "kk": "Шың",
-        "hi": "Vaastavik",
-        "en": "REAL"
-      },
-      "description": {
-        "en": "Nomiya Tomomi, a high school drop-out who wants to devote his life to helping Natsumi, a girl he sentenced to a life of immobility after a tragic bike ride he invited her on, tries to change his life around, from a trouble making delinquent into a reliable man. The problem is, both Natsumi and her sister dont seem to care at all for Nomiya, rightfuly blaming him for the accident. Plus, the only notable talent Nomiya posseses is the talent for basketball. Everything changes for him when he meets up with Togawa Kiyoharu, a wheelchair basketball player.\n\n- Won the Japan Media Arts Festival Excellence Prize for Manga in 2001",
-        "es-419": "Un accidente de motocicleta, cáncer de huesos, un camión que va a toda velocidad y atropella a un chico que lleva una bicicleta robada... trágicos acontecimientos que cambian la vida de tres jóvenes. Estas tres personalidades tan diferentes tienen una sola cosa en común: su pasión por el baloncesto.",
-        "pt-BR": "O que você faria se praticasse algum esporte que necessitasse muito das pernas e de repente se visse incapacitado de andar?, ou se a sociedade não colocasse nenhuma perspectiva de sucesso para você? Togawa Kiyoharu, Hisanobu e Nomiya Tomomi se encontram presos a esses problemas que se tornam fantasmas ou demônios que os atormentam a cada dia, e como essas histórias irão se ligar? Descubra lendo Real, uma obra do Fantástico e aclamado Takehiko Inoue criador de Slam Dunk e Vagabond!."
-      },
-      "cover": "https://uploads.mangadex.org/covers/62b74aa6-24df-4b91-b76d-39e7ab3c3ca5/447b6696-a834-444a-bf17-034648ffeef1.jpg",
-      "people": [
-        {
-          "name": "Inoue Takehiko",
-          "roles": [
-            "story",
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "format",
-          "name": "award winning"
-        },
-        {
-          "kind": "genre",
-          "name": "psychological"
-        },
-        {
-          "kind": "genre",
-          "name": "sports"
-        },
-        {
-          "kind": "genre",
-          "name": "philosophical"
-        },
-        {
-          "kind": "genre",
-          "name": "drama"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
-        },
-        {
-          "kind": "demographic",
-          "name": "seinen"
-        }
-      ],
-      "category": "manga",
-      "rating": "suggestive",
-      "status": "ongoing",
-      "years": {
-        "start": 1999
-      },
-      "original": "ja",
-      "languages": [
-        "en",
-        "pt-BR",
-        "tr",
-        "id",
-        "ar",
-        "es-419",
-        "pl",
-        "ru",
-        "fr",
-        "hi"
-      ],
-      "links": [
-        {
-          "site": "AniList",
-          "id": "30657",
-          "url": "https://anilist.co/manga/30657"
-        },
-        {
-          "site": "Anime-Planet",
-          "id": "real",
-          "url": "https://www.anime-planet.com/manga/real"
-        },
-        {
-          "site": "BookWalker",
-          "id": "series/228317",
-          "url": "https://bookwalker.jp/series/228317"
-        },
-        {
-          "site": "Kitsu",
-          "id": "1484",
-          "url": "https://kitsu.app/manga/1484"
-        },
-        {
-          "site": "MangaUpdates",
-          "id": "bbuvu5y",
-          "url": "https://www.mangaupdates.com/series/bbuvu5y"
-        },
-        {
-          "site": "MyAnimeList",
-          "id": "657",
-          "url": "https://myanimelist.net/manga/657"
-        },
-        {
-          "site": "Official English",
-          "url": "https://www.viz.com/real"
-        }
-      ]
-    },
-    {
-      "ref": "8f8b7cb0-7109-46e8-b12c-0448a6453dfa",
-      "title": {
-        "ja-Latn": "Haikyuu!!",
-        "ja": "ハイキュー!!",
-        "en": "Haikyu!!",
-        "zh-Hans": "排球少年！！",
-        "uk": "Волейбол!",
-        "tr": "Voleybol!",
-        "th": "ไฮคิว!! คู่ตบฟ้าประทาน",
-        "he": "הייקיו!!",
-        "vi": "Haikyuu!! Chàng khổng lồ tí hon",
-        "ru": "Волейбол!"
-      },
-      "altTitles": [
-        {
-          "lang": "en",
-          "text": "Volleyball!!"
-        },
-        {
-          "lang": "vi",
-          "text": "Vua Bóng Chuyền"
-        }
-      ],
-      "description": {
-        "en": "From Viz:\nAfter losing his first and last volleyball match against Tobio Kageyama, “the King of the Court,” Shoyo Hinata swears to become his rival after graduating middle school. But what happens when the guy he wants to defeat ends up being his teammate?\n\nAward: 61st Shougakukan Manga Award in the Shounen Division (2015)\n\nOfficial English Volumes: VIZ\n\nAdditional Sites:\n- Official X",
-        "ja": "おれは飛べる!! バレーボールに魅せられ、中学最初で最後の公式戦に臨んだ日向翔陽。だが、「コート上の王様」と異名を取る天才選手・影山に惨敗してしまう。リベンジを誓い烏野高校バレー部の門を叩く日向だが!?",
-        "vi": "Hinata Shouyou, sau khi xem xong 1 trận bóng chuyền nọ, đã thần tượng và mơ ước trở thành \"Người khổng lồ tí hon\", và gia nhập đội bóng chuyền của trường trung học. Sau khi tìm đủ thành viên, họ đã tham gia giải đấu liên trường, tại đây họ đã chạm trán với \"Vua sân đấu\" Kageyama Tobio và bị dập cho tả tơi. Dù thua nhưng Shouyou vẫn quyết tâm lên top và trả đũa Kageyama. Tuy nhiên, lên cấp 3, oan gia ngõ hẹp thế nào, 2 cậu bé lại gặp nhau trong cùng 1 đội. Câu chuyện sẽ tiếp diễn ra sao?"
-      },
-      "cover": "https://uploads.mangadex.org/covers/8f8b7cb0-7109-46e8-b12c-0448a6453dfa/0929bd2f-284d-44c8-bc44-9a3da5f1002f.jpg",
-      "people": [
-        {
-          "name": "Furudate Haruichi",
-          "roles": [
-            "story",
-            "art"
-          ]
-        }
-      ],
-      "tags": [
-        {
-          "kind": "format",
-          "name": "award winning"
-        },
-        {
-          "kind": "genre",
-          "name": "comedy"
-        },
-        {
-          "kind": "genre",
-          "name": "sports"
-        },
-        {
-          "kind": "genre",
-          "name": "drama"
-        },
-        {
-          "kind": "theme",
-          "name": "school life"
-        },
-        {
-          "kind": "genre",
-          "name": "slice of life"
-        },
-        {
-          "kind": "demographic",
-          "name": "shounen"
-        }
-      ],
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2012
-      },
-      "original": "ja",
-      "languages": [
-        "vi",
-        "pt-BR",
-        "ru",
-        "en",
-        "es-419",
-        "bg",
-        "tr",
-        "it",
-        "pl",
-        "id"
-      ],
-      "links": [
-        {
-          "site": "AniList",
-          "id": "65243",
-          "url": "https://anilist.co/manga/65243"
-        },
-        {
-          "site": "Anime-Planet",
-          "id": "haikyuu",
-          "url": "https://www.anime-planet.com/manga/haikyuu"
-        },
-        {
-          "site": "Kitsu",
-          "id": "12619",
-          "url": "https://kitsu.app/manga/12619"
-        },
-        {
-          "site": "MangaUpdates",
-          "id": "ul2du3n",
-          "url": "https://www.mangaupdates.com/series/ul2du3n"
-        },
-        {
-          "site": "Amazon",
-          "url": "https://www.amazon.co.jp/dp/B0831SDN1W"
-        },
-        {
-          "site": "CDJapan",
-          "url": "https://www.cdjapan.co.jp/product/NEOBK-2594920"
-        },
-        {
-          "site": "eBookJapan",
-          "url": "https://ebookjapan.yahoo.co.jp/books/132454/"
-        },
-        {
-          "site": "MyAnimeList",
-          "id": "35243",
-          "url": "https://myanimelist.net/manga/35243"
-        },
-        {
-          "site": "Original",
-          "url": "https://shonenjumpplus.com/episode/10833519556325021936"
-        },
-        {
-          "site": "Official English",
-          "url": "https://mangaplus.shueisha.co.jp/titles/100014"
-        }
-      ],
-      "related": [
-        {
-          "ref": "009de2f1-7b18-4f5f-8d3e-330e158d0798",
-          "relation": "other"
-        },
-        {
-          "ref": "010d0e9c-1f86-4568-8840-b57d67fb982a",
-          "relation": "other"
-        },
-        {
-          "ref": "01c076be-27a5-42f6-85d4-6a1432498b4d",
-          "relation": "other"
-        },
-        {
-          "ref": "01f3a192-4597-4a9f-8e66-8290cead46c1",
-          "relation": "other"
-        },
-        {
-          "ref": "02deb6ac-9a9c-4374-b856-748fdf660ed5",
-          "relation": "other"
-        },
-        {
-          "ref": "04262ce7-9baa-4a00-acee-fc7889bbc949",
-          "relation": "other"
-        },
-        {
-          "ref": "0455502b-2c9a-4997-b8b7-ac936ceaa3ba",
-          "relation": "other"
-        },
-        {
-          "ref": "04c40816-1af3-46b6-95b8-6a54b1ee525b",
-          "relation": "other"
-        },
-        {
-          "ref": "0590d180-6ddf-4391-931b-65f6c9529503",
-          "relation": "other"
-        },
-        {
-          "ref": "05e1bc4f-0708-4660-bd39-68cfcfd15197",
-          "relation": "other"
-        },
-        {
-          "ref": "08a60999-507a-4f58-96a1-77fb638bb280",
-          "relation": "other"
-        },
-        {
-          "ref": "08b06a9e-9858-4c2f-8989-7231398a8939",
-          "relation": "other"
-        },
-        {
-          "ref": "0a771c06-17bb-4280-90ae-7cc2e38d6372",
-          "relation": "other"
-        },
-        {
-          "ref": "0c0537ae-9dd3-44ba-9813-47adf8416048",
-          "relation": "other"
-        },
-        {
-          "ref": "0c9946ea-a560-4646-b636-88f623c10c10",
-          "relation": "other"
-        },
-        {
-          "ref": "0ca34e42-fa1b-40ff-8c2c-b205c7d4c15f",
-          "relation": "other"
-        },
-        {
-          "ref": "0cb98ed9-c24b-467d-a8cf-81898f8d9bc2",
-          "relation": "other"
-        },
-        {
-          "ref": "0cceed5a-35fa-47bb-98e3-929d257db457",
-          "relation": "other"
-        },
-        {
-          "ref": "0dd50e9d-617a-4fb5-a286-b565cf241523",
-          "relation": "other"
-        },
-        {
-          "ref": "0ec4e387-6e0a-4dd6-8174-822244f85494",
-          "relation": "other"
-        },
-        {
-          "ref": "0f20158b-2d2f-44ae-ac21-ae790159bb58",
-          "relation": "other"
-        },
-        {
-          "ref": "0fb42aad-6308-4174-8305-0d8eee19cc9c",
-          "relation": "other"
-        },
-        {
-          "ref": "103f99d0-c262-4b77-a60c-a1bb3f0ee43f",
-          "relation": "other"
-        },
-        {
-          "ref": "11da2ca1-4501-44c0-9d14-89da5d9c55d5",
-          "relation": "other"
-        },
-        {
-          "ref": "125ab3c2-0f77-41a7-8c16-2a48ebbf0dba",
-          "relation": "other"
-        },
-        {
-          "ref": "12b742fa-d0e6-42df-b111-4157aa4a6c08",
-          "relation": "other"
-        },
-        {
-          "ref": "12d8f18a-68ce-4ada-bbbc-a239289a3bb6",
-          "relation": "other"
-        },
-        {
-          "ref": "14be3484-4224-4e41-9b83-74f951f2e9b8",
-          "relation": "other"
-        },
-        {
-          "ref": "1504f998-97b8-4626-8eb9-77662dcf94b7",
-          "relation": "other"
-        },
-        {
-          "ref": "1532a4eb-37df-496c-a6d1-7b4f375dfdcd",
-          "relation": "other"
-        },
-        {
-          "ref": "15ff6d7b-4a3f-4f8f-aaca-2716aca286f2",
-          "relation": "other"
-        },
-        {
-          "ref": "16e72c92-0d8e-4ff4-bba1-52b05472bc10",
-          "relation": "other"
-        },
-        {
-          "ref": "17763d01-ad04-4538-82f7-decaba2c2e29",
-          "relation": "other"
-        },
-        {
-          "ref": "19056ca0-01fc-4fb4-9bbf-9b102f95e121",
-          "relation": "other"
-        },
-        {
-          "ref": "1959371a-aa3e-4f39-b279-61841a410baa",
-          "relation": "other"
-        },
-        {
-          "ref": "19e8fbb3-b2d1-4f7f-966a-f7fc7611d1e8",
-          "relation": "other"
-        },
-        {
-          "ref": "1a01c749-1fa9-4052-a2ed-74fd7c9afecd",
-          "relation": "other"
-        },
-        {
-          "ref": "1b2e4bc2-ea06-4382-a49f-709bc94c5ea8",
-          "relation": "other"
-        },
-        {
-          "ref": "1b726cbd-4a9b-4755-8442-82690ac19848",
-          "relation": "other"
-        },
-        {
-          "ref": "1d4decca-53bb-4fa5-930b-e05379afca0c",
-          "relation": "other"
-        },
-        {
-          "ref": "1e41f7de-bf89-4a90-b502-7ef5673ebf38",
-          "relation": "other"
-        },
-        {
-          "ref": "1f2901bf-87bd-4d4d-9a8f-f0050503e1be",
-          "relation": "other"
-        },
-        {
-          "ref": "1f59e268-ed84-4938-9d8a-273126bbf8cd",
-          "relation": "other"
-        },
-        {
-          "ref": "1fd19c93-63a8-4f5e-a1e8-f644cb4bac10",
-          "relation": "other"
-        },
-        {
-          "ref": "20d8b534-dae9-4263-9813-0ac0ffe00e37",
-          "relation": "other"
-        },
-        {
-          "ref": "20f9cfca-f80a-475c-867b-ec87d2c31564",
-          "relation": "other"
-        },
-        {
-          "ref": "21f7ae05-72af-421d-b7dd-259a4b70fab7",
-          "relation": "other"
-        },
-        {
-          "ref": "22460302-66cf-42a1-bb1e-4dd94a2e850e",
-          "relation": "other"
-        },
-        {
-          "ref": "259eb2bb-d36e-44b4-be6f-298281d5a32f",
-          "relation": "other"
-        },
-        {
-          "ref": "26890777-2af6-4f19-a99c-00e8cf165752",
-          "relation": "other"
-        },
-        {
-          "ref": "26a3ce98-f3ea-4949-98bb-5612d81e0607",
-          "relation": "other"
-        },
-        {
-          "ref": "26c905d9-fa10-484f-bb4d-d05982b2e3b6",
-          "relation": "other"
-        },
-        {
-          "ref": "278db1e7-c4c3-4c7a-80a6-888b9480aa93",
-          "relation": "other"
-        },
-        {
-          "ref": "28354e47-bfc5-4f55-89ff-7add155f6652",
-          "relation": "other"
-        },
-        {
-          "ref": "28dc7d88-c4bf-41d3-b3c3-cb25353b3f27",
-          "relation": "other"
-        },
-        {
-          "ref": "291fca0f-d383-4eeb-ac48-4e573d1a9a2c",
-          "relation": "other"
-        },
-        {
-          "ref": "292cd8e4-7698-4ea2-8fde-b5d2f5bfb4ac",
-          "relation": "other"
-        },
-        {
-          "ref": "2954f197-8c7f-4f5a-bf6a-735c5f64757a",
-          "relation": "other"
-        },
-        {
-          "ref": "29b964a2-02eb-44ce-8c5f-4503cf2286a3",
-          "relation": "other"
-        },
-        {
-          "ref": "2a87aa60-5a6f-4521-bae4-ec39d33bdc5b",
-          "relation": "other"
-        },
-        {
-          "ref": "2aef4d51-a3ad-4b04-a5fc-2b2711331d4e",
-          "relation": "other"
-        },
-        {
-          "ref": "2b03c931-adbd-42d5-b880-fd0516b66644",
-          "relation": "other"
-        },
-        {
-          "ref": "2bac95f2-6a4f-4840-857a-a7a2fd4026b4",
-          "relation": "other"
-        },
-        {
-          "ref": "2c667c97-3328-47c5-bd68-cf8c5e88dea2",
-          "relation": "other"
-        },
-        {
-          "ref": "2c6e0687-8fbd-41ad-9ed2-74a9c76be79a",
-          "relation": "other"
-        },
-        {
-          "ref": "2ce78ce6-1706-475e-a848-e57ecf06cd9e",
-          "relation": "other"
-        },
-        {
-          "ref": "2ce80d07-04ab-48d4-a9f1-71e895b12d6d",
-          "relation": "other"
-        },
-        {
-          "ref": "2d6b5fc0-f7b0-4b4f-9980-cb14240229e3",
-          "relation": "other"
-        },
-        {
-          "ref": "2ee3c5ff-4596-41a3-83d4-ed797299f84f",
-          "relation": "other"
-        },
-        {
-          "ref": "2f33e45d-f1f0-4f07-920d-33a5b6b49946",
-          "relation": "other"
-        },
-        {
-          "ref": "2f7cabaa-9149-45ab-bc18-7b637f4d898f",
-          "relation": "other"
-        },
-        {
-          "ref": "30affc81-8904-4b8f-91f0-525126865b41",
-          "relation": "other"
-        },
-        {
-          "ref": "30ce3d3d-19f2-4077-9e49-f4e229f79dd0",
-          "relation": "other"
-        },
-        {
-          "ref": "30d6a812-f410-4524-b810-59d55fb34518",
-          "relation": "other"
-        },
-        {
-          "ref": "313361b9-5147-4629-8088-18ab442b3ea8",
-          "relation": "other"
-        },
-        {
-          "ref": "31eb0c0c-05e1-4507-9778-4e0873289c07",
-          "relation": "other"
-        },
-        {
-          "ref": "336cbbc7-d742-4d0f-897b-788df9a0c154",
-          "relation": "other"
-        },
-        {
-          "ref": "336ce06f-e553-4a09-b32d-b940bf6cf030",
-          "relation": "other"
-        },
-        {
-          "ref": "341110b2-300f-4a2d-9d8b-8843a8dd5d45",
-          "relation": "other"
-        },
-        {
-          "ref": "3534d65f-a087-43ab-a878-0652217e5580",
-          "relation": "other"
-        },
-        {
-          "ref": "35355dc8-86e7-41f6-a37d-0b7f09179ac3",
-          "relation": "other"
-        },
-        {
-          "ref": "3631f934-84ce-4c57-bf20-41646008d041",
-          "relation": "other"
-        },
-        {
-          "ref": "368590d8-c0d2-444e-9b86-7eb513678659",
-          "relation": "other"
-        },
-        {
-          "ref": "38508bec-95f2-4cca-9e33-c1ce83fd3fd2",
-          "relation": "other"
-        },
-        {
-          "ref": "3ac80d6d-440b-4c4d-b8a3-998b68c2ce64",
-          "relation": "other"
-        },
-        {
-          "ref": "3be675a2-8c99-4ab1-a8dd-0a7802aface4",
-          "relation": "other"
-        },
-        {
-          "ref": "3c7d657d-7f84-4912-b345-674e9e72c48c",
-          "relation": "other"
-        },
-        {
-          "ref": "3ca56f5f-6018-4758-ae55-1065daf6fadf",
-          "relation": "other"
-        },
-        {
-          "ref": "3cf27ad7-6d53-4a69-a66b-cc62b398d4d8",
-          "relation": "other"
-        },
-        {
-          "ref": "3d094489-f12c-4f75-a52f-39897c373f16",
-          "relation": "other"
-        },
-        {
-          "ref": "3d6c4008-ed71-4f68-974a-84dc7fa6e936",
-          "relation": "other"
-        },
-        {
-          "ref": "3db07240-1d9e-4e29-b1b0-010e43ca10ed",
-          "relation": "other"
-        },
-        {
-          "ref": "3dddcf17-0317-4118-b179-7245471fe419",
-          "relation": "other"
-        },
-        {
-          "ref": "3e0f6ea7-d425-46a8-80f3-3775c0e5ca6d",
-          "relation": "other"
-        },
-        {
-          "ref": "4046b0a7-47cd-415d-8a7a-539a5a55cdd6",
-          "relation": "other"
-        },
-        {
-          "ref": "41d7fd13-edc6-4386-b5f9-372fe63d5f88",
-          "relation": "other"
-        },
-        {
-          "ref": "4316a049-1c11-45a7-9a81-2f1fa82ead33",
-          "relation": "other"
-        },
-        {
-          "ref": "43b1fadf-5082-4ef4-8d42-606991905c19",
-          "relation": "other"
-        },
-        {
-          "ref": "446f7e72-40ac-4926-963d-6b40507b211e",
-          "relation": "other"
-        },
-        {
-          "ref": "44a3efa8-80b4-4262-b836-ba65d631c48c",
-          "relation": "other"
-        },
-        {
-          "ref": "463a8669-ab92-46b0-b9f3-94cf728bb443",
-          "relation": "other"
-        },
-        {
-          "ref": "468046e7-5b30-41aa-b3e3-eac3ae184055",
-          "relation": "other"
-        },
-        {
-          "ref": "4753ae99-9308-4dd0-9f23-02efd8b37b71",
-          "relation": "other"
-        },
-        {
-          "ref": "4aa21411-c2c3-4c48-9592-c9bff58e5b80",
-          "relation": "other"
-        },
-        {
-          "ref": "4abeedb9-548c-4932-b2da-9baa8f119fbb",
-          "relation": "other"
-        },
-        {
-          "ref": "4bbe1d0c-199e-46a3-89f2-174ec0cb4f75",
-          "relation": "other"
-        },
-        {
-          "ref": "4e5554fc-e97f-4a25-99a3-4f0cda63102d",
-          "relation": "other"
-        },
-        {
-          "ref": "4f1b215e-d5ba-482a-b3ac-c3743a0030cc",
-          "relation": "other"
-        },
-        {
-          "ref": "4f87e5b2-9269-4e97-a593-13b857a0b0bf",
-          "relation": "other"
-        },
-        {
-          "ref": "4ffd679e-53ef-47d1-9592-5f684f7f74e8",
-          "relation": "other"
-        },
-        {
-          "ref": "5085202e-bf0f-4a57-86a4-8300194f0873",
-          "relation": "other"
-        },
-        {
-          "ref": "5139d425-c4ae-4e2e-a835-c4e702c434c8",
-          "relation": "other"
-        },
-        {
-          "ref": "51dfae69-5f25-48e6-a764-604fa9c73198",
-          "relation": "other"
-        },
-        {
-          "ref": "53c00fbd-d5af-4191-873d-816c7ef75b9c",
-          "relation": "other"
-        },
-        {
-          "ref": "545f377e-acf1-4fab-8ce8-6bd0a0c74a65",
-          "relation": "other"
-        },
-        {
-          "ref": "556f2fba-8825-4860-b52a-921baa3bc4c1",
-          "relation": "other"
-        },
-        {
-          "ref": "55c75e5c-ae22-4f86-a465-38d70d7da7a7",
-          "relation": "other"
-        },
-        {
-          "ref": "56852691-bab0-4fc1-900e-78c7ef1c9fa4",
-          "relation": "other"
-        },
-        {
-          "ref": "56c49a1f-6bcf-4cf3-b026-0fc51dd3babe",
-          "relation": "other"
-        },
-        {
-          "ref": "57158cf2-96b6-4a0e-a90f-6058f81edd8a",
-          "relation": "other"
-        },
-        {
-          "ref": "59149c89-b4fb-4fae-aed8-8d81b4746039",
-          "relation": "other"
-        },
-        {
-          "ref": "5aae0e57-0e4e-48b7-bfd0-f0ef46394e24",
-          "relation": "other"
-        },
-        {
-          "ref": "5b61e156-3f53-4330-a062-5ab060a4c5c3",
-          "relation": "other"
-        },
-        {
-          "ref": "5c7cf5f7-1a32-46be-9ecf-db7eed6875af",
-          "relation": "other"
-        },
-        {
-          "ref": "5d162df7-cac3-4e9b-ba84-40fd72c6e141",
-          "relation": "other"
-        },
-        {
-          "ref": "5df48d4b-fd99-426c-b570-f73f3817a285",
-          "relation": "other"
-        },
-        {
-          "ref": "5e273181-3bf5-46a9-abd2-0966adea2da7",
-          "relation": "other"
-        },
-        {
-          "ref": "5e3deeee-1e2e-4f93-b432-829708fdf52a",
-          "relation": "other"
-        },
-        {
-          "ref": "5ee4c8f8-acaa-44cb-9cb8-544d0eb3c3f7",
-          "relation": "other"
-        },
-        {
-          "ref": "5fe2cd1a-ed5f-4c65-81ab-1fcac63b2962",
-          "relation": "other"
-        },
-        {
-          "ref": "5ff8ca10-282f-4bd0-b00a-3356731c15cc",
-          "relation": "other"
-        },
-        {
-          "ref": "6026474e-730b-41c8-ad26-06a27b9f2c21",
-          "relation": "other"
-        },
-        {
-          "ref": "612d2dfc-5151-43b2-99d6-816fa72c097d",
-          "relation": "other"
-        },
-        {
-          "ref": "61732406-8bcb-4f6b-ab92-969119021fb2",
-          "relation": "other"
-        },
-        {
-          "ref": "6235ed53-9031-4b15-974b-b3b869dca925",
-          "relation": "other"
-        },
-        {
-          "ref": "63c270bb-de2a-46e1-80b3-6b039e255c1c",
-          "relation": "other"
-        },
-        {
-          "ref": "65621839-7b8f-4999-b6bf-fa00533e8fa5",
-          "relation": "other"
-        },
-        {
-          "ref": "660b9c4c-17aa-4df0-9f17-c0aa92451265",
-          "relation": "other"
-        },
-        {
-          "ref": "6662d9aa-fc65-4b8f-8ef1-613aceed920b",
-          "relation": "other"
-        },
-        {
-          "ref": "67047cf9-9624-4b9d-903e-c82f4f58f973",
-          "relation": "other"
-        },
-        {
-          "ref": "679113e8-4fa9-4f54-91b5-90546758934d",
-          "relation": "other"
-        },
-        {
-          "ref": "69bdeea3-5577-48a9-b4e7-a1eec1bcd005",
-          "relation": "other"
-        },
-        {
-          "ref": "6b01ea3b-a9a6-449b-a611-1ad089f405c6",
-          "relation": "other"
-        },
-        {
-          "ref": "6b0d009d-748e-46b2-9631-12a05a8197fd",
-          "relation": "other"
-        },
-        {
-          "ref": "6b9f0cc5-8094-45c5-a643-778c56cc9bf9",
-          "relation": "other"
-        },
-        {
-          "ref": "6bd6d6db-03ce-4f0b-9b97-d1df443e6897",
-          "relation": "other"
-        },
-        {
-          "ref": "6bd90e2a-1040-4997-9940-801f9bf548dc",
-          "relation": "other"
-        },
-        {
-          "ref": "6c0e61ed-5fbd-41b4-b0fe-2f9d9cf182b0",
-          "relation": "other"
-        },
-        {
-          "ref": "6ccd2f01-1f63-4464-a77d-e335c91110bd",
-          "relation": "other"
-        },
-        {
-          "ref": "6de95654-0691-463e-a108-63a4dc9b18d4",
-          "relation": "other"
-        },
-        {
-          "ref": "6f00f69c-a45a-42a7-a79d-148e6b23fa1c",
-          "relation": "other"
-        },
-        {
-          "ref": "6f655605-f32a-43b2-b55d-89132a440a02",
-          "relation": "other"
-        },
-        {
-          "ref": "717970bd-c3dd-4b4d-aae9-c3434ca02a01",
-          "relation": "other"
-        },
-        {
-          "ref": "7473c337-74d0-42b6-9b97-0b68abaedcbb",
-          "relation": "other"
-        },
-        {
-          "ref": "76615630-eec9-4c26-98d7-ae5169c1498c",
-          "relation": "other"
-        },
-        {
-          "ref": "7686d5c7-2fa6-4467-bc54-966113c260f6",
-          "relation": "other"
-        },
-        {
-          "ref": "77cebb10-e35a-4f6d-83af-fd9de43c8d45",
-          "relation": "other"
-        },
-        {
-          "ref": "7b4ffe9f-a825-4cd8-accf-4f60b5db96c9",
-          "relation": "other"
-        },
-        {
-          "ref": "7d845c45-5e60-4069-ae66-f3c74bc1a4e0",
-          "relation": "other"
-        },
-        {
-          "ref": "7fa3ca4c-738d-46b9-b1db-8e292f1b142d",
-          "relation": "other"
-        },
-        {
-          "ref": "7fb188e4-23dd-4407-b6bd-a9b2abd37676",
-          "relation": "other"
-        },
-        {
-          "ref": "8148b2fe-1efd-4773-843e-c2845e4629cf",
-          "relation": "other"
-        },
-        {
-          "ref": "816187ef-e05c-4de4-b62c-f3386aa8d651",
-          "relation": "other"
-        },
-        {
-          "ref": "82251491-7cbd-4127-a75b-6df9e4e3752a",
-          "relation": "other"
-        },
-        {
-          "ref": "823c3f7c-00cc-47f5-991d-aea69eb337dd",
-          "relation": "other"
-        },
-        {
-          "ref": "8295452a-6960-43d2-a1fa-9750fce07a2c",
-          "relation": "other"
-        },
-        {
-          "ref": "83582887-2c60-4c04-aacd-9988b9f8fdec",
-          "relation": "other"
-        },
-        {
-          "ref": "839ef64e-d3ff-4a0e-99d8-95f67960e658",
-          "relation": "other"
-        },
-        {
-          "ref": "83ae361a-fd74-4721-8559-06f836ea028c",
-          "relation": "other"
-        },
-        {
-          "ref": "83f7b59a-5533-4ccd-9ad3-289f7efe39e3",
-          "relation": "other"
-        },
-        {
-          "ref": "843e2fb3-f50e-4f0b-a477-7fa35866f85f",
-          "relation": "other"
-        },
-        {
-          "ref": "858a8a5f-ff88-4d41-a6a2-faec0ff3c8fa",
-          "relation": "other"
-        },
-        {
-          "ref": "863ac091-83aa-401d-8b66-79c3db39a615",
-          "relation": "other"
-        },
-        {
-          "ref": "86f74d36-ca3d-4ef6-96d3-bbdf66e5d587",
-          "relation": "other"
-        },
-        {
-          "ref": "87917e42-d640-4611-97e0-d9c014387a02",
-          "relation": "other"
-        },
-        {
-          "ref": "87ff9408-0e52-4dc7-bb24-55f2c43f3261",
-          "relation": "other"
-        },
-        {
-          "ref": "8803df7f-d743-4f22-aedc-b2a890527df9",
-          "relation": "other"
-        },
-        {
-          "ref": "88eba87e-b4bd-4110-b971-6b7ed02d3100",
-          "relation": "other"
-        },
-        {
-          "ref": "893a7983-9c3c-4f78-bd0d-8fe11f5bb6c8",
-          "relation": "other"
-        },
-        {
-          "ref": "89ac8eef-9b11-4faf-beb6-40913b3f89fb",
-          "relation": "other"
-        },
-        {
-          "ref": "89c09260-b0b2-44d9-a69d-f55e4f146efc",
-          "relation": "other"
-        },
-        {
-          "ref": "8bd1e41d-7ba5-43cb-ae2c-e1d0dc5e7d62",
-          "relation": "other"
-        },
-        {
-          "ref": "8d8f3bfb-a0f6-41b4-885f-8208ac46cad9",
-          "relation": "other"
-        },
-        {
-          "ref": "8fdf3849-c9c3-4fb7-b564-0ecb7aa25e46",
-          "relation": "other"
-        },
-        {
-          "ref": "8ff28331-8296-4f4e-94e1-f51ec80cce6c",
-          "relation": "other"
-        },
-        {
-          "ref": "9044b60a-ffd9-48f9-a693-84eb9953749f",
-          "relation": "other"
-        },
-        {
-          "ref": "90c5a8e4-59e2-4b8d-9e58-b2cecc1ab090",
-          "relation": "other"
-        },
-        {
-          "ref": "9243f069-8789-4ae7-b55d-cc60da3f9896",
-          "relation": "other"
-        },
-        {
-          "ref": "92805bb6-5da4-4c88-970b-158a4fc8afb0",
-          "relation": "other"
-        },
-        {
-          "ref": "93e2179d-e4c2-4df7-9b43-d536027c60da",
-          "relation": "other"
-        },
-        {
-          "ref": "969888a2-7f51-490f-96e1-d0cfd7014937",
-          "relation": "other"
-        },
-        {
-          "ref": "96bca091-d646-48da-92ea-ce378e889420",
-          "relation": "other"
-        },
-        {
-          "ref": "96d950ac-6c28-42f4-8477-761d2b370c88",
-          "relation": "other"
-        },
-        {
-          "ref": "973ee497-60e9-4fce-8a86-481a90629dae",
-          "relation": "other"
-        },
-        {
-          "ref": "97be0fc1-5a33-4d10-821e-1c34749eeaf2",
-          "relation": "other"
-        },
-        {
-          "ref": "9830e042-8466-4c5b-89d4-44dd791300c5",
-          "relation": "other"
-        },
-        {
-          "ref": "9904cda7-ff99-4537-996b-72d27f5741a5",
-          "relation": "other"
-        },
-        {
-          "ref": "9d24154c-8ff5-4153-b1a2-8c88472230db",
-          "relation": "other"
-        },
-        {
-          "ref": "9e9fe9ca-9d80-4ec9-b727-434bea25c8f9",
-          "relation": "other"
-        },
-        {
-          "ref": "a294368c-69d5-4c95-8250-cdf42e2be792",
-          "relation": "other"
-        },
-        {
-          "ref": "a4a6d1b1-b232-49fe-844a-e699fc136ac6",
-          "relation": "other"
-        },
-        {
-          "ref": "a534bc18-a76a-4836-beef-9014704a8c65",
-          "relation": "other"
-        },
-        {
-          "ref": "a5885f89-20d4-4d1f-a18b-6ae8f726c2f6",
-          "relation": "other"
-        },
-        {
-          "ref": "a5969338-0278-4eff-b266-67204b85ea7a",
-          "relation": "other"
-        },
-        {
-          "ref": "a640c881-31e0-402e-bfee-ab0b088f559b",
-          "relation": "other"
-        },
-        {
-          "ref": "a69f3096-d54e-43fb-8667-d7fdf9fa5307",
-          "relation": "other"
-        },
-        {
-          "ref": "a9180a70-5335-4cc9-bf1d-adb5a354c53f",
-          "relation": "other"
-        },
-        {
-          "ref": "a95db484-c486-4976-92b7-2643f945ee70",
-          "relation": "other"
-        },
-        {
-          "ref": "aa3e7498-5b50-454e-ba2c-81a3e2bb024d",
-          "relation": "other"
-        },
-        {
-          "ref": "aaefdad1-2f02-458a-969e-b8d90bda71ca",
-          "relation": "other"
-        },
-        {
-          "ref": "ab018615-791e-477e-93f6-2cc15e9d6624",
-          "relation": "other"
-        },
-        {
-          "ref": "abf6ab9f-811f-49a9-81bd-3a086758e023",
-          "relation": "other"
-        },
-        {
-          "ref": "ac09b92a-6810-489e-bbe1-5f7e67e7917c",
-          "relation": "other"
-        },
-        {
-          "ref": "add7ff64-0463-4879-8c87-22ba11b19b04",
-          "relation": "other"
-        },
-        {
-          "ref": "ae202374-98bb-4eaa-8635-8a1a14f1fbf3",
-          "relation": "other"
-        },
-        {
-          "ref": "af916576-6fc3-45e9-9412-0f66b4ca68ed",
-          "relation": "other"
-        },
-        {
-          "ref": "b0132002-74e5-425a-b1dd-8ef856bde73b",
-          "relation": "other"
-        },
-        {
-          "ref": "b0725240-d103-4d3b-be9a-8dc1fd50ca02",
-          "relation": "other"
-        },
-        {
-          "ref": "b1582971-a708-4b0b-8b95-36b28d458484",
-          "relation": "other"
-        },
-        {
-          "ref": "b182bedc-39c6-495a-ad6a-30f7e6f68725",
-          "relation": "other"
-        },
-        {
-          "ref": "b19ab465-373b-4b1b-ab81-4faa54e6ab39",
-          "relation": "other"
-        },
-        {
-          "ref": "b31307ec-d9e8-48d8-a08f-b5deecfb5868",
-          "relation": "other"
-        },
-        {
-          "ref": "b3245190-e91b-428d-9ef3-d9ff73fbec6c",
-          "relation": "other"
-        },
-        {
-          "ref": "b50ce514-3647-401c-bb29-66d879dac51d",
-          "relation": "other"
-        },
-        {
-          "ref": "b581b39d-94ee-487d-af8c-65a9112afde4",
-          "relation": "other"
-        },
-        {
-          "ref": "b5f262ab-1b32-4fb6-a626-bb15cf83c0f6",
-          "relation": "other"
-        },
-        {
-          "ref": "b63de249-6f58-45c1-8d4e-486f65782fbb",
-          "relation": "other"
-        },
-        {
-          "ref": "b8703fef-997d-4f94-85c1-e8e6814cf687",
-          "relation": "other"
-        },
-        {
-          "ref": "b9fcbd12-f156-4fd0-810b-4efb4857bf77",
-          "relation": "other"
-        },
-        {
-          "ref": "baa7e6fe-cb2c-437a-b0ec-e9f0c299af33",
-          "relation": "other"
-        },
-        {
-          "ref": "bac9b58b-b2a2-4739-9349-2664ed6667e9",
-          "relation": "other"
-        },
-        {
-          "ref": "bb590778-401e-43c9-933c-fd68e345621f",
-          "relation": "other"
-        },
-        {
-          "ref": "bf1a83f0-c9b7-4774-b69e-e96294b8bcf3",
-          "relation": "other"
-        },
-        {
-          "ref": "bf225644-b9f7-428c-bb4f-0bf74ff4643c",
-          "relation": "other"
-        },
-        {
-          "ref": "c10ace03-d1e4-4e36-be8b-57e028ad3e44",
-          "relation": "other"
-        },
-        {
-          "ref": "c1306deb-3abb-4a9c-9ed2-6b376b214427",
-          "relation": "other"
-        },
-        {
-          "ref": "c181f7ff-1d6a-44d1-ac8f-743eb9b31936",
-          "relation": "other"
-        },
-        {
-          "ref": "c1af5867-85b9-459a-8f83-6185f79bee17",
-          "relation": "other"
-        },
-        {
-          "ref": "c2b52b05-7b00-440c-b04e-08569e7d1f37",
-          "relation": "other"
-        },
-        {
-          "ref": "c318e0a9-aac7-4f37-b909-49c57c75b794",
-          "relation": "other"
-        },
-        {
-          "ref": "c3da921a-87bd-46d4-8dff-137f07a606e8",
-          "relation": "other"
-        },
-        {
-          "ref": "c4b1f2cb-504b-424d-ba38-d35e4f7c5500",
-          "relation": "other"
-        },
-        {
-          "ref": "c5b21952-70de-414b-bed6-2e0af9fc845d",
-          "relation": "other"
-        },
-        {
-          "ref": "c60fc81a-8a4f-40a8-bc4f-85ac177548c3",
-          "relation": "other"
-        },
-        {
-          "ref": "c6f72e76-a19f-4fba-80d2-5b9444bf9ed1",
-          "relation": "other"
-        },
-        {
-          "ref": "c95a2a4e-a8f2-4e70-9bdb-0c1dc6877247",
-          "relation": "other"
-        },
-        {
-          "ref": "c9910e35-0314-41f9-8d81-c4744e7dbf61",
-          "relation": "other"
-        },
-        {
-          "ref": "c9d84159-6c72-4fa8-81b9-b4a3983514a6",
-          "relation": "other"
-        },
-        {
-          "ref": "cae2af51-cf8d-4672-a900-606f48e2ebf8",
-          "relation": "other"
-        },
-        {
-          "ref": "cb2603c1-842d-43db-b6a2-86525fcebf78",
-          "relation": "other"
-        },
-        {
-          "ref": "cc9a5156-3bd3-400f-b4cd-7feee5cbded2",
-          "relation": "other"
-        },
-        {
-          "ref": "ceea8487-caf7-4511-aeb9-791dc414192d",
-          "relation": "other"
-        },
-        {
-          "ref": "cfdc297f-bbf8-40ac-b3a4-6dff28e7405a",
-          "relation": "other"
-        },
-        {
-          "ref": "d036818f-b0ff-4fa2-bb95-0ae671ed7503",
-          "relation": "other"
-        },
-        {
-          "ref": "d0b888ac-591c-4eb3-bfe7-97c347f391de",
-          "relation": "other"
-        },
-        {
-          "ref": "d13b7333-b115-4285-979d-663714f8b83d",
-          "relation": "other"
-        },
-        {
-          "ref": "d275b53d-77e7-471f-a4d2-0aa113ae76c9",
-          "relation": "other"
-        },
-        {
-          "ref": "d311e89a-f3fb-49b8-a6ba-033b645a24c2",
-          "relation": "other"
-        },
-        {
-          "ref": "d460dbf2-c328-4e13-a623-7463e98c67cd",
-          "relation": "other"
-        },
-        {
-          "ref": "d4d03e2c-33f5-4f8a-8f0d-8abc9321c798",
-          "relation": "other"
-        },
-        {
-          "ref": "d5991d0c-f837-418c-ab4a-9f7bdccc657d",
-          "relation": "other"
-        },
-        {
-          "ref": "d625f9b6-da85-4f85-a262-5b6adef7041c",
-          "relation": "other"
-        },
-        {
-          "ref": "d718ebba-f1a8-468c-a034-c3d431b7a6b9",
-          "relation": "other"
-        },
-        {
-          "ref": "d75c855d-5eeb-43e2-a680-01bee3134eeb",
-          "relation": "other"
-        },
-        {
-          "ref": "d7b1899c-ec61-4fef-9617-baa50171221a",
-          "relation": "other"
-        },
-        {
-          "ref": "d80d7c3d-33a2-403c-a50b-d58443768fa2",
-          "relation": "other"
-        },
-        {
-          "ref": "d838cde4-08a5-48a9-8928-835822cba1b4",
-          "relation": "other"
-        },
-        {
-          "ref": "d8ae2c37-c46b-4436-a829-68b31f427a60",
-          "relation": "other"
-        },
-        {
-          "ref": "d8fa043c-3605-4f6e-bfec-6566da11b927",
-          "relation": "other"
-        },
-        {
-          "ref": "dc2527ab-80fa-4b95-9050-93a9e54c6505",
-          "relation": "other"
-        },
-        {
-          "ref": "dd1bf7b5-3bfb-4903-95ba-79d16bb18d3e",
-          "relation": "other"
-        },
-        {
-          "ref": "dd5966ca-ffe8-47f3-908c-805751d6d250",
-          "relation": "other"
-        },
-        {
-          "ref": "dd6cf31c-5a46-421f-9e96-9093ef4208c9",
-          "relation": "other"
-        },
-        {
-          "ref": "dea656c4-fd62-43c7-85ad-d072583bca5c",
-          "relation": "other"
-        },
-        {
-          "ref": "dec6147d-6766-4b6f-8579-2d4ea1adbd84",
-          "relation": "other"
-        },
-        {
-          "ref": "dedefb00-025d-4fee-a46d-b241077a1dca",
-          "relation": "other"
-        },
-        {
-          "ref": "dffc1c7f-d28a-4908-9da0-5f92001b6426",
-          "relation": "other"
-        },
-        {
-          "ref": "e1a721af-8818-406e-8c1c-d21af5e1b2e5",
-          "relation": "other"
-        },
-        {
-          "ref": "e21525a0-56da-4258-81fe-60759069b627",
-          "relation": "other"
-        },
-        {
-          "ref": "e25b4023-bea0-4723-be5a-77285b02a229",
-          "relation": "other"
-        },
-        {
-          "ref": "e2662d43-d690-4569-99fe-ffdfd95c6740",
-          "relation": "other"
-        },
-        {
-          "ref": "e32fc105-66ae-4d5b-a225-c96b5abfcc95",
-          "relation": "other"
-        },
-        {
-          "ref": "e3c1ed9a-9624-4f2f-bf81-f2b1579d75ae",
-          "relation": "other"
-        },
-        {
-          "ref": "e3c81bae-ee3d-4907-93b5-2c0357f672ff",
-          "relation": "other"
-        },
-        {
-          "ref": "e4453662-10c4-4f5c-9ff3-fbcd6f22574d",
-          "relation": "other"
-        },
-        {
-          "ref": "e4e70a40-3158-47f7-aa55-272a23bb71e6",
-          "relation": "other"
-        },
-        {
-          "ref": "e5290b91-338d-4847-9342-8697b678e2f6",
-          "relation": "other"
-        },
-        {
-          "ref": "e5f7a7cb-023d-423d-9d56-c09be2762bdd",
-          "relation": "other"
-        },
-        {
-          "ref": "e66fed4e-90a1-4d13-b119-65bb45829bf5",
-          "relation": "other"
-        },
-        {
-          "ref": "e8e0717b-e148-4953-8ee2-439eb9719a38",
-          "relation": "other"
-        },
-        {
-          "ref": "e8e4a14e-3ecc-4dfd-86ae-8d1e7bb6ecdd",
-          "relation": "other"
-        },
-        {
-          "ref": "e982c2aa-6b13-45fa-8663-5d3722e45bc6",
-          "relation": "other"
-        },
-        {
-          "ref": "ea65f9cd-cede-42fb-974f-c39c9bb77bc6",
-          "relation": "other"
-        },
-        {
-          "ref": "eca80838-1881-47be-8c34-4f5eb24e9938",
-          "relation": "other"
-        },
-        {
-          "ref": "ecc25994-bb80-4afb-b444-932f8118ed86",
-          "relation": "other"
-        },
-        {
-          "ref": "edee794a-24c7-44f8-a7c8-3458fc15e34e",
-          "relation": "other"
-        },
-        {
-          "ref": "ee5c8ba6-28ed-4e66-a089-8484a2f3b30a",
-          "relation": "other"
-        },
-        {
-          "ref": "f165a88f-42cc-491d-b352-cfebe6670a35",
-          "relation": "other"
-        },
-        {
-          "ref": "f1a76efe-13ba-4521-9247-b9463a4bb695",
-          "relation": "other"
-        },
-        {
-          "ref": "f1ae174c-d270-4f01-b03f-8f7ae96ce5af",
-          "relation": "other"
-        },
-        {
-          "ref": "f28ad174-aa95-4cc8-b247-1d018321cfa4",
-          "relation": "other"
-        },
-        {
-          "ref": "f2943d93-5b6b-4f77-954d-533af9cf6b30",
-          "relation": "other"
-        },
-        {
-          "ref": "f3120ff9-0191-4627-a0c0-ef4875542f06",
-          "relation": "other"
-        },
-        {
-          "ref": "f49776b0-081f-43da-b042-2f939f1c4a0b",
-          "relation": "other"
-        },
-        {
-          "ref": "f4c53742-6af4-4a05-b807-3030480062c1",
-          "relation": "other"
-        },
-        {
-          "ref": "f6298f9f-7bf8-476f-b116-82ff1b7a4024",
-          "relation": "other"
-        },
-        {
-          "ref": "f7a41cfa-5161-4f44-b269-2bd7c02425a1",
-          "relation": "other"
-        },
-        {
-          "ref": "f7ab2aa7-5aa3-46eb-a164-5bce9fc4e9c7",
-          "relation": "other"
-        },
-        {
-          "ref": "f8425139-6333-4904-9dbe-1550fb7f753e",
-          "relation": "other"
-        },
-        {
-          "ref": "fac5c782-f0c7-4194-bf1a-5cd1720ccd6e",
-          "relation": "other"
-        },
-        {
-          "ref": "fd76e5a8-2091-4f8c-9fac-327afc0f1c09",
-          "relation": "other"
-        },
-        {
-          "ref": "fd9dfd01-6c24-4d57-b68f-0d5c3af04071",
-          "relation": "other"
-        },
-        {
-          "ref": "fda1c11e-2c86-4e93-a6b7-9c00af8b1987",
-          "relation": "other"
-        },
-        {
-          "ref": "fe28167d-f857-4240-8512-8883888f4751",
-          "relation": "other"
-        },
-        {
-          "ref": "ff31fc73-9348-45cc-9021-483e8546c282",
           "relation": "other"
         }
       ]
@@ -6092,6 +3589,1570 @@
         },
         {
           "ref": "f5470021-1f40-4246-94ce-7b68681c2d36",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "c5bd7460-644e-40c6-aa66-40d1efaddb58",
+      "title": {
+        "en": "Zatch Bell! 2",
+        "ja": "金色のガッシュ！！ 2",
+        "ja-Latn": "Konjiki no Gash!! 2"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Gash Bell!! 2"
+        },
+        {
+          "lang": "en",
+          "text": "Golden Gash!! 2"
+        }
+      ],
+      "description": {
+        "en": "The sequel to Konjiki no Gash!!, aka Zatch Bell.\n\nOnce the battle to decide the king of the demon world, in which 100 demon children fought against each other, had come to an end… the king of the demon world was crowned, and the demon world lived out the rest of its days in peace.\n\nOr at least, that was how it was supposed to be.\n\nNow, a shocking fact about the current state of the demon world comes to light. And in the depths of their despair, three demon children decide to risk it all for one last chance at survival.",
+        "it": "Dopo la battaglia per decidere il re del mondo dei demoni, in cui 100 bambini demoni si sono combattuti tra loro... Fu deciso il re del mondo dei demoni e arrivarono giorni di pace... o almeno così si supponeva! Fatti scioccanti vengono rivelati sull'attuale mondo dei demoni. Al limite della disperazione, tre bambini demone fanno una scommessa!",
+        "pt-BR": "Uma vez terminada a batalha para decidir o Rei do mundo demoníaco, na qual 100 mamodos lutaram uns contra os outros… o Rei do mundo demoníaco foi coroado, e o mundo demoníaco viveu o resto de seus dias em paz."
+      },
+      "cover": "https://uploads.mangadex.org/covers/c5bd7460-644e-40c6-aa66-40d1efaddb58/7d5cc8ec-2899-4556-95a4-ea8745e135cb.jpg",
+      "people": [
+        {
+          "name": "Raiku Makoto",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "survival"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2022
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "pt-BR",
+        "es",
+        "it",
+        "vi"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "146030",
+          "url": "https://anilist.co/manga/146030"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "zatch-bell-2",
+          "url": "https://www.anime-planet.com/manga/zatch-bell-2"
+        },
+        {
+          "site": "Kitsu",
+          "id": "64264",
+          "url": "https://kitsu.app/manga/64264"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "91yj2z3",
+          "url": "https://www.mangaupdates.com/series/91yj2z3"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "151815",
+          "url": "https://myanimelist.net/manga/151815"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.sukima.me/book/title/BT0001102175/"
+        }
+      ],
+      "related": [
+        {
+          "ref": "5a4c2f26-6750-4e46-b620-6feeb9a57ac2",
+          "relation": "other"
+        },
+        {
+          "ref": "63e54dfd-f7a9-473e-a591-28558e229c5b",
+          "relation": "prequel"
+        },
+        {
+          "ref": "a3cfc240-e347-47d3-9741-bd820895a0b0",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "34f45c13-2b78-4900-8af2-d0bb551101f4",
+      "title": {
+        "en": "Dorohedoro",
+        "ru": "Дорохедоро",
+        "he": "דורוהדורו",
+        "ja": "ドロヘドロ",
+        "zh-Hans": "异兽魔都",
+        "ko": "도로헤도로",
+        "uk": "Дорохедоро"
+      },
+      "description": {
+        "en": "This is the story of Kaiman, a guy who does not remember who he was before he was transfigured by a Magic user.\nThis transformation left him with a reptile's head, and a desire to find out the truth about who he really is.\nAccompanied by Nikaido, his female companion, he tracks down Magic Users in \"The Hole\" and unceremoniously\nchomps down on their head, hoping to find out who it was that put him in this state.\nOne by one, they witness this \"second man\" inside the head of Kaiman, and after pulling them back out of his mouth\nhe asks them all a question \"What did the guy inside my head say?\"",
+        "ru": "В городе, настолько мрачном, что все называют его Дырой, люди живут в постоянном страхе. Воздух и земля пропитаны магическим дымом, и никто уже не удивляется тому, что от выпавшего дождика начнут вдруг прохожие валиться штабелями или городское кладбище превратится в поле битвы людей против зомби. Маги, из-за которых творится вся эта чертовщина, периодически делают вылазки в Дыру и испытывают на жителях свои приёмчики. После одной такой вылазки Никайдо, сборщик трупов, находит огромное бездыханное тело какого-то бедняги с головой крокодила. Кайман (так называет его Никайдо) удаётся выжить, но очнувшись, он понимает, что потерял память. Кайман вместе с Никайдо начинают охоту на магов, чтобы вернуть себе человеческий облик и потерянные воспоминания.\n\nLinks:\n- Anime Season 1 on ANN"
+      },
+      "cover": "https://uploads.mangadex.org/covers/34f45c13-2b78-4900-8af2-d0bb551101f4/54a405c8-c20b-475d-ae67-c8cf9d3b4aa6.jpg",
+      "people": [
+        {
+          "name": "Hayashida Q",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "sci-fi"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "theme",
+          "name": "zombies"
+        },
+        {
+          "kind": "theme",
+          "name": "post-apocalyptic"
+        },
+        {
+          "kind": "theme",
+          "name": "magic"
+        },
+        {
+          "kind": "genre",
+          "name": "philosophical"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "horror"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "completed",
+      "years": {
+        "start": 2000
+      },
+      "original": "ja",
+      "languages": [
+        "vi",
+        "en",
+        "pt-BR",
+        "ru",
+        "zh-Hans",
+        "it",
+        "uk",
+        "pl",
+        "ar",
+        "tr",
+        "es-419",
+        "fa",
+        "id",
+        "fr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "31133",
+          "url": "https://anilist.co/manga/31133"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "dorohedoro",
+          "url": "https://www.anime-planet.com/manga/dorohedoro"
+        },
+        {
+          "site": "Kitsu",
+          "id": "2435",
+          "url": "https://kitsu.app/manga/2435"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "xfuhued",
+          "url": "https://www.mangaupdates.com/series/xfuhued"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "1133",
+          "url": "https://myanimelist.net/manga/1133"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.viz.com/vizmanga/chapters/dorohedoro"
+        }
+      ],
+      "related": [
+        {
+          "ref": "a289003f-5462-46ad-8d34-ae278aba8e35",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "733fc3ac-deca-444e-bb79-14186e00ccf1",
+      "title": {
+        "ja-Latn": "Shadows House (Official Colored)",
+        "en": "Shadows House (Official Colored)",
+        "id": "Keluarga Shadow",
+        "ru": "Дом теней",
+        "ja": "シャドーハウス (Official Colored)",
+        "zh-Hans": "影宅",
+        "pt-BR": "Casa das Sombras",
+        "es": "Casa de Sombras",
+        "tr": "Gölgelerin Evi"
+      },
+      "altTitles": [
+        {
+          "lang": "ja-Latn",
+          "text": "Shadow House (Official Colored)"
+        },
+        {
+          "lang": "ru",
+          "text": "Мрачный дом"
+        },
+        {
+          "lang": "ja",
+          "text": "シャドーハウス カラー版"
+        },
+        {
+          "lang": "id",
+          "text": "Rumah Shadow"
+        }
+      ],
+      "description": {
+        "en": "Faceless shadow nobles living in a vast mansion, attended by living dolls who spend much of their time cleaning up the soot endlessly emitted by their mysterious masters.\n\nFollow the story of Emilyko, a young and cheerful living doll, as she learns her duties serving as the attendant for Kate Shadow-sama. What dangers and dark secrets will she and Kate encounter, as they become more deeply involved in the inner workings of the shadows' society?",
+        "es": "Nobles sombras sin rostro que viven en una vasta mansión, atendidos por muñecos vivientes que pasan gran parte de su tiempo limpiando el hollín emitido por sus misteriosos maestros.\n\nSigue la historia de Emilyko, una joven y alegre muñeca viviente, mientras aprende sus deberes como asistente de Kate Shadow-sama.",
+        "ja": "不思議な洋館に住む、 顔のないシャドー一族と、 世話係の“生き人形”たち。 彼らが織りなす、 摩訶不思議な日常とは…？",
+        "ru": "Безликие теневые дворяне, живущие в огромном особняке, сопровождаемые живыми куклами, которые проводят большую часть своего времени, очищая сажу, бесконечно испускаемую их таинственными хозяевами.",
+        "es-419": "Sombras nobres vivem em uma imensa mansão e são servidos por bonecas vivas que passam a maior parte do tempo limpando a fuligem solta pelos misteriosos mestres. Siga a história de Emilyko, uma boneca viva jovem e animada, enquanto ela aprende seus deveres como serva de Kate Shadow-sama.",
+        "pt-BR": "Sombras nobres vivem em uma imensa mansão e são servidos por bonecas vivas que passam a maior parte do tempo limpando a fuligem solta pelos misteriosos mestres. Siga a história de Emilyko, uma boneca viva jovem e animada, enquanto ela aprende seus deveres como serva de Kate Shadow-sama."
+      },
+      "cover": "https://uploads.mangadex.org/covers/733fc3ac-deca-444e-bb79-14186e00ccf1/b7eb6ed3-415d-4f37-9d56-982c3127002d.jpg",
+      "people": [
+        {
+          "name": "Soumatou",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "official colored"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2019
+      },
+      "original": "ja",
+      "languages": [
+        "pt-BR",
+        "en",
+        "vi",
+        "ru",
+        "es",
+        "id",
+        "lt",
+        "fr",
+        "tr",
+        "es-419",
+        "it"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "104063",
+          "url": "https://anilist.co/manga/104063"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "shadows-house",
+          "url": "https://www.anime-planet.com/manga/shadows-house"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54545",
+          "url": "https://kitsu.app/manga/54545"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "7ehsynj",
+          "url": "https://www.mangaupdates.com/series/7ehsynj"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/-/en/dp/B0835ZGKNL"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/521592/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "115730",
+          "url": "https://myanimelist.net/manga/115730"
+        },
+        {
+          "site": "Original",
+          "url": "https://youngjump.jp/manga/shadowshouse/"
+        }
+      ],
+      "related": [
+        {
+          "ref": "3924f8d0-dc26-43ff-ac9e-6573d33181ec",
+          "relation": "other"
+        },
+        {
+          "ref": "74c21a60-ac49-42ce-8441-f4ed9d7b380a",
+          "relation": "other"
+        },
+        {
+          "ref": "8c697de6-a142-4cec-ae1f-9b31a07f04cb",
+          "relation": "other"
+        },
+        {
+          "ref": "e9e7af1c-6b46-43f1-957a-890040d207c9",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "7f30dfc3-0b80-4dcc-a3b9-0cd746fac005",
+      "title": {
+        "ja-Latn": "Meitantei Conan",
+        "en": "Detective Conan",
+        "fr": "Détective Conan",
+        "tr": "Dedektif Conan",
+        "id": "Detektif Conan",
+        "sv": "Mästerdetektiven Conan",
+        "pl": "Detektyw Conan",
+        "no": "Mesterdetektiven Conan",
+        "vi": "Thám Tử Lừng Danh Conan",
+        "ar": "المتحري كونان",
+        "th": "ยอดนักสืบจิ๋ว โคนัน",
+        "zh-Hans": "名侦探柯南",
+        "zh-Hant": "名偵探柯南",
+        "ja": "名探偵コナン",
+        "ko": "명탐정 코난",
+        "da": "Mesterdetektiven Conan",
+        "ca": "Detectiu Conan",
+        "de": "Detektiv Conan",
+        "fi": "Salapoliisi Conan",
+        "hu": "Conan, a detektív",
+        "uk": "Детектив Конан",
+        "la": "Investigator Conan",
+        "lt": "Detektyvas Konanas",
+        "ro": "Detectivul Conan",
+        "he": "הבלש קונאן",
+        "fa": "کارآگاه کونان",
+        "hi": "डिटेकटिव् कोनन",
+        "bn": "ডিটেকটিভ কোনান",
+        "sq": "Çështja e mbyllur",
+        "bg": "Detektivi Konan",
+        "eu": "Conan detektibea",
+        "jv": "Detéktif Conan",
+        "es": "Detective Conan"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "Case Closed"
+        },
+        {
+          "lang": "ar",
+          "text": "المحقق كونان"
+        },
+        {
+          "lang": "sq",
+          "text": "Detektivi Konan"
+        }
+      ],
+      "description": {
+        "en": "Shinichi Kudo is a high school detective who sometimes works with the police to solve cases. During an investigation, he is attacked by members of a crime syndicate known as the Black Organization. They force him to ingest an experimental poison, but instead of killing him, the poison transforms him into a child. Adopting the pseudonym Conan Edogawa and keeping his true identity a secret, Kudo lives with his childhood friend Ran and her father Kogoro, who is a private detective."
+      },
+      "cover": "https://uploads.mangadex.org/covers/7f30dfc3-0b80-4dcc-a3b9-0cd746fac005/beb2701a-241f-4b43-a321-8cd154ef8521.jpg",
+      "people": [
+        {
+          "name": "Gosho Aoyama",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "crime"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "theme",
+          "name": "police"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "demographic",
+          "name": "shounen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 1994
+      },
+      "original": "ja",
+      "languages": [
+        "vi",
+        "pt-BR",
+        "id",
+        "en",
+        "pl",
+        "it",
+        "ru",
+        "es-419",
+        "es",
+        "ca",
+        "ar",
+        "tr",
+        "fr",
+        "mn",
+        "bg",
+        "uk"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "31061",
+          "url": "https://anilist.co/manga/31061"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "case-closed",
+          "url": "https://www.anime-planet.com/manga/case-closed"
+        },
+        {
+          "site": "Kitsu",
+          "id": "2299",
+          "url": "https://kitsu.app/manga/2299"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "3xfm8ig",
+          "url": "https://www.mangaupdates.com/series/3xfm8ig"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "1061",
+          "url": "https://myanimelist.net/manga/1061"
+        },
+        {
+          "site": "Original",
+          "url": "https://websunday.net/work/720/"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.viz.com/case-closed"
+        }
+      ],
+      "related": [
+        {
+          "ref": "0799e0bb-bac4-4a68-9591-183b1412cd3d",
+          "relation": "other"
+        },
+        {
+          "ref": "09eb95d0-43ab-43d6-b045-96c1ea22d9ba",
+          "relation": "other"
+        },
+        {
+          "ref": "0e4eb6ee-84e7-492a-8431-7586ef900239",
+          "relation": "other"
+        },
+        {
+          "ref": "13ff3256-6d12-4e8c-be06-d900bab67623",
+          "relation": "other"
+        },
+        {
+          "ref": "247fe684-e74b-42f9-ae63-0c410a663408",
+          "relation": "other"
+        },
+        {
+          "ref": "38a2df90-2881-4890-a6d7-9167ebde36cb",
+          "relation": "other"
+        },
+        {
+          "ref": "3c36f9f9-8f43-41d6-a1a1-eae1e1e24b27",
+          "relation": "other"
+        },
+        {
+          "ref": "4520744f-9a29-4575-8856-67b53eb06131",
+          "relation": "other"
+        },
+        {
+          "ref": "46add2f8-655a-485e-ae17-12bf273d6c20",
+          "relation": "other"
+        },
+        {
+          "ref": "490d3a5a-bc49-4c1c-9d6a-4c882d4ba431",
+          "relation": "other"
+        },
+        {
+          "ref": "53ef0bb0-7620-40be-b282-177b71021222",
+          "relation": "other"
+        },
+        {
+          "ref": "53ef0bb0-7620-40be-b282-177b71021222",
+          "relation": "other"
+        },
+        {
+          "ref": "571d2666-8267-40e7-bbbf-d8bea5c4d195",
+          "relation": "other"
+        },
+        {
+          "ref": "5dec8fe1-cb16-4661-9568-cc2d6c9b262f",
+          "relation": "other"
+        },
+        {
+          "ref": "748bfde6-36dd-4c29-9098-957b6a84b109",
+          "relation": "other"
+        },
+        {
+          "ref": "92a848ac-bf6b-49d8-9c98-41ac4cc8d840",
+          "relation": "other"
+        },
+        {
+          "ref": "96205140-358f-4924-9ee1-23151a9a6062",
+          "relation": "other"
+        },
+        {
+          "ref": "affbeb9e-8d7c-48ab-a271-c01c9dbd6c70",
+          "relation": "other"
+        },
+        {
+          "ref": "b40b4e80-9e26-4f59-bfa1-d6ab5b03c734",
+          "relation": "other"
+        },
+        {
+          "ref": "b9de2d3c-cedf-49cc-a1c1-514dd345da9e",
+          "relation": "other"
+        },
+        {
+          "ref": "bdb64c74-cfc5-4a78-98ee-4dfcfd3f3343",
+          "relation": "other"
+        },
+        {
+          "ref": "c467c17f-7195-4cbb-aa5b-77bebc9fea74",
+          "relation": "other"
+        },
+        {
+          "ref": "d82c15b0-2a81-45bf-add2-1a79905ac419",
+          "relation": "other"
+        },
+        {
+          "ref": "e47ddb9c-1b10-4751-9305-488739f85a4e",
+          "relation": "other"
+        },
+        {
+          "ref": "ee21cd7b-8c98-4be4-b1ca-d8f8186b2713",
+          "relation": "other"
+        },
+        {
+          "ref": "eed80cef-3852-4130-8cc7-cd8f2789b7db",
+          "relation": "other"
+        },
+        {
+          "ref": "f4cc7c21-8753-448c-9542-cecb6bb0634c",
+          "relation": "other"
+        },
+        {
+          "ref": "f6140d33-ec88-4072-b844-fcdb73ec972d",
+          "relation": "other"
+        },
+        {
+          "ref": "f95c97c4-f37a-4799-9fbc-6fb8811ddf61",
+          "relation": "other"
+        },
+        {
+          "ref": "ff58b0da-a97f-4a4a-a261-8ccf224d2de7",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "322f11ba-7a9d-4a57-83f5-924b8f6319d6",
+      "title": {
+        "zh-Latn": "Tiānguān Cìfú",
+        "zh-Hans": "天官赐福",
+        "fr": "La Bénédiction des Cieux",
+        "ko": "천관사복",
+        "en": "Heaven Official's Blessing"
+      },
+      "altTitles": [
+        {
+          "lang": "zh-Hans",
+          "text": "Tianguan Cifu"
+        }
+      ],
+      "description": {
+        "en": "Eight hundred years ago, the pure-blooded and noble Crown Prince, Xie Lian, was a well-regarded child of heaven with unlimited boundaries. However, who knew that after ascending, achieving immortality and becoming a Martial God that thousands of people worshipped, that his life would only go downhill. He was demoted and fell down the ranks until he reached rock bottom.\n\nEight hundred years later, Xie Lian has ascended once again, but this time he has neither the followers nor any incense burned in his name. One day, on his way back from collecting trash, he picks up a mysterious youth and takes him home. This particular youth however, actually turns out to be Hua Cheng, the infamous Ghost King known throughout the three realms who could change both his gender and appearance at the flip of a dime.\n\nNOTE: Heaven Official's Blessing has been re-released on bilibili from the prologue with some special extras due to the original release not being very coherent unless you've read its source material (novel). This is the new version.",
+        "id": "Delapan ratus tahun yang lalu, Putra Mahkota berdarah murni dan mulia, Xie Lian, adalah anak surga yang dihormati dengan batas yang tidak terbatas. Namun, siapa yang tahu bahwa setelah naik, mencapai keabadian dan menjadi Dewa Perang yang disembah ribuan orang, bahwa hidupnya hanya akan menurun. Dia diturunkan dan peringkatnya menurun sampai mencapai titik terendah.\n\nDelapan ratus tahun kemudian, Xie Lian telah naik sekali lagi, tetapi kali ini ia tidak memiliki pengikut atau dupa yang terbakar dalam namanya. Suatu hari, dalam perjalanan kembali dari mengumpulkan sampah, ia bertemu seorang pemuda misterius dan membawanya pulang. Namun pemuda khusus ini, ternyata adalah Hua Cheng, Raja Iblis yang terkenal di tiga alam yang dapat mengubah jenis kelamin dan penampilannya dengan cepat.",
+        "pl": "Osiemset lat temu czystokrwisty i szlachetny Książę Koronny, Xie Lian, był wysoce poważanym dzieckiem Niebios z nieograniczonymi możliwościami. Jednak kto by się spodziewał, że po wzniesieniu się do Niebios, osiągnięciu nieśmiertelności i zostaniu Bogiem Wojny, którego czciły tysiące, jego życie całkiem się rozpadnie. Został wygnany, aż osiągnął dno.\nOsiemset lat później Xie Lian znowu wzniósł się do Niebios, ale tym razem nie miał ani popleczników, ani nikt nie palił w jego imieniu kadzidła. Pewnego dnia, wracając z kolejnego dnia spędzonego na zbieraniu złomu, spotkał tajemniczego młodzieńca i zabrał go do domu. Ten okazał się być Hua Chengiem, Królem Demonów cieszącym się złą opinią we wszystkich trzech wymiarach."
+      },
+      "cover": "https://uploads.mangadex.org/covers/322f11ba-7a9d-4a57-83f5-924b8f6319d6/03dc231d-6349-4cd1-9eeb-2ce99654496c.png",
+      "people": [
+        {
+          "name": "Mo Fei (墨妃)",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Mo Xiang Tong Xiu",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "White Dream Society (白梦社)",
+          "roles": [
+            "art"
+          ]
+        },
+        {
+          "name": "STARember",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "historical"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "theme",
+          "name": "demons"
+        },
+        {
+          "kind": "theme",
+          "name": "ghosts"
+        },
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "boys' love"
+        },
+        {
+          "kind": "theme",
+          "name": "martial arts"
+        },
+        {
+          "kind": "genre",
+          "name": "wuxia"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        },
+        {
+          "kind": "demographic",
+          "name": "shoujo"
+        }
+      ],
+      "category": "manhua",
+      "rating": "safe",
+      "status": "hiatus",
+      "years": {
+        "start": 2019
+      },
+      "original": "zh-Hans",
+      "languages": [
+        "pl",
+        "id",
+        "en",
+        "pt-BR",
+        "fr",
+        "uk",
+        "tr"
+      ],
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "112275",
+          "url": "https://anilist.co/manga/112275"
+        },
+        {
+          "site": "Kitsu",
+          "id": "56506",
+          "url": "https://kitsu.app/manga/56506"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "lzjwjkf",
+          "url": "https://www.mangaupdates.com/series/lzjwjkf"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "140765",
+          "url": "https://myanimelist.net/manga/140765"
+        },
+        {
+          "site": "Original",
+          "url": "https://manga.bilibili.com/detail/mc26769"
+        }
+      ],
+      "related": [
+        {
+          "ref": "6702b8fd-2b11-466c-9fd7-1d96361b874d",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "df3f7834-a65b-4d2c-9388-045c9ec03a35",
+      "title": {
+        "en": "Lord of Mysteries (Remake)",
+        "pt-BR": "Lorde dos Mistérios",
+        "zh-Hans": "诡秘之主",
+        "uk": "Володар Таємниць",
+        "vi": "Quỷ Bí Chi Chủ"
+      },
+      "altTitles": [
+        {
+          "lang": "en",
+          "text": "LOTM"
+        },
+        {
+          "lang": "pt-BR",
+          "text": "Senhor dos Mistérios"
+        },
+        {
+          "lang": "zh-Hans",
+          "text": "诡秘之主（试读版）"
+        },
+        {
+          "lang": "en",
+          "text": "Lord of the Mysteries"
+        }
+      ],
+      "description": {
+        "en": "With the rising tide of steam power and machinery, who can come close to being a Beyonder? Shrouded in the fog of history and darkness, who or what is the lurking evil that murmurs into our ears?\n\nWaking up to be faced with a string of mysteries, Zhou Mingrui finds himself reincarnated as Klein Moretti in an alternate Victorian era world where he sees a world filled with machinery, cannons, dreadnoughts, airships, difference machines, as well as Potions, Divination, Hexes, Tarot Cards, Sealed Artifacts…\n\nThe Light continues to shine but mystery has never gone far. Follow Klein as he finds himself entangled with the Churches of the world—both orthodox and unorthodox—while he slowly develops newfound powers thanks to the Beyonder potions.\n\nLike the corresponding tarot card, The Fool, which is numbered 0—a number of unlimited potential—this is the legend of \"The Fool.\"\n\nUpdated Monthly: 1st & 15th",
+        "uk": "Джов Мінжвей перемістився в тіло Клайна Моретті, який наклав на себе руки після прочитання записника родини Антігон. Джов Мінжвей провів ще один ритуал, щоб повернутися на Землю, але випадково потрапив у таємничий простір сірого туману, ненавмисно затягнувши туди свідомість Одрі Холл та Альґера Вілсона. Щоб отримати перевагу в розмові, він видав себе за містера \"Блазня\". Так і почалась його пригода.",
+        "pt-BR": "Zhou Mingrui possuía e renasceu como Klein Moretti, que cometeu suicídio por causa do objeto selado 'Notas da Família Antigonus'. Para retornar à Terra, Zhou Mingrui realizou novamente a 'cerimônia de transferência', mas acidentalmente entrou em um misterioso espaço de névoa cinza, durante o qual, sem querer, puxou as consciências de Audrey Hall e Alger Wilson para o espaço da névoa cinza. Para assumir o controle da conversa, ele se disfarçou como uma existência oculta em recuperação, chamando a si mesmo de 'Sr. Tolo' e iniciou uma magnífica lenda de se tornar um deus."
+      },
+      "cover": "https://uploads.mangadex.org/covers/df3f7834-a65b-4d2c-9388-045c9ec03a35/49743351-e83c-4312-987c-8d2d37613330.jpg",
+      "people": [
+        {
+          "name": "Cuttlefish That Loves Diving (爱潜水的乌贼)",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "sevenballoon",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "historical"
+        },
+        {
+          "kind": "genre",
+          "name": "action"
+        },
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "isekai"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "format",
+          "name": "web comic"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "original": "zh-Hans",
+      "languages": [
+        "fr",
+        "pl",
+        "en",
+        "pt-BR",
+        "uk",
+        "vi",
+        "hu"
+      ],
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "Anime-Planet",
+          "id": "lord-of-the-mysteries-2025",
+          "url": "https://www.anime-planet.com/manga/lord-of-the-mysteries-2025"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "l03p3lm",
+          "url": "https://www.mangaupdates.com/series/l03p3lm"
+        },
+        {
+          "site": "Novel Updates",
+          "id": "lord-of-the-mysteries",
+          "url": "https://www.novelupdates.com/series/lord-of-the-mysteries"
+        },
+        {
+          "site": "Original",
+          "url": "https://m.ac.qq.com/comic/index/id/656247"
+        },
+        {
+          "site": "Official English",
+          "url": "https://www.webnovel.com/comic/lord-of-mysteries_32535186308512101"
+        }
+      ],
+      "related": [
+        {
+          "ref": "4452195d-58ab-4b76-85d5-297add0e9b06",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "48863213-086b-4dfb-8103-8e279b8e5f5d",
+      "title": {
+        "ja-Latn": "Watashi wo Tabetai, Hitodenashi",
+        "ja": "私を喰べたい、ひとでなし",
+        "en": "This Monster Wants to Eat Me",
+        "zh-Hans": "想吃掉我的非人少女",
+        "zh-Hant": "想吃掉我的非人少女",
+        "pt-BR": "Este Monstro Quer me Devorar",
+        "ru": "Монстр, что хочет съесть меня",
+        "vi": "Một con quái vật muốn ăn thịt tôi",
+        "es-419": "Este monstruo quiere comerme"
+      },
+      "altTitles": [
+        {
+          "lang": "zh-Hans",
+          "text": "對我垂涎欲滴的非人少女"
+        },
+        {
+          "lang": "vi",
+          "text": "Có thứ muốn ăn thịt tôi"
+        }
+      ],
+      "description": {
+        "en": "High school girl Hinako is living a quiet life in a seaside town, but she feels somewhat detached from her friends during the summer months when she is reminded of when her family died years ago. One day, she meets Shiori, a mysterious girl who reminds her of the ocean, especially when it comes to her translucent blue eyes, but Shiori soon reveals that she is actually a mermaid who has been looking for Hinako for a long time.",
+        "ja": "ひととひとでなし、この邂逅がもたらすのは破滅か、それとも――。「私は君を喰べに来ました。」突然現れた人魚の少女・汐莉は海辺の街に独り暮らす女子高生・比名子の手を取りそう優しく語りかける。妖怪を惹きつける特別に美味しい血肉を持つ比名子を求め現れた彼女は、成熟し、最高の状態を迎えるまで比名子を守り、そして、すべてを喰らい尽くす。遠からぬ未来の理不尽な死を突き付けられ、比名子の胸に渦巻く想いは――。「このひとなら私を――…」",
+        "ru": "Старшеклассница Хинако живет обычной жизнью в городке на морском побережье. Однажды она встречает Шиори, загадочную девушку с глазами цвета океана, но вскоре оказывается, что Шиори — на самом деле русалка, которая наблюдала за Хинако уже долгое время.",
+        "pt-BR": "“Vim te devorar.”\n\nÉ o que sussurra docemente a sereia Shiori, de olhos tão azuis quanto o oceano, ao emergir do mar e tomar a mão da estudante do ensino médio Hinako.\n\nHinako vive sozinha em uma cidade à beira-mar, presa às lembranças de um passado que se afoga dentro dela — um sofrimento que a faz desejar desaparecer junto com o mar.\n\nSeu corpo, no entanto, guarda um sabor irresistível para as criaturas das profundezas.\n\nPara que Hinako alcance sua forma mais “perfeita”, Shiori decide protegê-la... tudo para que, um dia, possa devorar cada parte dela.\n\nMas conforme esse destino inevitável se aproxima, o que será dos sentimentos que nascem dentro de Hinako?"
+      },
+      "cover": "https://uploads.mangadex.org/covers/48863213-086b-4dfb-8103-8e279b8e5f5d/ed2407d3-877c-4278-9245-393665d956a7.jpg",
+      "people": [
+        {
+          "name": "Naekawa Sai",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "format",
+          "name": "award winning"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "romance"
+        },
+        {
+          "kind": "genre",
+          "name": "girls' love"
+        },
+        {
+          "kind": "tag",
+          "name": "gore"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "genre",
+          "name": "horror"
+        },
+        {
+          "kind": "theme",
+          "name": "monster girls"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2020
+      },
+      "original": "ja",
+      "languages": [
+        "en",
+        "vi",
+        "fr",
+        "es-419",
+        "pt-BR",
+        "id",
+        "ru"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "123777",
+          "url": "https://anilist.co/manga/123777"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "watashi-wo-tabetai-hitodenashi",
+          "url": "https://www.anime-planet.com/manga/watashi-wo-tabetai-hitodenashi"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/288898",
+          "url": "https://bookwalker.jp/series/288898"
+        },
+        {
+          "site": "Kitsu",
+          "id": "60098",
+          "url": "https://kitsu.app/manga/60098"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "xkd1byl",
+          "url": "https://www.mangaupdates.com/series/xkd1byl"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B0HMPC4Y9S"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2615692"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/626495"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "129656",
+          "url": "https://myanimelist.net/manga/129656"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/detail/KC_003258_S"
+        },
+        {
+          "site": "Official English",
+          "url": "https://yenpress.com/series/this-monster-wants-to-eat-me"
+        }
+      ],
+      "related": [
+        {
+          "ref": "a892b499-5f92-481e-a9ac-a79272f85cd3",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "6670ee28-f26d-4b61-b49c-d71149cd5a6e",
+      "title": {
+        "ja-Latn": "Mieruko-chan",
+        "ja": "見える子ちゃん",
+        "en": "Mieruko-chan",
+        "ko": "보이는 여고생",
+        "zh-Hans": "看得见的女孩",
+        "zh-Hant": "陰陽眼見子",
+        "ar": "مييروكو تشان",
+        "fr": "Mieruko-chan : Slice of Horror",
+        "de": "Mieruko-chan - Die Geister, die mich riefen",
+        "ne": "मिएरुको-चान",
+        "ru": "Девочка, которая видит это",
+        "th": "มิเอรุโกะจัง ใครว่าหนูเห็นผี",
+        "uk": "Дівчина, що бачить це"
+      },
+      "description": {
+        "en": "All of a sudden, Miko is able to see grotesque monsters all around her; but no one else can. Rather than trying to run away or face them, she instead musters all of her courage and... ignores them. Join in on her day-to-day life as she keeps up her best poker face despite the supernatural goings-on.\n\nAlt Official Raw: niconico Manga",
+        "fr": "Officially Published:\n- In French by Ototo Manga",
+        "ja": "ある日突然、普通の人には見えない異形な存在が見えるようになってしまった「みこ」。彼女は彼らから逃げるでもなく、立ち向かうでもなく…精一杯シカトしつづける事に。",
+        "ru": "Мико — старшеклассница, проклятая шестым чувством; у нее есть способность видеть призраков- Она пытается жить обычной жизнью, но трудно, когда призраки продолжают преследовать ее- Она также может видеть души людей, и она понимает, что люди — настоящие монстры.В один «прекрасный» день старшеклассница внезапно начала видеть призраков! Она не может от этого избавиться, но изо всех сил старается вести себя так, будто вообще их не видит. История девушки с шестым чувством начинается!",
+        "uk": "В один “прекрасний” день старшокласниця раптово почала бачити привидів! Вона не може від цього позбутися, але з усіх сил намагається поводитися так, ніби взагалі їх не бачить."
+      },
+      "cover": "https://uploads.mangadex.org/covers/6670ee28-f26d-4b61-b49c-d71149cd5a6e/3efd58ff-2ad3-4cc1-9ac7-a5d5bbdc4389.jpg",
+      "people": [
+        {
+          "name": "Izumi Tomoki",
+          "roles": [
+            "story",
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "thriller"
+        },
+        {
+          "kind": "theme",
+          "name": "monsters"
+        },
+        {
+          "kind": "genre",
+          "name": "psychological"
+        },
+        {
+          "kind": "theme",
+          "name": "ghosts"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "drama"
+        },
+        {
+          "kind": "theme",
+          "name": "school life"
+        },
+        {
+          "kind": "genre",
+          "name": "horror"
+        },
+        {
+          "kind": "genre",
+          "name": "slice of life"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "genre",
+          "name": "tragedy"
+        },
+        {
+          "kind": "demographic",
+          "name": "seinen"
+        }
+      ],
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2018
+      },
+      "original": "ja",
+      "languages": [
+        "ru",
+        "hu",
+        "en",
+        "id",
+        "es-419",
+        "tr",
+        "uk",
+        "pt-BR",
+        "ar",
+        "it",
+        "fr"
+      ],
+      "links": [
+        {
+          "site": "AniList",
+          "id": "105097",
+          "url": "https://anilist.co/manga/105097"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "mieruko-chan",
+          "url": "https://www.anime-planet.com/manga/mieruko-chan"
+        },
+        {
+          "site": "BookWalker",
+          "id": "series/200720",
+          "url": "https://bookwalker.jp/series/200720"
+        },
+        {
+          "site": "Kitsu",
+          "id": "54156",
+          "url": "https://kitsu.app/manga/54156"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "400bgix",
+          "url": "https://www.mangaupdates.com/series/400bgix"
+        },
+        {
+          "site": "Amazon",
+          "url": "https://www.amazon.co.jp/dp/B081ZGR3VN"
+        },
+        {
+          "site": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/NEOBK-2339214"
+        },
+        {
+          "site": "eBookJapan",
+          "url": "https://ebookjapan.yahoo.co.jp/books/539407/"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "116790",
+          "url": "https://myanimelist.net/manga/116790"
+        },
+        {
+          "site": "Original",
+          "url": "https://comic-walker.com/detail/KC_003960_S"
+        },
+        {
+          "site": "Official English",
+          "url": "https://yenpress.com/series/mieruko-chan"
+        }
+      ],
+      "related": [
+        {
+          "ref": "42950e4b-db4e-4a52-a261-26bc2117f78f",
+          "relation": "other"
+        },
+        {
+          "ref": "80d82c48-4895-43b3-b28f-5ed2b0362067",
+          "relation": "other"
+        },
+        {
+          "ref": "94084da7-bbc3-4549-a21c-9305016d1295",
+          "relation": "other"
+        },
+        {
+          "ref": "c8888fcc-de86-4af5-aec8-0c1a71223495",
+          "relation": "other"
+        },
+        {
+          "ref": "db35d742-8540-4f2f-bc6b-29623c6bbb61",
+          "relation": "other"
+        },
+        {
+          "ref": "e1a8bdd1-eea2-47cd-927e-0f7654c64c7c",
+          "relation": "other"
+        }
+      ]
+    },
+    {
+      "ref": "6e52262f-bcd5-49c4-b93a-f4652d189844",
+      "title": {
+        "zh-Latn": "Módào Zǔshī",
+        "en": "The Founder Of Diabolism",
+        "zh-Hans": "魔道祖师",
+        "pt-BR": "Mo Dao Zu Shi - O Fundador da Cultivação Demoníaca",
+        "es-419": "El Gran Maestro del Cultivo Demoniaco"
+      },
+      "altTitles": [
+        {
+          "lang": "zh-Latn",
+          "text": "Grandmaster of Demonic Cultivation"
+        },
+        {
+          "lang": "en",
+          "text": "The Grandmaster of Demonic Cultivation"
+        }
+      ],
+      "description": {
+        "en": "As the grandmaster who founded the Demonic Sect, Wei WuXian roamed the world in his wanton ways, hated by millions for the chaos he created. In the end, he was back-stabbed by his dearest junior brother and killed by powerful clans that combined to overpower him. He incarnates into the body of a lunatic who was abandoned by his clan and is later, unwillingly, taken away by a famous cultivator among the clans—Lan WangJi, his archenemy.\n\nThis marks the start of a thrilling yet hilarious journey of attacking monsters, solving mysteries, and raising children. From the mutual flirtation along the way, Wei WuXian slowly realizes that Lan WangJi, a seemingly haughty and indifferent poker-face, holds more feelings for Wei WuXian than he is letting on.",
+        "pl": "Wei Wuxian, założyciel demonicznej sekty, przemierzał świat w swój rozpustny sposób, znienawidzony przez miliony za chaos, który wywołał. Ostatecznie został zdradzony przez swojego najdroższego shidi i zamordowany przez potężne klany, które złączyły siły, by go pokonać. Po kilkunastu latach ocknął się w ciele szaleńca, który został porzucony przez rodzinę. Niedługo później siłą zostaje przygarnięty przez Lan Wangji, jego arcywroga. Tak rozpoczyna się trzymająca w napięciu i wywołująca śmiech wędrówka złożona z pokonywania potworów i rozwiązywania tajemnic. I kto im zabroni trochę poflirtować po drodze?\n\nTłumaczenie powieści"
+      },
+      "cover": "https://uploads.mangadex.org/covers/6e52262f-bcd5-49c4-b93a-f4652d189844/a12ee1bb-f633-4250-a714-372df26f0780.jpg",
+      "people": [
+        {
+          "name": "Mo Xiang Tong Xiu",
+          "roles": [
+            "story"
+          ]
+        },
+        {
+          "name": "Luo Di Cheng Qiu",
+          "roles": [
+            "art"
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "kind": "genre",
+          "name": "historical"
+        },
+        {
+          "kind": "format",
+          "name": "long strip"
+        },
+        {
+          "kind": "genre",
+          "name": "comedy"
+        },
+        {
+          "kind": "genre",
+          "name": "boys' love"
+        },
+        {
+          "kind": "theme",
+          "name": "martial arts"
+        },
+        {
+          "kind": "genre",
+          "name": "adventure"
+        },
+        {
+          "kind": "genre",
+          "name": "wuxia"
+        },
+        {
+          "kind": "genre",
+          "name": "horror"
+        },
+        {
+          "kind": "genre",
+          "name": "fantasy"
+        },
+        {
+          "kind": "theme",
+          "name": "supernatural"
+        },
+        {
+          "kind": "genre",
+          "name": "mystery"
+        },
+        {
+          "kind": "format",
+          "name": "adaptation"
+        },
+        {
+          "kind": "format",
+          "name": "full color"
+        }
+      ],
+      "category": "manhua",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2017
+      },
+      "original": "zh-Hans",
+      "languages": [
+        "en",
+        "es-419",
+        "fr",
+        "pl",
+        "pt-BR",
+        "uk",
+        "es",
+        "id",
+        "tr",
+        "it",
+        "ar",
+        "hu"
+      ],
+      "direction": "vertical",
+      "links": [
+        {
+          "site": "AniList",
+          "id": "101563",
+          "url": "https://anilist.co/manga/101563"
+        },
+        {
+          "site": "Anime-Planet",
+          "id": "the-master-of-diabolism",
+          "url": "https://www.anime-planet.com/manga/the-master-of-diabolism"
+        },
+        {
+          "site": "Kitsu",
+          "id": "40740",
+          "url": "https://kitsu.app/manga/40740"
+        },
+        {
+          "site": "MangaUpdates",
+          "id": "fscyz8q",
+          "url": "https://www.mangaupdates.com/series/fscyz8q"
+        },
+        {
+          "site": "MyAnimeList",
+          "id": "137200",
+          "url": "https://myanimelist.net/manga/137200"
+        },
+        {
+          "site": "Original",
+          "url": "https://www.kuaikanmanhua.com/web/topic/1749/"
+        },
+        {
+          "site": "Official English",
+          "url": "https://sevenseasentertainment.com/series/grandmaster-of-demonic-cultivation-mo-dao-zu-shi-the-comic-manhua"
+        }
+      ],
+      "related": [
+        {
+          "ref": "29aa68fc-7ee3-4b04-80fb-d2fe7c433fcb",
+          "relation": "other"
+        },
+        {
+          "ref": "c7a41332-2795-4525-946b-955575a1b93a",
+          "relation": "other"
+        },
+        {
+          "ref": "ed87afe2-9350-422f-9af1-53a998e3b5a7",
           "relation": "other"
         }
       ]

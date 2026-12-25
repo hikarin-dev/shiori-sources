@@ -3,8 +3,9 @@
 // chapter list, and a chapter's page with its pictures' addresses. The site shows Cloudflare's check first, which a real
 // page of a browser passes by itself (the manifest's `site` page).
 import {
-  absolute, all, attr, chapterNumber, compact, count, defineSource, fail, filled, first, keptPage, mergePeople, parse, people, plain, seconds, status as statusOf, tag, text,
-  type Category, type Chapter, type Derived, type How, type Item, type Json, type Part,
+  absolute, all, attr, chapterNumber, compact, count, defineSource, fail, filled, first, keptPage, listIn, mergePeople,
+  parse, people, plain, seconds, status as statusOf, tag, tagsIn, text, type Category, type Chapter, type Derived,
+  type How, type Item, type Json, type Part,
 } from '../../lib/index.ts';
 
 const HOME = 'https://www.toongod.org';
@@ -185,20 +186,19 @@ export default defineSource((h) => {
 
   /** One part of the site's search page: the words, the filters, tags and people chosen, and an order. */
   const browse = async (query: string, how: How | undefined, order: string | undefined, next: Json): Promise<Part<Item>> => {
-    const n = typeof next === 'number' ? next : 1, { filters = {}, tags = [], people: asked = [] } = how ?? {};
-    const chosen = (id: string): string[] => (Array.isArray(filters[id]) ? filters[id] as Json[] : []).map(String);
-    const genres = new Set([...chosen('genre'), ...tags.map((t) => slugged(t.name))]);
+    const n = typeof next === 'number' ? next : 1, { filters = {}, tags = [], people: asked = [] } = how ?? {}, chosen = tagsIn(how);
+    const genres = new Set([...chosen.in, ...tags.map((t) => slugged(t.name))]);
     // A tag the site doesn't filter by finds nothing.
     if ([...genres].some((g) => !GENRES.has(g))) return { items: [], next: null };
     const q = new URLSearchParams({ s: text(query) ?? '', post_type: 'wp-manga' });
     for (const g of genres) q.append('genre[]', g);
     // (Every one of them, not any.)
-    const any = filters.any === true, year = str(filters.year);
+    const any = chosen.match === 'any', year = filters.year;
     if (genres.size > 1 && !any) q.set('op', '1');
     for (const { name, role } of asked) q.set(role === 'art' ? 'artist' : 'author', name);
-    if (year) q.set('release', year);
+    if (year) q.set('release', String(year));
     if (filters.rating === 'none') q.set('adult', '0'); else if (filters.rating === 'only') q.set('adult', '1');
-    for (const s of chosen('status')) if (STATUSES[s]) q.append('status[]', STATUSES[s]);
+    for (const s of listIn(how, 'status')) if (STATUSES[s]) q.append('status[]', STATUSES[s]);
     const by = ORDERS[how?.sort ?? order ?? ''];
     if (by) q.set('m_orderby', by);
     const { doc } = await page(`${HOME}/${n > 1 ? `page/${n}/` : ''}?${q}`);
@@ -210,7 +210,7 @@ export default defineSource((h) => {
     const holds: ((item: Item) => boolean)[] = [
       ...(genres.size ? [(item: Item) => (any ? [...genres].some((g) => has(item, g)) : [...genres].every((g) => has(item, g)))] : []),
       ...asked.map(({ name }) => (item: Item) => !!item.people?.some((p) => p.name.toLowerCase().includes(name.trim().toLowerCase()))),
-      ...(year ? [(item: Item) => String(item.years?.start) === year] : []),
+      ...(year ? [(item: Item) => item.years?.start === year] : []),
     ];
     const items = cards.map(cardOf).filter((c): c is Item => c !== undefined && (holds.length < 2 || holds.every((fits) => fits(c))));
     return { items, next: cards.length && first(doc, 'a.nextpostslink') ? n + 1 : null };

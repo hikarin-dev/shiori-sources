@@ -5,7 +5,9 @@
     null,
     {
       "filters": {
-        "pages-most": "60",
+        "pages": {
+          "to": 60
+        },
         "only": [
           "torrent"
         ]

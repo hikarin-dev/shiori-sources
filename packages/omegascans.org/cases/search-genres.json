@@ -5,10 +5,12 @@
     null,
     {
       "filters": {
-        "genre": [
-          "campus",
-          "drama"
-        ]
+        "tags": {
+          "in": [
+            "campus",
+            "drama"
+          ]
+        }
       },
       "sort": "latest"
     }

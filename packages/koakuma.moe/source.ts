@@ -5,8 +5,9 @@
 // a gallery opened and its pages' thumbnails are its own page's (`/g/{id}`), and its pictures' addresses the reader's
 // (`/g/{id}/read/1`).
 import {
-  absolute, all, attr, category, compact, count, defineSource, fail, first, keptPage, languageCode, namespaced, parse, people, plain, seconds, text,
-  type Derived, type How, type Item, type Json, type Page, type Part, type Rating, type Read, type Relation, type Tag, type TagKind,
+  absolute, all, attr, category, compact, count, daysIn, defineSource, fail, first, keptPage, languageCode, listIn,
+  namespaced, parse, people, plain, rangeIn, seconds, text, type Derived, type How, type Item, type Json, type Page,
+  type Part, type Rating, type Read, type Relation, type Tag, type TagKind,
 } from '../../lib/index.ts';
 
 const HOME = 'https://koakuma.moe';
@@ -175,8 +176,7 @@ function besideOf(doc: Document, ref: string, versions: string[]): Obj[] {
   return out;
 }
 
-// The least pages and the least rating, by the filters' options.
-const LEAST_PAGES: Record<string, number> = { 'min-20': 20, 'min-50': 50, 'min-100': 100, 'min-200': 200 };
+// The least rating, by the filter's options.
 const LEAST_STARS: Record<string, number> = { two: 2, three: 3, four: 4, five: 5 };
 
 /**
@@ -188,17 +188,15 @@ function wordsOf(query: string, how?: How): string {
   const terms = [text(query) ?? ''];
   for (const t of how?.tags ?? []) { const space = SEARCHED[t.kind], name = text(t.name); if (space && name) terms.push(quoted(space, name)); }
   for (const p of how?.people ?? []) { const name = text(p.name); if (p.role === 'art' && name) terms.push(quoted('artist', name)); }
-  const out = how?.filters?.exclude;
-  for (const one of typeof out === 'string' ? out.split(',') : []) {
+  for (const one of listIn(how, 'exclude')) {
     const [, space, name] = /^\s*-*(?:([a-z]+):)?(.*?)\s*$/.exec(one)!;
     if (name) terms.push(space ? `-${quoted(space, name)}` : `-"${name.replace(/"/g, '')}"`);
   }
-  const { pages, stars, after, before, favourites, ...typed } = how?.filters ?? {};
-  const day = (value: unknown) => /^\s*(\d{4}-\d{2}-\d{2})\s*$/.exec(String(value))?.[1], most = whole(typed['pages-most']), liked = whole(favourites);
-  if (day(after)) terms.push(`uploaded:>=${day(after)}`);
-  if (day(before)) terms.push(`uploaded:<=${day(before)}`);
-  if (LEAST_PAGES[String(pages)]) terms.push(`pages:>=${LEAST_PAGES[String(pages)]}`);
-  if (most) terms.push(`pages:<=${most}`);
+  const { stars, favourites: liked } = how?.filters ?? {}, posted = daysIn(how, 'posted'), pages = rangeIn(how, 'pages');
+  if (posted.from) terms.push(`uploaded:>=${posted.from}`);
+  if (posted.to) terms.push(`uploaded:<=${posted.to}`);
+  if (pages.from) terms.push(`pages:>=${pages.from}`);
+  if (pages.to) terms.push(`pages:<=${pages.to}`);
   if (LEAST_STARS[String(stars)]) terms.push(`rating:>=${LEAST_STARS[String(stars)]}`);
   if (liked) terms.push(`favorites:>=${liked}`);
   return terms.filter(Boolean).join(' ');
@@ -207,17 +205,16 @@ function wordsOf(query: string, how?: How): string {
 const refOf = (ref: string) => (/^\d+$/.test(ref) ? ref : fail('not-found', 'a gallery\'s ref is its number'));
 
 export default defineSource((h) => {
-  const chosen = (how: How | undefined, id: string): string[] => { const v = how?.filters?.[id]; return Array.isArray(v) ? v.map(String) : []; };
   const bitsOf = (ids: string[], bits: Record<string, number>) => ids.reduce((sum, id) => sum | (bits[id] ?? 0), 0);
   // (`none`: a gallery with no text, which has a code of its own there.)
-  const languagesOf = (how?: How) => [...(how?.language ? [how.language] : []), ...chosen(how, 'language').map((l) => (l === 'none' ? 'zxx' : l))].join(',');
+  const languagesOf = (how?: How) => [...(how?.language ? [how.language] : []), ...listIn(how, 'language').map((l) => (l === 'none' ? 'zxx' : l))].join(',');
   const partOf = (next: Json) => (typeof next === 'number' && Number.isInteger(next) && next > 1 ? next : 1);
 
   /** One part of a list: the API's galleries. */
   const galleries = async (params: Record<string, string>, next: Json, how?: How): Promise<Part<Item>> => {
     const page = partOf(next), url = new URL(API);
     for (const [name, value] of Object.entries(params)) url.searchParams.set(name, value);
-    const cat = bitsOf(chosen(how, 'category'), BITS), part = bitsOf(chosen(how, 'collection'), COLLECTIONS), lang = languagesOf(how);
+    const cat = bitsOf(listIn(how, 'category'), BITS), part = bitsOf(listIn(how, 'collection'), COLLECTIONS), lang = languagesOf(how);
     if (cat) url.searchParams.set('filter[cat]', String(cat));
     if (part) url.searchParams.set('filter[part]', String(part));
     if (lang) url.searchParams.set('filter[lang]', lang);
@@ -231,15 +228,15 @@ export default defineSource((h) => {
   /** One part of a search: the site's own search page, asked as its form asks. */
   const found = async (query: string, next: Json, how?: How): Promise<Part<Item>> => {
     const page = partOf(next), url = new URL(`${HOME}/browse`), words = wordsOf(query, how);
-    const cat = bitsOf(chosen(how, 'category'), BITS), part = bitsOf(chosen(how, 'collection'), COLLECTIONS), lang = languagesOf(how);
+    const cat = bitsOf(listIn(how, 'category'), BITS), part = bitsOf(listIn(how, 'collection'), COLLECTIONS), lang = languagesOf(how);
     url.searchParams.set('q', words);
     // (With no words nothing matches better than another: the site's own order is the newest.)
     url.searchParams.set('sort', ORDERS[how?.sort === 'relevance' && !words ? 'latest' : how?.sort ?? (words ? 'relevance' : 'latest')] ?? 'newest');
     if (cat) url.searchParams.set('cat', String(cat));
     if (part) url.searchParams.set('part', String(part));
     if (lang) url.searchParams.set('lang', lang);
-    for (const id of chosen(how, 'only')) if (ONLY[id]) url.searchParams.append('only', ONLY[id]);
-    for (const id of chosen(how, 'hide')) url.searchParams.append('hide', id);
+    for (const id of listIn(how, 'only')) if (ONLY[id]) url.searchParams.append('only', ONLY[id]);
+    for (const id of listIn(how, 'hide')) url.searchParams.append('hide', id);
     if (page > 1) url.searchParams.set('page', String(page));
     const doc = parse((await h.fetch(url.href)).text ?? ''), cards = all(doc, 'article[data-gallery-card]');
     // (Its page for nothing found has its search still, and no gallery.)

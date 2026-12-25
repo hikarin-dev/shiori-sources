@@ -27,10 +27,10 @@
     "lang (one)": "languages",
     "favorites:": "favourites",
     "rating:": "stars",
-    "uploaded:>=": "after",
-    "uploaded:<=": "before",
+    "uploaded:>=": "posted",
+    "uploaded:<=": "posted",
     "pages:>=": "pages",
-    "pages:<=": "pages-most"
+    "pages:<=": "pages"
   },
   "lists": {
     "popular": "the API ranks its windows of popularity itself and takes no words with them, and the search page has no such order",
@@ -128,8 +128,8 @@
     "pages:": "pages",
     "favorites:": "favourites",
     "rating:": "stars",
-    "uploaded:>": "after",
-    "uploaded:<": "before"
+    "uploaded:>": "posted",
+    "uploaded:<": "posted"
   },
   "reader": {
     "Paged": "reader",

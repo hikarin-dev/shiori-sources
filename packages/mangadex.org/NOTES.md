@@ -76,7 +76,7 @@ source key `mangadex.org`, which is this package's id (S9.1).
 - **Recordings:** the scanlation groups' `contactEmail` is emptied in them; the source doesn't read it.
 - **Links to other sites** (`attributes.links`) are ids or addresses by a key of the API's own. A key whose site isn't known for
   certain (`bl`) is left out. MangaUpdates' older ids are whole numbers, at another address than its newer ones.
-- **Tags** are 77, in four groups, each a filter with its leave-out (`GET /manga/tag` gives their ids).
+- **Tags** are 77, in four groups of one filter, chosen or left out (`GET /manga/tag` gives their ids).
 - **Popular new titles** are the most followed of the titles added in the last month (`createdAtSince`), counted in whole days, so
   that a day's requests are one.
 - **The staff's lists** (Recommended, Self-Published, Seasonal) are public lists of one account of the site's own (`GET /user/{id}/list`,

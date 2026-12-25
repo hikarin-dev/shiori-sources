@@ -33,7 +33,7 @@ Read from this source's recordings (`recordings/toongod.org`).
   chapters it has. So each card's series page is asked for the two (`details: each`; the owner, 2026-12-24); until it comes, the
   count is the number of the newest chapter the card names, whole.
 - **Several genres** are asked together with `op=1`, the site's "having all selected genres": a second genre narrows a list.
-  Its own default is any of them, a filter here (`any`).
+  Its own default is any of them, the tags filter's `match` here.
 - **Genres, a person and a year asked together** give the series that have any of them: the theme joins the three by "or"
   (its `madara_get_search_args`), and its answers show it. Each row says its own, so those that lack one are left out here: a part may hold few series
   or none, and still go on. (Found by a second build of this source, 2026-12-25.)

@@ -2,8 +2,8 @@
 // and its search (`/?q=`), the popular page, a gallery's page (`/view/{id}`) and its reader (`/read/{id}`), whose
 // page list the reader's script carries encoded (decoded here: see `readerList`).
 import {
-  absolute, all, attr, compact, defineSource, fail, filled, first, keptPage, parse, plain, seconds, tag, text,
-  type Derived, type How, type Item, type Json, type Page, type Part, type Read, type Tag, type TagKind,
+  absolute, all, attr, compact, defineSource, fail, filled, first, keptPage, listIn, parse, plain, rangeIn, seconds,
+  tag, text, type Derived, type How, type Item, type Json, type Page, type Part, type Read, type Tag, type TagKind,
 } from '../../lib/index.ts';
 
 const HOME = 'https://hentainexus.com';
@@ -25,8 +25,6 @@ const TAG_ROWS: Record<string, TagKind> = {
 const PREFIXES: Partial<Record<TagKind, string>> = {
   tag: 'tag', group: 'circle', event: 'event', magazine: 'magazine', publisher: 'publisher', parody: 'parody',
 };
-// The least pages a gallery has, by the filter's option.
-const LEAST_PAGES: Record<string, number> = { 'min-20': 20, 'min-50': 50, 'min-100': 100, 'min-200': 200 };
 
 // ── The reader's page list ──
 //
@@ -161,12 +159,11 @@ function termsOf(how?: How): string[] {
     const prefix = p.role === 'art' ? 'artist' : p.role === 'story' ? 'author' : undefined;
     if (prefix && name) terms.push(`${prefix}:${quoted(name)}`);
   }
-  const { pages, exclude, favourites, ...typed } = how?.filters ?? {};
-  if (typeof pages === 'string' && LEAST_PAGES[pages]) terms.push(`pages:>=${LEAST_PAGES[pages]}`);
-  const most = Number.parseInt(String(typed['pages-most']), 10), liked = Number.parseInt(String(favourites), 10);
-  if (most > 0) terms.push(`pages:<=${most}`);
-  if (liked > 0) terms.push(`favorites:>=${liked}`);
-  for (const left of (typeof exclude === 'string' ? exclude.split(',') : []).map((t) => t.trim().replace(/"/g, '')).filter(Boolean)) {
+  const pages = rangeIn(how, 'pages'), liked = how?.filters?.favourites;
+  if (pages.from) terms.push(`pages:>=${pages.from}`);
+  if (pages.to) terms.push(`pages:<=${pages.to}`);
+  if (liked) terms.push(`favorites:>=${liked}`);
+  for (const left of listIn(how, 'exclude').map((t) => t.replace(/"/g, '')).filter(Boolean)) {
     terms.push(`-tag:${quoted(left)}`);
   }
   if (how?.sort === 'popular') terms.push('sort:popular');

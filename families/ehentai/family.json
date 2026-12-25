@@ -1,5 +1,5 @@
 {
-  "spec": "1.0",
+  "spec": "1.2",
   "kind": "works",
   "adult": true,
   "languages": [
@@ -248,20 +248,13 @@
           "id": "misc",
           "name": "Misc"
         }
-      ]
+      ],
+      "columns": 5
     },
     {
       "id": "exclude",
-      "name": "Leave out tags (by commas)",
-      "kind": "text",
-      "on": [
-        "search"
-      ]
-    },
-    {
-      "id": "before",
-      "name": "Posted on or before (YYYY-MM-DD)",
-      "kind": "text",
+      "name": "Leave out tags",
+      "kind": "words",
       "on": [
         "search"
       ]
@@ -269,40 +262,11 @@
     {
       "id": "pages",
       "name": "Pages",
-      "kind": "one",
+      "kind": "range",
       "on": [
         "search"
       ],
-      "options": [
-        {
-          "id": "any",
-          "name": "Any"
-        },
-        {
-          "id": "min-20",
-          "name": "20+"
-        },
-        {
-          "id": "min-50",
-          "name": "50+"
-        },
-        {
-          "id": "min-100",
-          "name": "100+"
-        },
-        {
-          "id": "min-200",
-          "name": "200+"
-        }
-      ]
-    },
-    {
-      "id": "pages-most",
-      "name": "At most pages",
-      "kind": "text",
-      "on": [
-        "search"
-      ]
+      "of": "number"
     },
     {
       "id": "stars",
@@ -332,12 +296,21 @@
           "id": "five",
           "name": "5 stars"
         }
-      ]
+      ],
+      "look": "segments"
     },
     {
       "id": "uploader",
       "name": "Uploader",
       "kind": "text",
+      "on": [
+        "search"
+      ]
+    },
+    {
+      "id": "before",
+      "name": "Posted on or before",
+      "kind": "date",
       "on": [
         "search"
       ]
@@ -358,7 +331,8 @@
           "id": "torrent",
           "name": "With a torrent"
         }
-      ]
+      ],
+      "columns": 2
     },
     {
       "id": "lift",
@@ -380,8 +354,29 @@
           "id": "tags",
           "name": "Tags"
         }
-      ]
+      ],
+      "columns": 3
     }
+  ],
+  "layout": [
+    [
+      "category"
+    ],
+    [
+      "exclude"
+    ],
+    [
+      "pages",
+      "stars"
+    ],
+    [
+      "uploader",
+      "before"
+    ],
+    [
+      "only",
+      "lift"
+    ]
   ],
   "details": "inline",
   "refs": {

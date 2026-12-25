@@ -12,8 +12,8 @@
     "New": "new"
   },
   "filters": {
-    "Genres": "genre",
-    "Genres condition (OR / AND)": "any",
+    "Genres": "tags",
+    "Genres condition (OR / AND)": "tags",
     "Author, Artist": "people",
     "Year of Released": "year",
     "Adult content": "rating",

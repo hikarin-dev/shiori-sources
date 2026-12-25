@@ -7,7 +7,7 @@ import { bootScript, sourceScript } from '../build.ts';
 import { owedLive, signedOutCases, verdicts, waiting, type Evidence, type LiveRecord } from '../checks.ts';
 import { joined, misfit, sameOfAll, untold } from '../fits.ts';
 import type { Chapter, Item, Json, Manifest } from '../host.ts';
-import { choicesFault, FILTER_ORDER, fieldsFault, frontUnproven, listingsFault, owedFields, pageFault, readerFault, tagsFault, togglesFault, uncounted, unproven, wordsFault } from '../offered.ts';
+import { choicesFault, FILTERS, fieldsFault, frontUnproven, listingsFault, owedFields, pageFault, readerFault, tagsFault, kindsFault, layoutFault, partsOf, chosenParts, uncounted, unproven, wordsFault } from '../offered.ts';
 import { reportOf } from '../release.ts';
 import { nameOf, siteValues } from '../store.ts';
 import { withBrowser } from '../replay/run.ts';
@@ -445,31 +445,43 @@ test('S3.4 every order and filter the site offers is had or left out with a reas
   assert.match(says({ ...whole, words: undefined } as Evidence['offered']), /^fail: options\.json has no `words`/);
   // In the library's order, whatever the site's is; one the order doesn't name comes after those it does.
   const filters = { Status: 'status', Genres: 'tags', Colour: 'colour', Type: 'type' };
-  const having = (...ids: string[]) => { e.pkg.manifest = { ...m, filters: ids.map((id) => ({ id, name: id, kind: 'one', options: ['a'] })) } as unknown as Manifest; return says({ ...whole, filters }); };
+  const having = (...ids: string[]) => { e.pkg.manifest = { ...m, filters: ids.map((id) => ({ id, name: id, kind: 'one', options: ['a'] })), layout: ids.map((id) => [id]) } as unknown as Manifest; return says({ ...whole, filters }); };
   assert.match(having('type', 'status', 'colour'), /^untested/);
-  assert.match(having('status', 'type', 'colour'), /aren't in the library's order .*: "status" stands where "type" belongs\. In order: type, status, colour$/);
-  assert.match(having('colour', 'type', 'status'), /"colour" stands where "type" belongs/);
+  assert.match(having('status', 'type', 'colour'), /aren't in the library's order .*: the one of "status" stands where that of "type" belongs\. In order: type, status, colour$/);
+  assert.match(having('colour', 'type', 'status'), /the one of "colour" stands where that of "type" belongs/);
 });
 
 test('S3.4, S3.5 what a search answers is what it was asked for, wherever a card says so', () => {
   const m = { ...manifest, search: { sorts: ['popular'] }, filters: [
-    { id: 'type', name: 'Type', kind: 'many', options: [{ id: 'mh', name: 'Manhwa' }] }, { id: 'genre', name: 'Genres', kind: 'many', options: [{ id: '7', name: 'Slice of Life' }, 'none'] },
-    { id: 'not-genre', name: 'Without genres', kind: 'many', options: ['gore'] }, { id: 'status', name: 'Status', kind: 'one', options: [{ id: 'end', name: 'Completed' }] },
-    { id: 'year', name: 'Year', kind: 'text' }, { id: 'pages', name: 'At least', kind: 'one', options: ['min-50'] }] } as unknown as Manifest;
+    { id: 'type', name: 'Type', kind: 'many', options: [{ id: 'mh', name: 'Manhwa' }] }, { id: 'exclude', name: 'Leave out', kind: 'words' },
+    { id: 'tags', name: 'Tags', kind: 'tags', exclude: true, match: ['all', 'any'], matchOut: ['any', 'all'], groups: [{ id: 'genre', name: 'Genres', options: [{ id: '7', name: 'Slice of Life' }, 'gore', 'none'] }, { id: 'theme', name: 'Themes', options: ['school'] }] },
+    { id: 'status', name: 'Status', kind: 'one', options: [{ id: 'end', name: 'Completed' }] },
+    { id: 'year', name: 'Year', kind: 'number', of: 'year' }, { id: 'pages', name: 'Pages', kind: 'range', of: 'number' }] } as unknown as Manifest;
   const title = (more: object) => ({ ref: 'a', title: 'A', tags: [{ kind: 'genre', name: 'slice of life' }], category: 'manhwa', status: 'completed', years: { start: 2023 }, ...more }) as unknown as Item;
-  const every = { type: ['mh'], genre: ['7'], 'not-genre': ['gore'], status: 'end', year: '2023', pages: 'min-50' };
+  const every = { type: ['mh'], tags: { in: ['7'], out: ['gore'] }, status: 'end', year: 2023, pages: { from: 50 } }, tags = (value: object) => ({ filters: { tags: value } }) as never;
   assert.equal(misfit([title({})], { filters: every }, m), null, 'by an option\'s name as by its id; what a card doesn\'t say is no fault');
   assert.match(misfit([title({}), title({ years: { start: 2020 } })], { filters: every }, m)!, /asks for year 2023, and 1 of the 2 titles that say aren't so \("A"\): the site ignores it, or joins/);
-  assert.match(misfit([title({ counts: { pages: 12 } })], { filters: every }, m)!, /asks for pages min-50/);
-  assert.match(misfit([title({ tags: [{ kind: 'genre', name: 'gore' }] })], { filters: { 'not-genre': ['gore'] } }, m)!, /not-genre gore/);
+  assert.match(misfit([title({ counts: { pages: 12 } })], { filters: every }, m)!, /asks for pages from 50/);
+  assert.match(misfit([title({ tags: [{ kind: 'genre', name: 'gore' }] })], tags({ out: ['gore'] }), m)!, /none with any of gore/);
+  // All of those chosen, across the groups, unless any is asked for; and the same of those left out.
+  assert.match(misfit([title({})], tags({ in: ['7', 'school'] }), m)!, /asks for all of 7, school/);
+  assert.equal(misfit([title({})], tags({ in: ['7', 'school'], match: 'any' }), m), null);
+  assert.match(misfit([title({})], tags({ out: ['7', 'school'] }), m)!, /none with any of 7, school/);
+  assert.equal(misfit([title({})], tags({ out: ['7', 'school'], matchOut: 'all' }), m), null);
+  // "Any" is shown by a title that has one and not the other, of two groups; "all" left out, by one that has one of them.
+  const school = title({ tags: [{ kind: 'theme', name: 'school' }] });
+  assert.deepEqual([...untold([title({})], tags({ in: ['7', 'gore'], match: 'any' }), m).keys()], ['tags.match.any'], 'two of one group say nothing of a genre with a theme');
+  assert.deepEqual([...untold([title({}), school], tags({ in: ['7', 'school'], match: 'any' }), m).keys()], []);
+  assert.deepEqual([...untold([title({})], tags({ out: ['gore', 'school'], matchOut: 'all' }), m).keys()], ['tags.matchOut.all']);
+  assert.deepEqual([...untold([school], tags({ out: ['gore', 'school'], matchOut: 'all' }), m).keys()], []);
   assert.match(misfit([title({ language: 'en' })], { language: 'fr' }, m)!, /language fr/);
   const tagged = (kind: string) => [title({ tags: [{ kind, name: 'big hat' }] })];
-  assert.match(misfit(tagged('tag:female'), { filters: { exclude: 'gore, female:big hat' } }, m)!, /exclude gore, female:big hat/);
-  assert.equal(misfit(tagged('tag:male'), { filters: { exclude: 'female:big hat' } }, m), null, 'another namespace is another tag');
+  assert.match(misfit(tagged('tag:female'), { filters: { exclude: ['gore', 'female:big hat'] } }, m)!, /exclude gore, female:big hat/);
+  assert.equal(misfit(tagged('tag:male'), { filters: { exclude: ['female:big hat'] } }, m), null, 'another namespace is another tag');
   assert.match(misfit([title({ people: [{ name: 'Kim', roles: ['art'] }] })], { people: [{ name: 'Lee', role: 'art' }] }, m)!, /person Lee/);
-  assert.equal(misfit([title({})], { filters: { genre: ['none'] } }, m), null);
+  assert.equal(misfit([title({})], tags({ in: ['none'] }), m), null);
   assert.equal(misfit(Array.from({ length: 10 }, (_, i) => title(i ? {} : { status: 'ongoing' })), { filters: every }, m), null, 'a site\'s index runs a little behind');
-  assert.deepEqual(joined(m), ['genre', 'type', 'status', 'year']);
+  assert.deepEqual(joined(m), ['tags.genre', 'type', 'status', 'year']);
   assert.deepEqual(joined({ ...m, filters: [m.filters![0]!] }), [], 'one alone joins nothing');
 });
 
@@ -482,7 +494,7 @@ test('S2.13 what two unlike titles say word for word is the site\'s own', () => 
 });
 
 test('S3.4 a filter is shown by a search that finds something, and those a card shows by one that asks for all of them', async () => {
-  const m = { ...manifest, search: { sorts: ['popular'] }, filters: [{ id: 'status', name: 'Status', kind: 'one', options: ['ongoing'] }, { id: 'year', name: 'Year', kind: 'text' }] } as unknown as Manifest;
+  const m = { ...manifest, search: { sorts: ['popular'] }, filters: [{ id: 'status', name: 'Status', kind: 'one', options: ['ongoing'] }, { id: 'year', name: 'Year', kind: 'number', of: 'year' }], layout: [['status', 'year']] } as unknown as Manifest;
   const e = await evidence([], m);
   const says = (items: object[], filters: object) => {
     const c: Case = { name: 'asked', call: 'search', args: ['', null, { filters } as Json], asks: [], gives: 'x', proves: ['S3.4'] }, run = e.out.ran[0]!;
@@ -494,24 +506,50 @@ test('S3.4 a filter is shown by a search that finds something, and those a card 
   const title = { ref: 'a1', title: 'First', status: 'ongoing', years: { start: 2020 } };
   assert.match(says([], { status: 'ongoing' }), /^untested: every case that chooses the filter "status" finds nothing/);
   assert.match(says([title], { status: 'ongoing' }), /^untested: no case asks for status, year at once/);
-  assert.match(says([title], { status: 'ongoing', year: '2021' }), /^fail: asked: it asks for year 2021/);
-  assert.match(says([title], { status: 'ongoing', year: '2020' }), /^pass/);
+  assert.match(says([title], { status: 'ongoing', year: 2021 }), /^fail: asked: it asks for year 2021/);
+  assert.match(says([title], { status: 'ongoing', year: 2020 }), /^pass/);
 });
 
 test('S3.4 the order of the filters is the one the spec\'s table has', () => {
   const table = readFileSync(join(import.meta.dirname, '../../spec/package.md'), 'utf8').split('| | In this order |')[1]!.split('\n\n')[0]!;
   const rows = table.split('\n').filter((row) => /^\| \d\. /.test(row)).map((row) => row.split('|')[2]!);
-  assert.deepEqual(rows.flatMap((ids) => [...ids.matchAll(/`([^`]+)`/g)].map((m) => m[1])), [...FILTER_ORDER]);
+  assert.deepEqual(rows.flatMap((ids) => [...ids.matchAll(/`([^`]+)`/g)].map((m) => m[1])), Object.keys(FILTERS));
 });
 
-test('S3.4 boxes to tick are options of one filter, never a toggle each', () => {
-  const on = (...ids: string[]) => togglesFault(ids.map((id) => ({ id, name: id, kind: 'toggle' })) as never);
-  assert.match(on('expunged', 'torrent')!, /"expunged", "torrent" are each a `toggle`: boxes to tick are options of one filter/);
-  assert.equal(on('any', 'hot'), null, 'how the genres combine is a question of its own, and one box stands alone');
+test('S3.4 the same question has the same id and the same kind in every source', () => {
+  const of = (...all: [string, string][]) => kindsFault(all.map(([id, kind]) => ({ id, name: id, kind })) as never);
+  assert.match(of(['expunged', 'toggle'], ['torrent', 'toggle'])!, /"expunged", "torrent" are each a `toggle`: boxes to tick are options of one filter/);
+  assert.equal(of(['hot', 'toggle'], ['pages', 'range'], ['colour', 'one']), null, 'one box stands alone; a filter the table has no name for is of any kind');
+  assert.match(of(['pages', 'text'])!, /"pages" is of the kind "text", and is "range" or "number" in every source/);
+  assert.match(of(['pages-most', 'number'])!, /"pages-most" is an end of the range `pages`/);
+  assert.match(of(['not-genre', 'many'])!, /"not-genre" is `exclude: true` of the filter `tags`/);
+  assert.match(of(['genre', 'many'])!, /"genre" is a group of the filter `tags`/);
+  assert.match(of(['any', 'toggle'])!, /`match: \["all", "any"\]`/);
+});
+
+test('S3.4 how the window is laid out is said, and nothing in it is too long to use', () => {
+  const f = (id: string, kind = 'one', n = 3, more = {}) => ({ id, name: id, kind, options: Array.from({ length: n }, (_, i) => `o${i}`), ...more });
+  const of = (filters: object[], layout?: string[][]) => layoutFault({ filters, layout } as never);
+  assert.equal(of([f('type')]), null, 'one filter is a row');
+  assert.match(of([f('type'), f('status')])!, /has no `layout`/);
+  assert.equal(of([f('type'), f('status'), f('hot')], [['type', 'hot'], ['status']]), null, 'the second of a row is whichever goes with the first');
+  assert.match(of([f('type'), f('category', 'many', 45)], [['type'], ['category']])!, /"category" has 45 options: .* `look: "search"`/);
+  assert.equal(of([f('type'), f('category', 'many', 45, { look: 'search' })], [['type', 'category']]), null);
+  const spoken = (...names: string[]) => ({ ...f('language', 'one', 8), options: [...names, 'Czech', 'Danish', 'Thai', 'Greek', 'Dutch'].map((name) => ({ id: name.toLowerCase(), name })) });
+  assert.match(of([spoken('Catalan', 'Cebuano'), f('status')], [['language', 'status']])!, /starts with Catalan/);
+  assert.equal(of([spoken('All', 'Japanese', 'English'), f('status')], [['language', 'status']]), null);
+  assert.match(of([f('category', 'many', 10), f('type')], [['type', 'category']])!, /"category" has too many options to stand beside another/);
+});
+
+test('S3.4 each part of a filter\'s value is shown by a case: a range\'s ends, each group of tags, had and left out, each other way they combine', () => {
+  const pages = { id: 'pages', kind: 'range', of: 'number' } as never;
+  const tags = { id: 'tags', kind: 'tags', exclude: true, match: ['all', 'any'], matchOut: ['any'], groups: [{ id: 'genre', name: 'G', options: ['a'] }, { id: 'theme', name: 'T', options: ['b'] }] } as never;
+  assert.deepEqual([partsOf(pages), partsOf(tags)], [['pages.from', 'pages.to'], ['tags.genre', 'tags.theme', 'tags.not.genre', 'tags.not.theme', 'tags.match.any']]);
+  assert.deepEqual([chosenParts(pages, { to: 3 }), chosenParts(tags, { in: ['b'], out: ['a'], match: 'any' }), chosenParts(tags, undefined)], [['pages.to'], ['tags.theme', 'tags.not.genre', 'tags.match.any'], []]);
 });
 
 test('S3.4 tags are typed only where the site has too many to tick', () => {
-  const m = { ...manifest, filters: [{ id: 'exclude', name: 'Exclude tags', kind: 'text' }] } as Manifest, tags = (count: number) => ({ tags: { count, at: 'https://example.org/tags' } });
+  const m = { ...manifest, filters: [{ id: 'exclude', name: 'Leave out tags', kind: 'words' }] } as Manifest, tags = (count: number) => ({ tags: { count, at: 'https://example.org/tags' } });
   assert.match(tagsFault({}, m)!, /has no `tags`/);
   assert.match(tagsFault(tags(77), m)!, /has 77 tags, few enough to tick/);
   assert.equal(tagsFault(tags(5400), m), null);
@@ -534,7 +572,7 @@ test('S3.1 a list the search has no order for is held against the site\'s own pa
 });
 
 test('S3.4 the choices a site has are counted, each an option or left out by name', () => {
-  const m = { ...manifest, filters: [{ id: 'genre', name: 'Genres', kind: 'many', options: ['drama', 'comedy'] }, { id: 'status', name: 'Status', kind: 'one', options: ['any', 'ongoing'] }, { id: 'pages', name: 'Pages', kind: 'one', options: ['any', 'min-20'] }] } as unknown as Manifest;
+  const m = { ...manifest, filters: [{ id: 'tags', name: 'Genres', kind: 'tags', groups: [{ id: 'genre', name: 'Genres', options: ['drama', 'comedy'] }] }, { id: 'status', name: 'Status', kind: 'one', options: ['any', 'ongoing'] }, { id: 'stars', name: 'Least', kind: 'one', options: ['any', 'two'] }] } as unknown as Manifest;
   const at = 'https://example.org/genres', status = { count: 1, at };
   assert.match(choicesFault({}, m)!, /doesn't say how many the site has of "genre"/);
   assert.match(choicesFault({ choices: { genre: { count: 3, at }, status } }, m)!, /the site has 3 of "genre", and the filter has 2/);
@@ -552,18 +590,18 @@ test('S3.1 a list of the front page is held against the front page itself', () =
 });
 
 test('S3.4 a filter of numbers or days is held against the titles that say them', () => {
-  const m = { ...manifest, filters: [] } as unknown as Manifest;
+  const m = { ...manifest, filters: [{ id: 'posted', kind: 'range', of: 'date' }, { id: 'before', kind: 'date' }, { id: 'pages', kind: 'range', of: 'number' }, { id: 'favourites', kind: 'number' }] } as unknown as Manifest;
   const items = [{ ref: 'a', title: 'A', posted: Date.parse('2025-01-12') / 1000, counts: { pages: 30 }, stats: { favourites: 60 } }] as unknown as Item[];
   const says = (filters: object) => misfit(items, { filters } as never, m);
-  assert.equal(says({ after: '2025-01-10', before: '2025-01-12', 'pages-most': '30', favourites: '50' }), null);
-  assert.match(says({ after: '2025-01-20' })!, /it asks for after 2025-01-20/);
+  assert.equal(says({ posted: { from: '2025-01-10', to: '2025-01-12' }, before: '2025-01-12', pages: { to: 30 }, favourites: 50 }), null);
+  assert.match(says({ posted: { from: '2025-01-20' } })!, /it asks for posted from 2025-01-20/);
   assert.match(says({ before: '2025-01-05' })!, /it asks for before 2025-01-05/);
-  assert.match(says({ favourites: '100' })!, /favourites 100/);
-  assert.deepEqual([...untold([{ ref: 'a', title: 'A' }], { filters: { after: '2025-01-10' } } as never, m)], [['after', 'after 2025-01-10']], 'a card that says nothing of it shows nothing');
+  assert.match(says({ favourites: 100 })!, /favourites 100/);
+  assert.deepEqual([...untold([{ ref: 'a', title: 'A' }], { filters: { posted: { from: '2025-01-10' } } } as never, m)], [['posted.from', 'posted from 2025-01-10']], 'a card that says nothing of it shows nothing');
 });
 
 test('S2.13, S3.1, S3.4, S11.1 what the site offers is had or left out in words: details, lists, the search box, the reader', () => {
-  const m = { ...manifest, lists: ['popular'], search: { sorts: ['rated'], tags: ['genre'] }, filters: [{ id: 'exclude', name: 'Exclude tags', kind: 'text' }] } as unknown as Manifest;
+  const m = { ...manifest, lists: ['popular'], search: { sorts: ['rated'], tags: ['genre'] }, filters: [{ id: 'exclude', name: 'Exclude tags', kind: 'words' }] } as unknown as Manifest;
   const lost = owedFields('series').filter((name) => !m.gives.includes(name));
   assert.match(fieldsFault({}, m)!, /gives no altTitles, .*chapter\.thumbnail, and options\.json/);
   assert.equal(fieldsFault({ fields: { [lost.join(', ')]: 'its page says none' } }, m), null);
@@ -703,10 +741,10 @@ test('S3.16 what the site\'s API offers is said: every request, several items at
 });
 
 test('S3.4 a recorded title with a genre the filter neither offers nor leaves out shows the site has more than were counted', () => {
-  const m = { ...manifest, filters: [{ id: 'genre', name: 'Genre', kind: 'many', options: [{ id: 'slice-of-life', name: 'Slice of Life' }, 'action'] }] } as Manifest;
+  const m = { ...manifest, filters: [{ id: 'tags', name: 'Genre', kind: 'tags', groups: [{ id: 'genre', name: 'Genre', options: [{ id: 'slice-of-life', name: 'Slice of Life' }, 'action'] }] }] } as Manifest;
   const items = (...names: string[]) => [{ title: 'First', tags: names.map((name) => ({ kind: 'genre' as const, name })) }];
   assert.equal(uncounted(items('slice of life', 'Action'), undefined, m), null);
-  assert.match(uncounted(items('action', 'campus'), undefined, m)!, /"First" has the genre "campus", which the filter "genre" neither offers nor leaves out/);
+  assert.match(uncounted(items('action', 'campus'), undefined, m)!, /"First" has the genre "campus", which the filters' "genre" neither offers nor leaves out/);
   assert.equal(uncounted(items('campus'), { choices: { genre: { count: 3, at: 'https://example.org/genres', left: { Campus: 'the site counts none' } } } } as never, m), null);
   assert.equal(uncounted([{ title: 'First', tags: [{ kind: 'theme', name: 'school' }] }], undefined, m), null, 'a kind no filter lists is not asked after');
 });

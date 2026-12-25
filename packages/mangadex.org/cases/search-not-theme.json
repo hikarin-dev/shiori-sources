@@ -5,13 +5,15 @@
     null,
     {
       "filters": {
-        "not-theme": [
-          "magic",
-          "monsters"
-        ],
         "rating": [
           "safe"
-        ]
+        ],
+        "tags": {
+          "out": [
+            "magic",
+            "monsters"
+          ]
+        }
       },
       "sort": "popular"
     }

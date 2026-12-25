@@ -1,5 +1,5 @@
 {
-  "spec": "1.1",
+  "spec": "1.2",
   "id": "mangafire.to",
   "name": "MangaFire",
   "home": "https://mangafire.to",
@@ -254,7 +254,8 @@
           "id": "pornographic",
           "name": "Pornographic"
         }
-      ]
+      ],
+      "columns": 4
     },
     {
       "id": "type",
@@ -277,700 +278,360 @@
           "id": "other",
           "name": "Other"
         }
-      ]
+      ],
+      "columns": 4
     },
     {
-      "id": "genre",
-      "name": "Genres",
-      "kind": "many",
-      "options": [
-        {
-          "id": "action",
-          "name": "Action"
-        },
-        {
-          "id": "adult",
-          "name": "Adult"
-        },
-        {
-          "id": "adventure",
-          "name": "Adventure"
-        },
-        {
-          "id": "boys-love",
-          "name": "Boys Love"
-        },
-        {
-          "id": "comedy",
-          "name": "Comedy"
-        },
-        {
-          "id": "crime",
-          "name": "Crime"
-        },
-        {
-          "id": "drama",
-          "name": "Drama"
-        },
-        {
-          "id": "ecchi",
-          "name": "Ecchi"
-        },
-        {
-          "id": "fantasy",
-          "name": "Fantasy"
-        },
-        {
-          "id": "girls-love",
-          "name": "Girls Love"
-        },
-        {
-          "id": "hentai",
-          "name": "Hentai"
-        },
-        {
-          "id": "historical",
-          "name": "Historical"
-        },
-        {
-          "id": "horror",
-          "name": "Horror"
-        },
-        {
-          "id": "isekai",
-          "name": "Isekai"
-        },
-        {
-          "id": "magical-girls",
-          "name": "Magical Girls"
-        },
-        {
-          "id": "mature",
-          "name": "Mature"
-        },
-        {
-          "id": "mecha",
-          "name": "Mecha"
-        },
-        {
-          "id": "medical",
-          "name": "Medical"
-        },
-        {
-          "id": "mystery",
-          "name": "Mystery"
-        },
-        {
-          "id": "philosophical",
-          "name": "Philosophical"
-        },
-        {
-          "id": "psychological",
-          "name": "Psychological"
-        },
-        {
-          "id": "romance",
-          "name": "Romance"
-        },
-        {
-          "id": "sci-fi",
-          "name": "Sci-Fi"
-        },
-        {
-          "id": "slice-of-life",
-          "name": "Slice of Life"
-        },
-        {
-          "id": "smut",
-          "name": "Smut"
-        },
-        {
-          "id": "sports",
-          "name": "Sports"
-        },
-        {
-          "id": "superhero",
-          "name": "Superhero"
-        },
-        {
-          "id": "thriller",
-          "name": "Thriller"
-        },
-        {
-          "id": "tragedy",
-          "name": "Tragedy"
-        },
-        {
-          "id": "wuxia",
-          "name": "Wuxia"
-        },
-        {
-          "id": "four-koma",
-          "name": "4-Koma"
-        },
-        {
-          "id": "adaptation",
-          "name": "Adaptation"
-        },
-        {
-          "id": "anthology",
-          "name": "Anthology"
-        },
-        {
-          "id": "award-winning",
-          "name": "Award Winning"
-        },
-        {
-          "id": "doujinshi",
-          "name": "Doujinshi"
-        },
-        {
-          "id": "full-color",
-          "name": "Full Color"
-        },
-        {
-          "id": "long-strip",
-          "name": "Long Strip"
-        },
-        {
-          "id": "oneshot",
-          "name": "Oneshot"
-        },
-        {
-          "id": "web-comic",
-          "name": "Web Comic"
-        }
-      ]
-    },
-    {
-      "id": "not-genre",
-      "name": "Without genres",
-      "kind": "many",
-      "options": [
-        {
-          "id": "action",
-          "name": "Action"
-        },
-        {
-          "id": "adult",
-          "name": "Adult"
-        },
-        {
-          "id": "adventure",
-          "name": "Adventure"
-        },
-        {
-          "id": "boys-love",
-          "name": "Boys Love"
-        },
-        {
-          "id": "comedy",
-          "name": "Comedy"
-        },
-        {
-          "id": "crime",
-          "name": "Crime"
-        },
-        {
-          "id": "drama",
-          "name": "Drama"
-        },
-        {
-          "id": "ecchi",
-          "name": "Ecchi"
-        },
-        {
-          "id": "fantasy",
-          "name": "Fantasy"
-        },
-        {
-          "id": "girls-love",
-          "name": "Girls Love"
-        },
-        {
-          "id": "hentai",
-          "name": "Hentai"
-        },
-        {
-          "id": "historical",
-          "name": "Historical"
-        },
-        {
-          "id": "horror",
-          "name": "Horror"
-        },
-        {
-          "id": "isekai",
-          "name": "Isekai"
-        },
-        {
-          "id": "magical-girls",
-          "name": "Magical Girls"
-        },
-        {
-          "id": "mature",
-          "name": "Mature"
-        },
-        {
-          "id": "mecha",
-          "name": "Mecha"
-        },
-        {
-          "id": "medical",
-          "name": "Medical"
-        },
-        {
-          "id": "mystery",
-          "name": "Mystery"
-        },
-        {
-          "id": "philosophical",
-          "name": "Philosophical"
-        },
-        {
-          "id": "psychological",
-          "name": "Psychological"
-        },
-        {
-          "id": "romance",
-          "name": "Romance"
-        },
-        {
-          "id": "sci-fi",
-          "name": "Sci-Fi"
-        },
-        {
-          "id": "slice-of-life",
-          "name": "Slice of Life"
-        },
-        {
-          "id": "smut",
-          "name": "Smut"
-        },
-        {
-          "id": "sports",
-          "name": "Sports"
-        },
-        {
-          "id": "superhero",
-          "name": "Superhero"
-        },
-        {
-          "id": "thriller",
-          "name": "Thriller"
-        },
-        {
-          "id": "tragedy",
-          "name": "Tragedy"
-        },
-        {
-          "id": "wuxia",
-          "name": "Wuxia"
-        },
-        {
-          "id": "four-koma",
-          "name": "4-Koma"
-        },
-        {
-          "id": "adaptation",
-          "name": "Adaptation"
-        },
-        {
-          "id": "anthology",
-          "name": "Anthology"
-        },
-        {
-          "id": "award-winning",
-          "name": "Award Winning"
-        },
-        {
-          "id": "doujinshi",
-          "name": "Doujinshi"
-        },
-        {
-          "id": "full-color",
-          "name": "Full Color"
-        },
-        {
-          "id": "long-strip",
-          "name": "Long Strip"
-        },
-        {
-          "id": "oneshot",
-          "name": "Oneshot"
-        },
-        {
-          "id": "web-comic",
-          "name": "Web Comic"
-        }
-      ]
-    },
-    {
-      "id": "theme",
-      "name": "Themes",
-      "kind": "many",
-      "options": [
-        {
-          "id": "aliens",
-          "name": "Aliens"
-        },
-        {
-          "id": "animals",
-          "name": "Animals"
-        },
-        {
-          "id": "cooking",
-          "name": "Cooking"
-        },
-        {
-          "id": "crossdressing",
-          "name": "Crossdressing"
-        },
-        {
-          "id": "delinquents",
-          "name": "Delinquents"
-        },
-        {
-          "id": "demons",
-          "name": "Demons"
-        },
-        {
-          "id": "genderswap",
-          "name": "Genderswap"
-        },
-        {
-          "id": "ghosts",
-          "name": "Ghosts"
-        },
-        {
-          "id": "gyaru",
-          "name": "Gyaru"
-        },
-        {
-          "id": "harem",
-          "name": "Harem"
-        },
-        {
-          "id": "incest",
-          "name": "Incest"
-        },
-        {
-          "id": "loli",
-          "name": "Loli"
-        },
-        {
-          "id": "mafia",
-          "name": "Mafia"
-        },
-        {
-          "id": "magic",
-          "name": "Magic"
-        },
-        {
-          "id": "martial-arts",
-          "name": "Martial Arts"
-        },
-        {
-          "id": "military",
-          "name": "Military"
-        },
-        {
-          "id": "monster-girls",
-          "name": "Monster Girls"
-        },
-        {
-          "id": "monsters",
-          "name": "Monsters"
-        },
-        {
-          "id": "music",
-          "name": "Music"
-        },
-        {
-          "id": "ninja",
-          "name": "Ninja"
-        },
-        {
-          "id": "office-workers",
-          "name": "Office Workers"
-        },
-        {
-          "id": "police",
-          "name": "Police"
-        },
-        {
-          "id": "post-apocalyptic",
-          "name": "Post-Apocalyptic"
-        },
-        {
-          "id": "reincarnation",
-          "name": "Reincarnation"
-        },
-        {
-          "id": "reverse-harem",
-          "name": "Reverse Harem"
-        },
-        {
-          "id": "samurai",
-          "name": "Samurai"
-        },
-        {
-          "id": "school-life",
-          "name": "School Life"
-        },
-        {
-          "id": "shota",
-          "name": "Shota"
-        },
-        {
-          "id": "supernatural",
-          "name": "Supernatural"
-        },
-        {
-          "id": "survival",
-          "name": "Survival"
-        },
-        {
-          "id": "time-travel",
-          "name": "Time Travel"
-        },
-        {
-          "id": "traditional-games",
-          "name": "Traditional Games"
-        },
-        {
-          "id": "vampires",
-          "name": "Vampires"
-        },
-        {
-          "id": "video-games",
-          "name": "Video Games"
-        },
-        {
-          "id": "villainess",
-          "name": "Villainess"
-        },
-        {
-          "id": "virtual-reality",
-          "name": "Virtual Reality"
-        },
-        {
-          "id": "zombies",
-          "name": "Zombies"
-        }
-      ]
-    },
-    {
-      "id": "not-theme",
-      "name": "Without themes",
-      "kind": "many",
-      "options": [
-        {
-          "id": "aliens",
-          "name": "Aliens"
-        },
-        {
-          "id": "animals",
-          "name": "Animals"
-        },
-        {
-          "id": "cooking",
-          "name": "Cooking"
-        },
-        {
-          "id": "crossdressing",
-          "name": "Crossdressing"
-        },
-        {
-          "id": "delinquents",
-          "name": "Delinquents"
-        },
-        {
-          "id": "demons",
-          "name": "Demons"
-        },
-        {
-          "id": "genderswap",
-          "name": "Genderswap"
-        },
-        {
-          "id": "ghosts",
-          "name": "Ghosts"
-        },
-        {
-          "id": "gyaru",
-          "name": "Gyaru"
-        },
-        {
-          "id": "harem",
-          "name": "Harem"
-        },
-        {
-          "id": "incest",
-          "name": "Incest"
-        },
-        {
-          "id": "loli",
-          "name": "Loli"
-        },
-        {
-          "id": "mafia",
-          "name": "Mafia"
-        },
-        {
-          "id": "magic",
-          "name": "Magic"
-        },
-        {
-          "id": "martial-arts",
-          "name": "Martial Arts"
-        },
-        {
-          "id": "military",
-          "name": "Military"
-        },
-        {
-          "id": "monster-girls",
-          "name": "Monster Girls"
-        },
-        {
-          "id": "monsters",
-          "name": "Monsters"
-        },
-        {
-          "id": "music",
-          "name": "Music"
-        },
-        {
-          "id": "ninja",
-          "name": "Ninja"
-        },
-        {
-          "id": "office-workers",
-          "name": "Office Workers"
-        },
-        {
-          "id": "police",
-          "name": "Police"
-        },
-        {
-          "id": "post-apocalyptic",
-          "name": "Post-Apocalyptic"
-        },
-        {
-          "id": "reincarnation",
-          "name": "Reincarnation"
-        },
-        {
-          "id": "reverse-harem",
-          "name": "Reverse Harem"
-        },
-        {
-          "id": "samurai",
-          "name": "Samurai"
-        },
-        {
-          "id": "school-life",
-          "name": "School Life"
-        },
-        {
-          "id": "shota",
-          "name": "Shota"
-        },
-        {
-          "id": "supernatural",
-          "name": "Supernatural"
-        },
-        {
-          "id": "survival",
-          "name": "Survival"
-        },
-        {
-          "id": "time-travel",
-          "name": "Time Travel"
-        },
-        {
-          "id": "traditional-games",
-          "name": "Traditional Games"
-        },
-        {
-          "id": "vampires",
-          "name": "Vampires"
-        },
-        {
-          "id": "video-games",
-          "name": "Video Games"
-        },
-        {
-          "id": "villainess",
-          "name": "Villainess"
-        },
-        {
-          "id": "virtual-reality",
-          "name": "Virtual Reality"
-        },
-        {
-          "id": "zombies",
-          "name": "Zombies"
-        }
-      ]
-    },
-    {
-      "id": "any",
-      "name": "Any of the genres and themes, not all",
-      "kind": "toggle"
-    },
-    {
-      "id": "demographic",
-      "name": "Demographic",
-      "kind": "many",
-      "options": [
-        {
-          "id": "josei",
-          "name": "Josei"
-        },
-        {
-          "id": "kodomo",
-          "name": "Kodomo"
-        },
-        {
-          "id": "seinen",
-          "name": "Seinen"
-        },
-        {
-          "id": "shoujo",
-          "name": "Shoujo"
-        },
-        {
-          "id": "shounen",
-          "name": "Shounen"
-        }
-      ]
-    },
-    {
-      "id": "not-demographic",
-      "name": "Without demographics",
-      "kind": "many",
-      "options": [
-        {
-          "id": "josei",
-          "name": "Josei"
-        },
-        {
-          "id": "kodomo",
-          "name": "Kodomo"
-        },
-        {
-          "id": "seinen",
-          "name": "Seinen"
-        },
-        {
-          "id": "shoujo",
-          "name": "Shoujo"
-        },
-        {
-          "id": "shounen",
-          "name": "Shounen"
+      "id": "tags",
+      "name": "Tags",
+      "kind": "tags",
+      "exclude": true,
+      "match": [
+        "all",
+        "any"
+      ],
+      "groups": [
+        {
+          "id": "genre",
+          "name": "Genres",
+          "options": [
+            {
+              "id": "action",
+              "name": "Action"
+            },
+            {
+              "id": "adult",
+              "name": "Adult"
+            },
+            {
+              "id": "adventure",
+              "name": "Adventure"
+            },
+            {
+              "id": "boys-love",
+              "name": "Boys Love"
+            },
+            {
+              "id": "comedy",
+              "name": "Comedy"
+            },
+            {
+              "id": "crime",
+              "name": "Crime"
+            },
+            {
+              "id": "drama",
+              "name": "Drama"
+            },
+            {
+              "id": "ecchi",
+              "name": "Ecchi"
+            },
+            {
+              "id": "fantasy",
+              "name": "Fantasy"
+            },
+            {
+              "id": "girls-love",
+              "name": "Girls Love"
+            },
+            {
+              "id": "hentai",
+              "name": "Hentai"
+            },
+            {
+              "id": "historical",
+              "name": "Historical"
+            },
+            {
+              "id": "horror",
+              "name": "Horror"
+            },
+            {
+              "id": "isekai",
+              "name": "Isekai"
+            },
+            {
+              "id": "magical-girls",
+              "name": "Magical Girls"
+            },
+            {
+              "id": "mature",
+              "name": "Mature"
+            },
+            {
+              "id": "mecha",
+              "name": "Mecha"
+            },
+            {
+              "id": "medical",
+              "name": "Medical"
+            },
+            {
+              "id": "mystery",
+              "name": "Mystery"
+            },
+            {
+              "id": "philosophical",
+              "name": "Philosophical"
+            },
+            {
+              "id": "psychological",
+              "name": "Psychological"
+            },
+            {
+              "id": "romance",
+              "name": "Romance"
+            },
+            {
+              "id": "sci-fi",
+              "name": "Sci-Fi"
+            },
+            {
+              "id": "slice-of-life",
+              "name": "Slice of Life"
+            },
+            {
+              "id": "smut",
+              "name": "Smut"
+            },
+            {
+              "id": "sports",
+              "name": "Sports"
+            },
+            {
+              "id": "superhero",
+              "name": "Superhero"
+            },
+            {
+              "id": "thriller",
+              "name": "Thriller"
+            },
+            {
+              "id": "tragedy",
+              "name": "Tragedy"
+            },
+            {
+              "id": "wuxia",
+              "name": "Wuxia"
+            },
+            {
+              "id": "four-koma",
+              "name": "4-Koma"
+            },
+            {
+              "id": "adaptation",
+              "name": "Adaptation"
+            },
+            {
+              "id": "anthology",
+              "name": "Anthology"
+            },
+            {
+              "id": "award-winning",
+              "name": "Award Winning"
+            },
+            {
+              "id": "doujinshi",
+              "name": "Doujinshi"
+            },
+            {
+              "id": "full-color",
+              "name": "Full Color"
+            },
+            {
+              "id": "long-strip",
+              "name": "Long Strip"
+            },
+            {
+              "id": "oneshot",
+              "name": "Oneshot"
+            },
+            {
+              "id": "web-comic",
+              "name": "Web Comic"
+            }
+          ]
+        },
+        {
+          "id": "theme",
+          "name": "Themes",
+          "options": [
+            {
+              "id": "aliens",
+              "name": "Aliens"
+            },
+            {
+              "id": "animals",
+              "name": "Animals"
+            },
+            {
+              "id": "cooking",
+              "name": "Cooking"
+            },
+            {
+              "id": "crossdressing",
+              "name": "Crossdressing"
+            },
+            {
+              "id": "delinquents",
+              "name": "Delinquents"
+            },
+            {
+              "id": "demons",
+              "name": "Demons"
+            },
+            {
+              "id": "genderswap",
+              "name": "Genderswap"
+            },
+            {
+              "id": "ghosts",
+              "name": "Ghosts"
+            },
+            {
+              "id": "gyaru",
+              "name": "Gyaru"
+            },
+            {
+              "id": "harem",
+              "name": "Harem"
+            },
+            {
+              "id": "incest",
+              "name": "Incest"
+            },
+            {
+              "id": "loli",
+              "name": "Loli"
+            },
+            {
+              "id": "mafia",
+              "name": "Mafia"
+            },
+            {
+              "id": "magic",
+              "name": "Magic"
+            },
+            {
+              "id": "martial-arts",
+              "name": "Martial Arts"
+            },
+            {
+              "id": "military",
+              "name": "Military"
+            },
+            {
+              "id": "monster-girls",
+              "name": "Monster Girls"
+            },
+            {
+              "id": "monsters",
+              "name": "Monsters"
+            },
+            {
+              "id": "music",
+              "name": "Music"
+            },
+            {
+              "id": "ninja",
+              "name": "Ninja"
+            },
+            {
+              "id": "office-workers",
+              "name": "Office Workers"
+            },
+            {
+              "id": "police",
+              "name": "Police"
+            },
+            {
+              "id": "post-apocalyptic",
+              "name": "Post-Apocalyptic"
+            },
+            {
+              "id": "reincarnation",
+              "name": "Reincarnation"
+            },
+            {
+              "id": "reverse-harem",
+              "name": "Reverse Harem"
+            },
+            {
+              "id": "samurai",
+              "name": "Samurai"
+            },
+            {
+              "id": "school-life",
+              "name": "School Life"
+            },
+            {
+              "id": "shota",
+              "name": "Shota"
+            },
+            {
+              "id": "supernatural",
+              "name": "Supernatural"
+            },
+            {
+              "id": "survival",
+              "name": "Survival"
+            },
+            {
+              "id": "time-travel",
+              "name": "Time Travel"
+            },
+            {
+              "id": "traditional-games",
+              "name": "Traditional Games"
+            },
+            {
+              "id": "vampires",
+              "name": "Vampires"
+            },
+            {
+              "id": "video-games",
+              "name": "Video Games"
+            },
+            {
+              "id": "villainess",
+              "name": "Villainess"
+            },
+            {
+              "id": "virtual-reality",
+              "name": "Virtual Reality"
+            },
+            {
+              "id": "zombies",
+              "name": "Zombies"
+            }
+          ]
+        },
+        {
+          "id": "demographic",
+          "name": "Demographic",
+          "options": [
+            {
+              "id": "josei",
+              "name": "Josei"
+            },
+            {
+              "id": "kodomo",
+              "name": "Kodomo"
+            },
+            {
+              "id": "seinen",
+              "name": "Seinen"
+            },
+            {
+              "id": "shoujo",
+              "name": "Shoujo"
+            },
+            {
+              "id": "shounen",
+              "name": "Shounen"
+            }
+          ]
         }
       ]
     },
@@ -999,33 +660,47 @@
           "id": "not_yet_released",
           "name": "Not yet released"
         }
-      ]
+      ],
+      "columns": 5
     },
     {
       "id": "year",
-      "name": "From year",
-      "kind": "text"
-    },
-    {
-      "id": "year-to",
-      "name": "To year",
-      "kind": "text"
+      "name": "Release year",
+      "kind": "range",
+      "of": "year"
     },
     {
       "id": "chapters",
-      "name": "At least chapters",
-      "kind": "text"
-    },
-    {
-      "id": "chapters-most",
-      "name": "At most chapters",
-      "kind": "text"
+      "name": "Chapters",
+      "kind": "range",
+      "of": "number"
     },
     {
       "id": "hot",
       "name": "Hot",
       "kind": "toggle"
     }
+  ],
+  "layout": [
+    [
+      "rating"
+    ],
+    [
+      "type"
+    ],
+    [
+      "tags"
+    ],
+    [
+      "status"
+    ],
+    [
+      "year",
+      "chapters"
+    ],
+    [
+      "hot"
+    ]
   ],
   "details": "each",
   "refs": {

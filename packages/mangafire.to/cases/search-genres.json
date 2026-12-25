@@ -5,26 +5,30 @@
     null,
     {
       "filters": {
-        "genre": [
-          "romance"
-        ],
-        "not-genre": [
-          "hentai"
-        ],
-        "demographic": [
-          "josei"
-        ],
-        "year": "2015",
-        "chapters": "20"
+        "year": {
+          "from": 2015
+        },
+        "chapters": {
+          "from": 20
+        },
+        "tags": {
+          "in": [
+            "romance",
+            "josei"
+          ],
+          "out": [
+            "hentai"
+          ]
+        }
       },
       "sort": "followed"
     }
   ],
-  "asks": [
-    "page-site-get-2ab0ee37"
-  ],
   "proves": [
     "S3.4"
+  ],
+  "asks": [
+    "page-site-get-cc1fa3e3"
   ],
   "gives": "search-genres.answer.json"
 }

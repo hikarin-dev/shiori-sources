@@ -5,11 +5,13 @@
     null,
     {
       "filters": {
-        "genre": [
-          "action",
-          "bl"
-        ],
-        "any": true
+        "tags": {
+          "in": [
+            "action",
+            "bl"
+          ],
+          "match": "any"
+        }
       },
       "sort": "rated"
     }

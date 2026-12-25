@@ -6,32 +6,78 @@ import type { Item, Manifest } from './host.ts';
 
 export type Left = { left: string };
 
+type Filter = NonNullable<Manifest['filters']>[number];
 /**
- * A search's filters in the order every source gives them (package.md, Filters): what a person decides first comes first, a
- * filter that leaves out right after the one that chooses the same. One the table doesn't name stands where `OTHERS` is.
+ * A search's filters in the order every source gives them, each with the kinds it may be (package.md, Filters): what a person
+ * decides first comes first. One the table doesn't name stands where `OTHERS` is, of any kind.
  */
-export const FILTER_ORDER = [
-  'rating', 'type', 'category',
-  'language', 'original',
-  'genre', 'not-genre', 'theme', 'not-theme', 'format', 'not-format', 'warning', 'not-warning', 'any', 'not-all', 'demographic', 'not-demographic', 'exclude',
-  'status', 'year', 'year-to', 'after', 'before',
-  'chapters', 'chapters-most', 'pages', 'pages-most',
-  'stars', 'favourites', 'hot',
-  'collection', 'uploader',
-  'only', 'hide',
-  'lift',
-] as const;
-const OTHERS = FILTER_ORDER.indexOf('lift') - .5;
-const placeOf = (id: string) => { const at = (FILTER_ORDER as readonly string[]).indexOf(id); return at < 0 ? OTHERS : at; };
-/** `filters` as they belong. */
-export const inOrder = (filters: string[]): string[] => filters.toSorted((a, b) => placeOf(a) - placeOf(b));
-/**
- * S3.4: several filters that are each only on or off. What a site asks as a row of boxes under one name is one filter (`many`),
- * its boxes the options; `any` and `not-all` alone are of another kind (how what is chosen, and what is left out, combine), and one box by itself is a `toggle`.
- */
-export function togglesFault(filters: NonNullable<Manifest['filters']>): string | null {
-  const alone = filters.filter((f) => f.kind === 'toggle' && f.id !== 'any' && f.id !== 'not-all').map((f) => f.id);
+export const FILTERS: Record<string, Filter['kind'][]> = {
+  rating: ['one', 'many'], type: ['one', 'many'], category: ['one', 'many'], collection: ['one', 'many'],
+  language: ['one', 'many'], original: ['one', 'many'],
+  tags: ['tags'], demographic: ['one', 'many'], exclude: ['words'],
+  status: ['one', 'many'], year: ['range', 'number'], posted: ['range'], before: ['date'], after: ['date'],
+  chapters: ['range', 'number'], pages: ['range', 'number'],
+  stars: ['one'], favourites: ['number', 'range'], hot: ['toggle'],
+  uploader: ['text'],
+  only: ['many', 'toggle'], hide: ['many', 'toggle'],
+  lift: ['many', 'toggle'],
+};
+const ORDER = Object.keys(FILTERS), OTHERS = ORDER.indexOf('lift') - .5;
+const placeOf = (id: string) => { const at = ORDER.indexOf(id); return at < 0 ? OTHERS : at; };
+/** What a filter of another name than the table's is there. */
+const NAMED: Record<string, string> = {
+  genre: 'a group of the filter `tags`', theme: 'a group of the filter `tags`', format: 'a group of the filter `tags`', warning: 'a group of the filter `tags`',
+  any: 'the way `match: ["all", "any"]` of the filter `tags`', 'not-all': 'the way `matchOut: ["any", "all"]` of the filter `tags`',
+};
+/** S3.4: a filter named or made as no other source's is: the same question has the same id and the same kind everywhere. */
+export function kindsFault(filters: Filter[]): string | null {
+  for (const { id, kind } of filters) {
+    const left = /^not-(.+)$/.exec(id)?.[1], end = /^(.+)-(?:most|least|to|from)$/.exec(id)?.[1];
+    const is = left ? '`exclude: true` of the filter `tags`' : end && FILTERS[end]?.includes('range') ? `an end of the range \`${end}\`` : NAMED[id];
+    if (is) return `the filter "${id}" is ${is} (package.md, Filters)`;
+    if (FILTERS[id] && !FILTERS[id].includes(kind)) return `the filter "${id}" is of the kind "${kind}", and is ${FILTERS[id].map((k) => `"${k}"`).join(' or ')} in every source (package.md, Filters)`;
+  }
+  const alone = filters.filter((f) => f.kind === 'toggle').map((f) => f.id);
   return alone.length > 1 ? `the filters ${alone.map((id) => `"${id}"`).join(', ')} are each a \`toggle\`: boxes to tick are options of one filter of the kind \`many\`, under the question they answer (package.md, Filters: \`only\`, \`hide\`, \`lift\`)` : null;
+}
+/** This many names or more are found in a box, not passed by one at a time; this many options at most share a row with another filter. */
+const SEARCHED = 20, BESIDE = 4;
+/** S3.4: how the filters' window is laid out: by the manifest, in the order every source has, and nothing in it too long to use. */
+export function layoutFault({ filters = [], layout }: Pick<Manifest, 'filters' | 'layout'>): string | null {
+  if (filters.length < 2) return null;
+  if (!layout) return 'the manifest has no `layout`: which filters stand together, a row each or two side by side (package.md, Filters)';
+  const firsts = layout.map((row) => row[0]!), order = firsts.toSorted((a, b) => placeOf(a) - placeOf(b)), moved = firsts.findIndex((id, i) => id !== order[i]);
+  if (moved >= 0) return `the rows of \`layout\` aren't in the library's order (package.md, Filters): the one of "${firsts[moved]}" stands where that of "${order[moved]}" belongs. In order: ${order.join(', ')}`;
+  for (const f of filters) {
+    const names = (f.options ?? []).slice(0, 4).map((o) => (typeof o === 'string' ? o : o.name));
+    if (['language', 'original'].includes(f.id) && f.options!.length > 6 && !names.some((name) => /^(English|en|Japanese|ja)$/.test(name))) return `the filter "${f.id}" starts with ${names.join(', ')}: languages come the most common first (package.md, Filters)`;
+    const many = f.options?.length ?? 0, beside = layout.some((row) => row.length > 1 && row.includes(f.id));
+    if (many > SEARCHED && f.look !== 'search') return `the filter "${f.id}" has ${many} options: a list of names that long is found by typing, \`look: "search"\` (package.md, Filters)`;
+    if (beside && (f.kind === 'tags' || (f.kind === 'many' && !f.look && many > BESIDE))) return `the filter "${f.id}" has too many options to stand beside another: a row of its own in \`layout\``;
+  }
+  return null;
+}
+/** The lists of options a source's filters have: a filter's own, and each group of its tags by the kind of tag it is. */
+export const lists = (m: Pick<Manifest, 'filters'>): { id: string; kind: string; options: (string | { id: string; name?: string; names?: Record<string, string> })[] }[] =>
+  (m.filters ?? []).flatMap((f) => (f.groups ? f.groups.map((g) => ({ id: g.id, kind: 'tags', options: g.options })) : f.options ? [{ id: f.id, kind: f.kind, options: f.options }] : []));
+/**
+ * S3.4: the parts a filter's value has, each asked of the site in a way of its own, so each shown by a case: a range's ends,
+ * a tags filter's groups, those left out, and each way of combining but its usual one. A filter of one part: its id.
+ */
+export function partsOf(f: Filter): string[] {
+  if (f.kind === 'range') return [`${f.id}.from`, `${f.id}.to`];
+  if (f.kind !== 'tags') return [f.id];
+  const groups = (f.groups ?? []).map((g) => g.id);
+  return [...groups.map((g) => `${f.id}.${g}`), ...(f.exclude ? groups.map((g) => `${f.id}.not.${g}`) : []), ...(f.match ?? []).slice(1).map((way) => `${f.id}.match.${way}`), ...(f.matchOut ?? []).slice(1).map((way) => `${f.id}.matchOut.${way}`)];
+}
+/** Those of `f` that `value` chooses. */
+export function chosenParts(f: Filter, value: unknown): string[] {
+  if (value === undefined || value === null) return [];
+  const of = value as { from?: unknown; to?: unknown; in?: string[]; out?: string[]; match?: string; matchOut?: string };
+  if (f.kind === 'range') return (['from', 'to'] as const).filter((end) => of[end] !== undefined).map((end) => `${f.id}.${end}`);
+  if (f.kind !== 'tags') return [f.id];
+  const groups = (ids: string[] = []) => (f.groups ?? []).filter((g) => g.options.some((o) => ids.includes(typeof o === 'string' ? o : o.id))).map((g) => g.id);
+  return [...groups(of.in).map((g) => `${f.id}.${g}`), ...groups(of.out).map((g) => `${f.id}.not.${g}`), ...(of.match ? [`${f.id}.match.${of.match}`] : []), ...(of.matchOut ? [`${f.id}.matchOut.${of.matchOut}`] : [])];
 }
 /** Why a list the site shows is none of the source's (S3.1): these reasons, and no other. One that fits none is owed. */
 export const LISTS_LEFT = {
@@ -73,9 +119,9 @@ const COUNTED = ['type', 'category', 'language', 'original', 'genre', 'theme', '
 const ANY = ['any', 'all'];
 /** S3.4: a filter with fewer of the site's choices than it has, or whose choices nobody counted. */
 export function choicesFault(offered: OfferedMore | undefined, m: Manifest): string | null {
-  for (const f of m.filters ?? []) {
-    if (!COUNTED.includes(f.id) || (f.kind !== 'one' && f.kind !== 'many')) continue;
-    const said = offered?.choices?.[f.id], has = (f.options ?? []).map(idOf).filter((id) => !ANY.includes(id)).length;
+  for (const f of lists(m)) {
+    if (!COUNTED.includes(f.id)) continue;
+    const said = offered?.choices?.[f.id], has = f.options.map(idOf).filter((id) => !ANY.includes(id)).length;
     if (!said || !Number.isInteger(said.count) || !URL.canParse(said.at ?? '')) return `options.json: \`choices\` doesn't say how many the site has of "${f.id}": counted (\`count\`) where it lists them all (\`at\`)`;
     const left = entries(said.left), bare = left.find(([, reason]) => typeof reason !== 'string' || !reason.trim());
     if (bare) return `options.json: \`choices\`: "${bare[0]}" of "${f.id}" is left out with no reason`;
@@ -83,7 +129,7 @@ export function choicesFault(offered: OfferedMore | undefined, m: Manifest): str
   }
   return null;
 }
-/** The filters whose options are tags, by the tag's own kind. */
+/** The lists whose options are tags, by the tag's own kind: a group of the filter `tags`, or a filter of its own. */
 export const TAGGED = ['genre', 'theme', 'format', 'warning', 'demographic'];
 const plain = (word: string) => word.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
 /**
@@ -91,12 +137,12 @@ const plain = (word: string) => word.normalize('NFKC').toLowerCase().replace(/[^
  * site has more of them than were counted (its control may show a few of a list its API gives whole).
  */
 export function uncounted(items: Pick<Item, 'title' | 'tags'>[], offered: OfferedMore | undefined, m: Manifest): string | null {
-  for (const f of m.filters ?? []) {
-    if (!TAGGED.includes(f.id) || f.kind !== 'many' && f.kind !== 'one') continue;
-    const known = new Set([...(f.options ?? []).flatMap((o) => (typeof o === 'string' ? [o] : [o.id, ...(typeof o.name === 'string' ? [o.name] : Object.values(o.name ?? {}))])), ...Object.keys(offered?.choices?.[f.id]?.left ?? {})].map((word) => plain(String(word))));
+  for (const f of lists(m)) {
+    if (!TAGGED.includes(f.id)) continue;
+    const known = new Set([...f.options.flatMap((o) => (typeof o === 'string' ? [o] : [o.id, ...(o.name ? [o.name] : []), ...Object.values(o.names ?? {})])), ...Object.keys(offered?.choices?.[f.id]?.left ?? {})].map((word) => plain(String(word))));
     for (const item of items) {
       const more = item.tags?.find((tag) => tag.kind === f.id && !known.has(plain(tag.name)));
-      if (more) return `${JSON.stringify(item.title).slice(0, 80)} has the ${f.id} "${more.name}", which the filter "${f.id}" neither offers nor leaves out by name (\`choices\`): the site has more than were counted. Count them where it gives them all (an address of its API, its own scripts), not where its control shows some`;
+      if (more) return `${JSON.stringify(item.title).slice(0, 80)} has the ${f.id} "${more.name}", which the filters' "${f.id}" neither offers nor leaves out by name (\`choices\`): the site has more than were counted. Count them where it gives them all (an address of its API, its own scripts), not where its control shows some`;
     }
   }
   return null;
@@ -193,10 +239,10 @@ export function unproven(apart: string[], pages: { name: string; list?: string }
 }
 /** S3.4: tags left out by typing them, where the site's are few enough to tick. */
 export function tagsFault(offered: OfferedMore | undefined, m: Manifest): string | null {
-  if (!m.filters?.some((f) => f.id === 'exclude' && f.kind === 'text')) return null;
+  if (!m.filters?.some((f) => f.id === 'exclude')) return null;
   const { count, at } = offered?.tags ?? {};
   if (!Number.isInteger(count) || !URL.canParse(at ?? '')) return 'its filter `exclude` is typed, and options.json has no `tags`: how many tags the site has (`count`), and the address that lists them (`at`)';
-  return count! <= TICKED ? `the site has ${count} tags, few enough to tick: \`genre\` and \`not-genre\` (\`theme\`, \`format\`…) with its tags as options, not \`exclude\` typed` : null;
+  return count! <= TICKED ? `the site has ${count} tags, few enough to tick: the filter \`tags\`, its groups by the site's own (\`genre\`, \`theme\`, \`format\`…), with \`exclude: true\` where one can be left out` : null;
 }
 
 /** S3.4: something the search box understands that the source neither offers nor explains. */
@@ -209,7 +255,7 @@ export function wordsFault(offered: OfferedMore | undefined, m: Manifest): strin
   const has = ['typed', ...(m.filters ?? []).map((f) => f.id), ...(['tags', 'people', 'languages'] as const).filter((k) => m.search?.[k]?.length)];
   const lost = said.find(([, as]) => (typeof as === 'string' ? !has.includes(as) : !why(as)));
   const measured = said.find(([word, as]) => as === 'typed' && MEASURED.test(word));
-  if (measured) return `options.json: \`words\`: "${measured[0]}" has a number or a day a person would choose, and is \`typed\`: each such field is a filter (\`pages\`, \`favourites\`, \`after\`, \`before\`…), or left out with a reason`;
+  if (measured) return `options.json: \`words\`: "${measured[0]}" has a number or a day a person would choose, and is \`typed\`: each such field is a filter (\`pages\`, \`favourites\`, \`posted\`…), or left out with a reason`;
   return lost ? `options.json: \`words\`: "${lost[0]}" ${typeof lost[1] === 'string' ? `is "${lost[1]}", which is no filter of the manifest, nor its \`tags\`, \`people\` or \`languages\`, nor \`typed\`` : 'is left out with no reason'}` : null;
 }
 

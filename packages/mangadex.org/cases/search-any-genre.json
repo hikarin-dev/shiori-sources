@@ -5,11 +5,13 @@
     null,
     {
       "filters": {
-        "genre": [
-          "mystery",
-          "sports"
-        ],
-        "any": true
+        "tags": {
+          "in": [
+            "mystery",
+            "vampires"
+          ],
+          "match": "any"
+        }
       },
       "sort": "rated"
     }
@@ -19,7 +21,7 @@
   ],
   "asks": [
     "get-api-mangadex-org-manga-tag-ecc0634c",
-    "get-api-mangadex-org-manga-36c53680"
+    "get-api-mangadex-org-manga-d7f64e0f"
   ],
   "gives": "search-any-genre.answer.json"
 }

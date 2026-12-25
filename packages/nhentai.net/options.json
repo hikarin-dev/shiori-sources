@@ -18,10 +18,10 @@
     "category:": "category",
     "-word": "exclude",
     "favorites:": "favourites",
-    "uploaded: (at most an age)": "after",
-    "uploaded: (at least an age)": "before",
+    "uploaded: (at most an age)": "posted",
+    "uploaded: (at least an age)": "posted",
     "pages:>=": "pages",
-    "pages:<=": "pages-most"
+    "pages:<=": "pages"
   },
   "versions": {
     "left": "a gallery's page and the API join it to no other version: each translation is an upload of its own, and `related` is galleries like it"
@@ -91,8 +91,8 @@
     "category:": "category",
     "pages:": "pages",
     "\"a phrase\"": "typed",
-    "uploaded: (at most an age)": "after",
-    "uploaded: (at least an age)": "before",
+    "uploaded: (at most an age)": "posted",
+    "uploaded: (at least an age)": "posted",
     "favorites:": "favourites"
   },
   "reader": {

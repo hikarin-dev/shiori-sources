@@ -1,5 +1,5 @@
 {
-  "spec": "1.1",
+  "spec": "1.2",
   "id": "hentainexus.com",
   "name": "HentaiNexus",
   "home": "https://hentainexus.com",
@@ -88,8 +88,8 @@
   "filters": [
     {
       "id": "exclude",
-      "name": "Leave out tags (by commas)",
-      "kind": "text",
+      "name": "Leave out tags",
+      "kind": "words",
       "on": [
         "latest",
         "favourites",
@@ -99,55 +99,33 @@
     {
       "id": "pages",
       "name": "Pages",
-      "kind": "one",
+      "kind": "range",
       "on": [
         "latest",
         "favourites",
         "search"
       ],
-      "options": [
-        {
-          "id": "any",
-          "name": "Any"
-        },
-        {
-          "id": "min-20",
-          "name": "20+"
-        },
-        {
-          "id": "min-50",
-          "name": "50+"
-        },
-        {
-          "id": "min-100",
-          "name": "100+"
-        },
-        {
-          "id": "min-200",
-          "name": "200+"
-        }
-      ]
-    },
-    {
-      "id": "pages-most",
-      "name": "At most pages",
-      "kind": "text",
-      "on": [
-        "latest",
-        "favourites",
-        "search"
-      ]
+      "of": "number"
     },
     {
       "id": "favourites",
-      "name": "At least favourites",
-      "kind": "text",
+      "name": "Favourites",
+      "kind": "number",
       "on": [
         "latest",
         "favourites",
         "search"
       ]
     }
+  ],
+  "layout": [
+    [
+      "exclude"
+    ],
+    [
+      "pages",
+      "favourites"
+    ]
   ],
   "details": "each",
   "refs": {

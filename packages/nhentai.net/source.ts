@@ -2,8 +2,9 @@
 // gallery's whole data (pages included), the servers pictures are on (`/config`), and, with a person's API key,
 // a gallery as one file.
 import {
-  category, compact, CATEGORIES, defineSource, fail, languageCode, mergePeople, people, seconds, tag, text,
-  type Derived, type How, type Item, type Json, type Page, type Part, type PictureAnswer, type Read, type Tag,
+  CATEGORIES, category, compact, daysIn, defineSource, fail, languageCode, listIn, mergePeople, people, rangeIn,
+  seconds, tag, text, type Derived, type How, type Item, type Json, type Page, type Part, type PictureAnswer, type Read,
+  type Tag,
 } from '../../lib/index.ts';
 
 const API = 'https://nhentai.net/api/v2';
@@ -22,8 +23,6 @@ const LANGUAGE_WORDS: Record<string, string> = { en: 'english', ja: 'japanese', 
 const PEOPLE: Partial<Record<string, string>> = { art: 'artist' };
 // The categories the site has (`/tags/category`), as its search names them (`category:manga`), by the filter's options.
 const CATEGORY_WORDS = ['doujinshi', 'manga', 'misc'];
-// The least pages a gallery has, by the filter's options (`pages:>=20`).
-const LEAST_PAGES: Record<string, number> = { 'min-20': 20, 'min-50': 50, 'min-100': 100, 'min-200': 200 };
 // The greatest number the search takes: it reads any above it as this one (`favorites:>=20000` finds what `>=5000` does).
 const MOST = 5000;
 const HOUR = 3_600_000, DAY = 24 * HOUR;
@@ -216,9 +215,6 @@ export default defineSource((h) => {
     return { items, next: pages !== undefined ? (page < pages ? page + 1 : null) : (items.length ? page + 1 : null) };
   };
   const pageOf = (next: Json) => (typeof next === 'number' && Number.isInteger(next) && next > 1 ? next : 1);
-  // What a person typed: a number, and a day as when it starts (UTC).
-  const counted = (typed: unknown) => positive(Number.parseInt(String(typed), 10));
-  const dayOf = (typed: unknown): number => (typeof typed === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(typed.trim()) ? Date.parse(typed.trim()) : NaN);
   // An age as the search takes one: in hours while it takes that many, else in days.
   const aged = (sign: string, ms: number) => (ms / HOUR <= MOST ? `uploaded:${sign}${Math.ceil(ms / HOUR)}h` : `uploaded:${sign}${Math.ceil(ms / DAY)}d`);
   // The tags, people, language and filters chosen, as terms of the site's own search: `tag:"…"`, `artist:"…"`,
@@ -237,18 +233,17 @@ export default defineSource((h) => {
     }
     const word = how?.language ? LANGUAGE_WORDS[how.language] : undefined;
     if (word) terms.push(`language:${word}`);
-    const { language, category: kind, pages, exclude, favourites, ...typed } = how?.filters ?? {};
+    const { language, category: kind, favourites: liked } = how?.filters ?? {}, pages = rangeIn(how, 'pages'), posted = daysIn(how, 'posted');
     if (typeof language === 'string' && LANGUAGES.includes(language)) terms.push(`language:${language}`);
     if (typeof kind === 'string' && CATEGORY_WORDS.includes(kind)) terms.push(`category:${kind}`);
-    if (typeof pages === 'string' && LEAST_PAGES[pages]) terms.push(`pages:>=${LEAST_PAGES[pages]}`);
-    const most = counted(typed['pages-most']), liked = counted(favourites);
-    if (most) terms.push(`pages:<=${Math.min(most, MOST)}`);
-    if (liked) terms.push(`favorites:>=${Math.min(liked, MOST)}`);
+    if (pages.from) terms.push(`pages:>=${pages.from}`);
+    if (pages.to) terms.push(`pages:<=${pages.to}`);
+    if (liked) terms.push(`favorites:>=${liked}`);
     // (It counts a gallery's age back from now. The clock is taken to the hour, so the same search asks the same address for a while.)
-    const now = Math.floor(Date.now() / HOUR) * HOUR, from = now - dayOf(typed.after), until = now - dayOf(typed.before) - DAY;
+    const now = Math.floor(Date.now() / HOUR) * HOUR, from = now - Date.parse(posted.from ?? ''), until = now - Date.parse(posted.to ?? '') - DAY;
     if (from > 0) terms.push(aged('<=', from));
     if (until > 0) terms.push(aged('>=', until));
-    for (const left of (typeof exclude === 'string' ? exclude.split(',') : []).map((t) => t.trim().replace(/"/g, '')).filter(Boolean)) terms.push(`-tag:"${left}"`);
+    for (const left of listIn(how, 'exclude').map((t) => t.replace(/"/g, '')).filter(Boolean)) terms.push(`-tag:"${left}"`);
     return terms;
   };
   // The site's search: its words as typed (the site's own syntax) and the terms chosen, in an order.

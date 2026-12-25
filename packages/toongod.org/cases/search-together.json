@@ -5,14 +5,16 @@
     null,
     {
       "filters": {
-        "genre": [
-          "action",
-          "fantasy"
-        ],
         "status": [
           "ongoing"
         ],
-        "year": "2022"
+        "year": 2022,
+        "tags": {
+          "in": [
+            "action",
+            "fantasy"
+          ]
+        }
       },
       "people": [
         {

@@ -139,19 +139,19 @@ async function host({ manifest, allowed, reached, call, gone, close }: { manifes
   const settings = await attach({ targetId } as Target);
   for (const until = Date.now() + 10_000; !await run<boolean>(settings, '!!globalThis.chrome?.developerPrivate'); await wait(50)) if (Date.now() > until) throw new Error('the browser host\'s extensions page didn\'t load');
   await run(settings, 'chrome.developerPrivate.updateProfileConfiguration({ inDeveloperMode: true })');
-  // (And loaded again: the kept profile would go on running the background script it met first, whatever the file says since.)
-  // (Not before it runs: loaded again while it's first being put on, it never answers.)
-  const first = await found('background', own('sources-background.js'));
-  await run(settings, `chrome.developerPrivate.getExtensionsInfo().then((all) => { chrome.developerPrivate.reload(all.find((one) => one.name === ${JSON.stringify(NAME)}).id); })`);
-  for (const until = Date.now() + 10_000; (await targets()).some((t) => t.targetId === first.targetId); await wait(50)) if (Date.now() > until) throw new Error('the browser host\'s extension didn\'t load again');
-  await call('Target.closeTarget', { targetId });
   // (By names no extension of the browser's own has.)
   const ready = async (what: string, file: string) => {
-    const session = await attach(await found(what, own(file)));
+    const target = await found(what, own(file)), session = await attach(target);
     for (const until = Date.now() + 10_000; !await run<boolean>(session, '!!globalThis.host'); await wait(50)) if (Date.now() > until) throw new Error(`the browser host's ${what} didn't load`);
-    return session;
+    return { session, id: target.targetId };
   };
-  const background = await ready('background', 'sources-background.js'), page = await ready('hidden page', 'sources-page.html');
+  // (And loaded again: the kept profile would go on running the background script it met first, whatever the file says since.)
+  // (Not before it runs: loaded again while it's first being put on, it never answers.)
+  const first = await ready('background', 'sources-background.js');
+  await run(settings, `chrome.developerPrivate.getExtensionsInfo().then((all) => { chrome.developerPrivate.reload(all.find((one) => one.name === ${JSON.stringify(NAME)}).id); })`);
+  for (const until = Date.now() + 10_000; (await targets()).some((t) => t.targetId === first.id); await wait(50)) if (Date.now() > until) throw new Error('the browser host\'s extension didn\'t load again');
+  await call('Target.closeTarget', { targetId });
+  const background = (await ready('background', 'sources-background.js')).session, page = (await ready('hidden page', 'sources-page.html')).session;
   await run(background, `host.allow(${allowed})`);
   const said = (expression: string) => run<any>(page, `host.${expression}`);
   let left = allowed;

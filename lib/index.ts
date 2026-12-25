@@ -8,6 +8,7 @@ export * from './cards.ts';
 export * from './html.ts';
 export * from './kept.ts';
 export * from './dates.ts';
+export * from './filters.ts';
 export * from './languages.ts';
 export * from './numbers.ts';
 export * from './people.ts';

@@ -5,18 +5,16 @@
     null,
     {
       "filters": {
-        "format": [
-          "long-strip"
-        ],
-        "not-format": [
-          "adaptation"
-        ],
-        "warning": [
-          "gore"
-        ],
-        "not-genre": [
-          "romance"
-        ]
+        "tags": {
+          "in": [
+            "long-strip",
+            "gore"
+          ],
+          "out": [
+            "romance",
+            "adaptation"
+          ]
+        }
       },
       "sort": "popular"
     }

@@ -5,9 +5,11 @@
     null,
     {
       "filters": {
-        "pages": "min-20",
-        "pages-most": "30",
-        "favourites": "1000"
+        "pages": {
+          "from": 20,
+          "to": 30
+        },
+        "favourites": 1000
       }
     }
   ],

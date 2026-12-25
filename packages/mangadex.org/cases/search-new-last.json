@@ -6,9 +6,11 @@
     {
       "sort": "new-last",
       "filters": {
-        "not-genre": [
-          "romance"
-        ]
+        "tags": {
+          "out": [
+            "romance"
+          ]
+        }
       }
     }
   ],

@@ -6,9 +6,11 @@
     {
       "filters": {
         "status": "completed",
-        "genre": [
-          "romance"
-        ]
+        "tags": {
+          "in": [
+            "romance"
+          ]
+        }
       },
       "sort": "title"
     }

@@ -16,7 +16,7 @@
   },
   "filters": {
     "Status": "status",
-    "Tags": "genre",
+    "Tags": "tags",
     "A tag's own link": "tags"
   },
   "versions": {

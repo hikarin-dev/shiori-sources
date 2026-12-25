@@ -5,14 +5,14 @@
     "value": {
       "path": "/titles",
       "params": {
-        "genres_in": [
-          "1"
-        ],
         "types": [
           "manga"
         ],
         "statuses": [
           "finished"
+        ],
+        "genres_in": [
+          "1"
         ],
         "year_from": 2015,
         "order": {
@@ -39,7 +39,7 @@
               "small": "https://s.mfcdn.nl/images/poster/0/51/0511f36e6f312be62f967bff6d1505af@100.webp"
             },
             "rank": 4959,
-            "rated_avg": 5.89,
+            "rated_avg": 5.9,
             "slug": "i-somehow-got-strong-by-raising-skills-related-to-farming",
             "status": "finished",
             "title": "I Somehow Got Strong by Raising Skills Related to Farming",
@@ -115,7 +115,7 @@
               "small": "https://s.mfcdn.nl/images/poster/0/80/0805e11d0b5f8fb41798e7af46d30861@100.webp"
             },
             "rank": 0,
-            "rated_avg": 6,
+            "rated_avg": 7,
             "slug": "ex-armm",
             "status": "finished",
             "title": "EX-ARM",
@@ -609,5 +609,5 @@
       "type": "application/octet-stream"
     }
   },
-  "at": "2026-12-25T13:55:37.358Z"
+  "at": "2026-12-25T16:05:19.809Z"
 }

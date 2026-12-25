@@ -5,10 +5,12 @@
     null,
     {
       "filters": {
-        "pages": "min-50",
-        "pages-most": "100",
+        "pages": {
+          "from": 50,
+          "to": 100
+        },
         "stars": "four",
-        "favourites": "5"
+        "favourites": 5
       }
     }
   ],

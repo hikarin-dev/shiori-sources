@@ -5,8 +5,13 @@
     null,
     {
       "filters": {
-        "pages": "min-200",
-        "exclude": "vanilla, big dick"
+        "pages": {
+          "from": 200
+        },
+        "exclude": [
+          "vanilla",
+          "big dick"
+        ]
       }
     }
   ],

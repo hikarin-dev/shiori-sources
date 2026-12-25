@@ -11,7 +11,9 @@
         }
       ],
       "filters": {
-        "exclude": "female:bikini"
+        "exclude": [
+          "female:bikini"
+        ]
       },
       "sort": "published"
     }

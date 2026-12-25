@@ -202,9 +202,11 @@ it. For a site people already have galleries from, it's the key those galleries 
   Look at the page as a person sees it, its filters opened: `read <id> <address> "Show filters"` presses the control with
   those words first, and keeps a picture beside the words. Press the gear or menu in the site's header too:
   some keep filters there. A button with no words on it is pressed by its element's id (`"#menu"`). Count the site's tags: 200 or fewer
-  are options to tick, each group a filter with its leave-out, and only more than that are typed (`exclude`, with `tags`). In the manifest each takes the id the table of filters has for it and stands in that table's
-  order ([spec/package.md](spec/package.md), Filters), whatever the site's is, and the control its question asks for: a row of
-  boxes under one name is one filter of the kind `many`, never a `toggle` for each. Try each menu for what it does twice over (a second press that leaves out).
+  are options to tick in the one filter `tags`, a group for each kind the site has, `exclude` where one can be left out, and only more than that are typed (`exclude`). In the
+  manifest each takes the id and the kind the table of filters has for it ([spec/package.md](spec/package.md), Filters), whatever the site's is, and the control its question asks for: a row of
+  boxes under one name is one filter of the kind `many`, never a `toggle` for each; both ends of a measure are one `range`. Try each menu for what it does twice over (a second press that leaves out).
+  Then lay the window out (`layout`, `columns`): the rows in the table's order, short ones two by two, a list the site is known by as wide as it is there.
+- How several tags join is tried across the groups too, a genre with a theme: many sites join each group's own by "or" and the groups by "and", and that is no `any` of the filter `tags`.
   Its other parts are step 2's answers: `listings`, `words`, `reader`, `fields`, `versions`, `quality`, `api`.
 - `details`: how Browse's cards come by their tags, people, category, language and page or chapter counts (S3.6):
   `inline` where the list's answer has them, else `detailsOf`: `apart` where a few requests serve a whole part's
@@ -214,7 +216,7 @@ it. For a site people already have galleries from, it's the key those galleries 
 - One search asks for a genre, a type, a language, a status and a year at once, as many as the source has, with what one recorded title has of each (S3.4): read
   that every title it answers has them all.
 - Each filter is asked for once beside the same search without it. One that gives the same titles is asked again where it should
-  matter (two genres for "any of them", an older part for one that hides duplicates), and is left out in `options.json` if
+  matter (two tags for "any of them", an older part for one that hides duplicates), and is left out in `options.json` if
   it never does; an option a recorded answer shows finds nothing is left out too (S3.4). Options aren't asked one by one to look for such.
 - `settings`: what the person may choose. A site that keeps one series in many languages has
   `languages` (S2.5): none chosen by default, and the item says which it has. Every release is listed, in every language: the

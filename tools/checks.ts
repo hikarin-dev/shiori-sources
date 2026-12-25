@@ -13,7 +13,7 @@ import {
 } from './host.ts';
 import { DECLARABLE } from '../lib/words.ts';
 import { siteReplaces } from './lint.ts';
-import { choicesFault, fieldsFault, frontUnproven, inOrder, listingsFault, readerFault, tagsFault, togglesFault, uncounted, unproven, why, wordsFault, type OfferedMore } from './offered.ts';
+import { choicesFault, chosenParts, fieldsFault, frontUnproven, kindsFault, layoutFault, listingsFault, partsOf, readerFault, tagsFault, uncounted, unproven, why, wordsFault, type OfferedMore } from './offered.ts';
 import { joined, misfit, sameOfAll, untold } from './fits.ts';
 import { needsSignIn, type Package } from './store.ts';
 import type { Asked, Case, Loaded, Output, PageCase, PageSeen, PictureSeen, Ran } from './replay/shapes.ts';
@@ -166,12 +166,8 @@ function optionsFault(offered: Offered | undefined, manifest: Manifest): string 
     const unsaid = (kind === 'orders' ? sorts : filters).find((id) => !Object.values(said).includes(id));
     if (unsaid) return `options.json: the manifest's "${unsaid}" is none of the site's ${kind} it names`;
   }
-  const toggles = togglesFault(manifest.filters ?? []);
-  if (toggles) return toggles;
-  const typed = tagsFault(offered, manifest);
-  if (typed) return typed;
-  const order = inOrder(filters), moved = filters.findIndex((id, i) => id !== order[i]);
-  if (moved >= 0) return `the manifest's filters aren't in the library's order (package.md, Filters): "${filters[moved]}" stands where "${order[moved]}" belongs. In order: ${order.join(', ')}`;
+  const made = kindsFault(manifest.filters ?? []) ?? tagsFault(offered, manifest) ?? layoutFault(manifest);
+  if (made) return made;
   const apart = manifest.search && lists.find((id) => !sorts.includes(id) && !(typeof offered.lists?.[id] === 'string' && offered.lists[id].trim()));
   return apart ? `the list "${apart}" isn't an order of the search: make it one, or say in options.json (\`lists\`) why the site's search can't be in that order` : null;
 }
@@ -394,11 +390,12 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       const bare = (manifest.filters ?? []).find(({ id }) => asks.some(({ how }) => chose(how, id)) && !asks.some(({ how, items: got }) => chose(how, id) && got.length));
       if (bare) return none(`every case that chooses the filter "${bare.id}" finds nothing, which shows nothing of it: choose what a recorded title has`);
       // Each filter whose meaning the model has a word for is seen to hold on one title at least.
-      const shows = new Set(asks.flatMap(({ how, items: got }) => { const mute = untold(got, how, manifest); return got.length ? Object.keys(how.filters ?? {}).filter((id) => !mute.has(id)) : []; }));
-      const unseen = asks.flatMap(({ c, how, items: got }) => (got.length ? [...untold(got, how, manifest)].filter(([id]) => how.filters?.[id] !== undefined && !shows.has(id)).map(([, what]) => ({ c, what, ref: got[0]!.ref })) : []))[0];
+      const partsIn = (how: How) => (manifest.filters ?? []).flatMap((f) => chosenParts(f, how.filters?.[f.id]));
+      const shows = new Set(asks.flatMap(({ how, items: got }) => { const mute = untold(got, how, manifest); return got.length ? partsIn(how).filter((part) => !mute.has(part)) : []; }));
+      const unseen = asks.flatMap(({ c, how, items: got }) => (got.length ? [...untold(got, how, manifest)].filter(([part]) => partsIn(how).includes(part) && !shows.has(part)).map(([, what]) => ({ c, what, ref: got[0]!.ref })) : []))[0];
       if (unseen) return none(`${unseen.c.name} asks for ${unseen.what}, and no title it answers says whether it is: open one of them in an \`item\` case ("${unseen.ref}"), so it can be held against the filter`);
       const at = joined(manifest);
-      return !at.length || asks.some(({ how, items: got }) => got.length && at.every((id) => chose(how, id))) ? pass
+      return !at.length || asks.some(({ how, items: got }) => got.length && at.every((id) => chose(how, id) || partsIn(how).includes(id))) ? pass
         : none(`no case asks for ${at.join(', ')} at once and finds something (a site may join them by "or"): choose what one recorded title has of each`);
     },
     'S2.13': () => {
@@ -736,10 +733,10 @@ export function waiting(e: Evidence, all: Record<string, Verdict>): string[] {
     ...(manifest.lists ?? []).map((list) => (typeof list === 'string' ? list : (list as { id: string }).id))
       .filter((id) => !proved.some((c) => c.call === 'list' && args(c, 0) === id)).map((id): [string, string] => [`list:${id}`, `the list "${id}" is declared and no case asks it`]),
     ...(manifest.search && !proved.some((c) => c.call === 'search') ? [['search', 'search is declared and no case asks it'] as [string, string]] : []),
-    ...(manifest.filters ?? []).filter((f) => !proved.some((c) => {
-      const how = args(c, 2) as { filters?: Record<string, unknown> } | undefined;
-      return (c.call === 'list' || c.call === 'search') && how?.filters?.[f.id] !== undefined;
-    })).map((f): [string, string] => [`filter:${f.id}`, `the filter "${f.id}" is declared and no case chooses it`]),
+    ...(manifest.filters ?? []).flatMap((f) => {
+      const shown = new Set(proved.filter((c) => c.call === 'list' || c.call === 'search').flatMap((c) => chosenParts(f, (args(c, 2) as How | undefined)?.filters?.[f.id])));
+      return partsOf(f).filter((part) => !shown.has(part)).map((part): [string, string] => [`filter:${part}`, `the filter "${part}" is declared and no case chooses it`]);
+    }),
     ...(manifest.search?.people ?? []).filter((role) => !proved.some((c) => c.call === 'search' && (args(c, 2) as How | undefined)?.people?.some((p) => p.role === role)))
       .map((role): [string, string] => [`person:${role}`, `a search by a person in the role "${role}" is declared and no case asks it`]),
     ...(manifest.search?.languages?.length && !proved.some((c) => c.call === 'search' && (args(c, 2) as How | undefined)?.language !== undefined)

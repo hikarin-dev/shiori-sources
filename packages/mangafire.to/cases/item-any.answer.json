@@ -1,0 +1,709 @@
+{
+  "ref": "v572",
+  "title": "Three Days of Happiness",
+  "altTitles": [
+    {
+      "text": "Jumyou o Kaitotte Moratta. Ichinen ni Tsuki, Ichimanen de."
+    },
+    {
+      "text": "寿命を買い取ってもらった。一年につき、一万円で。"
+    },
+    {
+      "text": "3일간의 행복"
+    },
+    {
+      "text": "Aku Menjual Masa Hidupku Seharga 10.000 Yen Per Tahun."
+    },
+    {
+      "text": "Eu vendi minha vida por dez mil ienes por ano."
+    },
+    {
+      "text": "Hayatımı yılda 10.000 Yen'e sattım."
+    },
+    {
+      "text": "I Sold My Life for Ten Thousand Yen per Year."
+    },
+    {
+      "text": "I Sold Off My Lifespan. For Ten Thousand Yens Per Year."
+    },
+    {
+      "text": "senege mek telung dino"
+    },
+    {
+      "text": "Üç Günlük Mutluluk"
+    },
+    {
+      "text": "Tres Dias de Felicidad"
+    },
+    {
+      "text": "Sprzedałem swoje życie za 10000 jenów rocznie"
+    },
+    {
+      "text": "Три Дні Щастя"
+    },
+    {
+      "text": "Я продав своє життя по 10000 єн за рік"
+    },
+    {
+      "text": "Я распродал свою жизнь по 10000 иен за год"
+    },
+    {
+      "text": "我用一年一万日元卖掉寿命"
+    },
+    {
+      "text": "我用一年一萬日元賣掉壽命"
+    },
+    {
+      "text": "수명을 팔았다. 1년당, 1만엔에"
+    },
+    {
+      "text": "Le prix du reste de ma vie"
+    },
+    {
+      "text": "Өмірімнің жылдарын 10000 йеннен саттым"
+    },
+    {
+      "text": "Ba Ngày Hạnh Phúc"
+    },
+    {
+      "text": "Үш күндік бақыт"
+    },
+    {
+      "text": "Tôi Bán Tuổi Thọ Với Giá 10 Nghìn Yên Mỗi Năm"
+    },
+    {
+      "text": "수명을 팔았다. 1년에 1만 엔으로"
+    },
+    {
+      "text": "El precio de mi vida"
+    },
+    {
+      "text": "Hayatımı Yıllık 10 Bin Yen'e Sattım"
+    },
+    {
+      "text": "Ich habe mein Leben für 10.000 Yen pro Jahr verkauft"
+    },
+    {
+      "text": "Il prezzo di una vita"
+    },
+    {
+      "text": "Il prezzo di una vita - I sold my life for ten thousand yen per year."
+    },
+    {
+      "text": "I Sold My Life For Ten Thousand Yen Per Year"
+    },
+    {
+      "text": "I Sold Off My Lifespan, For 10,000 Yen A Year."
+    },
+    {
+      "text": "Jumyou wo Kaitotte Moratta. Ichinen ni Tsuki, Ichimanen de."
+    },
+    {
+      "text": "Jumyō wo Kaitotte Moratta. Ichinen ni Tsuki, Ichiman'en de."
+    },
+    {
+      "text": "Sprzedałem swoje życie za 10 000 jenów rocznie"
+    },
+    {
+      "text": "Я распродал свою жизнь по десять тысяч иен за год"
+    },
+    {
+      "text": "Я распродал свою жизнь по десять тысяч йен за год"
+    },
+    {
+      "text": "من طول عمرم رو در ازای ۱۰ هزار ین برای هر سال فروختم."
+    },
+    {
+      "text": "以一年一萬圓的價格，賣掉我剩餘的壽命。"
+    }
+  ],
+  "description": "A twenty-year-old with little hope for the future discovers a shop that buys lifespan, time, and health. This is a story dealing with the ensuing consequences.",
+  "cover": "https://s.mfcdn.nl/images/poster/7/89/78952224e741cf8ad5063f2b6f744461.webp",
+  "people": [
+    {
+      "name": "Taguchi Shouichi",
+      "roles": [
+        "story",
+        "art"
+      ]
+    },
+    {
+      "name": "Miaki Sugaru",
+      "roles": [
+        "story"
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "kind": "genre",
+      "name": "drama"
+    },
+    {
+      "kind": "genre",
+      "name": "romance"
+    },
+    {
+      "kind": "genre",
+      "name": "psychological"
+    },
+    {
+      "kind": "genre",
+      "name": "slice of life"
+    },
+    {
+      "kind": "genre",
+      "name": "philosophical"
+    },
+    {
+      "kind": "theme",
+      "name": "supernatural"
+    },
+    {
+      "kind": "demographic",
+      "name": "shounen"
+    },
+    {
+      "kind": "tag",
+      "name": "time capsule"
+    },
+    {
+      "kind": "tag",
+      "name": "despair"
+    },
+    {
+      "kind": "tag",
+      "name": "art"
+    },
+    {
+      "kind": "tag",
+      "name": "smoking"
+    },
+    {
+      "kind": "tag",
+      "name": "drawing"
+    },
+    {
+      "kind": "tag",
+      "name": "college"
+    },
+    {
+      "kind": "tag",
+      "name": "childhood promise"
+    },
+    {
+      "kind": "tag",
+      "name": "male protagonist"
+    },
+    {
+      "kind": "tag",
+      "name": "character growth"
+    },
+    {
+      "kind": "tag",
+      "name": "based on a novel"
+    },
+    {
+      "kind": "tag",
+      "name": "seeing things other humans can't"
+    },
+    {
+      "kind": "tag",
+      "name": "cohabitation"
+    },
+    {
+      "kind": "tag",
+      "name": "depression"
+    },
+    {
+      "kind": "tag",
+      "name": "female lead falls in love first"
+    },
+    {
+      "kind": "tag",
+      "name": "poor protagonist"
+    },
+    {
+      "kind": "tag",
+      "name": "part-time job"
+    },
+    {
+      "kind": "tag",
+      "name": "friends grow distant"
+    },
+    {
+      "kind": "tag",
+      "name": "poor male lead"
+    },
+    {
+      "kind": "tag",
+      "name": "urban fantasy"
+    },
+    {
+      "kind": "tag",
+      "name": "primarily adult cast"
+    },
+    {
+      "kind": "tag",
+      "name": "flashbacks"
+    },
+    {
+      "kind": "tag",
+      "name": "personality change"
+    },
+    {
+      "kind": "tag",
+      "name": "kuudere"
+    },
+    {
+      "kind": "tag",
+      "name": "childhood friends"
+    },
+    {
+      "kind": "tag",
+      "name": "coming of age"
+    },
+    {
+      "kind": "tag",
+      "name": "philosophy"
+    },
+    {
+      "kind": "tag",
+      "name": "loner protagonist"
+    },
+    {
+      "kind": "tag",
+      "name": "limited lifespan"
+    },
+    {
+      "kind": "tag",
+      "name": "mysterious character"
+    },
+    {
+      "kind": "tag",
+      "name": "deliberate loner"
+    },
+    {
+      "kind": "tag",
+      "name": "photography"
+    },
+    {
+      "kind": "tag",
+      "name": "mysterious store/products/services"
+    },
+    {
+      "kind": "tag",
+      "name": "moped"
+    },
+    {
+      "kind": "tag",
+      "name": "artist"
+    },
+    {
+      "kind": "tag",
+      "name": "dying protagonist"
+    },
+    {
+      "kind": "tag",
+      "name": "travelling female and male pair"
+    },
+    {
+      "kind": "tag",
+      "name": "mysterious female lead"
+    },
+    {
+      "kind": "tag",
+      "name": "invisibility"
+    },
+    {
+      "kind": "tag",
+      "name": "gloomy protagonist"
+    },
+    {
+      "kind": "tag",
+      "name": "calm female lead"
+    },
+    {
+      "kind": "tag",
+      "name": "lonely protagonist"
+    },
+    {
+      "kind": "tag",
+      "name": "uncommon services/store"
+    }
+  ],
+  "category": "manga",
+  "rating": "safe",
+  "status": "completed",
+  "years": {
+    "start": 2016
+  },
+  "updated": 1677309564,
+  "languages": [
+    "en",
+    "es",
+    "es-419",
+    "pt-BR"
+  ],
+  "links": [
+    {
+      "site": "MyAnimeList",
+      "id": "100448",
+      "url": "https://myanimelist.net/manga/100448"
+    },
+    {
+      "site": "AniList",
+      "id": "97553",
+      "url": "https://anilist.co/manga/97553"
+    },
+    {
+      "site": "MangaUpdates",
+      "url": "https://mangaupdates.com/series/dzugf4q"
+    },
+    {
+      "site": "MangaDex",
+      "url": "https://mangadex.org/title/9e03b2ca-5191-44a6-88b6-c0cd49d06b51"
+    },
+    {
+      "site": "MangaBaka",
+      "url": "https://mangabaka.org/26296"
+    }
+  ],
+  "stats": {
+    "score": 9.7,
+    "votes": 398,
+    "favourites": 10192,
+    "rank": 2508
+  },
+  "extra": {
+    "kind": "title",
+    "titleHid": "v572",
+    "title": {
+      "alt_titles": [
+        "Jumyou o Kaitotte Moratta. Ichinen ni Tsuki, Ichimanen de.",
+        "寿命を買い取ってもらった。一年につき、一万円で。",
+        "3일간의 행복",
+        "Aku Menjual Masa Hidupku Seharga 10.000 Yen Per Tahun.",
+        "Eu vendi minha vida por dez mil ienes por ano.",
+        "Hayatımı yılda 10.000 Yen'e sattım.",
+        "I Sold My Life for Ten Thousand Yen per Year.",
+        "I Sold Off My Lifespan. For Ten Thousand Yens Per Year.",
+        "senege mek telung dino",
+        "Üç Günlük Mutluluk",
+        "Tres Dias de Felicidad",
+        "Sprzedałem swoje życie za 10000 jenów rocznie",
+        "Три Дні Щастя",
+        "Я продав своє життя по 10000 єн за рік",
+        "Я распродал свою жизнь по 10000 иен за год",
+        "我用一年一万日元卖掉寿命",
+        "我用一年一萬日元賣掉壽命",
+        "수명을 팔았다. 1년당, 1만엔에",
+        "Le prix du reste de ma vie",
+        "Өмірімнің жылдарын 10000 йеннен саттым",
+        "Ba Ngày Hạnh Phúc",
+        "Үш күндік бақыт",
+        "Tôi Bán Tuổi Thọ Với Giá 10 Nghìn Yên Mỗi Năm",
+        "수명을 팔았다. 1년에 1만 엔으로",
+        "El precio de mi vida",
+        "Hayatımı Yıllık 10 Bin Yen'e Sattım",
+        "Ich habe mein Leben für 10.000 Yen pro Jahr verkauft",
+        "Il prezzo di una vita",
+        "Il prezzo di una vita - I sold my life for ten thousand yen per year.",
+        "I Sold My Life For Ten Thousand Yen Per Year",
+        "I Sold Off My Lifespan, For 10,000 Yen A Year.",
+        "Jumyou wo Kaitotte Moratta. Ichinen ni Tsuki, Ichimanen de.",
+        "Jumyō wo Kaitotte Moratta. Ichinen ni Tsuki, Ichiman'en de.",
+        "Sprzedałem swoje życie za 10 000 jenów rocznie",
+        "Я распродал свою жизнь по десять тысяч иен за год",
+        "Я распродал свою жизнь по десять тысяч йен за год",
+        "من طول عمرم رو در ازای ۱۰ هزار ین برای هر سال فروختم.",
+        "以一年一萬圓的價格，賣掉我剩餘的壽命。"
+      ],
+      "anilist_id": "97553",
+      "artists": [
+        {
+          "id": 272324,
+          "name": "Taguchi Shouichi"
+        }
+      ],
+      "authors": [
+        {
+          "id": 197590,
+          "name": "Taguchi Shouichi"
+        },
+        {
+          "id": 305278,
+          "name": "Miaki Sugaru"
+        }
+      ],
+      "chapter_updated_at": 1677309564,
+      "content_rating": "safe",
+      "demographics": [
+        {
+          "id": 268918,
+          "name": "Shounen"
+        }
+      ],
+      "follows": 10192,
+      "formats": [],
+      "genres": [
+        {
+          "id": 6,
+          "name": "Drama"
+        },
+        {
+          "id": 26,
+          "name": "Romance"
+        },
+        {
+          "id": 536,
+          "name": "Psychological"
+        },
+        {
+          "id": 538,
+          "name": "Slice of Life"
+        },
+        {
+          "id": 268925,
+          "name": "Philosophical"
+        }
+      ],
+      "has_volumes": true,
+      "id": "v572",
+      "languages": [
+        "en",
+        "es",
+        "es-la",
+        "pt-br"
+      ],
+      "latest_chapter": 16.5,
+      "links": [
+        {
+          "host": "myanimelist.net",
+          "name": "MyAnimeList",
+          "site": "mal",
+          "url": "https://myanimelist.net/manga/100448"
+        },
+        {
+          "host": "anilist.co",
+          "name": "AniList",
+          "site": "al",
+          "url": "https://anilist.co/manga/97553"
+        },
+        {
+          "host": "mangaupdates.com",
+          "name": "MangaUpdates",
+          "site": "mu",
+          "url": "https://mangaupdates.com/series/dzugf4q"
+        },
+        {
+          "host": "mangadex.org",
+          "name": "MangaDex",
+          "site": "md",
+          "url": "https://mangadex.org/title/9e03b2ca-5191-44a6-88b6-c0cd49d06b51"
+        },
+        {
+          "host": "mangabaka.org",
+          "name": "MangaBaka",
+          "site": "mb",
+          "url": "https://mangabaka.org/26296"
+        }
+      ],
+      "mal_id": "100448",
+      "poster": {
+        "large": "https://s.mfcdn.nl/images/poster/7/89/78952224e741cf8ad5063f2b6f744461.webp",
+        "medium": "https://s.mfcdn.nl/images/poster/7/89/78952224e741cf8ad5063f2b6f744461@300.webp",
+        "small": "https://s.mfcdn.nl/images/poster/7/89/78952224e741cf8ad5063f2b6f744461@100.webp"
+      },
+      "rank": 2508,
+      "rated_avg": 9.69,
+      "rating": {
+        "average": 9.7,
+        "count": 398
+      },
+      "slug": "three-days-of-happiness",
+      "status": "finished",
+      "synopsis_html": "A twenty-year-old with little hope for the future discovers a shop that buys lifespan, time, and health. This is a story dealing with the ensuing consequences.",
+      "tags": [
+        {
+          "id": 4724,
+          "name": "time capsule"
+        },
+        {
+          "id": 8502,
+          "name": "despair"
+        },
+        {
+          "id": 18241,
+          "name": "art"
+        },
+        {
+          "id": 59948,
+          "name": "smoking"
+        },
+        {
+          "id": 70771,
+          "name": "drawing"
+        },
+        {
+          "id": 191350,
+          "name": "college"
+        },
+        {
+          "id": 331234,
+          "name": "Childhood Promise"
+        },
+        {
+          "id": 331243,
+          "name": "Male Protagonist"
+        },
+        {
+          "id": 331275,
+          "name": "Character Growth"
+        },
+        {
+          "id": 331386,
+          "name": "Based on a Novel"
+        },
+        {
+          "id": 332260,
+          "name": "Seeing Things Other Humans Can't"
+        },
+        {
+          "id": 332336,
+          "name": "Cohabitation"
+        },
+        {
+          "id": 332553,
+          "name": "Depression"
+        },
+        {
+          "id": 332651,
+          "name": "Female Lead Falls in Love First"
+        },
+        {
+          "id": 334170,
+          "name": "Poor Protagonist"
+        },
+        {
+          "id": 334557,
+          "name": "Part-Time Job"
+        },
+        {
+          "id": 335020,
+          "name": "Friends Grow Distant"
+        },
+        {
+          "id": 335267,
+          "name": "Poor Male Lead"
+        },
+        {
+          "id": 335334,
+          "name": "Urban Fantasy"
+        },
+        {
+          "id": 336506,
+          "name": "Primarily Adult Cast"
+        },
+        {
+          "id": 336529,
+          "name": "Flashbacks"
+        },
+        {
+          "id": 336582,
+          "name": "Personality Change"
+        },
+        {
+          "id": 336604,
+          "name": "Kuudere"
+        },
+        {
+          "id": 336640,
+          "name": "Childhood Friends"
+        },
+        {
+          "id": 336671,
+          "name": "Coming of Age"
+        },
+        {
+          "id": 336675,
+          "name": "Philosophy"
+        },
+        {
+          "id": 336776,
+          "name": "Loner Protagonist"
+        },
+        {
+          "id": 337160,
+          "name": "Limited Lifespan"
+        },
+        {
+          "id": 337168,
+          "name": "Mysterious Character"
+        },
+        {
+          "id": 337210,
+          "name": "Deliberate Loner"
+        },
+        {
+          "id": 337260,
+          "name": "Photography"
+        },
+        {
+          "id": 337283,
+          "name": "Mysterious Store/Products/Services"
+        },
+        {
+          "id": 337374,
+          "name": "Moped"
+        },
+        {
+          "id": 337482,
+          "name": "Artist"
+        },
+        {
+          "id": 337769,
+          "name": "Dying Protagonist"
+        },
+        {
+          "id": 337814,
+          "name": "Travelling Female and Male Pair"
+        },
+        {
+          "id": 337837,
+          "name": "Mysterious Female Lead"
+        },
+        {
+          "id": 337949,
+          "name": "Invisibility"
+        },
+        {
+          "id": 337969,
+          "name": "Gloomy Protagonist"
+        },
+        {
+          "id": 338173,
+          "name": "Calm Female Lead"
+        },
+        {
+          "id": 338174,
+          "name": "Lonely Protagonist"
+        },
+        {
+          "id": 338175,
+          "name": "Uncommon Services/Store"
+        }
+      ],
+      "themes": [
+        {
+          "id": 268961,
+          "name": "Supernatural"
+        }
+      ],
+      "title": "Three Days of Happiness",
+      "type": "manga",
+      "url": "/title/v572-three-days-of-happiness",
+      "year": 2016
+    }
+  }
+}

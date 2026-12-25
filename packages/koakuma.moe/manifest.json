@@ -1,5 +1,5 @@
 {
-  "spec": "1.1",
+  "spec": "1.2",
   "id": "koakuma.moe",
   "name": "Koakuma",
   "home": "https://koakuma.moe",
@@ -259,7 +259,40 @@
           "id": "cosplay",
           "name": "Cosplay"
         }
-      ]
+      ],
+      "columns": 5
+    },
+    {
+      "id": "collection",
+      "name": "Partitions",
+      "kind": "many",
+      "on": [
+        "latest",
+        "popular",
+        "popular-day",
+        "popular-month",
+        "popular-halfyear",
+        "popular-year",
+        "search"
+      ],
+      "options": [
+        {
+          "id": "koharu",
+          "name": "Koharu",
+          "hint": "Official translations and uncensored works"
+        },
+        {
+          "id": "sukebe",
+          "name": "Sukebe",
+          "hint": "Panda backup and mirror"
+        },
+        {
+          "id": "koakuma",
+          "name": "Koakuma",
+          "hint": "General"
+        }
+      ],
+      "columns": 3
     },
     {
       "id": "language",
@@ -335,69 +368,34 @@
           "id": "none",
           "name": "No text"
         }
-      ]
+      ],
+      "look": "search"
     },
     {
       "id": "exclude",
-      "name": "Leave out tags (by commas)",
-      "kind": "text",
+      "name": "Leave out tags",
+      "kind": "words",
       "on": [
         "search"
       ]
     },
     {
-      "id": "after",
-      "name": "Posted on or after (YYYY-MM-DD)",
-      "kind": "text",
+      "id": "posted",
+      "name": "Posted",
+      "kind": "range",
       "on": [
         "search"
-      ]
-    },
-    {
-      "id": "before",
-      "name": "Posted on or before (YYYY-MM-DD)",
-      "kind": "text",
-      "on": [
-        "search"
-      ]
+      ],
+      "of": "date"
     },
     {
       "id": "pages",
       "name": "Pages",
-      "kind": "one",
+      "kind": "range",
       "on": [
         "search"
       ],
-      "options": [
-        {
-          "id": "any",
-          "name": "Any"
-        },
-        {
-          "id": "min-20",
-          "name": "20+"
-        },
-        {
-          "id": "min-50",
-          "name": "50+"
-        },
-        {
-          "id": "min-100",
-          "name": "100+"
-        },
-        {
-          "id": "min-200",
-          "name": "200+"
-        }
-      ]
-    },
-    {
-      "id": "pages-most",
-      "name": "At most pages",
-      "kind": "text",
-      "on": [
-        "search"
-      ]
+      "of": "number"
     },
     {
       "id": "stars",
@@ -427,42 +425,15 @@
           "id": "five",
           "name": "5 stars"
         }
-      ]
+      ],
+      "look": "segments"
     },
     {
       "id": "favourites",
-      "name": "At least favourites",
-      "kind": "text",
+      "name": "Favourites",
+      "kind": "number",
       "on": [
         "search"
-      ]
-    },
-    {
-      "id": "collection",
-      "name": "Partitions",
-      "kind": "many",
-      "on": [
-        "latest",
-        "popular",
-        "popular-day",
-        "popular-month",
-        "popular-halfyear",
-        "popular-year",
-        "search"
-      ],
-      "options": [
-        {
-          "id": "koharu",
-          "name": "Koharu"
-        },
-        {
-          "id": "sukebe",
-          "name": "Sukebe"
-        },
-        {
-          "id": "koakuma",
-          "name": "Koakuma"
-        }
       ]
     },
     {
@@ -485,7 +456,8 @@
           "id": "torrent",
           "name": "With a torrent"
         }
-      ]
+      ],
+      "columns": 3
     },
     {
       "id": "hide",
@@ -503,8 +475,35 @@
           "id": "rough",
           "name": "Rough or machine translations"
         }
-      ]
+      ],
+      "columns": 2
     }
+  ],
+  "layout": [
+    [
+      "category"
+    ],
+    [
+      "collection"
+    ],
+    [
+      "language",
+      "exclude"
+    ],
+    [
+      "posted",
+      "pages"
+    ],
+    [
+      "stars",
+      "favourites"
+    ],
+    [
+      "only"
+    ],
+    [
+      "hide"
+    ]
   ],
   "details": "apart",
   "settings": [

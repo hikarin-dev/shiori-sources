@@ -5,14 +5,20 @@
     null,
     {
       "filters": {
-        "genre": [
-          "romance",
-          "horror"
-        ],
-        "any": true,
-        "year": "2015",
-        "year-to": "2018",
-        "chapters-most": "40"
+        "year": {
+          "from": 2015,
+          "to": 2018
+        },
+        "chapters": {
+          "to": 40
+        },
+        "tags": {
+          "in": [
+            "romance",
+            "school-life"
+          ],
+          "match": "any"
+        }
       },
       "sort": "followed"
     }
@@ -21,7 +27,7 @@
     "S3.4"
   ],
   "asks": [
-    "page-site-get-446976d3"
+    "page-site-get-060bedc3"
   ],
   "gives": "search-any.answer.json"
 }

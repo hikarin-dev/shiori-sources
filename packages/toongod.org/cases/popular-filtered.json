@@ -5,13 +5,15 @@
     null,
     {
       "filters": {
-        "genre": [
-          "action",
-          "romance"
-        ],
         "status": [
           "completed"
-        ]
+        ],
+        "tags": {
+          "in": [
+            "action",
+            "romance"
+          ]
+        }
       }
     }
   ],

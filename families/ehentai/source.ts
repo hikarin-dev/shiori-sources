@@ -4,8 +4,9 @@
 // and a page's picture is the address its viewer page shows. A site's own values (`site`): `home`, its front page;
 // `api`, its API's address. Neither site says whose account is signed in on a page a source can read (NOTES.md).
 import {
-  absolute, all, attr, category, compact, count, defineSource, fail, first, lines, namespaced, parse, people, plain, text,
-  type Derived, type How, type Item, type Json, type Page, type Part, type PictureAnswer, type Read, type Tag,
+  absolute, all, attr, category, compact, count, defineSource, fail, first, lines, listIn, namespaced, parse, people,
+  plain, rangeIn, text, type Derived, type How, type Item, type Json, type Page, type Part, type PictureAnswer,
+  type Read, type Tag,
 } from '../../lib/index.ts';
 
 const MOST_A_REQUEST = 25;      // galleries the API answers at once (the API's page: "25 entries per request")
@@ -22,8 +23,6 @@ const BITS: Record<string, number> = {
 const ALL_BITS = 1023;
 // The minimum rating, as the search's `f_srdd`.
 const STARS: Record<string, number> = { two: 2, three: 3, four: 4, five: 5 };
-// The fewest pages, as the search's `f_spf`.
-const FEWEST: Record<string, number> = { 'min-20': 20, 'min-50': 50, 'min-100': 100, 'min-200': 200 };
 // The toplists' numbers (`tl`), by the lists' ids, and how many parts of 50 the site shows of one.
 const TOPLISTS: Record<string, number> = { 'popular-day': 15, 'popular-month': 13, 'popular-year': 12, 'popular-all': 11 };
 const TOPLIST_PARTS = 200;
@@ -227,12 +226,6 @@ export default defineSource((h, site) => {
     return url.href;
   };
 
-  // What is chosen of a filter with options to tick.
-  const many = (how: How | undefined, id: string): string[] => {
-    const chosen = how?.filters?.[id];
-    return Array.isArray(chosen) ? chosen.filter((c): c is string => typeof c === 'string') : [];
-  };
-
   // The search's words: the query, then each tag, person and language in the site's syntax (`female:"name$"`).
   const words = (query: string, how?: How): string => {
     const quoted = (space: string, name: string) => `${space}:"${name.replace(/"/g, '')}$"`;
@@ -242,10 +235,9 @@ export default defineSource((h, site) => {
     if (how?.language && LANGUAGES[how.language]) terms.push(quoted('language', LANGUAGES[how.language]!));
     const uploader = text(how?.filters?.uploader);
     if (uploader) terms.push(`uploader:"${uploader.replace(/"/g, '')}"`);
-    // Tags left out, by commas: in the namespace given (`female:glasses`), else in any.
-    const out = how?.filters?.exclude;
-    for (const one of typeof out === 'string' ? out.toLowerCase().split(',') : []) {
-      const [, space, name] = /^\s*-*(?:([a-z]+):)?(.*?)\s*$/.exec(one.replace(/["$]/g, ''))!;
+    // Tags left out: in the namespace given (`female:glasses`), else in any.
+    for (const one of listIn(how, 'exclude')) {
+      const [, space, name] = /^\s*-*(?:([a-z]+):)?(.*?)\s*$/.exec(one.toLowerCase().replace(/["$]/g, ''))!;
       if (name) terms.push(space ? `-${quoted(space, name)}` : `-"${name}$"`);
     }
     return terms.filter(Boolean).join(' ');
@@ -301,22 +293,21 @@ export default defineSource((h, site) => {
       const url = new URL(`${home}/`);
       const f = words(query, how);
       if (f) url.searchParams.set('f_search', f);
-      const kept = many(how, 'category').filter((c) => c in BITS);
+      const kept = listIn(how, 'category').filter((c) => c in BITS);
       if (kept.length) url.searchParams.set('f_cats', String(ALL_BITS - kept.reduce((sum, c) => sum + BITS[c]!, 0)));
       const stars = STARS[String(how?.filters?.stars ?? '')];
       if (stars) { url.searchParams.set('f_srdd', String(stars)); url.searchParams.set('f_sr', 'on'); }
-      const fewest = FEWEST[String(how?.filters?.pages ?? '')];
-      if (fewest) url.searchParams.set('f_spf', String(fewest));
-      const most = /^\s*(\d{1,4})\s*$/.exec(String(how?.filters?.['pages-most'] ?? ''))?.[1];
-      if (most) url.searchParams.set('f_spt', most);
-      const only = many(how, 'only'), lifted = many(how, 'lift');
+      const pages = rangeIn(how, 'pages');
+      if (pages.from) url.searchParams.set('f_spf', String(pages.from));
+      if (pages.to) url.searchParams.set('f_spt', String(pages.to));
+      const only = listIn(how, 'only'), lifted = listIn(how, 'lift');
       if (only.includes('expunged')) url.searchParams.set('f_sh', 'on');
       if (only.includes('torrent')) url.searchParams.set('f_sto', 'on');
       for (const [id, name] of Object.entries(LIFTED)) if (lifted.includes(id)) url.searchParams.set(name, 'on');
       if ([...url.searchParams.keys()].some((name) => /^f_s[hptf]/.test(name))) url.searchParams.set('advsearch', '1');
       // From a day back: the site's own "Seek", which counts that day in.
-      const before = /^\s*(\d{4}(?:-\d\d){0,2})\s*$/.exec(String(how?.filters?.before ?? ''))?.[1];
-      if (before && !next) { url.searchParams.set('next', '1'); url.searchParams.set('seek', before); }
+      const before = how?.filters?.before;
+      if (typeof before === 'string' && !next) { url.searchParams.set('next', '1'); url.searchParams.set('seek', before); }
       return results(paged(url, next));
     },
 

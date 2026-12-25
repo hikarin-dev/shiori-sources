@@ -220,7 +220,8 @@ of the points beside it.
 |---|---|
 | The manifest fits the schema, and its patterns are well made | S1.1, S1.6, S1.7, S1.9, S1.11, S4.7, S7.1, S7.5, S8.1, S8.3 |
 | It has an icon, which answered as the app asks for it in the last `live`, or is drawn in the manifest | S1.17 |
-| Its filters ask as every source's do: boxes to tick are one filter's options, never a `toggle` each | S3.4 |
+| Its filters ask as every source's do: each id of the table of filters ([package.md](package.md), Filters) is of its kind there, boxes to tick are one filter's options, never a `toggle` each, and a tag's leave-out, the other end of a range and the way tags join are no filters of their own | S3.4 |
+| Its filters' window is laid out (`layout`): the rows in the library's order, tags and a long list on a row of their own, a list of over 20 names a box to search | S3.4 |
 | What an `na`'s evidence names in this repository is there | S1.9 |
 | Every word the manifest declares is in the spec's list, by its spelling and name | S1.16 |
 | The package's files and their lint | S1.2, S1.3, S1.5, S4.1, S4.2, S4.5, S5.1, S5.2, S7.3 |
@@ -242,7 +243,7 @@ of the points beside it.
 | A list's parts move on: no item twice, and the last `next` is `null`. `options.json` (`listings`) names every list the site shows, each a list or an order of the source or left out for one of the reasons there are ([package.md](package.md)). Each list the search has no order for, and each its front page shows ("Front page: …"), has a page case that shows it (`list`), and `live` found most of its first ten titles on the site's page, in that order | S3.1 |
 | A window of time (today, this week) is a list or an order, never a filter | S3.4 |
 | What a search or a list answers is what it was asked for: four titles in five of those whose card says the detail fit each filter, tag, person and language of the case. Every filter is chosen by a case that finds something, one title at least saying the detail (on its card, or opened by an `item` case), and one case asks at once for the genre, the type, the language, the status and the year, as many of them as the source has, and finds something | S3.4, S3.5 |
-| `options.json` and the manifest name the same orders and filters, each left out has its reason, the manifest's filters come in the library's order ([package.md](package.md), Filters), and each list is an order of the search or says why not; `words` says what the search box understands, each a filter, a part of the search, typed (never a number or a day), or left out for a reason. `choices` counts what the site has of each filter that is a list of its words, and the options and those left out by name make up the count, and no recorded title has a genre, theme, format, warning or demographic that is neither. `exclude` is typed only where the site has over 200 tags (`tags`) | S3.4 |
+| `options.json` and the manifest name the same orders and filters, each left out has its reason, and each list is an order of the search or says why not; `words` says what the search box understands, each a filter, a part of the search, typed (never a number or a day), or left out for a reason. `choices` counts what the site has of each filter, or group of tags, that is a list of its words, and the options and those left out by name make up the count, and no recorded title has a genre, theme, format, warning or demographic that is neither. `exclude` is typed only where the site has over 200 tags (`tags`) | S3.4 |
 | `options.json` says what the site's API offers: every request by the call that makes it or why it's left out, its documentation or the site's own scripts they were read in (`client`), and whether it answers several items at once, gives a whole work as one file, and what a key adds. A request for several items isn't left unused by `details: each`, nor a file by a source with no `archive` | S3.16 |
 | Thumbnails go on to the last page the item says, shown by a long work | S3.10 |
 | The tags, people, counts, category and language an item says are on a card too, and `details` says `apart` or `each` by what they cost; `apart` is shown with as many cards as the longest part has | S3.6 |
@@ -289,7 +290,7 @@ Each point of a source is one of:
   (S5.2) is reported and waits for no one. The release job stops on each until the owner has recorded their acceptance in
   `accepted.json`, the one file only they edit.
   - A declaration with no case is named there by what it is: `list:popular`, `search`,
-    `filter:period`, `sort:popular` (every order but the site's own first one), `person:art`
+    `filter:status`, a part of a filter's value (`filter:pages.to`, `filter:tags.genre`, `filter:tags.not.genre`, `filter:tags.match.any`), `sort:popular` (every order but the site's own first one), `person:art`
     (a role `search.people` names), `language` (`search.languages`),
     `unlocks:bought` (what a sign-in opens, with no case signed in). `check` lists each one until a case asks it or the owner accepts it.
   - A `where` point the site lacks is `n/a` with its evidence, listed, and the release goes on. One the site may have with no

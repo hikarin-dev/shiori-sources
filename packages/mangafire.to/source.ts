@@ -2,8 +2,9 @@
 // through the site's current API (`/api/v2`), asked by the site's own client in a hidden page of the site (page.ts):
 // the client signs each request and decodes each answer itself, so nothing of either is carried here.
 import {
-  CATEGORIES, category, compact, defineSource, fail, mergePeople, people, plain, seconds, tag, text,
-  type Chapter, type Derived, type How, type Item, type Json, type Moved, type Part, type Read, type Status, type TagKind,
+  CATEGORIES, category, compact, defineSource, fail, listIn, mergePeople, people, plain, rangeIn, seconds, tag, tagsIn,
+  text, type Chapter, type Derived, type How, type Item, type Json, type Moved, type Part, type Read, type Status,
+  type TagKind,
 } from '../../lib/index.ts';
 
 const HOME = 'https://mangafire.to';
@@ -37,10 +38,7 @@ const TOPS: Record<string, [string, number]> = {
 };
 // The filters that choose any of their options, as the site's parameters.
 const MANY: Record<string, string> = {
-  genre: 'genres_in', 'not-genre': 'genres_ex', theme: 'theme_ids', demographic: 'demographics', type: 'types',
-  // (What is left out is one list there, whatever it is.)
-  'not-theme': 'genres_ex', 'not-demographic': 'genres_ex',
-  status: 'statuses', rating: 'content_ratings',
+  type: 'types', status: 'statuses', rating: 'content_ratings',
 };
 // The site's genres (formats among them: its search takes both as genres), themes and demographics, as its own
 // Browse page finds them (by id), each by the manifest's id for it: its name in lower case, words joined by '-'.
@@ -73,8 +71,7 @@ const DEMOGRAPHICS: Record<string, string> = {
 /** A tag's name as the manifest's id for it. */
 const optionId = (name: string) => { const s = name.toLowerCase().replace(/[^a-z0-9]+/g, '-'); return s === '4-koma' ? 'four-koma' : s; };
 const ALL_GENRES: Record<string, string> = { ...GENRES, ...FORMATS };
-// The filters choosing any of their options by the site's id, and the table that says it.
-const BY_ID: Record<string, Record<string, string>> = { genre: ALL_GENRES, 'not-genre': ALL_GENRES, theme: THEMES, demographic: DEMOGRAPHICS, 'not-theme': THEMES, 'not-demographic': DEMOGRAPHICS };
+const TAGS: Record<string, string> = { ...ALL_GENRES, ...THEMES, ...DEMOGRAPHICS };
 
 type Obj = Record<string, unknown>;
 type Params = Record<string, string | number | (string | number)[] | Record<string, string>>;
@@ -318,17 +315,17 @@ export default defineSource((h) => {
     if (words) params.keyword = words.slice(0, 200);
     const add = (param: string, id: string) => { const was = (params[param] ?? []) as string[]; if (!was.includes(id)) params[param] = [...was, id]; };
     for (const [filter, param] of Object.entries(MANY)) {
-      for (const value of asList(how?.filters?.[filter])) {
-        const id = BY_ID[filter] ? BY_ID[filter][String(value)] : String(value);
-        if (id !== undefined) add(param, id);
-      }
+      for (const value of listIn(how, filter)) add(param, value);
     }
-    const year = num(how?.filters?.year), least = num(how?.filters?.chapters);
-    if (year && Number.isInteger(year)) params.year_from = year;
-    if (least && Number.isInteger(least)) params.min_chap = least;
-    const until = num(how?.filters?.['year-to']), most = num(how?.filters?.['chapters-most']);
-    if (until && Number.isInteger(until)) params.year_to = until;
-    if (most && Number.isInteger(most)) params.max_chap = most;
+    // (Its lists of genres, to have and to leave out, take a theme and a demographic by id too, so what is chosen joins as one.)
+    const tags = tagsIn(how);
+    for (const one of tags.in) if (TAGS[one]) add('genres_in', TAGS[one]);
+    for (const one of tags.out) if (TAGS[one]) add('genres_ex', TAGS[one]);
+    const year = rangeIn(how, 'year'), chapters = rangeIn(how, 'chapters');
+    if (year.from) params.year_from = year.from;
+    if (chapters.from) params.min_chap = chapters.from;
+    if (year.to) params.year_to = year.to;
+    if (chapters.to) params.max_chap = chapters.to;
     if (how?.filters?.hot === true) params.hot = 1;
     for (const t of how?.tags ?? []) {
       const name = optionId(t.name);
@@ -343,7 +340,7 @@ export default defineSource((h) => {
       add(p.role === 'art' ? 'artists' : 'authors', id);
     }
     // As the site's own page asks: every genre and theme chosen, or any of them where the person says so.
-    const mode = how?.filters?.any === true ? 'or' : 'and';
+    const mode = tags.match === 'any' ? 'or' : 'and';
     if (asList(params.genres_in).length > 1 || asList(params.genres_ex).length) params.genres_mode = mode;
     if (asList(params.theme_ids).length > 1) params.theme_mode = mode;
     // (Relevance ranks words: with none, the site's own order is the latest.)

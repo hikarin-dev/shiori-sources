@@ -2,8 +2,8 @@
 // (api.omegascans.org): its lists and search, a series, its chapters (paid and early-access ones listed locked) and a
 // free chapter's pages, which are plain pictures on the site's media server.
 import {
-  absolute, chapterNumber, compact, defineSource, fail, filled, people, plain, seconds, status as statusOf, tag, text,
-  type Chapter, type Derived, type How, type Item, type Json, type Part, type Weekday,
+  absolute, chapterNumber, compact, defineSource, fail, filled, people, plain, seconds, status as statusOf, tag, tagsIn,
+  text, type Chapter, type Derived, type How, type Item, type Json, type Part, type Weekday,
 } from '../../lib/index.ts';
 
 const API = 'https://api.omegascans.org';
@@ -208,8 +208,8 @@ export default defineSource((h) => {
     const official = kind === 'official';
     const page = typeof next === 'number' ? next : 1;
     const tags = new Set<number>();
-    for (const value of asList(how?.filters?.genre)) {
-      const id = GENRES[String(value)];
+    for (const value of tagsIn(how).in) {
+      const id = GENRES[value];
       if (id !== undefined) tags.add(id);
     }
     const typed = text(query) ?? '', names = (how?.people ?? []).map((p) => p.name);

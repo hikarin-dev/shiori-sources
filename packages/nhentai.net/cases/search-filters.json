@@ -6,8 +6,13 @@
     {
       "filters": {
         "category": "manga",
-        "pages": "min-50",
-        "exclude": "netorare, ugly bastard"
+        "pages": {
+          "from": 50
+        },
+        "exclude": [
+          "netorare",
+          "ugly bastard"
+        ]
       }
     }
   ],
