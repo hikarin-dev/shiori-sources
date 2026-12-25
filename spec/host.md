@@ -252,7 +252,11 @@ runner, started for development.**
   on a profile of its own kept in the same data folder, with a small extension of the tools' in it that asks as
   Shiori's browser extension does (the browser's own `fetch`; the site's page in a hidden frame). It says of itself
   what that browser always says, and what a framed page asks leaves as the page sent it. A check that doesn't pass
-  by itself is the owner's to pass (`pass`). Where no such browser is installed, the runner can't give `check`.
+  by itself is the owner's to pass (`pass`). Where a source needs `check`, every case of its is asked this way, so a pass
+  is wanted for its lists too.
+  - **The site's page is framed by an empty page of no origin,** and that by the host's own. Framed by an extension
+    itself, it's the site's own to the browser: a service worker the site left there when a person opened it may answer
+    in the check's place, with the pass that person has, and none is earned for the host's requests. Where no such browser is installed, the runner can't give `check`.
 - A source only one kind of host can run is developed in that host's runner. Of a source that
   needs what a host can't give (`needs`), that host's runner runs the cases that don't need it,
   and leaves out those that do for a host that can ([tester.md](tester.md), Cases).

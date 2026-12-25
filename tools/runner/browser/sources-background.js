@@ -1,10 +1,11 @@
 // The browser host's background (../browser.ts drives it): the headers each host's requests carry, the site's pages let
 // be framed by its hidden page, and what left for the network since it was last asked.
-let left = [], rule = 0, allowed = Infinity;
+let left = [], rule = 0, allowed = Infinity, shut = false;
 chrome.webRequest.onBeforeRequest.addListener(({ url }) => {
-  if (!/^https?:/.test(url)) return;
+  // (Once the network is shut, what a page still asks for never leaves.)
+  if (shut || !/^https?:/.test(url)) return;
   left.push(url);
-  if (--allowed === 0) chrome.declarativeNetRequest.updateSessionRules({ addRules: [{ id: ++rule, priority: 9, action: { type: 'block' }, condition: { regexFilter: '^(https?|wss?):' } }] });
+  if (--allowed === 0) chrome.declarativeNetRequest.updateSessionRules({ addRules: [{ id: ++rule, priority: 9, action: { type: 'block' }, condition: { regexFilter: '^(https?|wss?):' } }] }).then(() => { shut = true; });
 }, { urls: ['<all_urls>'] });
 chrome.offscreen.createDocument({ url: 'sources-page.html', reasons: ['IFRAME_SCRIPTING'], justification: 'Asks the site, and opens its pages.' });
 

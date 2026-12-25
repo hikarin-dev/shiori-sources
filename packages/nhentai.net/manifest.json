@@ -69,13 +69,6 @@
         { "id": "all", "name": "All" },
         { "id": "doujinshi", "name": "Doujinshi" },
         { "id": "manga", "name": "Manga" },
-        { "id": "artistcg", "name": "Artist CG" },
-        { "id": "gamecg", "name": "Game CG" },
-        { "id": "western", "name": "Western" },
-        { "id": "non-h", "name": "Non-H" },
-        { "id": "imageset", "name": "Image Set" },
-        { "id": "cosplay", "name": "Cosplay" },
-        { "id": "asianporn", "name": "Asian Porn" },
         { "id": "misc", "name": "Misc" }
       ]
     },

@@ -56,7 +56,10 @@ waits for that one to end, it doesn't remove the hold.
   - **The first time a check is met, stop and look in `seen.json`.** What the owner saw there is how the source is built.
     Where it says nothing of the site, ask the owner whether the check clears in Shiori Desktop's window, before building
     on either. A case recorded against the check proves nothing, and the recorder writes none.
-  - Recordings of the check itself, made before its sign was written, are pruned once the pages are read.
+  - `record` says which check it met: the address and the title of its page. Tell the owner that one; more than one may
+    stand before a page (one a browser passes by itself, an age page, one a person ticks), each with a sign of its own.
+  - Recordings of the check itself, made before its sign was written, are pruned at once: such a page may hold the
+    internet address of whoever asked, and it answers the case from then on in the site's place.
 - **Signing in is the owner's.** You never handle a password, a cookie, a key or a token. Do
   every signed-out call first, then stop once and ask the owner to run `npm run sources --
   sign-in <id>`. Once they have, `record` and `live` run signed in.
@@ -76,7 +79,8 @@ waits for that one to end, it doesn't remove the hold.
 - **A site behind a check Shiori Desktop's window doesn't pass** (it never clears there, the owner
   has seen it) is read through a host whose pages do. Declare the page that sits behind it with
   `"check": true`, and give each case that needs that page `"needs": ["check"]`. `record` and
-  `live` run such a source in Edge or Chrome, on a profile of the tool's own. Once released, Shiori
+  `live` run such a source in Edge or Chrome, on a profile of the tool's own. Before building on it, record one plain case
+  (a list) there: a site may let Shiori Desktop's requests through and check a browser's. Once released, Shiori
   Desktop says it's only available in a browser extension, and never runs it in part: say so in the report. What only a person
   passes (an age page, a check by hand) waits for the owner's `pass`.
 - **No recorded picture goes to GitHub.** `record` keeps a site's pictures outside git, on this
@@ -183,6 +187,9 @@ it. For a site people already have galleries from, it's the key those galleries 
   cards, `each` only where the site has no request for several items and every card costs one (`"spec": "1.1"`). The page a card is read from is often the one its
   item and thumbnails are read from too: `keptPage` asks it once.
 - A window of time over a popular list (today, this week, this year) is a list of its own, never a filter (S3.4).
+- Each filter is asked for once beside the same search without it. One that gives the same titles is asked again where it should
+  matter (two genres for "any of them", an older part for one that hides duplicates), and is left out in `options.json` if
+  it never does; an option that finds nothing anywhere is left out too (S3.4).
 - `settings`: what the person may choose. A site that keeps one series in many languages has
   `languages` (S2.5): none chosen by default, and the item says which it has. Every release is listed, in every language: the
   library shows them as versions, the person's own language first.

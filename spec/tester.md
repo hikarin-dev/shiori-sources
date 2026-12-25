@@ -125,7 +125,8 @@ interface Recording {
   recording that says something of people other than the owner, as `people`: a field of JSON (an
   answer, or JSON in a page) whose name says it names or identifies someone (who bought, a buyer,
   a commenter, comments, a user, a user's id or name, an uploader, an account, a member, an owner,
-  a login, an email, an address, followers, readers) and holds something, and each email address.
+  a login, an email, an address, followers, readers) and holds something, each email address, and each internet
+  address (a check's page may hold that of whoever asked: yours).
   The author reads each, clears by hand what no case reads (a list emptied, a text made empty),
   and marks the rest reviewed (`reviewed`), as the recording is then: it's listed again only once
   it changes. A listed recording holds up no release.

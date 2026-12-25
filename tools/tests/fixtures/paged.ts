@@ -46,7 +46,9 @@ export interface Seen { host: string; path: string; cookie: string | null; token
 export async function standInSite() {
   const seen: Seen[] = [];
   const tokens = new Set<string>();
-  const state = { changed: false, member: '', checked: false };
+  // (`helper`: the site leaves a service worker in the browser of who opens its page, as a site may, and lets no page frame
+  // that page once the check is passed. `asksPerson`: the check doesn't pass by itself.)
+  const state = { changed: false, member: '', checked: false, helper: false, asksPerson: false };
   const page = `<!doctype html><meta charset="utf-8"><title>Reader</title><script>
     window.siteClient = {
       asked: {},
@@ -59,7 +61,9 @@ export async function standInSite() {
     const json = (value: unknown) => res.writeHead(200, { 'content-type': 'application/json' }).end(JSON.stringify(value));
     if (host === 'www.example.org' && state.checked && (path === '/check' || path.startsWith('/pages/')) && !/(?:^|; )passed=1/.test(req.headers.cookie ?? '')) {
       res.writeHead(403, { 'content-type': 'text/html', 'x-frame-options': 'DENY' }).end(`<!doctype html><title>Just checking</title><script>setTimeout(async () => { if (!(await fetch('/check/verify', { method: 'POST' })).ok) return; document.cookie = 'passed=1; Path=/; Secure; SameSite=None; Partitioned; Max-Age=3600'; location.reload(); }, 300)</script>`);
-    } else if (path === '/check/verify') res.writeHead(req.headers.origin === 'https://www.example.org' && req.headers.referer === 'https://www.example.org/check' ? 200 : 403).end();
+    } else if (path === '/check/verify') res.writeHead(!state.asksPerson && req.headers.origin === 'https://www.example.org' && req.headers.referer === 'https://www.example.org/check' ? 200 : 403).end();
+    else if (host === 'www.example.org' && path === '/helper.js') res.writeHead(200, { 'content-type': 'text/javascript' }).end(`addEventListener('fetch', (e) => { if (e.request.mode === 'navigate') e.respondWith(fetch(e.request)); });`);
+    else if (host === 'www.example.org' && path === '/check' && state.helper) res.writeHead(200, { 'content-type': 'text/html', 'content-security-policy': "frame-ancestors 'none'" }).end('<!doctype html><title>Passed</title><script>navigator.serviceWorker.register("/helper.js")</script>');
     else if (host === 'www.example.org' && path === '/check') res.writeHead(200, { 'content-type': 'text/html' }).end('<!doctype html><title>Passed</title><img src="/check/never">');
     // (A picture of the page's that never comes, so the page never ends loading.)
     else if (path === '/check/never') return;

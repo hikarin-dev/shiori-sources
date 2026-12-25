@@ -94,7 +94,7 @@ test('S9 a site people already have galleries from is known by its key or its ho
   assert.deepEqual([verdicts(e)['S9.4']!.is, verdicts(e)['S9.4']!.why], ['untested', '`today.json` has no stored page\'s key for it yet']);
 });
 
-test('S8.2 a request is held to the first bucket its method and path fit', async () => {
+test('S8.2 a request is held to the first bucket its method and path fit, a published number a minute with a fifth to spare', async () => {
   const e = await evidence();
   const basis = { from: 'published', url: 'https://example.org/limits' } as const;
   e.pkg.manifest = { ...manifest, pace: { interval: 0, basis }, buckets: [
@@ -103,10 +103,14 @@ test('S8.2 a request is held to the first bucket its method and path fit', async
   ] };
   const run = e.out.ran.find((r) => r.name === 'list-1')!;
   const asked = (method: 'GET' | 'POST', path: string, at: number) => ({ ...run.asked[0]!, method, url: `https://api.example.org${path}`, at });
-  run.asked = [asked('GET', '/list/popular', 0), asked('POST', '/list/popular/download', 1000), asked('GET', '/list/popular', 3000)];
+  run.asked = [asked('GET', '/list/popular', 0), asked('POST', '/list/popular/download', 1000), asked('GET', '/list/popular', 3750)];
   assert.equal(verdicts(e)['S8.2']!.is, 'pass', verdicts(e)['S8.2']!.why);
   run.asked = [asked('POST', '/list/popular/download', 0), asked('POST', '/list/popular/download', 3000)];
-  assert.equal(verdicts(e)['S8.2']!.why, 'list-1: two requests to POST api.example.org/list/ (/list/{kind}/download) 3000 ms apart, where its bucket says 30000');
+  assert.equal(verdicts(e)['S8.2']!.why, 'list-1: two requests to POST api.example.org/list/ (/list/{kind}/download) 3000 ms apart, where its bucket says 37500');
+  // (A number a minute that isn't the site's own is kept as it is.)
+  e.pkg.manifest.buckets = [{ match: 'api.example.org/list/', perMinute: 20, basis: { from: 'reference', url: 'https://example.org/client' } }];
+  run.asked = [asked('GET', '/list/popular', 0), asked('GET', '/list/popular', 3000)];
+  assert.equal(verdicts(e)['S8.2']!.is, 'pass', verdicts(e)['S8.2']!.why);
 });
 
 test('S2.11 derive never fails: no case expects it to, whatever a kept record lacks', async () => {

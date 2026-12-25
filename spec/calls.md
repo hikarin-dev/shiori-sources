@@ -106,7 +106,11 @@ Points:
   - **A filter the site itself starts with** (a rating it hides until asked) isn't applied: the source starts with every title,
     and the person chooses.
   - **An account's own settings on the site** (categories it hides, a language it filters) change what the site answers.
-    Where the site lets a request lift them, a filter does.
+    Where the site lets a request lift them, a filter does. A browser's requests carry its session there, so this holds
+    for a site read signed out elsewhere too.
+  - **A filter changes which titles come.** A control that changes only how the site shows them (its layout, what opens
+    a title) is left out in `options.json` as that. One that's of use beside another alone (any of the genres, with
+    several chosen) says so in its name.
 - **S3.5** Tags, people and a language in the search, where the site's search finds by them in
   its own request. A site that finds by a tag's id may first fetch its list of tags, once, and
   keep it (S4.6).

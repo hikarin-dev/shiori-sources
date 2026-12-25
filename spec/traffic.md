@@ -28,7 +28,7 @@ interface Bucket {
   method?: 'GET' | 'POST'; // only requests of this method…
   path?: string;           // …and whose path fits this pattern: "/servers/{id}/download"
   interval?: number;       // milliseconds between requests that fit…
-  perMinute?: number;      // …or how many a minute
+  perMinute?: number;      // …or how many a minute (a published number as the site says it)
   hold?: { remaining: string; resume: string };   // the answer's headers that say how many are
                                                   // left, and when to go on
   basis: Basis;
@@ -67,7 +67,8 @@ interface Rates {
   ([requests.md](requests.md)).
 
 A published limit is kept with a fifth to spare: a site counts arrivals, and requests sent exactly at the limit arrive
-closer than they left.
+closer than they left. `perMinute` with a `published` basis is the site's own number, as it says it, and the library
+sends a fifth fewer. An `interval` is kept as it is, so one worked out from a published limit has the spare in it.
 
 Limits are never found by pushing a site until it refuses. They come from what the site
 publishes, from what an established client keeps to, or from the library's own traffic log of

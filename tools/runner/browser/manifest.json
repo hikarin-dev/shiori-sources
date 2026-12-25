@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Shiori sources: the tools' browser host",
-  "version": "1",
+  "version": "2",
   "permissions": ["declarativeNetRequest", "offscreen", "webRequest"],
   "host_permissions": ["https://*/*"],
   "background": { "service_worker": "sources-background.js" }

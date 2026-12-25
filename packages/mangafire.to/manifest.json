@@ -818,11 +818,7 @@
     {
       "id": "hot",
       "name": "Hot",
-      "kind": "toggle",
-      "on": [
-        "search",
-        "latest"
-      ]
+      "kind": "toggle"
     }
   ],
   "details": "each",

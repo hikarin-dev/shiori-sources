@@ -110,7 +110,8 @@ owner's), the tags' names 15, the profile 45.
   `pages:>0`, the site's own syntax for every gallery.
 - **Lists and filters.** The newest list is `/galleries`; the popular ones (now, this week, this month, all time)
   and any list with a filter chosen are the search in that order. Filters are terms of the same search: a language
-  (`language:english`), a category (`category:artistcg`, the site's own words), the least pages (`pages:>=50`) and
+  (`language:english`), a category (`category:manga`: the site has three, `/tags/category` says, and the names of the
+  others its galleries once had find nothing, 2026-12-25), the least pages (`pages:>=50`) and
   tags left out (`-tag:"…"`, comma-separated). A gallery the person's blacklist hides (`blacklisted`, with a key) is
   left out of a part.
 - **Category and rating.** The category is the site's category tag (`artistcg` is `artist cg`, `asianporn`

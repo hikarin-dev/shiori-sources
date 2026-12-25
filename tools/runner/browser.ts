@@ -147,10 +147,12 @@ async function host({ manifest, allowed, reached, call, gone, close }: { manifes
     const { body, ...head } = await counted(said(`send(${JSON.stringify({ method: a.method, url: a.url, headers: a.headers, body: a.body, session: a.session, cache: a.cache })})`));
     return { ...head, body: Buffer.from(body, 'base64') };
   };
+  /** The `check` sign the page at `url` fits, with the title it gives itself; null where it's clear of any. */
   const checked = async (url: string) => {
     const got = await send({ method: 'GET', url, headers: {}, session: true, as: 'browser', cache: false });
     const text = got.body.toString('utf8');
-    return signed(manifest.signs, { url: new URL(url), status: got.status, headers: got.headers, text, length: text.length }, { home: manifest.home, now: Date.now() })?.is === 'check';
+    const sign = signed(manifest.signs, { url: new URL(url), status: got.status, headers: got.headers, text, length: text.length }, { home: manifest.home, now: Date.now() });
+    return sign?.is === 'check' ? { page: sign.page, title: /<title[^>]*>([^<]*)/i.exec(text)?.[1]?.trim().slice(0, 80) || `status ${got.status}` } : null;
   };
   let frames = 0;
   const framed = async (url: string) => { const id = ++frames; await run(background, `host.frames(${JSON.stringify(new URL(url).hostname)})`); await said(`open(${id}, ${JSON.stringify(url)})`); return id; };
@@ -162,16 +164,21 @@ async function host({ manifest, allowed, reached, call, gone, close }: { manifes
       try {
         // (Asked when the frame has loaded, the check's own page first, then every few seconds: the site's page may never
         // end loading, for one picture of its that doesn't come.)
+        let met: Awaited<ReturnType<typeof checked>> = null;
         for (let seen = 0, asked = Date.now(), until = asked + PASSES; Date.now() < until; await wait(300)) {
+          // (Its loads first: what it asked to load is then in the count.)
+          const loads = await said(`loads(${id})`);
           await count();
           if (left <= 0) throw new Error('the budget of live requests is spent');
-          const loads = await said(`loads(${id})`);
           if (loads === seen && Date.now() < asked + ASKS) continue;
           seen = loads;
-          if (!await checked(url)) return { ok: true, value: null };
+          met = await checked(url);
+          if (!met) return { ok: true, value: null };
+          // (A sign that names a page is one a person passes: waiting for it is no use.)
+          if (met.page) return { ok: false, code: 'check', message: `the site asks something of a person at ${met.page} ("${met.title}")`, page: met.page };
           asked = Date.now();
         }
-        return { ok: false, code: 'check', message: 'the site\'s check didn\'t pass by itself', page: url };
+        return { ok: false, code: 'check', message: `the site's check didn't pass by itself at ${url}${met ? ` ("${met.title}")` : ''}`, page: url };
       } finally { await counted(said(`close(${id})`)); }
     },
     async look(url, read) {

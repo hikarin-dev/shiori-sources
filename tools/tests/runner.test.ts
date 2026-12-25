@@ -5,6 +5,7 @@ import { spawn, spawnSync } from 'node:child_process';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -15,11 +16,12 @@ import { ACCOUNT, SESSION } from '../runner/personal.ts';
 import { inputOf, live } from '../release.ts';
 import { DATA, develop, holding, keyKept, pass, signIn, signOut, signedInNow, writeWorking } from '../runner/start.ts';
 import { keepSession, sessionKept, sessionNames } from '../runner/session.ts';
-import { browserHere } from '../runner/browser.ts';
+import { browserHere, browserHost } from '../runner/browser.ts';
 import { recorder } from '../runner/recorder.ts';
 import { LOCAL, keptHeaders, madeUp, nameOf, readAnswer, readCases, spent, writeRecording, type Package } from '../store.ts';
 import { withBrowser } from '../replay/run.ts';
 import { readInstalled } from '../../../desktop/source-library/packages.ts';
+import { browserArgs } from './fixtures/stand-in.ts';
 import { MADE_UP_COOKIES, MADE_UP_KEY, PAGED_DIR, PNG, STAND_IN, pagedManifest, standInSite } from './fixtures/paged.ts';
 
 const HIDDEN = join(import.meta.dirname, 'fixtures/stand-in-hidden.ts');
@@ -57,7 +59,8 @@ async function withStandIn(work: (site: Awaited<ReturnType<typeof standInSite>>,
   } finally {
     site?.close();
     delete process.env.SOURCES_TEST_SITE_PORT;
-    rmSync(base, { recursive: true, force: true, maxRetries: 20, retryDelay: 250 });
+    // (A browser that has just closed may hold its profile a moment longer: `rm` tries again, and `rmSync` doesn't.)
+    await rm(base, { recursive: true, force: true, maxRetries: 20, retryDelay: 100 });
   }
 }
 
@@ -294,6 +297,45 @@ test('a site whose check only a browser\'s own page passes is asked through the 
     assert.match(short.ran[0]!.error?.message ?? '', /budget/);
     const last = site.seen.slice(then).map((s) => s.path);
     assert.deepEqual([last, spent(few)], [['/pages/a1', '/check'].slice(0, Math.max(1, last.length)), 60]);
+  });
+});
+
+const checkedManifest = (sign: object = {}): Manifest => {
+  const { pages: _pages, ...m } = pagedManifest();
+  return { ...m, signs: [{ is: 'check', status: 403, text: 'Just checking', ...sign }], pages: [{ name: 'site', url: 'https://www.example.org/check', earns: 'session', check: true }] };
+};
+const NO_BROWSER = !browserHere() && 'no browser here the host can be';
+const hostOf = (site: { port: number }, base: string, manifest: Manifest, reached: string[] = []) => browserHost({ manifest, profile: join(base, 'browser'), allowed: 60, reached: (url) => { reached.push(url); },
+  args: browserArgs.map((arg) => arg.replace(/127\.0\.0\.1:\w+/g, `127.0.0.1:${site.port}`)) });
+
+test('a pass is earned in the hidden frame though the site left a service worker in the browser when a person opened it', { ...SLOW, skip: NO_BROWSER }, async () => {
+  await withStandIn(async (site, base) => {
+    site.state.checked = site.state.helper = true;
+    // The site's page opened as a person opens it, its check passed there: a manifest with no page to earn a pass from.
+    const { pages: _pages, ...plain } = checkedManifest();
+    const person = await hostOf(site, base, plain);
+    try {
+      // (The check leads on by itself in a moment; the page is then opened again, passed.)
+      const opened = () => person.look('https://www.example.org/check', () => new Promise((r) => { setTimeout(r, 1500); }));
+      await opened();
+      await opened();
+      assert.ok(site.seen.some((s) => s.path === '/helper.js'), 'the page was passed, and left its service worker');
+    } finally { await person.close(); }
+    const host = await hostOf(site, base, checkedManifest());
+    try { assert.deepEqual(await host.pass('site'), { ok: true, value: null }); } finally { await host.close(); }
+  });
+});
+
+test('a check only a person passes is said at once, with its page and what it calls itself', { ...SLOW, skip: NO_BROWSER }, async () => {
+  await withStandIn(async (site, base) => {
+    site.state.checked = site.state.asksPerson = true;
+    const reached: string[] = [];
+    const host = await hostOf(site, base, checkedManifest({ page: '{url}' }), reached);
+    try {
+      assert.deepEqual(await host.pass('site'), { ok: false, code: 'check', page: 'https://www.example.org/check',
+        message: 'the site asks something of a person at https://www.example.org/check ("Just checking")' });
+    } finally { await host.close(); }
+    assert.ok(reached.filter((url) => url.endsWith('/check')).length <= 2, `asked no more than once: ${reached.join(' ')}`);
   });
 });
 
@@ -645,6 +687,23 @@ test('the site\'s check, where a page of the source\'s earns its pass, is handed
   }
 });
 
+test('the site\'s word to slow down is handed on and recorded nowhere: the case asks again the next time', async () => {
+  const dir = mkdtempSync(join(tmpdir(), 'sources-recorder-'));
+  try {
+    const url = 'https://api.example.org/list';
+    let sent = 0;
+    const real = (channel: string) => async (): Promise<unknown> => (channel === 'sources:send'
+      ? { status: ++sent === 1 ? 429 : 200, url, headers: { 'content-type': 'application/json', 'retry-after': '60' } } : { bytes: new Uint8Array(Buffer.from('{}')).buffer });
+    const run = async () => {
+      const rec = recorder({ mode: 'record', dir, pictures: join(dir, 'pictures'), manifest: pagedManifest(), real });
+      rec.begin();
+      const { status } = await rec.handlers['sources:send']!({} as never, 'paged', { method: 'GET', url, headers: {} }, 1) as { status: number };
+      return [status, rec.end().asks.length];
+    };
+    assert.deepEqual([await run(), await run(), await run(), sent], [[429, 0], [200, 1], [200, 1], 2]);
+  } finally { rmSync(dir, { recursive: true, force: true }); }
+});
+
 test('record keeps a request made signed in by the session apart from the same one signed out: a signed-in case is never answered from a signed-out recording, nor a signed-out one from its', async () => {
   const dir = mkdtempSync(join(tmpdir(), 'sources-recorder-'));
   try {
@@ -783,6 +842,6 @@ test('the working folder the tools write is read by the desktop host: manifest, 
     assert.equal(found!.page, readFileSync(join(working, 'page.js'), 'utf8'));
     assert.match(found!.page!, /var __page\b/);
   } finally {
-    rmSync(base, { recursive: true, force: true, maxRetries: 20, retryDelay: 250 });
+    await rm(base, { recursive: true, force: true, maxRetries: 20, retryDelay: 100 });
   }
 });

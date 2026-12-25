@@ -32,7 +32,7 @@
 import type { IpcMainInvokeEvent } from 'electron';
 import type { Asked } from '../../../desktop/source-library/sender.ts';
 import type { PageAnswer } from '../../../desktop/source-library/site-pages.ts';
-import { signed, type Manifest } from '../host.ts';
+import { meaning, type Manifest } from '../host.ts';
 import { exchangeName, isMarkup, keptHeaders, nameOf, readExchanges, readRecordings, rescrub, standIn, writeExchange, writeRecording } from '../store.ts';
 import { KEY, exchangeKey, signedInBySession, type Exchange, type Loaded, type LoadedExchange } from '../replay/shapes.ts';
 import type { Json } from '../host.ts';
@@ -70,11 +70,12 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: st
   const exchanged = new Map<string, LoadedExchange>(record ? readExchanges(o.dir).map((e) => [e.name, e]) : []);
   const earning = new Set((o.manifest.pages ?? []).flatMap((p) => (typeof p.earns === 'object' ? [`${p.name}\n${p.earns.from}`] : [])));
   const passes = (o.manifest.pages ?? []).some((p) => p.earns === 'session');
-  // Whether an answer is the site's check, for a page of the source's to pass (one whose sign names a page is a person's).
-  const checked = (address: string, head: Head, body: string) => {
-    const url = passes ? URL.parse(address) : null;
-    const sign = url && signed(o.manifest.signs, { url, status: head.status, headers: head.headers, text: body, length: body.length }, { home: o.manifest.home, now: Date.now() });
-    return sign?.is === 'check' && !sign.page;
+  // Whether an answer is of the moment, not of what was asked: the site's check, for a page of the source's to pass (one
+  // whose sign names a page is a person's), or its word to slow down. Kept, it would answer the case from then on.
+  const passing = (address: string, head: Head, body: string) => {
+    const url = URL.parse(address);
+    const says = url && meaning(o.manifest.signs, { url, status: head.status, headers: head.headers, text: body, length: body.length }, { home: o.manifest.home, now: Date.now() });
+    return says?.is === 'throttled' || says?.is === 'banned' || (passes && says?.is === 'check' && !says.page);
   };
   // Each token a page earned in this run, and its stand-in.
   const tokens = new Map<string, string>();
@@ -145,7 +146,7 @@ export function recorder(o: { mode: 'record' | 'live'; dir: string; pictures: st
     if (!('bytes' in read)) { unplace(); held.set(ask, read); return head; }
     const real = new Uint8Array(read.bytes);
     const picture = standIn(real);
-    if (!picture && checked(asked.url, head, Buffer.from(real).toString('utf8'))) { unplace(); held.set(ask, read); return head; }
+    if (!picture && passing(asked.url, head, Buffer.from(real).toString('utf8'))) { unplace(); held.set(ask, read); return head; }
     if (learns && !picture) mine?.learn(Buffer.from(real).toString('utf8'));
     // (Read as single bytes, so whatever isn't the key, a token or the owner's comes back byte for byte.)
     const bytes = picture ?? (tokens.size || mine ? new Uint8Array(Buffer.from(scrub(Buffer.from(real).toString('latin1'), true, isMarkup(head.headers['content-type'])), 'latin1')) : real);

@@ -2,8 +2,9 @@
 // (tester.md, Recordings). A recording keeps the site's answer whole, so an answer that lists who bought a chapter, who
 // commented or who uploaded keeps those people's names and ids as the site gave them. The tools can't tell which the
 // source reads, so they find them and say so: each field of a JSON text (an answer, or JSON in a page) whose name says
-// it names or identifies someone, holding something, and each email address. The author clears by hand what no case
-// reads, and marks the rest reviewed; a recording reviewed is listed again only once what it holds changes.
+// it names or identifies someone, holding something, each email address, and each internet address (a check's page may
+// hold that of whoever asked). The author clears by hand what no case reads, and marks the rest reviewed; a recording
+// reviewed is listed again only once what it holds changes.
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -20,6 +21,9 @@ const COUNTS = new Set(['comments', 'followers', 'readers', 'users']);
 const STAND_IN = /^(?:<[a-z]+(?:-\d+)?>|1000000\d\d)$/;
 const KEY = /"([A-Za-z_][A-Za-z0-9_-]{0,40})"\s*:\s*/g;
 const EMAIL = /[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.(?!(?:png|jpe?g|gif|webp|avif|svg|js|css)\b)[A-Za-z]{2,}/g;
+// An address on the internet: four numbers (not a version, `Name/1.2.3.4`), or a long one of hexadecimal groups. One of a
+// network's own (10., 127., 169.254., 172.16–31., 192.168., 0.) says nothing of anyone.
+const ADDRESS = /(?<![\w./-])(?!0\.|10\.|127\.|169\.254\.|192\.168\.|172\.(?:1[6-9]|2\d|3[01])\.)(?:(?:25[0-5]|2[0-4]\d|1?\d?\d)\.){3}(?:25[0-5]|2[0-4]\d|1?\d?\d)(?![\w/-]|\.\d)|(?<![\w:])[23][0-9a-f]{3}(?::[0-9a-f]{1,4}){2,7}(?:::?[0-9a-f]{0,4})*(?![\w:])/gi;
 // In a page's markup: a comment, by an element's own number (`id="comment_123"`, `data-comment-id="123"`), and a member, by a
 // link to their page.
 const COMMENT = /<[a-z][^>]*\s(?:id|name|data-[a-z-]*comment[a-z-]*)="(?:[^"]*comment[^"\d]*)?\d{1,}"/gi;
@@ -53,6 +57,8 @@ export function peopleIn(text: string, markup = false): Record<string, number> {
   }
   const emails = text.match(EMAIL)?.length ?? 0;
   if (emails) found['an email address'] = (found['an email address'] ?? 0) + emails;
+  const addresses = text.match(ADDRESS)?.length ?? 0;
+  if (addresses) found['an internet address'] = addresses;
   return found;
 }
 

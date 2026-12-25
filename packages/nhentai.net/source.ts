@@ -20,8 +20,8 @@ const LANGUAGES = ['english', 'japanese', 'chinese'];
 const LANGUAGE_WORDS: Record<string, string> = { en: 'english', ja: 'japanese', zh: 'chinese' };
 // A person's role as the site's namespace in its search: an artist (`search.people`).
 const PEOPLE: Partial<Record<string, string>> = { art: 'artist' };
-// The site's categories, as its search names them (`category:artistcg`), by the filter's options.
-const CATEGORY_WORDS = ['doujinshi', 'manga', 'artistcg', 'gamecg', 'western', NON_H, 'imageset', 'cosplay', 'asianporn', 'misc'];
+// The categories the site has (`/tags/category`), as its search names them (`category:manga`), by the filter's options.
+const CATEGORY_WORDS = ['doujinshi', 'manga', 'misc'];
 // The least pages a gallery has, by the filter's options (`pages:>=20`).
 const LEAST_PAGES: Record<string, number> = { 'min-20': 20, 'min-50': 50, 'min-100': 100, 'min-200': 200 };
 // Tag names by their ids (`/tags/ids`): at most 100 ids a request, at most 3 requests for a part's cards, and the

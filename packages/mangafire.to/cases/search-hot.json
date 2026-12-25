@@ -1,7 +1,7 @@
 {
-  "call": "list",
+  "call": "search",
   "args": [
-    "latest",
+    "",
     null,
     {
       "filters": {
@@ -15,5 +15,5 @@
   "proves": [
     "S3.4"
   ],
-  "gives": "latest-hot.answer.json"
+  "gives": "search-hot.answer.json"
 }

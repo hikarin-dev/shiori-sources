@@ -19,6 +19,8 @@ test('what a recording says of people: a field that names or identifies someone 
   const page = '<div class="c1" id="comment_123">nice</div><a href="/user/9/someone">x</a><textarea name="comment"></textarea>';
   assert.deepEqual(peopleIn(page, true), { 'a comment on the page': 1, 'a link to a member': 1 }, 'an empty box to write in is no comment');
   assert.deepEqual(peopleIn(page), {}, 'markup is read in a page alone');
+  assert.deepEqual(peopleIn('{"metadata":{"X-Real-Ip":"8.8.4.4"},"from":"2606:4700:4700::1111"}'), { 'an internet address': 2 }, 'as a check\'s page keeps the asker\'s');
+  assert.deepEqual(peopleIn('{"host":"192.168.0.1","up":"127.0.0.1","app":"Chrome/149.0.7300.12","at":"12:30:45","v":"1.2.3"}'), {}, 'one of this computer\'s own network, a version and a time are none');
 });
 
 test('a recording that names people is listed until it is marked reviewed, and again once what it holds changes', () => {

@@ -268,6 +268,11 @@ A filter and an order are owed only where the site serves the filtered answer in
 request as the list or search itself, or where the answer already fetched carries what it filters
 by. Their kinds, values and defaults are today's:
 
+A filter is the search's, or `on` the lists it names, with `search` among them wherever the site's search takes it too.
+A list offers every filter of the search beside its own: one chosen that the list hasn't makes it the search of nothing
+with all that is chosen. A list with a filter the search hasn't offers its own alone, as the two can't be asked together, so
+that hides the rest there: only where the site's search truly can't take it.
+
 | `kind` | The control | Its value | Its default |
 |---|---|---|---|
 | `one` | one of `options` | an option's id | the first option, unless `default` names one |
