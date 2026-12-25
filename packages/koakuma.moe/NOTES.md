@@ -50,4 +50,4 @@ What was learned about the site while writing this source (2026-12-21 to 2026-12
   reader shows Optimized unless a person changes it, so that is the default, and is read from the reader's page as before.
 - **The reader** lays out every page at once, each `alt="Page {n}"`, with an empty drawing for `src` till its turn comes.
 - **Its pages refuse to be framed** (`frame-ancestors`), but for its check's.
-- Uploaders' names and ids were cleared from the recordings by hand; the source keeps none.
+- Uploaders' names and ids were cleared from the recordings by hand. The source gives an uploader's name, as the site's page shows it, and never their id.

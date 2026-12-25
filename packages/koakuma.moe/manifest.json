@@ -136,7 +136,15 @@
     "posted",
     "related",
     "counts.pages",
-    "thumbs"
+    "thumbs",
+    "description",
+    "rating",
+    "uploader",
+    "links",
+    "pageHints",
+    "stats.score",
+    "stats.votes",
+    "stats.favourites"
   ],
   "pages": [
     {
@@ -156,6 +164,8 @@
       "character",
       "group",
       "cosplayer",
+      "magazine",
+      "location",
       "other"
     ],
     "people": [
@@ -174,7 +184,9 @@
       "th",
       "de",
       "id",
-      "uk"
+      "uk",
+      "tr",
+      "zxx"
     ],
     "sorts": [
       {
@@ -310,6 +322,10 @@
         {
           "id": "id",
           "name": "Indonesian"
+        },
+        {
+          "id": "tr",
+          "name": "Turkish"
         },
         {
           "id": "uk",

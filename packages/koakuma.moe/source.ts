@@ -5,8 +5,8 @@
 // a gallery opened and its pages' thumbnails are its own page's (`/g/{id}`), and its pictures' addresses the reader's
 // (`/g/{id}/read/1`).
 import {
-  absolute, all, attr, category, compact, defineSource, fail, first, keptPage, languageCode, namespaced, parse, people, seconds, text,
-  type Derived, type How, type Item, type Json, type Page, type Part, type Read, type Tag, type TagKind,
+  absolute, all, attr, category, compact, count, defineSource, fail, first, keptPage, languageCode, namespaced, parse, people, plain, seconds, text,
+  type Derived, type How, type Item, type Json, type Page, type Part, type Rating, type Read, type Relation, type Tag, type TagKind,
 } from '../../lib/index.ts';
 
 const HOME = 'https://koakuma.moe';
@@ -28,14 +28,22 @@ const COLLECTIONS: Record<string, number> = { koharu: 1, sukebe: 2, koakuma: 4 }
 const ONLY: Record<string, string> = { expunged: 'expunged', removed: 'source_removed', torrent: 'torrent' };
 // The model's kinds of tag as the site's namespaces, for a search.
 const SEARCHED: Partial<Record<TagKind, string>> = {
-  tag: 'tag', 'tag:female': 'female', 'tag:male': 'male', 'tag:mixed': 'mixed', parody: 'parody', character: 'character', group: 'group', cosplayer: 'cosplayer', other: 'other',
+  tag: 'tag', 'tag:female': 'female', 'tag:male': 'male', 'tag:mixed': 'mixed', parody: 'parody', character: 'character', group: 'group', cosplayer: 'cosplayer', magazine: 'magazine', location: 'location', other: 'other',
 };
+// What the site keeps its own books by, and what is a field of the model: no tags of the work.
+const NO_TAGS = new Set(['uploader', 'reclass', 'temp']);
+const WORDLESS = new Set(['speechless', 'textless narrative']);
 
 type Obj = Record<string, unknown>;
 const isObj = (v: unknown): v is Obj => typeof v === 'object' && v !== null && !Array.isArray(v);
 const str = (v: unknown): string | undefined => (typeof v === 'string' && v ? v : undefined);
 const whole = (v: unknown): number | undefined => { const n = Number(v); return Number.isInteger(n) && n > 0 ? n : undefined; };
 const idIn = (address: string | null | undefined) => /^\/g\/(\d+)(?:\/|$)/.exec(URL.parse(address ?? '', HOME)?.pathname ?? '')?.[1];
+
+/** A language by its name there; a work with no text has a code of its own. */
+const spoken = (name: string | undefined) => (name && WORDLESS.has(name) ? 'zxx' : languageCode(name));
+/** The site takes no explicit picture in its Non-H category, and everything else it has is for adults. */
+const ratingOf = (kind: string | undefined): Rating | undefined => (!kind ? undefined : /^non-h$/i.test(kind) ? 'suggestive' : 'pornographic');
 
 /** What a kept record says of its gallery: what its page said, in the site's own words (`galleryOf`). */
 function derivedOf(k: Obj): Derived {
@@ -44,17 +52,20 @@ function derivedOf(k: Obj): Derived {
     const said = str(one), name = said?.slice(said.indexOf(':') + 1);
     if (!said || !name) continue;
     if (said.startsWith('artist:')) artists.push(name);
-    else if (!said.startsWith('language:')) { const t = namespaced(said); if (t) tags.push(t); }
+    else if (!said.startsWith('language:') && !NO_TAGS.has(said.slice(0, said.indexOf(':')))) { const t = namespaced(said); if (t) tags.push(t); }
   }
-  const pages = whole(k.pages), title = str(k.title), other = str(k.alt);
+  const pages = whole(k.pages), title = str(k.title), other = str(k.alt), shapes = Array.isArray(k.shapes) ? k.shapes as [number, number][] : [];
+  const near = (list: unknown) => (Array.isArray(list) ? list : []).filter(isObj);
   return compact<Derived>({
-    ref: str(k.id), title, altTitles: other && other !== title ? [{ text: other }] : undefined, cover: str(k.cover),
-    people: people(artists, ['art']), tags, category: category(str(k.category), KINDS),
-    language: languageCode(str(k.language)), posted: seconds(str(k.posted)),
+    ref: str(k.id), title, altTitles: other && other !== title ? [compact({ lang: str(k.altLang), text: other })] : undefined, cover: str(k.cover), description: str(k.description),
+    people: people(artists, ['art']), tags, category: category(str(k.category), KINDS), rating: ratingOf(str(k.category)),
+    language: spoken(str(k.language)), posted: seconds(str(k.posted)),
     counts: pages ? { pages } : undefined, thumbs: pages ? true : undefined,
-    related: (Array.isArray(k.versions) ? k.versions : []).filter(isObj).flatMap((v) => {
+    uploader: str(k.uploader), links: near(k.links) as { site: string; url: string }[],
+    pageHints: shapes.map(([width, height]) => ({ width, height })),
+    related: [...near(k.versions).map((v): Obj => ({ ...v, relation: 'translation' })), ...near(k.beside)].flatMap((v) => {
       const ref = str(v.id);
-      return ref ? [compact({ ref, relation: 'translation' as const, title: str(v.title), language: languageCode(str(v.language)) })] : [];
+      return ref ? [compact({ ref, relation: v.relation as Relation, title: str(v.title), language: languageCode(str(v.language)) })] : [];
     }),
   });
 }
@@ -67,27 +78,28 @@ function cardOf(entry: unknown): Item[] {
   const pages = whole(a.pages);
   return [compact<Item>({
     ref, title, cover: absolute(isObj(a.cover) ? str(a.cover.url) : undefined, HOME),
-    category: category(isObj(a.category) ? str(a.category.name) : undefined, KINDS),
-    language: languageCode(isObj(a.language) ? str(a.language.name) : undefined),
+    category: category(isObj(a.category) ? str(a.category.name) : undefined, KINDS), rating: ratingOf(isObj(a.category) ? str(a.category.name) : undefined),
+    language: spoken(isObj(a.language) ? str(a.language.name) : undefined),
     posted: seconds(str(a.published_at)), counts: pages ? { pages } : undefined,
   })];
 }
 
-/** What the API's answer to several galleries says of each, as a gallery's page is kept (`galleryOf`), by its number. */
-function detailedOf(json: Obj): Map<string, Obj> {
+/** What the API's answer to several galleries says of each, by its number: as a gallery's page is kept (`galleryOf`), and its readers' rating. */
+function detailedOf(json: Obj): Map<string, { kept: Obj; stats: Item['stats'] }> {
   const names = new Map<string, string>();
   for (const one of Array.isArray(json.included) ? json.included : []) {
     const a = isObj(one) && one.type === 'tags' && isObj(one.attributes) ? one.attributes : null, space = str(a?.namespace), name = str(a?.name);
-    if (a && space && name && space !== 'uploader') names.set(String((one as Obj).id), `${space}:${name}`);
+    if (a && space && name) names.set(String((one as Obj).id), `${space}:${name}`);
   }
-  const found = new Map<string, Obj>();
+  const found = new Map<string, { kept: Obj; stats: Item['stats'] }>();
   for (const one of Array.isArray(json.data) ? json.data : []) {
     if (!isObj(one) || !str(one.id) || !isObj(one.attributes)) continue;
     const a = one.attributes, its = isObj(one.relationships) && isObj(one.relationships.tags) ? one.relationships.tags.data : null;
-    found.set(str(one.id)!, compact<Obj>({
-      title: text(a.title), alt: text(a.subtitle), language: isObj(a.language) ? str(a.language.name) : undefined,
+    const rated = isObj(a.rating) ? a.rating : {};
+    found.set(str(one.id)!, { stats: compact({ score: Number(rated.average) || undefined, votes: whole(rated.count) }), kept: compact<Obj>({
+      title: text(a.title), alt: text(a.subtitle), category: isObj(a.category) ? str(a.category.name) : undefined, language: isObj(a.language) ? str(a.language.name) : undefined,
       tags: (Array.isArray(its) ? its : []).flatMap((t) => (isObj(t) ? names.get(String(t.id)) ?? [] : [])),
-    }));
+    }) });
   }
   return found;
 }
@@ -99,37 +111,68 @@ function foundOf(card: Element): Item[] {
   const pages = whole(all(card, 'span').map((el) => /^([\d,]+) pages?$/.exec(text(el.textContent) ?? '')?.[1]).find(Boolean)?.replace(/,/g, ''));
   return [compact<Item>({
     ref, title, cover: absolute(attr(first(card, 'figure img'), 'src'), HOME),
-    category: category(text(first(card, 'a[href^="/categories/"]')?.textContent), KINDS),
+    category: category(text(first(card, 'a[href^="/categories/"]')?.textContent), KINDS), rating: ratingOf(text(first(card, 'a[href^="/categories/"]')?.textContent)),
     posted: seconds(attr(first(card, 'time[datetime]'), 'datetime')), counts: pages ? { pages } : undefined,
   })];
 }
 
 /** A gallery's page read: what this source keeps of it, and the thumbnails on it (a part of its pages'), which aren't kept. */
-function galleryOf(ref: string, html: string): { kept: Obj; thumbs: { page: number; picture: string }[] } {
+function galleryOf(ref: string, html: string): { kept: Obj; stats: NonNullable<Item['stats']>; thumbs: { page: number; picture: string }[] } {
   const doc = parse(html), head = first(doc, '#gallery-head');
   const title = text(first(doc, '#gallery-title')?.textContent);
   if (!title || !head) return fail('changed', 'a gallery\'s page has no title');
-  const tags = all(doc, '#gallery-tags ul[data-namespace] a[title]').flatMap((a) => text(attr(a, 'title')) ?? []).filter((t) => !t.startsWith('uploader:'));
+  const tags = all(doc, '#gallery-tags ul[data-namespace] a[title]').flatMap((a) => text(attr(a, 'title')) ?? []);
+  const shapes: [number, number][] = [];
   const thumbs = all(doc, `a[href^="/g/${ref}/read/"] figure img`).flatMap((img) => {
     const page = whole(/\/read\/(\d+)$/.exec(attr(img.closest('a'), 'href') ?? '')?.[1]), picture = absolute(attr(img, 'src'), HOME);
-    return page && picture && text(first(img.closest('a')!, 'figcaption')?.textContent) ? [{ page, picture }] : [];
+    if (!page || !picture || !text(first(img.closest('a')!, 'figcaption')?.textContent)) return [];
+    const [w, h] = [whole(attr(img, 'width')), whole(attr(img, 'height'))];
+    if (w && h && shapes.length === page - 1) shapes.push([w, h]);
+    return [{ page, picture }];
+  });
+  const rated = plain(first(doc, '[data-rating-summary]')) ?? '', alt = first(head, 'h1 + div[lang]');
+  const uploader = all(doc, '#gallery-box dt').find((dt) => text(dt.textContent) === 'Uploader')?.nextElementSibling;
+  const versions = all(doc, '[aria-labelledby="versions-title"] li').flatMap((row) => {
+    const link = first(row, 'a[href^="/g/"]'), id = idIn(attr(link, 'href'));
+    return id && id !== ref ? [compact({ id, title: text(link?.textContent), language: attr(first(row, 'svg[data-flag]'), 'aria-label') })] : [];
   });
   return {
     kept: compact<Obj>({
-      id: ref, title, alt: text(first(head, 'h1 + div[lang]')?.textContent),
+      id: ref, title, alt: text(alt?.textContent), altLang: attr(alt, 'lang'),
       cover: absolute(attr(first(doc, `a[href="/g/${ref}/read/1"] img`), 'src'), HOME),
       category: text(first(head, 'a[href^="/categories/"]')?.textContent),
-      language: tags.find((t) => t.startsWith('language:') && languageCode(t.slice(9)))?.slice(9),
+      language: tags.find((t) => t.startsWith('language:') && spoken(t.slice(9)))?.slice(9),
       tags, pages: whole(/^([\d,]+) pages?$/.exec(attr(first(head, '[title$=" pages"], [title="1 page"]'), 'title') ?? '')?.[1]?.replace(/,/g, '')),
       posted: attr(first(head, 'time[datetime]'), 'datetime'),
       // Its other versions, each a gallery of its own, its language the flag's name.
-      versions: all(doc, '[aria-labelledby="versions-title"] li').flatMap((row) => {
-        const link = first(row, 'a[href^="/g/"]'), id = idIn(attr(link, 'href'));
-        return id && id !== ref ? [compact({ id, title: text(link?.textContent), language: attr(first(row, 'svg[data-flag]'), 'aria-label') })] : [];
-      }),
+      versions,
+      uploader: text(first(uploader, 'a')?.textContent), description: plain(first(doc, 'article[data-description] [data-prose]')),
+      links: all(doc, '#gallery-tags dt[data-links] + dd a').flatMap((a) => { const site = text(a.textContent), url = absolute(attr(a, 'href'), HOME); return site && url ? [{ site, url }] : []; }),
+      shapes, beside: besideOf(doc, ref, versions.map((v) => v.id)),
     }),
+    stats: compact({ score: Number(/^[\d.]+/.exec(rated)?.[0]) || undefined, votes: count(/([\d,]+) ratings?/.exec(rated)?.[1]), favourites: count(attr(first(doc, 'dd[data-stat="favorites"]'), 'title')) }),
     thumbs,
   };
+}
+
+/** What the page links beside this gallery and its versions: its other uploads, its series in order, and what is like it. */
+function besideOf(doc: Document, ref: string, versions: string[]): Obj[] {
+  const met = new Set([ref, ...versions]), out: Obj[] = [];
+  const add = (link: Element | null, relation: Relation, title = text(link?.textContent)) => {
+    const id = idIn(attr(link, 'href'));
+    if (id && !met.has(id)) { met.add(id); out.push(compact({ id, relation, title })); }
+  };
+  // The upload this one updated is a link in its head; the one to read instead, one in a notice above it.
+  for (const a of all(doc, '#gallery-head a[href^="/g/"]')) add(a, 'older');
+  for (const a of all(doc, 'main [data-alert] a[href^="/g/"]')) add(a, 'newer');
+  // Its series, in the order it's read, a volume that holds several of its parts above them.
+  const rows = all(doc, 'section[aria-labelledby="related-title"] li:not([aria-hidden])'), here = rows.find((row) => first(row, ':scope > [aria-current]'));
+  rows.forEach((row, i) => {
+    const link = first(row, ':scope > a[href^="/g/"], :scope > div a[href^="/g/"]'), holds = !here || row.contains(here) || here.contains(row);
+    add(link, holds ? 'other' : i < rows.indexOf(here) ? 'prequel' : 'sequel', text((first(link ?? row, '[data-row-number] + span') ?? link)?.textContent));
+  });
+  for (const card of all(doc, 'main article[data-gallery-card]')) add(first(card, 'h2 a[href^="/g/"]'), 'similar');
+  return out;
 }
 
 /** The search's words: the query, then each tag and person in the site's syntax (`female:"glasses"`), then tags left out. */
@@ -207,16 +250,16 @@ export default defineSource((h) => {
       if (!isObj(json) || !Array.isArray(json.data)) return fail('changed', 'the API\'s answer to several galleries has none');
       const found = detailedOf(json);
       return cards.map((card) => {
-        const kept = found.get(card.ref);
-        if (!kept) return card;
-        const { people: by, tags, altTitles, language } = derivedOf(kept);
-        return { ...card, ...compact({ people: by, tags, altTitles, language }) };
+        const got = found.get(card.ref);
+        if (!got) return card;
+        const { people: by, tags, altTitles, language } = derivedOf(got.kept);
+        return { ...card, ...compact({ people: by, tags, altTitles, language, stats: got.stats }) };
       });
     },
 
     item: async (ref) => {
-      const { kept } = await gallery(ref);
-      return { ...(derivedOf(kept) as Item), extra: kept as Json };
+      const { kept, stats } = await gallery(ref);
+      return compact({ ...(derivedOf(kept) as Item), stats, extra: kept as Json });
     },
 
     // The reader names every page's picture on any of its pages, in the site's lighter copies; the files as uploaded are

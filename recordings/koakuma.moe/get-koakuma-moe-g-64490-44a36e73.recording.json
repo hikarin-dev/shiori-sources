@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://koakuma.moe/g/64490",
+    "headers": {
+      "referer": "https://koakuma.moe/",
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 200,
+    "url": "https://koakuma.moe/g/64490",
+    "headers": {
+      "content-type": "text/html; charset=utf-8",
+      "content-length": "181549"
+    },
+    "body": "get-koakuma-moe-g-64490-44a36e73.html"
+  },
+  "at": "2026-12-25T02:13:38.411Z"
+}

@@ -1,0 +1,10 @@
+{
+  "call": "item",
+  "args": [
+    "56503"
+  ],
+  "asks": [
+    "get-koakuma-moe-g-56503-18193d9f"
+  ],
+  "gives": "item-series.answer.json"
+}
