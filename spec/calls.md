@@ -132,7 +132,8 @@ Points:
     filter in the same place whichever source they browse: what they decide first (the content rating, the type) comes first. `layout` says
     which stand side by side.
   - **A filter the site itself starts with** (a rating it hides until asked) isn't applied: the source starts with every title,
-    and the person chooses.
+    and the person chooses. Where a list then differs from the site's page of it, that page's case says what the page starts with (`how`, [capture.md](capture.md)).
+  - **Tags that no option names** can be left out too: where the options can and titles carry others, `exclude` takes them typed.
   - **An account's own settings on the site** (categories it hides, a language it filters) change what the site answers.
     Where the site lets a request lift them, a filter does. A browser's requests carry its session there, so this holds
     for a site read signed out elsewhere too.

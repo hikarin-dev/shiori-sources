@@ -12,6 +12,7 @@ npm run sources -- <command>
 | `new <id> --kind <works\|series\|both> [--family <name>]` | Writes a new package to start from |
 | `record <id> [case…]` | Runs cases against the site, in Shiori Desktop's runner, or in a browser's (Edge or Chrome, on a profile of its own) where the manifest needs what Shiori Desktop can't give. What's recorded already is free. The rest is asked once, recorded and counted. With no case named it runs them all, some minutes for a big source: name those you changed |
 | `replay <id>` | Runs every case from the recordings, offline, and says what fails |
+| `accept <id> <case…>` | Writes what the cases named answer from their recordings as they stand, asking the site nothing: after a change in how an answer is read. Read the answer files again |
 | `check <id>` | The lint, the type check, replay, and every check the tester owns: one verdict per point. Lists the recordings no case asks |
 | `prune <id>` | Removes the recordings and exchanges no case asks |
 | `reviewed <id>` | Marks the recordings `check` lists as saying something of people reviewed, as they are now |
@@ -115,6 +116,10 @@ In this order, stopping when the facts are enough:
    examples in `test/results/`), and Kotatsu's parsers (`KotatsuApp/kotatsu-parsers`);
 3. the site's own published API documentation.
 
+A reference older than the site is no use: one whose addresses the site no longer answers (try one with `ask`) is set aside, and the one changed last
+believed. An extension's headers may be set in the class every one of that collection is built on, not in its own file: a picture that answers 403 is
+usually asked with the site as `Referer` there (`referer`, S4.3).
+
 A reference that is gone from its address has often moved to another forge (Codeberg, GitLab, a fork): look there once by its name, and name in `NOTES.md` the one you read.
 
 **The API is looked for every time, and its documentation read whole,** whatever 1 and 2 gave: they often use
@@ -123,8 +128,9 @@ and in the references for the usual places (`/api`, `/api/docs`, `openapi.yaml`,
 GraphQL address). Documentation behind what the site asks a person first is read through `record`.
 
 **Where it publishes none, its own scripts are read instead** (`api.client`). They name every request the site's client can make, and
-often one no page or reference shows (every genre, a chapter list in one request). `read` a page of each sort: its markup and its
-`.asked.txt` name the scripts. `ask` for each that is the site's own, and look in it for its addresses (`/api`, `fetch(`, `.get(`, `ajax`).
+often one no page or reference shows (every genre, a chapter list in one request). **First what the pages ask, then what the scripts could:** `read` a page of each sort (the front page, a search, a title, a reader): its `.asked.txt`
+has every request the page made, with the values it made it with (`language=all`, a list in one request where a script's defaults suggest eight). Its markup
+and that list name the scripts, too. `ask` for each that is the site's own, and look in it for its addresses (`/api`, `fetch(`, `.get(`, `ajax`).
 Then answer,
 in `options.json`'s `api` (S3.16), with every request it has:
 
@@ -221,6 +227,9 @@ it. For a site people already have galleries from, it's the key those galleries 
 - **Try each range at its limits**: two ends close together, the least, the most. "Nothing found", or a line about the range, is a refusal: ask for wider and leave out by
   the card's own number ([spec/package.md](spec/package.md), Filters).
 - **Look for a search's limits** (how many words, how many characters) on its help page, and try one over once: what is refused is said in `NOTES.md`.
+- **Ask a list that is no order of the search with the search's filters** (its rating, its type, its language), once each: a ranking often takes some. Each it takes
+  names the list in `on`. One that leaves titles out until asked (an adult rating) is asked for all of them, as a search is.
+- **Leaving tags out by name** (`exclude`) stands beside tags to tick wherever titles carry tags that are none of the options and the site can leave them out.
 - A window of time over a popular list (today, this week, this year) is a list of its own, never a filter (S3.4).
 - One search asks for a genre, a type, a language, a status and a year at once, as many as the source has, with what one recorded title has of each (S3.4): read
   that every title it answers has them all.

@@ -1,6 +1,14 @@
 {
   "address": "https://mangafire.to/",
   "list": "followed-day",
+  "how": {
+    "filters": {
+      "rating": [
+        "safe",
+        "suggestive"
+      ]
+    }
+  },
   "keep": [
     "a[href*='/title/']"
   ],

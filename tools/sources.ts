@@ -29,6 +29,8 @@ const USAGE = `npm run sources -- <command>
                         rest is asked once, recorded and counted (${LIVE_REQUESTS} live requests for a build). Writes
                         each case's \`asks\` and the answer it gave, for the author to read and accept.
   replay <id>           run every case from the recordings, offline, and say what fails.
+  accept <id> <case…>   write what the cases named answer from their recordings as they stand, asking nothing: for a
+                        change in how an answer is read. Their answer files are read again after it.
   lint <id|family>      read the package's files (a site's family's too) and say what breaks a rule; by a family's
                         name, its folder's alone.
   check <id>            the type check, the lint, replay and the tester's own checks: one verdict per point. Lists
@@ -110,6 +112,22 @@ async function recorded(id: string, names: string[]): Promise<number> {
   for (const line of out.said) console.log(`      the page said: ${line}`);
   console.log(`${out.live} asked of the site now; ${spent(pkg.recordings)} of ${budget(pkg.recordings)} live requests used.`);
   return out.unwritten.length ? 1 : 0;
+}
+
+/** Writes what the cases named answer from their recordings as they stand: a change in how an answer is read, accepted with nothing asked. */
+async function accepted(id: string, names: string[]): Promise<number> {
+  const pkg = readPackage(id), cases = pkg.cases.filter((c) => names.includes(c.name) && c.gives), lost = names.filter((name) => !cases.some((c) => c.name === name));
+  if (!names.length || lost.length) throw new Error(lost.length ? `no recorded case that answers named ${lost.join(', ')}` : 'name the cases whose answers changed');
+  const out = await withBrowser(async (run) => run(await input(pkg, cases)));
+  if (out.failed) throw new Error(out.failed);
+  let left = 0;
+  for (const ran of out.ran) {
+    const why = ran.error ? `it fails as "${ran.error.code}": ${ran.error.message}` : ran.asked.some((ask) => ask.recording === null) ? 'it asks for something never recorded: record it' : null;
+    if (why) { left++; console.log(`NOT WRITTEN  ${ran.name}: ${why}`); continue; }
+    writeAnswer(join(pkg.dir, 'cases'), `${ran.name}.answer.json`, ran.value ?? null);
+    console.log(`accepted  ${ran.name}: read its answer file`);
+  }
+  return left ? 1 : 0;
 }
 
 async function replay(id: string): Promise<number> {
@@ -300,6 +318,7 @@ const [command, id, ...rest] = process.argv.slice(2).map((said) => (said.startsW
 try {
   if (command === 'record' && id) process.exitCode = await recorded(id, rest);
   else if (command === 'replay' && id) process.exitCode = await replay(id);
+  else if (command === 'accept' && id) process.exitCode = await accepted(id, rest);
   else if (command === 'new' && id) process.exitCode = made(id, rest);
   else if (command === 'lint' && id) process.exitCode = linted(id);
   else if (command === 'check' && id) process.exitCode = await check(id);

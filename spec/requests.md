@@ -255,6 +255,11 @@ carries the way (S5.2), and asks a site page for the value (`run`, `routes`), ke
 lasts. Refused with an old one, it drops it, asks once more and tries once more. A value the site hands every visitor
 alike and retires by itself is no one's credential, so a recording may hold it. A key made for a person or an app never is.
 
+**Better still, where the page's own client can be asked:** `page.ts`, put in before the page's scripts (`at: 'start'`), finds the client as the
+page makes it and sends the source's request through it, held to the paths the source reads. The site then signs, sends and opens each by itself, the source carries nothing of it, and a
+change of its keys breaks nothing. An exchange is found by what was asked of the page, so what is recorded stays free. A source that signs by itself has a new address each time the signature
+does: a case recorded again asks the site afresh, and an answer read another way is written with `accept`.
+
 Nothing a source carries is ever run as the site sent it (S4.5): the source holds its own code.
 The lint lists what looks carried (long tables of constants, text that looks like a key, a use of
 `crypto.subtle`), so the report says what a change at the site would break. Nothing waits on it.

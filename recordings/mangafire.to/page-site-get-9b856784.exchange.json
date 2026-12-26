@@ -7,7 +7,13 @@
       "params": {
         "type": "follows",
         "days": 180,
-        "limit": 30
+        "limit": 30,
+        "content_ratings": [
+          "safe",
+          "suggestive",
+          "erotica",
+          "pornographic"
+        ]
       }
     }
   },
@@ -17,10 +23,10 @@
       "data": {
         "data": [
           {
-            "chapter_updated_at": 1797634800,
+            "chapter_updated_at": 1798275600,
             "content_rating": "safe",
             "id": "ro8ro",
-            "latest_chapter": 176,
+            "latest_chapter": 177,
             "poster": {
               "large": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18.webp",
               "medium": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18@300.webp",
@@ -64,8 +70,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/f/0a/f0ac4b1091307c5a1f12dddf0fffb31a@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/f/0a/f0ac4b1091307c5a1f12dddf0fffb31a@100.webp"
             },
-            "rank": 20,
-            "rated_avg": 7.78,
+            "rank": 24,
+            "rated_avg": 7.77,
             "slug": "god-level-assassin-im-the-shadow",
             "status": "releasing",
             "title": "God-Tier Assassin: I Am the Shadow",
@@ -83,7 +89,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2@100.webp"
             },
-            "rank": 45,
+            "rank": 42,
             "rated_avg": 9.39,
             "slug": "osoraku-kanojo-wa-ore-no-aniki-o-neratteru",
             "status": "releasing",
@@ -102,8 +108,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/4/c9/4c9376245c95c71180729b529698e386@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/4/c9/4c9376245c95c71180729b529698e386@100.webp"
             },
-            "rank": 269,
-            "rated_avg": 9.46,
+            "rank": 268,
+            "rated_avg": 9.47,
             "slug": "i-married-the-dragon-i-killed",
             "status": "releasing",
             "title": "I Married the Dragon I Killed",
@@ -121,7 +127,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/f/b3/fb3da27ae481fb72e374b91c7d7e1b90@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/f/b3/fb3da27ae481fb72e374b91c7d7e1b90@100.webp"
             },
-            "rank": 123,
+            "rank": 115,
             "rated_avg": 9.36,
             "slug": "the-patron-of-villains",
             "status": "releasing",
@@ -140,7 +146,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/4/a4/4a4cb3b0b1ee6d036a201e5e360f1958@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/4/a4/4a4cb3b0b1ee6d036a201e5e360f1958@100.webp"
             },
-            "rank": 1023,
+            "rank": 1058,
             "rated_avg": 9.51,
             "slug": "shadow-slave",
             "status": "releasing",
@@ -178,7 +184,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/1/e6/1e6beda70f1476e41bbc97bd1d468ac3@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/1/e6/1e6beda70f1476e41bbc97bd1d468ac3@100.webp"
             },
-            "rank": 323,
+            "rank": 310,
             "rated_avg": 9.15,
             "slug": "30-years-have-passed-since-the-prologue",
             "status": "releasing",
@@ -197,7 +203,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/f/ff/fff7fe27ea9f706e82341c4b001e2d26@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/f/ff/fff7fe27ea9f706e82341c4b001e2d26@100.webp"
             },
-            "rank": 389,
+            "rank": 388,
             "rated_avg": 9.49,
             "slug": "heros-ballad",
             "status": "releasing",
@@ -235,7 +241,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/a/6d/a6d95df6e64260d0a04ab8907362ad12@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/a/6d/a6d95df6e64260d0a04ab8907362ad12@100.webp"
             },
-            "rank": 59,
+            "rank": 56,
             "rated_avg": 8.9,
             "slug": "living-together-with-the-queen-from-my-high-school-days-who-was-arrogant-surprisingly-isnt-that-uncomfortable",
             "status": "releasing",
@@ -254,8 +260,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/d/7f/d7fc540262c3dd5d5e8986a6b5c53aea@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/d/7f/d7fc540262c3dd5d5e8986a6b5c53aea@100.webp"
             },
-            "rank": 153,
-            "rated_avg": 9.41,
+            "rank": 161,
+            "rated_avg": 9.42,
             "slug": "the-glutton-devourer-of-kings",
             "status": "releasing",
             "title": "The Glutton: Devourer of Kings",
@@ -273,8 +279,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/7/20/7200ef274913c2dfc54ba0c24c45f243@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/7/20/7200ef274913c2dfc54ba0c24c45f243@100.webp"
             },
-            "rank": 42,
-            "rated_avg": 8.93,
+            "rank": 39,
+            "rated_avg": 8.94,
             "slug": "how-to-survive-as-a-wandering-knight",
             "status": "finished",
             "title": "The Wandering Knight's Survival Manual",
@@ -292,7 +298,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/7/6f/76f207f311c1cbc4e92752dfb6f075eb@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/7/6f/76f207f311c1cbc4e92752dfb6f075eb@100.webp"
             },
-            "rank": 106,
+            "rank": 116,
             "rated_avg": 6.33,
             "slug": "i-became-a-genius-at-the-academy-in-a-world-where-magic-reigns-supreme",
             "status": "releasing",
@@ -311,7 +317,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/6/70/670ea75d5984c9c896b4f1212039e979@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/6/70/670ea75d5984c9c896b4f1212039e979@100.webp"
             },
-            "rank": 164,
+            "rank": 162,
             "rated_avg": 9.35,
             "slug": "became-the-lout-first-prince",
             "status": "releasing",
@@ -321,16 +327,16 @@
             "year": 2026
           },
           {
-            "chapter_updated_at": 1798102800,
+            "chapter_updated_at": 1798232401,
             "content_rating": "safe",
             "id": "nkkw8",
-            "latest_chapter": 179,
+            "latest_chapter": 180,
             "poster": {
               "large": "https://s.mfcdn.nl/images/poster/1/e1/1e14707823875ebbfe8b26efee300109.webp",
               "medium": "https://s.mfcdn.nl/images/poster/1/e1/1e14707823875ebbfe8b26efee300109@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/1/e1/1e14707823875ebbfe8b26efee300109@100.webp"
             },
-            "rank": 192,
+            "rank": 196,
             "rated_avg": 6.88,
             "slug": "the-summoner-apocalypse-rewinds",
             "status": "releasing",
@@ -349,7 +355,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/5/38/538329b4716f90f899cc3c7e95139e64@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/5/38/538329b4716f90f899cc3c7e95139e64@100.webp"
             },
-            "rank": 97,
+            "rank": 96,
             "rated_avg": 8.62,
             "slug": "rebirth-monarch-of-the-dead",
             "status": "releasing",
@@ -357,6 +363,25 @@
             "type": "manhua",
             "url": "/title/km056-rebirth-monarch-of-the-dead",
             "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798243382,
+            "content_rating": "safe",
+            "id": "0m2x5",
+            "latest_chapter": 77,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27@100.webp"
+            },
+            "rank": 64,
+            "rated_avg": 9.15,
+            "slug": "the-villains-survival-route",
+            "status": "releasing",
+            "title": "The Villain's Survival Route",
+            "type": "manhwa",
+            "url": "/title/0m2x5-the-villains-survival-route",
+            "year": 2025
           },
           {
             "chapter_updated_at": 1797768000,
@@ -368,32 +393,13 @@
               "medium": "https://s.mfcdn.nl/images/poster/5/8b/58ba4e7ffba2c002102739f082e76d3c@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/5/8b/58ba4e7ffba2c002102739f082e76d3c@100.webp"
             },
-            "rank": 252,
+            "rank": 257,
             "rated_avg": 9.63,
             "slug": "fog-land",
             "status": "releasing",
             "title": "Fog Land",
             "type": "manhwa",
             "url": "/title/mj46z-fog-land",
-            "year": 2025
-          },
-          {
-            "chapter_updated_at": 1797724974,
-            "content_rating": "safe",
-            "id": "0m2x5",
-            "latest_chapter": 76,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27@100.webp"
-            },
-            "rank": 65,
-            "rated_avg": 9.14,
-            "slug": "the-villains-survival-route",
-            "status": "releasing",
-            "title": "The Villain's Survival Route",
-            "type": "manhwa",
-            "url": "/title/0m2x5-the-villains-survival-route",
             "year": 2025
           },
           {
@@ -406,8 +412,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/6/b7/6b75bc3a0df62e21387ebbebf375362d@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/6/b7/6b75bc3a0df62e21387ebbebf375362d@100.webp"
             },
-            "rank": 742,
-            "rated_avg": 9.19,
+            "rank": 722,
+            "rated_avg": 9.2,
             "slug": "copy-skills-with-affinity",
             "status": "releasing",
             "title": "Copying Skills with Affinity!",
@@ -425,7 +431,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/0/5c/05c29348c992183452dc4f12b5512cb2@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/0/5c/05c29348c992183452dc4f12b5512cb2@100.webp"
             },
-            "rank": 759,
+            "rank": 778,
             "rated_avg": 9.75,
             "slug": "the-painter-who-draws-dungeons",
             "status": "on_hiatus",
@@ -444,8 +450,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/c/35/c35ee6d6417bca38601a174de5f84c93@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/c/35/c35ee6d6417bca38601a174de5f84c93@100.webp"
             },
-            "rank": 308,
-            "rated_avg": 9.51,
+            "rank": 304,
+            "rated_avg": 9.5,
             "slug": "youre-the-only-one-i-can-see",
             "status": "releasing",
             "title": "You're the Only One I Can See",
@@ -463,8 +469,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/c/4a/c4aa03bede93faea8ac6abe05e28f187@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/c/4a/c4aa03bede93faea8ac6abe05e28f187@100.webp"
             },
-            "rank": 178,
-            "rated_avg": 9.48,
+            "rank": 181,
+            "rated_avg": 9.49,
             "slug": "the-shepherd-wizard",
             "status": "releasing",
             "title": "The Shepherd Wizard",
@@ -482,7 +488,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/a/9d/a9d9f07c689cf0bd152525b9b560d973@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/a/9d/a9d9f07c689cf0bd152525b9b560d973@100.webp"
             },
-            "rank": 187,
+            "rank": 186,
             "rated_avg": 9.32,
             "slug": "too-many-heroes-for-the-demon-lord",
             "status": "releasing",
@@ -490,25 +496,6 @@
             "type": "manhwa",
             "url": "/title/20jx4-too-many-heroes-for-the-demon-lord",
             "year": 2025
-          },
-          {
-            "chapter_updated_at": 1798070667,
-            "content_rating": "safe",
-            "id": "4xlxo",
-            "latest_chapter": 28,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/f/f0/ff016f4cb05b73d6aa0a34b163519634.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/f/f0/ff016f4cb05b73d6aa0a34b163519634@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/f/f0/ff016f4cb05b73d6aa0a34b163519634@100.webp"
-            },
-            "rank": 533,
-            "rated_avg": 9.62,
-            "slug": "chronicles-of-the-demon-slaying-cultivator",
-            "status": "releasing",
-            "title": "Until No Demon Remains",
-            "type": "manhwa",
-            "url": "/title/4xlxo-chronicles-of-the-demon-slaying-cultivator",
-            "year": 2026
           },
           {
             "chapter_updated_at": 1798138801,
@@ -520,13 +507,32 @@
               "medium": "https://s.mfcdn.nl/images/poster/3/4a/34a604d663cff315c08c3aceb889ca4a@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/3/4a/34a604d663cff315c08c3aceb889ca4a@100.webp"
             },
-            "rank": 160,
-            "rated_avg": 9.79,
+            "rank": 159,
+            "rated_avg": 9.8,
             "slug": "you-become-dumb-if-you-like-someone",
             "status": "releasing",
             "title": "You Get Dumb When You're in Love",
             "type": "manhwa",
             "url": "/title/pmq0q-you-become-dumb-if-you-like-someone",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798070667,
+            "content_rating": "safe",
+            "id": "4xlxo",
+            "latest_chapter": 28,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/f0/ff016f4cb05b73d6aa0a34b163519634.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/f0/ff016f4cb05b73d6aa0a34b163519634@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/f0/ff016f4cb05b73d6aa0a34b163519634@100.webp"
+            },
+            "rank": 534,
+            "rated_avg": 9.62,
+            "slug": "chronicles-of-the-demon-slaying-cultivator",
+            "status": "releasing",
+            "title": "Until No Demon Remains",
+            "type": "manhwa",
+            "url": "/title/4xlxo-chronicles-of-the-demon-slaying-cultivator",
             "year": 2026
           },
           {
@@ -539,7 +545,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/c/61/c610c0f501894cf5e1e07f043ecc8dd1@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/c/61/c610c0f501894cf5e1e07f043ecc8dd1@100.webp"
             },
-            "rank": 35,
+            "rank": 33,
             "rated_avg": 8.6,
             "slug": "the-apocalypse-level-death-knight-returns",
             "status": "releasing",
@@ -558,8 +564,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/e/f9/ef96ff746587805723a6ec565bf239a9@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/e/f9/ef96ff746587805723a6ec565bf239a9@100.webp"
             },
-            "rank": 335,
-            "rated_avg": 9.35,
+            "rank": 327,
+            "rated_avg": 9.36,
             "slug": "i-became-a-married-man-in-another-world",
             "status": "releasing",
             "title": "The Otherworldly Family Man",
@@ -577,8 +583,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/0/1e/01ec263be727f964929c76fe8da74ff4@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/0/1e/01ec263be727f964929c76fe8da74ff4@100.webp"
             },
-            "rank": 368,
-            "rated_avg": 8.22,
+            "rank": 366,
+            "rated_avg": 8.24,
             "slug": "the-unorthodox-genius-of-the-house-of-darkness",
             "status": "on_hiatus",
             "title": "The Unorthodox Genius of the House of Darkness",
@@ -592,5 +598,5 @@
       "type": "application/octet-stream"
     }
   },
-  "at": "2026-12-25T12:11:59.065Z"
+  "at": "2026-12-26T11:58:02.512Z"
 }

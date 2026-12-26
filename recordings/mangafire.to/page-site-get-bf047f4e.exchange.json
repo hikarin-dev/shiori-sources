@@ -1,0 +1,602 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/titles/top",
+      "params": {
+        "type": "popular",
+        "days": 365,
+        "limit": 30,
+        "content_ratings": [
+          "safe",
+          "suggestive",
+          "erotica",
+          "pornographic"
+        ]
+      }
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": [
+          {
+            "chapter_updated_at": 1798284620,
+            "content_rating": "safe",
+            "id": "r408n",
+            "latest_chapter": 1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/17/f174ccbac2b514edb97f2448495a5196.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/17/f174ccbac2b514edb97f2448495a5196@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/17/f174ccbac2b514edb97f2448495a5196@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "love-thy-foolish-king",
+            "status": "releasing",
+            "title": "Love Thy Foolish King",
+            "type": "manga",
+            "url": "/title/r408n-love-thy-foolish-king",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798272914,
+            "content_rating": "safe",
+            "id": "mz858",
+            "latest_chapter": 1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/b3/7b39df6ed951f3fe6138636b9f05d6af.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/b3/7b39df6ed951f3fe6138636b9f05d6af@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/b3/7b39df6ed951f3fe6138636b9f05d6af@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 4,
+            "slug": "i-saved-the-older-heroines-from-certain-death-in-a-depressing-game-but-they-all-went-yandere-i-took-the-fiends-curse-in-their-place-but-even-when-i-beg-them-to-kill-me-before-i-lose-my-sanity-they-refuse-to-let-me-die",
+            "status": "releasing",
+            "title": "I Saved the Older Heroines from Certain Death in a Depressing Game, but They All Went Yandere — I Took the Fiend's Curse in Their Place, but Even When I Beg Them to Kill Me Before I Lose My Sanity, They Refuse to Let Me Die.",
+            "type": "manga",
+            "url": "/title/mz858-i-saved-the-older-heroines-from-certain-death-in-a-depressing-game-but-they-all-went-yandere-i-took-the-fiends-curse-in-their-place-but-even-when-i-beg-them-to-kill-me-before-i-lose-my-sanity-they-refuse-to-let-me-die",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798263013,
+            "content_rating": "suggestive",
+            "id": "9mq9m",
+            "latest_chapter": 1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/81/d8193b5422d95a9ae416eb5b2514f12a.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/81/d8193b5422d95a9ae416eb5b2514f12a@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/81/d8193b5422d95a9ae416eb5b2514f12a@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "sonna-no-bijutsubu-de-kaku-na",
+            "status": "releasing",
+            "title": "Sonna no bijutsubu de kaku na!",
+            "type": "manga",
+            "url": "/title/9mq9m-sonna-no-bijutsubu-de-kaku-na",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798257002,
+            "content_rating": "safe",
+            "id": "6jn80",
+            "latest_chapter": 15,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/3a/f3a715b150d367b2f056af9ad2218ff4.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/3a/f3a715b150d367b2f056af9ad2218ff4@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/3a/f3a715b150d367b2f056af9ad2218ff4@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "kojirase-reijou-no-shiawase-na-kurorekishi-donkan-kishi-ni-dekiai-sareru-tame-no-himitsu-no-approach",
+            "status": "releasing",
+            "title": "Kojirase Reijou no Shiawase na Kurorekishi: Donkan Kishi ni Dekiai sareru Tame no Himitsu no Approach",
+            "type": "manga",
+            "url": "/title/6jn80-kojirase-reijou-no-shiawase-na-kurorekishi-donkan-kishi-ni-dekiai-sareru-tame-no-himitsu-no-approach",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798247421,
+            "content_rating": "safe",
+            "id": "4vl8j",
+            "latest_chapter": 0,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/ea/dea94333202366d43035cc6c53206ec9.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/ea/dea94333202366d43035cc6c53206ec9@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/ea/dea94333202366d43035cc6c53206ec9@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "a-story-about-a-princess-befriend-a-commoner",
+            "status": "finished",
+            "title": "A Story About a Princess Befriend a Commoner",
+            "type": "other",
+            "url": "/title/4vl8j-a-story-about-a-princess-befriend-a-commoner",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798240813,
+            "content_rating": "safe",
+            "id": "1vw4p",
+            "latest_chapter": 1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/3/9d/39dae17e985210983351f36cde697b33.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/3/9d/39dae17e985210983351f36cde697b33@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/3/9d/39dae17e985210983351f36cde697b33@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "bear-revenger",
+            "status": "finished",
+            "title": "BEAR REVENGER",
+            "type": "manga",
+            "url": "/title/1vw4p-bear-revenger",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798236909,
+            "content_rating": "safe",
+            "id": "y860z",
+            "latest_chapter": 0,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/82/6820b711820a423caad573f86cd99499.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/82/6820b711820a423caad573f86cd99499@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/82/6820b711820a423caad573f86cd99499@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "classmate",
+            "status": "finished",
+            "title": "Classmate",
+            "type": "other",
+            "url": "/title/y860z-classmate",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798235402,
+            "content_rating": "safe",
+            "id": "w8z07",
+            "latest_chapter": 1.2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/e/a8/ea8a16136af157ce9418cab83451f57d.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/e/a8/ea8a16136af157ce9418cab83451f57d@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/e/a8/ea8a16136af157ce9418cab83451f57d@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9.67,
+            "slug": "i-saved-the-older-heroines-from-their-doom-flags-in-a-depressing-game-but-now-theyve-all-gone-yandere",
+            "status": "releasing",
+            "title": "I Saved the Older Heroines from Their Doom Flags in a Depressing Game, but Now They've All Gone Yandere",
+            "type": "manga",
+            "url": "/title/w8z07-i-saved-the-older-heroines-from-their-doom-flags-in-a-depressing-game-but-now-theyve-all-gone-yandere",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798221003,
+            "content_rating": "safe",
+            "id": "r40qn",
+            "latest_chapter": 2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/34/03492a72a593d2fb8cf3dbdc975ae118.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/34/03492a72a593d2fb8cf3dbdc975ae118@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/34/03492a72a593d2fb8cf3dbdc975ae118@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "everything-is-easy-for-the-regressed-anesthesiologist",
+            "status": "releasing",
+            "title": "Everything Is Easy for the Regressed Anesthesiologist",
+            "type": "manhwa",
+            "url": "/title/r40qn-everything-is-easy-for-the-regressed-anesthesiologist",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798217404,
+            "content_rating": "safe",
+            "id": "qv3pj",
+            "latest_chapter": 1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/fd/5fda74778be0af0fe4d985da6f433e29.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/fd/5fda74778be0af0fe4d985da6f433e29@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/fd/5fda74778be0af0fe4d985da6f433e29@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "keikoku-no-sokushitsu-wa-heiwa-ni-kurashitai",
+            "status": "releasing",
+            "title": "The Consort of Ruinous Beauty Just Wants a Peaceful Life",
+            "type": "manga",
+            "url": "/title/qv3pj-keikoku-no-sokushitsu-wa-heiwa-ni-kurashitai",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798261201,
+            "content_rating": "erotica",
+            "id": "p81oq",
+            "latest_chapter": 6,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/14/714470cc9e7c3e0b15af1b50d70e73e9.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/14/714470cc9e7c3e0b15af1b50d70e73e9@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/14/714470cc9e7c3e0b15af1b50d70e73e9@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "high-school-rendezvous",
+            "status": "releasing",
+            "title": "High School Rendezvous",
+            "type": "manhwa",
+            "url": "/title/p81oq-high-school-rendezvous",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798243201,
+            "content_rating": "erotica",
+            "id": "ov0n5",
+            "latest_chapter": 17,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/ed/5ed4a216769580654aeb49118b47cb9b.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/ed/5ed4a216769580654aeb49118b47cb9b@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/ed/5ed4a216769580654aeb49118b47cb9b@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "all-i-want-for-christmas-is-a-friend",
+            "status": "finished",
+            "title": "All I Want for Christmas Is a \"Friend\"",
+            "type": "manhwa",
+            "url": "/title/ov0n5-all-i-want-for-christmas-is-a-friend",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798203005,
+            "content_rating": "safe",
+            "id": "k20j4",
+            "latest_chapter": 0,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/39/539e3a19a425da1f0ca42ecdf8939a9b.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/39/539e3a19a425da1f0ca42ecdf8939a9b@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/39/539e3a19a425da1f0ca42ecdf8939a9b@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "kao-mo-seikaku-mo-ii-kimi-ga-kono-ore-wo-suki-da-nante-namaiki-da",
+            "status": "releasing",
+            "title": "Kao mo Seikaku mo Ii Kimi ga Kono Ore wo Suki da nante Namaiki da",
+            "type": "other",
+            "url": "/title/k20j4-kao-mo-seikaku-mo-ii-kimi-ga-kono-ore-wo-suki-da-nante-namaiki-da",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798203002,
+            "content_rating": "safe",
+            "id": "mz8lz",
+            "latest_chapter": 5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/3/77/3776d9fd9f84508efda2480ffc8c6a9a.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/3/77/3776d9fd9f84508efda2480ffc8c6a9a@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/3/77/3776d9fd9f84508efda2480ffc8c6a9a@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "another-world-girl",
+            "status": "releasing",
+            "title": "Another World Girl",
+            "type": "manga",
+            "url": "/title/mz8lz-another-world-girl",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798201507,
+            "content_rating": "safe",
+            "id": "l82kn",
+            "latest_chapter": 0,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/a0/fa0e8008e8199fbdfef603f7df6b3838.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/a0/fa0e8008e8199fbdfef603f7df6b3838@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/a0/fa0e8008e8199fbdfef603f7df6b3838@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "kao-mo-seikaku-mo-ii-kimi-ga-kono-ore-o-suki-da-nante-namaiki-da",
+            "status": "finished",
+            "title": "Kao mo Seikaku mo Ii Kimi ga Kono Ore o Suki da nante Namaiki da",
+            "type": "other",
+            "url": "/title/l82kn-kao-mo-seikaku-mo-ii-kimi-ga-kono-ore-o-suki-da-nante-namaiki-da",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798201207,
+            "content_rating": "suggestive",
+            "id": "k20j9",
+            "latest_chapter": 0,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/01/50193393089c85bde98ad0e96941278e.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/01/50193393089c85bde98ad0e96941278e@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/01/50193393089c85bde98ad0e96941278e@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "tsugai-no-unaji-ni-todokanai",
+            "status": "finished",
+            "title": "Tsugai no unaji ni todokanai!!",
+            "type": "other",
+            "url": "/title/k20j9-tsugai-no-unaji-ni-todokanai",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798199402,
+            "content_rating": "safe",
+            "id": "jz082",
+            "latest_chapter": 1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/55/a552ed5e1efdd57b546eb23f523406be.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/55/a552ed5e1efdd57b546eb23f523406be@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/55/a552ed5e1efdd57b546eb23f523406be@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "ura-aru-girl-ni-ore-dake-shitteru-suki-ga-aru",
+            "status": "releasing",
+            "title": "Ura Aru Girl ni Ore Dake Shitteru Suki ga Aru",
+            "type": "other",
+            "url": "/title/jz082-ura-aru-girl-ni-ore-dake-shitteru-suki-ga-aru",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798195820,
+            "content_rating": "safe",
+            "id": "9mq40",
+            "latest_chapter": 1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/ed/fedbc41fa4f317b926d23938505e5a1c.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/ed/fedbc41fa4f317b926d23938505e5a1c@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/ed/fedbc41fa4f317b926d23938505e5a1c@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "ura-girls-only-i-know-their-true-colors",
+            "status": "releasing",
+            "title": "Ura Girls: \"Only I Know Their True Colors\"",
+            "type": "manga",
+            "url": "/title/9mq40-ura-girls-only-i-know-their-true-colors",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798195802,
+            "content_rating": "safe",
+            "id": "8lp4n",
+            "latest_chapter": 15,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/b7/6b7036ed01885911211e8cff489efb9f.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/b7/6b7036ed01885911211e8cff489efb9f@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/b7/6b7036ed01885911211e8cff489efb9f@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "kusoge-akuyaku-reijo-metsubo-endo-shika-naisekai-ni-tensei-shitakedo-shibutoku-ikinokotte-yarimasuwa",
+            "status": "releasing",
+            "title": "Kusoge Akuyaku Reijo  Metsubō Endo Shika Naisekai ni Tensei Shitakedo, Shibutoku Ikinokotte Yarimasuwa!",
+            "type": "manga",
+            "url": "/title/8lp4n-kusoge-akuyaku-reijo-metsubo-endo-shika-naisekai-ni-tensei-shitakedo-shibutoku-ikinokotte-yarimasuwa",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798188602,
+            "content_rating": "safe",
+            "id": "6jn49",
+            "latest_chapter": 1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/ba/aba35b9a2e60bfe72ccaba67d76f864d.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/ba/aba35b9a2e60bfe72ccaba67d76f864d@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/ba/aba35b9a2e60bfe72ccaba67d76f864d@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 8.88,
+            "slug": "yua-san-wa-kakko-kawaii",
+            "status": "releasing",
+            "title": "Yua-san wa (Kakko) Kawaii",
+            "type": "manga",
+            "url": "/title/6jn49-yua-san-wa-kakko-kawaii",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798181402,
+            "content_rating": "safe",
+            "id": "5vmm0",
+            "latest_chapter": 1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/3/e4/3e4e483e7672f8d3955d3dc05d42256b.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/3/e4/3e4e483e7672f8d3955d3dc05d42256b@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/3/e4/3e4e483e7672f8d3955d3dc05d42256b@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "the-overwhelmingly-quirky-ss-rank-party-schemes-in-the-shadows-for-their-former-leader",
+            "status": "releasing",
+            "title": "The Overwhelmingly Quirky SS-Rank Party Schemes in the Shadows for Their Former Leader",
+            "type": "manga",
+            "url": "/title/5vmm0-the-overwhelmingly-quirky-ss-rank-party-schemes-in-the-shadows-for-their-former-leader",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798167003,
+            "content_rating": "safe",
+            "id": "3vkk2",
+            "latest_chapter": 3,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/93/79320b3a8466a6d5f6d50b0bee58509d.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/93/79320b3a8466a6d5f6d50b0bee58509d@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/93/79320b3a8466a6d5f6d50b0bee58509d@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 5.5,
+            "slug": "mob-kensei-hitoshirezu-musou-suru-zako-kenshi-ni-shika-mienai-no-ni-jitsuwa-sekai-o-sukutta-ken-hijiri-desu",
+            "status": "releasing",
+            "title": "The Sword Saint Who Once Saved the World Lives as an Unknown Mob",
+            "type": "manga",
+            "url": "/title/3vkk2-mob-kensei-hitoshirezu-musou-suru-zako-kenshi-ni-shika-mienai-no-ni-jitsuwa-sekai-o-sukutta-ken-hijiri-desu",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798163402,
+            "content_rating": "safe",
+            "id": "2vjjl",
+            "latest_chapter": 4,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/68/168ad680fca8adf83cadbe6d6774e22f.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/68/168ad680fca8adf83cadbe6d6774e22f@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/68/168ad680fca8adf83cadbe6d6774e22f@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "snow-drop-anata-no-shi-o-nozomimasu",
+            "status": "releasing",
+            "title": "Snowdrop: Desire for Death",
+            "type": "manga",
+            "url": "/title/2vjjl-snow-drop-anata-no-shi-o-nozomimasu",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798159803,
+            "content_rating": "safe",
+            "id": "1vwwm",
+            "latest_chapter": 4,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/f4/1f4268d4ef3576a7482d3239bacc0c10.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/f4/1f4268d4ef3576a7482d3239bacc0c10@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/f4/1f4268d4ef3576a7482d3239bacc0c10@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "tenchou-metcha-suki-desu-wa",
+            "status": "releasing",
+            "title": "I'm Super in Love With You, Mr. Manager!",
+            "type": "manga",
+            "url": "/title/1vwwm-tenchou-metcha-suki-desu-wa",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798156204,
+            "content_rating": "safe",
+            "id": "z8zzp",
+            "latest_chapter": 50,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/ce/5ce4ab7d6c7b1945a0e51897bffd2ae1.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/ce/5ce4ab7d6c7b1945a0e51897bffd2ae1@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/ce/5ce4ab7d6c7b1945a0e51897bffd2ae1@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "space-between-names",
+            "status": "releasing",
+            "title": "Space Between Names",
+            "type": "manhwa",
+            "url": "/title/z8zzp-space-between-names",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798243495,
+            "content_rating": "safe",
+            "id": "y866x",
+            "latest_chapter": 1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/aa/8aa2131e9b26c092ff3fef1f4dcffcb4.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/aa/8aa2131e9b26c092ff3fef1f4dcffcb4@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/aa/8aa2131e9b26c092ff3fef1f4dcffcb4@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 10,
+            "slug": "maknae-on-top",
+            "status": "releasing",
+            "title": "Maknae on Top",
+            "type": "manhwa",
+            "url": "/title/y866x-maknae-on-top",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798152602,
+            "content_rating": "safe",
+            "id": "w8zz4",
+            "latest_chapter": 0,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/d4/bd4165835ecfe134ce4444d43a69f8bd.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/d4/bd4165835ecfe134ce4444d43a69f8bd@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/d4/bd4165835ecfe134ce4444d43a69f8bd@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "here-is-kagaris-territory",
+            "status": "finished",
+            "title": "Here Is Kagari's Territory",
+            "type": "other",
+            "url": "/title/w8zz4-here-is-kagaris-territory",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798145402,
+            "content_rating": "safe",
+            "id": "ov008",
+            "latest_chapter": 9,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/1e/81e8c4baab9eb5df199c714cb5c488ad.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/1e/81e8c4baab9eb5df199c714cb5c488ad@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/1e/81e8c4baab9eb5df199c714cb5c488ad@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "big-corporation-escape-log",
+            "status": "releasing",
+            "title": "Big Corporation Escape Log",
+            "type": "manhwa",
+            "url": "/title/ov008-big-corporation-escape-log",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798143020,
+            "content_rating": "safe",
+            "id": "n4008",
+            "latest_chapter": 1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/6e/56e511431e56ce81200325de0f06636d.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/6e/56e511431e56ce81200325de0f06636d@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/6e/56e511431e56ce81200325de0f06636d@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "marinkas-walking-library",
+            "status": "releasing",
+            "title": "Marinka's Walking Library",
+            "type": "manga",
+            "url": "/title/n4008-marinkas-walking-library",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798140628,
+            "content_rating": "safe",
+            "id": "mz88z",
+            "latest_chapter": 0,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/c7/5c78ad25a5ba04dddf20c2947d55a6f9.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/c7/5c78ad25a5ba04dddf20c2947d55a6f9@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/c7/5c78ad25a5ba04dddf20c2947d55a6f9@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": null,
+            "slug": "aeliens",
+            "status": "finished",
+            "title": "ÆLIENS",
+            "type": "other",
+            "url": "/title/mz88z-aeliens",
+            "year": 2026
+          }
+        ]
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-26T11:58:16.793Z"
+}

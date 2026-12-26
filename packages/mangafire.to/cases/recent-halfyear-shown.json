@@ -1,0 +1,19 @@
+{
+  "call": "list",
+  "args": [
+    "recent-halfyear",
+    null,
+    {
+      "filters": {
+        "rating": [
+          "safe",
+          "suggestive"
+        ]
+      }
+    }
+  ],
+  "asks": [
+    "page-site-get-5fb68e22"
+  ],
+  "gives": "recent-halfyear-shown.answer.json"
+}

@@ -1,0 +1,605 @@
+{
+  "items": [
+    {
+      "ref": "2555",
+      "title": "Kono Oto Tomare! Sounds of Life",
+      "cover": "https://s.mfcdn.nl/images/poster/4/b3/4b3ebd6a515aa5b3cc4dc08cb881eaf9@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2012
+      },
+      "updated": 1790899202,
+      "original": "ja",
+      "counts": {
+        "chapters": 156
+      },
+      "stats": {
+        "score": 9.88,
+        "rank": 730
+      }
+    },
+    {
+      "ref": "01o9",
+      "title": "Yona of the Dawn",
+      "cover": "https://s.mfcdn.nl/images/poster/f/51/f514bcc6db2d39d7c260fffcf0767792@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2009
+      },
+      "updated": 1789520403,
+      "original": "ja",
+      "counts": {
+        "chapters": 276
+      },
+      "stats": {
+        "score": 9.84,
+        "rank": 363
+      }
+    },
+    {
+      "ref": "1k2m",
+      "title": "Uma Musume Cinderella Gray",
+      "cover": "https://s.mfcdn.nl/images/poster/9/96/9967d61b736059b645772748b713073d@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2020
+      },
+      "updated": 1797605713,
+      "original": "ja",
+      "counts": {
+        "chapters": 210
+      },
+      "stats": {
+        "score": 9.88,
+        "rank": 1338
+      }
+    },
+    {
+      "ref": "7j3o6",
+      "title": "The Summer Hikaru Died",
+      "cover": "https://s.mfcdn.nl/images/poster/f/a0/fa0a9d65bf2ba9044f79358954d89ad8@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2021
+      },
+      "updated": 1792483202,
+      "original": "ja",
+      "counts": {
+        "chapters": 51
+      },
+      "stats": {
+        "score": 9.76,
+        "rank": 550
+      }
+    },
+    {
+      "ref": "1qy3m",
+      "title": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+      "cover": "https://s.mfcdn.nl/images/poster/8/cb/8cb268816780acf20a5999d984909eaf@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "updated": 1798049767,
+      "original": "ja",
+      "counts": {
+        "chapters": 52
+      },
+      "stats": {
+        "score": 9.89,
+        "rank": 1052
+      }
+    },
+    {
+      "ref": "rj3y",
+      "title": "I Want to Eat Your Pancreas",
+      "cover": "https://s.mfcdn.nl/images/poster/d/00/d0046b9a89b09b05c9dfc0524b66114f@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2016
+      },
+      "updated": 1677309493,
+      "original": "ja",
+      "counts": {
+        "chapters": 10
+      },
+      "stats": {
+        "score": 9.88,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "rj6n",
+      "title": "JoJo's Bizarre Adventure: Part 7–Steel Ball Run",
+      "cover": "https://s.mfcdn.nl/images/poster/7/3f/73f76e3d8c3a2c94f8f6b104cf5f25f4@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2004
+      },
+      "updated": 1677035880,
+      "original": "ja",
+      "counts": {
+        "chapters": 95
+      },
+      "stats": {
+        "score": 9.75,
+        "rank": 238
+      }
+    },
+    {
+      "ref": "9v7q",
+      "title": "Haikyu!!",
+      "cover": "https://s.mfcdn.nl/images/poster/3/d3/3d3f8241a94f6224141c82b725c648bb@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2012
+      },
+      "updated": 1783305051,
+      "original": "ja",
+      "counts": {
+        "chapters": 402
+      },
+      "stats": {
+        "score": 9.77,
+        "rank": 105
+      }
+    },
+    {
+      "ref": "pp6pj",
+      "title": "Tune In to the Midnight Heart",
+      "cover": "https://s.mfcdn.nl/images/poster/b/76/b765c626f5b8051ad66889256895708a@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2023
+      },
+      "updated": 1797955201,
+      "original": "ja",
+      "counts": {
+        "chapters": 141
+      },
+      "stats": {
+        "score": 9.73,
+        "rank": 248
+      }
+    },
+    {
+      "ref": "lrojn",
+      "title": "Love Unseen Beneath the Clear Night Sky",
+      "cover": "https://s.mfcdn.nl/images/poster/5/6a/56a1ed6c0e10c8764f6510f8f32f1bfc@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "updated": 1793410525,
+      "original": "ja",
+      "counts": {
+        "chapters": 8
+      },
+      "stats": {
+        "score": 9.84,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "dkw",
+      "title": "One Piece",
+      "cover": "https://s.mfcdn.nl/images/poster/1/69/169ec28da56827dee7912155a336cf21@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 1997
+      },
+      "updated": 1798264800,
+      "original": "ja",
+      "counts": {
+        "chapters": 1203
+      },
+      "stats": {
+        "score": 9.69,
+        "rank": 2
+      }
+    },
+    {
+      "ref": "nr9ll",
+      "title": "Reminiscence",
+      "cover": "https://s.mfcdn.nl/images/poster/4/7d/47d1b9fe19ec3ae97a59c7664ce522f7@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2010
+      },
+      "updated": 1711594093,
+      "original": "ja",
+      "counts": {
+        "chapters": 3
+      },
+      "stats": {
+        "score": 9,
+        "rank": 0
+      }
+    },
+    {
+      "ref": "02z63",
+      "title": "The Moon on a Rainy Night",
+      "cover": "https://s.mfcdn.nl/images/poster/2/a6/2a62e50c12fa33daae857aedccbd2acf@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "hiatus",
+      "years": {
+        "start": 2021
+      },
+      "updated": 1797621308,
+      "original": "ja",
+      "counts": {
+        "chapters": 53
+      },
+      "stats": {
+        "score": 9.72,
+        "rank": 962
+      }
+    },
+    {
+      "ref": "zlw6m",
+      "title": "The Fragrant Flower Blooms with Dignity",
+      "cover": "https://s.mfcdn.nl/images/poster/e/40/e401cf69704c7dcd0efa731d2651e140@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2021
+      },
+      "updated": 1797436801,
+      "original": "ja",
+      "counts": {
+        "chapters": 209
+      },
+      "stats": {
+        "score": 9.69,
+        "rank": 23
+      }
+    },
+    {
+      "ref": "jq0y",
+      "title": "Tokyo Ghoul:re",
+      "cover": "https://s.mfcdn.nl/images/poster/9/0a/90a4e59fdd33d33a294a38bc46791586@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2014
+      },
+      "updated": 1783305034,
+      "original": "ja",
+      "counts": {
+        "chapters": 179
+      },
+      "stats": {
+        "score": 9.7,
+        "rank": 80
+      }
+    },
+    {
+      "ref": "0q7m9",
+      "title": "They Are Still Being Shaken This Morning",
+      "cover": "https://s.mfcdn.nl/images/poster/b/6f/b6f49779e6ab75167d09a81e98be5852@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2024
+      },
+      "updated": 1798049716,
+      "original": "ja",
+      "counts": {
+        "chapters": 57
+      },
+      "stats": {
+        "score": 9.71,
+        "rank": 638
+      }
+    },
+    {
+      "ref": "v572",
+      "title": "Three Days of Happiness",
+      "cover": "https://s.mfcdn.nl/images/poster/7/89/78952224e741cf8ad5063f2b6f744461@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2016
+      },
+      "updated": 1677309564,
+      "original": "ja",
+      "counts": {
+        "chapters": 16
+      },
+      "stats": {
+        "score": 9.69,
+        "rank": 2507
+      }
+    },
+    {
+      "ref": "3rwzy",
+      "title": "The Apothecary Diaries",
+      "cover": "https://s.mfcdn.nl/images/poster/f/58/f58318d19fa246255658467453145915@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2017
+      },
+      "updated": 1797112802,
+      "original": "ja",
+      "counts": {
+        "chapters": 89
+      },
+      "stats": {
+        "score": 9.72,
+        "rank": 141
+      }
+    },
+    {
+      "ref": "ooj2j",
+      "title": "Veil",
+      "cover": "https://s.mfcdn.nl/images/poster/7/70/770d909b85f828f6522cede5b92db713@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2019
+      },
+      "updated": 1769768458,
+      "original": "ja",
+      "counts": {
+        "chapters": 77
+      },
+      "stats": {
+        "score": 9.72,
+        "rank": 934
+      }
+    },
+    {
+      "ref": "j704",
+      "title": "Aoashi",
+      "cover": "https://s.mfcdn.nl/images/poster/0/a8/0a84e8097e069ce4fe01fff2ba7fc660@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2015
+      },
+      "updated": 1784804550,
+      "original": "ja",
+      "counts": {
+        "chapters": 410
+      },
+      "stats": {
+        "score": 9.69,
+        "rank": 9
+      }
+    },
+    {
+      "ref": "yv841",
+      "title": "The Ramparts of Ice",
+      "cover": "https://s.mfcdn.nl/images/poster/1/0f/10f8f12eedfcfb3416f8d447e9a05f5e@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2020
+      },
+      "updated": 1783422002,
+      "original": "ja",
+      "counts": {
+        "chapters": 117
+      },
+      "stats": {
+        "score": 9.67,
+        "rank": 175
+      }
+    },
+    {
+      "ref": "511q",
+      "title": "Tokyo Ghoul",
+      "cover": "https://s.mfcdn.nl/images/poster/2/cf/2cfc2025023a21bc218e2b583c7ca840@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2011
+      },
+      "updated": 1783304977,
+      "original": "ja",
+      "counts": {
+        "chapters": 143
+      },
+      "stats": {
+        "score": 9.67,
+        "rank": 43
+      }
+    },
+    {
+      "ref": "vvv67",
+      "title": "Moriarty the Patriot",
+      "cover": "https://s.mfcdn.nl/images/poster/8/18/81843c980ec473000abc798d3c7515f2@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2016
+      },
+      "updated": 1794232802,
+      "original": "ja",
+      "counts": {
+        "chapters": 98
+      },
+      "stats": {
+        "score": 9.85,
+        "rank": 2391
+      }
+    },
+    {
+      "ref": "9onq",
+      "title": "HUNTER×HUNTER",
+      "cover": "https://s.mfcdn.nl/images/poster/3/d1/3d1d29130659407c231b7aab8d67b1b5@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "hiatus",
+      "years": {
+        "start": 1998
+      },
+      "updated": 1788710402,
+      "original": "ja",
+      "counts": {
+        "chapters": 420
+      },
+      "stats": {
+        "score": 9.68,
+        "rank": 152
+      }
+    },
+    {
+      "ref": "n7j",
+      "title": "Yotsuba&!",
+      "cover": "https://s.mfcdn.nl/images/poster/8/5e/85e0bed39aa1cf8395c2a770623dfa5a@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "hiatus",
+      "years": {
+        "start": 2003
+      },
+      "updated": 1741489522,
+      "original": "ja",
+      "counts": {
+        "chapters": 114
+      },
+      "stats": {
+        "score": 9.77,
+        "rank": 1468
+      }
+    },
+    {
+      "ref": "mvrxz",
+      "title": "The Maid's Three-Star Cuisine in Another World I Used Real-Life Dishes to Become a Palace Sensation",
+      "cover": "https://s.mfcdn.nl/images/poster/0/20/02032ecbb36674f8e5f3e9b7852afabe@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2022
+      },
+      "updated": 1788912005,
+      "original": "ja",
+      "counts": {
+        "chapters": 17
+      },
+      "stats": {
+        "score": 9.93,
+        "rank": 6588
+      }
+    },
+    {
+      "ref": "xr958",
+      "title": "The Girl I Like Forgot Her Glasses",
+      "cover": "https://s.mfcdn.nl/images/poster/f/39/f396c3b8d4fbb3f06953fc8fc4d07e22@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2018
+      },
+      "updated": 1784678453,
+      "original": "ja",
+      "counts": {
+        "chapters": 120
+      },
+      "stats": {
+        "score": 9.68,
+        "rank": 639
+      }
+    },
+    {
+      "ref": "n3q6l",
+      "title": "Wake Up, Sleeping Beauty",
+      "cover": "https://s.mfcdn.nl/images/poster/9/ce/9cee2e74b5ff406d1d6963c410a742d9@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2014
+      },
+      "updated": 1711797024,
+      "original": "ja",
+      "counts": {
+        "chapters": 26
+      },
+      "stats": {
+        "score": 9.93,
+        "rank": 9860
+      }
+    },
+    {
+      "ref": "mqm7p",
+      "title": "Blue Box",
+      "cover": "https://s.mfcdn.nl/images/poster/6/f7/6f7e48759a748c8451a05555bf709491@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2021
+      },
+      "updated": 1783872002,
+      "original": "ja",
+      "counts": {
+        "chapters": 250
+      },
+      "stats": {
+        "score": 9.63,
+        "rank": 70
+      }
+    },
+    {
+      "ref": "x4m3",
+      "title": "World Trigger",
+      "cover": "https://s.mfcdn.nl/images/poster/4/d0/4d059c69e32da9222418f345aa75bb37@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2013
+      },
+      "updated": 1796601637,
+      "original": "ja",
+      "counts": {
+        "chapters": 265
+      },
+      "stats": {
+        "score": 9.81,
+        "rank": 470
+      }
+    }
+  ],
+  "next": 2
+}

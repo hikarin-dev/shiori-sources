@@ -1,0 +1,19 @@
+{
+  "call": "list",
+  "args": [
+    "followed-halfyear",
+    null,
+    {
+      "filters": {
+        "rating": [
+          "safe",
+          "suggestive"
+        ]
+      }
+    }
+  ],
+  "asks": [
+    "page-site-get-c41f0978"
+  ],
+  "gives": "followed-halfyear-shown.answer.json"
+}

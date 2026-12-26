@@ -1,0 +1,24 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/tags",
+      "params": {
+        "type": "tag",
+        "keyword": "no such tag here"
+      }
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": []
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-26T11:56:49.163Z"
+}

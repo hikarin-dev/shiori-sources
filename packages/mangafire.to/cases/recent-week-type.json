@@ -1,0 +1,18 @@
+{
+  "call": "list",
+  "args": [
+    "recent-week",
+    null,
+    {
+      "filters": {
+        "type": [
+          "manhwa"
+        ]
+      }
+    }
+  ],
+  "asks": [
+    "page-site-get-bf6ad17f"
+  ],
+  "gives": "recent-week-type.answer.json"
+}

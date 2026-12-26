@@ -1,0 +1,28 @@
+{
+  "call": "search",
+  "args": [
+    "",
+    null,
+    {
+      "filters": {
+        "type": [
+          "manga"
+        ],
+        "rating": [
+          "safe"
+        ],
+        "exclude": [
+          "time travel",
+          "magic",
+          "no such tag here"
+        ]
+      },
+      "sort": "rated"
+    }
+  ],
+  "asks": [
+    "page-site-get-890010c8",
+    "page-site-get-f45b54b2"
+  ],
+  "gives": "search-without.answer.json"
+}

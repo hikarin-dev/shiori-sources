@@ -10,12 +10,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1797606001,
+      "original": "ja",
       "counts": {
         "chapters": 50
       },
       "stats": {
         "score": 8.9,
-        "rank": 63
+        "rank": 56
       }
     },
     {
@@ -28,12 +30,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1796931617,
+      "original": "ja",
       "counts": {
         "chapters": 9
       },
       "stats": {
-        "score": 8.71,
-        "rank": 1050
+        "score": 8.73,
+        "rank": 1077
       }
     },
     {
@@ -46,12 +50,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1797105323,
+      "original": "ja",
       "counts": {
         "chapters": 15
       },
       "stats": {
-        "score": 7.13,
-        "rank": 521
+        "score": 7.17,
+        "rank": 502
       }
     },
     {
@@ -64,12 +70,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1797897887,
+      "original": "ko",
       "counts": {
         "chapters": 9
       },
       "stats": {
-        "score": 9.37,
-        "rank": 2290
+        "score": 9.39,
+        "rank": 1986
       }
     },
     {
@@ -82,8 +90,10 @@
       "years": {
         "start": 2025
       },
+      "updated": 1798275600,
+      "original": "zh",
       "counts": {
-        "chapters": 176
+        "chapters": 177
       },
       "stats": {
         "score": 7.64,
@@ -100,12 +110,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1797697814,
+      "original": "ja",
       "counts": {
         "chapters": 42
       },
       "stats": {
         "score": 9.39,
-        "rank": 48
+        "rank": 42
       }
     },
     {
@@ -118,30 +130,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1798070596,
+      "original": "ko",
       "counts": {
         "chapters": 73
       },
       "stats": {
-        "score": 8.93,
-        "rank": 45
-      }
-    },
-    {
-      "ref": "7x8y6",
-      "title": "The Crazy Villain Regains His Sanity",
-      "cover": "https://s.mfcdn.nl/images/poster/c/53/c5377e603514fea482b91493bf9af252@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2026
-      },
-      "counts": {
-        "chapters": 31
-      },
-      "stats": {
-        "score": 9.4,
-        "rank": 223
+        "score": 8.94,
+        "rank": 39
       }
     },
     {
@@ -154,12 +150,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1798070668,
+      "original": "zh",
       "counts": {
         "chapters": 48
       },
       "stats": {
-        "score": 8.61,
-        "rank": 103
+        "score": 8.62,
+        "rank": 96
       }
     },
     {
@@ -172,174 +170,34 @@
       "years": {
         "start": 2025
       },
+      "updated": 1798012801,
+      "original": "zh",
       "counts": {
         "chapters": 251
       },
       "stats": {
-        "score": 6.62,
-        "rank": 27
+        "score": 6.6,
+        "rank": 17
       }
     },
     {
-      "ref": "ln78z",
-      "title": "Rise of the Inventory Master: Climbing to the Top With My Niece's Party",
-      "cover": "https://s.mfcdn.nl/images/poster/4/69/4697d379c46ed65d3e9ab707561f775a@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2026
-      },
-      "counts": {
-        "chapters": 2
-      },
-      "stats": {
-        "score": 6.62,
-        "rank": 4672
-      }
-    },
-    {
-      "ref": "17rzm",
-      "title": "I'll Use My Skill Taming to Be the Strongest...",
-      "cover": "https://s.mfcdn.nl/images/poster/c/48/c48510dc1ee5dfdc92759fe0f511975c@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2025
-      },
-      "counts": {
-        "chapters": 79
-      },
-      "stats": {
-        "score": 8.5,
-        "rank": 47
-      }
-    },
-    {
-      "ref": "pm666",
-      "title": "Haimiya Is Scary Cute",
-      "cover": "https://s.mfcdn.nl/images/poster/3/75/375174b4510e0f9f4b34ebbb3910b177@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2025
-      },
-      "counts": {
-        "chapters": 51
-      },
-      "stats": {
-        "score": 9.52,
-        "rank": 83
-      }
-    },
-    {
-      "ref": "0m2x5",
-      "title": "The Villain's Survival Route",
-      "cover": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2025
-      },
-      "counts": {
-        "chapters": 76
-      },
-      "stats": {
-        "score": 9.14,
-        "rank": 73
-      }
-    },
-    {
-      "ref": "3xkqy",
-      "title": "I Married the Dragon I Killed",
-      "cover": "https://s.mfcdn.nl/images/poster/4/c9/4c9376245c95c71180729b529698e386@300.webp",
+      "ref": "7x8y6",
+      "title": "The Crazy Villain Regains His Sanity",
+      "cover": "https://s.mfcdn.nl/images/poster/c/53/c5377e603514fea482b91493bf9af252@300.webp",
       "category": "manhwa",
       "rating": "safe",
       "status": "ongoing",
       "years": {
         "start": 2026
       },
+      "updated": 1797958802,
+      "original": "ko",
       "counts": {
-        "chapters": 29
+        "chapters": 31
       },
       "stats": {
-        "score": 9.46,
-        "rank": 281
-      }
-    },
-    {
-      "ref": "8232v",
-      "title": "The Patron of Villains",
-      "cover": "https://s.mfcdn.nl/images/poster/f/b3/fb3da27ae481fb72e374b91c7d7e1b90@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2025
-      },
-      "counts": {
-        "chapters": 67
-      },
-      "stats": {
-        "score": 9.36,
-        "rank": 127
-      }
-    },
-    {
-      "ref": "x8lvz",
-      "title": "Surviving the Northern Front with Gukbap",
-      "cover": "https://s.mfcdn.nl/images/poster/d/2f/d2f4451b6606c6dbc2d762a6b30c1e41@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2026
-      },
-      "counts": {
-        "chapters": 10
-      },
-      "stats": {
-        "score": 8.88,
-        "rank": 1911
-      }
-    },
-    {
-      "ref": "pmq0q",
-      "title": "You Get Dumb When You're in Love",
-      "cover": "https://s.mfcdn.nl/images/poster/3/4a/34a604d663cff315c08c3aceb889ca4a@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2026
-      },
-      "counts": {
-        "chapters": 37
-      },
-      "stats": {
-        "score": 9.79,
-        "rank": 161
-      }
-    },
-    {
-      "ref": "v8jo6",
-      "title": "Thrown Into Murim With an Instant-Kill Skill",
-      "cover": "https://s.mfcdn.nl/images/poster/9/c1/9c161f03e172818a4c3299285614ba67@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2026
-      },
-      "counts": {
-        "chapters": 8
-      },
-      "stats": {
-        "score": 9.4,
-        "rank": 2560
+        "score": 9.37,
+        "rank": 227
       }
     },
     {
@@ -352,12 +210,174 @@
       "years": {
         "start": 2026
       },
+      "updated": 1797927909,
+      "original": "ja",
       "counts": {
         "chapters": 13
       },
       "stats": {
-        "score": 9.11,
-        "rank": 1611
+        "score": 9.16,
+        "rank": 1278
+      }
+    },
+    {
+      "ref": "ln78z",
+      "title": "Rise of the Inventory Master: Climbing to the Top With My Niece's Party",
+      "cover": "https://s.mfcdn.nl/images/poster/4/69/4697d379c46ed65d3e9ab707561f775a@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1795910635,
+      "original": "ja",
+      "counts": {
+        "chapters": 2
+      },
+      "stats": {
+        "score": 6.62,
+        "rank": 4654
+      }
+    },
+    {
+      "ref": "0m2x5",
+      "title": "The Villain's Survival Route",
+      "cover": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "updated": 1798243382,
+      "original": "ko",
+      "counts": {
+        "chapters": 77
+      },
+      "stats": {
+        "score": 9.15,
+        "rank": 64
+      }
+    },
+    {
+      "ref": "pm666",
+      "title": "Haimiya Is Scary Cute",
+      "cover": "https://s.mfcdn.nl/images/poster/3/75/375174b4510e0f9f4b34ebbb3910b177@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "updated": 1798049641,
+      "original": "ja",
+      "counts": {
+        "chapters": 51
+      },
+      "stats": {
+        "score": 9.52,
+        "rank": 81
+      }
+    },
+    {
+      "ref": "17rzm",
+      "title": "I'll Use My Skill Taming to Be the Strongest...",
+      "cover": "https://s.mfcdn.nl/images/poster/c/48/c48510dc1ee5dfdc92759fe0f511975c@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "updated": 1797213602,
+      "original": "ja",
+      "counts": {
+        "chapters": 79
+      },
+      "stats": {
+        "score": 8.48,
+        "rank": 52
+      }
+    },
+    {
+      "ref": "8232v",
+      "title": "The Patron of Villains",
+      "cover": "https://s.mfcdn.nl/images/poster/f/b3/fb3da27ae481fb72e374b91c7d7e1b90@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "updated": 1798131601,
+      "original": "ko",
+      "counts": {
+        "chapters": 67
+      },
+      "stats": {
+        "score": 9.36,
+        "rank": 115
+      }
+    },
+    {
+      "ref": "pmq0q",
+      "title": "You Get Dumb When You're in Love",
+      "cover": "https://s.mfcdn.nl/images/poster/3/4a/34a604d663cff315c08c3aceb889ca4a@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1798138801,
+      "original": "ko",
+      "counts": {
+        "chapters": 37
+      },
+      "stats": {
+        "score": 9.8,
+        "rank": 159
+      }
+    },
+    {
+      "ref": "v8jo6",
+      "title": "Thrown Into Murim With an Instant-Kill Skill",
+      "cover": "https://s.mfcdn.nl/images/poster/9/c1/9c161f03e172818a4c3299285614ba67@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1798214402,
+      "original": "ko",
+      "counts": {
+        "chapters": 9
+      },
+      "stats": {
+        "score": 9.43,
+        "rank": 2375
+      }
+    },
+    {
+      "ref": "3xkqy",
+      "title": "I Married the Dragon I Killed",
+      "cover": "https://s.mfcdn.nl/images/poster/4/c9/4c9376245c95c71180729b529698e386@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1798070667,
+      "original": "ko",
+      "counts": {
+        "chapters": 29
+      },
+      "stats": {
+        "score": 9.47,
+        "rank": 268
       }
     },
     {
@@ -370,12 +390,34 @@
       "years": {
         "start": 2026
       },
+      "updated": 1798070667,
+      "original": "ko",
       "counts": {
         "chapters": 30
       },
       "stats": {
-        "score": 9.14,
-        "rank": 336
+        "score": 9.15,
+        "rank": 310
+      }
+    },
+    {
+      "ref": "x8lvz",
+      "title": "Surviving the Northern Front with Gukbap",
+      "cover": "https://s.mfcdn.nl/images/poster/d/2f/d2f4451b6606c6dbc2d762a6b30c1e41@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1797552280,
+      "original": "ko",
+      "counts": {
+        "chapters": 10
+      },
+      "stats": {
+        "score": 8.88,
+        "rank": 1839
       }
     },
     {
@@ -388,48 +430,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1797951601,
+      "original": "ko",
       "counts": {
         "chapters": 102
       },
       "stats": {
         "score": 8.6,
-        "rank": 39
-      }
-    },
-    {
-      "ref": "n95wn",
-      "title": "My Girlfriend Returned as a Dragon",
-      "cover": "https://s.mfcdn.nl/images/poster/1/c8/1c84ab3cfb58b4a7732e412110284aa2@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2026
-      },
-      "counts": {
-        "chapters": 18
-      },
-      "stats": {
-        "score": 9.4,
-        "rank": 621
-      }
-    },
-    {
-      "ref": "y25l1",
-      "title": "Invincible Mumu",
-      "cover": "https://s.mfcdn.nl/images/poster/8/d5/8d5fde770f3c6d91ed020ff787d2da53@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2026
-      },
-      "counts": {
-        "chapters": 11
-      },
-      "stats": {
-        "score": 9.72,
-        "rank": 1612
+        "rank": 33
       }
     },
     {
@@ -442,48 +450,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1798070599,
+      "original": "ko",
       "counts": {
         "chapters": 48
       },
       "stats": {
-        "score": 9.48,
-        "rank": 178
-      }
-    },
-    {
-      "ref": "ov6rz",
-      "title": "Kanbara-san, the Omnipotent Gal",
-      "cover": "https://s.mfcdn.nl/images/poster/5/4b/54b17d71f79f070a13b1c44d1a3cdaab@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2026
-      },
-      "counts": {
-        "chapters": 3
-      },
-      "stats": {
-        "score": 9.55,
-        "rank": 5733
-      }
-    },
-    {
-      "ref": "8ymlv",
-      "title": "My Job Is Just Unclogging Slimes From Drains, but Somehow Top-Tier Adventurers Are Obsessed With Me",
-      "cover": "https://s.mfcdn.nl/images/poster/9/e9/9e9016fbb70ab11c02a9bd820d9a8892@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2026
-      },
-      "counts": {
-        "chapters": 15
-      },
-      "stats": {
-        "score": 8.39,
-        "rank": 967
+        "score": 9.49,
+        "rank": 181
       }
     },
     {
@@ -496,12 +470,54 @@
       "years": {
         "start": 2026
       },
+      "updated": 1798070669,
+      "original": "ko",
       "counts": {
         "chapters": 19
       },
       "stats": {
-        "score": 9.19,
-        "rank": 775
+        "score": 9.2,
+        "rank": 722
+      }
+    },
+    {
+      "ref": "ov6rz",
+      "title": "Kanbara-san, the Omnipotent Gal",
+      "cover": "https://s.mfcdn.nl/images/poster/5/4b/54b17d71f79f070a13b1c44d1a3cdaab@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1797256802,
+      "original": "ja",
+      "counts": {
+        "chapters": 3
+      },
+      "stats": {
+        "score": 9.55,
+        "rank": 5670
+      }
+    },
+    {
+      "ref": "8ymlv",
+      "title": "My Job Is Just Unclogging Slimes From Drains, but Somehow Top-Tier Adventurers Are Obsessed With Me",
+      "cover": "https://s.mfcdn.nl/images/poster/9/e9/9e9016fbb70ab11c02a9bd820d9a8892@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1797379504,
+      "original": "ja",
+      "counts": {
+        "chapters": 15
+      },
+      "stats": {
+        "score": 8.39,
+        "rank": 954
       }
     },
     {
@@ -514,12 +530,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1797470115,
+      "original": "ja",
       "counts": {
         "chapters": 4
       },
       "stats": {
         "score": 9.52,
-        "rank": 3639
+        "rank": 3530
       }
     },
     {
@@ -532,12 +550,54 @@
       "years": {
         "start": 2025
       },
+      "updated": 1797987601,
+      "original": "ja",
       "counts": {
         "chapters": 20
       },
       "stats": {
-        "score": 7.51,
-        "rank": 175
+        "score": 7.45,
+        "rank": 168
+      }
+    },
+    {
+      "ref": "n95wn",
+      "title": "My Girlfriend Returned as a Dragon",
+      "cover": "https://s.mfcdn.nl/images/poster/1/c8/1c84ab3cfb58b4a7732e412110284aa2@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1797465862,
+      "original": "ko",
+      "counts": {
+        "chapters": 18
+      },
+      "stats": {
+        "score": 9.41,
+        "rank": 641
+      }
+    },
+    {
+      "ref": "mj40p",
+      "title": "Job Switch Log",
+      "cover": "https://s.mfcdn.nl/images/poster/b/f1/bf194202e3c33382e0cb59db82449776@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "updated": 1797894000,
+      "original": "ko",
+      "counts": {
+        "chapters": 60
+      },
+      "stats": {
+        "score": 9.6,
+        "rank": 225
       }
     }
   ],

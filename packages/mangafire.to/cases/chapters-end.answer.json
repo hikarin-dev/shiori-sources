@@ -1,835 +1,20 @@
 {
   "items": [
     {
-      "ref": "29rn4~7o0o0j",
-      "number": 0,
-      "volume": 1,
-      "posted": 1763529036,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "7o0o0j",
-        "number": 0,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~yknwq6",
-      "number": 1,
-      "volume": 1,
-      "posted": 1678605804,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "yknwq6",
-        "number": 1,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~p2kw3y",
-      "number": 2,
-      "volume": 1,
-      "posted": 1678605819,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "p2kw3y",
-        "number": 2,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~j3njd3",
-      "number": 3,
-      "volume": 1,
-      "posted": 1678605832,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "j3njd3",
-        "number": 3,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~o1ew4v",
-      "number": 4,
-      "volume": 1,
-      "posted": 1678605845,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "o1ew4v",
-        "number": 4,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~zorwdk",
-      "number": 5,
-      "volume": 1,
-      "posted": 1678605857,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "zorwdk",
-        "number": 5,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~93076w",
-      "number": 6,
-      "volume": 2,
-      "posted": 1757349536,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "93076w",
-        "number": 6,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~kdwe09",
-      "number": 6.5,
-      "volume": 2,
-      "posted": 1757580603,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "kdwe09",
-        "number": 6.5,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~j33o63",
-      "number": 7,
-      "volume": 2,
-      "posted": 1680547297,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "j33o63",
-        "number": 7,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~v7nz7m",
-      "number": 8,
-      "volume": 2,
-      "posted": 1681762327,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "v7nz7m",
-        "number": 8,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~4rv7z5",
-      "number": 9,
-      "volume": 2,
-      "posted": 1683048743,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "4rv7z5",
-        "number": 9,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~r6p9m1",
-      "number": 10,
-      "volume": 2,
-      "posted": 1684025549,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "r6p9m1",
-        "number": 10,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~2dpxyq",
-      "number": 11,
-      "volume": 2,
-      "posted": 1684164755,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "2dpxyq",
-        "number": 11,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~9549ry",
-      "number": 12,
-      "volume": 2,
-      "posted": 1686504756,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "9549ry",
-        "number": 12,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~5wponn",
-      "number": 13,
-      "volume": 3,
-      "posted": 1687367476,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "5wponn",
-        "number": 13,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~3d5j2z",
-      "number": 14,
-      "volume": 3,
-      "posted": 1757350129,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "3d5j2z",
-        "number": 14,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~4kd56v",
-      "number": 14.5,
-      "volume": 3,
-      "posted": 1757580626,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "4kd56v",
-        "number": 14.5,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~6qemo3",
-      "number": 15,
-      "volume": 3,
-      "posted": 1757350251,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "6qemo3",
-        "number": 15,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~0vew66",
-      "number": 15.5,
-      "volume": 3,
-      "posted": 1757580632,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "0vew66",
-        "number": 15.5,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~vpkn52",
-      "number": 16,
-      "volume": 3,
-      "posted": 1691727712,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "vpkn52",
-        "number": 16,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~5d4x20",
-      "number": 17,
-      "volume": 3,
-      "posted": 1691853718,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "5d4x20",
-        "number": 17,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~7xkeem",
-      "number": 18,
-      "volume": 3,
-      "posted": 1692157299,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "7xkeem",
-        "number": 18,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~m15mp4",
-      "number": 19,
-      "volume": 3,
-      "posted": 1693357919,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "m15mp4",
-        "number": 19,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~0ronze",
-      "number": 20,
-      "volume": 4,
-      "posted": 1694753499,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "0ronze",
-        "number": 20,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~pm327d",
-      "number": 21,
-      "volume": 4,
-      "posted": 1696452688,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "pm327d",
-        "number": 21,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~nowy2z",
-      "number": 22,
-      "volume": 4,
-      "posted": 1697309502,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "nowy2z",
-        "number": 22,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~m1dm7e",
-      "number": 23,
-      "volume": 4,
-      "posted": 1699497090,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "m1dm7e",
-        "number": 23,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~noky0y",
-      "number": 24,
-      "volume": 4,
-      "posted": 1699678866,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "noky0y",
-        "number": 24,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~nojdn6",
-      "number": 25,
-      "volume": 4,
-      "posted": 1700887277,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "nojdn6",
-        "number": 25,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~j0noxk",
-      "number": 26,
-      "volume": 4,
-      "posted": 1702007484,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "j0noxk",
-        "number": 26,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~rv30rj",
-      "number": 27,
-      "volume": 5,
-      "posted": 1703107912,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "rv30rj",
-        "number": 27,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~wxo3w7",
-      "number": 28,
-      "volume": 5,
-      "posted": 1704301904,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "wxo3w7",
-        "number": 28,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~0073ee",
-      "number": 29,
-      "volume": 5,
-      "posted": 1705689716,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "0073ee",
-        "number": 29,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~e000n0",
-      "number": 30,
-      "volume": 5,
-      "posted": 1706751097,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "e000n0",
-        "number": 30,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~onvq0x",
-      "number": 31,
-      "volume": 5,
-      "posted": 1708212701,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "onvq0x",
-        "number": 31,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~e05pwv",
-      "number": 32,
-      "volume": 5,
-      "posted": 1709148721,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "e05pwv",
-        "number": 32,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~2e3orq",
-      "number": 33,
+      "ref": "29rn4~42y96j",
+      "number": 44,
       "volume": 6,
-      "posted": 1710442951,
+      "title": "PREMONITION",
+      "posted": 1725891903,
       "groups": [
         "Unofficial"
       ],
-      "language": "es-419",
+      "language": "en",
       "extra": {
         "titleHid": "29rn4",
-        "chapterId": "2e3orq",
-        "number": 33,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~5yvd9r",
-      "number": 34,
-      "volume": 6,
-      "posted": 1711855880,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "5yvd9r",
-        "number": 34,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~v97v3e",
-      "number": 35,
-      "volume": 6,
-      "posted": 1712856696,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "v97v3e",
-        "number": 35,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~wdx343",
-      "number": 36,
-      "volume": 6,
-      "posted": 1714328508,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "wdx343",
-        "number": 36,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~73313m",
-      "number": 37,
-      "volume": 6,
-      "posted": 1716154898,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "73313m",
-        "number": 37,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~e556nv",
-      "number": 38,
-      "volume": 6,
-      "posted": 1716481899,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "e556nv",
-        "number": 38,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~1d7epn",
-      "number": 39,
-      "volume": 6,
-      "posted": 1717905697,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "1d7epn",
-        "number": 39,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~3xr3vk",
-      "number": 40,
-      "volume": 6,
-      "posted": 1718890890,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "3xr3vk",
-        "number": 40,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~e53mdm",
-      "number": 41,
-      "volume": 6,
-      "posted": 1720468915,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "e53mdm",
-        "number": 41,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~q56qnx",
-      "number": 42,
-      "volume": 6,
-      "posted": 1721329296,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "q56qnx",
-        "number": 42,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~mxzk77",
-      "number": 43,
-      "volume": 6,
-      "posted": 1757580673,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "mxzk77",
-        "number": 43,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~3d5jjw",
-      "number": 43.1,
-      "volume": 6,
-      "posted": 1757352430,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "3d5jjw",
-        "number": 43.1,
-        "language": "es-la",
-        "type": "unofficial"
-      }
-    },
-    {
-      "ref": "29rn4~x5yj2w",
-      "number": 43.2,
-      "volume": 6,
-      "posted": 1725313919,
-      "groups": [
-        "Unofficial"
-      ],
-      "language": "es-419",
-      "extra": {
-        "titleHid": "29rn4",
-        "chapterId": "x5yj2w",
-        "number": 43.2,
-        "language": "es-la",
+        "chapterId": "42y96j",
+        "number": 44,
+        "language": "en",
         "type": "unofficial"
       }
     },
@@ -851,6 +36,58 @@
       }
     },
     {
+      "ref": "29rn4~epqpemv",
+      "number": 44,
+      "title": "PREMONITION",
+      "posted": 1783305580,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "epqpemv",
+        "number": 44,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
+      "ref": "29rn4~j470m4v",
+      "number": 44.5,
+      "volume": 7,
+      "posted": 1787961681,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "j470m4v",
+        "number": 44.5,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
+      "ref": "29rn4~w19190",
+      "number": 45,
+      "volume": 6,
+      "title": "FATHER-IN-LAW",
+      "posted": 1727448917,
+      "groups": [
+        "Unofficial"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "w19190",
+        "number": 45,
+        "language": "en",
+        "type": "unofficial"
+      }
+    },
+    {
       "ref": "29rn4~mj6jy3",
       "number": 45,
       "volume": 6,
@@ -865,6 +102,541 @@
         "number": 45,
         "language": "es-la",
         "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~0w6wdne",
+      "number": 45,
+      "volume": 7,
+      "title": "FATHER-IN-LAW",
+      "posted": 1783305580,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "0w6wdne",
+        "number": 45,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
+      "ref": "29rn4~w1xvxr",
+      "number": 46,
+      "volume": 7,
+      "title": "SLY OLD FOX",
+      "posted": 1728694987,
+      "groups": [
+        "Unofficial"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "w1xvxr",
+        "number": 46,
+        "language": "en",
+        "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~50q0v5z",
+      "number": 46,
+      "title": "SLY OLD FOX",
+      "posted": 1783305580,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "50q0v5z",
+        "number": 46,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
+      "ref": "29rn4~dk0pxv",
+      "number": 47,
+      "volume": 7,
+      "title": "Nightmare",
+      "posted": 1730189315,
+      "groups": [
+        "Unofficial"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "dk0pxv",
+        "number": 47,
+        "language": "en",
+        "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~z5r543j",
+      "number": 47,
+      "volume": 7,
+      "title": "NIGHTMARE",
+      "posted": 1783305580,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "z5r543j",
+        "number": 47,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
+      "ref": "29rn4~ree571",
+      "number": 48,
+      "volume": 7,
+      "title": "The Person I Fell For",
+      "posted": 1731028052,
+      "groups": [
+        "Unofficial"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "ree571",
+        "number": 48,
+        "language": "en",
+        "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~mkwk07r",
+      "number": 48,
+      "volume": 7,
+      "title": "THE PERSON I FELL FOR",
+      "posted": 1783305580,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "mkwk07r",
+        "number": 48,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
+      "ref": "29rn4~6jooo9",
+      "number": 49,
+      "volume": 7,
+      "title": "CUPID",
+      "posted": 1732291171,
+      "groups": [
+        "Unofficial"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "6jooo9",
+        "number": 49,
+        "language": "en",
+        "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~v5e5xxe",
+      "number": 49,
+      "title": "CUPID",
+      "posted": 1783305580,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v5e5xxe",
+        "number": 49,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
+      "ref": "29rn4~2x0m7qn",
+      "number": 49.5,
+      "volume": 8,
+      "posted": 1793318490,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "2x0m7qn",
+        "number": 49.5,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
+      "ref": "29rn4~j47jom4",
+      "number": 49.6,
+      "volume": 8,
+      "posted": 1793318490,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "j47jom4",
+        "number": 49.6,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
+      "ref": "29rn4~1k0yvxn",
+      "number": 49.7,
+      "volume": 8,
+      "posted": 1793318490,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "1k0yvxn",
+        "number": 49.7,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
+      "ref": "29rn4~96nkww",
+      "number": 50,
+      "volume": 7,
+      "title": "GOTO SHINPEI",
+      "posted": 1733407724,
+      "groups": [
+        "Unofficial"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "96nkww",
+        "number": 50,
+        "language": "en",
+        "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~7mpm99m",
+      "number": 50,
+      "volume": 7,
+      "title": "GOTO SHINPEI",
+      "posted": 1783305580,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "7mpm99m",
+        "number": 50,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
+      "ref": "29rn4~zmwoyq",
+      "number": 51,
+      "volume": 7,
+      "title": "KNIFE AND DETERMINATION",
+      "posted": 1734832637,
+      "groups": [
+        "Unofficial"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "zmwoyq",
+        "number": 51,
+        "language": "en",
+        "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~9dedrry",
+      "number": 51,
+      "volume": 7,
+      "title": "KNIFE AND DETERMINATION",
+      "posted": 1783305580,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "9dedrry",
+        "number": 51,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
+      "ref": "29rn4~14v4vj",
+      "number": 52,
+      "volume": 7,
+      "title": "TO THE REACHES OF HELL",
+      "posted": 1737248157,
+      "groups": [
+        "Unofficial"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "14v4vj",
+        "number": 52,
+        "language": "en",
+        "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~dm1mxxe",
+      "number": 52,
+      "volume": 7,
+      "title": "TO THE REACHES OF HELL",
+      "posted": 1783305580,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "dm1mxxe",
+        "number": 52,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
+      "ref": "29rn4~75qz9j",
+      "number": 53,
+      "volume": 7,
+      "title": "UNSEASONABLE",
+      "posted": 1737420681,
+      "groups": [
+        "Unofficial"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "75qz9j",
+        "number": 53,
+        "language": "en",
+        "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~k3e3999",
+      "number": 53,
+      "volume": 7,
+      "title": "UNSEASONABLE",
+      "posted": 1783305580,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "k3e3999",
+        "number": 53,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
+      "ref": "29rn4~re4e61",
+      "number": 54,
+      "volume": 7,
+      "title": "INTRUDER",
+      "posted": 1737943475,
+      "groups": [
+        "Unofficial"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "re4e61",
+        "number": 54,
+        "language": "en",
+        "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~x0n066d",
+      "number": 54,
+      "volume": 7,
+      "title": "INTRUDER",
+      "posted": 1783305580,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "x0n066d",
+        "number": 54,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
+      "ref": "29rn4~561z7z",
+      "number": 55,
+      "volume": 7,
+      "title": "A DUKE ON A WHITE HORSE",
+      "posted": 1739158422,
+      "groups": [
+        "Unofficial"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "561z7z",
+        "number": 55,
+        "language": "en",
+        "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~q0n0vvo",
+      "number": 55,
+      "volume": 7,
+      "title": "A DUKE ON A WHITE HORSE",
+      "posted": 1783305580,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "q0n0vvo",
+        "number": 55,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
+      "ref": "29rn4~32wxjk",
+      "number": 56,
+      "volume": 8,
+      "title": "TEMPORARY",
+      "posted": 1740359128,
+      "groups": [
+        "Unofficial"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "32wxjk",
+        "number": 56,
+        "language": "en",
+        "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~y4n4yyv",
+      "number": 56,
+      "volume": 8,
+      "title": "TEMPORARY",
+      "posted": 1783305580,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "y4n4yyv",
+        "number": 56,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
+      "ref": "29rn4~q7v04x",
+      "number": 57,
+      "volume": 8,
+      "title": "PROMISE",
+      "posted": 1742289709,
+      "groups": [
+        "Unofficial"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "q7v04x",
+        "number": 57,
+        "language": "en",
+        "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~4n5n007",
+      "number": 57,
+      "volume": 8,
+      "title": "PROMISE",
+      "posted": 1783305580,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "4n5n007",
+        "number": 57,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
+      "ref": "29rn4~y3y2dq",
+      "number": 58,
+      "volume": 8,
+      "title": "IF YOU CAN STOP ME",
+      "posted": 1742951594,
+      "groups": [
+        "Unofficial"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "y3y2dq",
+        "number": 58,
+        "language": "en",
+        "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~3wnw001",
+      "number": 58,
+      "volume": 8,
+      "title": "IF YOU CAN STOP ME",
+      "posted": 1783305580,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "3wnw001",
+        "number": 58,
+        "language": "en",
+        "type": "official"
       }
     },
     {
@@ -885,6 +657,42 @@
       }
     },
     {
+      "ref": "29rn4~x4opp1",
+      "number": 59,
+      "volume": 8,
+      "title": "ONE MONTH",
+      "posted": 1744215327,
+      "groups": [
+        "Unofficial"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "x4opp1",
+        "number": 59,
+        "language": "en",
+        "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~ppkp005",
+      "number": 59,
+      "volume": 8,
+      "title": "ONE MONTH",
+      "posted": 1783305580,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "ppkp005",
+        "number": 59,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
       "ref": "29rn4~epe9o60",
       "number": 59,
       "volume": 8,
@@ -899,6 +707,42 @@
         "number": 59,
         "language": "es-la",
         "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~vmno0x",
+      "number": 60,
+      "volume": 8,
+      "title": "YOU'RE BEAUTIFUL",
+      "posted": 1745498568,
+      "groups": [
+        "Unofficial"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "vmno0x",
+        "number": 60,
+        "language": "en",
+        "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~r0q077e",
+      "number": 60,
+      "volume": 8,
+      "title": "YOU'RE BEAUTIFUL",
+      "posted": 1783305580,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "r0q077e",
+        "number": 60,
+        "language": "en",
+        "type": "official"
       }
     },
     {
@@ -919,6 +763,42 @@
       }
     },
     {
+      "ref": "29rn4~wyd3w7",
+      "number": 61,
+      "volume": 8,
+      "title": "GATHERING OF BEAUTY",
+      "posted": 1746621606,
+      "groups": [
+        "Unofficial"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "wyd3w7",
+        "number": 61,
+        "language": "en",
+        "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~6030779",
+      "number": 61,
+      "volume": 8,
+      "title": "GATHERING OF BEAUTY",
+      "posted": 1783305580,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "6030779",
+        "number": 61,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
       "ref": "29rn4~z5420zq",
       "number": 61,
       "volume": 8,
@@ -933,6 +813,42 @@
         "number": 61,
         "language": "es-la",
         "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~4vo3rj",
+      "number": 62,
+      "volume": 8,
+      "title": "A CHILD'S UPBRINGING",
+      "posted": 1749200490,
+      "groups": [
+        "Unofficial"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "4vo3rj",
+        "number": 62,
+        "language": "en",
+        "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~j4n4776",
+      "number": 62,
+      "volume": 8,
+      "title": "A CHILD'S UPBRINGING",
+      "posted": 1783305580,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "j4n4776",
+        "number": 62,
+        "language": "en",
+        "type": "official"
       }
     },
     {
@@ -953,6 +869,42 @@
       }
     },
     {
+      "ref": "29rn4~57opmo",
+      "number": 63,
+      "volume": 8,
+      "title": "A WEAK MAN",
+      "posted": 1749258794,
+      "groups": [
+        "Unofficial"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "57opmo",
+        "number": 63,
+        "language": "en",
+        "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~1kwk007",
+      "number": 63,
+      "volume": 8,
+      "title": "A WEAK MAN",
+      "posted": 1783305580,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "1kwk007",
+        "number": 63,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
       "ref": "29rn4~v5xnyzm",
       "number": 63,
       "volume": 8,
@@ -967,6 +919,42 @@
         "number": 63,
         "language": "es-la",
         "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~omyz4k",
+      "number": 64,
+      "volume": 8,
+      "title": "A WORLD WITH ONLY THE TWO OF US",
+      "posted": 1750122341,
+      "groups": [
+        "Unofficial"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "omyz4k",
+        "number": 64,
+        "language": "en",
+        "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~2xwx00p",
+      "number": 64,
+      "volume": 8,
+      "title": "A WORLD WITH ONLY THE TWO OF US",
+      "posted": 1783305580,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "2xwx00p",
+        "number": 64,
+        "language": "en",
+        "type": "official"
       }
     },
     {
@@ -987,6 +975,42 @@
       }
     },
     {
+      "ref": "29rn4~vm20nn",
+      "number": 65,
+      "volume": 8,
+      "title": "WINDS OF FORTUNE",
+      "posted": 1751213056,
+      "groups": [
+        "Unofficial"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "vm20nn",
+        "number": 65,
+        "language": "en",
+        "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~nx6x00y",
+      "number": 65,
+      "volume": 8,
+      "title": "WINDS OF FORTUNE",
+      "posted": 1783305580,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "nx6x00y",
+        "number": 65,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
       "ref": "29rn4~9drqv43",
       "number": 65,
       "volume": 8,
@@ -1000,6 +1024,24 @@
         "chapterId": "9drqv43",
         "number": 65,
         "language": "es-la",
+        "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~pvzkmd",
+      "number": 66,
+      "volume": 9,
+      "title": "THE SINNER AND THE PRINCE",
+      "posted": 1754355566,
+      "groups": [
+        "Unofficial"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "pvzkmd",
+        "number": 66,
+        "language": "en",
         "type": "unofficial"
       }
     },
@@ -1021,6 +1063,42 @@
       }
     },
     {
+      "ref": "29rn4~oded00w",
+      "number": 66,
+      "volume": 9,
+      "title": "THE SINNER AND THE PRINCE",
+      "posted": 1783305580,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "oded00w",
+        "number": 66,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
+      "ref": "29rn4~m2d3j7",
+      "number": 67,
+      "volume": 9,
+      "title": "LOYALTY TO YOU",
+      "posted": 1755864821,
+      "groups": [
+        "Unofficial"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "m2d3j7",
+        "number": 67,
+        "language": "en",
+        "type": "unofficial"
+      }
+    },
+    {
       "ref": "29rn4~qjmed3",
       "number": 67,
       "volume": 9,
@@ -1034,6 +1112,42 @@
         "chapterId": "qjmed3",
         "number": 67,
         "language": "es-la",
+        "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~wnqn553",
+      "number": 67,
+      "volume": 9,
+      "title": "LOYALTY TO YOU",
+      "posted": 1783305580,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "wnqn553",
+        "number": 67,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
+      "ref": "29rn4~dq6266",
+      "number": 68,
+      "volume": 9,
+      "title": "Necessity",
+      "posted": 1757144613,
+      "groups": [
+        "Unofficial"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "dq6266",
+        "number": 68,
+        "language": "en",
         "type": "unofficial"
       }
     },
@@ -1055,6 +1169,42 @@
       }
     },
     {
+      "ref": "29rn4~epqpeev",
+      "number": 68,
+      "volume": 9,
+      "title": "NECESSITY",
+      "posted": 1783305580,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "epqpeev",
+        "number": 68,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
+      "ref": "29rn4~vrk6nx",
+      "number": 69,
+      "volume": 9,
+      "title": "For Eternity, No Matter What",
+      "posted": 1757144633,
+      "groups": [
+        "Unofficial"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "vrk6nx",
+        "number": 69,
+        "language": "en",
+        "type": "unofficial"
+      }
+    },
+    {
       "ref": "29rn4~5m6wpw",
       "number": 69,
       "volume": 9,
@@ -1069,6 +1219,24 @@
         "number": 69,
         "language": "es-la",
         "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~v5e5x7e",
+      "number": 69,
+      "volume": 9,
+      "title": "For Eternity, No Matter What",
+      "posted": 1783305580,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v5e5x7e",
+        "number": 69,
+        "language": "en",
+        "type": "official"
       }
     },
     {
@@ -1089,6 +1257,24 @@
       }
     },
     {
+      "ref": "29rn4~6z9nd9",
+      "number": 70,
+      "volume": 9,
+      "title": "Voice of the Heart",
+      "posted": 1778889783,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "6z9nd9",
+        "number": 70,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
       "ref": "29rn4~032m9d",
       "number": 71,
       "volume": 9,
@@ -1103,6 +1289,24 @@
         "number": 71,
         "language": "es-la",
         "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~1zzzkr",
+      "number": 71,
+      "volume": 9,
+      "title": "A Reason for Living",
+      "posted": 1779426005,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "1zzzkr",
+        "number": 71,
+        "language": "en",
+        "type": "official"
       }
     },
     {
@@ -1123,6 +1327,24 @@
       }
     },
     {
+      "ref": "29rn4~jv2xy6",
+      "number": 72,
+      "volume": 9,
+      "title": "A Little Flower Field",
+      "posted": 1778889783,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "jv2xy6",
+        "number": 72,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
       "ref": "29rn4~xm31nw",
       "number": 73,
       "volume": 9,
@@ -1137,6 +1359,24 @@
         "number": 73,
         "language": "es-la",
         "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~1z2q57",
+      "number": 73,
+      "volume": 9,
+      "title": "A House for Two",
+      "posted": 1778889783,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "1z2q57",
+        "number": 73,
+        "language": "en",
+        "type": "official"
       }
     },
     {
@@ -1157,6 +1397,24 @@
       }
     },
     {
+      "ref": "29rn4~2zzzxq",
+      "number": 74,
+      "volume": 9,
+      "title": "My body",
+      "posted": 1779426005,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "2zzzxq",
+        "number": 74,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
       "ref": "29rn4~rkwv11",
       "number": 75,
       "volume": 9,
@@ -1171,6 +1429,24 @@
         "number": 75,
         "language": "es-la",
         "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~nkkkxz",
+      "number": 75,
+      "volume": 9,
+      "title": "Restoring Medicine",
+      "posted": 1779426005,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "nkkkxz",
+        "number": 75,
+        "language": "en",
+        "type": "official"
       }
     },
     {
@@ -1191,6 +1467,24 @@
       }
     },
     {
+      "ref": "29rn4~oxxxdx",
+      "number": 76,
+      "volume": 9,
+      "title": "Gift",
+      "posted": 1779426005,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "oxxxdx",
+        "number": 76,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
       "ref": "29rn4~evp657",
       "number": 77,
       "volume": 9,
@@ -1205,6 +1499,24 @@
         "number": 77,
         "language": "es-la",
         "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~wjjjnp",
+      "number": 77,
+      "volume": 9,
+      "title": "Morning",
+      "posted": 1779426005,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "wjjjnp",
+        "number": 77,
+        "language": "en",
+        "type": "official"
       }
     },
     {
@@ -1225,6 +1537,24 @@
       }
     },
     {
+      "ref": "29rn4~ennnpw",
+      "number": 78,
+      "volume": 9,
+      "title": "Tomorrow",
+      "posted": 1779426005,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "ennnpw",
+        "number": 78,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
       "ref": "29rn4~n303my",
       "number": 79,
       "volume": 9,
@@ -1242,6 +1572,23 @@
       }
     },
     {
+      "ref": "29rn4~y403mmq",
+      "number": 79.1,
+      "volume": 9,
+      "posted": 1784286003,
+      "groups": [
+        "Official"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "y403mmq",
+        "number": 79.1,
+        "language": "en",
+        "type": "official"
+      }
+    },
+    {
       "ref": "29rn4~r060pze",
       "number": 79.1,
       "volume": 9,
@@ -1255,6 +1602,24 @@
         "chapterId": "r060pze",
         "number": 79.1,
         "language": "es-la",
+        "type": "unofficial"
+      }
+    },
+    {
+      "ref": "29rn4~0wdvr42",
+      "number": 79.2,
+      "volume": 9,
+      "title": "The END",
+      "posted": 1791781202,
+      "groups": [
+        "Unofficial"
+      ],
+      "language": "en",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "0wdvr42",
+        "number": 79.2,
+        "language": "en",
         "type": "unofficial"
       }
     },
@@ -1343,10 +1708,385 @@
         "language": "es-la",
         "type": "unofficial"
       }
+    },
+    {
+      "ref": "29rn4~v-kv6y0",
+      "kind": "volume",
+      "number": 1,
+      "language": "pt-BR",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/d/f9/df985b38bfd75c0aef58d7f0a4025801@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-kv6y0",
+        "number": 1,
+        "language": "pt-br",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-04r2z",
+      "kind": "volume",
+      "number": 2,
+      "language": "pt-BR",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/0/0c/00c978c76791ea3350f3379f21b03934@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-04r2z",
+        "number": 2,
+        "language": "pt-br",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-1er55",
+      "kind": "volume",
+      "number": 3,
+      "language": "pt-BR",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/9/6f/96f6d8b2eccdd18452f87129162c94d6@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-1er55",
+        "number": 3,
+        "language": "pt-br",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-16lj0",
+      "kind": "volume",
+      "number": 6,
+      "language": "pt-BR",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/9/b4/9b48e9b4cefedcecb5fa0685efe05881@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-16lj0",
+        "number": 6,
+        "language": "pt-br",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-kmgd8q",
+      "kind": "volume",
+      "number": 1,
+      "language": "ja",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/d/f9/df985b38bfd75c0aef58d7f0a4025801@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-kmgd8q",
+        "number": 1,
+        "language": "ja",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-854zvd",
+      "kind": "volume",
+      "number": 2,
+      "language": "ja",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/0/0c/00c978c76791ea3350f3379f21b03934@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-854zvd",
+        "number": 2,
+        "language": "ja",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-nd6mwm",
+      "kind": "volume",
+      "number": 3,
+      "language": "ja",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/9/6f/96f6d8b2eccdd18452f87129162c94d6@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-nd6mwm",
+        "number": 3,
+        "language": "ja",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-jw65lm",
+      "kind": "volume",
+      "number": 4,
+      "language": "ja",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/1/7e/17eb66092d7492ce974e30e97b5641f1@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-jw65lm",
+        "number": 4,
+        "language": "ja",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-wvjzkq",
+      "kind": "volume",
+      "number": 5,
+      "language": "ja",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/9/b2/9b2873583305deebca8098e8e4b6b821@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-wvjzkq",
+        "number": 5,
+        "language": "ja",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-05wkw5",
+      "kind": "volume",
+      "number": 6,
+      "language": "ja",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/9/b4/9b48e9b4cefedcecb5fa0685efe05881@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-05wkw5",
+        "number": 6,
+        "language": "ja",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-2pwq7",
+      "kind": "volume",
+      "number": 1,
+      "language": "es-419",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/d/f9/df985b38bfd75c0aef58d7f0a4025801@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-2pwq7",
+        "number": 1,
+        "language": "es-la",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-2keew",
+      "kind": "volume",
+      "number": 2,
+      "language": "es-419",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/0/0c/00c978c76791ea3350f3379f21b03934@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-2keew",
+        "number": 2,
+        "language": "es-la",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-zmlnl",
+      "kind": "volume",
+      "number": 3,
+      "language": "es-419",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/9/6f/96f6d8b2eccdd18452f87129162c94d6@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-zmlnl",
+        "number": 3,
+        "language": "es-la",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-66m8e",
+      "kind": "volume",
+      "number": 4,
+      "language": "es-419",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/1/7e/17eb66092d7492ce974e30e97b5641f1@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-66m8e",
+        "number": 4,
+        "language": "es-la",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-g4yml",
+      "kind": "volume",
+      "number": 5,
+      "language": "es-419",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/9/b2/9b2873583305deebca8098e8e4b6b821@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-g4yml",
+        "number": 5,
+        "language": "es-la",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-44omq",
+      "kind": "volume",
+      "number": 6,
+      "language": "es-419",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/9/b4/9b48e9b4cefedcecb5fa0685efe05881@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-44omq",
+        "number": 6,
+        "language": "es-la",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-w7q1q",
+      "kind": "volume",
+      "number": 8,
+      "language": "es-419",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/c/d9/cd96cff4d71566e1a84b233942265f13@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-w7q1q",
+        "number": 8,
+        "language": "es-la",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-gd6yw",
+      "kind": "volume",
+      "number": 9,
+      "language": "es-419",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/1/1d/11d443222d9eddfebd84ac3b11a8cb2f@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-gd6yw",
+        "number": 9,
+        "language": "es-la",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-yr8zm",
+      "kind": "volume",
+      "number": 1,
+      "language": "en",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/d/f9/df985b38bfd75c0aef58d7f0a4025801@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-yr8zm",
+        "number": 1,
+        "language": "en",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-q7wyo",
+      "kind": "volume",
+      "number": 2,
+      "language": "en",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/0/0c/00c978c76791ea3350f3379f21b03934@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-q7wyo",
+        "number": 2,
+        "language": "en",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-1zw7k",
+      "kind": "volume",
+      "number": 3,
+      "language": "en",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/9/6f/96f6d8b2eccdd18452f87129162c94d6@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-1zw7k",
+        "number": 3,
+        "language": "en",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-7z6ew",
+      "kind": "volume",
+      "number": 4,
+      "language": "en",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/1/7e/17eb66092d7492ce974e30e97b5641f1@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-7z6ew",
+        "number": 4,
+        "language": "en",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-v4kv72",
+      "kind": "volume",
+      "number": 5,
+      "language": "en",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/9/b2/9b2873583305deebca8098e8e4b6b821@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-v4kv72",
+        "number": 5,
+        "language": "en",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-5eejg",
+      "kind": "volume",
+      "number": 6,
+      "language": "en",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/9/b4/9b48e9b4cefedcecb5fa0685efe05881@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-5eejg",
+        "number": 6,
+        "language": "en",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-6ykev",
+      "kind": "volume",
+      "number": 7,
+      "language": "en",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/5/9c/59cb5d9d988101bb56ce1660e726f6cb@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-6ykev",
+        "number": 7,
+        "language": "en",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-2gw0o",
+      "kind": "volume",
+      "number": 8,
+      "language": "en",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/c/d9/cd96cff4d71566e1a84b233942265f13@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-2gw0o",
+        "number": 8,
+        "language": "en",
+        "kind": "volume"
+      }
+    },
+    {
+      "ref": "29rn4~v-zgelp",
+      "kind": "volume",
+      "number": 9,
+      "language": "en",
+      "thumbnail": "https://s.mfcdn.nl/images/volume/1/1d/11d443222d9eddfebd84ac3b11a8cb2f@300.webp",
+      "extra": {
+        "titleHid": "29rn4",
+        "chapterId": "v-zgelp",
+        "number": 9,
+        "language": "en",
+        "kind": "volume"
+      }
     }
   ],
-  "next": {
-    "l": 2,
-    "p": 1
-  }
+  "next": null
 }

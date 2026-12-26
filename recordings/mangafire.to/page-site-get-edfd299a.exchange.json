@@ -1,0 +1,600 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/titles/top",
+      "params": {
+        "type": "popular",
+        "days": 1,
+        "limit": 30,
+        "content_ratings": [
+          "safe",
+          "suggestive"
+        ]
+      }
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": [
+          {
+            "chapter_updated_at": 1798275600,
+            "content_rating": "safe",
+            "id": "ro8ro",
+            "latest_chapter": 177,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18@100.webp"
+            },
+            "rank": 3,
+            "rated_avg": 7.64,
+            "slug": "all-class-awakening-god-slayer",
+            "status": "releasing",
+            "title": "All-Class Awakening: God Slayer",
+            "type": "manhua",
+            "url": "/title/ro8ro-all-class-awakening-god-slayer",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798012801,
+            "content_rating": "safe",
+            "id": "418lo",
+            "latest_chapter": 251,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/1c/a1cabad5610b82b7b954556915b31072.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/1c/a1cabad5610b82b7b954556915b31072@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/1c/a1cabad5610b82b7b954556915b31072@100.webp"
+            },
+            "rank": 17,
+            "rated_avg": 6.6,
+            "slug": "infinite-evolution-starting-from-zero",
+            "status": "releasing",
+            "title": "Infinite Evolution Starting from Zero",
+            "type": "manhua",
+            "url": "/title/418lo-infinite-evolution-starting-from-zero",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797951601,
+            "content_rating": "safe",
+            "id": "0m1q9",
+            "latest_chapter": 102,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/61/c610c0f501894cf5e1e07f043ecc8dd1.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/61/c610c0f501894cf5e1e07f043ecc8dd1@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/61/c610c0f501894cf5e1e07f043ecc8dd1@100.webp"
+            },
+            "rank": 33,
+            "rated_avg": 8.6,
+            "slug": "the-apocalypse-level-death-knight-returns",
+            "status": "releasing",
+            "title": "The Apocalypse-Level Death Knight Returns",
+            "type": "manhwa",
+            "url": "/title/0m1q9-the-apocalypse-level-death-knight-returns",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1796093445,
+            "content_rating": "safe",
+            "id": "olo0y",
+            "latest_chapter": 169,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/40/c40eac7f675024e875ee36873b93580a.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/40/c40eac7f675024e875ee36873b93580a@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/40/c40eac7f675024e875ee36873b93580a@100.webp"
+            },
+            "rank": 108,
+            "rated_avg": 8.23,
+            "slug": "martial-evolution-the-beast-king-awakens",
+            "status": "releasing",
+            "title": "Martial Evolution: The Beast King Awakens",
+            "type": "manhua",
+            "url": "/title/olo0y-martial-evolution-the-beast-king-awakens",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798243382,
+            "content_rating": "safe",
+            "id": "0m2x5",
+            "latest_chapter": 77,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27@100.webp"
+            },
+            "rank": 64,
+            "rated_avg": 9.15,
+            "slug": "the-villains-survival-route",
+            "status": "releasing",
+            "title": "The Villain's Survival Route",
+            "type": "manhwa",
+            "url": "/title/0m2x5-the-villains-survival-route",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797894000,
+            "content_rating": "safe",
+            "id": "mj40p",
+            "latest_chapter": 60,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/f1/bf194202e3c33382e0cb59db82449776.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/f1/bf194202e3c33382e0cb59db82449776@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/f1/bf194202e3c33382e0cb59db82449776@100.webp"
+            },
+            "rank": 225,
+            "rated_avg": 9.6,
+            "slug": "ctrlaltresign",
+            "status": "releasing",
+            "title": "Job Switch Log",
+            "type": "manhwa",
+            "url": "/title/mj40p-ctrlaltresign",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797697814,
+            "content_rating": "safe",
+            "id": "yjvwx",
+            "latest_chapter": 42.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2@100.webp"
+            },
+            "rank": 42,
+            "rated_avg": 9.39,
+            "slug": "osoraku-kanojo-wa-ore-no-aniki-o-neratteru",
+            "status": "releasing",
+            "title": "She's Likely Aiming for My Older Brother",
+            "type": "manga",
+            "url": "/title/yjvwx-osoraku-kanojo-wa-ore-no-aniki-o-neratteru",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798070589,
+            "content_rating": "suggestive",
+            "id": "zkwzm",
+            "latest_chapter": 77,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/9c/89ce115641eda13025e58b7700e41e89.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/9c/89ce115641eda13025e58b7700e41e89@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/9c/89ce115641eda13025e58b7700e41e89@100.webp"
+            },
+            "rank": 177,
+            "rated_avg": 9.05,
+            "slug": "chronicles-of-the-lazy-sovereign",
+            "status": "releasing",
+            "title": "Chronicles of the Lazy Sovereign",
+            "type": "manhwa",
+            "url": "/title/zkwzm-chronicles-of-the-lazy-sovereign",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798131601,
+            "content_rating": "safe",
+            "id": "8232v",
+            "latest_chapter": 67,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/b3/fb3da27ae481fb72e374b91c7d7e1b90.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/b3/fb3da27ae481fb72e374b91c7d7e1b90@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/b3/fb3da27ae481fb72e374b91c7d7e1b90@100.webp"
+            },
+            "rank": 115,
+            "rated_avg": 9.36,
+            "slug": "the-patron-of-villains",
+            "status": "releasing",
+            "title": "The Patron of Villains",
+            "type": "manhwa",
+            "url": "/title/8232v-the-patron-of-villains",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798070596,
+            "content_rating": "safe",
+            "id": "j20vy",
+            "latest_chapter": 73,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/20/7200ef274913c2dfc54ba0c24c45f243.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/20/7200ef274913c2dfc54ba0c24c45f243@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/20/7200ef274913c2dfc54ba0c24c45f243@100.webp"
+            },
+            "rank": 39,
+            "rated_avg": 8.94,
+            "slug": "how-to-survive-as-a-wandering-knight",
+            "status": "finished",
+            "title": "The Wandering Knight's Survival Manual",
+            "type": "manhwa",
+            "url": "/title/j20vy-how-to-survive-as-a-wandering-knight",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798002001,
+            "content_rating": "safe",
+            "id": "kxozr",
+            "latest_chapter": 165,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/0a/f0ac4b1091307c5a1f12dddf0fffb31a.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/0a/f0ac4b1091307c5a1f12dddf0fffb31a@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/0a/f0ac4b1091307c5a1f12dddf0fffb31a@100.webp"
+            },
+            "rank": 24,
+            "rated_avg": 7.77,
+            "slug": "god-level-assassin-im-the-shadow",
+            "status": "releasing",
+            "title": "God-Tier Assassin: I Am the Shadow",
+            "type": "manhua",
+            "url": "/title/kxozr-god-level-assassin-im-the-shadow",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798200001,
+            "content_rating": "suggestive",
+            "id": "wwvk6",
+            "latest_chapter": 26.1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/45/245c19222d76f227259957218367bcc9.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/45/245c19222d76f227259957218367bcc9@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/45/245c19222d76f227259957218367bcc9@100.webp"
+            },
+            "rank": 445,
+            "rated_avg": 9.08,
+            "slug": "meikyuu-kyousokyoku-eroge-sekainanoni-ero-socchinoke-de-hitasura-saikyou-wo-mezasu-mob-tenseisha",
+            "status": "releasing",
+            "title": "Maze Rave Adventurer: A Reincarnated Person Who Is In The World of Erotic Games But Does Not Do Anything Sexual And Just Aims to be The Strongest Adventurer",
+            "type": "manga",
+            "url": "/title/wwvk6-meikyuu-kyousokyoku-eroge-sekainanoni-ero-socchinoke-de-hitasura-saikyou-wo-mezasu-mob-tenseisha",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797094802,
+            "content_rating": "safe",
+            "id": "177kv",
+            "latest_chapter": 75,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/de/8de7a9e97e7ffd5fedc53fb2f172b3b5.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/de/8de7a9e97e7ffd5fedc53fb2f172b3b5@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/de/8de7a9e97e7ffd5fedc53fb2f172b3b5@100.webp"
+            },
+            "rank": 236,
+            "rated_avg": 8.91,
+            "slug": "warrior-of-the-sword-heart",
+            "status": "on_hiatus",
+            "title": "Warrior of the Soulblade",
+            "type": "manhwa",
+            "url": "/title/177kv-warrior-of-the-sword-heart",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798092000,
+            "content_rating": "safe",
+            "id": "vq0m2",
+            "latest_chapter": 96,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/a5/6a544e78d27c3742881b774f9de04a1b.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/a5/6a544e78d27c3742881b774f9de04a1b@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/a5/6a544e78d27c3742881b774f9de04a1b@100.webp"
+            },
+            "rank": 359,
+            "rated_avg": 8.45,
+            "slug": "high-martial-world-one-hand-to-overwhelm-three-thousand-emperors",
+            "status": "releasing",
+            "title": "Martial Supremacy: Genius Is the Bare Minimum",
+            "type": "manhua",
+            "url": "/title/vq0m2-high-martial-world-one-hand-to-overwhelm-three-thousand-emperors",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798049641,
+            "content_rating": "safe",
+            "id": "pm666",
+            "latest_chapter": 51.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/3/75/375174b4510e0f9f4b34ebbb3910b177.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/3/75/375174b4510e0f9f4b34ebbb3910b177@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/3/75/375174b4510e0f9f4b34ebbb3910b177@100.webp"
+            },
+            "rank": 81,
+            "rated_avg": 9.52,
+            "slug": "haimiya-senpai-wa-kowakute-kawaii",
+            "status": "releasing",
+            "title": "Haimiya Is Scary Cute",
+            "type": "manga",
+            "url": "/title/pm666-haimiya-senpai-wa-kowakute-kawaii",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797606001,
+            "content_rating": "suggestive",
+            "id": "vqq1v",
+            "latest_chapter": 50,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/6d/a6d95df6e64260d0a04ab8907362ad12.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/6d/a6d95df6e64260d0a04ab8907362ad12@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/6d/a6d95df6e64260d0a04ab8907362ad12@100.webp"
+            },
+            "rank": 56,
+            "rated_avg": 8.9,
+            "slug": "living-together-with-the-queen-from-my-high-school-days-who-was-arrogant-surprisingly-isnt-that-uncomfortable",
+            "status": "releasing",
+            "title": "Living Together with the Queen from My High School Days Who was Arrogant, Surprisingly Isn't That Uncomfortable",
+            "type": "manga",
+            "url": "/title/vqq1v-living-together-with-the-queen-from-my-high-school-days-who-was-arrogant-surprisingly-isnt-that-uncomfortable",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797984197,
+            "content_rating": "safe",
+            "id": "304l2",
+            "latest_chapter": 67,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/70/670ea75d5984c9c896b4f1212039e979.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/70/670ea75d5984c9c896b4f1212039e979@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/70/670ea75d5984c9c896b4f1212039e979@100.webp"
+            },
+            "rank": 162,
+            "rated_avg": 9.35,
+            "slug": "became-the-lout-first-prince",
+            "status": "releasing",
+            "title": "Became the Lout First Prince",
+            "type": "manhwa",
+            "url": "/title/304l2-became-the-lout-first-prince",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798070668,
+            "content_rating": "safe",
+            "id": "km056",
+            "latest_chapter": 48,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/38/538329b4716f90f899cc3c7e95139e64.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/38/538329b4716f90f899cc3c7e95139e64@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/38/538329b4716f90f899cc3c7e95139e64@100.webp"
+            },
+            "rank": 96,
+            "rated_avg": 8.62,
+            "slug": "rebirth-monarch-of-the-dead",
+            "status": "releasing",
+            "title": "Rebirth: Monarch of the Dead",
+            "type": "manhua",
+            "url": "/title/km056-rebirth-monarch-of-the-dead",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798110000,
+            "content_rating": "suggestive",
+            "id": "0m0ok",
+            "latest_chapter": 140,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/96/c968ebc728d8138284be9976984e9178.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/96/c968ebc728d8138284be9976984e9178@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/96/c968ebc728d8138284be9976984e9178@100.webp"
+            },
+            "rank": 122,
+            "rated_avg": 8.78,
+            "slug": "bei-xiaohua-fenshou-hou-wo-zhijie-wudao-tong-shen",
+            "status": "releasing",
+            "title": "Dumped... Then I Became a Martial God",
+            "type": "manhua",
+            "url": "/title/0m0ok-bei-xiaohua-fenshou-hou-wo-zhijie-wudao-tong-shen",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "safe",
+            "id": "30xr8",
+            "latest_chapter": 79,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/9/dd/9dd5c675614a61998e0bc882813d47e5.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/9/dd/9dd5c675614a61998e0bc882813d47e5@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/9/dd/9dd5c675614a61998e0bc882813d47e5@100.webp"
+            },
+            "rank": 150,
+            "rated_avg": 9.13,
+            "slug": "surviving-as-a-barbarian-in-a-fantasy-world",
+            "status": "releasing",
+            "title": "Barbarian's Adventure in a Fantasy World",
+            "type": "manhwa",
+            "url": "/title/30xr8-surviving-as-a-barbarian-in-a-fantasy-world",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798243388,
+            "content_rating": "safe",
+            "id": "82253",
+            "latest_chapter": 88,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/f7/6f78657c8ee755ab28d3176e51e25cc9.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/f7/6f78657c8ee755ab28d3176e51e25cc9@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/f7/6f78657c8ee755ab28d3176e51e25cc9@100.webp"
+            },
+            "rank": 166,
+            "rated_avg": 8.43,
+            "slug": "the-third-prince-of-the-fallen-kingdom-has-regressed",
+            "status": "releasing",
+            "title": "Regression of the Third Prince",
+            "type": "manhwa",
+            "url": "/title/82253-the-third-prince-of-the-fallen-kingdom-has-regressed",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798138801,
+            "content_rating": "safe",
+            "id": "pmq0q",
+            "latest_chapter": 37,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/3/4a/34a604d663cff315c08c3aceb889ca4a.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/3/4a/34a604d663cff315c08c3aceb889ca4a@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/3/4a/34a604d663cff315c08c3aceb889ca4a@100.webp"
+            },
+            "rank": 159,
+            "rated_avg": 9.8,
+            "slug": "you-become-dumb-if-you-like-someone",
+            "status": "releasing",
+            "title": "You Get Dumb When You're in Love",
+            "type": "manhwa",
+            "url": "/title/pmq0q-you-become-dumb-if-you-like-someone",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798164001,
+            "content_rating": "safe",
+            "id": "j2lx4",
+            "latest_chapter": 83,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/47/b47bec1bbac1ff27213f1edcd693b831.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/47/b47bec1bbac1ff27213f1edcd693b831@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/47/b47bec1bbac1ff27213f1edcd693b831@100.webp"
+            },
+            "rank": 597,
+            "rated_avg": 9.09,
+            "slug": "face-genius-top-star-from-age-0",
+            "status": "releasing",
+            "title": "Born to Be Beautifully Famous",
+            "type": "manhwa",
+            "url": "/title/j2lx4-face-genius-top-star-from-age-0",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797987601,
+            "content_rating": "safe",
+            "id": "kxk44",
+            "latest_chapter": 20,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/9/90/9902a5047290e114d31401eccfd6131f.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/9/90/9902a5047290e114d31401eccfd6131f@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/9/90/9902a5047290e114d31401eccfd6131f@100.webp"
+            },
+            "rank": 168,
+            "rated_avg": 7.45,
+            "slug": "game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-o-kakushitai",
+            "status": "releasing",
+            "title": "The Mob Soldier Who Became the Strongest with His Game Knowledge Wants to Hide His True Strength",
+            "type": "manga",
+            "url": "/title/kxk44-game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-o-kakushitai",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798232401,
+            "content_rating": "safe",
+            "id": "nkkw8",
+            "latest_chapter": 180,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/e1/1e14707823875ebbfe8b26efee300109.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/e1/1e14707823875ebbfe8b26efee300109@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/e1/1e14707823875ebbfe8b26efee300109@100.webp"
+            },
+            "rank": 196,
+            "rated_avg": 6.88,
+            "slug": "the-summoner-apocalypse-rewinds",
+            "status": "releasing",
+            "title": "The Summoner: Apocalypse Rewinds",
+            "type": "manhua",
+            "url": "/title/nkkw8-the-summoner-apocalypse-rewinds",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797462001,
+            "content_rating": "safe",
+            "id": "wq6z7",
+            "latest_chapter": 74,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/55/655f3b2e7e0709562cf85f19b9bd6e78.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/55/655f3b2e7e0709562cf85f19b9bd6e78@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/55/655f3b2e7e0709562cf85f19b9bd6e78@100.webp"
+            },
+            "rank": 221,
+            "rated_avg": 8.87,
+            "slug": "chronicle-of-runes",
+            "status": "releasing",
+            "title": "Emblem Wars",
+            "type": "manhwa",
+            "url": "/title/wq6z7-chronicle-of-runes",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797930000,
+            "content_rating": "safe",
+            "id": "nkwjj",
+            "latest_chapter": 109,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/c2/8c2c3dbe1e61bf77a6421a61d6d66256.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/c2/8c2c3dbe1e61bf77a6421a61d6d66256@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/c2/8c2c3dbe1e61bf77a6421a61d6d66256@100.webp"
+            },
+            "rank": 125,
+            "rated_avg": 8.91,
+            "slug": "quan-qiu-yi-neng-kaiju-juexing-zi-xiao-shen-lei",
+            "status": "releasing",
+            "title": "Global Awakening: I Awakened Celestial Lightning",
+            "type": "manhua",
+            "url": "/title/nkwjj-quan-qiu-yi-neng-kaiju-juexing-zi-xiao-shen-lei",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798239600,
+            "content_rating": "suggestive",
+            "id": "60v74",
+            "latest_chapter": 20,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/d5/ad57245a3caa4f88bf34efce00c6cbfd.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/d5/ad57245a3caa4f88bf34efce00c6cbfd@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/d5/ad57245a3caa4f88bf34efce00c6cbfd@100.webp"
+            },
+            "rank": 1876,
+            "rated_avg": 8.16,
+            "slug": "last-boss-toubatsugo-ni-hajimeru-nishuume-boukensha-life-hajimari-no-machi-de-wakeari-bishoujo-tachi-ga-mechakucha-natsuite-kimasu",
+            "status": "releasing",
+            "title": "Adventurer Life After Defeating the Final Boss: Beautiful Girls with Complicated Circumstances Become Extremely Attached to Me in the Starting Town",
+            "type": "manga",
+            "url": "/title/60v74-last-boss-toubatsugo-ni-hajimeru-nishuume-boukensha-life-hajimari-no-machi-de-wakeari-bishoujo-tachi-ga-mechakucha-natsuite-kimasu",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797700212,
+            "content_rating": "safe",
+            "id": "pm59x",
+            "latest_chapter": 42,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/35/c35ee6d6417bca38601a174de5f84c93.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/35/c35ee6d6417bca38601a174de5f84c93@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/35/c35ee6d6417bca38601a174de5f84c93@100.webp"
+            },
+            "rank": 304,
+            "rated_avg": 9.5,
+            "slug": "youre-the-only-one-i-can-see",
+            "status": "releasing",
+            "title": "You're the Only One I Can See",
+            "type": "manhwa",
+            "url": "/title/pm59x-youre-the-only-one-i-can-see",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798012801,
+            "content_rating": "suggestive",
+            "id": "703y6",
+            "latest_chapter": 140,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/70/670c064ce7b02d1ce532f50b8a3b8999.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/70/670c064ce7b02d1ce532f50b8a3b8999@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/70/670c064ce7b02d1ce532f50b8a3b8999@100.webp"
+            },
+            "rank": 183,
+            "rated_avg": 7.86,
+            "slug": "perfect-life-system-double-cash-for-her-favor",
+            "status": "releasing",
+            "title": "Perfect Life System: Double Cash for Her Favor",
+            "type": "manhua",
+            "url": "/title/703y6-perfect-life-system-double-cash-for-her-favor",
+            "year": 2025
+          }
+        ]
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-26T11:56:47.846Z"
+}

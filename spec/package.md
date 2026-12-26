@@ -357,7 +357,7 @@ how it asks: what a person decides first comes first, then what narrows less or 
 |---|---|---|
 | 1. What it is | `rating`, `type`, `category`, `collection` | the content rating (or adult content, yes or no); manga, manhwa…; doujinshi, artist CG…; a part of the site (a `hint` says what each holds) |
 | 2. Its language | `language`, `original` | what it can be read in; what it was made in |
-| 3. What it's about | `tags`, `demographic`, `exclude` | its tags to tick, its groups the kinds the site has: genre, theme, format (long strip, anthology, oneshot…), warning (gore, violence); who it was drawn for, where the site asks that apart; tags left out, typed, where the site has over 200 |
+| 3. What it's about | `tags`, `demographic`, `exclude` | its tags to tick, its groups the kinds the site has: genre, theme, format (long strip, anthology, oneshot…), warning (gore, violence); who it was drawn for, only where the site asks that apart from its genres (else it is a group of `tags`); tags left out, typed: where the site has over 200, or has more than the options name |
 | 4. When | `status`, `year`, `posted` | ongoing, completed…; the years it's from, or the one; when it was posted, a range of days |
 | 5. How long | `chapters`, `pages` | a range; a number where the site takes the least alone |
 | 6. How it's liked | `stars`, `favourites`, `hot` | the least score; at least so many favourites; what is read most now |

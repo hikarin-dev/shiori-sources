@@ -69,7 +69,8 @@ A page is opened signed out, as a visitor sees it, but for a case with `"signedI
 that shows nothing without a sign-in (`auth.unlocks` has `all`).
 
 A case with `list`, a list of the manifest by its id, is the site's own page of that list: `live` opens it and holds what the
-source answers against what `capture.ts` lists there, in the same run (S3.1). Each list the search has no order for has one.
+source answers against what `capture.ts` lists there, in the same run (S3.1). A page that starts with a filter the source doesn't (two ratings
+hidden) says it in `how`, as the list's third argument (`"how": { "filters": { "rating": ["safe"] } }`): a case of the list asked so is what is held against it. Each list the search has no order for has one.
 A case with `"nothing": true` is a page that is no list and no reader (a title's own page), kept to show that nothing is seen on it.
 Where the page shows several lists, `within` is a selector of the part this one is in: the rest is taken away before
 anything is pressed, so each list is held against its own and its own menus are the ones pressed. A list no page of the site shows (a sister site's toplists, one its page asks for

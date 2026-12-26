@@ -96,11 +96,12 @@ source gives the same refs, character for character.
   lists every one (the owner, 2026-12-24; until then one of each number), `groups` saying which (`Official`,
   `Unofficial`), so the library shows them as versions. The site lists a title's chapters by number, highest first
   unless asked with `order=asc`, as the source asks, of its volumes too (spec S2.5); `order[number]` is refused.
-- **Volumes** are a list of their own (`/titles/{hid}/volumes`), asked a language at a time (without `language`
+- **Volumes** are a list of their own (`/titles/{hid}/volumes`), asked as chapters are (without `language`
   it answers English alone) after every chapter. A volume here gathers its chapters' pages: volume 1 of Firefly
   Wedding is chapters 1 to 5.1, 283 pages, the same pictures. Its cover is the chapter's `thumbnail`, and each
   chapter says its volume (`volume`).
-- **Languages.** The site serves a title's chapters one language a request. The source reads the person's
+- **Languages.** The site serves a title's chapters in one language or, as its own client asks (`language=all`, 2026-12-26), in all of them at once,
+  200 a request. One language wanted is asked alone; of several, all are asked and those kept. The source reads the person's
   languages from its setting (`languages`; none chosen, every one); with none of them the title has, every language it
   has. A title says which it has (`languages`). Lists and search ask for titles with chapters in those languages (`languages[]`), or in those of the filter `language` where the person chose some; a search by a language
   asks that one alone.
@@ -110,7 +111,7 @@ source gives the same refs, character for character.
   full one (`large`).
 - **Cards' details are `each`.** A list gives `type`, `status`, `content_rating`, `year`, `rank` and `rated_avg`, but
   no tags or people: those are asked a title a card (`/titles/{hid}`), as today's source does. A title of `type`
-  `other` has no category. `latest_chapter` is the newest chapter's number, not a count; whole, it stands for the
+  `other` has no category. The type says the language a title is made in (its settings call manhwa "Korean comics"): `original`. `latest_chapter` is the newest chapter's number, not a count; whole, it stands for the
   chapter count on a card, as the site's own cards and today's source show it (the owner, 2026-12-22: cards as
   today's source has them).
 - **Item.** `/api/v2` gives the description (`synopsis_html`), alt titles, authors and artists, genres, themes,
@@ -138,8 +139,10 @@ source gives the same refs, character for character.
   or a 403 with a page of HTML, is the `check` error, naming the site's front page, where the person passes it; a
   429 is `throttled`. The source reads the rest itself: a 404 is `not-found`, anything else outside 2xx
   `unavailable`.
+- **Tags beyond its genres** (some 470) are left out by name, typed (`exclude`): each looked up as a tag searched for is, and sent in `genres_ex[]`.
 - **Its front page's rankings** ("Most Recent Popular", "Most Follows, New Comics", each by day, week and month) are `/titles/top`, one part
-  each, which takes no words. Its Browse page has a "Hot" switch, which its lists and searches take (`hot`). The front page's Latest Updates is
+  each, which takes no words but a rating (`content_ratings[]`) and a type (`types[]`). Unasked, they leave `erotica` and `pornographic` out, as the front page does
+  (its page cases' `how`): the source asks for all four, as a source starts with every title. Its Browse page has a "Hot" switch, which its lists and searches take (`hot`). The front page's Latest Updates is
   the latest with that switch on (its request has `sort=hot`), and not the list `latest`.
 - **Titles like another** cost a request of their own per title, and the library doesn't show them: left out (2026-12-25).
 - **Read top to bottom** where the site's own formats say "Long Strip".

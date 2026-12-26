@@ -1,0 +1,19 @@
+{
+  "call": "list",
+  "args": [
+    "recent-day",
+    null,
+    {
+      "filters": {
+        "rating": [
+          "safe",
+          "suggestive"
+        ]
+      }
+    }
+  ],
+  "asks": [
+    "page-site-get-edfd299a"
+  ],
+  "gives": "recent-day-shown.answer.json"
+}

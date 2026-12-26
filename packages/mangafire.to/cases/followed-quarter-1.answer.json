@@ -10,8 +10,10 @@
       "years": {
         "start": 2025
       },
+      "updated": 1798275600,
+      "original": "zh",
       "counts": {
-        "chapters": 176
+        "chapters": 177
       },
       "stats": {
         "score": 7.64,
@@ -28,30 +30,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1798070669,
+      "original": "ko",
       "counts": {
         "chapters": 19
       },
       "stats": {
-        "score": 9.19,
-        "rank": 742
-      }
-    },
-    {
-      "ref": "rrq2p",
-      "title": "The Warrior's Ballad",
-      "cover": "https://s.mfcdn.nl/images/poster/f/ff/fff7fe27ea9f706e82341c4b001e2d26@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2026
-      },
-      "counts": {
-        "chapters": 24
-      },
-      "stats": {
-        "score": 9.49,
-        "rank": 389
+        "score": 9.2,
+        "rank": 722
       }
     },
     {
@@ -64,12 +50,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1797606001,
+      "original": "ja",
       "counts": {
         "chapters": 50
       },
       "stats": {
         "score": 8.9,
-        "rank": 59
+        "rank": 56
       }
     },
     {
@@ -82,6 +70,8 @@
       "years": {
         "start": 2025
       },
+      "updated": 1798049641,
+      "original": "ja",
       "counts": {
         "chapters": 51
       },
@@ -100,30 +90,34 @@
       "years": {
         "start": 2026
       },
+      "updated": 1797958802,
+      "original": "ko",
       "counts": {
         "chapters": 31
       },
       "stats": {
-        "score": 9.41,
-        "rank": 223
+        "score": 9.37,
+        "rank": 227
       }
     },
     {
-      "ref": "j20vy",
-      "title": "The Wandering Knight's Survival Manual",
-      "cover": "https://s.mfcdn.nl/images/poster/7/20/7200ef274913c2dfc54ba0c24c45f243@300.webp",
+      "ref": "rrq2p",
+      "title": "The Warrior's Ballad",
+      "cover": "https://s.mfcdn.nl/images/poster/f/ff/fff7fe27ea9f706e82341c4b001e2d26@300.webp",
       "category": "manhwa",
       "rating": "safe",
-      "status": "completed",
+      "status": "ongoing",
       "years": {
-        "start": 2025
+        "start": 2026
       },
+      "updated": 1797714001,
+      "original": "ko",
       "counts": {
-        "chapters": 73
+        "chapters": 24
       },
       "stats": {
-        "score": 8.93,
-        "rank": 42
+        "score": 9.49,
+        "rank": 388
       }
     },
     {
@@ -136,12 +130,34 @@
       "years": {
         "start": 2026
       },
+      "updated": 1797465862,
+      "original": "ko",
       "counts": {
         "chapters": 18
       },
       "stats": {
         "score": 9.41,
-        "rank": 635
+        "rank": 641
+      }
+    },
+    {
+      "ref": "j20vy",
+      "title": "The Wandering Knight's Survival Manual",
+      "cover": "https://s.mfcdn.nl/images/poster/7/20/7200ef274913c2dfc54ba0c24c45f243@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2025
+      },
+      "updated": 1798070596,
+      "original": "ko",
+      "counts": {
+        "chapters": 73
+      },
+      "stats": {
+        "score": 8.94,
+        "rank": 39
       }
     },
     {
@@ -154,12 +170,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1797697814,
+      "original": "ja",
       "counts": {
         "chapters": 42
       },
       "stats": {
         "score": 9.39,
-        "rank": 45
+        "rank": 42
       }
     },
     {
@@ -172,12 +190,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1798131601,
+      "original": "ko",
       "counts": {
         "chapters": 67
       },
       "stats": {
         "score": 9.36,
-        "rank": 123
+        "rank": 115
       }
     },
     {
@@ -190,30 +210,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1796931617,
+      "original": "ja",
       "counts": {
         "chapters": 9
       },
       "stats": {
-        "score": 8.71,
-        "rank": 1066
-      }
-    },
-    {
-      "ref": "kxozr",
-      "title": "God-Tier Assassin: I Am the Shadow",
-      "cover": "https://s.mfcdn.nl/images/poster/f/0a/f0ac4b1091307c5a1f12dddf0fffb31a@300.webp",
-      "category": "manhua",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2025
-      },
-      "counts": {
-        "chapters": 165
-      },
-      "stats": {
-        "score": 7.78,
-        "rank": 20
+        "score": 8.73,
+        "rank": 1077
       }
     },
     {
@@ -226,12 +230,34 @@
       "years": {
         "start": 2026
       },
+      "updated": 1798070667,
+      "original": "ko",
       "counts": {
         "chapters": 29
       },
       "stats": {
-        "score": 9.46,
-        "rank": 269
+        "score": 9.47,
+        "rank": 268
+      }
+    },
+    {
+      "ref": "kxozr",
+      "title": "God-Tier Assassin: I Am the Shadow",
+      "cover": "https://s.mfcdn.nl/images/poster/f/0a/f0ac4b1091307c5a1f12dddf0fffb31a@300.webp",
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "updated": 1798002001,
+      "original": "zh",
+      "counts": {
+        "chapters": 165
+      },
+      "stats": {
+        "score": 7.77,
+        "rank": 24
       }
     },
     {
@@ -244,12 +270,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1798070667,
+      "original": "ko",
       "counts": {
         "chapters": 30
       },
       "stats": {
         "score": 9.15,
-        "rank": 323
+        "rank": 310
       }
     },
     {
@@ -262,12 +290,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1798070668,
+      "original": "zh",
       "counts": {
         "chapters": 48
       },
       "stats": {
         "score": 8.62,
-        "rank": 97
+        "rank": 96
       }
     },
     {
@@ -280,6 +310,8 @@
       "years": {
         "start": 2025
       },
+      "updated": 1798124401,
+      "original": "ko",
       "counts": {
         "chapters": 79
       },
@@ -298,12 +330,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1798138801,
+      "original": "ko",
       "counts": {
         "chapters": 37
       },
       "stats": {
-        "score": 9.79,
-        "rank": 160
+        "score": 9.8,
+        "rank": 159
       }
     },
     {
@@ -316,12 +350,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1796515387,
+      "original": "zh",
       "counts": {
         "chapters": 59
       },
       "stats": {
-        "score": 9.41,
-        "rank": 153
+        "score": 9.42,
+        "rank": 161
       }
     },
     {
@@ -334,12 +370,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1798070599,
+      "original": "ko",
       "counts": {
         "chapters": 48
       },
       "stats": {
-        "score": 9.48,
-        "rank": 178
+        "score": 9.49,
+        "rank": 181
       }
     },
     {
@@ -352,12 +390,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1795608003,
+      "original": "ko",
       "counts": {
         "chapters": 18
       },
       "stats": {
         "score": 9.51,
-        "rank": 1023
+        "rank": 1058
       }
     },
     {
@@ -370,30 +410,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1798070669,
+      "original": "zh",
       "counts": {
         "chapters": 36
       },
       "stats": {
         "score": 9.11,
-        "rank": 454
-      }
-    },
-    {
-      "ref": "304l2",
-      "title": "Became the Lout First Prince",
-      "cover": "https://s.mfcdn.nl/images/poster/6/70/670ea75d5984c9c896b4f1212039e979@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2026
-      },
-      "counts": {
-        "chapters": 67
-      },
-      "stats": {
-        "score": 9.35,
-        "rank": 164
+        "rank": 465
       }
     },
     {
@@ -406,12 +430,34 @@
       "years": {
         "start": 2026
       },
+      "updated": 1797105323,
+      "original": "ja",
       "counts": {
         "chapters": 15
       },
       "stats": {
-        "score": 7.13,
-        "rank": 517
+        "score": 7.17,
+        "rank": 502
+      }
+    },
+    {
+      "ref": "304l2",
+      "title": "Became the Lout First Prince",
+      "cover": "https://s.mfcdn.nl/images/poster/6/70/670ea75d5984c9c896b4f1212039e979@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1797984197,
+      "original": "ko",
+      "counts": {
+        "chapters": 67
+      },
+      "stats": {
+        "score": 9.35,
+        "rank": 162
       }
     },
     {
@@ -424,12 +470,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1798243382,
+      "original": "ko",
       "counts": {
-        "chapters": 76
+        "chapters": 77
       },
       "stats": {
-        "score": 9.14,
-        "rank": 65
+        "score": 9.15,
+        "rank": 64
       }
     },
     {
@@ -442,12 +490,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1797984267,
+      "original": "ko",
       "counts": {
         "chapters": 31
       },
       "stats": {
         "score": 9.19,
-        "rank": 665
+        "rank": 678
       }
     },
     {
@@ -460,12 +510,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1797537320,
+      "original": "ko",
       "counts": {
         "chapters": 61
       },
       "stats": {
         "score": 9.32,
-        "rank": 187
+        "rank": 186
       }
     },
     {
@@ -478,30 +530,34 @@
       "years": {
         "start": 2026
       },
+      "updated": 1798070669,
+      "original": "ko",
       "counts": {
         "chapters": 21
       },
       "stats": {
         "score": 8.7,
-        "rank": 1173
+        "rank": 1166
       }
     },
     {
-      "ref": "n9m1l",
-      "title": "Got a Gallery in the Wild",
-      "cover": "https://s.mfcdn.nl/images/poster/1/58/158beb25c12f389db5f48ec6ff0d2b0f@300.webp",
+      "ref": "v8jwv",
+      "title": "A Former Pastor's Guide to Surviving Another World",
+      "cover": "https://s.mfcdn.nl/images/poster/c/f7/cf77c3b4d5e188ad538d571773927188@300.webp",
       "category": "manhwa",
       "rating": "safe",
       "status": "ongoing",
       "years": {
         "start": 2026
       },
+      "updated": 1797897887,
+      "original": "ko",
       "counts": {
-        "chapters": 18
+        "chapters": 9
       },
       "stats": {
-        "score": 9.34,
-        "rank": 1097
+        "score": 9.39,
+        "rank": 1986
       }
     },
     {
@@ -514,30 +570,34 @@
       "years": {
         "start": 2026
       },
+      "updated": 1798070667,
+      "original": "ko",
       "counts": {
         "chapters": 28
       },
       "stats": {
         "score": 9.62,
-        "rank": 533
+        "rank": 534
       }
     },
     {
-      "ref": "pm59x",
-      "title": "You're the Only One I Can See",
-      "cover": "https://s.mfcdn.nl/images/poster/c/35/c35ee6d6417bca38601a174de5f84c93@300.webp",
+      "ref": "n9m1l",
+      "title": "Got a Gallery in the Wild",
+      "cover": "https://s.mfcdn.nl/images/poster/1/58/158beb25c12f389db5f48ec6ff0d2b0f@300.webp",
       "category": "manhwa",
       "rating": "safe",
       "status": "ongoing",
       "years": {
         "start": 2026
       },
+      "updated": 1797213602,
+      "original": "ko",
       "counts": {
-        "chapters": 42
+        "chapters": 18
       },
       "stats": {
-        "score": 9.51,
-        "rank": 308
+        "score": 9.34,
+        "rank": 1136
       }
     }
   ],

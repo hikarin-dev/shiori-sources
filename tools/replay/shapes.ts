@@ -171,6 +171,8 @@ export interface PageCase {
   list?: string;
   /** Opened signed in, as a case of the source is: what an account alone is shown. Else signed out, where a visitor sees the page. */
   signedIn?: true;
+  /** What the list is asked with to be held against the page, as a call's third argument: a filter the page itself starts with, which the source doesn't. */
+  how?: Record<string, Json>;
   /** The part of the page the list is in, as a selector, where the page shows several: the rest is taken away first. */
   within?: string;
   /** A page that is no list and no reader, kept to show that nothing is seen on it (a title's own page is no list). */

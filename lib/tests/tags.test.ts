@@ -48,7 +48,7 @@ test("status reads a site's words", () => {
     ['Ongoing', 'ongoing'], ['ONGOING', 'ongoing'], ['on-going', 'ongoing'], ['Publishing', 'ongoing'],
     ['Releasing', 'ongoing'], ['連載中', 'ongoing'], ['연재중', 'ongoing'],
     ['Completed', 'completed'], ['Finished', 'completed'], ['完結', 'completed'], ['완결', 'completed'],
-    ['Hiatus', 'hiatus'], ['On hold', 'hiatus'], ['On_Hold', 'hiatus'],
+    ['Hiatus', 'hiatus'], ['On Hiatus', 'hiatus'], ['On hold', 'hiatus'], ['On_Hold', 'hiatus'],
     ['Cancelled', 'cancelled'], ['Canceled', 'cancelled'], ['Discontinued', 'cancelled'], ['Dropped', 'cancelled'],
   ];
   for (const [said, want] of cases) assert.equal(status(said), want, said);

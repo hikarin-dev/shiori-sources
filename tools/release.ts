@@ -21,7 +21,7 @@ import { withBrowser } from './replay/run.ts';
 import { GIVES } from '../../desktop/source-library/packages.ts';
 import { ICON_MOST, iconType } from '../../src/sources/repositories.ts';
 import { givesHere } from './runner/browser.ts';
-import { hostWait, neededElsewhere, picturesAway, waitsForHost, waitsForOwner, type Case, type Input, type Loaded } from './replay/shapes.ts';
+import { hostWait, neededElsewhere, picturesAway, waitsForHost, waitsForOwner, type Case, type Input, type Loaded, type PageCase } from './replay/shapes.ts';
 
 const DIST = join(ROOT, 'dist');
 const sha = (data: string | Uint8Array) => createHash('sha256').update(data).digest('hex');
@@ -202,10 +202,10 @@ export async function live(pkg: Package, names: string[] = [], o: Start = {}): P
   const unrecorded = names.filter((name) => pkg.unrecorded?.includes(name));
   if (unrecorded.length) throw new Error(`${unrecorded.join(', ')} ${unrecorded.length === 1 ? 'is a case' : 'are cases'} of its family not yet recorded for this site: record first (npm run sources -- record ${pkg.id} ${unrecorded.join(' ')})`);
   const pages = lists.filter((c) => !names.length || names.includes(c.name));
-  const caseOf = (list: string) => pkg.cases.find((c) => c.call === 'list' && c.args[0] === list && c.args[1] == null && c.args[2] == null && !c.throws);
-  const bare = pages.find((c) => !caseOf(c.list!));
-  if (bare) throw new Error(`the page case ${bare.name} shows the list "${bare.list}", and no case asks the source for that list's first part with nothing else chosen`);
-  const asked = (names.length ? pkg.cases.filter((c) => names.includes(c.name) || pages.some((p) => caseOf(p.list!) === c)) : pkg.cases).filter((c) => !pkg.unrecorded?.includes(c.name));
+  const caseOf = ({ list, how }: PageCase) => pkg.cases.find((c) => c.call === 'list' && c.args[0] === list && c.args[1] == null && stable(c.args[2] ?? null) === stable(how ?? null) && !c.throws);
+  const bare = pages.find((c) => !caseOf(c));
+  if (bare) throw new Error(`the page case ${bare.name} shows the list "${bare.list}", and no case asks the source for that list's first part with ${bare.how ? 'what its `how` chooses' : 'nothing else chosen'}`);
+  const asked = (names.length ? pkg.cases.filter((c) => names.includes(c.name) || pages.some((p) => caseOf(p) === c)) : pkg.cases).filter((c) => !pkg.unrecorded?.includes(c.name));
   const out = asked.length ? await develop(pkg, 'live', asked, o) : { ran: [], live: 0, hosts: [], said: [] } as Result;
   const drawn = !pkg.manifest.icon?.startsWith('https:'), icon = !drawn && (!names.length || names.length > named.length);
   if (icon) { spend(pkg.recordings); out.live++; }
@@ -230,7 +230,7 @@ export async function live(pkg: Package, names: string[] = [], o: Start = {}): P
     out.live += seen.length;
     for (const c of pages) {
       const against = (ran: Result['ran'], pages: typeof seen): string | undefined => {
-        const value = ran.find((one) => one.name === caseOf(c.list!)!.name)?.value, listed = pages.find((one) => one.name === c.name)?.seen?.listed;
+        const value = ran.find((one) => one.name === caseOf(c)!.name)?.value, listed = pages.find((one) => one.name === c.name)?.seen?.listed;
         if (!value) return undefined;   // (its own case says why)
         const refs = (value as unknown as { items: { ref: string }[] }).items.map((item) => item.ref);
         return listed ? pageFault(refs, listed.map((one) => one.ref)) ?? 'same' : 'capture.ts lists nothing on the site\'s page of it';
@@ -238,7 +238,7 @@ export async function live(pkg: Package, names: string[] = [], o: Start = {}): P
       let said = against(out.ran, seen);
       // (A list of what is read now moves by the minute, and a whole run asks for the two far apart: both once more, one after the other.)
       if (said && said !== 'same') {
-        const again = await develop(pkg, 'live', [caseOf(c.list!)!], o), page = await lookAt(pkg, [c], (await lookScript(pkg))!, o);
+        const again = await develop(pkg, 'live', [caseOf(c)!], o), page = await lookAt(pkg, [c], (await lookScript(pkg))!, o);
         out.live += again.live + page.length;
         said = against(again.ran, page) ?? said;
       }

@@ -1,0 +1,614 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/titles",
+      "params": {
+        "types": [
+          "manga"
+        ],
+        "content_ratings": [
+          "safe"
+        ],
+        "genres_ex": [
+          "268963",
+          "268946"
+        ],
+        "genres_mode": "and",
+        "order": {
+          "score": "desc"
+        },
+        "page": 1,
+        "limit": 30
+      }
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": [
+          {
+            "chapter_updated_at": 1790899202,
+            "content_rating": "safe",
+            "id": "2555",
+            "latest_chapter": 156,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/b3/4b3ebd6a515aa5b3cc4dc08cb881eaf9.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/b3/4b3ebd6a515aa5b3cc4dc08cb881eaf9@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/b3/4b3ebd6a515aa5b3cc4dc08cb881eaf9@100.webp"
+            },
+            "rank": 730,
+            "rated_avg": 9.88,
+            "slug": "kono-oto-tomare",
+            "status": "finished",
+            "title": "Kono Oto Tomare! Sounds of Life",
+            "type": "manga",
+            "url": "/title/2555-kono-oto-tomare",
+            "year": 2012
+          },
+          {
+            "chapter_updated_at": 1789520403,
+            "content_rating": "safe",
+            "id": "01o9",
+            "latest_chapter": 276.4,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/51/f514bcc6db2d39d7c260fffcf0767792.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/51/f514bcc6db2d39d7c260fffcf0767792@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/51/f514bcc6db2d39d7c260fffcf0767792@100.webp"
+            },
+            "rank": 363,
+            "rated_avg": 9.84,
+            "slug": "yona-of-the-dawn",
+            "status": "finished",
+            "title": "Yona of the Dawn",
+            "type": "manga",
+            "url": "/title/01o9-yona-of-the-dawn",
+            "year": 2009
+          },
+          {
+            "chapter_updated_at": 1797605713,
+            "content_rating": "safe",
+            "id": "1k2m",
+            "latest_chapter": 210.9,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/9/96/9967d61b736059b645772748b713073d.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/9/96/9967d61b736059b645772748b713073d@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/9/96/9967d61b736059b645772748b713073d@100.webp"
+            },
+            "rank": 1338,
+            "rated_avg": 9.88,
+            "slug": "uma-musume-cinderella-grayy",
+            "status": "finished",
+            "title": "Uma Musume Cinderella Gray",
+            "type": "manga",
+            "url": "/title/1k2m-uma-musume-cinderella-grayy",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1792483202,
+            "content_rating": "safe",
+            "id": "7j3o6",
+            "latest_chapter": 51,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/a0/fa0a9d65bf2ba9044f79358954d89ad8.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/a0/fa0a9d65bf2ba9044f79358954d89ad8@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/a0/fa0a9d65bf2ba9044f79358954d89ad8@100.webp"
+            },
+            "rank": 550,
+            "rated_avg": 9.76,
+            "slug": "hikaru-ga-shinda-natsu",
+            "status": "finished",
+            "title": "The Summer Hikaru Died",
+            "type": "manga",
+            "url": "/title/7j3o6-hikaru-ga-shinda-natsu",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1798049767,
+            "content_rating": "safe",
+            "id": "1qy3m",
+            "latest_chapter": 52,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/cb/8cb268816780acf20a5999d984909eaf.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/cb/8cb268816780acf20a5999d984909eaf@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/cb/8cb268816780acf20a5999d984909eaf@100.webp"
+            },
+            "rank": 1052,
+            "rated_avg": 9.89,
+            "slug": "welcome-to-demon-school-iruma-kun-irumafia-edition",
+            "status": "releasing",
+            "title": "Welcome to Demon School! Iruma-kun: IruMafia Edition",
+            "type": "manga",
+            "url": "/title/1qy3m-welcome-to-demon-school-iruma-kun-irumafia-edition",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1677309493,
+            "content_rating": "safe",
+            "id": "rj3y",
+            "latest_chapter": 10,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/00/d0046b9a89b09b05c9dfc0524b66114f.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/00/d0046b9a89b09b05c9dfc0524b66114f@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/00/d0046b9a89b09b05c9dfc0524b66114f@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9.88,
+            "slug": "i-want-to-eat-your-pancreass",
+            "status": "finished",
+            "title": "I Want to Eat Your Pancreas",
+            "type": "manga",
+            "url": "/title/rj3y-i-want-to-eat-your-pancreass",
+            "year": 2016
+          },
+          {
+            "chapter_updated_at": 1677035880,
+            "content_rating": "safe",
+            "id": "rj6n",
+            "latest_chapter": 95,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/3f/73f76e3d8c3a2c94f8f6b104cf5f25f4.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/3f/73f76e3d8c3a2c94f8f6b104cf5f25f4@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/3f/73f76e3d8c3a2c94f8f6b104cf5f25f4@100.webp"
+            },
+            "rank": 238,
+            "rated_avg": 9.75,
+            "slug": "jojos-bizarre-adventure-part-7-steel-ball-run",
+            "status": "finished",
+            "title": "JoJo's Bizarre Adventure: Part 7–Steel Ball Run",
+            "type": "manga",
+            "url": "/title/rj6n-jojos-bizarre-adventure-part-7-steel-ball-run",
+            "year": 2004
+          },
+          {
+            "chapter_updated_at": 1783305051,
+            "content_rating": "safe",
+            "id": "9v7q",
+            "latest_chapter": 402.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/3/d3/3d3f8241a94f6224141c82b725c648bb.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/3/d3/3d3f8241a94f6224141c82b725c648bb@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/3/d3/3d3f8241a94f6224141c82b725c648bb@100.webp"
+            },
+            "rank": 105,
+            "rated_avg": 9.77,
+            "slug": "haikyuu",
+            "status": "finished",
+            "title": "Haikyu!!",
+            "type": "manga",
+            "url": "/title/9v7q-haikyuu",
+            "year": 2012
+          },
+          {
+            "chapter_updated_at": 1797955201,
+            "content_rating": "safe",
+            "id": "pp6pj",
+            "latest_chapter": 141,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/76/b765c626f5b8051ad66889256895708a.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/76/b765c626f5b8051ad66889256895708a@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/76/b765c626f5b8051ad66889256895708a@100.webp"
+            },
+            "rank": 248,
+            "rated_avg": 9.73,
+            "slug": "tune-in-to-the-midnight-heart",
+            "status": "releasing",
+            "title": "Tune In to the Midnight Heart",
+            "type": "manga",
+            "url": "/title/pp6pj-tune-in-to-the-midnight-heart",
+            "year": 2023
+          },
+          {
+            "chapter_updated_at": 1793410525,
+            "content_rating": "safe",
+            "id": "lrojn",
+            "latest_chapter": 8.1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/6a/56a1ed6c0e10c8764f6510f8f32f1bfc.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/6a/56a1ed6c0e10c8764f6510f8f32f1bfc@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/6a/56a1ed6c0e10c8764f6510f8f32f1bfc@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9.84,
+            "slug": "toumei-na-yoru-ni-kakeru-kimi-to-me-ni-mienai-koi-wo-shita",
+            "status": "releasing",
+            "title": "Love Unseen Beneath the Clear Night Sky",
+            "type": "manga",
+            "url": "/title/lrojn-toumei-na-yoru-ni-kakeru-kimi-to-me-ni-mienai-koi-wo-shita",
+            "year": 2024
+          },
+          {
+            "chapter_updated_at": 1798264800,
+            "content_rating": "safe",
+            "id": "dkw",
+            "latest_chapter": 1203,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/69/169ec28da56827dee7912155a336cf21.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/69/169ec28da56827dee7912155a336cf21@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/69/169ec28da56827dee7912155a336cf21@100.webp"
+            },
+            "rank": 2,
+            "rated_avg": 9.69,
+            "slug": "one-piece",
+            "status": "releasing",
+            "title": "One Piece",
+            "type": "manga",
+            "url": "/title/dkw-one-piece",
+            "year": 1997
+          },
+          {
+            "chapter_updated_at": 1711594093,
+            "content_rating": "safe",
+            "id": "nr9ll",
+            "latest_chapter": 3.4,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/7d/47d1b9fe19ec3ae97a59c7664ce522f7.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/7d/47d1b9fe19ec3ae97a59c7664ce522f7@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/7d/47d1b9fe19ec3ae97a59c7664ce522f7@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9,
+            "slug": "tsuiokuu",
+            "status": "finished",
+            "title": "Reminiscence",
+            "type": "manga",
+            "url": "/title/nr9ll-tsuiokuu",
+            "year": 2010
+          },
+          {
+            "chapter_updated_at": 1797621308,
+            "content_rating": "safe",
+            "id": "02z63",
+            "latest_chapter": 53.2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/a6/2a62e50c12fa33daae857aedccbd2acf.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/a6/2a62e50c12fa33daae857aedccbd2acf@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/a6/2a62e50c12fa33daae857aedccbd2acf@100.webp"
+            },
+            "rank": 962,
+            "rated_avg": 9.72,
+            "slug": "amayo-no-tsuki",
+            "status": "on_hiatus",
+            "title": "The Moon on a Rainy Night",
+            "type": "manga",
+            "url": "/title/02z63-amayo-no-tsuki",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1797436801,
+            "content_rating": "safe",
+            "id": "zlw6m",
+            "latest_chapter": 209,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/e/40/e401cf69704c7dcd0efa731d2651e140.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/e/40/e401cf69704c7dcd0efa731d2651e140@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/e/40/e401cf69704c7dcd0efa731d2651e140@100.webp"
+            },
+            "rank": 23,
+            "rated_avg": 9.69,
+            "slug": "the-fragrant-flower-blooms-with-dignity",
+            "status": "releasing",
+            "title": "The Fragrant Flower Blooms with Dignity",
+            "type": "manga",
+            "url": "/title/zlw6m-the-fragrant-flower-blooms-with-dignity",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1783305034,
+            "content_rating": "safe",
+            "id": "jq0y",
+            "latest_chapter": 179.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/9/0a/90a4e59fdd33d33a294a38bc46791586.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/9/0a/90a4e59fdd33d33a294a38bc46791586@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/9/0a/90a4e59fdd33d33a294a38bc46791586@100.webp"
+            },
+            "rank": 80,
+            "rated_avg": 9.7,
+            "slug": "toukyou-ghoulre",
+            "status": "finished",
+            "title": "Tokyo Ghoul:re",
+            "type": "manga",
+            "url": "/title/jq0y-toukyou-ghoulre",
+            "year": 2014
+          },
+          {
+            "chapter_updated_at": 1798049716,
+            "content_rating": "safe",
+            "id": "0q7m9",
+            "latest_chapter": 57,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/6f/b6f49779e6ab75167d09a81e98be5852.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/6f/b6f49779e6ab75167d09a81e98be5852@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/6f/b6f49779e6ab75167d09a81e98be5852@100.webp"
+            },
+            "rank": 638,
+            "rated_avg": 9.71,
+            "slug": "kessa-mo-yuraretemasu",
+            "status": "releasing",
+            "title": "They Are Still Being Shaken This Morning",
+            "type": "manga",
+            "url": "/title/0q7m9-kessa-mo-yuraretemasu",
+            "year": 2024
+          },
+          {
+            "chapter_updated_at": 1677309564,
+            "content_rating": "safe",
+            "id": "v572",
+            "latest_chapter": 16.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/89/78952224e741cf8ad5063f2b6f744461.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/89/78952224e741cf8ad5063f2b6f744461@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/89/78952224e741cf8ad5063f2b6f744461@100.webp"
+            },
+            "rank": 2507,
+            "rated_avg": 9.69,
+            "slug": "three-days-of-happiness",
+            "status": "finished",
+            "title": "Three Days of Happiness",
+            "type": "manga",
+            "url": "/title/v572-three-days-of-happiness",
+            "year": 2016
+          },
+          {
+            "chapter_updated_at": 1797112802,
+            "content_rating": "safe",
+            "id": "3rwzy",
+            "latest_chapter": 89,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/58/f58318d19fa246255658467453145915.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/58/f58318d19fa246255658467453145915@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/58/f58318d19fa246255658467453145915@100.webp"
+            },
+            "rank": 141,
+            "rated_avg": 9.72,
+            "slug": "kusuriya-no-hitorigoto",
+            "status": "releasing",
+            "title": "The Apothecary Diaries",
+            "type": "manga",
+            "url": "/title/3rwzy-kusuriya-no-hitorigoto",
+            "year": 2017
+          },
+          {
+            "chapter_updated_at": 1769768458,
+            "content_rating": "safe",
+            "id": "ooj2j",
+            "latest_chapter": 77,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/70/770d909b85f828f6522cede5b92db713.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/70/770d909b85f828f6522cede5b92db713@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/70/770d909b85f828f6522cede5b92db713@100.webp"
+            },
+            "rank": 934,
+            "rated_avg": 9.72,
+            "slug": "veill",
+            "status": "releasing",
+            "title": "Veil",
+            "type": "manga",
+            "url": "/title/ooj2j-veill",
+            "year": 2019
+          },
+          {
+            "chapter_updated_at": 1784804550,
+            "content_rating": "safe",
+            "id": "j704",
+            "latest_chapter": 410,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/a8/0a84e8097e069ce4fe01fff2ba7fc660.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/a8/0a84e8097e069ce4fe01fff2ba7fc660@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/a8/0a84e8097e069ce4fe01fff2ba7fc660@100.webp"
+            },
+            "rank": 9,
+            "rated_avg": 9.69,
+            "slug": "ao-ashi",
+            "status": "finished",
+            "title": "Aoashi",
+            "type": "manga",
+            "url": "/title/j704-ao-ashi",
+            "year": 2015
+          },
+          {
+            "chapter_updated_at": 1783422002,
+            "content_rating": "safe",
+            "id": "yv841",
+            "latest_chapter": 117,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/0f/10f8f12eedfcfb3416f8d447e9a05f5e.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/0f/10f8f12eedfcfb3416f8d447e9a05f5e@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/0f/10f8f12eedfcfb3416f8d447e9a05f5e@100.webp"
+            },
+            "rank": 175,
+            "rated_avg": 9.67,
+            "slug": "koori-no-jouheki",
+            "status": "finished",
+            "title": "The Ramparts of Ice",
+            "type": "manga",
+            "url": "/title/yv841-koori-no-jouheki",
+            "year": 2020
+          },
+          {
+            "chapter_updated_at": 1783304977,
+            "content_rating": "safe",
+            "id": "511q",
+            "latest_chapter": 143.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/cf/2cfc2025023a21bc218e2b583c7ca840.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/cf/2cfc2025023a21bc218e2b583c7ca840@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/cf/2cfc2025023a21bc218e2b583c7ca840@100.webp"
+            },
+            "rank": 43,
+            "rated_avg": 9.67,
+            "slug": "tokyo-ghoul",
+            "status": "finished",
+            "title": "Tokyo Ghoul",
+            "type": "manga",
+            "url": "/title/511q-tokyo-ghoul",
+            "year": 2011
+          },
+          {
+            "chapter_updated_at": 1794232802,
+            "content_rating": "safe",
+            "id": "vvv67",
+            "latest_chapter": 98,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/18/81843c980ec473000abc798d3c7515f2.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/18/81843c980ec473000abc798d3c7515f2@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/18/81843c980ec473000abc798d3c7515f2@100.webp"
+            },
+            "rank": 2391,
+            "rated_avg": 9.85,
+            "slug": "yuukoku-no-moriarty",
+            "status": "releasing",
+            "title": "Moriarty the Patriot",
+            "type": "manga",
+            "url": "/title/vvv67-yuukoku-no-moriarty",
+            "year": 2016
+          },
+          {
+            "chapter_updated_at": 1788710402,
+            "content_rating": "safe",
+            "id": "9onq",
+            "latest_chapter": 420,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/3/d1/3d1d29130659407c231b7aab8d67b1b5.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/3/d1/3d1d29130659407c231b7aab8d67b1b5@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/3/d1/3d1d29130659407c231b7aab8d67b1b5@100.webp"
+            },
+            "rank": 152,
+            "rated_avg": 9.68,
+            "slug": "hunter-x-hunter",
+            "status": "on_hiatus",
+            "title": "HUNTER×HUNTER",
+            "type": "manga",
+            "url": "/title/9onq-hunter-x-hunter",
+            "year": 1998
+          },
+          {
+            "chapter_updated_at": 1741489522,
+            "content_rating": "safe",
+            "id": "n7j",
+            "latest_chapter": 114,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/5e/85e0bed39aa1cf8395c2a770623dfa5a.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/5e/85e0bed39aa1cf8395c2a770623dfa5a@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/5e/85e0bed39aa1cf8395c2a770623dfa5a@100.webp"
+            },
+            "rank": 1468,
+            "rated_avg": 9.77,
+            "slug": "yotsuba",
+            "status": "on_hiatus",
+            "title": "Yotsuba&!",
+            "type": "manga",
+            "url": "/title/n7j-yotsuba",
+            "year": 2003
+          },
+          {
+            "chapter_updated_at": 1788912005,
+            "content_rating": "safe",
+            "id": "mvrxz",
+            "latest_chapter": 17,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/0/20/02032ecbb36674f8e5f3e9b7852afabe.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/0/20/02032ecbb36674f8e5f3e9b7852afabe@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/0/20/02032ecbb36674f8e5f3e9b7852afabe@100.webp"
+            },
+            "rank": 6588,
+            "rated_avg": 9.93,
+            "slug": "isekai-maid-no-mitsuboshi-gourmett",
+            "status": "releasing",
+            "title": "The Maid's Three-Star Cuisine in Another World I Used Real-Life Dishes to Become a Palace Sensation",
+            "type": "manga",
+            "url": "/title/mvrxz-isekai-maid-no-mitsuboshi-gourmett",
+            "year": 2022
+          },
+          {
+            "chapter_updated_at": 1784678453,
+            "content_rating": "safe",
+            "id": "xr958",
+            "latest_chapter": 120,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/39/f396c3b8d4fbb3f06953fc8fc4d07e22.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/39/f396c3b8d4fbb3f06953fc8fc4d07e22@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/39/f396c3b8d4fbb3f06953fc8fc4d07e22@100.webp"
+            },
+            "rank": 639,
+            "rated_avg": 9.68,
+            "slug": "the-girl-i-like-forgot-her-glasses",
+            "status": "finished",
+            "title": "The Girl I Like Forgot Her Glasses",
+            "type": "manga",
+            "url": "/title/xr958-the-girl-i-like-forgot-her-glasses",
+            "year": 2018
+          },
+          {
+            "chapter_updated_at": 1711797024,
+            "content_rating": "safe",
+            "id": "n3q6l",
+            "latest_chapter": 26,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/9/ce/9cee2e74b5ff406d1d6963c410a742d9.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/9/ce/9cee2e74b5ff406d1d6963c410a742d9@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/9/ce/9cee2e74b5ff406d1d6963c410a742d9@100.webp"
+            },
+            "rank": 9860,
+            "rated_avg": 9.93,
+            "slug": "wake-up-sleeping-beauty",
+            "status": "finished",
+            "title": "Wake Up, Sleeping Beauty",
+            "type": "manga",
+            "url": "/title/n3q6l-wake-up-sleeping-beauty",
+            "year": 2014
+          },
+          {
+            "chapter_updated_at": 1783872002,
+            "content_rating": "safe",
+            "id": "mqm7p",
+            "latest_chapter": 250,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/f7/6f7e48759a748c8451a05555bf709491.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/f7/6f7e48759a748c8451a05555bf709491@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/f7/6f7e48759a748c8451a05555bf709491@100.webp"
+            },
+            "rank": 70,
+            "rated_avg": 9.63,
+            "slug": "ao-no-hako",
+            "status": "finished",
+            "title": "Blue Box",
+            "type": "manga",
+            "url": "/title/mqm7p-ao-no-hako",
+            "year": 2021
+          },
+          {
+            "chapter_updated_at": 1796601637,
+            "content_rating": "safe",
+            "id": "x4m3",
+            "latest_chapter": 265,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/d0/4d059c69e32da9222418f345aa75bb37.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/d0/4d059c69e32da9222418f345aa75bb37@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/d0/4d059c69e32da9222418f345aa75bb37@100.webp"
+            },
+            "rank": 470,
+            "rated_avg": 9.81,
+            "slug": "world-triggerr",
+            "status": "releasing",
+            "title": "World Trigger",
+            "type": "manga",
+            "url": "/title/x4m3-world-triggerr",
+            "year": 2013
+          }
+        ],
+        "meta": {
+          "has_more": true,
+          "limit": 30,
+          "page": 1
+        }
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-26T11:56:49.713Z"
+}

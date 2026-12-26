@@ -1,0 +1,600 @@
+{
+  "exchange": {
+    "page": "site",
+    "route": "get",
+    "value": {
+      "path": "/titles/top",
+      "params": {
+        "type": "follows",
+        "days": 1,
+        "limit": 30,
+        "content_ratings": [
+          "safe",
+          "suggestive"
+        ]
+      }
+    }
+  },
+  "answer": {
+    "ok": true,
+    "value": {
+      "data": {
+        "data": [
+          {
+            "chapter_updated_at": 1798243471,
+            "content_rating": "safe",
+            "id": "9yrjx",
+            "latest_chapter": 2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/7d/17dcd20d2fce9997d86f2494ce030682.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/7d/17dcd20d2fce9997d86f2494ce030682@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/7d/17dcd20d2fce9997d86f2494ce030682@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9,
+            "slug": "after-reincarnating-as-a-villain-saving-the-world-and-being-betrayed-and-banished-my-former-companions-somehow-came-chasing-after-me-with-yandere-eyes",
+            "status": "releasing",
+            "title": "After Reincarnating as a Villain, Saving the World, and Being Betrayed and Banished, My Former Companions Somehow Came Chasing After Me With Yandere Eyes…",
+            "type": "manga",
+            "url": "/title/9yrjx-after-reincarnating-as-a-villain-saving-the-world-and-being-betrayed-and-banished-my-former-companions-somehow-came-chasing-after-me-with-yandere-eyes",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798243495,
+            "content_rating": "safe",
+            "id": "x8zoq",
+            "latest_chapter": 2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/b8/1b8b7f42abf6d9fb900ec8bd40f88977.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/b8/1b8b7f42abf6d9fb900ec8bd40f88977@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/b8/1b8b7f42abf6d9fb900ec8bd40f88977@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 8.5,
+            "slug": "umanori-sarete-tairyoku-ga-nakunaru-made-yarareru-akuyaku-kondo-wa-shujinkou-no-koukando-o-agemakutte-itara-zenin-ni-horerareta-ken",
+            "status": "releasing",
+            "title": "A Villain Who Gets Pinned Down and Beaten Until They Run Out of Stamina",
+            "type": "manga",
+            "url": "/title/x8zoq-umanori-sarete-tairyoku-ga-nakunaru-made-yarareru-akuyaku-kondo-wa-shujinkou-no-koukando-o-agemakutte-itara-zenin-ni-horerareta-ken",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798188602,
+            "content_rating": "safe",
+            "id": "6jn49",
+            "latest_chapter": 1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/ba/aba35b9a2e60bfe72ccaba67d76f864d.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/ba/aba35b9a2e60bfe72ccaba67d76f864d@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/ba/aba35b9a2e60bfe72ccaba67d76f864d@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 8.88,
+            "slug": "yua-san-wa-kakko-kawaii",
+            "status": "releasing",
+            "title": "Yua-san wa (Kakko) Kawaii",
+            "type": "manga",
+            "url": "/title/6jn49-yua-san-wa-kakko-kawaii",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798053619,
+            "content_rating": "safe",
+            "id": "8ypqy",
+            "latest_chapter": 5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/df/adf7e402403d7fd23c0ffb2972ec1e8b.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/df/adf7e402403d7fd23c0ffb2972ec1e8b@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/df/adf7e402403d7fd23c0ffb2972ec1e8b@100.webp"
+            },
+            "rank": 4467,
+            "rated_avg": 9.19,
+            "slug": "shinimodotta-ore-wa-seinaru-yuusha-o-yamete-harem-tsukutte-koshi-o-hekoheko-futteitai",
+            "status": "releasing",
+            "title": "I Want to Stop Being a Holy Hero Who Came Back from the Dead, Make a Harem, and Just Thrust My Hips",
+            "type": "manga",
+            "url": "/title/8ypqy-shinimodotta-ore-wa-seinaru-yuusha-o-yamete-harem-tsukutte-koshi-o-hekoheko-futteitai",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798116602,
+            "content_rating": "safe",
+            "id": "qv363",
+            "latest_chapter": 1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/0f/20f375045bf73dafbc9bf7d74b3ff197.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/0f/20f375045bf73dafbc9bf7d74b3ff197@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/0f/20f375045bf73dafbc9bf7d74b3ff197@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9.4,
+            "slug": "daigaku-de-ichiban-kawaii-senpai-o-tasuketara-nomitomodachi-ni-natta-hanashi",
+            "status": "releasing",
+            "title": "The Story of How I Helped the Cutest Senior at University and Became Drinking Buddies",
+            "type": "manga",
+            "url": "/title/qv363-daigaku-de-ichiban-kawaii-senpai-o-tasuketara-nomitomodachi-ni-natta-hanashi",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1797927909,
+            "content_rating": "safe",
+            "id": "molyv",
+            "latest_chapter": 13,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/c7/ac7c7325121135e046493d52a8ce22cc.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/c7/ac7c7325121135e046493d52a8ce22cc@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/c7/ac7c7325121135e046493d52a8ce22cc@100.webp"
+            },
+            "rank": 1278,
+            "rated_avg": 9.16,
+            "slug": "intai-shita-saikyou-ansatsusha-wa-henkyou-no-shima-de-shizuka-ni-kurashitai",
+            "status": "releasing",
+            "title": "The Retired Most Powerful Assassin Wants to Live Quietly on a Remote Island",
+            "type": "manga",
+            "url": "/title/molyv-intai-shita-saikyou-ansatsusha-wa-henkyou-no-shima-de-shizuka-ni-kurashitai",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798235402,
+            "content_rating": "safe",
+            "id": "w8z07",
+            "latest_chapter": 1.2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/e/a8/ea8a16136af157ce9418cab83451f57d.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/e/a8/ea8a16136af157ce9418cab83451f57d@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/e/a8/ea8a16136af157ce9418cab83451f57d@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 9.67,
+            "slug": "i-saved-the-older-heroines-from-their-doom-flags-in-a-depressing-game-but-now-theyve-all-gone-yandere",
+            "status": "releasing",
+            "title": "I Saved the Older Heroines from Their Doom Flags in a Depressing Game, but Now They've All Gone Yandere",
+            "type": "manga",
+            "url": "/title/w8z07-i-saved-the-older-heroines-from-their-doom-flags-in-a-depressing-game-but-now-theyve-all-gone-yandere",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798120801,
+            "content_rating": "suggestive",
+            "id": "6x4l4",
+            "latest_chapter": 1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/5f/65f29925f92f08ba7e5184325421c237.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/5f/65f29925f92f08ba7e5184325421c237@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/5f/65f29925f92f08ba7e5184325421c237@100.webp"
+            },
+            "rank": 0,
+            "rated_avg": 7.57,
+            "slug": "shiranai-sekai-de-rippa-na-dragon-toshite-ikimasu",
+            "status": "releasing",
+            "title": "Shiranai Sekai de Rippa na ♀ Dragon toshite Ikimasu!",
+            "type": "manga",
+            "url": "/title/6x4l4-shiranai-sekai-de-rippa-na-dragon-toshite-ikimasu",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798038001,
+            "content_rating": "suggestive",
+            "id": "lx243",
+            "latest_chapter": 21,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/60/d6061d6bef6e5f0de18b980dda2ce43d.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/60/d6061d6bef6e5f0de18b980dda2ce43d@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/60/d6061d6bef6e5f0de18b980dda2ce43d@100.webp"
+            },
+            "rank": 1747,
+            "rated_avg": 6.85,
+            "slug": "tsuihou-sareta-fuguushoku-irozukai-ga-sekai-wo-nurikaeru-made-bishoujo-darake-no-s-rank-party-de-saikyou-skill-no-hontou-no-tsukaikata-wo-shiri-musou-suru",
+            "status": "releasing",
+            "title": "How the Banished, Unpopular Profession \"Color Master\" Repainted the World",
+            "type": "manga",
+            "url": "/title/lx243-tsuihou-sareta-fuguushoku-irozukai-ga-sekai-wo-nurikaeru-made-bishoujo-darake-no-s-rank-party-de-saikyou-skill-no-hontou-no-tsukaikata-wo-shiri-musou-suru",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797894000,
+            "content_rating": "safe",
+            "id": "mj40p",
+            "latest_chapter": 60,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/f1/bf194202e3c33382e0cb59db82449776.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/f1/bf194202e3c33382e0cb59db82449776@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/f1/bf194202e3c33382e0cb59db82449776@100.webp"
+            },
+            "rank": 225,
+            "rated_avg": 9.6,
+            "slug": "ctrlaltresign",
+            "status": "releasing",
+            "title": "Job Switch Log",
+            "type": "manhwa",
+            "url": "/title/mj40p-ctrlaltresign",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798205706,
+            "content_rating": "safe",
+            "id": "qz97n",
+            "latest_chapter": 21,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/a2/ca2e709273d1956afd45ae71e03c3ee5.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/a2/ca2e709273d1956afd45ae71e03c3ee5@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/a2/ca2e709273d1956afd45ae71e03c3ee5@100.webp"
+            },
+            "rank": 2654,
+            "rated_avg": 8.26,
+            "slug": "ore-no-ichizu-o-jama-suru-aitsu",
+            "status": "releasing",
+            "title": "The Girl Who Gets in the Way of My One True Love",
+            "type": "manga",
+            "url": "/title/qz97n-ore-no-ichizu-o-jama-suru-aitsu",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798171210,
+            "content_rating": "safe",
+            "id": "j2zoy",
+            "latest_chapter": 15,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/88/c88913ede6c0790d8fb959c538a192c1.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/88/c88913ede6c0790d8fb959c538a192c1@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/88/c88913ede6c0790d8fb959c538a192c1@100.webp"
+            },
+            "rank": 3505,
+            "rated_avg": 9.58,
+            "slug": "the-ostrich-beastmans-wild-and-unrivaled-rampage-i-became-the-leader-of-the-stupidly-cute-strongest-race",
+            "status": "releasing",
+            "title": "The Ostrich Beastman's Wild and Unrivaled Rampage: I Became the Leader of the Stupidly Cute Strongest Race",
+            "type": "manga",
+            "url": "/title/j2zoy-the-ostrich-beastmans-wild-and-unrivaled-rampage-i-became-the-leader-of-the-stupidly-cute-strongest-race",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797897887,
+            "content_rating": "safe",
+            "id": "v8jwv",
+            "latest_chapter": 9,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/f7/cf77c3b4d5e188ad538d571773927188.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/f7/cf77c3b4d5e188ad538d571773927188@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/f7/cf77c3b4d5e188ad538d571773927188@100.webp"
+            },
+            "rank": 1986,
+            "rated_avg": 9.39,
+            "slug": "the-former-pastors-otherworldly-life",
+            "status": "releasing",
+            "title": "A Former Pastor's Guide to Surviving Another World",
+            "type": "manhwa",
+            "url": "/title/v8jwv-the-former-pastors-otherworldly-life",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798182910,
+            "content_rating": "suggestive",
+            "id": "lx35m",
+            "latest_chapter": 19,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/52/752221311aadd3e830fc14ac4bd03509.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/52/752221311aadd3e830fc14ac4bd03509@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/52/752221311aadd3e830fc14ac4bd03509@100.webp"
+            },
+            "rank": 1082,
+            "rated_avg": 9,
+            "slug": "anta-to-osananajimi-tte-dake-demo-iya-nanoni-zekkou-kara-hajimaru-s-kyuu-bishoujo-to-no-gakuen-nariagari-seikatsu",
+            "status": "releasing",
+            "title": "I Hate That We're Childhood Friends!: My Rise to the Top of School Life with an S-Rank Beauty Begins After a Falling Out",
+            "type": "manga",
+            "url": "/title/lx35m-anta-to-osananajimi-tte-dake-demo-iya-nanoni-zekkou-kara-hajimaru-s-kyuu-bishoujo-to-no-gakuen-nariagari-seikatsu",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798214705,
+            "content_rating": "safe",
+            "id": "vqov6",
+            "latest_chapter": 8.2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/a4/5a488e47d60713cbb8d55a3b9b660f79.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/a4/5a488e47d60713cbb8d55a3b9b660f79@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/a4/5a488e47d60713cbb8d55a3b9b660f79@100.webp"
+            },
+            "rank": 2272,
+            "rated_avg": 9.1,
+            "slug": "reincarnated-as-a-villainous-duke-to-be-condemned-by-my-daughter-even-though-i-stopped-acting-like-a-villain-my-daughter-is-becoming-the-ice-princess",
+            "status": "releasing",
+            "title": "The Villainous Duke Condemned by His Daughter \"Ice Lady\"",
+            "type": "manga",
+            "url": "/title/vqov6-reincarnated-as-a-villainous-duke-to-be-condemned-by-my-daughter-even-though-i-stopped-acting-like-a-villain-my-daughter-is-becoming-the-ice-princess",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798012801,
+            "content_rating": "safe",
+            "id": "418lo",
+            "latest_chapter": 251,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/1c/a1cabad5610b82b7b954556915b31072.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/1c/a1cabad5610b82b7b954556915b31072@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/1c/a1cabad5610b82b7b954556915b31072@100.webp"
+            },
+            "rank": 17,
+            "rated_avg": 6.6,
+            "slug": "infinite-evolution-starting-from-zero",
+            "status": "releasing",
+            "title": "Infinite Evolution Starting from Zero",
+            "type": "manhua",
+            "url": "/title/418lo-infinite-evolution-starting-from-zero",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797697814,
+            "content_rating": "safe",
+            "id": "yjvwx",
+            "latest_chapter": 42.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2@100.webp"
+            },
+            "rank": 42,
+            "rated_avg": 9.39,
+            "slug": "osoraku-kanojo-wa-ore-no-aniki-o-neratteru",
+            "status": "releasing",
+            "title": "She's Likely Aiming for My Older Brother",
+            "type": "manga",
+            "url": "/title/yjvwx-osoraku-kanojo-wa-ore-no-aniki-o-neratteru",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798243382,
+            "content_rating": "safe",
+            "id": "0m2x5",
+            "latest_chapter": 77,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27@100.webp"
+            },
+            "rank": 64,
+            "rated_avg": 9.15,
+            "slug": "the-villains-survival-route",
+            "status": "releasing",
+            "title": "The Villain's Survival Route",
+            "type": "manhwa",
+            "url": "/title/0m2x5-the-villains-survival-route",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798138801,
+            "content_rating": "safe",
+            "id": "pmq0q",
+            "latest_chapter": 37,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/3/4a/34a604d663cff315c08c3aceb889ca4a.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/3/4a/34a604d663cff315c08c3aceb889ca4a@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/3/4a/34a604d663cff315c08c3aceb889ca4a@100.webp"
+            },
+            "rank": 159,
+            "rated_avg": 9.8,
+            "slug": "you-become-dumb-if-you-like-someone",
+            "status": "releasing",
+            "title": "You Get Dumb When You're in Love",
+            "type": "manhwa",
+            "url": "/title/pmq0q-you-become-dumb-if-you-like-someone",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798239600,
+            "content_rating": "suggestive",
+            "id": "60v74",
+            "latest_chapter": 20,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/d5/ad57245a3caa4f88bf34efce00c6cbfd.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/d5/ad57245a3caa4f88bf34efce00c6cbfd@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/d5/ad57245a3caa4f88bf34efce00c6cbfd@100.webp"
+            },
+            "rank": 1876,
+            "rated_avg": 8.16,
+            "slug": "last-boss-toubatsugo-ni-hajimeru-nishuume-boukensha-life-hajimari-no-machi-de-wakeari-bishoujo-tachi-ga-mechakucha-natsuite-kimasu",
+            "status": "releasing",
+            "title": "Adventurer Life After Defeating the Final Boss: Beautiful Girls with Complicated Circumstances Become Extremely Attached to Me in the Starting Town",
+            "type": "manga",
+            "url": "/title/60v74-last-boss-toubatsugo-ni-hajimeru-nishuume-boukensha-life-hajimari-no-machi-de-wakeari-bishoujo-tachi-ga-mechakucha-natsuite-kimasu",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797606001,
+            "content_rating": "suggestive",
+            "id": "vqq1v",
+            "latest_chapter": 50,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/6d/a6d95df6e64260d0a04ab8907362ad12.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/6d/a6d95df6e64260d0a04ab8907362ad12@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/6d/a6d95df6e64260d0a04ab8907362ad12@100.webp"
+            },
+            "rank": 56,
+            "rated_avg": 8.9,
+            "slug": "living-together-with-the-queen-from-my-high-school-days-who-was-arrogant-surprisingly-isnt-that-uncomfortable",
+            "status": "releasing",
+            "title": "Living Together with the Queen from My High School Days Who was Arrogant, Surprisingly Isn't That Uncomfortable",
+            "type": "manga",
+            "url": "/title/vqq1v-living-together-with-the-queen-from-my-high-school-days-who-was-arrogant-surprisingly-isnt-that-uncomfortable",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798185307,
+            "content_rating": "safe",
+            "id": "pm6y4",
+            "latest_chapter": 25,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/e/e8/ee8890dc498a6b87b3148708bd0b522c.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/e/e8/ee8890dc498a6b87b3148708bd0b522c@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/e/e8/ee8890dc498a6b87b3148708bd0b522c@100.webp"
+            },
+            "rank": 1357,
+            "rated_avg": 9.61,
+            "slug": "tomodachi-nchi-no-nee-chan-ga-kowakute-ii-hito",
+            "status": "releasing",
+            "title": "My Friend's Sister Is Scary but Nice",
+            "type": "manga",
+            "url": "/title/pm6y4-tomodachi-nchi-no-nee-chan-ga-kowakute-ii-hito",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798131601,
+            "content_rating": "safe",
+            "id": "8232v",
+            "latest_chapter": 67,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/b3/fb3da27ae481fb72e374b91c7d7e1b90.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/b3/fb3da27ae481fb72e374b91c7d7e1b90@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/b3/fb3da27ae481fb72e374b91c7d7e1b90@100.webp"
+            },
+            "rank": 115,
+            "rated_avg": 9.36,
+            "slug": "the-patron-of-villains",
+            "status": "releasing",
+            "title": "The Patron of Villains",
+            "type": "manhwa",
+            "url": "/title/8232v-the-patron-of-villains",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798070668,
+            "content_rating": "safe",
+            "id": "km056",
+            "latest_chapter": 48,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/5/38/538329b4716f90f899cc3c7e95139e64.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/5/38/538329b4716f90f899cc3c7e95139e64@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/5/38/538329b4716f90f899cc3c7e95139e64@100.webp"
+            },
+            "rank": 96,
+            "rated_avg": 8.62,
+            "slug": "rebirth-monarch-of-the-dead",
+            "status": "releasing",
+            "title": "Rebirth: Monarch of the Dead",
+            "type": "manhua",
+            "url": "/title/km056-rebirth-monarch-of-the-dead",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798203601,
+            "content_rating": "safe",
+            "id": "1or4q",
+            "latest_chapter": 13.2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/8e/b8e622a02f315f843530d8766d76a0c6.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/8e/b8e622a02f315f843530d8766d76a0c6@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/8e/b8e622a02f315f843530d8766d76a0c6@100.webp"
+            },
+            "rank": 5035,
+            "rated_avg": 8,
+            "slug": "joban-de-bokorareru-kuzu-akuyaku-kizoku-ni-tensei-shita-ore-shinitakunakute-tsuyoku-nattara-shujinkou-ni-kiraremashita",
+            "status": "releasing",
+            "title": "I Was Reincarnated as a Scummy Villain Aristocrat Who Gets Defeated Early On",
+            "type": "manga",
+            "url": "/title/1or4q-joban-de-bokorareru-kuzu-akuyaku-kizoku-ni-tensei-shita-ore-shinitakunakute-tsuyoku-nattara-shujinkou-ni-kiraremashita",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798200001,
+            "content_rating": "suggestive",
+            "id": "wwvk6",
+            "latest_chapter": 26.1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/2/45/245c19222d76f227259957218367bcc9.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/2/45/245c19222d76f227259957218367bcc9@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/2/45/245c19222d76f227259957218367bcc9@100.webp"
+            },
+            "rank": 445,
+            "rated_avg": 9.08,
+            "slug": "meikyuu-kyousokyoku-eroge-sekainanoni-ero-socchinoke-de-hitasura-saikyou-wo-mezasu-mob-tenseisha",
+            "status": "releasing",
+            "title": "Maze Rave Adventurer: A Reincarnated Person Who Is In The World of Erotic Games But Does Not Do Anything Sexual And Just Aims to be The Strongest Adventurer",
+            "type": "manga",
+            "url": "/title/wwvk6-meikyuu-kyousokyoku-eroge-sekainanoni-ero-socchinoke-de-hitasura-saikyou-wo-mezasu-mob-tenseisha",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798124401,
+            "content_rating": "safe",
+            "id": "0xxk9",
+            "latest_chapter": 5.1,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/f9/ff9a628981a247fa7688b8e1d63c0c53.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/f9/ff9a628981a247fa7688b8e1d63c0c53@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/f9/ff9a628981a247fa7688b8e1d63c0c53@100.webp"
+            },
+            "rank": 4525,
+            "rated_avg": 9,
+            "slug": "binbou-kazoku-no-chounan-wa-yagate-maou-ni-nariagaru",
+            "status": "releasing",
+            "title": "The Eldest Son of a Poor Family's Rise as the Wizard King",
+            "type": "manga",
+            "url": "/title/0xxk9-binbou-kazoku-no-chounan-wa-yagate-maou-ni-nariagaru",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1797700212,
+            "content_rating": "safe",
+            "id": "pm59x",
+            "latest_chapter": 42,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/35/c35ee6d6417bca38601a174de5f84c93.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/35/c35ee6d6417bca38601a174de5f84c93@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/35/c35ee6d6417bca38601a174de5f84c93@100.webp"
+            },
+            "rank": 304,
+            "rated_avg": 9.5,
+            "slug": "youre-the-only-one-i-can-see",
+            "status": "releasing",
+            "title": "You're the Only One I Can See",
+            "type": "manhwa",
+            "url": "/title/pm59x-youre-the-only-one-i-can-see",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798275600,
+            "content_rating": "safe",
+            "id": "ro8ro",
+            "latest_chapter": 177,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18@100.webp"
+            },
+            "rank": 3,
+            "rated_avg": 7.64,
+            "slug": "all-class-awakening-god-slayer",
+            "status": "releasing",
+            "title": "All-Class Awakening: God Slayer",
+            "type": "manhua",
+            "url": "/title/ro8ro-all-class-awakening-god-slayer",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797638687,
+            "content_rating": "safe",
+            "id": "8lpxv",
+            "latest_chapter": 10,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/87/a8738b0b8a0cc6215ffd530a96699c36.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/87/a8738b0b8a0cc6215ffd530a96699c36@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/87/a8738b0b8a0cc6215ffd530a96699c36@100.webp"
+            },
+            "rank": 7555,
+            "rated_avg": 8.88,
+            "slug": "rise-of-the-living-forge",
+            "status": "releasing",
+            "title": "Rise of the Living Forge",
+            "type": "manhwa",
+            "url": "/title/8lpxv-rise-of-the-living-forge",
+            "year": 2026
+          }
+        ]
+      },
+      "status": 200,
+      "type": "application/octet-stream"
+    }
+  },
+  "at": "2026-12-26T11:58:01.724Z"
+}

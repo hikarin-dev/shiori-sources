@@ -1,0 +1,605 @@
+{
+  "items": [
+    {
+      "ref": "ro8ro",
+      "title": "All-Class Awakening: God Slayer",
+      "cover": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18@300.webp",
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "updated": 1798275600,
+      "original": "zh",
+      "counts": {
+        "chapters": 177
+      },
+      "stats": {
+        "score": 7.64,
+        "rank": 3
+      }
+    },
+    {
+      "ref": "oq534",
+      "title": "Copying Skills with Affinity!",
+      "cover": "https://s.mfcdn.nl/images/poster/6/b7/6b75bc3a0df62e21387ebbebf375362d@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1798070669,
+      "original": "ko",
+      "counts": {
+        "chapters": 19
+      },
+      "stats": {
+        "score": 9.2,
+        "rank": 722
+      }
+    },
+    {
+      "ref": "vqq1v",
+      "title": "Living Together with the Queen from My High School Days Who was Arrogant, Surprisingly Isn't That Uncomfortable",
+      "cover": "https://s.mfcdn.nl/images/poster/a/6d/a6d95df6e64260d0a04ab8907362ad12@300.webp",
+      "category": "manga",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "updated": 1797606001,
+      "original": "ja",
+      "counts": {
+        "chapters": 50
+      },
+      "stats": {
+        "score": 8.9,
+        "rank": 56
+      }
+    },
+    {
+      "ref": "pm666",
+      "title": "Haimiya Is Scary Cute",
+      "cover": "https://s.mfcdn.nl/images/poster/3/75/375174b4510e0f9f4b34ebbb3910b177@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "updated": 1798049641,
+      "original": "ja",
+      "counts": {
+        "chapters": 51
+      },
+      "stats": {
+        "score": 9.52,
+        "rank": 81
+      }
+    },
+    {
+      "ref": "7x8y6",
+      "title": "The Crazy Villain Regains His Sanity",
+      "cover": "https://s.mfcdn.nl/images/poster/c/53/c5377e603514fea482b91493bf9af252@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1797958802,
+      "original": "ko",
+      "counts": {
+        "chapters": 31
+      },
+      "stats": {
+        "score": 9.37,
+        "rank": 227
+      }
+    },
+    {
+      "ref": "rrq2p",
+      "title": "The Warrior's Ballad",
+      "cover": "https://s.mfcdn.nl/images/poster/f/ff/fff7fe27ea9f706e82341c4b001e2d26@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1797714001,
+      "original": "ko",
+      "counts": {
+        "chapters": 24
+      },
+      "stats": {
+        "score": 9.49,
+        "rank": 388
+      }
+    },
+    {
+      "ref": "n95wn",
+      "title": "My Girlfriend Returned as a Dragon",
+      "cover": "https://s.mfcdn.nl/images/poster/1/c8/1c84ab3cfb58b4a7732e412110284aa2@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1797465862,
+      "original": "ko",
+      "counts": {
+        "chapters": 18
+      },
+      "stats": {
+        "score": 9.41,
+        "rank": 641
+      }
+    },
+    {
+      "ref": "j20vy",
+      "title": "The Wandering Knight's Survival Manual",
+      "cover": "https://s.mfcdn.nl/images/poster/7/20/7200ef274913c2dfc54ba0c24c45f243@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2025
+      },
+      "updated": 1798070596,
+      "original": "ko",
+      "counts": {
+        "chapters": 73
+      },
+      "stats": {
+        "score": 8.94,
+        "rank": 39
+      }
+    },
+    {
+      "ref": "yjvwx",
+      "title": "She's Likely Aiming for My Older Brother",
+      "cover": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "updated": 1797697814,
+      "original": "ja",
+      "counts": {
+        "chapters": 42
+      },
+      "stats": {
+        "score": 9.39,
+        "rank": 42
+      }
+    },
+    {
+      "ref": "8232v",
+      "title": "The Patron of Villains",
+      "cover": "https://s.mfcdn.nl/images/poster/f/b3/fb3da27ae481fb72e374b91c7d7e1b90@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "updated": 1798131601,
+      "original": "ko",
+      "counts": {
+        "chapters": 67
+      },
+      "stats": {
+        "score": 9.36,
+        "rank": 115
+      }
+    },
+    {
+      "ref": "6xo79",
+      "title": "The Discarded Former Knight Commander Is Taken in by a Single Mother",
+      "cover": "https://s.mfcdn.nl/images/poster/2/ce/2cefacbf4db6d714a9ac03053bc5928e@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1796931617,
+      "original": "ja",
+      "counts": {
+        "chapters": 9
+      },
+      "stats": {
+        "score": 8.73,
+        "rank": 1077
+      }
+    },
+    {
+      "ref": "3xkqy",
+      "title": "I Married the Dragon I Killed",
+      "cover": "https://s.mfcdn.nl/images/poster/4/c9/4c9376245c95c71180729b529698e386@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1798070667,
+      "original": "ko",
+      "counts": {
+        "chapters": 29
+      },
+      "stats": {
+        "score": 9.47,
+        "rank": 268
+      }
+    },
+    {
+      "ref": "kxozr",
+      "title": "God-Tier Assassin: I Am the Shadow",
+      "cover": "https://s.mfcdn.nl/images/poster/f/0a/f0ac4b1091307c5a1f12dddf0fffb31a@300.webp",
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "updated": 1798002001,
+      "original": "zh",
+      "counts": {
+        "chapters": 165
+      },
+      "stats": {
+        "score": 7.77,
+        "rank": 24
+      }
+    },
+    {
+      "ref": "qq38v",
+      "title": "30 Years Since the Prologue",
+      "cover": "https://s.mfcdn.nl/images/poster/1/e6/1e6beda70f1476e41bbc97bd1d468ac3@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1798070667,
+      "original": "ko",
+      "counts": {
+        "chapters": 30
+      },
+      "stats": {
+        "score": 9.15,
+        "rank": 310
+      }
+    },
+    {
+      "ref": "km056",
+      "title": "Rebirth: Monarch of the Dead",
+      "cover": "https://s.mfcdn.nl/images/poster/5/38/538329b4716f90f899cc3c7e95139e64@300.webp",
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1798070668,
+      "original": "zh",
+      "counts": {
+        "chapters": 48
+      },
+      "stats": {
+        "score": 8.62,
+        "rank": 96
+      }
+    },
+    {
+      "ref": "30xr8",
+      "title": "Barbarian's Adventure in a Fantasy World",
+      "cover": "https://s.mfcdn.nl/images/poster/9/dd/9dd5c675614a61998e0bc882813d47e5@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "updated": 1798124401,
+      "original": "ko",
+      "counts": {
+        "chapters": 79
+      },
+      "stats": {
+        "score": 9.13,
+        "rank": 150
+      }
+    },
+    {
+      "ref": "pmq0q",
+      "title": "You Get Dumb When You're in Love",
+      "cover": "https://s.mfcdn.nl/images/poster/3/4a/34a604d663cff315c08c3aceb889ca4a@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1798138801,
+      "original": "ko",
+      "counts": {
+        "chapters": 37
+      },
+      "stats": {
+        "score": 9.8,
+        "rank": 159
+      }
+    },
+    {
+      "ref": "ro01n",
+      "title": "The Glutton: Devourer of Kings",
+      "cover": "https://s.mfcdn.nl/images/poster/d/7f/d7fc540262c3dd5d5e8986a6b5c53aea@300.webp",
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "updated": 1796515387,
+      "original": "zh",
+      "counts": {
+        "chapters": 59
+      },
+      "stats": {
+        "score": 9.42,
+        "rank": 161
+      }
+    },
+    {
+      "ref": "mj5qp",
+      "title": "The Shepherd Wizard",
+      "cover": "https://s.mfcdn.nl/images/poster/c/4a/c4aa03bede93faea8ac6abe05e28f187@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1798070599,
+      "original": "ko",
+      "counts": {
+        "chapters": 48
+      },
+      "stats": {
+        "score": 9.49,
+        "rank": 181
+      }
+    },
+    {
+      "ref": "9yq2x",
+      "title": "Shadow Slave",
+      "cover": "https://s.mfcdn.nl/images/poster/4/a4/4a4cb3b0b1ee6d036a201e5e360f1958@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1795608003,
+      "original": "ko",
+      "counts": {
+        "chapters": 18
+      },
+      "stats": {
+        "score": 9.51,
+        "rank": 1058
+      }
+    },
+    {
+      "ref": "n958k",
+      "title": "I Came From the Abyss",
+      "cover": "https://s.mfcdn.nl/images/poster/8/28/8281782b259feb057d5e95d9cca08f5c@300.webp",
+      "category": "manhua",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1798070669,
+      "original": "zh",
+      "counts": {
+        "chapters": 36
+      },
+      "stats": {
+        "score": 9.11,
+        "rank": 465
+      }
+    },
+    {
+      "ref": "kx62v",
+      "title": "I Died Protecting My Comrades and Was Reborn Twenty Years Later in the Same World… But This Is My Second Reincarnation?",
+      "cover": "https://s.mfcdn.nl/images/poster/1/c4/1c433b8bd6d836a4ec9ce36d1a2d4482@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1797105323,
+      "original": "ja",
+      "counts": {
+        "chapters": 15
+      },
+      "stats": {
+        "score": 7.17,
+        "rank": 502
+      }
+    },
+    {
+      "ref": "304l2",
+      "title": "Became the Lout First Prince",
+      "cover": "https://s.mfcdn.nl/images/poster/6/70/670ea75d5984c9c896b4f1212039e979@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1797984197,
+      "original": "ko",
+      "counts": {
+        "chapters": 67
+      },
+      "stats": {
+        "score": 9.35,
+        "rank": 162
+      }
+    },
+    {
+      "ref": "0m2x5",
+      "title": "The Villain's Survival Route",
+      "cover": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "updated": 1798243382,
+      "original": "ko",
+      "counts": {
+        "chapters": 77
+      },
+      "stats": {
+        "score": 9.15,
+        "rank": 64
+      }
+    },
+    {
+      "ref": "jl502",
+      "title": "The Regressor and the Saintess",
+      "cover": "https://s.mfcdn.nl/images/poster/a/44/a44b09ca537f89d71cb200b87f59ea7a@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1797984267,
+      "original": "ko",
+      "counts": {
+        "chapters": 31
+      },
+      "stats": {
+        "score": 9.19,
+        "rank": 678
+      }
+    },
+    {
+      "ref": "20jx4",
+      "title": "The Demon King Overrun by Heroes",
+      "cover": "https://s.mfcdn.nl/images/poster/a/9d/a9d9f07c689cf0bd152525b9b560d973@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "updated": 1797537320,
+      "original": "ko",
+      "counts": {
+        "chapters": 61
+      },
+      "stats": {
+        "score": 9.32,
+        "rank": 186
+      }
+    },
+    {
+      "ref": "2x89q",
+      "title": "The Hero Cannot Rest",
+      "cover": "https://s.mfcdn.nl/images/poster/b/bb/bbbf0bbe897fdcc9492aa1a099119153@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1798070669,
+      "original": "ko",
+      "counts": {
+        "chapters": 21
+      },
+      "stats": {
+        "score": 8.7,
+        "rank": 1166
+      }
+    },
+    {
+      "ref": "v8jwv",
+      "title": "A Former Pastor's Guide to Surviving Another World",
+      "cover": "https://s.mfcdn.nl/images/poster/c/f7/cf77c3b4d5e188ad538d571773927188@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1797897887,
+      "original": "ko",
+      "counts": {
+        "chapters": 9
+      },
+      "stats": {
+        "score": 9.39,
+        "rank": 1986
+      }
+    },
+    {
+      "ref": "4xlxo",
+      "title": "Until No Demon Remains",
+      "cover": "https://s.mfcdn.nl/images/poster/f/f0/ff016f4cb05b73d6aa0a34b163519634@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1798070667,
+      "original": "ko",
+      "counts": {
+        "chapters": 28
+      },
+      "stats": {
+        "score": 9.62,
+        "rank": 534
+      }
+    },
+    {
+      "ref": "n9m1l",
+      "title": "Got a Gallery in the Wild",
+      "cover": "https://s.mfcdn.nl/images/poster/1/58/158beb25c12f389db5f48ec6ff0d2b0f@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1797213602,
+      "original": "ko",
+      "counts": {
+        "chapters": 18
+      },
+      "stats": {
+        "score": 9.34,
+        "rank": 1136
+      }
+    }
+  ],
+  "next": null
+}

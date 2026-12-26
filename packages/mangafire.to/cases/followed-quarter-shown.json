@@ -1,0 +1,19 @@
+{
+  "call": "list",
+  "args": [
+    "followed-quarter",
+    null,
+    {
+      "filters": {
+        "rating": [
+          "safe",
+          "suggestive"
+        ]
+      }
+    }
+  ],
+  "asks": [
+    "page-site-get-48d222ee"
+  ],
+  "gives": "followed-quarter-shown.answer.json"
+}

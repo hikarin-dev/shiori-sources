@@ -10,8 +10,10 @@
       "years": {
         "start": 2025
       },
+      "updated": 1798275600,
+      "original": "zh",
       "counts": {
-        "chapters": 176
+        "chapters": 177
       },
       "stats": {
         "score": 7.64,
@@ -28,6 +30,8 @@
       "years": {
         "start": 2025
       },
+      "updated": 1798049641,
+      "original": "ja",
       "counts": {
         "chapters": 51
       },
@@ -46,12 +50,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1798002001,
+      "original": "zh",
       "counts": {
         "chapters": 165
       },
       "stats": {
-        "score": 7.78,
-        "rank": 20
+        "score": 7.77,
+        "rank": 24
       }
     },
     {
@@ -64,12 +70,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1797697814,
+      "original": "ja",
       "counts": {
         "chapters": 42
       },
       "stats": {
         "score": 9.39,
-        "rank": 45
+        "rank": 42
       }
     },
     {
@@ -82,12 +90,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1798070667,
+      "original": "ko",
       "counts": {
         "chapters": 29
       },
       "stats": {
-        "score": 9.46,
-        "rank": 269
+        "score": 9.47,
+        "rank": 268
       }
     },
     {
@@ -100,12 +110,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1798131601,
+      "original": "ko",
       "counts": {
         "chapters": 67
       },
       "stats": {
         "score": 9.36,
-        "rank": 123
+        "rank": 115
       }
     },
     {
@@ -118,12 +130,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1795608003,
+      "original": "ko",
       "counts": {
         "chapters": 18
       },
       "stats": {
         "score": 9.51,
-        "rank": 1023
+        "rank": 1058
       }
     },
     {
@@ -136,6 +150,8 @@
       "years": {
         "start": 2025
       },
+      "updated": 1798124401,
+      "original": "ko",
       "counts": {
         "chapters": 79
       },
@@ -154,12 +170,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1798070667,
+      "original": "ko",
       "counts": {
         "chapters": 30
       },
       "stats": {
         "score": 9.15,
-        "rank": 323
+        "rank": 310
       }
     },
     {
@@ -172,12 +190,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1797714001,
+      "original": "ko",
       "counts": {
         "chapters": 24
       },
       "stats": {
         "score": 9.49,
-        "rank": 389
+        "rank": 388
       }
     },
     {
@@ -190,6 +210,8 @@
       "years": {
         "start": 2025
       },
+      "updated": 1798012801,
+      "original": "zh",
       "counts": {
         "chapters": 140
       },
@@ -208,12 +230,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1797606001,
+      "original": "ja",
       "counts": {
         "chapters": 50
       },
       "stats": {
         "score": 8.9,
-        "rank": 59
+        "rank": 56
       }
     },
     {
@@ -226,12 +250,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1796515387,
+      "original": "zh",
       "counts": {
         "chapters": 59
       },
       "stats": {
-        "score": 9.41,
-        "rank": 153
+        "score": 9.42,
+        "rank": 161
       }
     },
     {
@@ -244,12 +270,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1798070596,
+      "original": "ko",
       "counts": {
         "chapters": 73
       },
       "stats": {
-        "score": 8.93,
-        "rank": 42
+        "score": 8.94,
+        "rank": 39
       }
     },
     {
@@ -262,12 +290,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1797793201,
+      "original": "zh",
       "counts": {
         "chapters": 143
       },
       "stats": {
         "score": 6.33,
-        "rank": 106
+        "rank": 116
       }
     },
     {
@@ -280,12 +310,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1797984197,
+      "original": "ko",
       "counts": {
         "chapters": 67
       },
       "stats": {
         "score": 9.35,
-        "rank": 164
+        "rank": 162
       }
     },
     {
@@ -298,12 +330,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1798232401,
+      "original": "zh",
       "counts": {
-        "chapters": 179
+        "chapters": 180
       },
       "stats": {
         "score": 6.88,
-        "rank": 192
+        "rank": 196
       }
     },
     {
@@ -316,30 +350,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1798070668,
+      "original": "zh",
       "counts": {
         "chapters": 48
       },
       "stats": {
         "score": 8.62,
-        "rank": 97
-      }
-    },
-    {
-      "ref": "mj46z",
-      "title": "Fog Land",
-      "cover": "https://s.mfcdn.nl/images/poster/5/8b/58ba4e7ffba2c002102739f082e76d3c@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2025
-      },
-      "counts": {
-        "chapters": 69
-      },
-      "stats": {
-        "score": 9.63,
-        "rank": 252
+        "rank": 96
       }
     },
     {
@@ -352,12 +370,34 @@
       "years": {
         "start": 2025
       },
+      "updated": 1798243382,
+      "original": "ko",
       "counts": {
-        "chapters": 76
+        "chapters": 77
       },
       "stats": {
-        "score": 9.14,
-        "rank": 65
+        "score": 9.15,
+        "rank": 64
+      }
+    },
+    {
+      "ref": "mj46z",
+      "title": "Fog Land",
+      "cover": "https://s.mfcdn.nl/images/poster/5/8b/58ba4e7ffba2c002102739f082e76d3c@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "updated": 1797768000,
+      "original": "ko",
+      "counts": {
+        "chapters": 69
+      },
+      "stats": {
+        "score": 9.63,
+        "rank": 257
       }
     },
     {
@@ -370,12 +410,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1798070669,
+      "original": "ko",
       "counts": {
         "chapters": 19
       },
       "stats": {
-        "score": 9.19,
-        "rank": 742
+        "score": 9.2,
+        "rank": 722
       }
     },
     {
@@ -388,12 +430,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1796124155,
+      "original": "ko",
       "counts": {
         "chapters": 35
       },
       "stats": {
         "score": 9.75,
-        "rank": 759
+        "rank": 778
       }
     },
     {
@@ -406,12 +450,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1797700212,
+      "original": "ko",
       "counts": {
         "chapters": 42
       },
       "stats": {
-        "score": 9.51,
-        "rank": 308
+        "score": 9.5,
+        "rank": 304
       }
     },
     {
@@ -424,12 +470,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1798070599,
+      "original": "ko",
       "counts": {
         "chapters": 48
       },
       "stats": {
-        "score": 9.48,
-        "rank": 178
+        "score": 9.49,
+        "rank": 181
       }
     },
     {
@@ -442,30 +490,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1797537320,
+      "original": "ko",
       "counts": {
         "chapters": 61
       },
       "stats": {
         "score": 9.32,
-        "rank": 187
-      }
-    },
-    {
-      "ref": "4xlxo",
-      "title": "Until No Demon Remains",
-      "cover": "https://s.mfcdn.nl/images/poster/f/f0/ff016f4cb05b73d6aa0a34b163519634@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2026
-      },
-      "counts": {
-        "chapters": 28
-      },
-      "stats": {
-        "score": 9.62,
-        "rank": 533
+        "rank": 186
       }
     },
     {
@@ -478,12 +510,34 @@
       "years": {
         "start": 2026
       },
+      "updated": 1798138801,
+      "original": "ko",
       "counts": {
         "chapters": 37
       },
       "stats": {
-        "score": 9.79,
-        "rank": 160
+        "score": 9.8,
+        "rank": 159
+      }
+    },
+    {
+      "ref": "4xlxo",
+      "title": "Until No Demon Remains",
+      "cover": "https://s.mfcdn.nl/images/poster/f/f0/ff016f4cb05b73d6aa0a34b163519634@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
+      "status": "ongoing",
+      "years": {
+        "start": 2026
+      },
+      "updated": 1798070667,
+      "original": "ko",
+      "counts": {
+        "chapters": 28
+      },
+      "stats": {
+        "score": 9.62,
+        "rank": 534
       }
     },
     {
@@ -496,12 +550,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1797951601,
+      "original": "ko",
       "counts": {
         "chapters": 102
       },
       "stats": {
         "score": 8.6,
-        "rank": 35
+        "rank": 33
       }
     },
     {
@@ -514,12 +570,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1798070602,
+      "original": "ko",
       "counts": {
         "chapters": 40
       },
       "stats": {
-        "score": 9.35,
-        "rank": 335
+        "score": 9.36,
+        "rank": 327
       }
     },
     {
@@ -532,12 +590,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1795964402,
+      "original": "ko",
       "counts": {
         "chapters": 77
       },
       "stats": {
-        "score": 8.22,
-        "rank": 368
+        "score": 8.24,
+        "rank": 366
       }
     }
   ],

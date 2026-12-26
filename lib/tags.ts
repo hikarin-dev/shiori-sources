@@ -66,7 +66,7 @@ const STATUS_WORDS: Record<string, Status> = {
   'tamat': 'completed', 'selesai': 'completed', 'finalizado': 'completed', 'completado': 'completed',
   'completo': 'completed', 'concluído': 'completed', 'terminé': 'completed', 'terminado': 'completed',
   'завершён': 'completed', 'завершен': 'completed', 'окончен': 'completed', 'hoàn thành': 'completed',
-  'hiatus': 'hiatus', 'on hold': 'hiatus', 'paused': 'hiatus', '休載': 'hiatus', '休载': 'hiatus', '휴재': 'hiatus',
+  'hiatus': 'hiatus', 'on hiatus': 'hiatus', 'on hold': 'hiatus', 'paused': 'hiatus', '休載': 'hiatus', '休载': 'hiatus', '휴재': 'hiatus',
   'en pausa': 'hiatus', 'hiato': 'hiatus', 'en pause': 'hiatus', 'заморожен': 'hiatus',
   'cancelled': 'cancelled', 'canceled': 'cancelled', 'discontinued': 'cancelled', 'dropped': 'cancelled',
   'abandoned': 'cancelled', '打ち切り': 'cancelled', '중단': 'cancelled', 'cancelado': 'cancelled',

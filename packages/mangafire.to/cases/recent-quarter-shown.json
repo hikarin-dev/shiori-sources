@@ -1,0 +1,19 @@
+{
+  "call": "list",
+  "args": [
+    "recent-quarter",
+    null,
+    {
+      "filters": {
+        "rating": [
+          "safe",
+          "suggestive"
+        ]
+      }
+    }
+  ],
+  "asks": [
+    "page-site-get-1c4a3532"
+  ],
+  "gives": "recent-quarter-shown.answer.json"
+}

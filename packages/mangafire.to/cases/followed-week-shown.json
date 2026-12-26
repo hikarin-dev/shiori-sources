@@ -1,0 +1,19 @@
+{
+  "call": "list",
+  "args": [
+    "followed-week",
+    null,
+    {
+      "filters": {
+        "rating": [
+          "safe",
+          "suggestive"
+        ]
+      }
+    }
+  ],
+  "asks": [
+    "page-site-get-837926b7"
+  ],
+  "gives": "followed-week-shown.answer.json"
+}

@@ -13,7 +13,7 @@ import {
 } from './host.ts';
 import { DECLARABLE } from '../lib/words.ts';
 import { siteReplaces } from './lint.ts';
-import { choicesFault, chosenParts, fieldsFault, frontUnproven, kindsFault, kindUnsaid, languagesFault, layoutFault, listingsFault, ordersFault, partsOf, readerFault, realOf, singleFault, tagsFault, uncounted, unproven, why, wordsFault, type OfferedMore } from './offered.ts';
+import { choicesFault, chosenParts, fieldsFault, frontUnproven, kindsFault, kindUnsaid, languagesFault, layoutFault, leftInFault, listingsFault, ordersFault, partsOf, readerFault, realOf, singleFault, tagsFault, uncounted, unproven, why, wordsFault, type OfferedMore } from './offered.ts';
 import { joined, misfit, sameOfAll, untold } from './fits.ts';
 import { needsSignIn, type Package } from './store.ts';
 import type { Asked, Case, Loaded, Output, PageCase, PageSeen, PictureSeen, Ran } from './replay/shapes.ts';
@@ -232,7 +232,7 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
   };
 
   // What an item says that Browse shows on a card, and no card says.
-  const ON_CARDS = ['tags', 'people', 'category', 'language', 'counts.pages', 'counts.chapters'];
+  const ON_CARDS = ['tags', 'people', 'category', 'language', 'original', 'updated', 'counts.pages', 'counts.chapters'];
   const saidBy = (...calls: string[]) => new Set(of(...calls).flatMap(({ c, r }) => (c.call === 'item' ? [r.value] : c.call === 'detailsOf' ? r.value as Json[] : (r.value as { items: Json[] }).items)).flatMap((one) => [...givenBy(one as unknown as Item)]));
   const bareCards = () => { const cards = saidBy('list', 'search', 'detailsOf'), own = saidBy('item'); return ON_CARDS.filter((name) => own.has(name) && !cards.has(name)); };
   // A point marked not applicable that the package itself shows the site has: what says so.
@@ -379,7 +379,7 @@ export function verdicts(e: Evidence): Record<string, Verdict> {
       const spans = (f: { options?: (string | { id: string })[] }) => (f.options ?? []).map((o) => (typeof o === 'string' ? o : o.id)).filter((id) => SPANS.test(id));
       const window = manifest.filters?.find((f) => spans(f).length > 1);
       if (window) return failed(`the filter "${window.id}" is a window of time (${spans(window).join(', ')}): each is a list of its own, and an order of the search where that takes it`);
-      const fault = optionsFault(e.offered, manifest) ?? languagesFault(manifest) ?? choicesFault(e.offered, manifest) ?? uncounted(items, e.offered, manifest) ?? wordsFault(e.offered, manifest);
+      const fault = optionsFault(e.offered, manifest) ?? languagesFault(manifest) ?? choicesFault(e.offered, manifest) ?? uncounted(items, e.offered, manifest) ?? leftInFault(items, manifest) ?? wordsFault(e.offered, manifest);
       if (fault) return failed(fault);
       // What each filter answers is what was asked for, and is something: an empty answer shows nothing of a filter.
       // (What a card leaves out, the title opened or its details say.)

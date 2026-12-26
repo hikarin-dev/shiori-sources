@@ -72,6 +72,8 @@ export async function look(job: Job, session: Session, Window: typeof BrowserWin
     win.webContents.setWindowOpenHandler(() => ({ action: 'deny' }));
     const back = c.press?.length ? await cookiesOf(session, c.address) : null;
     const run = <T>(code: string) => win.webContents.executeJavaScriptInIsolatedWorld(WORLD, [{ code }]) as Promise<T>;
+    // (A service worker a visit before this one left may answer in the site's place, with an "offline" page.)
+    await session.clearStorageData({ origin: new URL(c.address).origin, storages: ['serviceworkers'] });
     try {
       await Promise.race([win.loadURL(c.address).catch(() => {}), wait(LONGEST)]);
       // (A hidden window's first picture is of its last paint, which may be older than the page is now: it has the page painted

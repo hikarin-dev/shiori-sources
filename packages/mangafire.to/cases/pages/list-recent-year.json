@@ -1,6 +1,14 @@
 {
   "address": "https://mangafire.to/",
   "list": "recent-year",
+  "how": {
+    "filters": {
+      "rating": [
+        "safe",
+        "suggestive"
+      ]
+    }
+  },
   "press": [
     "Timeframe: Today",
     "Last year"

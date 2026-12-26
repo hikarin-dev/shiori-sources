@@ -25,6 +25,7 @@
     "Tag links": "tags",
     "Genres (include)": "tags",
     "Genres (exclude)": "tags",
+    "Tags, typed, to leave out": "exclude",
     "Themes (include)": "tags",
     "Themes (exclude)": "tags",
     "Demographics (include)": "tags",
@@ -83,18 +84,18 @@
     }
   },
   "lists": {
-    "recent-day": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order",
-    "recent-week": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order",
-    "recent-month": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order",
-    "followed-day": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order",
-    "followed-week": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order",
-    "followed-month": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order",
-    "recent-quarter": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order",
-    "followed-quarter": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order",
-    "recent-halfyear": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order",
-    "followed-halfyear": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order",
-    "recent-year": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order",
-    "followed-year": "a ranking of the front page, of one part, that takes no word and no filter: the search has no such order"
+    "recent-day": "a ranking of the front page, of one part, that takes a rating and a type but no word: the search has no such order",
+    "recent-week": "a ranking of the front page, of one part, that takes a rating and a type but no word: the search has no such order",
+    "recent-month": "a ranking of the front page, of one part, that takes a rating and a type but no word: the search has no such order",
+    "followed-day": "a ranking of the front page, of one part, that takes a rating and a type but no word: the search has no such order",
+    "followed-week": "a ranking of the front page, of one part, that takes a rating and a type but no word: the search has no such order",
+    "followed-month": "a ranking of the front page, of one part, that takes a rating and a type but no word: the search has no such order",
+    "recent-quarter": "a ranking of the front page, of one part, that takes a rating and a type but no word: the search has no such order",
+    "followed-quarter": "a ranking of the front page, of one part, that takes a rating and a type but no word: the search has no such order",
+    "recent-halfyear": "a ranking of the front page, of one part, that takes a rating and a type but no word: the search has no such order",
+    "followed-halfyear": "a ranking of the front page, of one part, that takes a rating and a type but no word: the search has no such order",
+    "recent-year": "a ranking of the front page, of one part, that takes a rating and a type but no word: the search has no such order",
+    "followed-year": "a ranking of the front page, of one part, that takes a rating and a type but no word: the search has no such order"
   },
   "listings": {
     "Front page: Most Recent Popular, Today": "recent-day",
@@ -141,7 +142,6 @@
     "A volume": "reader-volume"
   },
   "fields": {
-    "original": "a title says its type (manga, manhwa, manhua) and the languages of its chapters, never the one it was made in",
     "related": "\"You may also like\" is a request of its own for each title opened (/titles/{hid}/recommendations), and the library doesn't show titles like another",
     "stats.views": "its counts by views order its lists, and no answer says one",
     "schedule": "no answer and no page says a weekday",
@@ -172,5 +172,9 @@
       "count": 7,
       "at": "https://mangafire.to/browse"
     }
+  },
+  "tags": {
+    "count": 476,
+    "at": "https://mangafire.to/api/v2/tags?type=tag"
   }
 }

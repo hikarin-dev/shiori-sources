@@ -7,7 +7,11 @@
       "params": {
         "type": "follows",
         "days": 30,
-        "limit": 30
+        "limit": 30,
+        "content_ratings": [
+          "safe",
+          "suggestive"
+        ]
       }
     }
   },
@@ -26,7 +30,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/a/6d/a6d95df6e64260d0a04ab8907362ad12@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/a/6d/a6d95df6e64260d0a04ab8907362ad12@100.webp"
             },
-            "rank": 63,
+            "rank": 56,
             "rated_avg": 8.9,
             "slug": "living-together-with-the-queen-from-my-high-school-days-who-was-arrogant-surprisingly-isnt-that-uncomfortable",
             "status": "releasing",
@@ -45,8 +49,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/2/ce/2cefacbf4db6d714a9ac03053bc5928e@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/2/ce/2cefacbf4db6d714a9ac03053bc5928e@100.webp"
             },
-            "rank": 1050,
-            "rated_avg": 8.71,
+            "rank": 1077,
+            "rated_avg": 8.73,
             "slug": "the-discarded-former-knight-commander-is-taken-in-by-a-single-mother",
             "status": "releasing",
             "title": "The Discarded Former Knight Commander Is Taken in by a Single Mother",
@@ -64,8 +68,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/1/c4/1c433b8bd6d836a4ec9ce36d1a2d4482@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/1/c4/1c433b8bd6d836a4ec9ce36d1a2d4482@100.webp"
             },
-            "rank": 521,
-            "rated_avg": 7.13,
+            "rank": 502,
+            "rated_avg": 7.17,
             "slug": "nakama-o-mamotte-shindara-nijuunen-go-no-onaji-sekai-ni-umarekawatta-ken-demo-ore-tensei-nikaime-nandakedo",
             "status": "releasing",
             "title": "I Died Protecting My Comrades and Was Reborn Twenty Years Later in the Same World… But This Is My Second Reincarnation?",
@@ -83,8 +87,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/c/f7/cf77c3b4d5e188ad538d571773927188@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/c/f7/cf77c3b4d5e188ad538d571773927188@100.webp"
             },
-            "rank": 2290,
-            "rated_avg": 9.37,
+            "rank": 1986,
+            "rated_avg": 9.39,
             "slug": "the-former-pastors-otherworldly-life",
             "status": "releasing",
             "title": "A Former Pastor's Guide to Surviving Another World",
@@ -93,10 +97,10 @@
             "year": 2026
           },
           {
-            "chapter_updated_at": 1797634800,
+            "chapter_updated_at": 1798275600,
             "content_rating": "safe",
             "id": "ro8ro",
-            "latest_chapter": 176,
+            "latest_chapter": 177,
             "poster": {
               "large": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18.webp",
               "medium": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18@300.webp",
@@ -121,7 +125,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2@100.webp"
             },
-            "rank": 48,
+            "rank": 42,
             "rated_avg": 9.39,
             "slug": "osoraku-kanojo-wa-ore-no-aniki-o-neratteru",
             "status": "releasing",
@@ -140,33 +144,14 @@
               "medium": "https://s.mfcdn.nl/images/poster/7/20/7200ef274913c2dfc54ba0c24c45f243@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/7/20/7200ef274913c2dfc54ba0c24c45f243@100.webp"
             },
-            "rank": 45,
-            "rated_avg": 8.93,
+            "rank": 39,
+            "rated_avg": 8.94,
             "slug": "how-to-survive-as-a-wandering-knight",
             "status": "finished",
             "title": "The Wandering Knight's Survival Manual",
             "type": "manhwa",
             "url": "/title/j20vy-how-to-survive-as-a-wandering-knight",
             "year": 2025
-          },
-          {
-            "chapter_updated_at": 1797958802,
-            "content_rating": "safe",
-            "id": "7x8y6",
-            "latest_chapter": 31,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/c/53/c5377e603514fea482b91493bf9af252.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/c/53/c5377e603514fea482b91493bf9af252@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/c/53/c5377e603514fea482b91493bf9af252@100.webp"
-            },
-            "rank": 223,
-            "rated_avg": 9.4,
-            "slug": "the-crazy-villain-regains-his-sanity",
-            "status": "releasing",
-            "title": "The Crazy Villain Regains His Sanity",
-            "type": "manhwa",
-            "url": "/title/7x8y6-the-crazy-villain-regains-his-sanity",
-            "year": 2026
           },
           {
             "chapter_updated_at": 1798070668,
@@ -178,8 +163,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/5/38/538329b4716f90f899cc3c7e95139e64@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/5/38/538329b4716f90f899cc3c7e95139e64@100.webp"
             },
-            "rank": 103,
-            "rated_avg": 8.61,
+            "rank": 96,
+            "rated_avg": 8.62,
             "slug": "rebirth-monarch-of-the-dead",
             "status": "releasing",
             "title": "Rebirth: Monarch of the Dead",
@@ -197,8 +182,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/a/1c/a1cabad5610b82b7b954556915b31072@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/a/1c/a1cabad5610b82b7b954556915b31072@100.webp"
             },
-            "rank": 27,
-            "rated_avg": 6.62,
+            "rank": 17,
+            "rated_avg": 6.6,
             "slug": "infinite-evolution-starting-from-zero",
             "status": "releasing",
             "title": "Infinite Evolution Starting from Zero",
@@ -207,174 +192,22 @@
             "year": 2025
           },
           {
-            "chapter_updated_at": 1795910635,
+            "chapter_updated_at": 1797958802,
             "content_rating": "safe",
-            "id": "ln78z",
-            "latest_chapter": 2,
+            "id": "7x8y6",
+            "latest_chapter": 31,
             "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/4/69/4697d379c46ed65d3e9ab707561f775a.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/4/69/4697d379c46ed65d3e9ab707561f775a@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/4/69/4697d379c46ed65d3e9ab707561f775a@100.webp"
+              "large": "https://s.mfcdn.nl/images/poster/c/53/c5377e603514fea482b91493bf9af252.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/53/c5377e603514fea482b91493bf9af252@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/53/c5377e603514fea482b91493bf9af252@100.webp"
             },
-            "rank": 4672,
-            "rated_avg": 6.62,
-            "slug": "party-tsuihou-kara-hajimaru-shunou-musou-meikko-party-to-iku-saikyou-harem-nariagari",
+            "rank": 227,
+            "rated_avg": 9.37,
+            "slug": "the-crazy-villain-regains-his-sanity",
             "status": "releasing",
-            "title": "Rise of the Inventory Master: Climbing to the Top With My Niece's Party",
-            "type": "manga",
-            "url": "/title/ln78z-party-tsuihou-kara-hajimaru-shunou-musou-meikko-party-to-iku-saikyou-harem-nariagari",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1797213602,
-            "content_rating": "safe",
-            "id": "17rzm",
-            "latest_chapter": 79,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/c/48/c48510dc1ee5dfdc92759fe0f511975c.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/c/48/c48510dc1ee5dfdc92759fe0f511975c@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/c/48/c48510dc1ee5dfdc92759fe0f511975c@100.webp"
-            },
-            "rank": 47,
-            "rated_avg": 8.5,
-            "slug": "game-chuuban-de-shinu-akuyaku-kizoku-ni-tensei-shita-node-hazure-skill-tame-o-kushi-shite-saikyou-o-mezashite-mita",
-            "status": "releasing",
-            "title": "I'll Use My Skill Taming to Be the Strongest...",
-            "type": "manga",
-            "url": "/title/17rzm-game-chuuban-de-shinu-akuyaku-kizoku-ni-tensei-shita-node-hazure-skill-tame-o-kushi-shite-saikyou-o-mezashite-mita",
-            "year": 2025
-          },
-          {
-            "chapter_updated_at": 1798045201,
-            "content_rating": "safe",
-            "id": "pm666",
-            "latest_chapter": 51.5,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/3/75/375174b4510e0f9f4b34ebbb3910b177.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/3/75/375174b4510e0f9f4b34ebbb3910b177@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/3/75/375174b4510e0f9f4b34ebbb3910b177@100.webp"
-            },
-            "rank": 83,
-            "rated_avg": 9.52,
-            "slug": "haimiya-senpai-wa-kowakute-kawaii",
-            "status": "releasing",
-            "title": "Haimiya Is Scary Cute",
-            "type": "manga",
-            "url": "/title/pm666-haimiya-senpai-wa-kowakute-kawaii",
-            "year": 2025
-          },
-          {
-            "chapter_updated_at": 1797724974,
-            "content_rating": "safe",
-            "id": "0m2x5",
-            "latest_chapter": 76,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27@100.webp"
-            },
-            "rank": 73,
-            "rated_avg": 9.14,
-            "slug": "the-villains-survival-route",
-            "status": "releasing",
-            "title": "The Villain's Survival Route",
+            "title": "The Crazy Villain Regains His Sanity",
             "type": "manhwa",
-            "url": "/title/0m2x5-the-villains-survival-route",
-            "year": 2025
-          },
-          {
-            "chapter_updated_at": 1798070667,
-            "content_rating": "safe",
-            "id": "3xkqy",
-            "latest_chapter": 29,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/4/c9/4c9376245c95c71180729b529698e386.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/4/c9/4c9376245c95c71180729b529698e386@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/4/c9/4c9376245c95c71180729b529698e386@100.webp"
-            },
-            "rank": 281,
-            "rated_avg": 9.46,
-            "slug": "i-married-the-dragon-i-killed",
-            "status": "releasing",
-            "title": "I Married the Dragon I Killed",
-            "type": "manhwa",
-            "url": "/title/3xkqy-i-married-the-dragon-i-killed",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1798131601,
-            "content_rating": "safe",
-            "id": "8232v",
-            "latest_chapter": 67,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/f/b3/fb3da27ae481fb72e374b91c7d7e1b90.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/f/b3/fb3da27ae481fb72e374b91c7d7e1b90@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/f/b3/fb3da27ae481fb72e374b91c7d7e1b90@100.webp"
-            },
-            "rank": 127,
-            "rated_avg": 9.36,
-            "slug": "the-patron-of-villains",
-            "status": "releasing",
-            "title": "The Patron of Villains",
-            "type": "manhwa",
-            "url": "/title/8232v-the-patron-of-villains",
-            "year": 2025
-          },
-          {
-            "chapter_updated_at": 1797552280,
-            "content_rating": "safe",
-            "id": "x8lvz",
-            "latest_chapter": 10,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/d/2f/d2f4451b6606c6dbc2d762a6b30c1e41.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/d/2f/d2f4451b6606c6dbc2d762a6b30c1e41@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/d/2f/d2f4451b6606c6dbc2d762a6b30c1e41@100.webp"
-            },
-            "rank": 1911,
-            "rated_avg": 8.88,
-            "slug": "surviving-on-gukbap-on-the-northern-front",
-            "status": "releasing",
-            "title": "Surviving the Northern Front with Gukbap",
-            "type": "manhwa",
-            "url": "/title/x8lvz-surviving-on-gukbap-on-the-northern-front",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1798138801,
-            "content_rating": "safe",
-            "id": "pmq0q",
-            "latest_chapter": 37,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/3/4a/34a604d663cff315c08c3aceb889ca4a.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/3/4a/34a604d663cff315c08c3aceb889ca4a@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/3/4a/34a604d663cff315c08c3aceb889ca4a@100.webp"
-            },
-            "rank": 161,
-            "rated_avg": 9.79,
-            "slug": "you-become-dumb-if-you-like-someone",
-            "status": "releasing",
-            "title": "You Get Dumb When You're in Love",
-            "type": "manhwa",
-            "url": "/title/pmq0q-you-become-dumb-if-you-like-someone",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1797897887,
-            "content_rating": "safe",
-            "id": "v8jo6",
-            "latest_chapter": 8,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/9/c1/9c161f03e172818a4c3299285614ba67.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/9/c1/9c161f03e172818a4c3299285614ba67@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/9/c1/9c161f03e172818a4c3299285614ba67@100.webp"
-            },
-            "rank": 2560,
-            "rated_avg": 9.4,
-            "slug": "thrown-into-murim-with-an-instant-kill-skill",
-            "status": "releasing",
-            "title": "Thrown Into Murim With an Instant-Kill Skill",
-            "type": "manhwa",
-            "url": "/title/v8jo6-thrown-into-murim-with-an-instant-kill-skill",
+            "url": "/title/7x8y6-the-crazy-villain-regains-his-sanity",
             "year": 2026
           },
           {
@@ -387,13 +220,165 @@
               "medium": "https://s.mfcdn.nl/images/poster/a/c7/ac7c7325121135e046493d52a8ce22cc@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/a/c7/ac7c7325121135e046493d52a8ce22cc@100.webp"
             },
-            "rank": 1611,
-            "rated_avg": 9.11,
+            "rank": 1278,
+            "rated_avg": 9.16,
             "slug": "intai-shita-saikyou-ansatsusha-wa-henkyou-no-shima-de-shizuka-ni-kurashitai",
             "status": "releasing",
             "title": "The Retired Most Powerful Assassin Wants to Live Quietly on a Remote Island",
             "type": "manga",
             "url": "/title/molyv-intai-shita-saikyou-ansatsusha-wa-henkyou-no-shima-de-shizuka-ni-kurashitai",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1795910635,
+            "content_rating": "safe",
+            "id": "ln78z",
+            "latest_chapter": 2,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/69/4697d379c46ed65d3e9ab707561f775a.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/69/4697d379c46ed65d3e9ab707561f775a@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/69/4697d379c46ed65d3e9ab707561f775a@100.webp"
+            },
+            "rank": 4654,
+            "rated_avg": 6.62,
+            "slug": "party-tsuihou-kara-hajimaru-shunou-musou-meikko-party-to-iku-saikyou-harem-nariagari",
+            "status": "releasing",
+            "title": "Rise of the Inventory Master: Climbing to the Top With My Niece's Party",
+            "type": "manga",
+            "url": "/title/ln78z-party-tsuihou-kara-hajimaru-shunou-musou-meikko-party-to-iku-saikyou-harem-nariagari",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798243382,
+            "content_rating": "safe",
+            "id": "0m2x5",
+            "latest_chapter": 77,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27@100.webp"
+            },
+            "rank": 64,
+            "rated_avg": 9.15,
+            "slug": "the-villains-survival-route",
+            "status": "releasing",
+            "title": "The Villain's Survival Route",
+            "type": "manhwa",
+            "url": "/title/0m2x5-the-villains-survival-route",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798049641,
+            "content_rating": "safe",
+            "id": "pm666",
+            "latest_chapter": 51.5,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/3/75/375174b4510e0f9f4b34ebbb3910b177.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/3/75/375174b4510e0f9f4b34ebbb3910b177@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/3/75/375174b4510e0f9f4b34ebbb3910b177@100.webp"
+            },
+            "rank": 81,
+            "rated_avg": 9.52,
+            "slug": "haimiya-senpai-wa-kowakute-kawaii",
+            "status": "releasing",
+            "title": "Haimiya Is Scary Cute",
+            "type": "manga",
+            "url": "/title/pm666-haimiya-senpai-wa-kowakute-kawaii",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797213602,
+            "content_rating": "safe",
+            "id": "17rzm",
+            "latest_chapter": 79,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/48/c48510dc1ee5dfdc92759fe0f511975c.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/48/c48510dc1ee5dfdc92759fe0f511975c@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/48/c48510dc1ee5dfdc92759fe0f511975c@100.webp"
+            },
+            "rank": 52,
+            "rated_avg": 8.48,
+            "slug": "game-chuuban-de-shinu-akuyaku-kizoku-ni-tensei-shita-node-hazure-skill-tame-o-kushi-shite-saikyou-o-mezashite-mita",
+            "status": "releasing",
+            "title": "I'll Use My Skill Taming to Be the Strongest...",
+            "type": "manga",
+            "url": "/title/17rzm-game-chuuban-de-shinu-akuyaku-kizoku-ni-tensei-shita-node-hazure-skill-tame-o-kushi-shite-saikyou-o-mezashite-mita",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798131601,
+            "content_rating": "safe",
+            "id": "8232v",
+            "latest_chapter": 67,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/f/b3/fb3da27ae481fb72e374b91c7d7e1b90.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/f/b3/fb3da27ae481fb72e374b91c7d7e1b90@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/f/b3/fb3da27ae481fb72e374b91c7d7e1b90@100.webp"
+            },
+            "rank": 115,
+            "rated_avg": 9.36,
+            "slug": "the-patron-of-villains",
+            "status": "releasing",
+            "title": "The Patron of Villains",
+            "type": "manhwa",
+            "url": "/title/8232v-the-patron-of-villains",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1798138801,
+            "content_rating": "safe",
+            "id": "pmq0q",
+            "latest_chapter": 37,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/3/4a/34a604d663cff315c08c3aceb889ca4a.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/3/4a/34a604d663cff315c08c3aceb889ca4a@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/3/4a/34a604d663cff315c08c3aceb889ca4a@100.webp"
+            },
+            "rank": 159,
+            "rated_avg": 9.8,
+            "slug": "you-become-dumb-if-you-like-someone",
+            "status": "releasing",
+            "title": "You Get Dumb When You're in Love",
+            "type": "manhwa",
+            "url": "/title/pmq0q-you-become-dumb-if-you-like-someone",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798214402,
+            "content_rating": "safe",
+            "id": "v8jo6",
+            "latest_chapter": 9,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/9/c1/9c161f03e172818a4c3299285614ba67.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/9/c1/9c161f03e172818a4c3299285614ba67@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/9/c1/9c161f03e172818a4c3299285614ba67@100.webp"
+            },
+            "rank": 2375,
+            "rated_avg": 9.43,
+            "slug": "thrown-into-murim-with-an-instant-kill-skill",
+            "status": "releasing",
+            "title": "Thrown Into Murim With an Instant-Kill Skill",
+            "type": "manhwa",
+            "url": "/title/v8jo6-thrown-into-murim-with-an-instant-kill-skill",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798070667,
+            "content_rating": "safe",
+            "id": "3xkqy",
+            "latest_chapter": 29,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/4/c9/4c9376245c95c71180729b529698e386.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/4/c9/4c9376245c95c71180729b529698e386@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/4/c9/4c9376245c95c71180729b529698e386@100.webp"
+            },
+            "rank": 268,
+            "rated_avg": 9.47,
+            "slug": "i-married-the-dragon-i-killed",
+            "status": "releasing",
+            "title": "I Married the Dragon I Killed",
+            "type": "manhwa",
+            "url": "/title/3xkqy-i-married-the-dragon-i-killed",
             "year": 2026
           },
           {
@@ -406,13 +391,32 @@
               "medium": "https://s.mfcdn.nl/images/poster/1/e6/1e6beda70f1476e41bbc97bd1d468ac3@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/1/e6/1e6beda70f1476e41bbc97bd1d468ac3@100.webp"
             },
-            "rank": 336,
-            "rated_avg": 9.14,
+            "rank": 310,
+            "rated_avg": 9.15,
             "slug": "30-years-have-passed-since-the-prologue",
             "status": "releasing",
             "title": "30 Years Since the Prologue",
             "type": "manhwa",
             "url": "/title/qq38v-30-years-have-passed-since-the-prologue",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1797552280,
+            "content_rating": "safe",
+            "id": "x8lvz",
+            "latest_chapter": 10,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/d/2f/d2f4451b6606c6dbc2d762a6b30c1e41.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/d/2f/d2f4451b6606c6dbc2d762a6b30c1e41@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/d/2f/d2f4451b6606c6dbc2d762a6b30c1e41@100.webp"
+            },
+            "rank": 1839,
+            "rated_avg": 8.88,
+            "slug": "surviving-on-gukbap-on-the-northern-front",
+            "status": "releasing",
+            "title": "Surviving the Northern Front with Gukbap",
+            "type": "manhwa",
+            "url": "/title/x8lvz-surviving-on-gukbap-on-the-northern-front",
             "year": 2026
           },
           {
@@ -425,7 +429,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/c/61/c610c0f501894cf5e1e07f043ecc8dd1@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/c/61/c610c0f501894cf5e1e07f043ecc8dd1@100.webp"
             },
-            "rank": 39,
+            "rank": 33,
             "rated_avg": 8.6,
             "slug": "the-apocalypse-level-death-knight-returns",
             "status": "releasing",
@@ -433,44 +437,6 @@
             "type": "manhwa",
             "url": "/title/0m1q9-the-apocalypse-level-death-knight-returns",
             "year": 2025
-          },
-          {
-            "chapter_updated_at": 1797465862,
-            "content_rating": "safe",
-            "id": "n95wn",
-            "latest_chapter": 18,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/1/c8/1c84ab3cfb58b4a7732e412110284aa2.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/1/c8/1c84ab3cfb58b4a7732e412110284aa2@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/1/c8/1c84ab3cfb58b4a7732e412110284aa2@100.webp"
-            },
-            "rank": 621,
-            "rated_avg": 9.4,
-            "slug": "my-dragon-girlfriend-has-returned",
-            "status": "releasing",
-            "title": "My Girlfriend Returned as a Dragon",
-            "type": "manhwa",
-            "url": "/title/n95wn-my-dragon-girlfriend-has-returned",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1797796801,
-            "content_rating": "safe",
-            "id": "y25l1",
-            "latest_chapter": 11,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/8/d5/8d5fde770f3c6d91ed020ff787d2da53.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/8/d5/8d5fde770f3c6d91ed020ff787d2da53@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/8/d5/8d5fde770f3c6d91ed020ff787d2da53@100.webp"
-            },
-            "rank": 1612,
-            "rated_avg": 9.72,
-            "slug": "invincible-mumu",
-            "status": "finished",
-            "title": "Invincible Mumu",
-            "type": "manhwa",
-            "url": "/title/y25l1-invincible-mumu",
-            "year": 2026
           },
           {
             "chapter_updated_at": 1798070599,
@@ -482,13 +448,32 @@
               "medium": "https://s.mfcdn.nl/images/poster/c/4a/c4aa03bede93faea8ac6abe05e28f187@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/c/4a/c4aa03bede93faea8ac6abe05e28f187@100.webp"
             },
-            "rank": 178,
-            "rated_avg": 9.48,
+            "rank": 181,
+            "rated_avg": 9.49,
             "slug": "the-shepherd-wizard",
             "status": "releasing",
             "title": "The Shepherd Wizard",
             "type": "manhwa",
             "url": "/title/mj5qp-the-shepherd-wizard",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1798070669,
+            "content_rating": "safe",
+            "id": "oq534",
+            "latest_chapter": 19,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/6/b7/6b75bc3a0df62e21387ebbebf375362d.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/6/b7/6b75bc3a0df62e21387ebbebf375362d@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/6/b7/6b75bc3a0df62e21387ebbebf375362d@100.webp"
+            },
+            "rank": 722,
+            "rated_avg": 9.2,
+            "slug": "copy-skills-with-affinity",
+            "status": "releasing",
+            "title": "Copying Skills with Affinity!",
+            "type": "manhwa",
+            "url": "/title/oq534-copy-skills-with-affinity",
             "year": 2026
           },
           {
@@ -501,7 +486,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/5/4b/54b17d71f79f070a13b1c44d1a3cdaab@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/5/4b/54b17d71f79f070a13b1c44d1a3cdaab@100.webp"
             },
-            "rank": 5733,
+            "rank": 5670,
             "rated_avg": 9.55,
             "slug": "zennou-gal-no-kanbara-san",
             "status": "releasing",
@@ -520,32 +505,13 @@
               "medium": "https://s.mfcdn.nl/images/poster/9/e9/9e9016fbb70ab11c02a9bd820d9a8892@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/9/e9/9e9016fbb70ab11c02a9bd820d9a8892@100.webp"
             },
-            "rank": 967,
+            "rank": 954,
             "rated_avg": 8.39,
             "slug": "haisuigou-ni-tsumatta-slime-wo-hibi-katazukeru-dake-no-teihenshoku-nazeka-jitsuryokusha-tachi-no-atsui-shisen-wo-atsumete-shimau",
             "status": "releasing",
             "title": "My Job Is Just Unclogging Slimes From Drains, but Somehow Top-Tier Adventurers Are Obsessed With Me",
             "type": "manga",
             "url": "/title/8ymlv-haisuigou-ni-tsumatta-slime-wo-hibi-katazukeru-dake-no-teihenshoku-nazeka-jitsuryokusha-tachi-no-atsui-shisen-wo-atsumete-shimau",
-            "year": 2026
-          },
-          {
-            "chapter_updated_at": 1798070669,
-            "content_rating": "safe",
-            "id": "oq534",
-            "latest_chapter": 19,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/6/b7/6b75bc3a0df62e21387ebbebf375362d.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/6/b7/6b75bc3a0df62e21387ebbebf375362d@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/6/b7/6b75bc3a0df62e21387ebbebf375362d@100.webp"
-            },
-            "rank": 775,
-            "rated_avg": 9.19,
-            "slug": "copy-skills-with-affinity",
-            "status": "releasing",
-            "title": "Copying Skills with Affinity!",
-            "type": "manhwa",
-            "url": "/title/oq534-copy-skills-with-affinity",
             "year": 2026
           },
           {
@@ -558,7 +524,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/d/3f/d3fb92722e69b4b4f2d5afec8318f04f@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/d/3f/d3fb92722e69b4b4f2d5afec8318f04f@100.webp"
             },
-            "rank": 3639,
+            "rank": 3530,
             "rated_avg": 9.52,
             "slug": "the-royal-academys-strongest-laziest-mage",
             "status": "releasing",
@@ -577,13 +543,51 @@
               "medium": "https://s.mfcdn.nl/images/poster/9/90/9902a5047290e114d31401eccfd6131f@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/9/90/9902a5047290e114d31401eccfd6131f@100.webp"
             },
-            "rank": 175,
-            "rated_avg": 7.51,
+            "rank": 168,
+            "rated_avg": 7.45,
             "slug": "game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-o-kakushitai",
             "status": "releasing",
             "title": "The Mob Soldier Who Became the Strongest with His Game Knowledge Wants to Hide His True Strength",
             "type": "manga",
             "url": "/title/kxk44-game-chishiki-de-saikyou-ni-natta-mob-heishi-wa-shin-no-jitsuryoku-o-kakushitai",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797465862,
+            "content_rating": "safe",
+            "id": "n95wn",
+            "latest_chapter": 18,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/1/c8/1c84ab3cfb58b4a7732e412110284aa2.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/1/c8/1c84ab3cfb58b4a7732e412110284aa2@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/1/c8/1c84ab3cfb58b4a7732e412110284aa2@100.webp"
+            },
+            "rank": 641,
+            "rated_avg": 9.41,
+            "slug": "my-dragon-girlfriend-has-returned",
+            "status": "releasing",
+            "title": "My Girlfriend Returned as a Dragon",
+            "type": "manhwa",
+            "url": "/title/n95wn-my-dragon-girlfriend-has-returned",
+            "year": 2026
+          },
+          {
+            "chapter_updated_at": 1797894000,
+            "content_rating": "safe",
+            "id": "mj40p",
+            "latest_chapter": 60,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/b/f1/bf194202e3c33382e0cb59db82449776.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/b/f1/bf194202e3c33382e0cb59db82449776@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/b/f1/bf194202e3c33382e0cb59db82449776@100.webp"
+            },
+            "rank": 225,
+            "rated_avg": 9.6,
+            "slug": "ctrlaltresign",
+            "status": "releasing",
+            "title": "Job Switch Log",
+            "type": "manhwa",
+            "url": "/title/mj40p-ctrlaltresign",
             "year": 2025
           }
         ]
@@ -592,5 +596,5 @@
       "type": "application/octet-stream"
     }
   },
-  "at": "2026-12-24T21:34:31.508Z"
+  "at": "2026-12-26T11:58:04.932Z"
 }

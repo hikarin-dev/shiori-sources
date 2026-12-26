@@ -7,7 +7,13 @@
       "params": {
         "type": "follows",
         "days": 365,
-        "limit": 30
+        "limit": 30,
+        "content_ratings": [
+          "safe",
+          "suggestive",
+          "erotica",
+          "pornographic"
+        ]
       }
     }
   },
@@ -36,10 +42,10 @@
             "year": 2025
           },
           {
-            "chapter_updated_at": 1797634800,
+            "chapter_updated_at": 1798275600,
             "content_rating": "safe",
             "id": "ro8ro",
-            "latest_chapter": 176,
+            "latest_chapter": 177,
             "poster": {
               "large": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18.webp",
               "medium": "https://s.mfcdn.nl/images/poster/3/84/384d31b4cf530f60ba1642d412b0eb18@300.webp",
@@ -64,7 +70,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/f/b3/fb3da27ae481fb72e374b91c7d7e1b90@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/f/b3/fb3da27ae481fb72e374b91c7d7e1b90@100.webp"
             },
-            "rank": 123,
+            "rank": 115,
             "rated_avg": 9.36,
             "slug": "the-patron-of-villains",
             "status": "releasing",
@@ -83,7 +89,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/8/5c/85cd1db17f9db323d833364aac29c3e2@100.webp"
             },
-            "rank": 45,
+            "rank": 42,
             "rated_avg": 9.39,
             "slug": "osoraku-kanojo-wa-ore-no-aniki-o-neratteru",
             "status": "releasing",
@@ -102,7 +108,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/a/6d/a6d95df6e64260d0a04ab8907362ad12@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/a/6d/a6d95df6e64260d0a04ab8907362ad12@100.webp"
             },
-            "rank": 59,
+            "rank": 56,
             "rated_avg": 8.9,
             "slug": "living-together-with-the-queen-from-my-high-school-days-who-was-arrogant-surprisingly-isnt-that-uncomfortable",
             "status": "releasing",
@@ -121,8 +127,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/f/0a/f0ac4b1091307c5a1f12dddf0fffb31a@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/f/0a/f0ac4b1091307c5a1f12dddf0fffb31a@100.webp"
             },
-            "rank": 20,
-            "rated_avg": 7.78,
+            "rank": 24,
+            "rated_avg": 7.77,
             "slug": "god-level-assassin-im-the-shadow",
             "status": "releasing",
             "title": "God-Tier Assassin: I Am the Shadow",
@@ -140,8 +146,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/d/7f/d7fc540262c3dd5d5e8986a6b5c53aea@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/d/7f/d7fc540262c3dd5d5e8986a6b5c53aea@100.webp"
             },
-            "rank": 153,
-            "rated_avg": 9.41,
+            "rank": 161,
+            "rated_avg": 9.42,
             "slug": "the-glutton-devourer-of-kings",
             "status": "releasing",
             "title": "The Glutton: Devourer of Kings",
@@ -178,7 +184,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/6/70/670ea75d5984c9c896b4f1212039e979@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/6/70/670ea75d5984c9c896b4f1212039e979@100.webp"
             },
-            "rank": 164,
+            "rank": 162,
             "rated_avg": 9.35,
             "slug": "became-the-lout-first-prince",
             "status": "releasing",
@@ -188,41 +194,22 @@
             "year": 2026
           },
           {
-            "chapter_updated_at": 1797724974,
+            "chapter_updated_at": 1798243382,
             "content_rating": "safe",
             "id": "0m2x5",
-            "latest_chapter": 76,
+            "latest_chapter": 77,
             "poster": {
               "large": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27.webp",
               "medium": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/a/11/a1169d91974948f8f7f1fcbd70e9ad27@100.webp"
             },
-            "rank": 65,
-            "rated_avg": 9.14,
+            "rank": 64,
+            "rated_avg": 9.15,
             "slug": "the-villains-survival-route",
             "status": "releasing",
             "title": "The Villain's Survival Route",
             "type": "manhwa",
             "url": "/title/0m2x5-the-villains-survival-route",
-            "year": 2025
-          },
-          {
-            "chapter_updated_at": 1773014934,
-            "content_rating": "safe",
-            "id": "ro44q",
-            "latest_chapter": 25,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/7/87/7871faa04b596bcaa0a5f1fb4eb2f89b.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/7/87/7871faa04b596bcaa0a5f1fb4eb2f89b@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/7/87/7871faa04b596bcaa0a5f1fb4eb2f89b@100.webp"
-            },
-            "rank": 855,
-            "rated_avg": 8.04,
-            "slug": "jujutsu-kaisen-modulo2",
-            "status": "finished",
-            "title": "Jujutsu Kaisen Modulo",
-            "type": "manga",
-            "url": "/title/ro44q-jujutsu-kaisen-modulo2",
             "year": 2025
           },
           {
@@ -235,13 +222,32 @@
               "medium": "https://s.mfcdn.nl/images/poster/f/c1/fc161d968e5a25c23d0277d0c5f8a388@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/f/c1/fc161d968e5a25c23d0277d0c5f8a388@100.webp"
             },
-            "rank": 362,
+            "rank": 367,
             "rated_avg": 9.16,
             "slug": "my-life-turned-around-after-being-cheated-on-and-falsely-accused-i-ended-up-being-adored-by-the-most-beautiful-girl-in-school",
             "status": "releasing",
             "title": "My Life Turned Around: After I Was Betrayed and Framed, I Won the Heart of the Most Beautiful Girl at School",
             "type": "manga",
             "url": "/title/oll35-my-life-turned-around-after-being-cheated-on-and-falsely-accused-i-ended-up-being-adored-by-the-most-beautiful-girl-in-school",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1773014934,
+            "content_rating": "safe",
+            "id": "ro44q",
+            "latest_chapter": 25,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/7/87/7871faa04b596bcaa0a5f1fb4eb2f89b.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/7/87/7871faa04b596bcaa0a5f1fb4eb2f89b@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/7/87/7871faa04b596bcaa0a5f1fb4eb2f89b@100.webp"
+            },
+            "rank": 851,
+            "rated_avg": 8.03,
+            "slug": "jujutsu-kaisen-modulo2",
+            "status": "finished",
+            "title": "Jujutsu Kaisen Modulo",
+            "type": "manga",
+            "url": "/title/ro44q-jujutsu-kaisen-modulo2",
             "year": 2025
           },
           {
@@ -254,8 +260,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/e/f9/ef96ff746587805723a6ec565bf239a9@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/e/f9/ef96ff746587805723a6ec565bf239a9@100.webp"
             },
-            "rank": 335,
-            "rated_avg": 9.35,
+            "rank": 327,
+            "rated_avg": 9.36,
             "slug": "i-became-a-married-man-in-another-world",
             "status": "releasing",
             "title": "The Otherworldly Family Man",
@@ -273,7 +279,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/a/9d/a9d9f07c689cf0bd152525b9b560d973@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/a/9d/a9d9f07c689cf0bd152525b9b560d973@100.webp"
             },
-            "rank": 187,
+            "rank": 186,
             "rated_avg": 9.32,
             "slug": "too-many-heroes-for-the-demon-lord",
             "status": "releasing",
@@ -292,8 +298,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/c/4a/c4aa03bede93faea8ac6abe05e28f187@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/c/4a/c4aa03bede93faea8ac6abe05e28f187@100.webp"
             },
-            "rank": 178,
-            "rated_avg": 9.48,
+            "rank": 181,
+            "rated_avg": 9.49,
             "slug": "the-shepherd-wizard",
             "status": "releasing",
             "title": "The Shepherd Wizard",
@@ -311,7 +317,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/5/8b/58ba4e7ffba2c002102739f082e76d3c@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/5/8b/58ba4e7ffba2c002102739f082e76d3c@100.webp"
             },
-            "rank": 252,
+            "rank": 257,
             "rated_avg": 9.63,
             "slug": "fog-land",
             "status": "releasing",
@@ -330,8 +336,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/4/c9/4c9376245c95c71180729b529698e386@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/4/c9/4c9376245c95c71180729b529698e386@100.webp"
             },
-            "rank": 269,
-            "rated_avg": 9.46,
+            "rank": 268,
+            "rated_avg": 9.47,
             "slug": "i-married-the-dragon-i-killed",
             "status": "releasing",
             "title": "I Married the Dragon I Killed",
@@ -349,7 +355,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/0/24/02453f4a7123f536ded0679630157990@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/0/24/02453f4a7123f536ded0679630157990@100.webp"
             },
-            "rank": 229,
+            "rank": 232,
             "rated_avg": 9.04,
             "slug": "theres-no-such-thing-as-a-bad-lady",
             "status": "releasing",
@@ -368,32 +374,13 @@
               "medium": "https://s.mfcdn.nl/images/poster/7/6f/76f207f311c1cbc4e92752dfb6f075eb@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/7/6f/76f207f311c1cbc4e92752dfb6f075eb@100.webp"
             },
-            "rank": 106,
+            "rank": 116,
             "rated_avg": 6.33,
             "slug": "i-became-a-genius-at-the-academy-in-a-world-where-magic-reigns-supreme",
             "status": "releasing",
             "title": "I Became a Genius at the Academy in a World Where Magic Reigns Supreme",
             "type": "manhua",
             "url": "/title/1731m-i-became-a-genius-at-the-academy-in-a-world-where-magic-reigns-supreme",
-            "year": 2025
-          },
-          {
-            "chapter_updated_at": 1797724989,
-            "content_rating": "safe",
-            "id": "17w1m",
-            "latest_chapter": 78,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/8/17/817cbcc18882facb548ab1cf0f6e9f22.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/8/17/817cbcc18882facb548ab1cf0f6e9f22@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/8/17/817cbcc18882facb548ab1cf0f6e9f22@100.webp"
-            },
-            "rank": 162,
-            "rated_avg": 9.11,
-            "slug": "reincarnators-stream2",
-            "status": "releasing",
-            "title": "Streaming My Second Life",
-            "type": "manhwa",
-            "url": "/title/17w1m-reincarnators-stream2",
             "year": 2025
           },
           {
@@ -406,14 +393,52 @@
               "medium": "https://s.mfcdn.nl/images/poster/7/20/7200ef274913c2dfc54ba0c24c45f243@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/7/20/7200ef274913c2dfc54ba0c24c45f243@100.webp"
             },
-            "rank": 42,
-            "rated_avg": 8.93,
+            "rank": 39,
+            "rated_avg": 8.94,
             "slug": "how-to-survive-as-a-wandering-knight",
             "status": "finished",
             "title": "The Wandering Knight's Survival Manual",
             "type": "manhwa",
             "url": "/title/j20vy-how-to-survive-as-a-wandering-knight",
             "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797724989,
+            "content_rating": "safe",
+            "id": "17w1m",
+            "latest_chapter": 78,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/8/17/817cbcc18882facb548ab1cf0f6e9f22.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/8/17/817cbcc18882facb548ab1cf0f6e9f22@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/8/17/817cbcc18882facb548ab1cf0f6e9f22@100.webp"
+            },
+            "rank": 164,
+            "rated_avg": 9.11,
+            "slug": "reincarnators-stream2",
+            "status": "releasing",
+            "title": "Streaming My Second Life",
+            "type": "manhwa",
+            "url": "/title/17w1m-reincarnators-stream2",
+            "year": 2025
+          },
+          {
+            "chapter_updated_at": 1797700212,
+            "content_rating": "safe",
+            "id": "pm59x",
+            "latest_chapter": 42,
+            "poster": {
+              "large": "https://s.mfcdn.nl/images/poster/c/35/c35ee6d6417bca38601a174de5f84c93.webp",
+              "medium": "https://s.mfcdn.nl/images/poster/c/35/c35ee6d6417bca38601a174de5f84c93@300.webp",
+              "small": "https://s.mfcdn.nl/images/poster/c/35/c35ee6d6417bca38601a174de5f84c93@100.webp"
+            },
+            "rank": 304,
+            "rated_avg": 9.5,
+            "slug": "youre-the-only-one-i-can-see",
+            "status": "releasing",
+            "title": "You're the Only One I Can See",
+            "type": "manhwa",
+            "url": "/title/pm59x-youre-the-only-one-i-can-see",
+            "year": 2026
           },
           {
             "chapter_updated_at": 1798012801,
@@ -435,25 +460,6 @@
             "year": 2025
           },
           {
-            "chapter_updated_at": 1797700212,
-            "content_rating": "safe",
-            "id": "pm59x",
-            "latest_chapter": 42,
-            "poster": {
-              "large": "https://s.mfcdn.nl/images/poster/c/35/c35ee6d6417bca38601a174de5f84c93.webp",
-              "medium": "https://s.mfcdn.nl/images/poster/c/35/c35ee6d6417bca38601a174de5f84c93@300.webp",
-              "small": "https://s.mfcdn.nl/images/poster/c/35/c35ee6d6417bca38601a174de5f84c93@100.webp"
-            },
-            "rank": 308,
-            "rated_avg": 9.51,
-            "slug": "youre-the-only-one-i-can-see",
-            "status": "releasing",
-            "title": "You're the Only One I Can See",
-            "type": "manhwa",
-            "url": "/title/pm59x-youre-the-only-one-i-can-see",
-            "year": 2026
-          },
-          {
             "chapter_updated_at": 1797465793,
             "content_rating": "suggestive",
             "id": "vq0w6",
@@ -463,7 +469,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/2/15/21592f8fc9f04894cd30e4578d8a5d34@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/2/15/21592f8fc9f04894cd30e4578d8a5d34@100.webp"
             },
-            "rank": 302,
+            "rank": 309,
             "rated_avg": 9.2,
             "slug": "psychopath-in-murim",
             "status": "releasing",
@@ -482,8 +488,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/4/65/465ef66b88e951e820241ef63dd17d29@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/4/65/465ef66b88e951e820241ef63dd17d29@100.webp"
             },
-            "rank": 401,
-            "rated_avg": 8.14,
+            "rank": 409,
+            "rated_avg": 8.16,
             "slug": "watashi-no-koto-suki-ja-nakatta-no-ka-yo",
             "status": "releasing",
             "title": "So you weren't into me?!",
@@ -501,7 +507,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/4/a4/4a4cb3b0b1ee6d036a201e5e360f1958@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/4/a4/4a4cb3b0b1ee6d036a201e5e360f1958@100.webp"
             },
-            "rank": 1023,
+            "rank": 1058,
             "rated_avg": 9.51,
             "slug": "shadow-slave",
             "status": "releasing",
@@ -520,7 +526,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/c/61/c610c0f501894cf5e1e07f043ecc8dd1@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/c/61/c610c0f501894cf5e1e07f043ecc8dd1@100.webp"
             },
-            "rank": 35,
+            "rank": 33,
             "rated_avg": 8.6,
             "slug": "the-apocalypse-level-death-knight-returns",
             "status": "releasing",
@@ -539,7 +545,7 @@
               "medium": "https://s.mfcdn.nl/images/poster/1/e6/1e6beda70f1476e41bbc97bd1d468ac3@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/1/e6/1e6beda70f1476e41bbc97bd1d468ac3@100.webp"
             },
-            "rank": 323,
+            "rank": 310,
             "rated_avg": 9.15,
             "slug": "30-years-have-passed-since-the-prologue",
             "status": "releasing",
@@ -558,8 +564,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/8/9c/89ce115641eda13025e58b7700e41e89@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/8/9c/89ce115641eda13025e58b7700e41e89@100.webp"
             },
-            "rank": 194,
-            "rated_avg": 9.1,
+            "rank": 177,
+            "rated_avg": 9.05,
             "slug": "chronicles-of-the-lazy-sovereign",
             "status": "releasing",
             "title": "Chronicles of the Lazy Sovereign",
@@ -577,8 +583,8 @@
               "medium": "https://s.mfcdn.nl/images/poster/a/d4/ad462d4f752901e0fec640dd9cd807df@300.webp",
               "small": "https://s.mfcdn.nl/images/poster/a/d4/ad462d4f752901e0fec640dd9cd807df@100.webp"
             },
-            "rank": 207,
-            "rated_avg": 9.24,
+            "rank": 206,
+            "rated_avg": 9.25,
             "slug": "i-became-the-villain-the-hero-is-obsessed-with2",
             "status": "on_hiatus",
             "title": "I Became the Villain the Hero Is Obsessed With",
@@ -592,5 +598,5 @@
       "type": "application/octet-stream"
     }
   },
-  "at": "2026-12-25T12:12:00.654Z"
+  "at": "2026-12-26T11:58:08.926Z"
 }

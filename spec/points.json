@@ -1,5 +1,5 @@
 {
-  "spec": "1.0",
+  "spec": "1.2",
   "points": [
     {"id":"S1.1","of":"source","owed":"required","proof":["schema"],"words":"Its manifest is well made"},
     {"id":"S1.2","of":"source","owed":"required","proof":["lint"],"words":"Its package holds the right files"},

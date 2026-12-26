@@ -7,7 +7,7 @@ import { bootScript, sourceScript } from '../build.ts';
 import { owedLive, signedOutCases, verdicts, waiting, type Evidence, type LiveRecord } from '../checks.ts';
 import { joined, misfit, sameOfAll, untold } from '../fits.ts';
 import type { Chapter, Item, Json, Manifest } from '../host.ts';
-import { byHand, choicesFault, FILTERS, kindUnsaid, ordersFault, languagesFault, fieldsFault, frontUnproven, listingsFault, owedFields, pageFault, readerFault, singleFault, tagsFault, kindsFault, layoutFault, partsOf, chosenParts, uncounted, unproven, wordsFault } from '../offered.ts';
+import { byHand, choicesFault, FILTERS, kindUnsaid, leftInFault, ordersFault, languagesFault, fieldsFault, frontUnproven, listingsFault, owedFields, pageFault, readerFault, singleFault, tagsFault, kindsFault, layoutFault, partsOf, chosenParts, uncounted, unproven, wordsFault } from '../offered.ts';
 import { reportOf } from '../release.ts';
 import { nameOf, siteValues } from '../store.ts';
 import { withBrowser } from '../replay/run.ts';
@@ -840,4 +840,14 @@ test('S2.13 a kind of work only the tags say is the category', () => {
   assert.match(kindUnsaid(items, { gives: ['tags'] })!, /"Western"/);
   assert.equal(kindUnsaid(items, { gives: ['tags', 'category'] }), null);
   assert.equal(kindUnsaid([{ tags: [{ kind: 'tag', name: 'cosplaying' }] }] as never, { gives: ['tags'] }), null);
+});
+
+test('S3.4 a tag no option names is left out by name', () => {
+  const items = [{ tags: [{ kind: 'genre', name: 'Slice of Life' }, { kind: 'tag', name: 'Time travel' }] }] as never;
+  const tags = { id: 'tags', name: 'Genres', kind: 'many', exclude: true, groups: [{ id: 'genre', name: 'Genres', options: ['slice-of-life'] }] };
+  const m = (filters: unknown[], kinds = ['genre', 'tag']) => ({ filters, search: { sorts: [], tags: kinds } }) as never;
+  assert.match(leftInFault(items, m([tags]))!, /"Time travel" \(tag\)/);
+  assert.equal(leftInFault(items, m([tags, { id: 'exclude', name: 'Leave out tags', kind: 'words' }])), null);
+  assert.equal(leftInFault(items, m([{ ...tags, exclude: undefined }])), null, 'a site that leaves none out owes nothing');
+  assert.equal(leftInFault(items, m([tags], ['genre'])), null, 'a kind the search doesn\'t find titles by');
 });

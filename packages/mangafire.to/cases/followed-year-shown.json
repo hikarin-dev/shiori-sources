@@ -1,0 +1,19 @@
+{
+  "call": "list",
+  "args": [
+    "followed-year",
+    null,
+    {
+      "filters": {
+        "rating": [
+          "safe",
+          "suggestive"
+        ]
+      }
+    }
+  ],
+  "asks": [
+    "page-site-get-efd96157"
+  ],
+  "gives": "followed-year-shown.answer.json"
+}

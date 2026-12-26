@@ -2,7 +2,7 @@
 // through the site's current API (`/api/v2`), asked by the site's own client in a hidden page of the site (page.ts):
 // the client signs each request and decodes each answer itself, so nothing of either is carried here.
 import {
-  CATEGORIES, category, compact, defineSource, fail, listIn, mergePeople, people, plain, rangeIn, seconds, tag, tagsIn,
+  CATEGORIES, category, compact, defineSource, fail, leftOut, listIn, mergePeople, people, plain, rangeIn, seconds, tag, tagsIn,
   text, type Chapter, type Derived, type How, type Item, type Json, type Moved, type Part, type Read, type Status,
   type TagKind,
 } from '../../lib/index.ts';
@@ -107,6 +107,9 @@ function cover(p: unknown, card = false): string | undefined {
   if (!isObj(p)) return undefined;
   return card ? str(p.medium) ?? str(p.large) ?? str(p.small) : str(p.large) ?? str(p.medium) ?? str(p.small);
 }
+/** The language a kind of work is made in, as the site's settings call them ("Korean comics"). */
+const MADE_IN: Record<string, string> = { manga: 'ja', manhwa: 'ko', manhua: 'zh' };
+const originalOf = (type: unknown) => (typeof type === 'string' && Object.hasOwn(MADE_IN, type) ? MADE_IN[type] : undefined);
 const kindOf = (type: unknown) => category(typeof type === 'string' ? type : undefined, CATEGORIES);
 const statusOf = (s: unknown) => (typeof s === 'string' && Object.hasOwn(STATUSES, s) ? STATUSES[s] : undefined);
 const names = (list: unknown) => asList(list).filter(isObj).map((e) => text(either(e, 'name', 'title')));
@@ -122,8 +125,8 @@ function cardOf(t: unknown): Item {
   const title = text(either(t, 'title', 'name'));
   if (!ref || !title) return fail('changed', 'a title has no id or no name');
   return compact<Item>({
-    ref, title, cover: cover(t.poster, true), category: kindOf(t.type), rating: ratingOf(t), status: statusOf(t.status),
-    years: yearOf(t), counts: compact({ chapters: Math.floor(num(either(t, 'latest_chapter', 'latestChapter')) ?? 0) || undefined }),
+    ref, title, cover: cover(t.poster, true), category: kindOf(t.type), original: originalOf(t.type), rating: ratingOf(t), status: statusOf(t.status),
+    years: yearOf(t), updated: seconds(either(t, 'chapter_updated_at', 'chapterUpdatedAt')), counts: compact({ chapters: Math.floor(num(either(t, 'latest_chapter', 'latestChapter')) ?? 0) || undefined }),
     stats: compact({ score: num(t.rated_avg) || undefined, rank: num(t.rank) }),
   });
 }
@@ -158,6 +161,7 @@ function derivedOf(t: Obj, hid = str(either(t, 'hid', 'id'))): Derived {
     tags: [...tagsOf(t.genres, 'genre'), ...tagsOf(t.themes, 'theme'), ...tagsOf(t.demographics, 'demographic'),
       ...tagsOf(t.formats, 'format'), ...tagsOf(t.tags, 'tag')].filter((x) => x !== undefined),
     category: kindOf(t.type),
+    original: originalOf(t.type),
     rating: ratingOf(t),
     status: statusOf(t.status),
     years: yearOf(t),
@@ -321,6 +325,11 @@ export default defineSource((h) => {
     const tags = tagsIn(how);
     for (const one of tags.in) if (TAGS[one]) add('genres_in', TAGS[one]);
     for (const one of tags.out) if (TAGS[one]) add('genres_ex', TAGS[one]);
+    // (One typed to be left out that the site doesn't have is in none of its titles.)
+    for (const { space, name } of leftOut(how)) {
+      const id = !space || space !== 'tag' ? TAGS[optionId(name)] : undefined, typed = id ?? await lookup(name.toLowerCase(), 'tag');
+      if (typed !== undefined) add('genres_ex', typed);
+    }
     const year = rangeIn(how, 'year'), chapters = rangeIn(how, 'chapters');
     if (year.from) params.year_from = year.from;
     if (chapters.from) params.min_chap = chapters.from;
@@ -358,7 +367,10 @@ export default defineSource((h) => {
     list: async (kind, next, how?: How) => {
       const top = TOPS[kind];
       if (!top) return LISTS.has(kind) ? browse('', how, kind, next) : fail('changed', `there is no list "${kind}"`);
-      return { items: listed(await api('/titles/top', { type: top[0], days: top[1], limit: LIST_SIZE })).list.map(cardOf), next: null };
+      // (With no rating asked for, the site leaves two of them out of its rankings alone: every one is.)
+      const rated = listIn(how, 'rating'), types = listIn(how, 'type');
+      const params = { type: top[0], days: top[1], limit: LIST_SIZE, content_ratings: rated.length ? rated : RATINGS, ...(types.length ? { types } : {}) };
+      return { items: listed(await api('/titles/top', params)).list.map(cardOf), next: null };
     },
     search: async (query, next, how?: How) => browse(query, how, undefined, next),
 
@@ -387,31 +399,29 @@ export default defineSource((h) => {
     chapters: async (ref, next, kept): Promise<Part<Chapter>> => {
       const { hid } = partsOf(ref);
       const slug = slugIn(kept);
-      const at = isObj(next) ? next : {};
-      const l = typeof at.l === 'number' ? at.l : 0, p = typeof at.p === 'number' ? at.p : 1;
+      const at = isObj(next) ? next : {}, page = typeof at.p === 'number' ? at.p : 1;
       // The person's languages that the title has, as what was kept names them, else the title itself; none of them, or
       // none chosen, every language the title has.
       let t: Obj = isObj(kept) && isObj(kept.title) ? kept.title : {};
       if (!languagesOf(t).length) t = await title(hid);
       const had = languagesOf(t).map(siteCode), wanted = (await languages()).map(siteCode).filter((c) => had.includes(c));
-      const chosen = wanted.length ? wanted : had;
-      // Volumes the site releases whole, in each chosen language, after every chapter: asked unless what was kept
-      // says the title has none.
-      const volumes = async (l: number, p: number): Promise<Part<Chapter>> => {
-        if (either(t, 'has_volumes', 'hasVolumes') === false || !chosen[l]) return { items: [], next: null };
-        const { list, more } = listed(await api(`/titles/${hid}/volumes`, { language: chosen[l]!, page: p, limit: ROSTER_SIZE, order: 'asc' }));
-        const items = list.map((v) => volumeOf(hid, slug, v));
-        return { items, next: more ? { v: true, l, p: p + 1 } : l + 1 < chosen.length ? { v: true, l: l + 1, p: 1 } : null };
+      if (!had.length) return { items: [], next: null };
+      // Every release of each number, by number (the site lists the last first, unless asked for the first). It takes one
+      // language or all of them: of several wanted, those alone are kept.
+      const roster = async (of: 'chapters' | 'volumes', p: number) => {
+        const { list, more } = listed(await api(`/titles/${hid}/${of}`, { language: wanted.length === 1 ? wanted[0]! : 'all', page: p, limit: ROSTER_SIZE, order: 'asc' }));
+        return { items: list.filter((c) => wanted.length < 2 || wanted.includes(String(c.language))).map((c) => (of === 'volumes' ? volumeOf : chapterOf)(hid, slug, c)), more };
       };
-      if (at.v === true) return volumes(l, p);
-      const language = chosen[l];
-      if (!language) return { items: [], next: null };
-      const { list, more } = listed(await api(`/titles/${hid}/chapters`, { language, page: p, limit: ROSTER_SIZE, order: 'asc' }));
-      // Every release of each number, by number (the site lists the last first, unless asked for the first).
-      const items = list.map((c) => chapterOf(hid, slug, c));
-      if (more) return { items, next: { l, p: p + 1 } };
-      if (l + 1 < chosen.length) return { items, next: { l: l + 1, p: 1 } };
-      const whole = await volumes(0, 1);
+      // Volumes the site releases whole come after every chapter: asked unless what was kept says the title has none.
+      const volumes = async (p: number): Promise<Part<Chapter>> => {
+        if (either(t, 'has_volumes', 'hasVolumes') === false) return { items: [], next: null };
+        const { items, more } = await roster('volumes', p);
+        return { items, next: more ? { v: true, p: p + 1 } : null };
+      };
+      if (at.v === true) return volumes(page);
+      const { items, more } = await roster('chapters', page);
+      if (more) return { items, next: { p: page + 1 } };
+      const whole = await volumes(1);
       return { items: [...items, ...whole.items], next: whole.next };
     },
 

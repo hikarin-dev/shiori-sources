@@ -10,6 +10,8 @@
       "years": {
         "start": 2025
       },
+      "updated": 1798049641,
+      "original": "ja",
       "counts": {
         "chapters": 51
       },
@@ -28,8 +30,10 @@
       "years": {
         "start": 2025
       },
+      "updated": 1798275600,
+      "original": "zh",
       "counts": {
-        "chapters": 176
+        "chapters": 177
       },
       "stats": {
         "score": 7.64,
@@ -46,12 +50,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1798131601,
+      "original": "ko",
       "counts": {
         "chapters": 67
       },
       "stats": {
         "score": 9.36,
-        "rank": 123
+        "rank": 115
       }
     },
     {
@@ -64,12 +70,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1797697814,
+      "original": "ja",
       "counts": {
         "chapters": 42
       },
       "stats": {
         "score": 9.39,
-        "rank": 45
+        "rank": 42
       }
     },
     {
@@ -82,12 +90,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1797606001,
+      "original": "ja",
       "counts": {
         "chapters": 50
       },
       "stats": {
         "score": 8.9,
-        "rank": 59
+        "rank": 56
       }
     },
     {
@@ -100,12 +110,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1798002001,
+      "original": "zh",
       "counts": {
         "chapters": 165
       },
       "stats": {
-        "score": 7.78,
-        "rank": 20
+        "score": 7.77,
+        "rank": 24
       }
     },
     {
@@ -118,12 +130,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1796515387,
+      "original": "zh",
       "counts": {
         "chapters": 59
       },
       "stats": {
-        "score": 9.41,
-        "rank": 153
+        "score": 9.42,
+        "rank": 161
       }
     },
     {
@@ -136,6 +150,8 @@
       "years": {
         "start": 2025
       },
+      "updated": 1798124401,
+      "original": "ko",
       "counts": {
         "chapters": 79
       },
@@ -154,12 +170,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1797984197,
+      "original": "ko",
       "counts": {
         "chapters": 67
       },
       "stats": {
         "score": 9.35,
-        "rank": 164
+        "rank": 162
       }
     },
     {
@@ -172,30 +190,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1798243382,
+      "original": "ko",
       "counts": {
-        "chapters": 76
+        "chapters": 77
       },
       "stats": {
-        "score": 9.14,
-        "rank": 65
-      }
-    },
-    {
-      "ref": "ro44q",
-      "title": "Jujutsu Kaisen Modulo",
-      "cover": "https://s.mfcdn.nl/images/poster/7/87/7871faa04b596bcaa0a5f1fb4eb2f89b@300.webp",
-      "category": "manga",
-      "rating": "safe",
-      "status": "completed",
-      "years": {
-        "start": 2025
-      },
-      "counts": {
-        "chapters": 25
-      },
-      "stats": {
-        "score": 8.04,
-        "rank": 855
+        "score": 9.15,
+        "rank": 64
       }
     },
     {
@@ -208,12 +210,34 @@
       "years": {
         "start": 2025
       },
+      "updated": 1797316210,
+      "original": "ja",
       "counts": {
         "chapters": 13
       },
       "stats": {
         "score": 9.16,
-        "rank": 362
+        "rank": 367
+      }
+    },
+    {
+      "ref": "ro44q",
+      "title": "Jujutsu Kaisen Modulo",
+      "cover": "https://s.mfcdn.nl/images/poster/7/87/7871faa04b596bcaa0a5f1fb4eb2f89b@300.webp",
+      "category": "manga",
+      "rating": "safe",
+      "status": "completed",
+      "years": {
+        "start": 2025
+      },
+      "updated": 1773014934,
+      "original": "ja",
+      "counts": {
+        "chapters": 25
+      },
+      "stats": {
+        "score": 8.03,
+        "rank": 851
       }
     },
     {
@@ -226,12 +250,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1798070602,
+      "original": "ko",
       "counts": {
         "chapters": 40
       },
       "stats": {
-        "score": 9.35,
-        "rank": 335
+        "score": 9.36,
+        "rank": 327
       }
     },
     {
@@ -244,12 +270,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1797537320,
+      "original": "ko",
       "counts": {
         "chapters": 61
       },
       "stats": {
         "score": 9.32,
-        "rank": 187
+        "rank": 186
       }
     },
     {
@@ -262,12 +290,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1798070599,
+      "original": "ko",
       "counts": {
         "chapters": 48
       },
       "stats": {
-        "score": 9.48,
-        "rank": 178
+        "score": 9.49,
+        "rank": 181
       }
     },
     {
@@ -280,12 +310,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1797768000,
+      "original": "ko",
       "counts": {
         "chapters": 69
       },
       "stats": {
         "score": 9.63,
-        "rank": 252
+        "rank": 257
       }
     },
     {
@@ -298,12 +330,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1798070667,
+      "original": "ko",
       "counts": {
         "chapters": 29
       },
       "stats": {
-        "score": 9.46,
-        "rank": 269
+        "score": 9.47,
+        "rank": 268
       }
     },
     {
@@ -316,12 +350,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1797814801,
+      "original": "ko",
       "counts": {
         "chapters": 56
       },
       "stats": {
         "score": 9.04,
-        "rank": 229
+        "rank": 232
       }
     },
     {
@@ -334,30 +370,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1797793201,
+      "original": "zh",
       "counts": {
         "chapters": 143
       },
       "stats": {
         "score": 6.33,
-        "rank": 106
-      }
-    },
-    {
-      "ref": "17w1m",
-      "title": "Streaming My Second Life",
-      "cover": "https://s.mfcdn.nl/images/poster/8/17/817cbcc18882facb548ab1cf0f6e9f22@300.webp",
-      "category": "manhwa",
-      "rating": "safe",
-      "status": "ongoing",
-      "years": {
-        "start": 2025
-      },
-      "counts": {
-        "chapters": 78
-      },
-      "stats": {
-        "score": 9.11,
-        "rank": 162
+        "rank": 116
       }
     },
     {
@@ -370,30 +390,34 @@
       "years": {
         "start": 2025
       },
+      "updated": 1798070596,
+      "original": "ko",
       "counts": {
         "chapters": 73
       },
       "stats": {
-        "score": 8.93,
-        "rank": 42
+        "score": 8.94,
+        "rank": 39
       }
     },
     {
-      "ref": "703y6",
-      "title": "Perfect Life System: Double Cash for Her Favor",
-      "cover": "https://s.mfcdn.nl/images/poster/6/70/670c064ce7b02d1ce532f50b8a3b8999@300.webp",
-      "category": "manhua",
-      "rating": "suggestive",
+      "ref": "17w1m",
+      "title": "Streaming My Second Life",
+      "cover": "https://s.mfcdn.nl/images/poster/8/17/817cbcc18882facb548ab1cf0f6e9f22@300.webp",
+      "category": "manhwa",
+      "rating": "safe",
       "status": "ongoing",
       "years": {
         "start": 2025
       },
+      "updated": 1797724989,
+      "original": "ko",
       "counts": {
-        "chapters": 140
+        "chapters": 78
       },
       "stats": {
-        "score": 7.86,
-        "rank": 183
+        "score": 9.11,
+        "rank": 164
       }
     },
     {
@@ -406,12 +430,34 @@
       "years": {
         "start": 2026
       },
+      "updated": 1797700212,
+      "original": "ko",
       "counts": {
         "chapters": 42
       },
       "stats": {
-        "score": 9.51,
-        "rank": 308
+        "score": 9.5,
+        "rank": 304
+      }
+    },
+    {
+      "ref": "703y6",
+      "title": "Perfect Life System: Double Cash for Her Favor",
+      "cover": "https://s.mfcdn.nl/images/poster/6/70/670c064ce7b02d1ce532f50b8a3b8999@300.webp",
+      "category": "manhua",
+      "rating": "suggestive",
+      "status": "ongoing",
+      "years": {
+        "start": 2025
+      },
+      "updated": 1798012801,
+      "original": "zh",
+      "counts": {
+        "chapters": 140
+      },
+      "stats": {
+        "score": 7.86,
+        "rank": 183
       }
     },
     {
@@ -424,12 +470,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1797465793,
+      "original": "ko",
       "counts": {
         "chapters": 55
       },
       "stats": {
         "score": 9.2,
-        "rank": 302
+        "rank": 309
       }
     },
     {
@@ -442,12 +490,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1798041601,
+      "original": "ja",
       "counts": {
         "chapters": 42
       },
       "stats": {
-        "score": 8.14,
-        "rank": 401
+        "score": 8.16,
+        "rank": 409
       }
     },
     {
@@ -460,12 +510,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1795608003,
+      "original": "ko",
       "counts": {
         "chapters": 18
       },
       "stats": {
         "score": 9.51,
-        "rank": 1023
+        "rank": 1058
       }
     },
     {
@@ -478,12 +530,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1797951601,
+      "original": "ko",
       "counts": {
         "chapters": 102
       },
       "stats": {
         "score": 8.6,
-        "rank": 35
+        "rank": 33
       }
     },
     {
@@ -496,12 +550,14 @@
       "years": {
         "start": 2026
       },
+      "updated": 1798070667,
+      "original": "ko",
       "counts": {
         "chapters": 30
       },
       "stats": {
         "score": 9.15,
-        "rank": 323
+        "rank": 310
       }
     },
     {
@@ -514,12 +570,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1798070589,
+      "original": "ko",
       "counts": {
         "chapters": 77
       },
       "stats": {
-        "score": 9.1,
-        "rank": 194
+        "score": 9.05,
+        "rank": 177
       }
     },
     {
@@ -532,12 +590,14 @@
       "years": {
         "start": 2025
       },
+      "updated": 1796124035,
+      "original": "ko",
       "counts": {
         "chapters": 60
       },
       "stats": {
-        "score": 9.24,
-        "rank": 207
+        "score": 9.25,
+        "rank": 206
       }
     }
   ],

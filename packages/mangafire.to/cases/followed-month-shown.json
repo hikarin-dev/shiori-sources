@@ -1,0 +1,19 @@
+{
+  "call": "list",
+  "args": [
+    "followed-month",
+    null,
+    {
+      "filters": {
+        "rating": [
+          "safe",
+          "suggestive"
+        ]
+      }
+    }
+  ],
+  "asks": [
+    "page-site-get-b167c914"
+  ],
+  "gives": "followed-month-shown.answer.json"
+}

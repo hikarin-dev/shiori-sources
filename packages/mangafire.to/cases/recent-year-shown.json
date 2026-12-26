@@ -1,0 +1,19 @@
+{
+  "call": "list",
+  "args": [
+    "recent-year",
+    null,
+    {
+      "filters": {
+        "rating": [
+          "safe",
+          "suggestive"
+        ]
+      }
+    }
+  ],
+  "asks": [
+    "page-site-get-185419c6"
+  ],
+  "gives": "recent-year-shown.answer.json"
+}

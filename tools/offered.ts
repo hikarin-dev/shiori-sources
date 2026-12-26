@@ -293,6 +293,15 @@ export function ordersFault(offered: { orders?: Record<string, unknown> } | unde
   }
   return null;
 }
+/** S3.4: tags of the site's that no option names, where the options can be left out and these can't. `items`: the titles its cases recorded. */
+export function leftInFault(items: Item[], m: Pick<Manifest, 'filters' | 'search'>): string | null {
+  const tags = m.filters?.find((f) => f.id === 'tags');
+  if (!tags?.exclude || m.filters!.some((f) => f.id === 'exclude')) return null;
+  const word = (name: string) => name.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '-'), has = new Set((tags.groups ?? []).flatMap((g) => g.options.flatMap((o) => (typeof o === 'string' ? [word(o)] : [word(o.id), word(o.name)]))));
+  const kinds = (m.search?.tags ?? []).filter((kind) => !m.filters!.some((f) => f.id === kind));
+  const lost = items.flatMap((item) => item.tags ?? []).find((t) => (kinds as string[]).includes(t.kind) && !has.has(word(t.name)));
+  return lost ? `a title has the tag "${lost.name}" (${lost.kind}), which the search finds titles by and no option of the filter \`tags\` names: a person leaves such tags out by typing them, the filter \`exclude\` (package.md, Filters)` : null;
+}
 /** S2.13: a kind of work that only the site's tags say. `items`: the titles its cases recorded. */
 const KINDS = ['manga', 'doujinshi', 'doujin', 'manhwa', 'manhua', 'novel', 'light novel', 'artist cg', 'game cg', 'western'];
 export function kindUnsaid(items: Item[], m: Pick<Manifest, 'gives'>): string | null {

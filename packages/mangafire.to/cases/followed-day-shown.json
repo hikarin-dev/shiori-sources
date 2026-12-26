@@ -1,0 +1,19 @@
+{
+  "call": "list",
+  "args": [
+    "followed-day",
+    null,
+    {
+      "filters": {
+        "rating": [
+          "safe",
+          "suggestive"
+        ]
+      }
+    }
+  ],
+  "asks": [
+    "page-site-get-b350a603"
+  ],
+  "gives": "followed-day-shown.answer.json"
+}
