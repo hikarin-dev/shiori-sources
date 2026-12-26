@@ -1,0 +1,20 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://koakuma.moe/browse?q=pages%3A%3E%3D50+pages%3A%3C%3D65+rating%3A%3E%3D4+favorites%3A%3E%3D5+favorites%3A%3C%3D20&sort=best",
+    "headers": {
+      "referer": "https://koakuma.moe/",
+      "cookie": "<session>"
+    }
+  },
+  "answer": {
+    "status": 302,
+    "url": "https://koakuma.moe/browse?q=pages%3A%3E%3D50+pages%3A%3C%3D65+rating%3A%3E%3D4+favorites%3A%3E%3D5+favorites%3A%3C%3D20&sort=best",
+    "headers": {
+      "content-length": "0",
+      "location": "https://koakuma.moe/browse?q=pages:%3E%3D50+pages:%3C%3D65+rating:%3E%3D4+favorites:%3E%3D5+favorites:%3C%3D20&sort=best"
+    },
+    "body": "get-koakuma-moe-browse-976e9034.bin"
+  },
+  "at": "2026-12-25T22:13:36.498Z"
+}

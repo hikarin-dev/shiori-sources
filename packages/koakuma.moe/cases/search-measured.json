@@ -10,19 +10,19 @@
           "to": 65
         },
         "stars": "four",
-        "favourites": 5
+        "favourites": {
+          "from": 5,
+          "to": 20
+        }
       }
     }
   ],
   "proves": [
     "S3.4"
   ],
-  "needs": [
-    "check"
-  ],
   "asks": [
-    "get-koakuma-moe-browse-6a4f93f3",
-    "get-koakuma-moe-browse-37fa4e0a"
+    "get-koakuma-moe-browse-976e9034",
+    "get-koakuma-moe-browse-35252d14"
   ],
   "gives": "search-measured.answer.json"
 }

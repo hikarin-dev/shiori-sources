@@ -1,7 +1,7 @@
 {
   "request": {
     "method": "GET",
-    "url": "https://koakuma.moe/g/94913",
+    "url": "https://koakuma.moe/g/85863",
     "headers": {
       "referer": "https://koakuma.moe/",
       "cookie": "<session>"
@@ -9,12 +9,12 @@
   },
   "answer": {
     "status": 200,
-    "url": "https://koakuma.moe/g/94913",
+    "url": "https://koakuma.moe/g/85863",
     "headers": {
       "content-type": "text/html; charset=utf-8",
-      "content-length": "193827"
+      "content-length": "197135"
     },
-    "body": "get-koakuma-moe-g-94913-2a8646e8.html"
+    "body": "get-koakuma-moe-g-85863-e60bbe9f.html"
   },
-  "at": "2026-12-25T18:56:30.062Z"
+  "at": "2026-12-25T22:15:16.842Z"
 }

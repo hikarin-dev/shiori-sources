@@ -1,10 +1,10 @@
 {
   "call": "item",
   "args": [
-    "94913"
+    "85863"
   ],
   "asks": [
-    "get-koakuma-moe-g-94913-2a8646e8"
+    "get-koakuma-moe-g-85863-e60bbe9f"
   ],
   "gives": "item-measured.answer.json"
 }

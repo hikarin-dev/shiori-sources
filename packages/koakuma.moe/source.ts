@@ -192,13 +192,14 @@ function wordsOf(query: string, how?: How): string {
     const [, space, name] = /^\s*-*(?:([a-z]+):)?(.*?)\s*$/.exec(one)!;
     if (name) terms.push(space ? `-${quoted(space, name)}` : `-"${name.replace(/"/g, '')}"`);
   }
-  const { stars, favourites: liked } = how?.filters ?? {}, posted = daysIn(how, 'posted'), pages = rangeIn(how, 'pages');
+  const { stars } = how?.filters ?? {}, liked = rangeIn(how, 'favourites'), posted = daysIn(how, 'posted'), pages = rangeIn(how, 'pages');
   if (posted.from) terms.push(`uploaded:>=${posted.from}`);
   if (posted.to) terms.push(`uploaded:<=${posted.to}`);
   if (pages.from) terms.push(`pages:>=${pages.from}`);
   if (pages.to) terms.push(`pages:<=${pages.to}`);
   if (LEAST_STARS[String(stars)]) terms.push(`rating:>=${LEAST_STARS[String(stars)]}`);
-  if (liked) terms.push(`favorites:>=${liked}`);
+  if (liked.from) terms.push(`favorites:>=${liked.from}`);
+  if (liked.to) terms.push(`favorites:<=${liked.to}`);
   return terms.filter(Boolean).join(' ');
 }
 

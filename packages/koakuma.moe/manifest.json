@@ -431,10 +431,11 @@
     {
       "id": "favourites",
       "name": "Favourites",
-      "kind": "number",
+      "kind": "range",
       "on": [
         "search"
-      ]
+      ],
+      "of": "number"
     },
     {
       "id": "only",
